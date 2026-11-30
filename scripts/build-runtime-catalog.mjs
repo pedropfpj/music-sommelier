@@ -1,7 +1,7 @@
 import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { CATALOG_RUNTIME_SOURCE_FILES } from "./catalog-runtime-sources.mjs";
+import { CATALOG_RUNTIME_SOURCE_FILES, FULL_ON_NIGHT_PUBLISHER_SOURCES, HOUSE_OPENING_SOURCE } from "./catalog-runtime-sources.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
@@ -158,13 +158,17 @@ const FIELD_ALIASES = {
   artist_genre: ["artist_genre", "genre_signal", "genre_tags", "tags"],
   artist_profile_hint: ["artist_profile_hint", "profile_hint", "description", "bio", "source_note"],
   confidence: ["confidence", "catalog_confidence", "verification_confidence"],
+  genre_evidence_url: ["genre_evidence_url"],
   source_url: ["source_url", "source_link", "reference_url", "track_url", "track_link"],
+  recording_id: ["recording_id"],
   source_tags: ["source_tags", "catalog_tags", "tags"],
   energy: ["energy_band", "energy_profile", "energy"],
+  vocals: ["vocals", "vocal_profile"],
+  context: ["context", "contexts", "listening_contexts"],
   source: ["source", "source_name", "catalog_source"]
 };
 
-function compactRow(row, sourceFile) {
+export function compactRow(row, sourceFile) {
   const fields = rowFields(row);
   const output = Object.fromEntries(Object.entries(FIELD_ALIASES).map(([key, aliases]) => [key, valueFrom(fields, aliases)]));
   output.universe = token(output.universe);
@@ -176,23 +180,66 @@ function compactRow(row, sourceFile) {
   return Object.fromEntries(Object.entries(output).filter(([, value]) => String(value || "").trim()));
 }
 
-function playbackScore(row) {
-  return Number(Boolean(row.preview_url)) * 10 +
-    Number(Boolean(row.bandcamp_track_id || row.bandcamp_track_url)) * 6 +
-    Number(Boolean(row.soundcloud_track_url)) * 5 +
-    Number(Boolean(row.youtube_track_url)) * 4 +
+export function previewIsCurrent(value, now = Date.now()) {
+  if (!value) return false;
+  try {
+    const url = new URL(value);
+    const token = [url.searchParams.get('hdnea'), url.searchParams.get('hdnts'), url.searchParams.get('token'), url.search].filter(Boolean).join('&');
+    const expiry = token.match(/(?:^|[~&?])exp=(\d{9,12})(?:$|[~&])/i)?.[1];
+    return !expiry || Number(expiry) > Math.floor(now / 1000) + 30;
+  } catch { return false; }
+}
+
+export function playbackScore(row) {
+  return Number(previewIsCurrent(row.preview_url)) * 10 +
+    Number(/^\d+$/.test(String(row.bandcamp_track_id || ""))) * 6 +
+    Number(/^https:\/\/(?:www\.)?soundcloud\.com\/(?!search(?:[/?]|$))[^/?#]+\/[^/?#]+/i.test(row.soundcloud_track_url || "")) * 5 +
+    Number(/^https:\/\/(?:(?:www\.)?youtube\.com\/watch\?[^#]*v=[\w-]{11}(?:[&#]|$)|youtu\.be\/[\w-]{11}(?:[?#]|$))/i.test(row.youtube_track_url || "")) * 4 +
     Number(Boolean(row.deezer_track_id)) * 3 +
     Number(Boolean(row.bpm)) * 2 +
     Number(Boolean(row.cover_art_url));
 }
 
-function mergeRows(current, candidate) {
+function reviewedRecordingRow(row) {
+  const source = String(row?.source || "");
+  const tags = String(row?.source_tags || "").split(/[;,|]/).map(value => value.trim());
+  return ["big_beat_editorial_v26_20261110", "full_on_night_recordings_v26_20261110", HOUSE_OPENING_SOURCE, ...FULL_ON_NIGHT_PUBLISHER_SOURCES].includes(source) &&
+    tags.includes("recording_identity_verified") && /^(?:apple_music|bandcamp):\d+$/.test(row.recording_id || "");
+}
+
+export function mergeRows(current, candidate) {
+  // A reviewed recording is an atomic provider/version snapshot. Borrowing an
+  // older preview or provider ID could silently select a different master.
+  if (reviewedRecordingRow(candidate)) return { ...candidate };
+  if (reviewedRecordingRow(current)) return { ...current };
   const preferred = playbackScore(candidate) > playbackScore(current) ? candidate : current;
   const secondary = preferred === candidate ? current : candidate;
   return Object.fromEntries(
     Array.from(new Set([...Object.keys(preferred), ...Object.keys(secondary)]))
       .map((key) => [key, preferred[key] || secondary[key]])
   );
+}
+
+export function selectCoreTracks(rows, limit = CORE_TRACKS_PER_STYLE) {
+  const artists = new Map();
+  for (const row of rows) {
+    const key = token(row.artist);
+    if (!artists.has(key)) artists.set(key, []);
+    artists.get(key).push(row);
+  }
+  const selected = [];
+  // Keep each artist's best audio routes first, but give other artists a turn.
+  for (let depth = 0; selected.length < limit; depth += 1) {
+    let added = false;
+    for (const tracks of artists.values()) {
+      if (!tracks[depth]) continue;
+      selected.push(tracks[depth]);
+      added = true;
+      if (selected.length === limit) break;
+    }
+    if (!added) break;
+  }
+  return selected;
 }
 
 export async function buildRuntimeCatalog() {
@@ -224,8 +271,16 @@ export async function buildRuntimeCatalog() {
     rows.sort((a, b) => playbackScore(b) - playbackScore(a) || a.artist.localeCompare(b.artist) || a.song.localeCompare(b.song));
   }
 
+  const titleKeys = new Set(Array.from(deduped.values(), row => `${token(row.artist)}::${token(row.song)}`));
+  const catalogSummary = {
+    titleCount: titleKeys.size,
+    styleCount: byStyle.size,
+    countingMethod: "distinct_artist_and_title_including_named_versions",
+    scope: "bundled_catalog_metadata_not_audio_availability"
+  };
+
   await mkdir(path.join(outputDir, "styles"), { recursive: true });
-  const manifest = { version: 1, core: "core.json", styles: {}, counts: {} };
+  const manifest = { version: 1, core: "core.json", catalogSummary, styles: {}, counts: {} };
   const core = [];
   let runtimeBytes = 0;
   for (const [style, rows] of Array.from(byStyle.entries()).sort(([a], [b]) => a.localeCompare(b))) {
@@ -235,12 +290,20 @@ export async function buildRuntimeCatalog() {
     runtimeBytes += Buffer.byteLength(payload);
     manifest.styles[style] = `styles/${fileName}`;
     manifest.counts[style] = rows.length;
-    core.push(...rows.slice(0, CORE_TRACKS_PER_STYLE));
+    core.push(...selectCoreTracks(rows));
   }
   const corePayload = `${JSON.stringify(core)}\n`;
   await writeFile(path.join(outputDir, "core.json"), corePayload);
   runtimeBytes += Buffer.byteLength(corePayload);
   await writeFile(path.join(outputDir, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`);
+  const indexPath = path.join(rootDir, "index.html");
+  let index = await readFile(indexPath, "utf8");
+  for (const [id, count] of [["betaCatalogTitlesCount", catalogSummary.titleCount], ["betaCatalogStylesCount", catalogSummary.styleCount]]) {
+    const expression = new RegExp(`(<strong id="${id}" data-catalog-count=")[^"]*(">)[^<]*(</strong>)`);
+    if (!expression.test(index)) throw new Error(`Missing published catalog count: ${id}`);
+    index = index.replace(expression, (_match, prefix, middle, suffix) => `${prefix}${count}${middle}${count.toLocaleString("pt-BR")}${suffix}`);
+  }
+  await writeFile(indexPath, index);
 
   const summary = {
     sourcesRead,

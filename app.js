@@ -243,7 +243,6 @@ const SONIC_NEWS_I18N = {
     event: "EVENTO",
     when: "Quando",
     where: "Onde",
-    noEventDate: "Sem data de evento",
     noLocation: "Local não informado",
     news: "Notícia",
     upcoming: "Próximo evento",
@@ -325,7 +324,6 @@ const SONIC_NEWS_I18N = {
     event: "EVENT",
     when: "When",
     where: "Where",
-    noEventDate: "No event date",
     noLocation: "Location not provided",
     news: "News",
     upcoming: "Upcoming event",
@@ -407,7 +405,6 @@ const SONIC_NEWS_I18N = {
     event: "EVENTO",
     when: "Cuándo",
     where: "Dónde",
-    noEventDate: "Sin fecha del evento",
     noLocation: "Lugar no informado",
     news: "Noticia",
     upcoming: "Próximo evento",
@@ -562,6 +559,7 @@ function shouldHideSocialLoginForAppStore() {
 }
 
 function shouldDisableSocialCommentsForAppStore() {
+  if (window.SonicReleaseFlags?.socialV2 !== true) return true;
   return Boolean(isAppStoreRuntimeMode() && sonicIosConfig().disableSocialComments === true);
 }
 
@@ -574,6 +572,7 @@ function shouldShowAuthOnBootForAppStore() {
 }
 
 function supportPaymentsAllowed() {
+  if (!isAppStoreRuntimeMode() && window.SonicReleaseFlags?.premiumPromotion !== true) return false;
   return Boolean(
     SUPPORT_PAYMENT_CONFIG.paymentsEnabled !== false &&
     !(isAppStoreRuntimeMode() && sonicIosConfig().disableSupportPayments !== false)
@@ -4797,9 +4796,18 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20260820-low-coverage-v21";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261110-reviewed-v26";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
+const REVIEWED_STYLE_CATALOG_PATHS = {
+  batida: "data/batida-reviewed-recordings.json",
+  french_house: "data/french-house-reviewed-recordings.json",
+  bleep_techno: "data/bleep-techno-reviewed-recordings.json"
+};
+const REVIEWED_CATALOG_SOURCE_PREFIX = "dynamic_dataset_local_reviewed_";
+const reviewedStyleCatalogs = new Map();
+const alternateCatalogRecordings = new Map();
+const catalogRecordingPlayback = new WeakMap();
 const INDEXED_DATASET_ARTIST_COUNT = 5179;
 const MIN_SEARCHABLE_TRACKS_PER_INDEXED_ARTIST = 19;
 const CATALOG_EXTRA_ENDPOINT = "/api/catalog-extra";
@@ -4809,10 +4817,12 @@ const CATALOG_EXTRA_IMPORT_PAGE_SIZE = 200;
 const CATALOG_EXTRA_IMPORT_MAX_PAGES = 90;
 const CATALOG_EXTRA_IMPORT_LIMIT = CATALOG_EXTRA_IMPORT_PAGE_SIZE;
 const CATALOG_EXTRA_STYLE_PAGE_LIMIT = 4;
+const CATALOG_EXTRA_IMPORT_MAX_OFFSET = 20000;
 const FAST_DATASET_WAIT_MS = 120;
 const FAST_SUPABASE_WAIT_MS = 360;
 const FAST_COVERAGE_WAIT_MS = 420;
 const PREVIEW_PROBE_TIMEOUT_MS = 1800;
+const DIRECT_PREVIEW_START_TIMEOUT_MS = 8000;
 const FAST_PREVIEW_PROBE_TIMEOUT_MS = 620;
 const FAST_PREVIEW_PROBE_LIMIT = 2;
 // User-triggered discovery actions must present the next card well before the
@@ -4835,7 +4845,9 @@ const POST_BOOT_OPTIONAL_API_DELAY_MS = 7600;
 const SURPRISE_FAST_STYLE_LIMIT = 8;
 const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
-const SONIC_APP_BUILD_ID = "20260911universal1";
+const SURPRISE_SEARCH_BUDGET_MS = 8000;
+const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
+const SONIC_APP_BUILD_ID = "20261130production1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10036,6 +10048,7 @@ const spotifyArtistLink = document.getElementById("spotifyArtistLink");
 const youtubeLink = document.getElementById("youtubeLink");
 const soundcloudLink = document.getElementById("soundcloudLink");
 const bandcampLink = document.getElementById("bandcampLink");
+const appleMusicLink = document.getElementById("appleMusicLink");
 const primaryTrackCard = document.getElementById("primaryTrackCard");
 const generatedBadge = document.getElementById("generatedBadge");
 const knownArtistPrompt = document.getElementById("knownArtistPrompt");
@@ -10068,6 +10081,9 @@ const previewDislikeBtn = document.getElementById("previewDislikeBtn");
 const styleIssueBtn = document.getElementById("styleIssueBtn");
 const bpmIssueBtn = document.getElementById("bpmIssueBtn");
 const imageIssueBtn = document.getElementById("imageIssueBtn");
+const recordingIssueBtn = document.getElementById("recordingIssueBtn");
+const trackDataReview = document.getElementById("trackDataReview");
+const trackDataReviewStatus = document.getElementById("trackDataReviewStatus");
 const radioBrowserPanel = document.getElementById("radioBrowserPanel");
 const radioBrowserKicker = document.getElementById("radioBrowserKicker");
 const radioBrowserTitle = document.getElementById("radioBrowserTitle");
@@ -10093,6 +10109,10 @@ const socialCommentsKicker = document.getElementById("socialCommentsKicker");
 const socialCommentsTitle = document.getElementById("socialCommentsTitle");
 const socialCommentsSubtitle = document.getElementById("socialCommentsSubtitle");
 const socialCommentsCount = document.getElementById("socialCommentsCount");
+const socialDiscussionDialog = document.getElementById("socialDiscussionDialog");
+const socialCommentsVideoTab = document.getElementById("socialCommentsVideoTab");
+const socialTargetLikeBtn = document.getElementById("socialTargetLikeBtn");
+const socialTargetLikeCount = document.getElementById("socialTargetLikeCount");
 const socialCommentsTrackTab = document.getElementById("socialCommentsTrackTab");
 const socialCommentsArtistTab = document.getElementById("socialCommentsArtistTab");
 const socialCommentsComposer = document.getElementById("socialCommentsComposer");
@@ -10249,6 +10269,8 @@ const membershipFeatureList = document.getElementById("membershipFeatureList");
 const membershipStatus = document.getElementById("membershipStatus");
 const membershipPrimaryBtn = document.getElementById("membershipPrimaryBtn");
 const membershipRefreshBtn = document.getElementById("membershipRefreshBtn");
+const membershipHideBtn = document.getElementById("membershipHideBtn");
+const premiumPromoShowBtn = document.getElementById("premiumPromoShowBtn");
 const weeklyHighlightsCard = document.getElementById("weeklyHighlightsCard");
 const weeklyHighlightsKicker = document.getElementById("weeklyHighlightsKicker");
 const weeklyHighlightsTitle = document.getElementById("weeklyHighlightsTitle");
@@ -10357,6 +10379,14 @@ const profileArtistRecommendationsStatus = document.getElementById("profileArtis
 const profileLibraryKicker = document.getElementById("profileLibraryKicker");
 const profileLibraryTitle = document.getElementById("profileLibraryTitle");
 const profileLibraryHint = document.getElementById("profileLibraryHint");
+const librarySyncStatus = document.getElementById("librarySyncStatus");
+const librarySyncTitle = document.getElementById("librarySyncTitle");
+const librarySyncHint = document.getElementById("librarySyncHint");
+const librarySyncRetryBtn = document.getElementById("librarySyncRetryBtn");
+const libraryTransferPrompt = document.getElementById("libraryTransferPrompt");
+const libraryTransferHint = document.getElementById("libraryTransferHint");
+const libraryTransferBtn = document.getElementById("libraryTransferBtn");
+const libraryTransferExportBtn = document.getElementById("libraryTransferExportBtn");
 const summaryLikedTracksTitle = document.getElementById("summaryLikedTracksTitle");
 const summaryLikedTracksHint = document.getElementById("summaryLikedTracksHint");
 const summaryLikedTracksList = document.getElementById("summaryLikedTracksList");
@@ -10407,6 +10437,10 @@ const spiritVitalNextLabel = document.getElementById("spiritVitalNextLabel");
 const spiritVitalNextValue = document.getElementById("spiritVitalNextValue");
 const spiritVitalNextDetail = document.getElementById("spiritVitalNextDetail");
 const spiritSignalList = document.getElementById("spiritSignalList");
+const soundSystemListenBtn = document.getElementById("soundSystemListenBtn");
+const soundSystemListenHint = document.getElementById("soundSystemListenHint");
+const soundSystemHistoryTitle = document.getElementById("soundSystemHistoryTitle");
+const soundSystemHistoryText = document.getElementById("soundSystemHistoryText");
 const spiritSpotlightPanel = document.getElementById("spiritSpotlightPanel");
 const spiritSpotlightTitle = document.getElementById("spiritSpotlightTitle");
 const spiritSpotlightHint = document.getElementById("spiritSpotlightHint");
@@ -10426,8 +10460,6 @@ const spiritPremiumBenefitList = document.getElementById("spiritPremiumBenefitLi
 const spiritPremiumCta = document.getElementById("spiritPremiumCta");
 const spiritCollectibleGenerationPanel = document.getElementById("spiritCollectibleGenerationPanel");
 const spiritCollectibleGenerationLabel = document.getElementById("spiritCollectibleGenerationLabel");
-const spiritCollectibleGenerationPercent = document.getElementById("spiritCollectibleGenerationPercent");
-const spiritCollectibleGenerationFill = document.getElementById("spiritCollectibleGenerationFill");
 const spiritCollectiblePlaceholderKicker = document.getElementById("spiritCollectiblePlaceholderKicker");
 const spiritCollectiblePlaceholderTitle = document.getElementById("spiritCollectiblePlaceholderTitle");
 const spiritCollectiblePlaceholderText = document.getElementById("spiritCollectiblePlaceholderText");
@@ -10475,10 +10507,13 @@ let postBootHydrationScheduled = false;
 let socialMvpInitPromise = null;
 let knownArtistsMemory = new Set();
 let knownTrackTitlesMemory = new Set();
+let legacyKnownTrackTitlesMemory = new Set();
 let discoveredArtistsInApp = new Set();
 let seenArtistsMemory = new Set();
 let recentPresentedArtists = [];
+let recentPresentedLabels = [];
 let seenTrackKeysMemory = new Set();
+let seenRecordingIdsMemory = new Set();
 let blockedArtistsMemory = new Set();
 let rejectedArtists = new Set();
 let dynamicCatalogByStyle = new Map();
@@ -10504,6 +10539,7 @@ let youtubePreviewTrackKey = "";
 let previewRecoveryBusy = false;
 let previewRecoveryToken = 0;
 let playbackGeneration = 0;
+let directPreviewStartWatch = null;
 let activePlayback = {
   type: "none",
   trackKey: "",
@@ -10521,20 +10557,26 @@ let spiritStoryShareBusy = false;
 let currentSpiritId = "";
 let spiritLastReviewedSongLikes = 0;
 let spiritUnlocked = false;
+let soundSystemListeningBusy = false;
 let spiritSignalsByStyle = new Map();
 let spiritCollectibleBusy = false;
 let spiritPanelRefreshTimer = 0;
-let spiritCollectibleProgressTimer = 0;
-let spiritCollectibleProgressValue = 0;
 let spiritCollectibleProgressSettling = false;
 let spiritCollectibleLastApiError = "";
+let spiritCollectibleAttemptFailure = null;
+let spiritCollectibleGenerationToken = 0;
 let trackRatings = new Map();
 let trackRatingSignals = new Map();
 let trackPreferenceSignals = new Map();
 let trackPreviewIssueSignals = new Map();
 let trackRecommendationIssueSignals = new Map();
+let trackDataIssueReports = new Map();
+let trackDataIssueSaveState = "session";
 let likedTrackHistory = [];
 let dislikedTrackHistory = [];
+let libraryRemovedTrackHistory = [];
+let pendingLocalLibraryTransfer = null;
+const PENDING_LIBRARY_TRANSFER_STORAGE_KEY = "sonic_search:pendingLibraryTransfer:v1";
 let swipeFeedbackBusy = false;
 let swipeDragState = null;
 let currentDjRecommendation = null;
@@ -10571,6 +10613,7 @@ const curationOpenSeed = createRuntimeCurationSeed();
 let openingRotationSlot = null;
 let openingRotationSlotPromise = null;
 let openingRotationSlotSource = "";
+let openingRotationSlotFrozen = false;
 let openingRotationGeneration = 0;
 let openingRotationSessionIdentity = "";
 let swipeStyleRailExpanded = false;
@@ -10615,7 +10658,7 @@ const SWIPE_AFFINITY_MIN_STYLE_LIKES = 2;
 const SWIPE_AFFINITY_MIN_NET_SCORE = 1.55;
 const SWIPE_AFFINITY_NEIGHBOR_CHANCE = 0.32;
 const RECENT_PRESENTED_ARTIST_LIMIT = 12;
-const RECOMMENDATION_MODEL_VERSION = "hybrid-hierarchical-v2-artist-diversity";
+const RECOMMENDATION_MODEL_VERSION = "hybrid-hierarchical-v4-neutral-tempo-variety";
 const SWIPE_CROSS_FAMILY_EXPLORATION_MIN_SIGNALS = 6;
 const SWIPE_CROSS_FAMILY_EXPLORATION_STEP = 4;
 const SWIPE_CROSS_FAMILY_EXPLORATION_LIMIT = 4;
@@ -10729,7 +10772,13 @@ let socialState = {
   feed: [],
   busy: false,
   syncTimer: null,
-  lastSyncAt: 0
+  lastSyncAt: 0,
+  librarySyncPhase: "idle",
+  librarySyncedSignature: "",
+  librarySyncInProgress: false,
+  librarySyncOperation: null,
+  librarySyncRequested: false,
+  localSaveState: "unknown"
 };
 let weeklyHighlightsCloudSyncTimer = 0;
 let weeklyHighlightsReminderState = {
@@ -10792,6 +10841,11 @@ let premiumBillingState = {
   checkoutReady: false
 };
 let socialCommentsState = {
+  videoSource: "track",
+  targetReaction: null,
+  liking: false,
+  submitting: false,
+  error: "",
   targetType: "track",
   targetKey: "",
   loading: false,
@@ -10812,6 +10866,7 @@ let pendingSocialOAuthUrl = "";
 let pendingSocialOAuthProvider = "google";
 let pendingNativeSocialAuthCallbackUrl = "";
 let editingSocialCommentId = "";
+let editingSocialCommentDraft = null;
 let djPreviewFrameLoadTimer = 0;
 const authScriptPromises = new Map();
 let externalDatasetImportStarted = false;
@@ -10821,6 +10876,7 @@ let externalDatasetImportedStyles = new Set();
 let externalDatasetStylePromises = new Map();
 let catalogExtraImportDoneAll = false;
 let catalogExtraImportPromises = new Map();
+let catalogExtraImportOffsets = new Map();
 let catalogExtraImportedStyles = new Set();
 let catalogExtraImportNotified = false;
 let introQuoteTimer = 0;
@@ -10889,6 +10945,20 @@ let dailyLikeMemoryKey = "";
 let dailyLikeMemoryState = null;
 let dailyDjController = null;
 let dailyRadarController = null;
+let userProfileController = null;
+let friendsController = null;
+let friendsObservedSessionKey = "";
+let friendsPlaybackContext = null;
+const friendsExplicitTracks = new WeakSet();
+let pendingFriendsEntry = null;
+let friendsEntryOperation = 0;
+let socialProfileIdentityHydration = null;
+let pendingSocialCommentRequest = null;
+let pendingSocialDiscussionReturn = null;
+let socialDiscussionReadinessRequested = false;
+let sharedSocialVideoOpened = false;
+let privacyRequestsController = null;
+let weeklyRecommendsController = null;
 let dailyDjReminderLaunchPending = false;
 let weeklyHighlightsReminderLaunchPending = false;
 const SPIRIT_COLLECTIBLE_STORAGE_KEY = "neonpulse:spiritCollectible:v72-sound-system";
@@ -10928,6 +10998,7 @@ const DAILY_PRODUCT_USAGE_STORAGE_KEY = "neonpulse:dailyProductUsage:v1";
 const AI_TEXT_CACHE_STORAGE_KEY = "neonpulse:aiTextCache:v1";
 const PREMIUM_PROMO_VISIBILITY_STORAGE_KEY = "neonpulse:premiumPromoVisibility:v1";
 const PROFILE_DATA_STORAGE_KEYS = [
+  "sonic_search:rock_preview:v1",
   DJ_RECOMMENDATION_STORAGE_KEY,
   DAILY_DJ_STORAGE_KEY,
   DAILY_RADAR_STORAGE_KEY,
@@ -10964,6 +11035,7 @@ const AUDIO_GAIN_PROFILE = {
   uiToneMax: 0.42
 };
 const PROGRESS_MAP_LIMIT = 240;
+const RECOMMENDATION_HISTORY_LIMIT = 12000;
 const LIKED_TRACK_HISTORY_LIMIT = 80;
 const API_HEALTH_PANEL_ENABLED = false;
 const SOCIAL_EMAIL_PASSWORD_LOGIN_ENABLED = false;
@@ -11378,7 +11450,7 @@ const STYLE_BPM_RULES = {
   organic_house: { min: 112, max: 122 },
   bass_house: { min: 126, max: 132 },
   electro_house: { min: 126, max: 132 },
-  minimal_deep_tech: { min: 122, max: 128 },
+  minimal_deep_tech: { min: 122, max: 130 },
   jackin_house: { min: 122, max: 128 },
   soulful_house: { min: 118, max: 126 },
   disco_house: { min: 118, max: 126 },
@@ -11742,6 +11814,7 @@ function styleTasteSignal(style = "") {
     else if (familyOf(entryStyle) === styleFamily) like += 0.12;
   });
   dislikedTrackHistory.forEach((entry) => {
+    if (!isTasteDislike(entry)) return;
     const entryStyle = styleHistoryEntryStyle(entry);
     if (!entryStyle) return;
     if (entryStyle === styleKey) dislike += 0.95;
@@ -11769,6 +11842,7 @@ function styleFamilyTasteSignal(targetFamily = "") {
     if (familyOf(styleHistoryEntryStyle(entry)) === targetFamily) like += 0.42;
   });
   dislikedTrackHistory.forEach((entry) => {
+    if (!isTasteDislike(entry)) return;
     if (familyOf(styleHistoryEntryStyle(entry)) === targetFamily) dislike += 0.48;
   });
   return like * 0.72 - dislike * 0.92;
@@ -11988,6 +12062,7 @@ function surpriseStyleHopScore(style = "", baseTrack = null) {
     maturityScore * 1.25 +
     styleDiscoveryReadinessScore(styleKey) * 0.36 +
     stylePreferenceSignal(styleKey) * 0.56 +
+    explicitProfilePreferenceScore({ style: styleKey }) +
     (crossFamily ? 3.6 : 0.7) +
     (!baseStyle || styleKey !== baseStyle ? 1.4 : -3.8) -
     Math.min(3.4, exposureCount * 0.82)
@@ -14209,6 +14284,782 @@ const VERIFIED_PSYTRANCE_HOMONYM_TRACKS = [
   }
 ];
 
+const REVIEWED_EXACT_APPLE_STYLES = new Set(["house", "full_on_night"]);
+const HOUSE_OPENING_EDITORIAL_URL = "https://music.apple.com/us/playlist/house-nation/pl.75f03abb293e4430a5f550d058c6f6a0";
+const REVIEWED_RECORDING_STYLE_PROOFS_V26 = [
+  {
+    "style": "big_beat",
+    "artist": "The Chemical Brothers",
+    "song": "Block Rockin' Beats",
+    "recordingUrl": "https://music.apple.com/us/song/block-rockin-beats/1635966361",
+    "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+    "appleTrackId": "1635966361"
+  },
+  {
+    "style": "big_beat",
+    "artist": "Fatboy Slim",
+    "song": "The Rockafeller Skank",
+    "recordingUrl": "https://music.apple.com/us/song/the-rockafeller-skank/714928145",
+    "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+    "appleTrackId": "714928145"
+  },
+  {
+    "style": "big_beat",
+    "artist": "The Prodigy",
+    "song": "Breathe",
+    "recordingUrl": "https://music.apple.com/us/song/breathe/574422934",
+    "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+    "appleTrackId": "574422934"
+  },
+  {
+    "style": "big_beat",
+    "artist": "The Crystal Method",
+    "song": "Busy Child",
+    "recordingUrl": "https://music.apple.com/us/song/busy-child/957908168",
+    "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+    "appleTrackId": "957908168"
+  },
+  {
+    "style": "big_beat",
+    "artist": "Propellerheads",
+    "song": "Take California",
+    "recordingUrl": "https://music.apple.com/us/song/take-california/1396678789",
+    "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+    "appleTrackId": "1396678789"
+  },
+  {
+    "style": "big_beat",
+    "artist": "The Wiseguys",
+    "song": "Ooh la La",
+    "recordingUrl": "https://music.apple.com/us/song/ooh-la-la/260027594",
+    "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+    "appleTrackId": "260027594"
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Virtual Light & Module Virus",
+    "song": "Extreme Transmission",
+    "recordingUrl": "https://virtuallight.bandcamp.com/track/virtual-light-module-virus-extreme-transmission",
+    "evidenceUrl": "https://virtuallight.bandcamp.com/track/virtual-light-module-virus-extreme-transmission",
+    "bandcampTrackId": "734106270"
+  },
+  {
+    style: "full_on_night",
+    artist: "Overhead (PSY)",
+    song: "Freaks on the Horizon",
+    recordingUrl: "https://music.apple.com/us/album/freaks-on-the-horizon/1765195429?i=1765195434",
+    evidenceUrl: "https://arrabida.bandcamp.com/album/nightfusion-vol-02",
+    publisherLabel: "Arrábida Records Psytrance",
+    appleTrackId: "1765195434",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/58/10/0a/58100a08-18dd-06af-cf87-8685fa4c8c4e/",
+    bpmExact: 148
+  },
+  {
+    style: "full_on_night",
+    artist: "BRW & Natsu",
+    song: "Renegados",
+    recordingUrl: "https://music.apple.com/us/album/renegados/1765195429?i=1765195438",
+    evidenceUrl: "https://arrabida.bandcamp.com/album/nightfusion-vol-02",
+    publisherLabel: "Arrábida Records Psytrance",
+    appleTrackId: "1765195438",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/a2/9b/98/a29b98aa-ab4a-fea3-39fa-a4e03f52ab06/",
+    bpmExact: 148
+  },
+  {
+    style: "full_on_night",
+    artist: "Frenetik Control",
+    song: "Touch of Darkness",
+    recordingUrl: "https://music.apple.com/us/album/touch-of-darkness/1765195429?i=1765195441",
+    evidenceUrl: "https://arrabida.bandcamp.com/album/nightfusion-vol-02",
+    publisherLabel: "Arrábida Records Psytrance",
+    appleTrackId: "1765195441",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/b2/71/91/b271917c-5628-f3dd-b0a5-af79ba42ec3e/",
+    bpmExact: 150
+  },
+  {
+    style: "full_on_night",
+    artist: "Daimon Live",
+    song: "Fm Smiling",
+    recordingUrl: "https://music.apple.com/us/album/fm-smiling/1765195429?i=1765195443",
+    evidenceUrl: "https://arrabida.bandcamp.com/album/nightfusion-vol-02",
+    publisherLabel: "Arrábida Records Psytrance",
+    appleTrackId: "1765195443",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/95/50/01/9550016f-3568-a323-e787-f56bcdbd2155/",
+    bpmExact: 150
+  },
+  {
+    style: "full_on_night",
+    artist: "MidSider",
+    song: "Raulzito",
+    recordingUrl: "https://music.apple.com/us/album/raulzito/1759620123?i=1759620124",
+    evidenceUrl: "https://sectarrecords.com.br/releases-1",
+    publisherLabel: "Sectar Records",
+    appleTrackId: "1759620124",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/ea/6e/11/ea6e11a3-c327-e2e7-8269-315f43ab905b/",
+    bpmExact: 150
+  },
+  {
+    style: "full_on_night",
+    artist: "Antica",
+    song: "Mr Groove Man",
+    recordingUrl: "https://music.apple.com/us/album/mr-groove-man/1744038130?i=1744038131",
+    evidenceUrl: "https://sectarrecords.com.br/releases-1",
+    publisherLabel: "Sectar Records",
+    appleTrackId: "1744038131",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/19/ae/8b/19ae8b02-e894-0c11-25ef-e25b1312ceb9/",
+    bpmExact: null
+  },
+  {
+    style: "full_on_night",
+    artist: "Zeetlam",
+    song: "Price of Life",
+    recordingUrl: "https://music.apple.com/us/album/price-of-life/1765892864?i=1765892867",
+    evidenceUrl: "https://sectarrecords.com.br/releases-1",
+    publisherLabel: "Sectar Records",
+    appleTrackId: "1765892867",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/e1/67/58/e1675831-18ea-c535-88e5-f8864af7242e/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "David Penn",
+    song: "Satisfy My Soul",
+    recordingUrl: "https://music.apple.com/us/song/satisfy-my-soul/6776095342",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6776095342",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/1c/78/98/1c7898e2-0f8c-409c-492c-0bda675bfe97/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Sam Divine",
+    song: "Paradise",
+    recordingUrl: "https://music.apple.com/us/song/paradise/6812867623",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6812867623",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/fd/94/3a/fd943a2e-9f22-00fd-3dbe-f344fb1e0802/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Ferreck Dawn",
+    song: "Say What You Mean",
+    recordingUrl: "https://music.apple.com/us/song/say-what-you-mean/1891791608",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "1891791608",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/01/48/a3/0148a331-4d74-935b-72c3-5c06ff18d521/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Adelphi Music Factory",
+    song: "You & Me",
+    recordingUrl: "https://music.apple.com/us/song/you-me/6778058030",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6778058030",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/5f/8c/5c/5f8c5cb8-9f99-d4d0-c5e1-6c7109f1c7c7/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Eden Prince",
+    song: "Surprised",
+    recordingUrl: "https://music.apple.com/us/song/surprised/6820558050",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6820558050",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/ff/3d/0d/ff3d0dba-abd0-c1f7-297d-0c5f4906612e/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Kotiēr",
+    song: "Whisper In My Ear",
+    recordingUrl: "https://music.apple.com/us/song/whisper-in-my-ear/6820899726",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6820899726",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/cc/1b/57/cc1b5781-59ef-a5e3-4c6a-e798df03c2ee/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Clementine Douglas",
+    song: "Trust",
+    recordingUrl: "https://music.apple.com/us/song/trust/6795199532",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6795199532",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/6f/28/84/6f288457-a2c4-c719-2927-2a189981fdc4/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Lewis Taylor",
+    song: "Reasons",
+    recordingUrl: "https://music.apple.com/us/song/reasons/1809186843",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "1809186843",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/f3/2b/07/f32b074a-f7f8-3777-4ec6-bc519dd1798e/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Luke DuBose",
+    song: "Found You",
+    recordingUrl: "https://music.apple.com/us/song/found-you/6822554168",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6822554168",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/77/68/36/7768361d-9bf1-0503-84dc-a56f89bad196/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Dusky",
+    song: "Elm (Lost A Shoe in 92 Mix)",
+    recordingUrl: "https://music.apple.com/us/song/elm-lost-a-shoe-in-92-mix/6818559198",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6818559198",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/de/bc/d4/debcd417-dba0-94be-7ca7-f3bb6bef3515/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Messy",
+    song: "Sleep Better (With You)",
+    recordingUrl: "https://music.apple.com/us/song/sleep-better-with-you/1790567246",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "1790567246",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/e7/0e/23/e70e2390-8ce8-4b65-8144-36661106b9c4/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Prospa",
+    song: "Let The Music",
+    recordingUrl: "https://music.apple.com/us/song/let-the-music/1884731022",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "1884731022",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/7c/b6/e6/7cb6e694-20d5-6723-8986-5956e4f3fc53/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Steve Lawler",
+    song: "Higher",
+    recordingUrl: "https://music.apple.com/us/song/higher/6813232490",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6813232490",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/1e/3d/82/1e3d8238-ab97-0be7-8b02-bef222b0e1ac/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Gorgon City",
+    song: "Loveless",
+    recordingUrl: "https://music.apple.com/us/song/loveless/1822817768",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "1822817768",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/20/14/71/2014710f-afb3-e11d-8d93-7ff20b451162/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Emily Nash",
+    song: "Fall In Love",
+    recordingUrl: "https://music.apple.com/us/song/fall-in-love/6820923996",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6820923996",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/21/90/64/21906451-e7f6-0856-27f4-a77e321ea65a/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "TwoSlice",
+    song: "Sweat It Out",
+    recordingUrl: "https://music.apple.com/us/song/sweat-it-out/6822410156",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6822410156",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/86/5a/78/865a78ed-dd99-5326-be97-9f7cb037254f/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Edd",
+    song: "TO THE RESCUE",
+    recordingUrl: "https://music.apple.com/us/song/to-the-rescue/6764511217",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6764511217",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/c4/ec/cd/c4eccd9a-b107-16d7-6049-54b2c43578cb/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Franky Rizardo",
+    song: "Feel",
+    recordingUrl: "https://music.apple.com/us/song/feel/6778099499",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6778099499",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/cd/3b/f7/cd3bf743-9463-5b73-c2d1-9ee0d725f8ee/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Danny Howard",
+    song: "After Five",
+    recordingUrl: "https://music.apple.com/us/song/after-five/1880208363",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "1880208363",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/a1/8c/94/a18c9463-533a-9590-1090-78d68bb623ee/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Goosey",
+    song: "Wrapped Up In Your Love",
+    recordingUrl: "https://music.apple.com/us/song/wrapped-up-in-your-love/1886222209",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "1886222209",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/5a/0a/72/5a0a7252-34ae-46d5-ea73-095b74c69348/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "D.O.D",
+    song: "Be Free",
+    recordingUrl: "https://music.apple.com/us/song/be-free/6796741610",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6796741610",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/83/75/48/83754814-4550-711d-dced-4dbe5519ce35/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Patrick Topping",
+    song: "Ocean",
+    recordingUrl: "https://music.apple.com/us/song/ocean/1817175108",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "1817175108",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/70/23/d3/7023d3cb-1c30-7b89-f29c-4f999448c12a/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Duke Dumont",
+    song: "Ain't No Game",
+    recordingUrl: "https://music.apple.com/us/song/aint-no-game/6779231662",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6779231662",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/17/6b/93/176b9388-540e-9838-d33e-f356e886f2a1/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Caleb Jackson",
+    song: "Foreva",
+    recordingUrl: "https://music.apple.com/us/song/foreva/1875671903",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "1875671903",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/37/08/5f/37085f93-ec75-ad26-e7d3-a18ddca916ca/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Karretero",
+    song: "Holaláa",
+    recordingUrl: "https://music.apple.com/us/song/holal%C3%A1a/6796744667",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6796744667",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/83/e4/ad/83e4ad02-66d9-8f75-28e5-70bf067f5462/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Josh Baker",
+    song: "Breaking Point",
+    recordingUrl: "https://music.apple.com/us/song/breaking-point/6803211275",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6803211275",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/af/3c/46/af3c46c4-99fa-07ae-841b-6ca90cb88f1e/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Kyle Walker",
+    song: "The Montana Girl",
+    recordingUrl: "https://music.apple.com/us/song/the-montana-girl/6788048898",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6788048898",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/51/e1/71/51e17169-ed65-19a1-e002-cbfa03166f9e/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Chloé Caillet",
+    song: "After Dark",
+    recordingUrl: "https://music.apple.com/us/song/after-dark/6786260857",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6786260857",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/f4/16/a0/f416a036-0a7d-689d-80e6-aa9daa99b4ef/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Luuk Van Dijk",
+    song: "Big Things Coming",
+    recordingUrl: "https://music.apple.com/us/song/big-things-coming/6780949927",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6780949927",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/71/7d/54/717d54b5-f1c7-53f1-bda9-4cb6f162f025/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Jayda G",
+    song: "Forever Now",
+    recordingUrl: "https://music.apple.com/us/song/forever-now/6798234780",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6798234780",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/14/10/d7/1410d72f-1055-4097-b6e1-06650d3222f0/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Rayzir",
+    song: "Places",
+    recordingUrl: "https://music.apple.com/us/song/places/1887685297",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "1887685297",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/d4/f9/5f/d4f95f21-4b11-68b6-1ef7-916773ff7e78/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "CASSIMM",
+    song: "Anything and Everything",
+    recordingUrl: "https://music.apple.com/us/song/anything-and-everything/1886079484",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "1886079484",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/a9/3f/91/a93f91b8-ac0c-80d0-e5b9-689c74c3094f/",
+    bpmExact: null
+  },
+  {
+    style: "house",
+    artist: "Sonny Kane",
+    song: "Never Leave U",
+    recordingUrl: "https://music.apple.com/us/song/never-leave-u/6783303219",
+    evidenceUrl: HOUSE_OPENING_EDITORIAL_URL,
+    appleTrackId: "6783303219",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/85/c7/4d/85c74d7a-3bdd-fd11-5730-859318c5bc04/",
+    bpmExact: null
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Afhgany",
+    "song": "Alto Control (U-Rak Remix)",
+    "recordingUrl": "https://music.apple.com/ng/album/alto-control-u-rak-remix/1546030553?i=1546030636",
+    "evidenceUrl": "https://www.neurotrance.org/va-paranormal-effect/",
+    "publisherLabel": "Neurotrance",
+    "appleTrackId": "1546030636",
+    "applePreviewAsset": "/itunes-assets/AudioPreview114/v4/6b/02/9d/6b029d7b-f194-9d99-7211-b2a658a3b9dd/",
+    "bpmExact": 148
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Atech",
+    "song": "The Night of the Wolf",
+    "recordingUrl": "https://music.apple.com/us/album/the-night-of-the-wolf/1536932685?i=1536932687",
+    "evidenceUrl": "https://dacrurecords.bandcamp.com/album/the-night-of-the-wolf",
+    "publisherLabel": "Dacru Records",
+    "appleTrackId": "1536932687",
+    "applePreviewAsset": "/itunes-assets/AudioPreview125/v4/f9/52/1e/f9521e31-424a-e065-202f-48b5134735d3/",
+    "bpmExact": 148
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Axial Tilt",
+    "song": "Uaiyoo",
+    "recordingUrl": "https://music.apple.com/mx/album/uaiyoo/1735753641?i=1735753652",
+    "evidenceUrl": "https://repositorio.unesp.br/server/api/core/bitstreams/ca2846f7-9f25-49df-8667-906444a5fb43/content#page=19",
+    "publisherLabel": "Mosaico Records",
+    "appleTrackId": "1735753652",
+    "applePreviewAsset": "/itunes-assets/AudioPreview112/v4/72/a2/b2/72a2b24b-a1b2-c194-6c8d-49e49615cc2e/",
+    "bpmExact": 148
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Azax Syndrom",
+    "song": "Evil Force",
+    "recordingUrl": "https://music.apple.com/us/album/evil-force/205871162?i=205871222",
+    "evidenceUrl": "https://inpsyde-media.bandcamp.com/album/there-is-no-tomorrow-v-a-inpsyde-media",
+    "publisherLabel": "Inpsyde Media",
+    "appleTrackId": "205871222",
+    "applePreviewAsset": "/itunes-assets/AudioPreview115/v4/c9/de/fb/c9defbd0-0a41-1dd9-048a-de92b0649da2/",
+    "bpmExact": 147
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Biokinetix",
+    "song": "Virtual Combat (PsychoSocial RMX)",
+    "recordingUrl": "https://music.apple.com/mx/album/virtual-combat-psychosocial-rmx/1704239056?i=1704239062",
+    "evidenceUrl": "https://www.neurotrance.org/va-night-of-murder/",
+    "publisherLabel": "Ataxia Corp",
+    "appleTrackId": "1704239062",
+    "applePreviewAsset": "/itunes-assets/AudioPreview126/v4/16/d0/71/16d071c0-9758-2fe6-6683-a270bc7c0f81/",
+    "bpmExact": 148
+  },
+  {
+    "style": "full_on_night",
+    "artist": "D-ther",
+    "song": "Dark Spells",
+    "recordingUrl": "https://music.apple.com/us/album/dark-spells/1673983571?i=1673983572",
+    "evidenceUrl": "https://digitalnomadsrecords.bandcamp.com/album/d-ther-dark-spells",
+    "publisherLabel": "Digital Nomads Records",
+    "appleTrackId": "1673983572",
+    "applePreviewAsset": "/itunes-assets/AudioPreview116/v4/9f/25/3c/9f253c8f-a5e0-4e4f-676c-40110a71b583/",
+    "bpmExact": 150
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Digital Murders",
+    "song": "Fall of Murders",
+    "recordingUrl": "https://music.apple.com/us/album/fall-of-murders/1323914816?i=1323914825",
+    "evidenceUrl": "https://www.mixcloud.com/lylearchive/archive-dj-set-trance-mexico-2021/",
+    "publisherLabel": "Maya Shakti Records",
+    "appleTrackId": "1323914825",
+    "applePreviewAsset": "/itunes-assets/AudioPreview118/v4/28/89/74/2889749c-4f3e-aa45-2123-ebf73d28ffb6/",
+    "bpmExact": 146
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Disintegrated Circuits",
+    "song": "Sabotage",
+    "recordingUrl": "https://music.apple.com/ng/album/sabotage/1546030553?i=1546030641",
+    "evidenceUrl": "https://www.neurotrance.org/va-paranormal-effect/",
+    "publisherLabel": "Neurotrance",
+    "appleTrackId": "1546030641",
+    "applePreviewAsset": "/itunes-assets/AudioPreview124/v4/e5/fb/b5/e5fbb5b4-e4a0-b41a-c3a4-259bbcdd0b42/",
+    "bpmExact": 150
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Dr3x",
+    "song": "Revolution",
+    "recordingUrl": "https://music.apple.com/us/album/revolution/1572034604?i=1572034611",
+    "evidenceUrl": "https://www.neurotrance.org/va-night-lines/",
+    "publisherLabel": "Neurotrance",
+    "appleTrackId": "1572034611",
+    "applePreviewAsset": "/itunes-assets/AudioPreview125/v4/26/6c/78/266c78d8-8e16-6a53-ac38-09ee6e89a69c/",
+    "bpmExact": 150
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Hysteria",
+    "song": "Lust",
+    "recordingUrl": "https://music.apple.com/us/album/lust/1704658195?i=1704658196",
+    "evidenceUrl": "https://www.neurotrance.org/va-deadly-sins/",
+    "publisherLabel": "Ataxia Corp",
+    "appleTrackId": "1704658196",
+    "applePreviewAsset": "/itunes-assets/AudioPreview126/v4/20/2d/0f/202d0f1f-4f26-446f-d798-079ee1fbc96c/",
+    "bpmExact": 146
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Jhesha",
+    "song": "Sinful Reactions - Our Music (feat. Sinful Reactions) [Jhesha Remix]",
+    "recordingUrl": "https://music.apple.com/us/album/sinful-reactions-our-music-feat-sinful-reactions-jhesha/1438447682?i=1438447689",
+    "evidenceUrl": "https://mmdrecords.bandcamp.com/album/carpe-diem",
+    "publisherLabel": "MMD Records",
+    "appleTrackId": "1438447689",
+    "applePreviewAsset": "/itunes-assets/AudioPreview118/v4/eb/7d/0c/eb7d0c31-f1b2-bfab-c1d8-e7d257712cca/",
+    "bpmExact": 148
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Kontrol Z",
+    "song": "Recycle",
+    "recordingUrl": "https://music.apple.com/us/album/recycle/1572034604?i=1572034608",
+    "evidenceUrl": "https://www.neurotrance.org/va-night-lines/",
+    "publisherLabel": "Neurotrance",
+    "appleTrackId": "1572034608",
+    "applePreviewAsset": "/itunes-assets/AudioPreview125/v4/c3/3c/b0/c33cb037-90d5-21cd-9f97-b6bb8aafa69a/",
+    "bpmExact": 147
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Luxbuna & Systematic Audio",
+    "song": "Industrial Machinery",
+    "recordingUrl": "https://music.apple.com/ng/album/industrial-machinery/1546030553?i=1546030635",
+    "evidenceUrl": "https://www.neurotrance.org/va-paranormal-effect/",
+    "publisherLabel": "Neurotrance",
+    "appleTrackId": "1546030635",
+    "applePreviewAsset": "/itunes-assets/AudioPreview124/v4/a2/f3/d0/a2f3d039-3256-3a6a-583f-c4254423914c/",
+    "bpmExact": 148
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Mega",
+    "song": "Hidden Dimension",
+    "recordingUrl": "https://music.apple.com/us/album/hidden-dimension/1575545419?i=1575546142",
+    "evidenceUrl": "https://mmdrecords.bandcamp.com/album/no-mercy-vol-3-selected-by-kosmic-eyes",
+    "publisherLabel": "MMD Records",
+    "appleTrackId": "1575546142",
+    "applePreviewAsset": "/itunes-assets/AudioPreview125/v4/90/b4/90/90b490ee-8393-52be-6de3-2c30c9402751/",
+    "bpmExact": 147
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Mental Chip",
+    "song": "Space Science",
+    "recordingUrl": "https://music.apple.com/us/album/space-science/1572034604?i=1572034814",
+    "evidenceUrl": "https://www.neurotrance.org/va-night-lines/",
+    "publisherLabel": "Neurotrance",
+    "appleTrackId": "1572034814",
+    "applePreviewAsset": "/itunes-assets/AudioPreview125/v4/e2/3e/77/e23e7782-a06b-d2ff-e4d7-5b81ec75121a/",
+    "bpmExact": 146
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Noctum",
+    "song": "Warriors",
+    "recordingUrl": "https://music.apple.com/us/album/warriors/1674835142?i=1674835145",
+    "evidenceUrl": "https://www.beatport.com/chart/psytrance-full-on-night-by-noctum/864458",
+    "publisherLabel": "Antu Records",
+    "appleTrackId": "1674835145",
+    "applePreviewAsset": "/itunes-assets/AudioPreview126/v4/12/01/20/1201200a-2fbb-e563-9e4e-aa8c8378bca7/",
+    "bpmExact": 147
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Outer Connection",
+    "song": "Night of Murder",
+    "recordingUrl": "https://music.apple.com/mx/album/night-of-murder/1704239056?i=1704239064",
+    "evidenceUrl": "https://www.neurotrance.org/va-night-of-murder/",
+    "publisherLabel": "Ataxia Corp",
+    "appleTrackId": "1704239064",
+    "applePreviewAsset": "/itunes-assets/AudioPreview126/v4/8d/27/57/8d2757d5-2687-f671-6e2d-a9d70f9c6aa5/",
+    "bpmExact": 149
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Phatmatix",
+    "song": "Vertigo",
+    "recordingUrl": "https://music.apple.com/us/album/vertigo/1238337105?i=1238337116",
+    "evidenceUrl": "https://www.psynews.org/forums/topic/41990-phatmatix-sorcery/",
+    "publisherLabel": "Yabai Records",
+    "appleTrackId": "1238337116",
+    "applePreviewAsset": "/itunes-assets/AudioPreview127/v4/e5/df/62/e5df62f8-8523-9e01-a132-7bfa6e08b7d0/",
+    "bpmExact": 147
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Pragmatix & -GROOVEBOX-",
+    "song": "Game On",
+    "recordingUrl": "https://music.apple.com/us/album/game-on/1729649949?i=1729649951",
+    "evidenceUrl": "https://psynopticz.bandcamp.com/album/game-on",
+    "publisherLabel": "PsynOpticz Records",
+    "appleTrackId": "1729649951",
+    "applePreviewAsset": "/itunes-assets/AudioPreview116/v4/35/fa/2e/35fa2e25-ccc4-327e-0285-956261227425/",
+    "bpmExact": 148
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Pzyshow",
+    "song": "Talking Trees",
+    "recordingUrl": "https://music.apple.com/us/album/talking-trees/1855805452?i=1855805461",
+    "evidenceUrl": "https://soundofnaturerecords.bandcamp.com/album/v-a-neurodust",
+    "publisherLabel": "Sound Of Nature",
+    "appleTrackId": "1855805461",
+    "applePreviewAsset": "/itunes-assets/AudioPreview211/v4/d1/07/a8/d107a8c0-bd32-1d86-7f55-57eb4aaf2487/",
+    "bpmExact": 154
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Roby",
+    "song": "Comando Armado (feat. Kontrax)",
+    "recordingUrl": "https://music.apple.com/mx/album/comando-armado-feat-kontrax/1704239056?i=1704239058",
+    "evidenceUrl": "https://www.neurotrance.org/va-night-of-murder/",
+    "publisherLabel": "Ataxia Corp",
+    "appleTrackId": "1704239058",
+    "applePreviewAsset": "/itunes-assets/AudioPreview126/v4/64/1f/cc/641fcc0a-699b-0156-f7c5-fa421d7251c8/",
+    "bpmExact": 147
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Sodom",
+    "song": "Real Life",
+    "recordingUrl": "https://music.apple.com/us/album/real-life/1728383695?i=1728383704",
+    "evidenceUrl": "https://www.psynews.org/forums/profile/75248-spacewarp-records/content/?change_section=1&type=forums_topic_post",
+    "publisherLabel": "SpaceWarp Records",
+    "appleTrackId": "1728383704",
+    "applePreviewAsset": "/itunes-assets/AudioPreview126/v4/37/70/dd/3770dd64-d967-47da-ab92-d277db4df113/",
+    "bpmExact": 148
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Spookyhertz",
+    "song": "Computer Musik",
+    "recordingUrl": "https://music.apple.com/us/album/computer-musik/1572034604?i=1572034833",
+    "evidenceUrl": "https://www.neurotrance.org/va-night-lines/",
+    "publisherLabel": "Neurotrance",
+    "appleTrackId": "1572034833",
+    "applePreviewAsset": "/itunes-assets/AudioPreview115/v4/e8/3d/c4/e83dc4db-9d84-e806-5775-12ef3e7bce0f/",
+    "bpmExact": 148
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Terraformers",
+    "song": "The Oracle",
+    "recordingUrl": "https://music.apple.com/jp/album/the-oracle/1732739695?i=1732739697",
+    "evidenceUrl": "https://geomagneticrecords.bandcamp.com/album/terraformers-no-rules-geocd072-geomagnetic-tv-darkstar",
+    "publisherLabel": "GOA Records",
+    "appleTrackId": "1732739697",
+    "applePreviewAsset": "/itunes-assets/AudioPreview122/v4/77/a0/7e/77a07e63-bb68-c150-9718-1f21d215fe36/",
+    "bpmExact": 146
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Tryambaka",
+    "song": "No Mercy",
+    "recordingUrl": "https://music.apple.com/us/album/no-mercy/1575545419?i=1575546681",
+    "evidenceUrl": "https://mmdrecords.bandcamp.com/album/no-mercy-vol-3-selected-by-kosmic-eyes",
+    "publisherLabel": "MMD Records",
+    "appleTrackId": "1575546681",
+    "applePreviewAsset": "/itunes-assets/AudioPreview125/v4/38/8e/7f/388e7f27-3f0a-1295-cbe6-ebcf3e129bf7/",
+    "bpmExact": 146
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Zabot",
+    "song": "Back To Isness",
+    "recordingUrl": "https://music.apple.com/ng/album/back-to-isness/1546030553?i=1546030639",
+    "evidenceUrl": "https://www.neurotrance.org/va-paranormal-effect/",
+    "publisherLabel": "Neurotrance",
+    "appleTrackId": "1546030639",
+    "applePreviewAsset": "/itunes-assets/AudioPreview114/v4/ba/c2/51/bac251ee-ae70-383e-d38a-25f4b142f388/",
+    "bpmExact": 146
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Zeazea",
+    "song": "Full Power",
+    "recordingUrl": "https://music.apple.com/us/album/full-power/1546031816?i=1546031817",
+    "evidenceUrl": "https://www.neurotrance.org/zeazea-chaos/",
+    "publisherLabel": "Neurotrance",
+    "appleTrackId": "1546031817",
+    "applePreviewAsset": "/itunes-assets/AudioPreview124/v4/e5/cf/36/e5cf36ce-af5a-95b5-9c9e-4fa401446a44/",
+    "bpmExact": 146
+  },
+  {
+    "style": "full_on_night",
+    "artist": "Zinx & Demosys",
+    "song": "Bunjee Jumping [Zinx vs. Demosys]",
+    "recordingUrl": "https://music.apple.com/us/album/bunjee-jumping-zinx-vs-demosys/577461043?i=577461331",
+    "evidenceUrl": "https://replicantrecords.bandcamp.com/album/carpe-noctem",
+    "publisherLabel": "Replicant Records",
+    "appleTrackId": "577461331",
+    "applePreviewAsset": "/itunes-assets/AudioPreview115/v4/6c/e0/ba/6ce0ba43-ea61-03a0-ab05-2f36f2298e41/",
+    "bpmExact": 148
+  }
+];
+
 const CURATED_FINE_STYLE_NO_BPM_ARTIST_PROOF = {
   "baphomet engine": ["dark_psy", "twilight_psy"],
   "lyktum": ["progressive_psy"],
@@ -14339,6 +15190,16 @@ const STYLE_ARTIST_BLOCKLIST = {
     "crazy astronaut"
   ]
 };
+
+// Recording-level correction, not an artist ban. The exact Nano track page tags
+// this 2025 recording ambient/chill; see docs/recording-quarantine-20261110.md.
+const PSYTRANCE_RECORDING_QUARANTINE = [{
+  titles: ["Hanging Out Under The Trees", "Hanging Out Under The Trees (Original Mix)"],
+  deezerTrackIds: ["3603698542"],
+  itunesTrackIds: ["1846331779"],
+  creditComponents: ["braincell", "mandala", "undercover babas"],
+  identifyingCredits: ["braincell", "undercover babas"]
+}];
 
 const TRACK_STYLE_BLOCKLIST = [
   {
@@ -17781,6 +18642,8 @@ function mergeCatalogExtraPayload(payload = {}, sourceTag = "supabase_catalog_ex
           `Entrada curada no Supabase para ${styleLabelByValue(style)}.`,
         artistBio: catalogExtraRowText(row, "artist_bio"),
         catalogMetadata: metadata,
+        vocals: row.vocals || metadata.vocals || metadata.vocal_profile,
+        context: row.context || row.contexts || metadata.context || metadata.contexts,
         deezerTrackId: catalogExtraMetadataText(metadata, "deezer_track_id") || catalogExtraMetadataText(metadata, "deezerTrackId"),
         sourceTags: catalogExtraMetadataList(metadata, "source_tags"),
         albumKeywords: catalogExtraMetadataList(metadata, "album_keywords"),
@@ -17866,12 +18729,14 @@ async function fetchCatalogExtraPage(style = "", offset = 0) {
   }
 }
 
-async function fetchCatalogExtraPayload(style = "") {
+async function fetchCatalogExtraPayload(style = "", { offset: startOffset = 0 } = {}) {
   const combined = {
     ok: true,
     enabled: true,
     style,
     count: { artists: 0, tracks: 0 },
+    complete: false,
+    nextOffset: startOffset,
     artists: [],
     tracks: []
   };
@@ -17883,9 +18748,13 @@ async function fetchCatalogExtraPayload(style = "") {
     ? Math.min(CATALOG_EXTRA_IMPORT_MAX_PAGES, CATALOG_EXTRA_STYLE_PAGE_LIMIT)
     : CATALOG_EXTRA_IMPORT_MAX_PAGES;
   for (let page = 0; page < maxPages; page += 1) {
-    const offset = page * CATALOG_EXTRA_IMPORT_PAGE_SIZE;
+    const offset = startOffset + page * CATALOG_EXTRA_IMPORT_PAGE_SIZE;
+    if (offset > CATALOG_EXTRA_IMPORT_MAX_OFFSET) break;
     const payload = await fetchCatalogExtraPage(style, offset);
-    if (!payload) return loadedAnyPage ? combined : null;
+    if (!payload) {
+      if (!loadedAnyPage) return null;
+      break;
+    }
 
     loadedAnyPage = true;
     const artists = Array.isArray(payload.artists) ? payload.artists : [];
@@ -17905,7 +18774,11 @@ async function fetchCatalogExtraPayload(style = "") {
       combined.tracks.push(track);
     });
 
-    if (artists.length < CATALOG_EXTRA_IMPORT_PAGE_SIZE && tracks.length < CATALOG_EXTRA_IMPORT_PAGE_SIZE) break;
+    combined.nextOffset = offset + CATALOG_EXTRA_IMPORT_PAGE_SIZE;
+    const hasMore = typeof payload.pagination?.hasMore === "boolean"
+      ? payload.pagination.hasMore
+      : artists.length >= CATALOG_EXTRA_IMPORT_PAGE_SIZE || tracks.length >= CATALOG_EXTRA_IMPORT_PAGE_SIZE;
+    if (!hasMore) { combined.complete = true; break; }
   }
 
   combined.count = {
@@ -17926,15 +18799,18 @@ async function hydrateCatalogExtraFromSupabase(style = "") {
   if (catalogExtraImportPromises.has(key)) return catalogExtraImportPromises.get(key);
 
   const promise = (async () => {
-    const payload = await fetchCatalogExtraPayload(cleanStyle);
+    const payload = await fetchCatalogExtraPayload(cleanStyle, { offset: catalogExtraImportOffsets.get(key) || 0 });
     if (!payload) {
-      if (cleanStyle) catalogExtraImportedStyles.add(cleanStyle);
       return { tracksImported: 0, artistsImported: 0, artistSeedsAdded: 0 };
     }
 
     const merged = mergeCatalogExtraPayload(payload);
-    if (cleanStyle) catalogExtraImportedStyles.add(cleanStyle);
-    else catalogExtraImportDoneAll = true;
+    catalogExtraImportOffsets.set(key, payload.nextOffset);
+    if (payload.complete) {
+      if (cleanStyle) catalogExtraImportedStyles.add(cleanStyle);
+      else catalogExtraImportDoneAll = true;
+      catalogExtraImportOffsets.delete(key);
+    }
 
     if (merged.tracksImported > 0 || merged.artistsImported > 0 || merged.artistSeedsAdded > 0) {
       dedupeCatalogByTrackKey();
@@ -17957,10 +18833,279 @@ async function hydrateCatalogExtraFromSupabase(style = "") {
     }
 
     return merged;
-  })();
+  })().finally(() => {
+    if (catalogExtraImportPromises.get(key) === promise) catalogExtraImportPromises.delete(key);
+  });
 
   catalogExtraImportPromises.set(key, promise);
   return promise;
+}
+
+const AUTHORIZED_PREVIEW_SOURCE = "authorized_web_preview";
+const authorizedPreviewDetails = new WeakMap();
+const unavailableAuthorizedPreviews = new WeakSet();
+let authorizedPreviewTracks = [];
+let authorizedPreviewCatalogRequest = null;
+let authorizedPreviewCatalogCheckedAt = 0;
+let authorizedPreviewExpiryTimer = 0;
+
+function loadAuthorizedPreviewCatalog() {
+  if (isNativeAppRuntime() || isAppStoreRuntimeMode() ||
+      new URLSearchParams(window.location.search).get("authorizedPreview") !== "1") return null;
+  if (authorizedPreviewCatalogRequest) return authorizedPreviewCatalogRequest;
+  if (Date.now() - authorizedPreviewCatalogCheckedAt < 60000) return null;
+  authorizedPreviewCatalogCheckedAt = Date.now();
+  authorizedPreviewCatalogRequest = (async () => {
+    try {
+      const response = await fetchWithTimeout("/api/authorized-catalog", {
+        cache: "no-store",
+        credentials: "same-origin",
+        redirect: "error"
+      }, 1400);
+      if (!response.ok) return;
+      const payload = await response.json();
+      if (payload?.version !== 1 || payload.mode !== "authorized-previews" || !Array.isArray(payload.recordings)) return;
+
+      const previous = new Map(authorizedPreviewTracks.map(track => [track.recordingId, track]));
+      const next = new Map();
+      const now = Date.now();
+      for (const row of payload.recordings) {
+        if (!row || typeof row.id !== "string" || typeof row.style !== "string" || typeof row.previewPath !== "string" ||
+            typeof row.title !== "string" || !row.title.trim() || typeof row.artist !== "string" || !row.artist.trim()) continue;
+        const id = portableCatalogRecordingId(row.id);
+        const style = selectableSwipeStyle(row.style);
+        const availableFrom = Date.parse(row.availableFrom);
+        const expiresAt = Date.parse(row.expiresAt);
+        if (!/^(isrc:|mbid:)/.test(id) || id !== row.id || !style || style !== row.style || next.has(id) ||
+            !/^\/api\/authorized-audio\?file=[0-9a-f]{64}\.(mp3|wav)$/.test(row.previewPath || "") ||
+            !Number.isFinite(row.bpm) || row.bpm <= 0 ||
+            !(availableFrom <= now && now < expiresAt)) continue;
+
+        const url = new URL(row.previewPath, window.location.origin).href;
+        const oldTrack = previous.get(id);
+        const oldDetails = authorizedPreviewDetails.get(oldTrack);
+        if (oldDetails?.url === url && oldDetails.expiresAt === expiresAt && oldDetails.availableFrom === availableFrom &&
+            oldTrack.song === row.title && oldTrack.artist === row.artist && oldTrack.style === style && oldTrack.bpmExact === row.bpm) {
+          next.set(id, oldTrack);
+          continue;
+        }
+        const track = {
+          recordingId: id,
+          ...(id.startsWith("isrc:") ? { isrc: id.slice(5) } : { recordingMusicBrainzId: id.slice(5) }),
+          song: row.title, artist: row.artist, style, bpmExact: row.bpm, energy: energyFromBpm(row.bpm),
+          label: "", vibe: "", existenceVerified: true, source: AUTHORIZED_PREVIEW_SOURCE,
+          catalogMetadata: { recording_id: id }, previewUrl: url
+        };
+        authorizedPreviewDetails.set(track, { url, availableFrom, expiresAt });
+        next.set(id, track);
+      }
+      const activeDetails = authorizedPreviewDetails.get(currentRecommendation);
+      if (activeDetails && next.get(currentRecommendation.recordingId) !== currentRecommendation) {
+        markAuthorizedPreviewUnavailable(currentRecommendation, "catalog_updated");
+      }
+      authorizedPreviewTracks = [...next.values()];
+    } catch (_error) {
+      // The existing catalog remains available during a pilot fetch failure.
+    }
+  })().finally(() => { authorizedPreviewCatalogRequest = null; });
+  return authorizedPreviewCatalogRequest;
+}
+
+function authorizedPreviewUrl(track) {
+  const details = authorizedPreviewDetails.get(track);
+  if (!details || unavailableAuthorizedPreviews.has(track)) return "";
+  const now = Date.now();
+  return details.availableFrom <= now && now < details.expiresAt ? details.url : "";
+}
+
+function markAuthorizedPreviewUnavailable(track, reason) {
+  unavailableAuthorizedPreviews.add(track);
+  if (currentRecommendation !== track) return;
+  window.clearTimeout(authorizedPreviewExpiryTimer);
+  stopAllActivePlayback({ reason });
+  if (trackPreview) trackPreview.classList.add("hidden");
+  setPreviewPrimaryPlaybackState("ready");
+  if (previewPlayBtn) previewPlayBtn.disabled = true;
+  setTrackPreviewVisualState("external");
+  if (previewStatus) previewStatus.textContent = t("previewUnavailable");
+}
+
+function watchAuthorizedPreviewExpiry(track, renderToken) {
+  if (currentRecommendation !== track || renderToken !== recommendationPreviewRenderToken) return;
+  const remaining = authorizedPreviewDetails.get(track).expiresAt - Date.now();
+  if (remaining <= 0) {
+    markAuthorizedPreviewUnavailable(track, "authorization_ended");
+    return;
+  }
+  authorizedPreviewExpiryTimer = window.setTimeout(
+    () => watchAuthorizedPreviewExpiry(track, renderToken), Math.min(remaining, 2147483647)
+  );
+}
+
+function pickAuthorizedPreviewTrack(prefs, sourceTrack = currentRecommendation, { reaction = "", avoidArtistName = "", excludedTrackKeys = new Set(), excludedTrackTitles = new Set() } = {}) {
+  if (!authorizedPreviewTracks.length) return null;
+  const blocked = buildGlobalArtistExclusionSet([sourceTrack?.artist || "", avoidArtistName]);
+  const seenSource = recordingIdentityKeys(sourceTrack || {});
+  const pool = authorizedPreviewTracks.filter(track =>
+    isTrackEligibleForRecommendation(track) &&
+    (!prefs.style || track.style === prefs.style) && trackMatchesBpmPreference(track, prefs.bpm) &&
+    (!prefs.vocals || track.vocals === prefs.vocals) &&
+    recommendationTrackKey(track) !== recommendationTrackKey(sourceTrack) &&
+    !recordingIdentityKeys(track).some(key => seenSource.includes(key)) &&
+    !artistSetHasMatch(blocked, track.artist) && !recommendationArtistBlockedForPresentation(track, sourceTrack) &&
+    !trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles)
+  );
+  return pickBestRecommendationCandidate(pool, prefs, {
+    scoreFn: (track, requestedPrefs) => recommendationScore(track, requestedPrefs) +
+      (reaction === "like" && track.style === sourceTrack?.style ? 8 : 0) -
+      (reaction === "pass" && track.style === sourceTrack?.style ? 4 : 0)
+  });
+}
+
+function hasReviewedStyleCatalog(style) {
+  return Object.prototype.hasOwnProperty.call(REVIEWED_STYLE_CATALOG_PATHS, style);
+}
+
+function reviewedStyleAllowsTrackDepth(style) {
+  return hasReviewedStyleCatalog(style) && style !== "batida";
+}
+
+function isReviewedCatalogSource(source) {
+  return typeof source === "string" && source.startsWith(REVIEWED_CATALOG_SOURCE_PREFIX);
+}
+
+function reviewedCatalogIdentity(value) {
+  return typeof value === "string" ? value.normalize("NFKC").trim().toLowerCase().replace(/\s+/g, " ") : "";
+}
+
+function reviewedCatalogHttpsUrl(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol === "https:" && !url.username && !url.password && !url.port) return url;
+  } catch (_err) {}
+  return null;
+}
+
+function reviewedCatalogRowMatches(row, proof) {
+  if (!row?.style || row.style !== proof?.style ||
+      !reviewedCatalogIdentity(row.artist) || !reviewedCatalogIdentity(row.song) ||
+      reviewedCatalogIdentity(row.artist) !== reviewedCatalogIdentity(proof.artist) ||
+      reviewedCatalogIdentity(row.song) !== reviewedCatalogIdentity(proof.song) ||
+      row.recording_id !== proof.recordingId || row.source_url !== proof.recordingUrl ||
+      row.genre_evidence_url !== proof.evidenceUrl ||
+      (Number(row.bpm) || 0) !== (Number(proof.bpmExact) || 0)) return false;
+  const tags = new Set(Array.isArray(row.source_tags) ? row.source_tags : String(row.source_tags || "").split(";"));
+  if (!tags.has("recording_identity_verified") || !tags.has("audio_browser_verified") ||
+      !Array.isArray(proof.requiredTags) || !proof.requiredTags.length ||
+      !proof.requiredTags.every(tag => tags.has(tag))) return false;
+  const recording = reviewedCatalogHttpsUrl(proof.recordingUrl);
+  if (!recording || !reviewedCatalogHttpsUrl(proof.evidenceUrl)) return false;
+  if (proof.provider === "soundcloud") {
+    const id = proof.soundcloudTrackId;
+    return /^[1-9]\d*$/.test(id) && row.recording_id === `soundcloud:${id}` && row.soundcloud_track_id === id &&
+      row.soundcloud_track_url === proof.recordingUrl && recording.origin === "https://soundcloud.com" &&
+      /^\/[a-z0-9_-]+\/[a-z0-9_-]+$/i.test(recording.pathname) && !recording.search && !recording.hash;
+  }
+  if (proof.provider === "bandcamp") {
+    const id = proof.bandcampTrackId;
+    return /^[1-9]\d*$/.test(id) && row.recording_id === `bandcamp:${id}` && row.bandcamp_track_id === id &&
+      row.bandcamp_track_url === proof.recordingUrl && recording.hostname.endsWith(".bandcamp.com") &&
+      /^\/track\/[^/]+$/.test(recording.pathname) && !recording.search && !recording.hash;
+  }
+  if (proof.provider === "apple_music") {
+    const id = proof.appleTrackId;
+    const preview = reviewedCatalogHttpsUrl(proof.previewUrl);
+    return /^[1-9]\d*$/.test(id) && row.recording_id === `apple_music:${id}` &&
+      recording.origin === "https://music.apple.com" &&
+      (recording.pathname.split("/").at(-1) === id || recording.searchParams.get("i") === id) &&
+      row.preview_url === proof.previewUrl && preview?.origin === "https://audio-ssl.itunes.apple.com" &&
+      preview.pathname.startsWith("/itunes-assets/AudioPreview");
+  }
+  return false;
+}
+
+function registerReviewedStyleCatalog(style, payload) {
+  if (payload?.version !== 1 || payload.style !== style ||
+      !Array.isArray(payload.records) || !payload.records.length ||
+      !Array.isArray(payload.identityAliases) || !Array.isArray(payload.performerMemberships) ||
+      !Array.isArray(payload.recordingParticipants)) throw new Error("invalid_reviewed_style_catalog");
+
+  const records = new Map();
+  for (const { row, proof } of payload.records) {
+    if (row?.style !== style || !reviewedCatalogRowMatches(row, proof) || records.has(proof.recordingId)) {
+      throw new Error("unbound_reviewed_style_recording");
+    }
+    records.set(proof.recordingId, Object.freeze({ ...proof, requiredTags: Object.freeze([...proof.requiredTags]) }));
+  }
+
+  const aliases = new Map();
+  const members = new Map();
+  function addIdentity(map, artist, related) {
+    const key = artistMatchKey(artist);
+    if (!key || !reviewedCatalogIdentity(related)) throw new Error("invalid_reviewed_style_artist");
+    if (!map.has(key)) map.set(key, new Set());
+    map.get(key).add(related);
+  }
+  for (const { artist, canonicalArtist } of payload.identityAliases) {
+    addIdentity(aliases, artist, canonicalArtist);
+    addIdentity(aliases, canonicalArtist, artist);
+  }
+  for (const { artist, member } of payload.performerMemberships) addIdentity(members, artist, member);
+
+  const participants = new Map();
+  for (const { artist, song, recordingId, participants: names } of payload.recordingParticipants) {
+    const proof = records.get(recordingId);
+    if (!proof || reviewedCatalogIdentity(artist) !== reviewedCatalogIdentity(proof.artist) ||
+        reviewedCatalogIdentity(song) !== reviewedCatalogIdentity(proof.song) ||
+        !Array.isArray(names) || !names.length || !names.every(reviewedCatalogIdentity)) {
+      throw new Error("unbound_reviewed_style_participants");
+    }
+    if (!participants.has(recordingId)) participants.set(recordingId, new Set());
+    for (const name of names) participants.get(recordingId).add(name);
+  }
+
+  const rows = payload.records.map(({ row }) => Object.freeze({ ...row }));
+  reviewedStyleCatalogs.set(style, { records, aliases, members, participants, rows });
+  return rows;
+}
+
+function reviewedCatalogRecording(track) {
+  if (!track || track.source !== `${REVIEWED_CATALOG_SOURCE_PREFIX}${track.style}`) return null;
+  const metadata = catalogTrackMetadata(track);
+  const proof = reviewedStyleCatalogs.get(track.style)?.records.get(metadata.recording_id);
+  if (!proof) return null;
+  return reviewedCatalogRowMatches({
+    ...metadata,
+    artist: track.artist,
+    song: track.song,
+    style: track.style,
+    bpm: track.bpmExact,
+    bandcamp_track_id: track.bandcampTrackId ?? metadata.bandcamp_track_id,
+    bandcamp_track_url: track.bandcampTrackUrl ?? metadata.bandcamp_track_url,
+    soundcloud_track_url: track.soundcloudTrackUrl ?? metadata.soundcloud_track_url,
+    soundcloud_track_id: track.soundcloudTrackId ?? metadata.soundcloud_track_id
+  }, proof) ? proof : null;
+}
+
+function reviewedCatalogArtistKeys(track) {
+  const keys = artistMatchingKeys(track?.artist);
+  const proof = reviewedCatalogRecording(track);
+  if (!proof) return keys;
+  const { aliases, members, participants } = reviewedStyleCatalogs.get(track.style);
+  const participantNames = participants.get(proof.recordingId) || [];
+  const featured = [...String(track.song || "").matchAll(/(?:[\(\[]\s*(?:feat(?:uring)?|ft)\.?\s+|\s+(?:feat\.?|ft\.|featuring)\s+)([^\)\]]+)/gi)]
+    .map(match => match[1]);
+  const names = [track.artist, ...track.artist.split(/\s+&\s+/), ...participantNames, ...featured];
+  const expanded = new Set();
+  for (const name of names) {
+    const key = artistMatchKey(name);
+    if (!key || expanded.has(key)) continue;
+    expanded.add(key);
+    for (const artistKey of artistMatchingKeys(name)) keys.add(artistKey);
+    for (const alias of aliases.get(key) || []) names.push(alias);
+    for (const member of members.get(key) || []) names.push(member);
+  }
+  return keys;
 }
 
 function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
@@ -17980,12 +19125,17 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
     const artist = pickDatasetValue(fields, ["artist", "artist_name", "name", "project", "dj", "act"]);
     const song = pickDatasetValue(fields, ["song", "track", "track_name", "title", "faixa", "music"]);
     const resolvedSong = song || deriveDatasetSongCandidate(rawRow, fields, artist);
+    const reviewedProof = sourceTag === `dataset_local_runtime_${style}`
+      ? reviewedStyleCatalogs.get(style)?.records.get(rawRow.recording_id) : null;
+    const reviewed = reviewedProof && reviewedCatalogRowMatches(rawRow, reviewedProof);
     const label = pickDatasetValue(fields, ["label", "record_label", "release_label", "album", "imprint"]);
     const country = pickDatasetValue(fields, ["country", "origin_country", "artist_country", "pais", "nacionalidade"]);
     const area = pickDatasetValue(fields, ["city", "origin_city", "state", "region", "area", "cidade"]);
     const bio = pickDatasetValue(fields, ["artist_bio", "bio", "description", "about", "resumo"]);
 
-    if (artist) {
+    const recordingScopedEvidence = parseDatasetListValue(pickDatasetValue(fields, ["source_tags", "catalog_tags", "tags"]))
+      .some(tag => tag === "reviewed_recording_style_v26" || tag === "reviewed_recording_style_v27" || tag === "full_on_night_recordings_v26");
+    if (artist && !recordingScopedEvidence && !reviewed) {
       const recentSignalDate = extractRecentReleaseDateFromDatasetRow(rawRow, fields);
       if (seedStyleArtistFromDataset(style, artist)) {
         seededArtistKeys.add(`${style}::${normalize(artist)}`);
@@ -18048,7 +19198,12 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
     );
     const artistGenre = pickDatasetValue(fields, ["artist_genre", "genre_signal", "genre_tags", "tags"]);
     const artistProfileHint = pickDatasetValue(fields, ["artist_profile_hint", "profile_hint", "source_note"]);
+    const vocals = pickDatasetValue(fields, ["vocals", "vocal_profile"]);
+    const context = pickDatasetValue(fields, ["context", "contexts", "listening_contexts"]);
     const catalogMetadata = Object.fromEntries(Object.entries({
+      recording_id: pickDatasetValue(fields, ["recording_id"]),
+      preview_url: reviewed ? rawRow.preview_url : normalizePreviewUrl(previewUrl),
+      ...(reviewed ? { soundcloud_track_id: rawRow.soundcloud_track_id } : {}),
       deezer_track_id: deezerTrackId,
       deezer_track_url: deezerTrackUrl,
       cover_art_url: coverArtUrl,
@@ -18057,6 +19212,7 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
       soundcloud_track_url: soundcloudTrackUrl,
       youtube_track_url: youtubeTrackUrl,
       source_url: sourceUrl,
+      genre_evidence_url: pickDatasetValue(fields, ["genre_evidence_url"]),
       track_url: trackUrl,
       confidence: catalogConfidence,
       source_tags: sourceTags,
@@ -18089,10 +19245,12 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
         previewUrl,
         releaseDate,
         durationSec,
-        source: sourceTag.includes("dynamic") ? sourceTag : `dynamic_${sourceTag}`,
+        source: reviewed ? `${REVIEWED_CATALOG_SOURCE_PREFIX}${style}` : (sourceTag.includes("dynamic") ? sourceTag : `dynamic_${sourceTag}`),
         artistCountry: country,
         artistGenre,
         artistProfileHint,
+        vocals,
+        context,
         spotifyUrl,
         spotifyTrackUrl,
         youtubeUrl,
@@ -18139,10 +19297,10 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
   };
 }
 
-async function readExternalDatasetRowsFromPath(path) {
+async function readExternalDatasetRowsFromPath(path, timeoutMs = EXTERNAL_DATASET_FETCH_TIMEOUT_MS) {
   try {
     const separator = String(path || "").includes("?") ? "&" : "?";
-    const response = await fetchWithTimeout(`${path}${separator}v=${EXTERNAL_DATASET_CACHE_VERSION}`, { cache: "force-cache" }, EXTERNAL_DATASET_FETCH_TIMEOUT_MS);
+    const response = await fetchWithTimeout(`${path}${separator}v=${EXTERNAL_DATASET_CACHE_VERSION}`, { cache: "force-cache" }, timeoutMs);
     if (!response.ok) return [];
     const lowerPath = String(path || "").toLowerCase();
     if (lowerPath.endsWith(".json")) {
@@ -18282,26 +19440,37 @@ function finalizeExternalDatasetRuntimeMerge(merged = {}) {
   return merged;
 }
 
-async function loadExternalDatasetRuntimeRows(style = "") {
+async function loadExternalDatasetRuntimeRows(style = "", fetchTimeoutMs = EXTERNAL_DATASET_FETCH_TIMEOUT_MS) {
   const runtime = typeof window !== "undefined" ? window.SonicCatalogRuntime : null;
   const cleanStyle = normalizeDatasetStyle(style || "");
-  if (runtime && typeof runtime.loadCore === "function" && typeof runtime.loadStyle === "function") {
-    return cleanStyle ? runtime.loadStyle(cleanStyle) : runtime.loadCore();
-  }
   const path = cleanStyle
     ? `${EXTERNAL_DATASET_RUNTIME_STYLE_PATH}/${encodeURIComponent(cleanStyle)}.json`
     : EXTERNAL_DATASET_RUNTIME_CORE_PATH;
-  return readExternalDatasetRowsFromPath(path);
+  const rows = runtime && typeof runtime.loadCore === "function" && typeof runtime.loadStyle === "function"
+    ? (cleanStyle ? runtime.loadStyle(cleanStyle) : runtime.loadCore())
+    : readExternalDatasetRowsFromPath(path, fetchTimeoutMs);
+  if (!hasReviewedStyleCatalog(cleanStyle)) return rows;
+
+  const reviewedRequest = reviewedStyleCatalogs.get(cleanStyle)?.rows ?? fetchWithTimeout(
+    `${REVIEWED_STYLE_CATALOG_PATHS[cleanStyle]}?v=${SONIC_APP_BUILD_ID}`,
+    { cache: "no-cache" }, fetchTimeoutMs
+  ).then(async response => {
+    if (!response.ok) throw new Error("reviewed_style_catalog_unavailable");
+    return response.json();
+  });
+  const [legacyRows, payload] = await Promise.all([rows, reviewedRequest]);
+  const reviewedRows = reviewedStyleCatalogs.get(cleanStyle)?.rows ?? registerReviewedStyleCatalog(cleanStyle, payload);
+  return [...reviewedRows, ...legacyRows];
 }
 
-async function hydrateExternalDatasetPackInBackground({ style = "" } = {}) {
+async function hydrateExternalDatasetPackInBackground({ style = "", fetchTimeoutMs = EXTERNAL_DATASET_FETCH_TIMEOUT_MS } = {}) {
   const cleanStyle = normalizeDatasetStyle(style || "");
   if (cleanStyle) {
     if (externalDatasetImportedStyles.has(cleanStyle)) return null;
     if (externalDatasetStylePromises.has(cleanStyle)) return externalDatasetStylePromises.get(cleanStyle);
-    const stylePromise = loadExternalDatasetRuntimeRows(cleanStyle)
+    const stylePromise = loadExternalDatasetRuntimeRows(cleanStyle, fetchTimeoutMs)
       .then((rows) => {
-        const merged = mergeExternalDatasetRows(rows, `runtime_catalog_v1_${cleanStyle}`);
+        const merged = mergeExternalDatasetRows(rows, `dataset_local_runtime_${cleanStyle}`);
         externalDatasetImportedStyles.add(cleanStyle);
         return finalizeExternalDatasetRuntimeMerge(merged);
       })
@@ -18313,9 +19482,9 @@ async function hydrateExternalDatasetPackInBackground({ style = "" } = {}) {
   if (externalDatasetImportDone) return null;
   if (externalDatasetImportPromise) return externalDatasetImportPromise;
   externalDatasetImportStarted = true;
-  externalDatasetImportPromise = loadExternalDatasetRuntimeRows()
+  externalDatasetImportPromise = loadExternalDatasetRuntimeRows("", fetchTimeoutMs)
     .then((rows) => finalizeExternalDatasetRuntimeMerge(
-      mergeExternalDatasetRows(rows, "runtime_catalog_v1_core")
+      mergeExternalDatasetRows(rows, "dataset_local_runtime_core")
     ))
     .finally(() => {
       externalDatasetImportDone = true;
@@ -18866,7 +20035,7 @@ function isLikelyGeneratedTrackTitle(value) {
   if (/^(ambient|ambient electronic|electronic ambient|chill out|chillout|ambient chill|ambient relax|sleep ambient|meditation ambient)$/.test(normalized)) return true;
   if (/^(psy|psytrance|psy trance|trance|techno|house|electro|electronic|edm|dnb|dubstep|hitech|hi tech|psycore)\s+(single|ep|album)$/.test(normalized)) return true;
   if (/\[\s*(psy|psytrance|trance|techno|house|electro|bass|dnb|dubstep|hitech|psycore|edm)\s*\]/.test(rawLower)) return true;
-  if (/\((psy|psytrance|trance|techno|house|edm|fullon|full on|rave|club).*\)/.test(raw)) return true;
+  if (/\((psy|psytrance|trance|techno|house|edm|fullon|full on|rave|club)\b.*\)/.test(raw)) return true;
   if (/\(([^)]*(festival|hits|radio|rave dj|electronic dance music)[^)]*)\)/.test(raw)) return true;
   if (isLikelyDjMixOrSetTitle(raw)) return true;
   if (/^de\s+[a-z0-9 ]{2,32}\s+a\s+[a-z0-9 ]{2,32}$/.test(normalized)) return true;
@@ -18975,11 +20144,17 @@ function promotePreviewCandidate(track, previewUrl = "") {
 
 function previewCandidatesForTrack(track) {
   if (!track) return [];
+  if (isReviewedCatalogSource(track.source)) {
+    const preview = normalizePreviewUrl(reviewedCatalogRecording(track)?.previewUrl);
+    return preview ? [preview] : [];
+  }
   const ordered = [];
   const seen = new Set();
+  const publisherProof = reviewedExactAppleProof(track);
   const add = (value = "") => {
     const url = normalizePreviewUrl(value);
     if (!url || seen.has(url)) return;
+    if (publisherProof?.applePreviewAsset && !reviewedPublisherApplePreviewMatches(publisherProof, url)) return;
     seen.add(url);
     ordered.push(url);
   };
@@ -19239,6 +20414,7 @@ async function collectArtistPreviewOptions(track, { forceLookup = false } = {}) 
 }
 
 async function pickPlayableArtistPreviewFallback(audioEl, track, { forceLookup = false } = {}) {
+  if (isReviewedCatalogSource(track?.source)) return null;
   if (!audioEl || !track) return null;
   const options = await collectArtistPreviewOptions(track, { forceLookup });
   for (const option of options) {
@@ -19285,6 +20461,10 @@ function createTrackPreviewProbeElement() {
 
 function commitTrackPreviewSource(track, previewUrl = "", renderToken = 0) {
   if (!trackPreview || !track || !previewUrl) return false;
+  if (track.source === AUTHORIZED_PREVIEW_SOURCE && authorizedPreviewUrl(track) !== previewUrl) return false;
+  if (isReviewedCatalogSource(track.source) && !previewCandidatesForTrack(track).includes(normalizePreviewUrl(previewUrl))) return false;
+  const publisherProof = reviewedExactAppleProof(track);
+  if (publisherProof?.applePreviewAsset && !reviewedPublisherApplePreviewMatches(publisherProof, previewUrl)) return false;
   const trackKey = recommendationTrackKey(track);
   if (
     !trackKey ||
@@ -19408,7 +20588,9 @@ async function pickPlayablePreviewSource(audioEl, candidates = [], options = {})
   return "";
 }
 
-function isLikelyCompilationEntry({ song = "", artist = "", label = "", durationSec = 0 } = {}) {
+function isLikelyCompilationEntry({ song = "", artist = "", label = "", durationSec = 0 } = {}, recording = null) {
+  // A pinned original can have "Live" in its credited performer name.
+  if (reviewedExactAppleProof(recording)) return false;
   const songRaw = String(song || "").trim();
   const artistRaw = String(artist || "").trim();
   const labelRaw = String(label || "").trim();
@@ -19491,6 +20673,7 @@ function curatedTrackMetadataOverride(track = {}) {
 
 function applyCuratedTrackMetadata(track) {
   if (!track) return track;
+  if (track.source === AUTHORIZED_PREVIEW_SOURCE) return track;
   const trackOverride = curatedTrackMetadataOverride(track);
   if (trackOverride) {
     if (trackOverride.style) track.style = trackOverride.style;
@@ -19945,7 +21128,7 @@ function hasUnrequestedAlternateVersion(baseTitle, candidateTitle) {
 }
 
 function canonicalArtistIdentity(nameLike = "") {
-  const raw = String(nameLike || "");
+  const raw = String(nameLike || "").replace(/&(?:amp|#0*38|#x0*26);/gi, "&").replace(/&/g, " and ");
   const noParentheses = raw.replace(/\([^)]*\)/g, " ");
   const noAliasTail = noParentheses.replace(/\baka\b.*$/i, " ");
   return normalize(noAliasTail).replace(/\s+/g, " ").trim();
@@ -19963,14 +21146,24 @@ function artistMatchKey(nameLike = "") {
 
 function artistCreditComponents(nameLike = "") {
   const raw = String(nameLike || "")
+    .replace(/&(?:amp|#0*38|#x0*26);/gi, "&")
     .replace(/\([^)]*\)/g, " ")
     .replace(/\s+/g, " ")
     .trim();
   if (!raw) return [];
-  return raw
-    .split(/\s+(?:feat(?:uring)?\.?|ft\.?|x|vs\.?|with)\s+|[,;/]+/i)
-    .map((part) => canonicalArtistIdentity(part))
-    .filter((part) => part && part.length > 1);
+  // These are established joint performer names, rather than incidental credits.
+  const jointName = /^(?:above and beyond|camo and krooked|dblock and stefan|dom and roland|dimitri vegas and like mike|chus and ceballos|rhythm and sound|jackal and hyde|jude and frank|klein and mbo|lucas and steve|nalin and kane|pastis and buenri|prok and fitch|shut up and dance|sidewalks and skeletons|sllash and doppe|sparrow and barbossa|w and w|xeno and oaklander)$/;
+  return raw.split(/\s+(?:feat(?:uring)?\.?|ft\.?|x|vs\.?|with)\s+|[,;/]+/i).flatMap(credit => {
+    const parts = credit.split(/\s*&\s*|\s+and\s+/i);
+    const result = [];
+    for (let index = 0; index < parts.length; index++) {
+      const joint = canonicalArtistIdentity(parts.slice(index, index + 2).join(" & "));
+      if (index + 1 < parts.length && jointName.test(joint)) {
+        result.push(joint); index++;
+      } else result.push(canonicalArtistIdentity(parts[index]));
+    }
+    return result;
+  }).filter(part => part && part.length > 1);
 }
 
 function artistMatchingKeys(nameLike = "") {
@@ -20038,6 +21231,41 @@ function rememberRecentlyPresentedArtist(artistName = "") {
   ]);
 }
 
+function recommendationLabelKey(track = {}) {
+  const label = sanitizeLabel(track.label, track.artist, track.song);
+  if (!isCountableLabel(label) || isUnknownLabel(label)) return "";
+  return normalize(label).slice(0, 120);
+}
+
+function sanitizeRecentPresentedLabels(values = []) {
+  return (Array.isArray(values) ? values : [])
+    .filter(entry => entry && typeof entry.key === "string" && typeof entry.label === "string" && typeof entry.style === "string")
+    .map(entry => ({ key: normalize(entry.key).slice(0, 300), label: normalize(entry.label).slice(0, 120), style: normalizeDatasetStyle(entry.style) }))
+    .filter(entry => entry.key && entry.label && STYLE_BPM_RULES[entry.style])
+    .slice(-6);
+}
+
+function rememberRecentlyPresentedLabel(track) {
+  const key = recommendationTrackKey(track);
+  const label = recommendationLabelKey(track);
+  if (!key || !label || recentPresentedLabels.at(-1)?.key === key) return;
+  recentPresentedLabels = sanitizeRecentPresentedLabels([
+    ...recentPresentedLabels, { key, label, style: track.style }
+  ]);
+}
+
+function recentLabelDiversityPenalty(track, prefs = {}) {
+  const label = recommendationLabelKey(track);
+  if (!label) return 0;
+  let penalty = 0;
+  recentPresentedLabels.forEach((entry, index) => {
+    if (entry.label !== label || (prefs.style && entry.style !== prefs.style)) return;
+    penalty += Math.max(0.3, 1.5 - (recentPresentedLabels.length - index - 1) * 0.3);
+  });
+  // A preference among comparable candidates, never an eligibility rule.
+  return Math.min(3.6, penalty);
+}
+
 function buildRecentArtistExclusionSet(extraArtists = [], windowSize = RECENT_PRESENTED_ARTIST_LIMIT) {
   const excluded = new Set();
   const safeWindow = Math.max(
@@ -20055,9 +21283,15 @@ function artistWasRecentlyPresented(artistName = "", windowSize = RECENT_PRESENT
   return artistSetHasMatch(buildRecentArtistExclusionSet([], windowSize), artistName);
 }
 
-function recommendationArtistBlockedForPresentation(track, currentTrack = currentRecommendation) {
+function recommendationArtistBlockedForPresentation(track, currentTrack = currentRecommendation, { allowPreviouslyPresented = false } = {}) {
   const candidateArtist = String(track?.artist || "").trim();
   if (!candidateArtist) return true;
+  if (track.source && isReviewedCatalogSource(track.source) && reviewedCatalogRecording(track)) {
+    const blocked = buildGlobalArtistExclusionSet(currentTrack?.artist || "", { includePreviouslyPresented: !allowPreviouslyPresented });
+    for (const key of reviewedCatalogArtistKeys(currentTrack)) blocked.add(key);
+    if ([...reviewedCatalogArtistKeys(track)].some(key => blocked.has(key))) return true;
+    if (allowPreviouslyPresented) return false;
+  }
   if (currentTrack?.artist && artistsShareIdentity(currentTrack.artist, candidateArtist)) return true;
   if (anonymousArtistWasRecentlyExposed(candidateArtist, 8)) return true;
   return artistWasRecentlyPresented(candidateArtist);
@@ -20164,8 +21398,11 @@ function hasStrictWhitelist(style) {
   return Array.isArray(STYLE_STRICT_WHITELISTS[style]) && STYLE_STRICT_WHITELISTS[style].length > 0;
 }
 
-function artistAllowedForStyle(style, artistName) {
+function artistAllowedForStyle(style, artistName, recording = null) {
   if (isCuratorBlockedArtistName(artistName)) return false;
+  if (recording && normalizeDatasetStyle(recording.style || "") === style &&
+      canonicalArtistIdentity(recording.artist || "") === canonicalArtistIdentity(artistName || "") &&
+      reviewedRecordingStyleProof(recording)) return true;
   const strictWhitelist = STYLE_STRICT_WHITELISTS[style] || [];
   if (strictWhitelist.length && !strictWhitelist.some((seed) => isArtistMatch(artistName, seed))) {
     return false;
@@ -20183,9 +21420,27 @@ function artistAllowedForStyle(style, artistName) {
   return seeds.some((seed) => isArtistMatch(artistName, seed));
 }
 
+function psytranceRecordingIsQuarantined(style, trackLike = {}) {
+  if (familyOf(normalizeDatasetStyle(style || trackLike.style || "")) !== "psytrance") return false;
+  const deezerId = String(trackLike.deezerTrackId || trackLike.deezer_track_id || catalogTrackMetadataText(trackLike, "deezer_track_id") || "");
+  const itunesId = String(trackLike.itunesTrackId || trackLike.itunes_track_id || catalogTrackMetadataText(trackLike, "itunes_track_id") || "");
+  const hasProviderId = /^\d+$/.test(deezerId) || /^\d+$/.test(itunesId);
+  return PSYTRANCE_RECORDING_QUARANTINE.some(recording => {
+    if (recording.deezerTrackIds.includes(deezerId) || recording.itunesTrackIds.includes(itunesId)) return true;
+    // An unrecognized ID may identify a different recording; do not infer an
+    // alias or remix from a familiar artist name/title alone in that case.
+    if (hasProviderId) return false;
+    if (!recording.titles.some(title => normalize(title) === normalize(trackLike.song || trackLike.title || ""))) return false;
+    const credits = artistCreditComponents(trackLike.artist || "");
+    return credits.length > 0 && credits.every(credit => recording.creditComponents.includes(credit)) &&
+      credits.some(credit => recording.identifyingCredits.includes(credit));
+  });
+}
+
 function trackBlockedForStyle(style, trackLike = {}) {
   const cleanStyle = normalizeDatasetStyle(style || trackLike?.style || "");
   if (!cleanStyle || !trackLike) return false;
+  if (psytranceRecordingIsQuarantined(cleanStyle, trackLike)) return true;
   const trackArtist = String(trackLike.artist || "").trim();
   const trackSong = String(trackLike.song || trackLike.title || "").trim();
   if (trackArtist && isCuratorBlockedArtistName(trackArtist)) return true;
@@ -20283,13 +21538,113 @@ function isTrustedSlambientCatalogTrack(track) {
   return true;
 }
 
+function reviewedRecordingStyleProof(track) {
+  if (!track || !normalize(track.source || "").replace(/[\s_]+/g, "").includes("datasetlocal")) return null;
+  const metadata = catalogTrackMetadata(track);
+  const tags = new Set([...(Array.isArray(track.sourceTags) ? track.sourceTags : []), ...catalogTrackMetadataList(track, "source_tags")]);
+  if (!tags.has("recording_identity_verified")) return null;
+  const identityText = value => String(value || "").normalize("NFKC").replace(/[’‘]/g, "'").replace(/&amp;/gi, "&").toLowerCase().replace(/\s+/g, " ").trim();
+  const proof = REVIEWED_RECORDING_STYLE_PROOFS_V26.find(row => row.style === track.style &&
+    identityText(row.artist) === identityText(track.artist) &&
+    identityText(row.song) === identityText(track.song || track.title));
+  if (!proof) return null;
+  try {
+    const recording = new URL(metadata.source_url || "");
+    const evidence = new URL(metadata.genre_evidence_url || "");
+    if (recording.href !== proof.recordingUrl || evidence.href !== proof.evidenceUrl) return null;
+    if (proof.appleTrackId &&
+        metadata.recording_id === `apple_music:${proof.appleTrackId}` &&
+        recording.origin === "https://music.apple.com") {
+      if (proof.applePreviewAsset && tags.has("reviewed_recording_style_v27") && tags.has("audio_browser_verified") &&
+          (recording.searchParams.get("i") || recording.pathname.split("/").pop()) === proof.appleTrackId &&
+          Number(track.bpmExact || 0) === Number(proof.bpmExact)) return proof;
+      if (!proof.applePreviewAsset && tags.has("reviewed_recording_style_v26") && tags.has("apple_editorial_recording") &&
+          tags.has("audio_browser_decoded") && recording.pathname.split("/").pop() === proof.appleTrackId) return proof;
+    }
+    if (proof.bandcampTrackId && tags.has("full_on_night_recordings_v26") && tags.has("artist_recording_genre_verified") && tags.has("audio_http_body_checked") &&
+        metadata.recording_id === `bandcamp:${proof.bandcampTrackId}` &&
+        String(track.bandcampTrackId || metadata.bandcamp_track_id || "") === proof.bandcampTrackId &&
+        track.bandcampTrackUrl === proof.recordingUrl) return proof;
+  } catch (_) {}
+  return null;
+}
+
+function reviewedExactAppleProof(track) {
+  if (!REVIEWED_EXACT_APPLE_STYLES.has(track?.style)) return null;
+  const proof = reviewedRecordingStyleProof(track);
+  return proof?.applePreviewAsset ? proof : null;
+}
+
+function reviewedPublisherApplePreviewMatches(proof, url) {
+  try {
+    const preview = new URL(url);
+    return preview.origin === "https://audio-ssl.itunes.apple.com" && !preview.search && !preview.hash &&
+      preview.pathname.startsWith(proof.applePreviewAsset) &&
+      /^mzaf_\d+\.plus\.aac\.p\.m4a$/.test(preview.pathname.slice(proof.applePreviewAsset.length));
+  } catch (_) {
+    return false;
+  }
+}
+
 function isTrustedCuratedCatalogTrack(track) {
   if (!track) return false;
+  if (!isCuratorBlockedArtistName(track.artist || "") && reviewedRecordingStyleProof(track)) return true;
+  if (isReviewedCatalogSource(track.source)) return Boolean(reviewedCatalogRecording(track));
   if (isTrustedSlambientCatalogTrack(track)) return true;
   const source = normalize(track.source || "");
-  const curatedLocalSeed = source.includes("datasetlocal") || source.includes("dataset local") || source.includes("dataset_local_seed_boost");
+  const curatedLocalSeed = source.replace(/[\s_]+/g, "").includes("datasetlocal");
   if (!curatedLocalSeed) return false;
-  if (!artistAllowedForStyle(track.style, track.artist)) return false;
+  if (!artistAllowedForStyle(track.style, track.artist, track)) return false;
+  // These recordings are checked against their artist/label page and public
+  // audio before publication. Genre evidence does not manufacture an exact BPM.
+  const metadata = track.catalogMetadata || {};
+  const tags = [...(track.sourceTags || []), ...(Array.isArray(metadata.source_tags) ? metadata.source_tags : [])];
+  if (tags.includes("electronic_label_recordings_v25") && tags.includes("publisher_genre_verified") && tags.includes("recording_identity_verified") && tags.includes("audio_http_checked")) {
+    // Only the reviewed publisher/recording pairs can establish these fine
+    // subgenres without a published tempo. A label homepage is not evidence.
+    const publishers = {
+      forest_psy: ["https://parvati-records.com", "https://beatspace-parvati.bandcamp.com"],
+      dark_progressive: ["https://www.zenonrecords.com", "https://zenonrecords.bandcamp.com"]
+    };
+    const publisher = publishers[track.style];
+    try {
+      const evidence = new URL(metadata.genre_evidence_url || "");
+      const release = new URL(metadata.source_url || "");
+      const recording = new URL(track.bandcampTrackUrl || "");
+      if (publisher && evidence.origin === publisher[0] && evidence.pathname !== "/" &&
+          release.origin === publisher[1] && release.pathname.startsWith("/album/") &&
+          recording.origin === release.origin && recording.pathname.startsWith("/track/") &&
+          /^\d+$/.test(String(track.bandcampTrackId || "")) && textHasSpecificStyleSignal(track.style, track.artistGenre)) return true;
+    } catch (_) {}
+  }
+  if (track.style === "big_room_house" && tags.includes("electronic_label_v24") && tags.includes("publisher_genre_verified") && tags.includes("recording_identity_verified")) {
+    try {
+      const evidence = new URL(metadata.genre_evidence_url || "");
+      const recording = new URL(metadata.source_url || "");
+      const audio = new URL(track.previewUrl || "");
+      if (evidence.origin === "https://www.revealedrecordings.com" && /^\/releases\//.test(evidence.pathname) &&
+          evidence.href === recording.href && audio.origin === "https://p.scdn.co" && audio.pathname.startsWith("/mp3-preview/")) return true;
+    } catch (_) {}
+  }
+  if (track.style === "progressive_edm" && tags.includes("electronic_editorial_v24") && tags.includes("apple_identity_verified") && tags.includes("editorial_subgenre")) {
+    try {
+      const evidence = new URL(metadata.genre_evidence_url || "");
+      const recording = new URL(metadata.source_url || "");
+      if (evidence.protocol === "https:" && ["protocol-recordings.com", "www.revealedrecordings.com"].includes(evidence.hostname) &&
+          recording.protocol === "https:" && recording.hostname === "music.apple.com" &&
+          /^\/[a-z]{2}\/song\//.test(recording.pathname) && trackHasReliableAudioPreview(track)) return true;
+    } catch (_) {}
+  }
+  if (tags.includes("electronic_artist_diversity_v24") && tags.includes("publisher_genre_verified") && tags.includes("recording_identity_verified")) {
+    try {
+      const evidence = new URL(metadata.genre_evidence_url || "");
+      const recording = new URL(track.bandcampTrackUrl || metadata.bandcamp_track_url || "");
+      if (evidence.protocol === "https:" && evidence.hostname.endsWith(".bandcamp.com") &&
+          evidence.origin === recording.origin && /^\/track\//.test(recording.pathname) &&
+          /^\d+$/.test(String(track.bandcampTrackId || metadata.bandcamp_track_id || "")) &&
+          textHasSpecificStyleSignal(track.style, track.artistGenre)) return true;
+    } catch (_) {}
+  }
   return ["freeform", "ambient", "downtempo", "chillout", "brazilian_funk", "psycore"].includes(track.style);
 }
 
@@ -20325,7 +21680,8 @@ function purgeDynamicMismatches(style) {
     const track = catalog[i];
     const styleToCheck = style || track.style;
     if (style && track.style !== style) continue;
-    if (styleToCheck && track.style === styleToCheck && hasStrictWhitelist(styleToCheck) && !artistAllowedForStyle(styleToCheck, track.artist)) {
+    if (reviewedCatalogRecording(track) && !trackBlockedForStyle(styleToCheck, track)) continue;
+    if (styleToCheck && track.style === styleToCheck && hasStrictWhitelist(styleToCheck) && !artistAllowedForStyle(styleToCheck, track.artist, track)) {
       catalog.splice(i, 1);
       delete TRACK_METADATA[`${track.song}|${track.artist}`];
       continue;
@@ -20338,8 +21694,8 @@ function purgeDynamicMismatches(style) {
       artist: track.artist,
       label: track.label,
       durationSec: dynamicDurationSec
-    });
-    const artistOk = artistAllowedForStyle(styleToCheck, track.artist);
+    }, track);
+    const artistOk = artistAllowedForStyle(styleToCheck, track.artist, track);
     const anchoredArtistOk =
       !requiresSeedAnchorForDynamicStyle(styleToCheck) ||
       artistSeedAnchoredForStyle(styleToCheck, track.artist);
@@ -20364,6 +21720,7 @@ function purgeDynamicMismatches(style) {
 function sanitizeCatalogByStyleRules() {
   for (let i = catalog.length - 1; i >= 0; i -= 1) {
     const track = catalog[i];
+    if (reviewedCatalogRecording(track) && !trackBlockedForStyle(track.style, track)) continue;
     const meta = TRACK_METADATA[`${track.song}|${track.artist}`] || {};
     const durationSec = parseDurationTextToSeconds(meta.duration);
     const invalidDynamic = isDynamicSource(track.source) && isLikelyCompilationEntry({
@@ -20371,7 +21728,7 @@ function sanitizeCatalogByStyleRules() {
       artist: track.artist,
       label: track.label,
       durationSec
-    });
+    }, track);
     const generatedDynamic =
       isDynamicSource(track.source) &&
       (isLikelyGeneratedTrackTitle(track.song) || isLikelyChannelStyleArtistName(track.artist));
@@ -20383,7 +21740,7 @@ function sanitizeCatalogByStyleRules() {
       !bpmPresent;
     const styleSignalConflict = hasTrackStyleSignalConflict(track.style, track);
     const blockedTrack = trackBlockedForStyle(track.style, track);
-    if (!artistAllowedForStyle(track.style, track.artist) || !labelAllowedForStyle(track.style, track.label) || styleSignalConflict || blockedTrack) {
+    if (!artistAllowedForStyle(track.style, track.artist, track) || !labelAllowedForStyle(track.style, track.label) || styleSignalConflict || blockedTrack) {
       catalog.splice(i, 1);
       delete TRACK_METADATA[`${track.song}|${track.artist}`];
       continue;
@@ -20397,6 +21754,7 @@ function sanitizeCatalogByStyleRules() {
 
 function dedupeCatalogByTrackKey() {
   const scoreTrack = (track) => {
+    if (reviewedCatalogRecording(track)) return Infinity;
     let score = 0;
     if (trackHasReliableAudioPreview(track)) score += 4;
     if (track?.existenceVerified === true) score += 3;
@@ -20410,6 +21768,8 @@ function dedupeCatalogByTrackKey() {
 
   const mergeTrackPlayableCandidates = (target, source) => {
     if (!target || !source || target === source) return;
+    if (reviewedRecordingStyleProof(target)) return;
+    if (reviewedCatalogRecording(target) || reviewedCatalogRecording(source)) return;
     previewCandidatesForTrack(source).forEach((url) => registerPreviewCandidate(target, url));
     const mergedYoutube = youtubeVideoCandidatesForTrack(target);
     youtubeVideoCandidatesForTrack(source).forEach((candidate) => {
@@ -20432,7 +21792,9 @@ function dedupeCatalogByTrackKey() {
     grouped.push(track);
     tracksByKey.set(key, grouped);
     const currentBest = bestByKey.get(key);
-    if (!currentBest || scoreTrack(track) > scoreTrack(currentBest)) {
+    const reviewed = Boolean(reviewedRecordingStyleProof(track) || reviewedCatalogRecording(track));
+    const currentReviewed = Boolean(reviewedRecordingStyleProof(currentBest) || reviewedCatalogRecording(currentBest));
+    if (!currentBest || (reviewed && !currentReviewed) || (reviewed === currentReviewed && scoreTrack(track) > scoreTrack(currentBest))) {
       bestByKey.set(key, track);
     }
   });
@@ -20480,7 +21842,6 @@ function swipeTrainingSignalCount() {
     Math.max(0, Number(userStats.likedArtists) || 0) +
     Math.max(0, Number(userStats.likedDiscoveries) || 0) +
     Math.max(0, Number(userStats.alreadyKnew) || 0) +
-    Math.max(0, Number(userStats.skipped) || 0) +
     Math.max(0, Number(userStats.ratingCount) || 0)
   );
 }
@@ -20531,6 +21892,32 @@ function appendSwipeLearningMessage(message = "") {
   return [message, learningMessage].filter(Boolean).join(" ");
 }
 
+function tempoAffinityExactBpm(track) {
+  const bpm = Number(track?.bpmExact);
+  if (!Number.isFinite(bpm) || bpm <= 0 || !STYLE_BPM_RULES[track?.style] ||
+      !bpmFitsStyle(track.style, bpm) || perceivedHalfTimeBpm(track, bpm)) return 0;
+  return bpm;
+}
+
+function recentTempoAffinityScore(track) {
+  const bpm = tempoAffinityExactBpm(track);
+  if (!bpm) return 0;
+  const recent = likedTrackHistory
+    .filter(entry => entry.style === track.style && tempoAffinityExactBpm(entry) > 0)
+    .slice(0, 8);
+  if (recent.length < 2) return 0;
+  let totalWeight = 0;
+  let affinity = 0;
+  recent.forEach((entry, index) => {
+    const weight = 1 / (1 + index * 0.2);
+    affinity += Math.max(0, 1 - Math.abs(bpm - tempoAffinityExactBpm(entry)) / 6) * weight;
+    totalWeight += weight;
+  });
+  // Exact tempo is a bounded tie-breaker within the same subgenre. It never
+  // infers BPM from an interval or relaxes the listener's explicit filters.
+  return affinity / totalWeight * Math.min(2, recent.length * 0.5);
+}
+
 function getAdaptiveScore(track) {
   const styleKey = normalize(track.style);
   const artistKeys = artistMatchingKeys(track.artist);
@@ -20552,7 +21939,7 @@ function getAdaptiveScore(track) {
     artistDislike * 2 +
     (adaptiveModel.dislikedEnergies.get(energyKey) || 0) * 0.9;
 
-  return (like - dislike) * adaptiveLearningMultiplier();
+  return (like - dislike) * adaptiveLearningMultiplier() + recentTempoAffinityScore(track);
 }
 
 function registerTrackPreferenceSignal(track, delta = 0) {
@@ -20591,7 +21978,88 @@ function adjustTrackPreviewIssueSignal(track, delta = 0) {
   trackPreviewIssueSignals.set(trackKey, Math.max(0.05, Math.min(8, next)));
 }
 
-const RECOMMENDATION_ISSUE_REASONS = new Set(["style_issue", "bpm_issue", "image_issue"]);
+const RECOMMENDATION_ISSUE_REASONS = new Set(["style_issue", "bpm_issue", "image_issue", "recording_issue"]);
+const TRACK_DATA_ISSUE_REPORT_LIMIT = 240;
+
+function trackDataIssueIdentity(track = {}) {
+  const provider = trackAppleRecordingId(track) ? `apple:${trackAppleRecordingId(track)}` :
+    String(track.deezerTrackId || catalogTrackMetadataText(track, "deezer_track_id") || "") ? `deezer:${track.deezerTrackId || catalogTrackMetadataText(track, "deezer_track_id")}` :
+      String(track.bandcampTrackId || catalogTrackMetadataText(track, "bandcamp_track_id") || "") ? `bandcamp:${track.bandcampTrackId || catalogTrackMetadataText(track, "bandcamp_track_id")}` : "";
+  return `${recommendationTrackKey(track)}${provider ? `::${provider}` : ""}`;
+}
+
+function sanitizedTrackDataIssueReports(entries = []) {
+  const reports = new Map();
+  if (!Array.isArray(entries)) return reports;
+  entries.slice(-TRACK_DATA_ISSUE_REPORT_LIMIT).forEach(entry => {
+    if (!Array.isArray(entry) || !entry[1] || typeof entry[1] !== "object") return;
+    const report = entry[1];
+    if (!RECOMMENDATION_ISSUE_REASONS.has(report.reason) || typeof report.recordingKey !== "string" || !report.recordingKey.trim()) return;
+    const clean = {
+      recordingKey: report.recordingKey.slice(0, 600), reason: report.reason,
+      artist: String(report.artist || "").slice(0, 140), song: String(report.song || "").slice(0, 180),
+      style: String(report.style || "").slice(0, 80),
+      createdAt: Number.isFinite(Date.parse(report.createdAt)) ? new Date(report.createdAt).toISOString() : ""
+    };
+    reports.set(`${clean.recordingKey}::${clean.reason}`, clean);
+  });
+  return reports;
+}
+
+function trackDataReviewCopy() {
+  return currentLanguage === "en" ? {
+    title: "Review track data", hint: "Mark a problem with this track’s data. You can keep listening.",
+    style_issue: "Wrong subgenre", bpm_issue: "BPM seems wrong", image_issue: "Wrong image", recording_issue: "Wrong track or version",
+    marked: "Marked", saved: "Saved for this profile on this device.", session: "Marked for this session.", unavailable: "Marked for this session. This device could not save the correction."
+  } : currentLanguage === "es" ? {
+    title: "Revisar datos", hint: "Marca un problema en los datos de esta pista. Puedes seguir escuchando.",
+    style_issue: "Subgénero incorrecto", bpm_issue: "BPM incorrecto", image_issue: "Imagen incorrecta", recording_issue: "Pista o versión incorrecta",
+    marked: "Marcado", saved: "Guardado para este perfil en este dispositivo.", session: "Marcado para esta sesión.", unavailable: "Marcado para esta sesión. No se pudo guardar la corrección en este dispositivo."
+  } : {
+    title: "Revisar dados", hint: "Marque um problema nos dados desta faixa. Você pode continuar ouvindo.",
+    style_issue: "Subgênero errado", bpm_issue: "BPM estranho", image_issue: "Imagem errada", recording_issue: "Faixa ou versão errada",
+    marked: "Marcado", saved: "Salvo para este perfil neste dispositivo.", session: "Marcado nesta sessão.", unavailable: "Marcado nesta sessão. Não foi possível salvar a correção neste dispositivo."
+  };
+}
+
+function renderTrackDataReview(track = currentRecommendation) {
+  if (!trackDataReview) return;
+  const copy = trackDataReviewCopy();
+  const identity = track ? trackDataIssueIdentity(track) : "";
+  if (trackDataReview.dataset.recordingKey !== identity) trackDataReview.open = false;
+  trackDataReview.dataset.recordingKey = identity;
+  trackDataReview.hidden = !track;
+  const summary = document.getElementById("trackDataReviewSummary");
+  const hint = document.getElementById("trackDataReviewHint");
+  if (summary) summary.textContent = copy.title;
+  if (hint) hint.textContent = copy.hint;
+  const marked = [];
+  [[styleIssueBtn, "style_issue"], [bpmIssueBtn, "bpm_issue"], [imageIssueBtn, "image_issue"], [recordingIssueBtn, "recording_issue"]].forEach(([button, reason]) => {
+    const reported = Boolean(identity && trackDataIssueReports.has(`${identity}::${reason}`));
+    if (reported) marked.push(copy[reason]);
+    if (button) {
+      button.disabled = !track || reported;
+      button.textContent = `${copy[reason]}${reported ? ` · ${copy.marked}` : ""}`;
+    }
+  });
+  if (trackDataReviewStatus) trackDataReviewStatus.textContent = marked.length
+    ? `${marked.join(" · ")}. ${copy[trackDataIssueSaveState] || copy.session}` : "";
+}
+
+function recordTrackDataIssue(track, reason) {
+  if (!track || !RECOMMENDATION_ISSUE_REASONS.has(reason)) return false;
+  const recordingKey = trackDataIssueIdentity(track);
+  const key = `${recordingKey}::${reason}`;
+  if (trackDataIssueReports.has(key)) return false;
+  trackDataIssueReports.set(key, { recordingKey, reason, artist: track.artist || "", song: track.song || track.title || "", style: track.style || "", createdAt: new Date().toISOString() });
+  trackDataIssueReports = sanitizedTrackDataIssueReports([...trackDataIssueReports]);
+  const issueWeight = reason === "style_issue" || reason === "recording_issue" ? 1.6 : reason === "bpm_issue" ? 1.35 : 1.1;
+  adjustTrackRecommendationIssueSignal(track, issueWeight);
+  saveProgress();
+  trackDataIssueSaveState = ["saved", "session", "unavailable"].includes(socialState.localSaveState) ? socialState.localSaveState : "session";
+  renderTrackDataReview(currentRecommendation);
+  return true;
+}
 
 function adjustTrackRecommendationIssueSignal(track, delta = 0) {
   if (!track || !Number.isFinite(delta) || delta === 0) return;
@@ -20614,6 +22082,7 @@ function recommendationIssuePenaltyForTrack(track) {
 
 function trackHasReliableAudioPreview(track) {
   if (!track) return false;
+  if (isReviewedCatalogSource(track.source)) return previewCandidatesForTrack(track).length > 0;
   if (normalizePreviewUrl(track.previewUrl)) return true;
   if (normalizePreviewUrl(track.artistPreviewFallback?.previewUrl || "")) return true;
   return previewCandidatesForTrack(track).some((candidate) => Boolean(normalizePreviewUrl(candidate)));
@@ -20621,6 +22090,7 @@ function trackHasReliableAudioPreview(track) {
 
 function trackHasConfirmedAudioPreview(track) {
   if (!track || !normalizePreviewUrl(track.previewUrl)) return false;
+  if (isReviewedCatalogSource(track.source) && !previewCandidatesForTrack(track).includes(normalizePreviewUrl(track.previewUrl))) return false;
   if (track.previewChecked && track.previewMissing) return false;
   return true;
 }
@@ -20634,7 +22104,9 @@ function trackHasExternalPlayableFallback(track) {
 }
 
 function trackHasRefreshablePreview(track) {
+  if (isReviewedCatalogSource(track?.source)) return false;
   return Boolean(
+    trackAppleRecordingId(track) ||
     track?.deezerTrackId ||
     catalogTrackMetadataText(track, "deezer_track_id") ||
     catalogTrackMetadataText(track, "deezerTrackId")
@@ -20649,18 +22121,29 @@ function trackHasPlayablePreviewExperience(track) {
   );
 }
 
+function isPendingWebPreviewRedirect(value) {
+  if (typeof value !== "string" || !value.includes("/api/deezer-preview") || isNativeAppRuntime() || isAppStoreRuntimeMode()) return false;
+  const url = normalizePreviewUrl(value);
+  return Boolean(url && new URL(url).pathname === "/api/deezer-preview");
+}
+
 function trackHasReadyPlaybackRoute(track) {
-  return Boolean(
-    trackHasReliableAudioPreview(track) ||
-    trackHasExternalPlayableFallback(track)
-  );
+  if (trackHasExternalPlayableFallback(track)) return true;
+  if (!trackHasReliableAudioPreview(track)) return false;
+  if (!isPendingWebPreviewRedirect(track?.previewUrl)) return true;
+  if (prewarmedSwipeTrackKeys.has(recommendationTrackKey(track))) return true;
+  // A catalog URL that requires resolving a provider request is not a ready
+  // audio source. Keep it usable after a real probe or for an exact lookup.
+  return previewCandidatesForTrack(track).some(url => !isPendingWebPreviewRedirect(url));
 }
 
 function trackHasVerifiedImmediateAudioPreview(track) {
   return Boolean(
     track?.previewChecked &&
     !track?.previewMissing &&
-    normalizePreviewUrl(track?.previewUrl || "")
+    normalizePreviewUrl(track?.previewUrl || "") &&
+    !isPendingWebPreviewRedirect(track?.previewUrl) &&
+    (!isReviewedCatalogSource(track.source) || trackHasConfirmedAudioPreview(track))
   );
 }
 
@@ -20677,33 +22160,62 @@ function trackHasFastListenRoute(track) {
   return trackHasPlayablePreviewExperience(track);
 }
 
-function inferNegativeFeedbackReason(track, { source = "skip" } = {}) {
-  if (!track) return "taste_mismatch";
-  const noReliableAudio =
-    !trackHasPlayablePreviewExperience(track) ||
-    Boolean(
-      track.previewChecked &&
-      track.previewMissing &&
-      !trackHasDirectSoundCloudTrack(track) &&
-      !trackHasDirectYouTubeVideo(track) &&
-      !trackHasEmbeddableBandcampTrack(track) &&
-      !trackHasDirectBandcampTrack(track)
-    );
-  const embeddedFallbackVisible =
-    Boolean(trackPreview?.classList.contains("hidden")) &&
-    (
-      Boolean(youtubePreviewWrap && !youtubePreviewWrap.classList.contains("hidden")) ||
-      Boolean(soundcloudPreviewWrap && !soundcloudPreviewWrap.classList.contains("hidden")) ||
-      Boolean(bandcampPreviewWrap && !bandcampPreviewWrap.classList.contains("hidden"))
-    );
+const MIN_DISCOVERY_AUDIBLE_SECONDS = 0.35;
+let directPreviewListening = null;
 
-  if (source === "preview_dislike" && (noReliableAudio || embeddedFallbackVisible)) {
-    return "preview_issue";
+function resetDirectPreviewListeningInterval() {
+  if (directPreviewListening) directPreviewListening.lastPlayedSeconds = null;
+}
+
+function sampleDirectPreviewListening() {
+  const track = currentRecommendation;
+  const audio = trackPreview;
+  const renderToken = recommendationPreviewRenderToken;
+  const source = audio?.currentSrc || "";
+  if (!track || !audio || !source || source !== audio.src || audio.paused || audio.seeking || audio.muted ||
+    audio.volume <= 0.001 || audio.readyState < 2 || track.artistPreviewFallback ||
+    !trackPreviewElementMatchesTrack(track) || audio.dataset.previewRenderToken !== String(renderToken) ||
+    !activePlaybackMatches({ type: "preview", player: audio }) || activePlayback.state !== "playing") {
+    resetDirectPreviewListeningInterval();
+    return;
   }
-  if ((source === "novelty_not_yet" || source === "skip") && noReliableAudio && embeddedFallbackVisible) {
-    return "preview_issue";
+  if (directPreviewListening?.track !== track || directPreviewListening.source !== source ||
+    directPreviewListening.renderToken !== renderToken || directPreviewListening.session !== recommendationSessionGeneration) {
+    directPreviewListening = {
+      track, source, renderToken, session: recommendationSessionGeneration, audibleSeconds: 0, lastPlayedSeconds: null
+    };
   }
-  return "taste_mismatch";
+  const evidence = directPreviewListening;
+  if (evidence.audibleSeconds >= MIN_DISCOVERY_AUDIBLE_SECONDS) return;
+  let totalPlayed = 0;
+  for (let index = 0; index < audio.played.length; index += 1) {
+    totalPlayed += audio.played.end(index) - audio.played.start(index);
+  }
+  if (evidence.lastPlayedSeconds !== null) {
+    evidence.audibleSeconds += Math.max(0, totalPlayed - evidence.lastPlayedSeconds);
+  }
+  evidence.lastPlayedSeconds = totalPlayed;
+}
+
+function hasConfirmedRecommendationListening(track) {
+  if (track && track === currentRecommendation) sampleDirectPreviewListening();
+  return Boolean(track && track === currentRecommendation && directPreviewListening?.track === track &&
+    directPreviewListening.session === recommendationSessionGeneration &&
+    directPreviewListening.renderToken === recommendationPreviewRenderToken &&
+    directPreviewListening.audibleSeconds >= MIN_DISCOVERY_AUDIBLE_SECONDS);
+}
+
+function inferNegativeFeedbackReason(track) {
+  if (hasConfirmedRecommendationListening(track)) return "taste_mismatch";
+  if (track && track === currentRecommendation &&
+    ((trackPreviewElementMatchesTrack(track) && trackPreview?.error) ||
+      (track.previewChecked && track.previewMissing && !trackHasReadyPlaybackRoute(track)))) return "preview_issue";
+  // An embedded frame, a muted play, or a loaded URL alone cannot establish listening.
+  return "unheard_pass";
+}
+
+function isTasteDislike(entry) {
+  return !["unheard_pass", "preview_issue", "preview_issue_button"].includes(entry?.source);
 }
 
 function previewPenaltyForTrack(track) {
@@ -20724,92 +22236,69 @@ function previewPenaltyForTrack(track) {
 
 function registerTrackFeedback(track, liked, options = {}) {
   if (!track) return;
-  hierarchicalStyleScoreCache.clear();
-  recordSwipeTrainingSignal(options);
-  const delta = liked ? 1 : 1.2;
+  const source = options.source || (liked ? "liked" : "disliked");
+  const reason = liked ? "" : options.reason || inferNegativeFeedbackReason(track);
+  if (RECOMMENDATION_ISSUE_REASONS.has(reason)) {
+    recordTrackDataIssue(track, reason);
+    return reason;
+  }
+  const learned = liked || reason === "taste_mismatch";
+  const heard = options.heard ?? hasConfirmedRecommendationListening(track);
+  if (learned) {
+    hierarchicalStyleScoreCache.clear();
+    recordSwipeTrainingSignal(options);
+  }
+
+  const deferEffects = options.deferEffects === true;
+  let libraryChange = "";
   if (liked) {
-    boost(adaptiveModel.likedStyles, track.style, delta);
-    boost(adaptiveModel.likedArtists, track.artist, delta);
+    boost(adaptiveModel.likedStyles, track.style, 1);
+    boost(adaptiveModel.likedArtists, track.artist, 1);
     boost(adaptiveModel.likedEnergies, track.energy, 0.6);
     registerTrackPreferenceSignal(track, 1.15);
     removeArtistIdentityFromSet(rejectedArtists, track.artist);
-    adjustTrackPreviewIssueSignal(track, options?.rewardPreview ? -0.95 : -0.45);
-    adjustPreviewReliabilitySignal(track.style, options?.rewardPreview ? 0.16 : 0.07);
-    rememberLikedTrack(track, options?.source || "liked");
-    recordDailyMusicAction(track, "like");
-    trackRecommendationEvent("track_liked", track, lastPrefs || {}, {
-      source: options?.source || "liked"
-    });
-    trackBetaReactionMilestone("track_liked", track, {
-      source: options?.source || "liked"
-    });
-    saveProgress();
-    return "liked";
-  }
-  const reason = options?.reason || inferNegativeFeedbackReason(track, { source: options?.source || "skip" });
-  rememberDislikedTrack(track, options?.source || reason || "disliked");
-  if (reason === "preview_issue") {
-    // Quando falha no preview, aprendemos a priorizar faixas com player melhor sem punir forte o gosto musical.
-    boost(adaptiveModel.dislikedStyles, track.style, 0.18);
-    boost(adaptiveModel.dislikedArtists, track.artist, 0.38);
-    boost(adaptiveModel.dislikedEnergies, track.energy, 0.12);
-    registerTrackPreferenceSignal(track, -0.38);
-    if (options?.avoidRepeatArtist !== false) {
-      addArtistIdentityToSet(rejectedArtists, track.artist);
+    if (heard) {
+      adjustTrackPreviewIssueSignal(track, options.rewardPreview ? -0.95 : -0.45);
+      adjustPreviewReliabilitySignal(track.style, options.rewardPreview ? 0.16 : 0.07);
     }
-    adjustTrackPreviewIssueSignal(track, 1);
-    adjustPreviewReliabilitySignal(track.style, -0.65);
-    trackRecommendationEvent("track_disliked", track, lastPrefs || {}, {
-      source: options?.source || reason || "disliked",
-      reason
-    });
-    trackBetaReactionMilestone("track_disliked", track, {
-      source: options?.source || reason || "disliked",
-      reason
-    });
-    saveProgress();
-    return reason;
+    if (rememberLikedTrack(track, source, { deferEffects })) libraryChange = "liked_track";
+  } else if (reason === "taste_mismatch") {
+    boost(adaptiveModel.dislikedStyles, track.style, 1.35);
+    boost(adaptiveModel.dislikedArtists, track.artist, 1.72);
+    boost(adaptiveModel.dislikedEnergies, track.energy, 0.86);
+    registerTrackPreferenceSignal(track, -1.02);
+    if (options.avoidRepeatArtist !== false) addArtistIdentityToSet(rejectedArtists, track.artist);
+    if (heard) {
+      adjustTrackPreviewIssueSignal(track, -0.65);
+      adjustPreviewReliabilitySignal(track.style, 0.08);
+    }
+    if (rememberDislikedTrack(track, source, { deferEffects })) libraryChange = "disliked_track";
+  } else {
+    if (reason === "preview_issue") {
+      adjustTrackPreviewIssueSignal(track, 1);
+      adjustPreviewReliabilitySignal(track.style, -0.65);
+    }
+    // An explicit pass can still discard the card. Its source marker keeps
+    // that Library entry from becoming musical taste during cloud restore.
+    if (source !== "preview_issue_button" &&
+      rememberDislikedTrack(track, "unheard_pass", { deferEffects })) libraryChange = "disliked_track";
   }
 
-  if (RECOMMENDATION_ISSUE_REASONS.has(reason)) {
-    // Erro de classificacao/tempo/imagem reduz confianca sem confundir com gosto musical do usuario.
-    const issueWeight = reason === "style_issue" ? 1.6 : reason === "bpm_issue" ? 1.35 : 1.1;
-    if (reason === "style_issue") boost(adaptiveModel.dislikedStyles, track.style, 0.22);
-    if (reason === "image_issue") boost(adaptiveModel.dislikedArtists, track.artist, 0.12);
-    registerTrackPreferenceSignal(track, -0.56 * issueWeight);
-    adjustTrackRecommendationIssueSignal(track, issueWeight);
-    adjustPreviewReliabilitySignal(track.style, reason === "image_issue" ? -0.08 : -0.18);
-    trackRecommendationEvent("track_disliked", track, lastPrefs || {}, {
-      source: options?.source || reason || "disliked",
-      reason
-    });
-    trackBetaReactionMilestone("track_disliked", track, {
-      source: options?.source || reason || "disliked",
-      reason
-    });
+  const generation = recommendationSessionGeneration;
+  const prefs = lastPrefs || {};
+  const finishFeedback = () => {
+    if (!recommendationSessionIsCurrent(generation)) return;
+    if (deferEffects && libraryChange) finishTrackLibraryFeedback(libraryChange);
+    if (liked) recordDailyMusicAction(track, "like");
+    const event = liked ? "track_liked" : "track_disliked";
+    const details = liked ? { source } : { source, reason };
+    trackRecommendationEvent(event, track, prefs, details);
+    if (learned) trackBetaReactionMilestone(event, track, details);
     saveProgress();
-    return reason;
-  }
-
-  boost(adaptiveModel.dislikedStyles, track.style, 1.35);
-  boost(adaptiveModel.dislikedArtists, track.artist, 1.72);
-  boost(adaptiveModel.dislikedEnergies, track.energy, 0.86);
-  registerTrackPreferenceSignal(track, -1.02);
-  if (options?.avoidRepeatArtist !== false) {
-    addArtistIdentityToSet(rejectedArtists, track.artist);
-  }
-  adjustTrackPreviewIssueSignal(track, -0.65);
-  adjustPreviewReliabilitySignal(track.style, 0.08);
-  trackRecommendationEvent("track_disliked", track, lastPrefs || {}, {
-    source: options?.source || reason || "disliked",
-    reason
-  });
-  trackBetaReactionMilestone("track_disliked", track, {
-    source: options?.source || reason || "disliked",
-    reason
-  });
-  saveProgress();
-  return reason;
+  };
+  if (deferEffects) schedulePostBootIdleTask(finishFeedback, { delayMs: 180, timeoutMs: 5000 });
+  else finishFeedback();
+  return liked ? "liked" : reason;
 }
 
 function collectSuppressedArtistsFromAdaptiveModel() {
@@ -21407,7 +22896,7 @@ function buildCatalogGenreAudit({ sampleLimit = 80 } = {}) {
       return;
     }
 
-    if (!artistAllowedForStyle(style, track.artist)) {
+    if (!artistAllowedForStyle(style, track.artist, track)) {
       registerIssue(track, "artist_not_allowed_for_style", "Artist/override/whitelist rule rejected this style.");
     }
     if (!labelAllowedForStyle(style, track.label)) {
@@ -21503,13 +22992,20 @@ function resolveTrackDurationSeconds(track) {
 
 function isTrackEligibleForRecommendation(track) {
   if (!track) return false;
+  if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
+    return Boolean(authorizedPreviewUrl(track)) && !trackBlockedForStyle(track.style, track);
+  }
+  if (isReviewedCatalogSource(track.source)) {
+    return Boolean(reviewedCatalogRecording(track)) && !trackBlockedForStyle(track.style, track) &&
+      bpmFitsStyle(track.style, Number(track.bpmExact)) && trackHasPlayablePreviewExperience(track);
+  }
   applyCuratedTrackMetadata(track);
   if (!track.style || !track.artist || !track.song) return false;
   if (isLikelyChannelStyleArtistName(track.artist)) return false;
   if (isLikelyGeneratedTrackTitle(track.song)) return false;
   const trustedCurated = isTrustedCuratedCatalogTrack(track);
   if (track.existenceVerified === false && !trustedCurated) return false;
-  if (!artistAllowedForStyle(track.style, track.artist)) return false;
+  if (!artistAllowedForStyle(track.style, track.artist, track)) return false;
   if (!labelAllowedForStyle(track.style, track.label)) return false;
   if (trackBlockedForStyle(track.style, track)) return false;
   if (hasTrackStyleSignalConflict(track.style, track)) return false;
@@ -21534,7 +23030,7 @@ function isTrackEligibleForRecommendation(track) {
       artist: track.artist,
       label: track.label,
       durationSec: resolveTrackDurationSeconds(track)
-    });
+    }, track);
     if (invalidDynamic) return false;
   }
   return true;
@@ -22319,6 +23815,24 @@ async function loadApiHealthPanel({ force = false } = {}) {
   }
 }
 
+function trackAppleRecordingId(track = {}) {
+  const recordingId = catalogTrackMetadataText(track, "recording_id");
+  return recordingId.match(/^apple_music:([1-9]\d{0,19})$/)?.[1] || "";
+}
+
+function appleMusicRecordingLink(track) {
+  const source = reviewedCatalogHttpsUrl(catalogTrackMetadataText(track, "source_url") || track?.sourceUrl);
+  if (source?.hostname !== "music.apple.com") return "";
+  const path = source.pathname.match(/^\/[a-z]{2}\/(album|song)\/(?:[^/]+\/)?([1-9]\d{0,19})\/?$/);
+  if (!path) return "";
+  const exactId = trackAppleRecordingId(track);
+  const sourceId = path[1] === "song" ? path[2] : source.searchParams.get("i") || "";
+  if (!/^[1-9]\d{0,19}$/.test(sourceId) || (exactId && sourceId !== exactId)) return "";
+  source.hash = "";
+  source.search = path[1] === "album" ? `?i=${sourceId}` : "";
+  return source.href;
+}
+
 function trackMetadataApiCacheKey(track = {}) {
   const baseKey = recommendationTrackKey(track) || normalize(`${track?.artist || ""}::${track?.song || track?.title || ""}`);
   const deezerId = String(
@@ -22327,6 +23841,8 @@ function trackMetadataApiCacheKey(track = {}) {
     catalogTrackMetadataText(track, "deezerTrackId") ||
     ""
   ).trim();
+  const appleId = trackAppleRecordingId(track);
+  if (appleId) return `${baseKey}::apple:${appleId}::duration:${trackDurationSecondsForApi(track)}`;
   return deezerId ? `${baseKey}::dz:${normalize(deezerId)}` : baseKey;
 }
 
@@ -22353,12 +23869,14 @@ function trackReleaseYearForApi(track = {}) {
   return match ? Number(match[0]) : 0;
 }
 
-async function fetchTrackMetadataFromApi(track) {
+async function fetchTrackMetadataFromApi(track, { forceLookup = false, timeoutMs = FAST_OPTIONAL_API_TIMEOUT_MS } = {}) {
   if (!track?.artist || !track?.song) return null;
   const endpoint = resolveMusicApiEndpoint("SONIC_TRACK_METADATA_API_URL", "/api/track-metadata");
   if (!endpoint) return null;
   const cacheKey = trackMetadataApiCacheKey(track);
-  if (cacheKey && trackMetadataApiCache.has(cacheKey)) return trackMetadataApiCache.get(cacheKey);
+  const cached = cacheKey ? trackMetadataApiCache.get(cacheKey) : null;
+  if (!forceLookup && cached && normalizePreviewUrl(cached.previewUrl)) return cached;
+  if (cacheKey) trackMetadataApiCache.delete(cacheKey);
 
   try {
     const response = await fetchWithTimeout(endpoint, {
@@ -22371,26 +23889,27 @@ async function fetchTrackMetadataFromApi(track) {
         artist: track.artist || "",
         song: track.song || track.title || "",
         style: track.style || "",
-        album: coverArtReleaseName(track),
+        album: trackAppleRecordingId(track) ? "" : coverArtReleaseName(track),
         durationSec: trackDurationSecondsForApi(track),
         releaseYear: trackReleaseYearForApi(track),
+        itunesTrackId: trackAppleRecordingId(track),
         deezerTrackId:
           track.deezerTrackId ||
           catalogTrackMetadataText(track, "deezer_track_id") ||
           catalogTrackMetadataText(track, "deezerTrackId") ||
           ""
       })
-    }, FAST_OPTIONAL_API_TIMEOUT_MS);
+    }, Math.max(120, Number(timeoutMs) || FAST_OPTIONAL_API_TIMEOUT_MS));
     if (!response.ok) {
-      if (cacheKey) trackMetadataApiCache.set(cacheKey, null);
       return null;
     }
     const payload = await response.json();
     const result = payload?.best || null;
-    if (cacheKey) trackMetadataApiCache.set(cacheKey, result);
+    const appleId = trackAppleRecordingId(track);
+    if (appleId && result && (result.source !== "itunes" || String(result.id) !== appleId)) return null;
+    if (cacheKey && result && normalizePreviewUrl(result.previewUrl)) trackMetadataApiCache.set(cacheKey, result);
     return result;
   } catch (_err) {
-    if (cacheKey) trackMetadataApiCache.set(cacheKey, null);
     return null;
   }
 }
@@ -22974,6 +24493,20 @@ async function fetchSoundCloudTracksByStyle(style, artist = "", options = {}) {
   return tracks;
 }
 
+function normalizeImportedListeningMetadata(vocals = "", context = []) {
+  const normalizedVocals = normalizeRecommendationPrefs({ vocals: typeof vocals === "string" ? vocals : "" }).vocals;
+  let contexts = context;
+  if (typeof contexts === "string") {
+    try { contexts = JSON.parse(contexts); } catch { contexts = contexts.split(/[;,|]/); }
+  }
+  if (!Array.isArray(contexts)) contexts = [];
+  return {
+    vocals: normalizedVocals || "unknown",
+    context: Array.from(new Set(contexts.filter(value => typeof value === "string").map(value => normalizeRecommendationPrefs({ context: value }).context).filter(Boolean))),
+    listeningMetadataVersion: 1
+  };
+}
+
 function addDynamicTrackToCatalog({
   style,
   song,
@@ -22987,6 +24520,8 @@ function addDynamicTrackToCatalog({
   artistCountry = "",
   artistGenre = "",
   artistProfileHint = "",
+  vocals = "",
+  context = [],
   artistBio = "",
   labelBio = "",
   bandcampUrl = "",
@@ -23014,6 +24549,15 @@ function addDynamicTrackToCatalog({
   const artistName = (artist || "").trim();
   const songName = (song || "").trim();
   if (!artistName || !songName) return false;
+  const reviewed = reviewedCatalogRecording({
+    style, artist: artistName, song: songName, source, bpmExact, catalogMetadata,
+    bandcampTrackId, bandcampTrackUrl, soundcloudTrackUrl
+  });
+  if (isReviewedCatalogSource(source) && !reviewed) return false;
+  const recordingIdentity = { style, artist: artistName, song: songName, source, bpmExact, catalogMetadata, sourceTags, bandcampTrackUrl, bandcampTrackId };
+  const incomingProof = reviewedRecordingStyleProof(recordingIdentity);
+  if (REVIEWED_EXACT_APPLE_STYLES.has(style) && sourceTags.includes("reviewed_recording_style_v27") &&
+      (!incomingProof?.applePreviewAsset || !reviewedPublisherApplePreviewMatches(incomingProof, previewUrl))) return false;
   const curatedInput = applyCuratedTrackMetadata({
     artist: artistName,
     song: songName,
@@ -23025,7 +24569,7 @@ function addDynamicTrackToCatalog({
   artistGenre = curatedInput.artistGenre || artistGenre;
   artistProfileHint = curatedInput.artistProfileHint || artistProfileHint;
   if (trackBlockedForStyle(style, { artist: artistName, song: songName })) return false;
-  if (hasTrackStyleSignalConflict(style, {
+  if (!reviewed && hasTrackStyleSignalConflict(style, {
     artist: artistName,
     song: songName,
     label,
@@ -23040,26 +24584,54 @@ function addDynamicTrackToCatalog({
     bpmExact,
     style
   })) return false;
-  if (isLikelyChannelStyleArtistName(artistName)) return false;
-  if (isLikelyGeneratedTrackTitle(songName)) return false;
-  if (!artistAllowedForStyle(style, artistName)) return false;
-  if (isDynamicSource(source) && requiresSeedAnchorForDynamicStyle(style) && !artistSeedAnchoredForStyle(style, artistName)) return false;
+  if (!reviewed && isLikelyChannelStyleArtistName(artistName)) return false;
+  if (!reviewed && isLikelyGeneratedTrackTitle(songName)) return false;
+  if (!reviewed && !artistAllowedForStyle(style, artistName, recordingIdentity)) return false;
+  if (!reviewed && isDynamicSource(source) && requiresSeedAnchorForDynamicStyle(style) && !artistSeedAnchoredForStyle(style, artistName)) return false;
 
   const rawLabel = String(label || "").trim();
   const labelLooksGenreDescriptor = isLikelyGenreDescriptorEntity(rawLabel);
   if (isDynamicSource(source) && familyOf(style) === "psytrance" && labelLooksGenreDescriptor) return false;
 
   const cleanLabel = sanitizeLabel(rawLabel, artistName, songName);
-  if (!labelAllowedForStyle(style, cleanLabel)) return false;
+  if (!reviewed && !labelAllowedForStyle(style, cleanLabel)) return false;
 
   const key = normalize(`${artistName}::${songName}`);
-  if (existingKeys.has(key)) return false;
-
   const bpmNumber = Number(bpmExact) || 0;
   if (requiresExactBpmForDynamic(style, source) && !bpmNumber) return false;
   if (bpmNumber && !bpmFitsStyle(style, bpmNumber)) return false;
   const fineStyleNeedsVerifiedTrack = dynamicFineStyleNeedsVerifiedTrack(style, source);
   if (fineStyleNeedsVerifiedTrack && !bpmNumber) return false;
+
+  let reviewedReplacementIndex = -1;
+  let preferredCatalogTrack = null;
+  if (existingKeys.has(key)) {
+    const exactIndex = catalog.findIndex(track => recommendationTrackKey(track) === key && canonicalArtistIdentity(track.artist) === canonicalArtistIdentity(artistName) && normalize(track.song) === normalize(songName));
+    const existing = catalog[exactIndex];
+    if (exactIndex >= 0 && (reviewed || incomingProof) && !reviewedRecordingStyleProof(existing) && !reviewedCatalogRecording(existing)) {
+      reviewedReplacementIndex = exactIndex;
+    } else if (existing?.style === style && (reviewed || source.startsWith("dynamic_dataset_local_runtime_"))) {
+      const currentIds = catalogTrackRecordingIds(existing);
+      const incomingId = catalogTrackRecordingIds(recordingIdentity)[0];
+      if (currentIds.length && incomingId && !currentIds.includes(incomingId)) preferredCatalogTrack = existing;
+    }
+    if (reviewedReplacementIndex < 0 && !preferredCatalogTrack) {
+      const incoming = normalizeImportedListeningMetadata(vocals, context);
+      let updated = false;
+      if (existing?.listeningMetadataVersion === 1) {
+        if (existing.vocals === "unknown" && incoming.vocals !== "unknown") {
+          existing.vocals = incoming.vocals;
+          updated = true;
+        }
+        if (!existing.context?.length && incoming.context.length) {
+          existing.context = incoming.context;
+          updated = true;
+        }
+      }
+      if (updated) saveDynamicCatalogCache();
+      return false;
+    }
+  }
 
   const fallbackBpm = Math.round((STYLE_BPM_RULES[style]?.min + STYLE_BPM_RULES[style]?.max || 130) / 2);
   const duration = Number(durationSec) || 0;
@@ -23085,12 +24657,15 @@ function addDynamicTrackToCatalog({
   const hasDirectYoutube = isDirectYouTubeUrl(safeYoutubeTrackUrl) || isDirectYouTubeUrl(safeYoutubeUrl);
   const hasDirectSoundcloud = isDirectSoundCloudTrackUrl(safeSoundcloudTrackUrl) || isDirectSoundCloudTrackUrl(safeSoundcloudUrl);
   const hasBandcampPreview = Boolean(safeBandcampTrackId || safeBandcampTrackUrl || safeBandcampUrl);
-  const hasRefreshablePreview = Boolean(safeDeezerTrackId);
+  const hasRefreshablePreview = Boolean(safeDeezerTrackId || trackAppleRecordingId({ catalogMetadata: safeCatalogMetadata }));
   const hasPlayableFallback = Boolean(hasDirectYoutube || hasDirectSoundcloud || hasBandcampPreview);
-  if (isLikelyCompilationEntry({ song: songName, artist: artistName, label: cleanLabel, durationSec: duration })) return false;
+  if (!reviewed && isLikelyCompilationEntry({ song: songName, artist: artistName, label: cleanLabel, durationSec: duration }, recordingIdentity)) return false;
   const durationText = duration > 0
     ? `${String(Math.floor(duration / 60)).padStart(2, "0")}:${String(duration % 60).padStart(2, "0")}`
     : "06:00";
+  const publisherCheckedRecording = Boolean(incomingProof) || sourceTags.some((tag) => [
+    "electronic_artist_diversity_v24", "electronic_editorial_v24", "electronic_label_v24", "electronic_label_recordings_v25", "reviewed_recording_style_v26", "full_on_night_recordings_v26"
+  ].includes(tag));
 
   const hydratedTrack = {
     style,
@@ -23099,9 +24674,8 @@ function addDynamicTrackToCatalog({
     label: cleanLabel,
     bpm: mapBpmToRange(bpmNumber || fallbackBpm),
     bpmExact: bpmNumber || undefined,
-    energy: energyFromBpm(bpmNumber || fallbackBpm),
-    vocals: "instrumental",
-    context: ["peak", "treino", "estrada", "after", "foco", "trabalho", "warmup"],
+    energy: reviewed || publisherCheckedRecording ? "unknown" : energyFromBpm(bpmNumber || fallbackBpm),
+    ...normalizeImportedListeningMetadata(vocals, context),
     vibe: `Garimpei esta faixa porque ela conversa bem com ${styleLabelByValue(style)} e pode abrir um caminho novo no seu gosto.`,
     spotifyUrl: safeSpotifyUrl || `https://open.spotify.com/search/${encodeURIComponent(`track:"${songName}" artist:"${artistName}"`)}`,
     spotifyTrackUrl: safeSpotifyTrackUrl,
@@ -23146,16 +24720,25 @@ function addDynamicTrackToCatalog({
     source
   };
 
-  catalog.push(hydratedTrack);
+  if (preferredCatalogTrack) {
+    // Keep exact replay of a second edition independent of discovery's deduped pool.
+    retainAlternateCatalogRecording(hydratedTrack, preferredCatalogTrack);
+    return false;
+  }
+  if (reviewedReplacementIndex >= 0) {
+    retainAlternateCatalogRecording(catalog[reviewedReplacementIndex], hydratedTrack);
+    catalog.splice(reviewedReplacementIndex, 1, hydratedTrack);
+  } else catalog.push(hydratedTrack);
   existingKeys.add(key);
   TRACK_METADATA[`${songName}|${artistName}`] = {
     releaseDate,
-    duration: durationText,
+    duration: publisherCheckedRecording && !duration ? "—" : durationText,
     musicalKey: "N/A",
     catalogRef: `${source.toUpperCase().slice(0, 4)}-${style.toUpperCase().slice(0, 5)}`
   };
 
-  return true;
+  if (reviewedReplacementIndex >= 0) saveDynamicCatalogCache();
+  return reviewedReplacementIndex < 0;
 }
 
 function injectLocalTrackSeedBoost() {
@@ -23532,12 +25115,13 @@ function styleBpmShortLabel(style = "") {
 }
 
 function swipeDiscoveryRailStyles({ expanded = swipeStyleRailExpanded } = {}) {
-  const availableStyles = new Set(getAllSelectableStyles());
+  const selectableStyles = getAllSelectableStyles();
+  const availableStyles = new Set(selectableStyles);
   const priorityStyles = SWIPE_DISCOVERY_STYLE_DECK.filter((style) => availableStyles.has(style));
   const prioritySet = new Set(priorityStyles);
   const activeStyle = styleEl?.value || "";
   const activeFamily = familyOf(activeStyle);
-  const remainingStyles = getAllSelectableStyles().filter((style) => style && !prioritySet.has(style));
+  const remainingStyles = selectableStyles.filter((style) => !prioritySet.has(style));
   const allStyles = [activeStyle, ...priorityStyles, ...remainingStyles]
     .filter(Boolean)
     .filter((style, index, list) => list.indexOf(style) === index);
@@ -23558,11 +25142,48 @@ function swipeDiscoveryRailStyles({ expanded = swipeStyleRailExpanded } = {}) {
 }
 
 function renderSwipeStyleRail() {
+  renderDiscoveryFilterSummary();
+  const selectedStyle = styleEl?.value || "";
+  renderStyleSelectionCoverage(selectedStyle);
   if (!swipeStyleRail) return;
-  const styles = swipeDiscoveryRailStyles();
+  const search = document.getElementById("swipeStyleSearch");
+  const toggle = document.getElementById("swipeStyleToggle");
+  const selection = document.getElementById("swipeStyleSelection");
+  const status = document.getElementById("swipeStyleSearchStatus");
+  const terms = swipeStyleSearchKey(search?.value).split(" ").filter(Boolean);
   const allStyles = swipeDiscoveryRailStyles({ expanded: true });
-  swipeStyleRail.innerHTML = "";
+  const browsing = swipeStyleRailExpanded || terms.length > 0;
+  const styles = browsing
+    ? allStyles.filter(style => {
+      const name = swipeStyleSearchKey(styleLabelByValue(style));
+      const key = swipeStyleSearchKey(style);
+      return terms.every(term => name.includes(term) || key.includes(term));
+    })
+    : swipeDiscoveryRailStyles();
+  const focusedStyle = swipeStyleRail.contains(document.activeElement)
+    ? document.activeElement.dataset.swipeStyle
+    : "";
+  const buttons = document.createDocumentFragment();
+  let focusedButton = null;
+  swipeStyleRail.classList.toggle("is-browsing", browsing);
   swipeStyleRail.setAttribute("aria-label", t("swipeStyleRailAria"));
+  if (search) search.placeholder = t("swipeStyleSearchPlaceholder");
+  setText("#swipeStyleSearchLabel", t("swipeStyleSearchLabel"));
+  if (toggle) {
+    const toggleCopy = terms.length ? "swipeStyleClearSearch" : browsing ? "swipeShowFocusedStyles" : "swipeShowAllStyles";
+    toggle.textContent = t(toggleCopy, { count: allStyles.length });
+    toggle.setAttribute("aria-expanded", String(browsing));
+  }
+  if (selection) selection.hidden = !selectedStyle;
+  if (selectedStyle) {
+    setText("#swipeStyleSelectedLabel", t("swipeStyleSelected", { style: styleLabelByValue(selectedStyle) }));
+    setText("#swipeStyleClear", t("swipeStyleClear"));
+  }
+  if (status) {
+    const message = !terms.length ? "" : !styles.length ? t("swipeStyleNoResults")
+      : t(styles.length === 1 ? "swipeStyleOneResult" : "swipeStyleResultCount", { count: styles.length });
+    if (status.textContent !== message) status.textContent = message;
+  }
 
   styles.forEach((style) => {
     const button = document.createElement("button");
@@ -23570,8 +25191,9 @@ function renderSwipeStyleRail() {
     button.className = "swipe-style-pill";
     button.dataset.swipeStyle = style;
     button.dataset.swipeFamily = familyOf(style);
-    button.setAttribute("aria-pressed", styleEl?.value === style ? "true" : "false");
-    if (styleEl?.value === style) button.classList.add("active");
+    button.disabled = recommendationRunBusy;
+    button.setAttribute("aria-pressed", String(selectedStyle === style));
+    if (focusedStyle === style) focusedButton = button;
 
     const label = document.createElement("span");
     label.textContent = styleLabelByValue(style);
@@ -23580,28 +25202,120 @@ function renderSwipeStyleRail() {
     meta.textContent = [styleBpmShortLabel(style), familyLabel].filter(Boolean).join(" • ");
 
     button.append(label, meta);
-    swipeStyleRail.appendChild(button);
+    buttons.appendChild(button);
   });
 
-  if (allStyles.length > SWIPE_STYLE_RAIL_COMPACT_LIMIT) {
-    const toggle = document.createElement("button");
-    toggle.type = "button";
-    toggle.className = "swipe-style-pill swipe-style-toggle";
-    toggle.dataset.swipeStyleToggle = swipeStyleRailExpanded ? "compact" : "all";
-    toggle.setAttribute("aria-expanded", swipeStyleRailExpanded ? "true" : "false");
+  swipeStyleRail.hidden = !styles.length;
+  swipeStyleRail.replaceChildren(buttons);
+  if (focusedStyle) (focusedButton || search)?.focus({ preventScroll: true });
+}
 
-    const label = document.createElement("span");
-    label.textContent = swipeStyleRailExpanded
-      ? t("swipeShowFocusedStyles")
-      : t("swipeShowAllStyles", { count: allStyles.length });
-    const meta = document.createElement("small");
-    meta.textContent = swipeStyleRailExpanded
-      ? t("swipeDeckKicker")
-      : `${styles.length}/${allStyles.length}`;
+function swipeStyleSearchKey(value = "") {
+  return String(value).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
 
-    toggle.append(label, meta);
-    swipeStyleRail.appendChild(toggle);
+function discoveryFilterControls() {
+  return { style: styleEl, context: contextEl, energy: energyEl, bpm: bpmEl, vocals: vocalsEl };
+}
+
+function discoveryFilterSummaryCopy() {
+  return {
+    title: sonicTinyCopy("Filtros da próxima faixa", "Next track filters", "Filtros de la próxima pista"),
+    clear: sonicTinyCopy("Limpar filtros", "Clear filters", "Limpiar filtros"),
+    empty: sonicTinyCopy("Exploração livre. Ajuste a descoberta quando quiser uma direção.", "Open discovery. Tune your filters whenever you want a direction.", "Exploración libre. Ajusta los filtros cuando quieras una dirección."),
+    hint: sonicTinyCopy("Você escolhe o que manter para a próxima faixa.", "Choose what to keep for your next track.", "Elige qué mantener para la próxima pista."),
+    removed: sonicTinyCopy("Filtro removido. A mudança vale para a próxima faixa.", "Filter removed. The change applies to your next track.", "Filtro eliminado. El cambio se aplica a la próxima pista."),
+    cleared: sonicTinyCopy("Filtros limpos. Seu histórico e aprendizado continuam guardados.", "Filters cleared. Your history and learned preferences are kept.", "Filtros borrados. Tu historial y tus preferencias aprendidas se conservan."),
+    remove: sonicTinyCopy("Remover", "Remove", "Quitar"),
+    fields: {
+      style: sonicTinyCopy("Subgênero", "Subgenre", "Subgénero"),
+      context: sonicTinyCopy("Momento", "Moment", "Momento"),
+      energy: sonicTinyCopy("Energia", "Energy", "Energía"),
+      bpm: "BPM",
+      vocals: sonicTinyCopy("Vocal", "Vocals", "Voz")
+    }
+  };
+}
+
+function renderDiscoveryFilterSummary() {
+  const summary = document.getElementById("discoveryFilterSummary");
+  const chips = document.getElementById("discoveryFilterChips");
+  if (!summary || !chips) return;
+  const copy = discoveryFilterSummaryCopy();
+  const controls = discoveryFilterControls();
+  const busy = Boolean(recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy);
+  const focusedField = chips.contains(document.activeElement)
+    ? document.activeElement.closest("[data-discovery-filter]")?.dataset.discoveryFilter : "";
+  const fragment = document.createDocumentFragment();
+  let count = 0;
+  for (const [field, control] of Object.entries(controls)) {
+    const value = String(control?.value || "");
+    if (!value) continue;
+    const label = field === "style" ? styleLabelByValue(value)
+      : field === "bpm" ? value.replace(/-/g, "–")
+      : Array.from(control.options || []).find(option => option.value === value)?.textContent || value;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "discovery-filter-chip";
+    button.dataset.discoveryFilter = field;
+    button.disabled = busy;
+    button.setAttribute("aria-label", `${copy.remove} ${copy.fields[field]}: ${label}`);
+    const fieldLabel = document.createElement("small");
+    fieldLabel.textContent = copy.fields[field];
+    const valueLabel = document.createElement("span");
+    valueLabel.textContent = label;
+    const dismiss = document.createElement("span");
+    dismiss.className = "discovery-filter-dismiss";
+    dismiss.setAttribute("aria-hidden", "true");
+    dismiss.textContent = "×";
+    button.append(fieldLabel, valueLabel, dismiss);
+    fragment.appendChild(button);
+    count += 1;
   }
+  chips.replaceChildren(fragment);
+  chips.hidden = count === 0;
+  summary.dataset.hasFilters = String(count > 0);
+  summary.setAttribute("aria-busy", String(busy));
+  setText("#discoveryFilterTitle", copy.title);
+  setText("#discoveryFilterHint", count ? copy.hint : copy.empty);
+  const clear = document.getElementById("discoveryFilterClear");
+  if (clear) {
+    clear.textContent = copy.clear;
+    clear.hidden = count === 0;
+    clear.disabled = busy;
+  }
+  if (focusedField) chips.querySelector(`[data-discovery-filter="${focusedField}"]`)?.focus({ preventScroll: true });
+}
+
+function removeDiscoveryFilter(field = "") {
+  if (recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy) return false;
+  const controls = discoveryFilterControls();
+  const fields = field === "all" ? Object.keys(controls) : Object.hasOwn(controls, field) ? [field] : [];
+  if (!fields.length || !fields.some(key => controls[key]?.value)) return false;
+  const summary = document.getElementById("discoveryFilterSummary");
+  const restoreFocus = summary?.contains(document.activeElement);
+  const activeFields = Object.keys(controls).filter(key => controls[key]?.value);
+  const removedIndex = activeFields.indexOf(field);
+  fields.forEach(key => {
+    if (!controls[key]) return;
+    controls[key].value = "";
+    controls[key].dispatchEvent(new Event("change", { bubbles: true }));
+  });
+  // Feedback and "another similar" must use the remaining explicit filters,
+  // while the current recording and its audio continue unchanged.
+  if (lastPrefs) lastPrefs = prefsFromManualControls();
+  savePreferences();
+  renderDiscoveryFilterSummary();
+  const status = document.getElementById("discoveryFilterStatus");
+  if (status) status.textContent = discoveryFilterSummaryCopy()[field === "all" ? "cleared" : "removed"];
+  if (restoreFocus) {
+    const remaining = activeFields.filter(key => controls[key]?.value);
+    const nextField = remaining[Math.min(Math.max(removedIndex, 0), remaining.length - 1)];
+    const next = nextField && document.querySelector(`[data-discovery-filter="${nextField}"]`);
+    (next || document.getElementById("discoverFiltersBtn"))?.focus({ preventScroll: true });
+  }
+  return true;
 }
 
 async function hydrateCatalogUntilCoverage(style, maxPasses = COVERAGE_MAX_PASSES) {
@@ -23623,24 +25337,18 @@ async function warmupCatalogInBackground() {
     .filter((style, index, list) => list.indexOf(style) === index)
     .slice(0, BACKGROUND_WARMUP_STYLE_LIMIT);
 
-  for (const style of styles) {
-    if (swipeInteractionActive() || recommendationRunBusy) {
+  try {
+    for (const style of styles) {
+      if (swipeInteractionActive() || recommendationRunBusy) {
+        await waitForExternalDatasetIdleSlot();
+        if (swipeInteractionActive() || recommendationRunBusy) continue;
+      }
+      await hydrateCatalogUntilCoverage(style, 2);
       await waitForExternalDatasetIdleSlot();
-      if (swipeInteractionActive() || recommendationRunBusy) continue;
     }
-    const stats = await hydrateCatalogUntilCoverage(style, 2);
-    if (feedbackMessage && style === (styleEl?.value || "")) {
-      feedbackMessage.textContent = t("catalogUpdateProgress", {
-        style: styleLabelByValue(style),
-        tracks: stats.tracks,
-        artists: stats.artists
-      });
-    }
-    await waitForExternalDatasetIdleSlot();
+  } finally {
+    catalogWarmupRunning = false;
   }
-
-  catalogWarmupRunning = false;
-  showToast(t("warmupCatalogToast"));
 }
 
 function soundCloudPreviewUrlFromRow(row) {
@@ -23740,6 +25448,7 @@ function isTrustedSoundCloudMatch(candidate) {
 }
 
 function applySoundCloudMatchToTrack(track, candidate, { requirePreview = false, requireDirect = false } = {}) {
+  if (isReviewedCatalogSource(track?.source)) return false;
   if (!track || !isTrustedSoundCloudMatch(candidate)) return false;
   if (requirePreview && !candidate.previewUrl) return false;
   if (requireDirect && !candidate.directUrl) return false;
@@ -23775,6 +25484,9 @@ async function refreshSoundCloudPreviewForTrack(track, { force = false } = {}) {
 }
 
 async function resolveSoundCloudEmbedForTrack(track, { force = false } = {}) {
+  if (isReviewedCatalogSource(track?.source)) return Boolean(reviewedCatalogRecording(track)?.soundcloudTrackId);
+  if (catalogRecordingPlayback.has(track)) return trackHasDirectSoundCloudTrack(track);
+  if (reviewedExactAppleProof(track)) return false;
   if (!track?.style || !track?.artist || !track?.song) return false;
   if (trackHasDirectSoundCloudTrack(track)) {
     track.soundcloudVerified = true;
@@ -23791,16 +25503,39 @@ async function resolveSoundCloudEmbedForTrack(track, { force = false } = {}) {
 }
 
 async function resolvePreviewForTrack(track, { forceLookup = false } = {}) {
+  if (track?.source === AUTHORIZED_PREVIEW_SOURCE) return authorizedPreviewUrl(track);
   if (!track) return;
+  if (isReviewedCatalogSource(track.source)) {
+    const reviewed = reviewedCatalogRecording(track);
+    track.existenceVerified = Boolean(reviewed);
+    track.previewChecked = true;
+    track.previewUrl = normalizePreviewUrl(reviewed?.previewUrl);
+    track.previewMissing = !track.previewUrl;
+    return;
+  }
+  const replayId = catalogRecordingPlayback.get(track);
+  if (replayId) {
+    const [provider, id] = replayId.split(":");
+    const apiSource = ({ apple_music: "itunes", deezer: "deezer" })[provider];
+    if (apiSource && (forceLookup || !previewCandidatesForTrack(track).length)) {
+      const match = await fetchTrackMetadataFromApi(track, { forceLookup });
+      if (match?.source === apiSource && String(match.id) === id) promotePreviewCandidate(track, match.previewUrl);
+    }
+    track.previewUrl = previewCandidatesForTrack(track)[0] || "";
+    track.previewChecked = true;
+    track.previewMissing = !track.previewUrl && !trackHasExternalPlayableFallback(track);
+    return;
+  }
   const trustedSlambient = isTrustedSlambientCatalogTrack(track);
   const trustedCurated = isTrustedCuratedCatalogTrack(track);
   if (trustedCurated && track.existenceVerified === false && hasReliableBpmForTrack(track)) {
     track.existenceVerified = true;
   }
   if (trustedSlambient) normalizeTrustedSlambientCatalog();
+  const publisherProof = reviewedExactAppleProof(track);
   const rawPreviewUrl = String(track.previewUrl || "").trim();
   const previewExpired = Boolean(rawPreviewUrl && previewUrlIsExpired(rawPreviewUrl, 0));
-  const currentPreview = normalizePreviewUrl(rawPreviewUrl);
+  const currentPreview = publisherProof?.applePreviewAsset ? previewCandidatesForTrack(track)[0] || "" : normalizePreviewUrl(rawPreviewUrl);
   if (currentPreview) {
     track.previewUrl = currentPreview;
     registerPreviewCandidate(track, currentPreview);
@@ -23816,7 +25551,7 @@ async function resolvePreviewForTrack(track, { forceLookup = false } = {}) {
   let foundEvidence = Boolean(currentPreview);
   const strictStyle = hasStrictWhitelist(track.style) || STRICT_ARTIST_MATCH_STYLES.has(track.style);
   const minConfidence = track.style === "slambient" ? 0.97 : strictStyle ? 0.94 : 0.9;
-  const deezerLookupAllowed = COMPLIANCE_CONFIG.clientDeezerEnabled === true;
+  const deezerLookupAllowed = !trackAppleRecordingId(track) && COMPLIANCE_CONFIG.clientDeezerEnabled === true;
   const ensureTrackMetadata = (releaseDate = "", durationSec = 0, catalogRef = "", sourceInfo = {}) => {
     const current = TRACK_METADATA[`${track.song}|${track.artist}`] || {};
     const duration =
@@ -23844,6 +25579,7 @@ async function resolvePreviewForTrack(track, { forceLookup = false } = {}) {
 
   const applyTrackMetadataApiMatch = (match = null) => {
     if (!match) return false;
+    if (publisherProof?.applePreviewAsset && !reviewedPublisherApplePreviewMatches(publisherProof, match.previewUrl)) return false;
     const candidateTitle = match.song || match.title || "";
     const confidence = Number(match.confidenceScore) || titleConfidence(track.song, candidateTitle);
     if (!candidateTitle || confidence < minConfidence || !strictTitleMatch(track.song, candidateTitle)) return false;
@@ -23873,7 +25609,7 @@ async function resolvePreviewForTrack(track, { forceLookup = false } = {}) {
       track.coverArtSource = trackMetadataSourceLabel(match) || (match.source === "deezer" ? "Deezer" : "iTunes");
       if (currentRecommendation === track) renderTopSwipeArtwork(track);
     }
-    if (bpmExact) {
+    if (bpmExact && !publisherProof?.applePreviewAsset) {
       track.bpmExact = bpmExact;
       track.bpm = mapBpmToRange(track.bpmExact);
       if (!track.energy) track.energy = energyFromBpm(track.bpmExact);
@@ -23962,9 +25698,20 @@ async function resolvePreviewForTrack(track, { forceLookup = false } = {}) {
   }
 
   try {
-    applyTrackMetadataApiMatch(await fetchTrackMetadataFromApi(track));
+    applyTrackMetadataApiMatch(await fetchTrackMetadataFromApi(track, { forceLookup }));
   } catch (_err) {
     // Optional server-side metadata enrichment; local catalog still works without it.
+  }
+
+  if (trackAppleRecordingId(track)) {
+    // This recording was verified by its provider ID. Text searches must not
+    // silently replace it with another release or remix when refresh fails.
+    const candidates = previewCandidatesForTrack(track);
+    track.previewUrl = candidates[0] || "";
+    track.previewChecked = true;
+    track.previewMissing = candidates.length === 0;
+    track.previewLookupAttempted = true;
+    return;
   }
 
   if (deezerLookupAllowed) {
@@ -24170,7 +25917,7 @@ const I18N = {
     authGoogleBtn: "Entrar com Google",
     authContinueOnlineBtn: "Continuar com Google",
     authAppleBtn: "Continuar com Apple",
-    authProviderHint: "Com uma conta, suas descobertas aprendem com você e continuam em todos os aparelhos.",
+    authProviderHint: "Use a mesma conta e confirme a sincronização no Perfil para recuperar suas faixas em outro aparelho.",
     authProviderConfigMissing: "{provider} ainda não está disponível. Confira a configuração no Supabase.",
     authStandbyFeedback: "Login online indisponível agora. Você ainda pode continuar sem login.",
     authProviderLoading: "Abrindo {provider}...",
@@ -24221,6 +25968,8 @@ const I18N = {
     betaGateDescTwo: "Ouça, reaja e fuja do algoritmo óbvio.",
     betaGateDescThree: "DJs, selectors e fãs intensos têm prioridade.",
     betaGateMetricsAria: "Sinais atuais do produto",
+    betaMetricCatalogTitles: "faixas catalogadas",
+    betaCatalogScope: "Catálogo desta versão. A confirmação de estilo e áudio varia por faixa.",
     betaMetricSearchable: "músicas buscáveis",
     betaMetricAudited: "faixas auditadas",
     betaMetricArtists: "artistas indexados",
@@ -24297,6 +26046,7 @@ const I18N = {
     tabDjs: "DJs",
     tabFilters: "Filtros",
     tabNews: "Jornal",
+    tabFriends: "Amigos",
     tabProfile: "Perfil",
     tabMore: "Mais",
     tabAdmin: "Painel administrativo",
@@ -24306,7 +26056,7 @@ const I18N = {
     socialCommentsReport: "Denunciar",
     socialCommentsBlockUser: "Bloquear usuário",
     socialCommentsReportConfirm: "Denunciar este comentário para a moderação do Sonic Search?",
-    socialCommentsBlockConfirm: "Bloquear este usuário? Os comentários dele deixarão de aparecer para você.",
+    socialCommentsBlockConfirm: "Bloquear este usuário? A amizade será removida, as descobertas entre vocês ficarão indisponíveis e os comentários dele serão ocultados.",
     socialCommentsReported: "Denúncia enviada à moderação.",
     socialCommentsBlocked: "Usuário bloqueado. Os comentários dele foram ocultados.",
     socialCommentsReportFailed: "Não foi possível enviar a denúncia agora.",
@@ -24323,11 +26073,19 @@ const I18N = {
     swipeStyleRailAria: "Todos os subgêneros disponíveis para descoberta por swipe",
     swipeShowAllStyles: "Ver todos os {count} estilos",
     swipeShowFocusedStyles: "Ver menos estilos",
+    swipeStyleSearchLabel: "Buscar subgênero",
+    swipeStyleSearchPlaceholder: "Digite o nome do subgênero",
+    swipeStyleClearSearch: "Limpar busca",
+    swipeStyleSelected: "Filtro de subgênero: {style}",
+    swipeStyleClear: "Remover filtro",
+    swipeStyleNoResults: "Nenhum subgênero encontrado. Tente outro nome.",
+    swipeStyleOneResult: "1 subgênero encontrado",
+    swipeStyleResultCount: "{count} subgêneros encontrados",
     swipeKicker: "Swipe da faixa",
     discoverySequence: "Faixa #{number}",
     heardTrackSequence: "Faixa apresentada #{number}",
     swipeEmptyTitle: "Abra uma faixa",
-    swipeEmptyMeta: "Toque em Surpresa, escute e decida no swipe.",
+    swipeEmptyMeta: "Ouça uma faixa e use Curti ou Não curti para afinar o radar.",
     swipeHint: "Arraste com mouse ou dedo; solte para registrar.",
     topSwipeEmptyTitle: "Pronto para sua primeira faixa",
     topSwipeEmptyMeta: "Toque em Ouvir uma faixa para abrir uma carta, curtir ou passar.",
@@ -24349,12 +26107,12 @@ const I18N = {
     aboutReasonFourTitle: "Erro vira ajuste",
     aboutReasonFourText: "Marque subgênero, BPM, imagem ou preview ruim para o radar corrigir a próxima rota.",
     aboutFlowTitle: "Como usar",
-    aboutFlowStepOne: "Toque em Surpresa e escute o preview.",
+    aboutFlowStepOne: "Toque em Ouvir uma faixa e escute o preview.",
     aboutFlowStepTwo: "Curta, passe ou marque se já conhecia.",
     aboutFlowStepThree: "Use o Filtro manual quando quiser subgênero, BPM ou contexto específico.",
     aboutFlowStepFour: "Revise curtidas, descartes e seu Sound System no Perfil.",
     aboutTrustTitle: "Como ler a confiança",
-    aboutTrustText: "Confiança alta = fonte, player, BPM e perfil. Sem certeza, usamos o estilo amplo.",
+    aboutTrustText: "Afinidade com seu gosto e evidência musical aparecem separadas. Consulte os detalhes da faixa.",
     swipeStartButton: "Ouvir uma faixa",
     swipeStartBusy: "Preparando...",
     swipeNextButton: "Outra faixa",
@@ -24535,7 +26293,7 @@ const I18N = {
     durationPrefix: "Duração",
     keyPrefix: "Key",
     catalogPrefix: "Catálogo",
-    labelPrefix: "Gravadora",
+    labelPrefix: "Referência",
     trackDataPrefix: "Dados",
     suggestedSubgenre: "Subgênero sugerido",
     styleInfoTitle: "Leitura rápida do subgênero",
@@ -24585,8 +26343,8 @@ const I18N = {
     recommendationWhyStrongFit: "Boa aposta: sinais alinhados",
     recommendationWhyTrustedSource: "Fonte/player mais confiável",
     recommendationWhyProfileSignal: "Conversa com seu perfil",
-    recommendationTrustLabel: "Confiança",
-    recommendationTrustChip: "Confiança {score}%",
+    recommendationTrustLabel: "Para você",
+    recommendationTrustChip: "Afinidade pessoal",
     recommendationTrustReasonHigh: "Alta: fonte, player, pulso e histórico contam a mesma história.",
     recommendationTrustReasonMedium: "Boa: há sinais consistentes, mas o perfil ainda está abrindo caminho.",
     recommendationTrustReasonLow: "Exploratória: vale ouvir como teste, não como certeza.",
@@ -24614,7 +26372,7 @@ const I18N = {
     discogsArtistOpen: "Abrir perfil no Discogs",
     artistBioAiSource: "Bio refinada com apoio de IA e fontes: {sources}.",
     artistBioAiFallbackSource: "catálogo e fontes abertas",
-    artistBioLocalSource: "Bio local resumida: origem, identidade, catálogo e cena quando houver dados confiáveis.",
+    artistBioLocalSource: "Biografia editorial ou contexto musical do catálogo, conforme os dados disponíveis.",
     trackAiTitle: "Leitura da faixa",
     trackAiRefreshBtn: "Atualizar leitura",
     trackAiRefreshBusy: "Atualizando...",
@@ -24671,7 +26429,7 @@ const I18N = {
     apiHealthBackendOnly: "backend-only",
     profileLibraryKicker: "Biblioteca do radar",
     profileLibraryTitle: "Faixas que ensinaram o radar",
-    profileLibraryHint: "Curtidas e descartes ficam aqui para você revisar e o app evitar repetição.",
+    profileLibraryHint: "Revise suas últimas 80 curtidas e 80 descartes. O estado abaixo confirma onde estas faixas estão salvas.",
     profileBackupKicker: "Perfil local portátil",
     profileBackupTitle: "Leve seu mapa musical com você",
     profileBackupHint: "Baixe uma cópia para usar em outro navegador.",
@@ -24742,8 +26500,8 @@ const I18N = {
     socialCommentsTabArtist: "Artista",
     socialCommentsPlaceholderTrack: "Escreva um comentário sobre essa faixa",
     socialCommentsPlaceholderArtist: "Escreva um comentário sobre esse artista",
-    socialCommentsComposerHint: "Seu comentário aparece para outros ouvintes logados.",
-    socialCommentsLoginText: "Faça login para comentar ou curtir esta conversa. Sem login, você ainda pode ouvir e salvar no perfil local.",
+    socialCommentsComposerHint: "Comentário geral: visível a outros ouvintes logados. Para compartilhar só com amigos aceitos, use Amigos.",
+    socialCommentsLoginText: "Entre com Google ou Apple para identificar sua participação e editar seus comentários. Depois do login, você volta à conversa desta faixa. Ouvir continua disponível sem conta.",
     socialCommentsLoginBtn: "Entrar para participar",
     socialCommentsSubmit: "Publicar comentário",
     socialCommentsLoading: "Carregando comentários...",
@@ -24752,7 +26510,7 @@ const I18N = {
     socialCommentsDisabled: "Comentários ficam disponíveis quando a camada social estiver ativa.",
     socialCommentsSetupNeeded: "Falta ativar comentários e reações no Supabase.",
     socialCommentsMissing: "Abra uma faixa para comentar.",
-    socialCommentsLoginRequired: "Faça login para comentar, curtir ou publicar.",
+    socialCommentsLoginRequired: "Entre para participar da conversa. Vamos manter esta faixa aberta para sua volta.",
     socialCommentsLoginUnavailable: "Login social indisponível neste ambiente. Você ainda pode ouvir e salvar no perfil local.",
     socialCommentsPosted: "Comentário publicado.",
     socialCommentsPostFailed: "Não consegui publicar agora.",
@@ -24772,8 +26530,17 @@ const I18N = {
     socialCommentsUnavailable: "Comentários indisponíveis agora.",
     previewSearching: "Procurando um preview tocável...",
     previewValidated: "Preview validado com alta confiança. O som conectou?",
-    previewLoaded: "Preview carregado com boa confiança. O som conectou?",
-    previewReady: "Preview pronto. Dê play e responda no ouvido.",
+    previewAudioLabel: "Prévia da faixa",
+    previewLoaded: "Tocando prévia.",
+    previewPlayingMuted: "Prévia em reprodução sem som.",
+    previewStarting: "Iniciando prévia…",
+    previewStartTimedOut: "A prévia demorou para iniciar. Tente novamente ou escolha Outra faixa.",
+    previewBuffering: "Aguardando áudio para continuar…",
+    previewBufferTimedOut: "A prévia foi interrompida. Tente novamente ou escolha Outra faixa.",
+    previewPaused: "Prévia pausada.",
+    previewEnded: "Prévia concluída.",
+    previewPlayFailed: "A prévia falhou. Use “Não tocou” para tentar outra fonte ou faixa.",
+    previewReady: "Prévia pronta. Dê play para ouvir.",
     previewYoutubeInlineHint: "Player do YouTube disponível abaixo para assistir direto no app.",
     previewYoutubeOptionalHint: "Se quiser assistir no app, abra o player do YouTube abaixo.",
     previewYoutubeOpenInlineBtn: "Abrir player no app",
@@ -24784,16 +26551,15 @@ const I18N = {
     previewBandcampOpenInlineBtn: "Tocar Bandcamp no app",
     previewBandcampCloseInlineBtn: "Ocultar Bandcamp",
     previewSoundcloudSearchBtn: "Buscar no SoundCloud",
-    previewFixedSources: "Players fixos encontrados: {sources}. Use qualquer player abaixo para avaliar a faixa.",
-    previewAudioWithFixedSources: "Preview de áudio pronto. Também fixei {sources} abaixo quando havia fonte embutível.",
+    previewFixedSources: "Abra um player para ouvir ({sources}).",
     previewSoundcloudInlineHint: "SoundCloud disponível no player abaixo. Toque no play do widget se o navegador bloquear autoplay.",
     previewSoundcloudSearchHint: "Não achei link embutível desta faixa no SoundCloud. A busca abre a fonte para você conferir.",
     previewArtistFallbackLoaded: "Prévia tocável do artista: {song} ({artist}). A recomendação continua sendo {original}.",
-    previewYoutubeFallback: "Preview em áudio indisponível. Carreguei player do YouTube para você avaliar sem sair da tela.",
-    previewSoundcloudFallback: "Preview em áudio aberto via SoundCloud. Se não iniciar sozinho, toque no player.",
-    previewBandcampFallback: "Bandcamp pronto. Toque no play do player para ouvir.",
-    previewUnavailable: "Não achei preview seguro aqui. Use Spotify, YouTube ou SoundCloud para ouvir.",
-    previewUnavailableWithLinks: "Não achei preview seguro aqui. Use {platforms} para ouvir.",
+    previewYoutubeFallback: "Player do YouTube aberto. Se precisar, dê play no vídeo.",
+    previewSoundcloudFallback: "Player do SoundCloud aberto. Se precisar, dê play no player.",
+    previewBandcampFallback: "Player do Bandcamp aberto. Dê play no player para ouvir.",
+    previewUnavailable: "Prévia indisponível aqui. Use as plataformas para ouvir.",
+    previewUnavailableWithLinks: "Prévia indisponível aqui. Ouça em {platforms}.",
     radioBrowserKicker: "Rádio do subgênero",
     radioBrowserTitle: "Sintonizar {style}",
     radioBrowserIdle: "Carregue estações públicas próximas de {style}.",
@@ -24859,7 +26625,7 @@ const I18N = {
     rerollNoOption: "Não há outra faixa no catálogo para esse estilo específico no momento.",
     rerollGenerated: "Nova sugestão gerada com rotação de artista e faixa no mesmo perfil.",
     clearFiltersFeedback: "Filtros limpos.",
-    noUnknownOption: "Não achei outra opção desconhecida com esse perfil no catálogo local agora.",
+    noUnknownOption: "Não encontrei outra faixa inédita com estes filtros. Ajuste o estilo ou os filtros para continuar descobrindo.",
     swappedUnknown: "Troquei por uma faixa próxima, mas fora dos nomes já marcados.",
     toastFoundNewArtist: "Novo artista na rota. Hora de testar no ouvido.",
     newArtistDetected: "Descoberta registrada. Esse nome saiu da zona conhecida.",
@@ -24959,7 +26725,7 @@ const I18N = {
     spiritCollectibleReadyToGenerate: "Toque em Gerar imagem. O app escolhe o visual automaticamente pelo seu gosto.",
     spiritCollectibleHintLocal: "A imagem aparece aqui quando estiver pronta.",
     spiritCollectibleHintLocalReady: "Imagem pronta. Compartilhe ou baixe.",
-    spiritCollectibleHintApi: "Visual escolhido automaticamente pelo seu gosto.",
+    spiritCollectibleHintApi: "Arte pronta, criada a partir do seu gosto. Você pode baixar a imagem.",
     spiritCollectiblePremiumLocked: "Seu perfil musical está ativo. A arte exclusiva por IA faz parte do Sonic Premium.",
     spiritPremiumGateKicker: "EXCLUSIVO PREMIUM",
     spiritPremiumGateTitle: "Transforme seu gosto em uma arte única.",
@@ -24980,6 +26746,10 @@ const I18N = {
     spiritCollectibleMaxRank: "Nível máximo atual: {rank} com {likes} faixas curtidas.",
     spiritCollectibleAlt: "Sound System de {spirit} no marco de {milestone} faixas curtidas",
     spiritCollectibleRegenerate: "Gerar imagem",
+    spiritCollectibleGeneratingWait: "Criando a arte do seu Sound System. Pode levar até 2 minutos. Você pode continuar usando o app.",
+    spiritCollectibleRetry: "Tentar novamente",
+    spiritCollectibleErrorPending: "Sua arte já está sendo criada. Aguarde um pouco e tente novamente.",
+    spiritCollectibleErrorConnection: "Não foi possível conectar. Verifique sua conexão e tente novamente.",
     spiritCollectibleRegenerateAgain: "Gerar nova",
     spiritCollectibleAiLimitUsed: "Imagem IA já criada",
     spiritCollectibleDownload: "Baixar",
@@ -25001,22 +26771,22 @@ const I18N = {
     spiritCollectibleGeneratingPortrait: "Definindo caixas, racks, luz e subgênero...",
     spiritCollectibleGeneratingAi: "Renderizando Sound System em alta qualidade...",
     spiritCollectibleGeneratingCard: "Montando card compartilhável...",
-    spiritCollectibleGeneratingDone: "Arte criada. Finalizando prévia...",
+    spiritCollectibleGeneratingDone: "Sua arte está pronta para baixar.",
     spiritCollectibleGeneratingFailed: "A arte IA não ficou pronta agora. Tente gerar novamente.",
     spiritCollectiblePlaceholderKicker: "Arte em preparação",
     spiritCollectiblePlaceholderTitle: "Sound System em evolução",
     spiritCollectiblePlaceholderText: "A arte final entra aqui quando a IA terminar.",
     spiritCollectibleGeneratedLocal: "A arte IA ainda não ficou pronta. Tente gerar novamente.",
     spiritCollectibleGeneratedApi: "Imagem criada pelo seu gosto.",
-    spiritCollectibleAiKeptPrevious: "A nova tentativa de IA não veio boa agora. Mantive sua melhor arte anterior.",
-    spiritCollectibleError: "Não consegui montar a arte IA agora. Tente gerar novamente.",
+    spiritCollectibleAiKeptPrevious: "Não foi possível criar uma nova versão agora. Sua arte anterior continua disponível para baixar.",
+    spiritCollectibleError: "Não foi possível criar a arte agora. Tente novamente.",
     spiritCollectibleErrorUnavailable: "A geração IA não está disponível para este perfil agora.",
-    spiritCollectibleErrorTimeout: "A imagem demorou demais para voltar. Tente gerar novamente; a API pode levar mais em horários de pico.",
-    spiritCollectibleErrorNoImage: "A API respondeu, mas não devolveu uma imagem válida.",
-    spiritCollectibleErrorPremiumRequired: "A API pediu acesso premium para gerar esta arte.",
-    spiritCollectibleErrorLoginRequired: "Entre com o Google autorizado ou assine premium para gerar esta arte.",
+    spiritCollectibleErrorTimeout: "A criação demorou mais que o esperado. Tente novamente em instantes.",
+    spiritCollectibleErrorNoImage: "A arte não ficou pronta. Tente novamente.",
+    spiritCollectibleErrorPremiumRequired: "Esta arte exige acesso Premium. Conheça as opções para continuar.",
+    spiritCollectibleErrorLoginRequired: "Entre com sua conta para confirmar o acesso e gerar esta arte.",
     spiritCollectibleErrorLimit: "O limite de geração desta arte foi atingido para este perfil. Use um novo marco ou tente mais tarde.",
-    spiritCollectibleErrorDailyLimit: "O limite diário da API de imagem foi atingido. Tente novamente mais tarde.",
+    spiritCollectibleErrorDailyLimit: "O limite diário de criação foi atingido. Tente novamente amanhã.",
     spiritCollectibleErrorMissingKey: "A API está sem chave OpenAI configurada no servidor.",
     spiritCollectibleErrorServiceBusy: "A geração demorou ou o servidor de imagem ficou ocupado. Tente novamente em instantes.",
     spiritCollectibleErrorApiPrefix: "Falha da API de imagem:",
@@ -25082,7 +26852,7 @@ const I18N = {
     authGoogleBtn: "Sign in with Google",
     authContinueOnlineBtn: "Continue with Google",
     authAppleBtn: "Continue with Apple",
-    authProviderHint: "With an account, your discoveries learn from you and continue across devices.",
+    authProviderHint: "Use the same account and confirm sync in Profile to restore your tracks on another device.",
     authProviderConfigMissing: "{provider} is not available yet. Check the Supabase setup.",
     authStandbyFeedback: "Online login is unavailable right now. You can still continue without login.",
     authProviderLoading: "Opening {provider}...",
@@ -25133,6 +26903,8 @@ const I18N = {
     betaGateDescTwo: "Listen, react, and escape the obvious algorithm.",
     betaGateDescThree: "DJs, selectors, and intense listeners get priority.",
     betaGateMetricsAria: "Current product signals",
+    betaMetricCatalogTitles: "cataloged tracks",
+    betaCatalogScope: "Catalog for this version. Style and audio confirmation vary by track.",
     betaMetricSearchable: "searchable tracks",
     betaMetricAudited: "audited tracks",
     betaMetricArtists: "indexed artists",
@@ -25209,6 +26981,7 @@ const I18N = {
     tabDjs: "DJs",
     tabFilters: "Filters",
     tabNews: "Journal",
+    tabFriends: "Friends",
     tabProfile: "Profile",
     tabMore: "More",
     tabAdmin: "Admin dashboard",
@@ -25218,7 +26991,7 @@ const I18N = {
     socialCommentsReport: "Report",
     socialCommentsBlockUser: "Block user",
     socialCommentsReportConfirm: "Report this comment to Sonic Search moderation?",
-    socialCommentsBlockConfirm: "Block this user? Their comments will no longer appear for you.",
+    socialCommentsBlockConfirm: "Block this user? This removes the friendship, revokes shared discoveries between you and hides their comments.",
     socialCommentsReported: "Report sent to moderation.",
     socialCommentsBlocked: "User blocked. Their comments are now hidden.",
     socialCommentsReportFailed: "The report could not be sent right now.",
@@ -25228,13 +27001,21 @@ const I18N = {
     feedbackHint: "Every like, pass, or correction makes the next recommendation sharper.",
     swipeHeroKicker: "Instant discovery",
     swipeHeroTitle: "Listen first, tune later",
-    swipeHeroHint: "Tap Listen to a track to open the first card; every reaction sharpens the next one.",
+    swipeHeroHint: "Tap Find a track to open the first card; every reaction sharpens the next one.",
     swipeDeckKicker: "Discovery routes",
     swipeDeckTitle: "Choose a sound direction",
     swipeDeckHint: "Use a subgenre to open a more coherent sequence.",
     swipeStyleRailAria: "All available subgenre discovery lanes",
     swipeShowAllStyles: "Show all {count} styles",
     swipeShowFocusedStyles: "Show fewer styles",
+    swipeStyleSearchLabel: "Search subgenres",
+    swipeStyleSearchPlaceholder: "Enter a subgenre name",
+    swipeStyleClearSearch: "Clear search",
+    swipeStyleSelected: "Subgenre filter: {style}",
+    swipeStyleClear: "Remove filter",
+    swipeStyleNoResults: "No subgenres found. Try another name.",
+    swipeStyleOneResult: "1 subgenre found",
+    swipeStyleResultCount: "{count} subgenres found",
     swipeKicker: "Track swipe",
     discoverySequence: "Track #{number}",
     heardTrackSequence: "Track shown #{number}",
@@ -25242,7 +27023,7 @@ const I18N = {
     swipeEmptyMeta: "Tap Surprise, listen, and decide with a swipe.",
     swipeHint: "Drag with mouse or touch; release to save the signal.",
     topSwipeEmptyTitle: "Ready for your first track",
-    topSwipeEmptyMeta: "Tap Listen to a track to open a card, like, or pass.",
+    topSwipeEmptyMeta: "Tap Find a track to open a card, like, or pass.",
     topSwipeHint: "Want precision? Open Filters after the first listen.",
     aboutKicker: "What improves",
     aboutTitle: "Discovery without blind search",
@@ -25266,7 +27047,7 @@ const I18N = {
     aboutFlowStepThree: "Use Manual filter when you want a specific subgenre, BPM, or context.",
     aboutFlowStepFour: "Review likes, rejects, and your Sound System in Profile.",
     aboutTrustTitle: "How to read confidence",
-    aboutTrustText: "High confidence = source, player, BPM, and profile. If unsure, we use the broader style.",
+    aboutTrustText: "Personal taste matching and musical evidence are shown separately. Open the track details.",
     swipeStartButton: "Find a track",
     swipeStartBusy: "Preparing...",
     swipeNextButton: "Another track",
@@ -25447,7 +27228,7 @@ const I18N = {
     durationPrefix: "Duration",
     keyPrefix: "Key",
     catalogPrefix: "Catalog",
-    labelPrefix: "Label",
+    labelPrefix: "Reference",
     trackDataPrefix: "Data",
     suggestedSubgenre: "Suggested subgenre",
     styleInfoTitle: "Subgenre quick guide",
@@ -25497,8 +27278,8 @@ const I18N = {
     recommendationWhyStrongFit: "Good bet: aligned signals",
     recommendationWhyTrustedSource: "Stronger source/player signal",
     recommendationWhyProfileSignal: "Matches your profile",
-    recommendationTrustLabel: "Confidence",
-    recommendationTrustChip: "Confidence {score}%",
+    recommendationTrustLabel: "For you",
+    recommendationTrustChip: "Personal fit",
     recommendationTrustReasonHigh: "High: source, player, pulse, and history tell the same story.",
     recommendationTrustReasonMedium: "Good: signals are consistent, but the profile is still opening up.",
     recommendationTrustReasonLow: "Exploratory: worth hearing as a test, not a certainty.",
@@ -25526,7 +27307,7 @@ const I18N = {
     discogsArtistOpen: "Open Discogs profile",
     artistBioAiSource: "Bio refined with AI support and sources: {sources}.",
     artistBioAiFallbackSource: "catalog and open sources",
-    artistBioLocalSource: "Local short bio: origin, identity, catalog, and scene when reliable data is available.",
+    artistBioLocalSource: "Editorial biography or catalog musical context, based on available data.",
     trackAiTitle: "Track read",
     trackAiRefreshBtn: "Refresh insight",
     trackAiRefreshBusy: "Refreshing...",
@@ -25583,7 +27364,7 @@ const I18N = {
     apiHealthBackendOnly: "backend-only",
     profileLibraryKicker: "Radar library",
     profileLibraryTitle: "Tracks that taught the radar",
-    profileLibraryHint: "Likes and rejects stay here so you can review them and the app can avoid repeats.",
+    profileLibraryHint: "Review your latest 80 likes and 80 rejected tracks. The status below confirms where these tracks are saved.",
     profileBackupKicker: "Portable local profile",
     profileBackupTitle: "Carry your music map with you",
     profileBackupHint: "Download a copy to use in another browser.",
@@ -25654,8 +27435,8 @@ const I18N = {
     socialCommentsTabArtist: "Artist",
     socialCommentsPlaceholderTrack: "Write a comment about this track",
     socialCommentsPlaceholderArtist: "Write a comment about this artist",
-    socialCommentsComposerHint: "Your comment appears to other signed-in listeners.",
-    socialCommentsLoginText: "Sign in to comment or like this conversation. Without login, you can still listen and save locally.",
+    socialCommentsComposerHint: "General comment: visible to other signed-in listeners. To share only with accepted friends, use Friends.",
+    socialCommentsLoginText: "Sign in with Google or Apple to identify your participation and edit your comments. After sign-in, you return to this track's discussion. Listening remains available without an account.",
     socialCommentsLoginBtn: "Sign in to join",
     socialCommentsSubmit: "Post comment",
     socialCommentsLoading: "Loading comments...",
@@ -25664,7 +27445,7 @@ const I18N = {
     socialCommentsDisabled: "Comments become available when the social layer is active.",
     socialCommentsSetupNeeded: "Comments and reactions still need Supabase activation.",
     socialCommentsMissing: "Open a track before commenting.",
-    socialCommentsLoginRequired: "Sign in to comment, like, or post.",
+    socialCommentsLoginRequired: "Sign in to join the discussion. We will keep this track open for your return.",
     socialCommentsLoginUnavailable: "Social login is unavailable in this environment. You can still listen and save to your local profile.",
     socialCommentsPosted: "Comment posted.",
     socialCommentsPostFailed: "I could not post that right now.",
@@ -25684,8 +27465,17 @@ const I18N = {
     socialCommentsUnavailable: "Comments are unavailable right now.",
     previewSearching: "Looking for a playable preview...",
     previewValidated: "Preview validated with high confidence. Did the sound connect?",
-    previewLoaded: "Preview loaded with good confidence. Did the sound connect?",
-    previewReady: "Preview ready. Press play and answer by ear.",
+    previewAudioLabel: "Track preview",
+    previewLoaded: "Preview playing.",
+    previewPlayingMuted: "Preview playing with sound off.",
+    previewStarting: "Starting preview…",
+    previewStartTimedOut: "The preview took too long to start. Try again or choose Another track.",
+    previewBuffering: "Waiting for audio to continue…",
+    previewBufferTimedOut: "The preview was interrupted. Try again or choose Another track.",
+    previewPaused: "Preview paused.",
+    previewEnded: "Preview finished.",
+    previewPlayFailed: "Playback failed. Use “Didn’t play” to try another source or track.",
+    previewReady: "Preview ready. Press play to listen.",
     previewYoutubeInlineHint: "YouTube player is available below to watch directly in the app.",
     previewYoutubeOptionalHint: "If you want to watch inside the app, open the YouTube player below.",
     previewYoutubeOpenInlineBtn: "Open player in app",
@@ -25696,16 +27486,15 @@ const I18N = {
     previewBandcampOpenInlineBtn: "Play Bandcamp in app",
     previewBandcampCloseInlineBtn: "Hide Bandcamp",
     previewSoundcloudSearchBtn: "Search SoundCloud",
-    previewFixedSources: "Fixed players found: {sources}. Use any player below to evaluate the track.",
-    previewAudioWithFixedSources: "Audio preview is ready. I also fixed {sources} below when an embeddable source was available.",
+    previewFixedSources: "Open a player to listen ({sources}).",
     previewSoundcloudInlineHint: "SoundCloud is available in the player below. Tap the widget play button if the browser blocks autoplay.",
     previewSoundcloudSearchHint: "I did not find an embeddable SoundCloud link for this track. Search opens the source so you can check it.",
     previewArtistFallbackLoaded: "Playable artist preview: {song} ({artist}). The recommendation is still {original}.",
-    previewYoutubeFallback: "Audio preview is unavailable. I loaded a YouTube player so you can evaluate without leaving this screen.",
-    previewSoundcloudFallback: "Audio preview opened through SoundCloud. If it does not start by itself, tap the player.",
-    previewBandcampFallback: "Bandcamp is ready. Tap play in the embedded player to listen.",
-    previewUnavailable: "I could not find a safe preview here. Use Spotify, YouTube, or SoundCloud to listen.",
-    previewUnavailableWithLinks: "I could not find a safe preview here. Use {platforms} to listen.",
+    previewYoutubeFallback: "YouTube player open. Press play on the video if needed.",
+    previewSoundcloudFallback: "SoundCloud player open. Press play on the player if needed.",
+    previewBandcampFallback: "Bandcamp player open. Press play on the player to listen.",
+    previewUnavailable: "Preview unavailable here. Use the listening platforms.",
+    previewUnavailableWithLinks: "Preview unavailable here. Listen on {platforms}.",
     radioBrowserKicker: "Subgenre radio",
     radioBrowserTitle: "Tune into {style}",
     radioBrowserIdle: "Load public stations near {style}.",
@@ -25771,7 +27560,7 @@ const I18N = {
     rerollNoOption: "No other track found for this exact style at the moment.",
     rerollGenerated: "New suggestion generated with artist/track rotation in the same profile.",
     clearFiltersFeedback: "Filters cleared.",
-    noUnknownOption: "I could not find another unknown option for this profile right now.",
+    noUnknownOption: "I could not find another unheard track with these filters. Adjust the style or filters to keep discovering.",
     swappedUnknown: "Swapped to a nearby track outside the names already marked.",
     toastFoundNewArtist: "New artist on the route. Time for an ear test.",
     newArtistDetected: "Discovery logged. This name was outside the known zone.",
@@ -25871,7 +27660,7 @@ const I18N = {
     spiritCollectibleReadyToGenerate: "Tap Generate image. The app picks the look automatically from your taste.",
     spiritCollectibleHintLocal: "The image appears here when it is ready.",
     spiritCollectibleHintLocalReady: "Image ready. Share or download it.",
-    spiritCollectibleHintApi: "Look picked automatically from your taste.",
+    spiritCollectibleHintApi: "Artwork ready, created from your taste. You can download the image.",
     spiritCollectiblePremiumLocked: "Your music profile is active. Exclusive AI artwork is part of Sonic Premium.",
     spiritPremiumGateKicker: "EXCLUSIVE TO PREMIUM",
     spiritPremiumGateTitle: "Turn your taste into one-of-a-kind artwork.",
@@ -25892,6 +27681,10 @@ const I18N = {
     spiritCollectibleMaxRank: "Current max rank: {rank} with {likes} liked tracks.",
     spiritCollectibleAlt: "{spirit} Sound System at {milestone} liked tracks",
     spiritCollectibleRegenerate: "Generate image",
+    spiritCollectibleGeneratingWait: "Creating your Sound System artwork. This can take up to 2 minutes. You can keep using the app.",
+    spiritCollectibleRetry: "Try again",
+    spiritCollectibleErrorPending: "Your artwork is already being created. Wait a little and try again.",
+    spiritCollectibleErrorConnection: "Could not connect. Check your connection and try again.",
     spiritCollectibleRegenerateAgain: "Generate new",
     spiritCollectibleAiLimitUsed: "AI image already created",
     spiritCollectibleDownload: "Download",
@@ -25913,22 +27706,22 @@ const I18N = {
     spiritCollectibleGeneratingPortrait: "Defining speakers, racks, light, and subgenre...",
     spiritCollectibleGeneratingAi: "Rendering a high-quality Sound System...",
     spiritCollectibleGeneratingCard: "Building the shareable card...",
-    spiritCollectibleGeneratingDone: "Artwork created. Finalizing preview...",
+    spiritCollectibleGeneratingDone: "Your artwork is ready to download.",
     spiritCollectibleGeneratingFailed: "AI artwork was not ready now. Try generating again.",
     spiritCollectiblePlaceholderKicker: "Artwork preparing",
     spiritCollectiblePlaceholderTitle: "Evolving Sound System",
     spiritCollectiblePlaceholderText: "The final artwork appears here when AI finishes.",
     spiritCollectibleGeneratedLocal: "AI artwork is not ready yet. Try generating again.",
     spiritCollectibleGeneratedApi: "Image created from your taste.",
-    spiritCollectibleAiKeptPrevious: "The new AI attempt was not good enough right now. I kept your best previous artwork.",
-    spiritCollectibleError: "I could not assemble the AI artwork right now. Try generating again.",
+    spiritCollectibleAiKeptPrevious: "Could not create a new version right now. Your previous artwork is still available to download.",
+    spiritCollectibleError: "Could not create the artwork right now. Try again.",
     spiritCollectibleErrorUnavailable: "AI generation is not available for this profile right now.",
-    spiritCollectibleErrorTimeout: "The image took too long to return. Try generating again; the API can take longer at busy times.",
-    spiritCollectibleErrorNoImage: "The API responded, but did not return a valid image.",
-    spiritCollectibleErrorPremiumRequired: "The API requested premium access to generate this artwork.",
-    spiritCollectibleErrorLoginRequired: "Sign in with the authorized Google account or subscribe to premium to generate this artwork.",
+    spiritCollectibleErrorTimeout: "Creation took longer than expected. Try again in a moment.",
+    spiritCollectibleErrorNoImage: "The artwork was not completed. Try again.",
+    spiritCollectibleErrorPremiumRequired: "This artwork requires Premium access. View the options to continue.",
+    spiritCollectibleErrorLoginRequired: "Sign in to confirm access and create this artwork.",
     spiritCollectibleErrorLimit: "The generation limit for this artwork was reached for this profile. Use a new milestone or try later.",
-    spiritCollectibleErrorDailyLimit: "The daily image API limit was reached. Try again later.",
+    spiritCollectibleErrorDailyLimit: "The daily creation limit was reached. Try again tomorrow.",
     spiritCollectibleErrorMissingKey: "The server is missing the OpenAI API key.",
     spiritCollectibleErrorServiceBusy: "Image generation took too long or the image server was busy. Try again in a moment.",
     spiritCollectibleErrorApiPrefix: "Image API failure:",
@@ -25994,7 +27787,7 @@ const I18N = {
     authGoogleBtn: "Entrar con Google",
     authContinueOnlineBtn: "Continuar con Google",
     authAppleBtn: "Continuar con Apple",
-    authProviderHint: "Con una cuenta, tus descubrimientos aprenden de ti y continúan entre dispositivos.",
+    authProviderHint: "Usa la misma cuenta y confirma la sincronización en Perfil para recuperar tus pistas en otro dispositivo.",
     authProviderConfigMissing: "{provider} todavía no está disponible. Revisa la configuración en Supabase.",
     authStandbyFeedback: "El login online no está disponible ahora. Puedes continuar sin login.",
     authProviderLoading: "Abriendo {provider}...",
@@ -26044,6 +27837,8 @@ const I18N = {
     betaGateDescTwo: "Escucha, reacciona y escapa del algoritmo obvio.",
     betaGateDescThree: "DJs, selectors y oyentes intensos tienen prioridad.",
     betaGateMetricsAria: "Señales actuales del producto",
+    betaMetricCatalogTitles: "pistas catalogadas",
+    betaCatalogScope: "Catálogo de esta versión. La confirmación de estilo y audio varía según la pista.",
     betaMetricSearchable: "pistas buscables",
     betaMetricAudited: "pistas auditadas",
     betaMetricArtists: "artistas indexados",
@@ -26121,6 +27916,7 @@ const I18N = {
     tabDjs: "DJs",
     tabFilters: "Filtros",
     tabNews: "Periódico",
+    tabFriends: "Amigos",
     tabProfile: "Perfil",
     tabMore: "Más",
     tabAdmin: "Panel administrativo",
@@ -26130,7 +27926,7 @@ const I18N = {
     socialCommentsReport: "Denunciar",
     socialCommentsBlockUser: "Bloquear usuario",
     socialCommentsReportConfirm: "¿Denunciar este comentario a la moderación de Sonic Search?",
-    socialCommentsBlockConfirm: "¿Bloquear a este usuario? Sus comentarios dejarán de aparecer para ti.",
+    socialCommentsBlockConfirm: "¿Bloquear a este usuario? Se eliminará la amistad, se revocarán los descubrimientos entre ustedes y se ocultarán sus comentarios.",
     socialCommentsReported: "Denuncia enviada a moderación.",
     socialCommentsBlocked: "Usuario bloqueado. Sus comentarios quedaron ocultos.",
     socialCommentsReportFailed: "No fue posible enviar la denuncia ahora.",
@@ -26147,6 +27943,14 @@ const I18N = {
     swipeStyleRailAria: "Todos los subgéneros disponibles para descubrir con swipe",
     swipeShowAllStyles: "Ver los {count} estilos",
     swipeShowFocusedStyles: "Ver menos estilos",
+    swipeStyleSearchLabel: "Buscar subgénero",
+    swipeStyleSearchPlaceholder: "Escribe el nombre del subgénero",
+    swipeStyleClearSearch: "Borrar búsqueda",
+    swipeStyleSelected: "Filtro de subgénero: {style}",
+    swipeStyleClear: "Quitar filtro",
+    swipeStyleNoResults: "No se encontraron subgéneros. Prueba con otro nombre.",
+    swipeStyleOneResult: "1 subgénero encontrado",
+    swipeStyleResultCount: "{count} subgéneros encontrados",
     swipeKicker: "Swipe de la pista",
     discoverySequence: "Pista #{number}",
     heardTrackSequence: "Pista presentada #{number}",
@@ -26178,7 +27982,7 @@ const I18N = {
     aboutFlowStepThree: "Usa el Filtro manual cuando quieras subgénero, BPM o contexto específico.",
     aboutFlowStepFour: "Revisa likes, descartes y tu Sound System en Perfil.",
     aboutTrustTitle: "Cómo leer la confianza",
-    aboutTrustText: "Alta confianza = fuente, player, BPM y perfil. Sin certeza, usamos el estilo amplio.",
+    aboutTrustText: "La afinidad personal y la evidencia musical se muestran por separado. Consulta los detalles de la pista.",
     swipeStartButton: "Encontrar pista",
     swipeStartBusy: "Preparando...",
     swipeNextButton: "Otra pista",
@@ -26359,7 +28163,7 @@ const I18N = {
     durationPrefix: "Duración",
     keyPrefix: "Key",
     catalogPrefix: "Catálogo",
-    labelPrefix: "Sello",
+    labelPrefix: "Referencia",
     trackDataPrefix: "Datos",
     suggestedSubgenre: "Subgénero sugerido",
     styleInfoTitle: "Guía rápida del subgénero",
@@ -26409,8 +28213,8 @@ const I18N = {
     recommendationWhyStrongFit: "Buena apuesta: señales alineadas",
     recommendationWhyTrustedSource: "Fuente/player más confiable",
     recommendationWhyProfileSignal: "Conecta con tu perfil",
-    recommendationTrustLabel: "Confianza",
-    recommendationTrustChip: "Confianza {score}%",
+    recommendationTrustLabel: "Para ti",
+    recommendationTrustChip: "Afinidad personal",
     recommendationTrustReasonHigh: "Alta: fuente, player, pulso e historial cuentan la misma historia.",
     recommendationTrustReasonMedium: "Buena: hay señales consistentes, pero el perfil aún se está abriendo.",
     recommendationTrustReasonLow: "Exploratoria: vale escucharla como prueba, no como certeza.",
@@ -26438,7 +28242,7 @@ const I18N = {
     discogsArtistOpen: "Abrir perfil en Discogs",
     artistBioAiSource: "Bio refinada con apoyo de IA y fuentes: {sources}.",
     artistBioAiFallbackSource: "catálogo y fuentes abiertas",
-    artistBioLocalSource: "Bio local resumida: origen, identidad, catálogo y escena cuando hay datos fiables.",
+    artistBioLocalSource: "Biografía editorial o contexto musical del catálogo, según los datos disponibles.",
     trackAiTitle: "Lectura de la pista",
     trackAiRefreshBtn: "Actualizar lectura",
     trackAiRefreshBusy: "Actualizando...",
@@ -26495,7 +28299,7 @@ const I18N = {
     apiHealthBackendOnly: "backend-only",
     profileLibraryKicker: "Biblioteca del radar",
     profileLibraryTitle: "Pistas que enseñaron al radar",
-    profileLibraryHint: "Likes y descartes quedan aquí para revisar y evitar repetición.",
+    profileLibraryHint: "Revisa tus últimos 80 likes y 80 descartes. El estado de abajo confirma dónde están guardadas estas pistas.",
     profileBackupKicker: "Perfil local portátil",
     profileBackupTitle: "Lleva tu mapa musical contigo",
     profileBackupHint: "Descarga una copia para usarla en otro navegador.",
@@ -26566,8 +28370,8 @@ const I18N = {
     socialCommentsTabArtist: "Artista",
     socialCommentsPlaceholderTrack: "Escribe un comentario sobre esta pista",
     socialCommentsPlaceholderArtist: "Escribe un comentario sobre este artista",
-    socialCommentsComposerHint: "Tu comentario aparece para otros oyentes conectados.",
-    socialCommentsLoginText: "Entra para comentar o dar like en esta conversación. Sin login, puedes seguir escuchando y guardar localmente.",
+    socialCommentsComposerHint: "Comentario general: visible para otros oyentes conectados. Para compartir solo con amigos aceptados, usa Amigos.",
+    socialCommentsLoginText: "Entra con Google o Apple para identificar tu participación y editar tus comentarios. Después vuelves a la conversación de esta pista. Puedes seguir escuchando sin cuenta.",
     socialCommentsLoginBtn: "Entrar para participar",
     socialCommentsSubmit: "Publicar comentario",
     socialCommentsLoading: "Cargando comentarios...",
@@ -26576,7 +28380,7 @@ const I18N = {
     socialCommentsDisabled: "Los comentarios estarán disponibles cuando la capa social esté activa.",
     socialCommentsSetupNeeded: "Falta activar comentarios y reacciones en Supabase.",
     socialCommentsMissing: "Abre una pista para comentar.",
-    socialCommentsLoginRequired: "Entra para comentar, dar like o publicar.",
+    socialCommentsLoginRequired: "Entra para participar en la conversación. Mantendremos esta pista abierta para tu regreso.",
     socialCommentsLoginUnavailable: "El login social no está disponible en este entorno. Puedes seguir escuchando y guardando en tu perfil local.",
     socialCommentsPosted: "Comentario publicado.",
     socialCommentsPostFailed: "No pude publicar ahora.",
@@ -26596,8 +28400,17 @@ const I18N = {
     socialCommentsUnavailable: "Comentarios no disponibles ahora.",
     previewSearching: "Buscando un preview reproducible...",
     previewValidated: "Preview validado con alta confianza. ¿Conectó el sonido?",
-    previewLoaded: "Preview cargado con buena confianza. ¿Conectó el sonido?",
-    previewReady: "Preview listo. Dale play y responde con el oído.",
+    previewAudioLabel: "Vista previa de la pista",
+    previewLoaded: "Reproduciendo la vista previa.",
+    previewPlayingMuted: "Vista previa en reproducción sin sonido.",
+    previewStarting: "Iniciando la vista previa…",
+    previewStartTimedOut: "La vista previa tardó en comenzar. Intenta de nuevo o elige Otra pista.",
+    previewBuffering: "Esperando audio para continuar…",
+    previewBufferTimedOut: "La vista previa se interrumpió. Intenta de nuevo o elige Otra pista.",
+    previewPaused: "Vista previa en pausa.",
+    previewEnded: "Vista previa finalizada.",
+    previewPlayFailed: "Falló la reproducción. Usa «No sonó» para probar otra fuente o pista.",
+    previewReady: "Vista previa lista. Pulsa reproducir para escuchar.",
     previewYoutubeInlineHint: "El player de YouTube está disponible abajo para ver directamente en la app.",
     previewYoutubeOptionalHint: "Si quieres ver dentro de la app, abre el player de YouTube abajo.",
     previewYoutubeOpenInlineBtn: "Abrir player en app",
@@ -26608,16 +28421,15 @@ const I18N = {
     previewBandcampOpenInlineBtn: "Tocar Bandcamp en app",
     previewBandcampCloseInlineBtn: "Ocultar Bandcamp",
     previewSoundcloudSearchBtn: "Buscar en SoundCloud",
-    previewFixedSources: "Players fijos encontrados: {sources}. Usa cualquier player abajo para evaluar la pista.",
-    previewAudioWithFixedSources: "Preview de audio listo. También fijé {sources} abajo cuando había una fuente embebible.",
+    previewFixedSources: "Abre un reproductor para escuchar ({sources}).",
     previewSoundcloudInlineHint: "SoundCloud está disponible en el player abajo. Toca play en el widget si el navegador bloquea autoplay.",
     previewSoundcloudSearchHint: "No encontré un enlace embebible de SoundCloud para esta pista. La búsqueda abre la fuente para verificar.",
     previewArtistFallbackLoaded: "Preview reproducible del artista: {song} ({artist}). La recomendación sigue siendo {original}.",
-    previewYoutubeFallback: "Preview en audio no disponible. Cargué un player de YouTube para que evalúes sin salir de esta pantalla.",
-    previewSoundcloudFallback: "Preview de audio abierto vía SoundCloud. Si no empieza solo, toca el player.",
-    previewBandcampFallback: "Bandcamp está listo. Toca play en el reproductor para escuchar.",
-    previewUnavailable: "No encontré preview seguro aquí. Usa Spotify, YouTube o SoundCloud para escuchar.",
-    previewUnavailableWithLinks: "No encontré preview seguro aquí. Usa {platforms} para escuchar.",
+    previewYoutubeFallback: "Reproductor de YouTube abierto. Pulsa reproducir en el vídeo si hace falta.",
+    previewSoundcloudFallback: "Reproductor de SoundCloud abierto. Pulsa reproducir en el reproductor si hace falta.",
+    previewBandcampFallback: "Reproductor de Bandcamp abierto. Pulsa reproducir en el reproductor para escuchar.",
+    previewUnavailable: "Vista previa no disponible aquí. Usa las plataformas para escuchar.",
+    previewUnavailableWithLinks: "Vista previa no disponible aquí. Escucha en {platforms}.",
     radioBrowserKicker: "Radio del subgénero",
     radioBrowserTitle: "Sintonizar {style}",
     radioBrowserIdle: "Carga estaciones públicas cercanas a {style}.",
@@ -26683,7 +28495,7 @@ const I18N = {
     rerollNoOption: "No hay otra pista en el catálogo para este estilo específico ahora.",
     rerollGenerated: "Nueva sugerencia generada con rotación de artista y pista en el mismo perfil.",
     clearFiltersFeedback: "Filtros limpiados.",
-    noUnknownOption: "No encontré otra opción desconocida para este perfil por ahora.",
+    noUnknownOption: "No encontré otra pista inédita con estos filtros. Ajusta el estilo o los filtros para seguir descubriendo.",
     swappedUnknown: "Cambié por una pista cercana, pero fuera de los nombres ya marcados.",
     toastFoundNewArtist: "Nuevo artista en la ruta. Hora de probar al oído.",
     newArtistDetected: "Descubrimiento registrado. Ese nombre salió de la zona conocida.",
@@ -26783,7 +28595,7 @@ const I18N = {
     spiritCollectibleReadyToGenerate: "Toca Generar imagen. La app elige el visual automáticamente por tu gusto.",
     spiritCollectibleHintLocal: "La imagen aparece aquí cuando esté lista.",
     spiritCollectibleHintLocalReady: "Imagen lista. Compártela o descárgala.",
-    spiritCollectibleHintApi: "Visual elegido automáticamente por tu gusto.",
+    spiritCollectibleHintApi: "Arte listo, creado a partir de tu gusto. Puedes descargar la imagen.",
     spiritCollectiblePremiumLocked: "Tu perfil musical está activo. El arte exclusivo por IA forma parte de Sonic Premium.",
     spiritPremiumGateKicker: "EXCLUSIVO PREMIUM",
     spiritPremiumGateTitle: "Convierte tu gusto en una obra única.",
@@ -26804,6 +28616,10 @@ const I18N = {
     spiritCollectibleMaxRank: "Rango máximo actual: {rank} con {likes} pistas con like.",
     spiritCollectibleAlt: "Sound System de {spirit} en el hito de {milestone} pistas con like",
     spiritCollectibleRegenerate: "Generar imagen",
+    spiritCollectibleGeneratingWait: "Creando el arte de tu Sound System. Puede tardar hasta 2 minutos. Puedes seguir usando la app.",
+    spiritCollectibleRetry: "Intentar de nuevo",
+    spiritCollectibleErrorPending: "Tu arte ya se está creando. Espera un poco e intenta de nuevo.",
+    spiritCollectibleErrorConnection: "No se pudo conectar. Revisa tu conexión e intenta de nuevo.",
     spiritCollectibleRegenerateAgain: "Generar nueva",
     spiritCollectibleAiLimitUsed: "Imagen IA ya creada",
     spiritCollectibleDownload: "Descargar",
@@ -26825,22 +28641,22 @@ const I18N = {
     spiritCollectibleGeneratingPortrait: "Definiendo cajas, racks, luz y subgénero...",
     spiritCollectibleGeneratingAi: "Renderizando Sound System en alta calidad...",
     spiritCollectibleGeneratingCard: "Montando card para compartir...",
-    spiritCollectibleGeneratingDone: "Arte creada. Finalizando vista previa...",
+    spiritCollectibleGeneratingDone: "Tu arte está listo para descargar.",
     spiritCollectibleGeneratingFailed: "El arte IA no quedó lista ahora. Intenta generar de nuevo.",
     spiritCollectiblePlaceholderKicker: "Arte en preparación",
     spiritCollectiblePlaceholderTitle: "Sound System en evolución",
     spiritCollectiblePlaceholderText: "El arte final aparece aquí cuando la IA termine.",
     spiritCollectibleGeneratedLocal: "El arte IA aún no está lista. Intenta generar de nuevo.",
     spiritCollectibleGeneratedApi: "Imagen creada por tu gusto.",
-    spiritCollectibleAiKeptPrevious: "El nuevo intento de IA no salió bien ahora. Mantuve tu mejor arte anterior.",
-    spiritCollectibleError: "No pude montar el arte IA ahora. Intenta generar de nuevo.",
+    spiritCollectibleAiKeptPrevious: "No se pudo crear una nueva versión ahora. Tu arte anterior sigue disponible para descargar.",
+    spiritCollectibleError: "No se pudo crear el arte ahora. Intenta de nuevo.",
     spiritCollectibleErrorUnavailable: "La generación IA no está disponible para este perfil ahora.",
-    spiritCollectibleErrorTimeout: "La imagen tardó demasiado en volver. Intenta generar de nuevo; la API puede demorar más en horarios de alta demanda.",
-    spiritCollectibleErrorNoImage: "La API respondió, pero no devolvió una imagen válida.",
-    spiritCollectibleErrorPremiumRequired: "La API pidió acceso premium para generar este arte.",
-    spiritCollectibleErrorLoginRequired: "Entra con el Google autorizado o suscríbete a premium para generar este arte.",
+    spiritCollectibleErrorTimeout: "La creación tardó más de lo esperado. Intenta de nuevo en un momento.",
+    spiritCollectibleErrorNoImage: "El arte no se completó. Intenta de nuevo.",
+    spiritCollectibleErrorPremiumRequired: "Este arte requiere acceso Premium. Consulta las opciones para continuar.",
+    spiritCollectibleErrorLoginRequired: "Entra con tu cuenta para confirmar el acceso y crear este arte.",
     spiritCollectibleErrorLimit: "Se alcanzó el límite de generación de este arte para este perfil. Usa un nuevo hito o intenta más tarde.",
-    spiritCollectibleErrorDailyLimit: "Se alcanzó el límite diario de la API de imagen. Intenta de nuevo más tarde.",
+    spiritCollectibleErrorDailyLimit: "Se alcanzó el límite diario de creación. Intenta de nuevo mañana.",
     spiritCollectibleErrorMissingKey: "El servidor no tiene configurada la clave de OpenAI.",
     spiritCollectibleErrorServiceBusy: "La generación demoró demasiado o el servidor de imagen estaba ocupado. Inténtalo de nuevo en un momento.",
     spiritCollectibleErrorApiPrefix: "Fallo de la API de imagen:",
@@ -27052,6 +28868,92 @@ function recommendationFailureMessage() {
   return noVerifiedTrackMessage();
 }
 
+let recommendationRecoveryState = null;
+let recommendationRecoveryRetryBusy = false;
+let recommendationRecoveryRetryToken = 0;
+
+function recommendationRecoveryCopy() {
+  const copy = {
+    pt: { title: "Nenhuma nova faixa por enquanto", exhausted: "Nenhuma outra faixa inédita agora", empty: "Não encontrei uma faixa disponível para esta busca agora. Você pode tentar novamente ou ajustar os filtros.", kept: "A faixa atual continua aqui. Você pode tentar novamente ou ajustar os filtros para buscar outro caminho.", exhaustedHint: "Não encontrei outra faixa inédita nesta busca. Você pode tentar novamente ou escolher outros filtros.", style: "Estilo desta busca", retry: "Tentar novamente", trying: "Tentando novamente…", filters: "Ajustar filtros" },
+    en: { title: "No new track right now", exhausted: "No other unheard track right now", empty: "I could not find an available track for this search right now. You can retry or adjust the filters.", kept: "Your current track is still here. You can retry or adjust the filters to try another direction.", exhaustedHint: "I could not find another unheard track for this search. You can retry or choose different filters.", style: "Style for this search", retry: "Try again", trying: "Trying again…", filters: "Adjust filters" },
+    es: { title: "Ninguna pista nueva por ahora", exhausted: "Ninguna otra pista inédita ahora", empty: "No encontré una pista disponible para esta búsqueda ahora. Puedes reintentar o ajustar los filtros.", kept: "La pista actual sigue aquí. Puedes reintentar o ajustar los filtros para buscar otro camino.", exhaustedHint: "No encontré otra pista inédita para esta búsqueda. Puedes reintentar o elegir otros filtros.", style: "Estilo de esta búsqueda", retry: "Intentar de nuevo", trying: "Intentando de nuevo…", filters: "Ajustar filtros" }
+  };
+  return copy[currentLanguage] || copy.pt;
+}
+
+function clearRecommendationRecovery() {
+  recommendationRecoveryState = null;
+  recommendationRecoveryRetryBusy = false;
+  recommendationRecoveryRetryToken++;
+  const panel = document.getElementById("recommendationRecovery");
+  if (panel) panel.hidden = true;
+}
+
+function renderRecommendationRecovery() {
+  const panel = document.getElementById("recommendationRecovery");
+  if (!panel) return;
+  const state = recommendationRecoveryState;
+  if (!state || !recommendationSessionIsCurrent(state.generation) || state.profileKey !== sessionProfileKey()) {
+    panel.hidden = true;
+    return;
+  }
+  const copy = recommendationRecoveryCopy();
+  const busy = recommendationRecoveryRetryBusy || recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy;
+  panel.hidden = false;
+  panel.setAttribute("aria-busy", String(busy));
+  document.getElementById("recommendationRecoveryTitle").textContent = state.exhausted ? copy.exhausted : copy.title;
+  document.getElementById("recommendationRecoveryText").textContent = state.exhausted ? copy.exhaustedHint : currentRecommendation ? copy.kept : copy.empty;
+  const style = document.getElementById("recommendationRecoveryStyle");
+  style.hidden = !state.style;
+  style.textContent = state.style ? `${copy.style}: ${styleLabelByValue(state.style)}` : "";
+  const retry = document.getElementById("recommendationRecoveryRetry");
+  retry.textContent = busy ? copy.trying : copy.retry;
+  retry.disabled = Boolean(busy);
+  const filters = document.getElementById("recommendationRecoveryFilters");
+  filters.textContent = copy.filters;
+  filters.disabled = Boolean(busy);
+}
+
+function presentRecommendationFailure({ message = recommendationFailureMessage(), generation = recommendationSessionGeneration, announce = true } = {}) {
+  if (!recommendationSessionIsCurrent(generation)) return false;
+  if (announce) {
+    if (feedbackMessage) feedbackMessage.textContent = message;
+    showToast(message);
+  }
+  if (isNativeAppRuntime() || isAppStoreRuntimeMode()) return false;
+  recommendationRecoveryState = { generation, profileKey: sessionProfileKey(), style: styleEl?.value || "", exhausted: Boolean(recommendationBlockedByKnown && firstRecommendationCompleted) };
+  renderRecommendationRecovery();
+  setActiveAppTab("discover");
+  window.requestAnimationFrame(() => {
+    if (recommendationRecoveryState?.generation !== generation || !recommendationSessionIsCurrent(generation) || currentActiveAppTabName() !== "discover") return;
+    document.getElementById("recommendationRecovery")?.scrollIntoView({ block: "nearest", behavior: "auto" });
+  });
+  return false;
+}
+
+async function retryRecommendationRecovery() {
+  const state = recommendationRecoveryState;
+  if (!state || !recommendationSessionIsCurrent(state.generation) || state.profileKey !== sessionProfileKey() || recommendationRecoveryRetryBusy || recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy) return false;
+  const token = ++recommendationRecoveryRetryToken;
+  recommendationRecoveryRetryBusy = true;
+  renderRecommendationRecovery();
+  try {
+    const ready = await runPrimaryRecommendationAction({ source: "recovery_retry" });
+    if (token !== recommendationRecoveryRetryToken || !recommendationSessionIsCurrent(state.generation) || state.profileKey !== sessionProfileKey()) return false;
+    if (ready === true) clearRecommendationRecovery();
+    else presentRecommendationFailure({ generation: state.generation });
+    return ready === true;
+  } catch (_) {
+    if (token === recommendationRecoveryRetryToken && recommendationSessionIsCurrent(state.generation) && state.profileKey === sessionProfileKey()) presentRecommendationFailure({ generation: state.generation });
+    return false;
+  } finally {
+    if (token === recommendationRecoveryRetryToken) {
+      recommendationRecoveryRetryBusy = false;
+      renderRecommendationRecovery();
+    }
+  }
+}
+
 function styleLabel() {
   if (!styleEl) return t("freeStyle");
   return styleEl.options[styleEl.selectedIndex]?.text || t("freeStyle");
@@ -27086,7 +28988,70 @@ function styleBpmInfoText(style) {
   return `${t("styleInfoBpmLabel")}: ${bpm.min}-${bpm.max} BPM`;
 }
 
+let styleSelectionCoverageRequest = 0;
+
+function styleSelectionCoverageSnapshot(style = "") {
+  if (!style || typeof window.SonicCatalogRuntime?.loadStyle !== "function" || !externalDatasetImportedStyles.has(style)) return { status: "unloaded" };
+  const artists = new Set();
+  for (const track of catalogTracksForStyle(style)) {
+    if (track?.style !== style || trackStyleCertainty(track) !== "confirmed" || !isTrackEligibleForRecommendation(track)) continue;
+    const artist = artistMatchKey(track.artist || "");
+    if (artist) artists.add(artist);
+  }
+  return { status: "loaded", artists: artists.size };
+}
+
+function styleSelectionCoverageCopy(count = 0) {
+  if (currentLanguage === "en") return count === 0
+    ? "This selection has no recordings with a confirmed style classification yet. Other options may exist in the catalog."
+    : `Short selection: ${count} ${count === 1 ? "artist has a recording" : "artists have recordings"} with a confirmed style classification in this selection. Other filters may narrow it further; preview availability varies by provider.`;
+  if (currentLanguage === "es") return count === 0
+    ? "Este recorte aún no tiene grabaciones con el estilo confirmado. Puede haber otras opciones en el catálogo."
+    : `Selección corta: ${count} ${count === 1 ? "artista con una grabación de estilo confirmado" : "artistas con grabaciones de estilo confirmado"} en este recorte. Otros filtros pueden reducir las opciones; las previas dependen del proveedor.`;
+  return count === 0
+    ? "Este recorte ainda não tem gravações com o estilo confirmado. Outras opções podem existir no catálogo."
+    : `Seleção curta: ${count} ${count === 1 ? "artista com gravação de estilo confirmado" : "artistas com gravações de estilo confirmado"} neste recorte. Outros filtros podem reduzir as opções; as prévias dependem do fornecedor.`;
+}
+
+function renderStyleSelectionCoverage(style = "") {
+  if (!styleEl) return;
+  let hint = document.getElementById("styleSelectionCoverageHint");
+  if (!hint) {
+    hint = document.createElement("p");
+    hint.id = "styleSelectionCoverageHint";
+    hint.className = "style-selection-coverage-hint";
+    hint.setAttribute("role", "status");
+    hint.setAttribute("aria-live", "polite");
+    hint.setAttribute("aria-atomic", "true");
+    styleEl.insertAdjacentElement("afterend", hint);
+    const descriptions = new Set((styleEl.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean));
+    descriptions.add(hint.id);
+    styleEl.setAttribute("aria-describedby", [...descriptions].join(" "));
+  }
+  const request = ++styleSelectionCoverageRequest;
+  const generation = recommendationSessionGeneration;
+  const isCurrent = () => request === styleSelectionCoverageRequest && styleEl.value === style && recommendationSessionIsCurrent(generation);
+  const update = () => {
+    if (!isCurrent()) return;
+    const coverage = styleSelectionCoverageSnapshot(style);
+    const visible = coverage.status === "loaded" && coverage.artists < 6;
+    hint.hidden = !visible;
+    const text = visible ? styleSelectionCoverageCopy(coverage.artists) : "";
+    if (hint.textContent !== text) hint.textContent = text;
+  };
+  if (!style || styleEl.value !== style || !Object.hasOwn(STYLE_BPM_RULES, style) || typeof window.SonicCatalogRuntime?.loadStyle !== "function") {
+    hint.hidden = true; hint.textContent = ""; return;
+  }
+  if (externalDatasetImportedStyles.has(style)) { update(); return; }
+  hint.hidden = true;
+  hint.textContent = "";
+  // Load the selected style's own shard before describing its reviewed recut;
+  // a core sample or a failed request must never be presented as zero coverage.
+  void hydrateExternalDatasetPackInBackground({ style }).then(update).catch(() => {});
+}
+
 function renderStyleInfoBubble(style, { reveal = false } = {}) {
+  renderStyleSelectionCoverage(styleEl?.value || "");
   if (!styleInfoBubble || !styleInfoTitle || !styleInfoBpm || !styleInfoSummary || !styleInfoTip) return;
 
   if (!style || !STYLE_BPM_RULES[style]) {
@@ -27108,9 +29073,9 @@ function renderStyleInfoBubble(style, { reveal = false } = {}) {
 
 function energyLabelByValue(energyValue) {
   const labels = {
-    pt: { low: "baixa", mid: "média", high: "alta", extreme: "extrema" },
-    en: { low: "low", mid: "mid", high: "high", extreme: "extreme" },
-    es: { low: "baja", mid: "media", high: "alta", extreme: "extrema" }
+    pt: { low: "baixa", mid: "média", high: "alta", extreme: "extrema", unknown: "não verificada" },
+    en: { low: "low", mid: "mid", high: "high", extreme: "extreme", unknown: "unverified" },
+    es: { low: "baja", mid: "media", high: "alta", extreme: "extrema", unknown: "sin verificar" }
   };
   return (labels[currentLanguage] || labels.pt)[energyValue] || energyValue || t("freeEnergy");
 }
@@ -27489,6 +29454,7 @@ function syncQuickSurpriseStyleOptions() {
 
 function applyLanguage() {
   document.documentElement.lang = currentLanguage === "pt" ? "pt-BR" : currentLanguage;
+  weeklyRecommendsController?.refresh();
   syncDocumentLanguageMetadata();
   renderNetworkStatus();
   const labels = {
@@ -27509,7 +29475,7 @@ function applyLanguage() {
       feedbackTitle: "Ensine o radar",
       detailsTitle: "Continue pelo artista",
       artistTitle: "Artista",
-      labelTitle: "Gravadora",
+      labelTitle: "Referência do lançamento",
       eventsTitle: "Agenda do artista",
       summaryTitle: "Resumo do perfil",
       defaultStats: "Comece com uma faixa: seus sinais aparecem aqui.",
@@ -27554,7 +29520,7 @@ function applyLanguage() {
       feedbackTitle: "Teach the radar",
       detailsTitle: "Continue with the artist",
       artistTitle: "Artist",
-      labelTitle: "Label",
+      labelTitle: "Release reference",
       eventsTitle: "Artist agenda",
       summaryTitle: "Profile summary",
       defaultStats: "Start with one track: your signals will show up here.",
@@ -27599,7 +29565,7 @@ function applyLanguage() {
       feedbackTitle: "Enséñale al radar",
       detailsTitle: "Continúa por el artista",
       artistTitle: "Artista",
-      labelTitle: "Sello",
+      labelTitle: "Referencia del lanzamiento",
       eventsTitle: "Agenda del artista",
       summaryTitle: "Resumen del perfil",
       defaultStats: "Empieza con una pista: tus señales aparecerán aquí.",
@@ -27700,9 +29666,12 @@ function applyLanguage() {
   setText("#betaGateDescTwo", t("betaGateDescTwo"));
   setText("#betaGateDescThree", t("betaGateDescThree"));
   if (document.getElementById("betaGateMetrics")) document.getElementById("betaGateMetrics").setAttribute("aria-label", t("betaGateMetricsAria"));
-  setText("#betaMetricSearchable", t("betaMetricSearchable"));
-  setText("#betaMetricAudited", t("betaMetricAudited"));
-  setText("#betaMetricArtists", t("betaMetricArtists"));
+  setText("#betaMetricCatalogTitles", t("betaMetricCatalogTitles"));
+  setText("#betaCatalogScope", t("betaCatalogScope"));
+  document.querySelectorAll("#betaGateMetrics [data-catalog-count]").forEach(node => {
+    const count = Number(node.dataset.catalogCount);
+    if (Number.isSafeInteger(count) && count >= 0) node.textContent = count.toLocaleString(currentLanguage === "en" ? "en-US" : currentLanguage === "es" ? "es-ES" : "pt-BR");
+  });
   setText("#betaMetricStyles", t("betaMetricStyles"));
   if (document.getElementById("betaProofGrid")) document.getElementById("betaProofGrid").setAttribute("aria-label", t("betaProofAria"));
   setText("#betaProofOneTitle", t("betaProofOneTitle"));
@@ -27763,8 +29732,16 @@ function applyLanguage() {
   setText("#heroSlogan", t("appSlogan"));
   setText("#heroMission", t("appMission"));
   setText("[data-app-tab-target='discover']", t("tabDiscover"));
+  setText("[data-app-tab-target='library']", sonicTinyCopy("Biblioteca", "Library", "Biblioteca"));
+  document.getElementById("libraryPanel")?.setAttribute("aria-label", sonicTinyCopy("Biblioteca", "Library", "Biblioteca"));
   setText("[data-app-tab-target='djs']", t("tabDjs"));
   setText("[data-app-tab-target='news']", t("tabNews"));
+  setText("[data-app-tab-target='friends']", t("tabFriends"));
+  setText("#profileFriendsBtn", sonicTinyCopy("Amigos e descobertas", "Friends and discoveries", "Amigos y descubrimientos"));
+  setText("#profileMoreBtn", sonicTinyCopy("Mais opções", "More options", "Más opciones"));
+  setText("#shareTrackWithFriendsBtn", sonicTinyCopy("Compartilhar com amigos", "Share with friends", "Compartir con amigos"));
+  setText("#friendsPlaybackBackBtn", sonicTinyCopy("Voltar aos Amigos", "Back to Friends", "Volver a Amigos"));
+  friendsController?.refresh?.();
   setText("[data-app-tab-target='profile']", t("tabProfile"));
   setText("[data-app-tab-target='more']", t("tabMore"));
   setText("#moreKicker", sonicTinyCopy("Sonic Search", "Sonic Search", "Sonic Search"));
@@ -28010,6 +29987,7 @@ function applyLanguage() {
   setText("#youtubeLink", currentLanguage === "en" ? "Listen on YouTube" : currentLanguage === "es" ? "Escuchar en YouTube" : "Ouvir no YouTube");
   setText("#soundcloudLink", currentLanguage === "en" ? "Listen on SoundCloud" : currentLanguage === "es" ? "Escuchar en SoundCloud" : "Ouvir no SoundCloud");
   setText("#bandcampLink", currentLanguage === "en" ? "Listen on Bandcamp" : currentLanguage === "es" ? "Escuchar en Bandcamp" : "Ouvir no Bandcamp");
+  setText("#appleMusicLink", sonicTinyCopy("Abrir no Apple Music", "Open in Apple Music", "Abrir en Apple Music"));
   if (youtubePreviewFrame) {
     youtubePreviewFrame.title = currentLanguage === "en" ? "YouTube preview player" : currentLanguage === "es" ? "Player de preview YouTube" : "Player de preview YouTube";
   }
@@ -28187,12 +30165,14 @@ function applyLanguage() {
   setText("#noveltyLikedBtn", labels.btnNoveltyYes || "");
   setText("#noveltyNotYetBtn", labels.btnNoveltyNo || "");
   setText("#previewLikeBtn", labels.btnPreviewYes || "");
+  trackPreview?.setAttribute("aria-label", t("previewAudioLabel"));
   setPreviewPrimaryPlaybackState(previewPlayBtn?.dataset.playbackState || "ready");
   setText("#previewIssueBtn", labels.btnPreviewIssue || "");
   setText("#previewDislikeBtn", labels.btnPreviewNo || "");
   setText("#styleIssueBtn", labels.btnStyleIssue || "");
   setText("#bpmIssueBtn", labels.btnBpmIssue || "");
   setText("#imageIssueBtn", labels.btnImageIssue || "");
+  renderTrackDataReview(currentRecommendation);
   setText("#likeSongBtn", labels.btnLikeSong || "");
   setText("#likeArtistBtn", labels.btnLikeArtist || "");
   setText("#blockArtistBtn", labels.btnBlockArtist || "");
@@ -28240,6 +30220,7 @@ function applyLanguage() {
     appTabBar?.querySelector("[data-app-tab-target].active, [data-app-tab-target][aria-pressed='true']"),
     currentActiveAppTabName()
   );
+  renderRecommendationRecovery();
 }
 
 function normalizeLanguageCode(lang = "") {
@@ -28314,6 +30295,9 @@ function setLanguage(lang, options = {}) {
   if (options.persist !== false) persistLanguage(normalized);
   applyLanguage();
   renderInitialTasteCalibrationUi();
+  if (typeof window.dispatchEvent === "function" && typeof window.CustomEvent === "function") {
+    window.dispatchEvent(new window.CustomEvent("sonic:language-changed"));
+  }
 }
 
 function loadLanguage() {
@@ -28461,6 +30445,10 @@ function betaAccessApiEndpoint() {
   return cleanBetaField(resolveAppApiEndpoint(ACCESS_CONFIG.betaAccessApiEndpoint || ""), 220);
 }
 
+function analyticsCollectionAllowed() {
+  return typeof window !== "undefined" && window.SonicPrivacy?.allowed() === true;
+}
+
 function betaEventsEndpoint() {
   return cleanBetaField(resolveAppApiEndpoint(ACCESS_CONFIG.betaEventsEndpoint || ""), 220);
 }
@@ -28518,6 +30506,7 @@ function sanitizeBetaAnalyticsPathname(value = "") {
 }
 
 function betaAnalyticsAnonymousId() {
+  if (!analyticsCollectionAllowed()) return "";
   try {
     const stored = String(localStorage.getItem(BETA_ANALYTICS_ANONYMOUS_STORAGE_KEY) || "").trim();
     if (isBetaAnalyticsUuid(stored)) return stored;
@@ -28572,6 +30561,7 @@ function legacyBetaPreviousSessionAt() {
 }
 
 function resolveBetaAnalyticsSession(now = Date.now()) {
+  if (!analyticsCollectionAllowed()) return null;
   const timestamp = Number.isFinite(Number(now)) ? Number(now) : Date.now();
   const nowIso = new Date(timestamp).toISOString();
   const previous = readBetaAnalyticsSessionState();
@@ -28624,7 +30614,7 @@ function buildBetaAppSessionEvent(state) {
     event_id: normalized.session_start_event_id,
     occurred_at: normalized.session_started_at,
     anonymous_id: betaAnalyticsAnonymousId(),
-    user_id: betaAnalyticsAuthenticatedUserId(),
+    user_id: null,
     session_id: normalized.session_id,
     platform,
     app_version: SONIC_APP_BUILD_ID,
@@ -28636,14 +30626,16 @@ function buildBetaAppSessionEvent(state) {
 }
 
 async function sendBetaAppSessionEvent(body = null) {
+  if (!analyticsCollectionAllowed()) return false;
   const endpoint = betaEventsEndpoint();
   if (!endpoint || !body || typeof fetch !== "function") return false;
   try {
     const response = await fetch(endpoint, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(body),
-      keepalive: true
+      body: JSON.stringify({ ...body, analytics_consent: true, consent_version: window.SonicPrivacy.version }),
+      signal: window.SonicPrivacy.signal(),
+    keepalive: true
     });
     const result = await response.json().catch(() => ({}));
     return response.ok && (result?.stored === true || result?.duplicate === true);
@@ -28653,6 +30645,7 @@ async function sendBetaAppSessionEvent(body = null) {
 }
 
 function acknowledgeBetaAnalyticsSession(state = null) {
+  if (!analyticsCollectionAllowed()) return false;
   const expected = normalizeBetaAnalyticsSessionState(state);
   const current = readBetaAnalyticsSessionState();
   if (!expected || !current) return false;
@@ -28674,6 +30667,7 @@ function withBetaAnalyticsSessionLock(callback) {
 }
 
 function betaEventSessionId() {
+  if (!analyticsCollectionAllowed()) return "";
   try {
     const stored = cleanBetaField(localStorage.getItem(BETA_EVENT_SESSION_STORAGE_KEY) || "", 80)
       .replace(/[^a-zA-Z0-9_.:-]/g, "");
@@ -28712,6 +30706,7 @@ function writeBetaJsonStorage(key = "", value = {}) {
 }
 
 function trackBetaEvent(eventName = "", payload = {}, options = {}) {
+  if (!analyticsCollectionAllowed()) return;
   const endpoint = betaEventsEndpoint();
   if (!endpoint || typeof window === "undefined") return;
   const safeEventName = cleanBetaField(eventName, 80).toLowerCase();
@@ -28736,25 +30731,19 @@ function trackBetaEvent(eventName = "", payload = {}, options = {}) {
       ...payload
     }
   };
-  const serialized = JSON.stringify(body);
-  if (
-    options.beacon !== false &&
-    typeof navigator !== "undefined" &&
-    typeof navigator.sendBeacon === "function"
-  ) {
-    const sent = navigator.sendBeacon(endpoint, new Blob([serialized], { type: "application/json" }));
-    if (sent) return;
-  }
+  const serialized = JSON.stringify({ ...body, analytics_consent: true, consent_version: window.SonicPrivacy.version });
   if (typeof fetch !== "function") return;
   fetch(endpoint, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: serialized,
+    signal: window.SonicPrivacy.signal(),
     keepalive: true
   }).catch(() => {});
 }
 
 function markBetaEventOnce(key = "") {
+  if (!analyticsCollectionAllowed()) return false;
   const safeKey = cleanBetaField(key, 120).toLowerCase();
   if (!safeKey) return false;
   if (betaEventOnceMemory.has(safeKey)) return false;
@@ -28795,6 +30784,12 @@ let nativeReviewSessionStartedAt = 0;
 let nativeReviewWasBackgrounded = false;
 let nativeReviewTimer = 0;
 
+// New native binaries own their listening-day review policy. Keep the older
+// JS policy only as a fallback for binaries that expose SonicAppReviews alone.
+function nativeReviewMilestonesEnabled() {
+  return isNativeIosRuntime() && typeof capacitorPlugin("SonicReviews")?.completedListening !== "function";
+}
+
 function readNativeReviewMilestones() {
   try {
     const stored = JSON.parse(localStorage.getItem(NATIVE_REVIEW_STORAGE_KEY) || "{}");
@@ -28825,7 +30820,7 @@ function updateNativeReviewEligibility(state, now = Date.now()) {
 }
 
 function recordNativeReviewMilestone(eventName = "", track = null) {
-  if (!isNativeIosRuntime()) return;
+  if (!nativeReviewMilestonesEnabled()) return;
   if (!["preview_played", "track_liked", "track_disliked"].includes(eventName)) return;
   if (eventName === "preview_played") {
     const key = recommendationTrackKey(track);
@@ -28841,7 +30836,7 @@ function recordNativeReviewMilestone(eventName = "", track = null) {
 }
 
 function scheduleNativeReviewRequest() {
-  if (!isNativeIosRuntime() || nativeReviewTimer) return;
+  if (!nativeReviewMilestonesEnabled() || nativeReviewTimer) return;
   const plugin = capacitorPlugin("SonicAppReviews");
   if (typeof plugin?.request !== "function") return;
   const state = readNativeReviewMilestones();
@@ -28852,7 +30847,7 @@ function scheduleNativeReviewRequest() {
 
   nativeReviewTimer = window.setTimeout(async () => {
     nativeReviewTimer = 0;
-    if (document.hidden || appContent?.classList.contains("hidden")) return;
+    if (!nativeReviewMilestonesEnabled() || document.hidden || appContent?.classList.contains("hidden")) return;
     if (activePlayback?.state === "playing") return;
     if (document.querySelector("dialog[open], #quizOverlay:not(.hidden), #searchOverlay:not(.hidden)")) return;
     const latest = readNativeReviewMilestones();
@@ -28870,7 +30865,7 @@ function scheduleNativeReviewRequest() {
 }
 
 function startNativeReviewMilestones() {
-  if (!isNativeIosRuntime()) return;
+  if (!nativeReviewMilestonesEnabled()) return;
   const now = Date.now();
   nativeReviewSessionStartedAt = now;
   const state = readNativeReviewMilestones();
@@ -28907,6 +30902,7 @@ function startNativeReviewMilestones() {
 function trackRecommendationEvent(eventName = "", track = null, prefs = {}, extra = {}) {
   if (!track) return;
   recordNativeReviewMilestone(eventName, track);
+  if (eventName === "preview_played") trackBetaEventOnce("first_preview_played", "first_preview_played", recommendationBetaPayload(track, prefs, extra), { source: "activation" });
   trackBetaEvent(eventName, recommendationBetaPayload(track, prefs, extra), {
     source: extra.source || "recommendation"
   });
@@ -28920,6 +30916,7 @@ function trackRecommendationEventOnce(eventName = "", track = null, prefs = {}, 
 }
 
 function trackBetaReactionMilestone(action = "", track = null, extra = {}) {
+  if (!analyticsCollectionAllowed()) return;
   betaGrowthReactionCount += 1;
   if (betaGrowthThreeReactionsTracked || betaGrowthReactionCount < 3) return;
   betaGrowthThreeReactionsTracked = true;
@@ -28934,6 +30931,7 @@ function trackBetaReactionMilestone(action = "", track = null, extra = {}) {
 }
 
 function trackBetaGateViewed() {
+  if (!analyticsCollectionAllowed()) return;
   if (betaGateViewTracked) return;
   betaGateViewTracked = true;
   trackBetaEvent("beta_gate_viewed", {
@@ -28953,9 +30951,11 @@ function betaRuntimePlatform() {
 }
 
 function trackBetaAppSession() {
+  if (!analyticsCollectionAllowed()) return Promise.resolve(false);
   if (betaAppSessionTracked || typeof window === "undefined") return Promise.resolve(false);
   betaAppSessionTracked = true;
   return withBetaAnalyticsSessionLock(async () => {
+    if (!analyticsCollectionAllowed()) return false;
     const state = resolveBetaAnalyticsSession();
     if (!state || state.session_start_acknowledged) return true;
     const body = buildBetaAppSessionEvent(state);
@@ -28964,6 +30964,15 @@ function trackBetaAppSession() {
     return acknowledged;
   }).catch(() => false);
 }
+
+if (typeof window !== "undefined") window.addEventListener("sonic:privacy-change", () => {
+  betaAppSessionTracked = false;
+  betaGateViewTracked = false;
+  betaGrowthReactionCount = 0;
+  betaGrowthThreeReactionsTracked = false;
+  betaEventOnceMemory.clear();
+  if (analyticsCollectionAllowed()) void trackBetaAppSession();
+});
 
 function storeBetaAccessGrant(code = "", source = "manual", grant = {}) {
   try {
@@ -29499,17 +31508,26 @@ function normalizeAnonymousOpeningHistory(entries = []) {
 }
 
 function readAnonymousOpeningHistory() {
-  try {
-    const storageKey = openingHistoryStorageKey();
-    const current = storageKey ? localStorage.getItem(storageKey) : "";
-    if (current) return normalizeAnonymousOpeningHistory(JSON.parse(current));
-    const legacy = normalizeUserSession(currentAuthUser).mode === "guest"
-      ? sessionStorage.getItem(LEGACY_ANONYMOUS_OPENING_HISTORY_KEY)
-      : "";
-    return normalizeAnonymousOpeningHistory(JSON.parse(legacy || "[]"));
-  } catch (_err) {
-    return [];
+  const storageKey = openingHistoryStorageKey();
+  if (!storageKey) return [];
+  const snapshots = [];
+  // A failed persistent write uses this same identity's session key. Read it
+  // independently: a localStorage exception must not hide the fallback copy.
+  for (const read of [
+    () => sessionStorage.getItem(storageKey),
+    () => localStorage.getItem(storageKey),
+    () => normalizeUserSession(currentAuthUser).mode === "guest"
+      ? sessionStorage.getItem(LEGACY_ANONYMOUS_OPENING_HISTORY_KEY) : ""
+  ]) {
+    try { snapshots.push(...normalizeAnonymousOpeningHistory(JSON.parse(read() || "[]"))); }
+    catch (_err) { /* The other storage source can still contain valid history. */ }
   }
+  const merged = new Map();
+  for (const entry of snapshots) {
+    const key = entry.trackKey || `${entry.artistKey}::${entry.style}`;
+    if (!merged.has(key) || entry.at > merged.get(key).at) merged.set(key, entry);
+  }
+  return normalizeAnonymousOpeningHistory(Array.from(merged.values()).sort((a, b) => b.at - a.at));
 }
 
 function seedAnonymousOpeningExclusions() {
@@ -29620,15 +31638,18 @@ function beginRecommendationSession(session) {
   const identityChanged = nextIdentity !== activeRecommendationSessionIdentity;
   activeRecommendationSessionIdentity = nextIdentity;
   recommendationSessionGeneration += 1;
+  clearRecommendationRecovery();
 
   firstRecommendationPromise = null;
   firstRecommendationCompleted = false;
   firstRecommendationRetryAvailable = false;
   firstRecommendationBusy = false;
   recommendationRunBusy = false;
+  swipeFeedbackBusy = false;
   fastFeedbackSwapToken += 1;
   fastSuggestionQueueRefreshToken += 1;
   previewRecoveryToken += 1;
+  previewRecoveryBusy = false;
   recommendationDetailRenderToken += 1;
   recommendationPreviewRenderToken += 1;
 
@@ -29913,7 +31934,8 @@ function initialTasteCalibrationDjFilter(value = initialTasteCalibrationState) {
 
 function applyInitialTasteCalibrationPreferences(value = initialTasteCalibrationState) {
   const preferences = initialTasteCalibrationPreferences(value);
-  updateControlValue(styleEl, preferences.style);
+  updateControlValue(styleEl, isNativeAppRuntime() || isAppStoreRuntimeMode() ? preferences.style : "");
+  swipeUserAnchoredStyle = "";
   updateControlValue(contextEl, preferences.context);
   updateControlValue(energyEl, preferences.energy);
   updateControlValue(bpmEl, "");
@@ -30128,22 +32150,36 @@ function continueAfterInitialTasteCalibration(value, { personalized = false } = 
     initialTab: personalized ? requestedTab : fallbackTab
   });
   if (!personalized) return;
+  const sessionGeneration = recommendationSessionGeneration;
   window.setTimeout(() => {
+    if (!recommendationSessionIsCurrent(sessionGeneration)) return;
+    const previousTrackKey = recommendationTrackKey(currentRecommendation);
     const announceReady = () => {
+      if (!recommendationSessionIsCurrent(sessionGeneration)) return;
       const copy = initialTasteCalibrationCopy();
       const message = copy.ready(copy.labels.goal[calibration.goal], copy.labels.mood[calibration.mood]);
       if (feedbackMessage) feedbackMessage.textContent = message;
       showToast(message);
     };
+    const announceFailure = () => {
+      if (!recommendationSessionIsCurrent(sessionGeneration)) return;
+      const message = recommendationFailureMessage();
+      if (feedbackMessage) feedbackMessage.textContent = message;
+      showToast(message);
+    };
     if (calibration.goal === "dj" || calibration.goal === "set") {
       void activateDjIntent(initialTasteCalibrationDjFilter(calibration), { source: "initial_calibration" }).then((ready) => {
-        if (ready !== false) announceReady();
-      });
+        if (!recommendationSessionIsCurrent(sessionGeneration)) return;
+        if (ready === true && currentDjRecommendation && djSeedHasPlayablePreview(currentDjRecommendation)) announceReady();
+        else if (ready) announceFailure();
+      }).catch(announceFailure);
       return;
     }
     void runPrimaryRecommendationAction({ source: "initial_calibration" }).then((ready) => {
-      if (ready) announceReady();
-    });
+      if (!recommendationSessionIsCurrent(sessionGeneration)) return;
+      if (ready === true && hasCommittedRecommendationSince(previousTrackKey, sessionGeneration)) announceReady();
+      else if (ready) announceFailure();
+    }).catch(announceFailure);
   }, 180);
 }
 
@@ -30153,6 +32189,7 @@ async function completeInitialTasteCalibration() {
     if (tasteCalibrationStatus) tasteCalibrationStatus.textContent = initialTasteCalibrationCopy().required;
     return false;
   }
+  const sessionGeneration = recommendationSessionGeneration;
   initialTasteCalibrationBusy = true;
   if (tasteCalibrationStatus) tasteCalibrationStatus.textContent = initialTasteCalibrationCopy().saving;
   renderInitialTasteCalibrationStep();
@@ -30180,6 +32217,7 @@ async function completeInitialTasteCalibration() {
     });
   }
   await new Promise((resolve) => window.setTimeout(resolve, 360));
+  if (!recommendationSessionIsCurrent(sessionGeneration) || initialTasteCalibrationState !== completed) return false;
   initialTasteCalibrationBusy = false;
   renderInitialTasteCalibrationProfileCard();
   continueAfterInitialTasteCalibration(completed, { personalized: true });
@@ -30535,9 +32573,13 @@ function resetSessionStateInMemory() {
 
   knownArtistsMemory = new Set();
   knownTrackTitlesMemory = new Set();
+  legacyKnownTrackTitlesMemory = new Set();
   discoveredArtistsInApp = new Set();
   seenArtistsMemory = new Set();
+  seenTrackKeysMemory = new Set();
+  seenRecordingIdsMemory = new Set();
   recentPresentedArtists = [];
+  recentPresentedLabels = [];
   blockedArtistsMemory = new Set();
   rejectedArtists = new Set();
   recommendationMemory = new Set();
@@ -30565,6 +32607,9 @@ function resetSessionStateInMemory() {
   currentSpiritId = "";
   spiritLastReviewedSongLikes = 0;
   spiritCollectibleBusy = false;
+  spiritCollectibleGenerationToken += 1;
+  spiritCollectibleAttemptFailure = null;
+  spiritCollectibleLastApiError = "";
   spiritStoryPreparedAsset = null;
   spiritStoryPreparedKey = "";
   spiritStoryPreparePromise = null;
@@ -30575,8 +32620,11 @@ function resetSessionStateInMemory() {
   trackPreferenceSignals = new Map();
   trackPreviewIssueSignals = new Map();
   trackRecommendationIssueSignals = new Map();
+  trackDataIssueReports = new Map();
+  trackDataIssueSaveState = "session";
   likedTrackHistory = [];
   dislikedTrackHistory = [];
+  libraryRemovedTrackHistory = [];
   previewReliabilityByStyle = new Map();
   listeningNarrativeToken = 0;
   youtubePreviewSearchAttempt = 0;
@@ -30599,6 +32647,7 @@ function resetSessionStateInMemory() {
 
 function resetPreferenceInputsToDefault() {
   if (styleEl) styleEl.value = "";
+  swipeUserAnchoredStyle = "";
   if (contextEl) contextEl.value = "";
   if (energyEl) energyEl.value = "";
   if (bpmEl) bpmEl.value = "";
@@ -30716,10 +32765,20 @@ function resetSessionUiState() {
 
 function activateUserSession(session) {
   const normalizedSession = normalizeUserSession(session);
+  if (isOnlineSocialMode(normalizedSession.mode)) {
+    capturePendingLocalLibraryTransfer();
+    ephemeralProfileMode = false;
+    publicVisitorMode = false;
+  }
+  socialState.localSaveState = "unknown";
+  if (sessionProfileKey(normalizedSession) !== sessionProfileKey(currentAuthUser)) resetLibrarySyncState();
   if (weeklyHighlightsCloudSyncTimer) window.clearTimeout(weeklyHighlightsCloudSyncTimer);
   weeklyHighlightsCloudSyncTimer = 0;
   beginRecommendationSession(normalizedSession);
   currentAuthUser = normalizedSession;
+  if (typeof window.dispatchEvent === "function" && typeof window.CustomEvent === "function") {
+    window.dispatchEvent(new window.CustomEvent("sonic:profile-changed"));
+  }
   socialState.tasteSnapshot = null;
   resetSessionStateInMemory();
   currentDjRecommendation = null;
@@ -30734,6 +32793,7 @@ function activateUserSession(session) {
   resetPreferenceInputsToDefault();
   loadPreferences();
   loadProgress();
+  bindPendingLibraryTransferToAccount();
   initialTasteCalibrationState = readInitialTasteCalibrationLocal(normalizedSession);
   updateWeightLabels();
   styleInfoDismissed = false;
@@ -31285,8 +33345,10 @@ async function continueWithOnlineSocialSession(options = {}) {
     showGuide: options.showGuide ?? !hasUsageGuideAcknowledged(),
     targetTab: options.targetTab || (urlRequestsAdminAnalytics() ? "admin" : "")
   };
-  const calibrationShown = await maybeShowInitialTasteCalibration(continuation);
+  const discussionReturn = readSocialDiscussionReturn();
+  const calibrationShown = discussionReturn ? false : await maybeShowInitialTasteCalibration(continuation);
   if (!calibrationShown) continueFromAuthToDiscover(continuation);
+  if (discussionReturn) await resumeSocialDiscussionAfterLogin();
   if (options.sync !== false) void syncSocialLikedTracks({ force: true, silent: true, activity: false });
   return true;
 }
@@ -31542,12 +33604,112 @@ function audioVolumePercent() {
 }
 
 function syncPreviewAudioState() {
-  if (!trackPreview) return;
   const shouldMute = !audioEnabled || audioUnavailable || audioVolume <= 0.001;
+  if (!trackPreview) return;
   trackPreview.muted = shouldMute;
   if (!shouldMute) {
     trackPreview.volume = Math.max(0, Math.min(1, audioVolume));
   }
+}
+
+function prepareExplicitPreviewAudio() {
+  if (audioUnavailable) return false;
+  if (!audioEnabled) setAudioEnabled(true, { persist: true, fromUser: true });
+  else primeAudioFromUserGesture();
+  syncPreviewAudioState();
+  return audioEnabled;
+}
+
+function cancelDirectPreviewStartWatch() {
+  directPreviewStartWatch?.finish({ ok: false, reason: "stale_playback" });
+}
+
+function watchDirectPreviewStart(audioEl, generation, { buffering = false } = {}) {
+  if (audioEl !== trackPreview) return null;
+  if (directPreviewStartWatch?.generation === generation && directPreviewStartWatch.player === audioEl) {
+    return directPreviewStartWatch;
+  }
+  cancelDirectPreviewStartWatch();
+  const track = currentRecommendation;
+  const trackKey = recommendationTrackKey(track);
+  const renderToken = recommendationPreviewRenderToken;
+  const source = ownedTrackPreviewSource(track, audioEl);
+  const position = Number(audioEl.currentTime) || 0;
+  const stillCurrent = () => activePlaybackMatches({ type: "preview", generation, player: audioEl }) &&
+    renderToken === recommendationPreviewRenderToken &&
+    audioEl.dataset.previewRenderToken === String(renderToken) &&
+    trackKey === recommendationTrackKey(currentRecommendation) &&
+    source === ownedTrackPreviewSource(currentRecommendation, audioEl);
+  let resolveStart;
+  let settled = false;
+  let timer = 0;
+  const watch = {
+    generation,
+    player: audioEl,
+    kind: buffering ? "buffer" : "start",
+    promise: new Promise(resolve => { resolveStart = resolve; }),
+    checkProgress() {
+      if (buffering && stillCurrent() && !audioEl.paused && !audioEl.seeking &&
+          audioEl.readyState >= 3 && audioEl.currentTime > position + 0.05) onStarted();
+    },
+    finish(result) {
+      if (settled) return;
+      settled = true;
+      window.clearTimeout(timer);
+      audioEl.removeEventListener("playing", onStarted);
+      if (directPreviewStartWatch === watch) directPreviewStartWatch = null;
+      resolveStart(result);
+    }
+  };
+  const onStarted = () => {
+    watch.finish({ ok: true, generation });
+    if (buffering && stillCurrent()) {
+      setActivePlayback({ ...activePlayback, state: "playing" });
+      setPreviewPrimaryPlaybackState("playing");
+      setTrackPreviewVisualState("playing");
+      updatePlayingDirectPreviewStatus();
+    }
+  };
+  audioEl.addEventListener("playing", onStarted);
+  directPreviewStartWatch = watch;
+  timer = window.setTimeout(() => {
+    watch.checkProgress();
+    if (settled) return;
+    watch.finish({ ok: false, reason: "preview_start_timeout" });
+    if (!stillCurrent() || !source) return;
+    // Cancel the old network/play request before offering an explicit retry.
+    // A slow response must never start playing behind a later card or tab.
+    stopAllActivePlayback({ reason: buffering ? "preview_buffer_timeout" : "preview_start_timeout" });
+    audioEl.dataset.previewTrackKey = trackKey;
+    audioEl.dataset.previewRenderToken = String(renderToken);
+    audioEl.src = source;
+    restorePreviewSourceActions(track);
+    previewPlayBtn?.classList.remove("hidden");
+    if (previewPlayBtn) previewPlayBtn.dataset.retryReason = buffering ? "buffer" : "start";
+    setPreviewPrimaryPlaybackState("retry");
+    setTrackPreviewVisualState("ready");
+    updateDirectPreviewStatus(buffering ? "previewBufferTimedOut" : "previewStartTimedOut");
+    listeningPrompt?.classList.remove("hidden");
+    trackPlaybackLifecycleEvent("preview_play_failed", "audio_preview", {
+      previewKind: "direct_audio",
+      reason: buffering ? "preview_buffer_timeout" : "preview_start_timeout"
+    });
+  }, DIRECT_PREVIEW_START_TIMEOUT_MS);
+  return watch;
+}
+
+function handleDirectPreviewBuffering() {
+  if (!trackPreview || trackPreview.paused || trackPreview.seeking || trackPreview.readyState >= 3 ||
+      !trackPreviewElementMatchesTrack(currentRecommendation) ||
+      trackPreview.dataset.previewRenderToken !== String(recommendationPreviewRenderToken) ||
+      !activePlaybackMatches({ type: "preview", player: trackPreview }) ||
+      !["playing", "buffering"].includes(activePlayback.state)) return;
+  watchDirectPreviewStart(trackPreview, activePlayback.generation, { buffering: true });
+  setActivePlayback({ ...activePlayback, state: "buffering" });
+  resetDirectPreviewListeningInterval();
+  setPreviewPrimaryPlaybackState("loading");
+  setTrackPreviewVisualState("searching");
+  updateDirectPreviewStatus("previewBuffering");
 }
 
 async function startTrackPreviewPlayback(audioEl = trackPreview, {
@@ -31565,7 +33727,13 @@ async function startTrackPreviewPlayback(audioEl = trackPreview, {
     currentRecommendation?.artistPreviewFallback?.previewUrl ||
     ""
   ).trim();
+  if (currentRecommendation?.source === AUTHORIZED_PREVIEW_SOURCE &&
+      (!previewSource || authorizedPreviewUrl(currentRecommendation) !== previewSource)) {
+    markAuthorizedPreviewUnavailable(currentRecommendation, "authorized_preview_unavailable");
+    return { ok: false, reason: "authorized_preview_unavailable" };
+  }
   if (!previewSource) return { ok: false, reason: "missing_source" };
+  if (userInitiated) prepareExplicitPreviewAudio();
 
   const playbackTrackKey = recommendationTrackKey(currentRecommendation);
   const playbackRenderToken = recommendationPreviewRenderToken;
@@ -31590,8 +33758,11 @@ async function startTrackPreviewPlayback(audioEl = trackPreview, {
   });
   syncPreviewAudioState();
 
+  const startWatch = watchDirectPreviewStart(audioEl, generation);
   try {
-    await audioEl.play();
+    const playing = Promise.resolve(audioEl.play()).then(() => ({ ok: true, generation }));
+    const started = await (startWatch ? Promise.race([playing, startWatch.promise]) : playing);
+    if (!started.ok) return started;
     if (!activePlaybackMatches({ type: "preview", generation, player: audioEl })) {
       try {
         audioEl.pause();
@@ -31620,6 +33791,8 @@ async function startTrackPreviewPlayback(audioEl = trackPreview, {
       } catch (_err) {}
     }
     throw error;
+  } finally {
+    startWatch?.finish({ ok: false, reason: "stale_playback" });
   }
 }
 
@@ -32777,7 +34950,7 @@ function continueFromAuthToDiscover({ showGuide = false, targetTab = "", autoRec
     showUsageGuideScreen({ returnTo: "discover" });
     return;
   }
-  const safeTargetTab = safeAppTabName(targetTab || "");
+  const safeTargetTab = safeAppTabName(targetTab || requestedAppTabFromUrl("discover"));
   enterAppFromWelcome({
     surprise: false,
     autoRecommendation,
@@ -32894,6 +35067,7 @@ function enterAppFromWelcome({ surprise = false, surprisePreset = null, autoReco
   syncFloatingSurpriseButton();
   updateSignatureBarForTab();
   window.requestAnimationFrame(() => {
+    if (window.SonicDiscoveryExperience?.parseTrackLink(currentAppUrl()?.href)) return;
     const shouldStartAtTop = urlRequestsScreenshotMode()
       || isNativeAppRuntime()
       || window.matchMedia?.("(max-width: 760px)")?.matches;
@@ -33291,9 +35465,9 @@ function networkStatusCopy(online = false) {
   return {
     title: sonicTinyCopy("Sem internet", "You're offline", "Sin conexión"),
     text: sonicTinyCopy(
-      "Curtidas e seu perfil continuam salvos neste aparelho. Áudio e recursos online voltam ao reconectar.",
-      "Likes and your profile stay saved on this device. Audio and online features return when you reconnect.",
-      "Tus Me gusta y tu perfil siguen guardados en este dispositivo. El audio y las funciones online vuelven al reconectarte."
+      "Você pode revisar as faixas carregadas. Confira no Perfil se estão salvas neste aparelho ou apenas nesta sessão. Áudio e sincronização precisam de conexão.",
+      "You can review loaded tracks. Check Profile to see whether they are saved on this device or only in this session. Audio and sync need a connection.",
+      "Puedes revisar las pistas cargadas. Comprueba en Perfil si están guardadas en este dispositivo o solo en esta sesión. El audio y la sincronización necesitan conexión."
     )
   };
 }
@@ -33327,8 +35501,12 @@ function renderNetworkStatus({ recovered = false } = {}) {
 function setupNetworkStatusAwareness() {
   if (networkStatusListenersReady) return;
   networkStatusListenersReady = true;
-  window.addEventListener("offline", () => renderNetworkStatus());
-  window.addEventListener("online", () => renderNetworkStatus({ recovered: true }));
+  window.addEventListener("offline", () => { renderNetworkStatus(); renderSocialUi({ preserveStatus: true }); });
+  window.addEventListener("online", () => {
+    renderNetworkStatus({ recovered: true });
+    renderSocialUi({ preserveStatus: true });
+    if (socialState.session?.access_token) queueSocialSync("reconnect");
+  });
   renderNetworkStatus();
 }
 
@@ -33395,6 +35573,7 @@ function finishSearchOverlay() {
   stopSearchAudioPulse();
   setSearchProgress(100);
   window.setTimeout(() => {
+    if (searchOverlayLocks > 0) return;
     if (searchOverlay) searchOverlay.classList.add("hidden");
     searchProgressValue = 0;
     if (searchProgressFill) searchProgressFill.style.width = "4%";
@@ -33460,7 +35639,7 @@ function scrollResultPanelIntoView({ force = false } = {}) {
 }
 
 function recommendationTriggerButtons() {
-  return [recommendBtn, rerollBtn, surpriseBtn, floatingSurpriseBtn, adaptiveSurpriseBtn, knownYesBtn, knownNoBtn, knewDiscoveryBtn, newDiscoveryBtn, previewIssueBtn, previewDislikeBtn, styleIssueBtn, bpmIssueBtn, imageIssueBtn, noveltyNotYetBtn, blockArtistBtn, skipBtn, swipeHeroSurpriseBtn, topSwipeSurpriseBtn, topSwipeLikeBtn, topSwipePassBtn];
+  return [recommendBtn, rerollBtn, surpriseBtn, floatingSurpriseBtn, adaptiveSurpriseBtn, knownYesBtn, knownNoBtn, knewDiscoveryBtn, newDiscoveryBtn, previewIssueBtn, previewDislikeBtn, noveltyNotYetBtn, blockArtistBtn, skipBtn, swipeHeroSurpriseBtn, topSwipeSurpriseBtn, topSwipeLikeBtn, topSwipePassBtn];
 }
 
 function firstRecommendationRetryLabel() {
@@ -33478,6 +35657,8 @@ function primaryRecommendationActionLabel({ hasTrack = Boolean(currentRecommenda
 
 function setInitialRecommendationBusy(isBusy) {
   firstRecommendationBusy = Boolean(isBusy);
+  renderRecommendationRecovery();
+  renderDiscoveryFilterSummary();
   const actionLabel = primaryRecommendationActionLabel({ isBusy });
   [topSwipeSurpriseBtn, swipeHeroSurpriseBtn].forEach((button) => {
     if (!button) return;
@@ -33488,6 +35669,8 @@ function setInitialRecommendationBusy(isBusy) {
 }
 
 function setRecommendationRunBusy(isBusy) {
+  renderRecommendationRecovery();
+  renderDiscoveryFilterSummary();
   document.body.classList.toggle("is-recommending", Boolean(isBusy));
   if (appContent) appContent.setAttribute("aria-busy", isBusy ? "true" : "false");
   const hasTrack = Boolean(currentRecommendation);
@@ -33514,7 +35697,7 @@ function setRecommendationRunBusy(isBusy) {
     });
   }
   if (swipeStyleRail) {
-    swipeStyleRail.querySelectorAll("button[data-swipe-style], button[data-swipe-style-toggle]").forEach((button) => {
+    swipeStyleRail.querySelectorAll("button[data-swipe-style]").forEach((button) => {
       button.disabled = Boolean(isBusy);
     });
   }
@@ -34168,7 +36351,6 @@ async function writeTextToClipboard(text = "") {
 function buildShareableAppUrl({ includeSpirit = true } = {}) {
   const baseUrl = currentAppUrl() || new URL("https://music-sommelier1.vercel.app/");
   const url = new URL(`${baseUrl.origin}${baseUrl.pathname || "/"}`);
-  url.searchParams.set("visitor", "1");
   url.searchParams.set("lang", currentLanguage || DEFAULT_LANGUAGE);
   url.searchParams.set("tab", includeSpirit && currentSpiritId ? "profile" : "discover");
 
@@ -34226,10 +36408,25 @@ function panelMatchesAppTab(panel, tabName = "discover") {
   return tabNamesForPanel(panel).includes(tabName);
 }
 
+function mountWebLibraryPanel() {
+  const library = document.querySelector?.(".profile-library-section");
+  const panel = document.getElementById("libraryPanel");
+  const summary = document.getElementById("summaryPanel");
+  if (!library || !panel || !summary) return;
+  const native = isNativeAppRuntime() || isAppStoreRuntimeMode();
+  if (native && library.parentElement !== summary) {
+    summary.insertBefore(library, document.getElementById("premiumPromoShowBtn"));
+  } else if (!native && library.parentElement !== panel) {
+    panel.appendChild(library);
+  }
+}
+
 function safeAppTabName(tabName = "discover") {
   const requestedTab = String(tabName || "discover");
   if (requestedTab === "admin") return hasAdminAccess() ? "admin" : "discover";
-  return ["discover", "djs", "filters", "news", "profile", "more", "about", "support", "legal"].includes(requestedTab)
+  if (requestedTab === "friends" && (isNativeAppRuntime() || isAppStoreRuntimeMode())) return "profile";
+  if (requestedTab === "library" && (isNativeAppRuntime() || isAppStoreRuntimeMode())) return "profile";
+  return ["discover", "library", "djs", "filters", "news", "profile", "friends", "more", "about", "support", "legal", "recommends"].includes(requestedTab)
     ? requestedTab
     : "discover";
 }
@@ -34243,7 +36440,9 @@ function currentActiveAppTabName() {
 function primaryAppTabName(tabName = "discover") {
   const safeTab = safeAppTabName(tabName);
   if (safeTab === "filters") return "discover";
-  if (["more", "about", "support", "legal", "admin"].includes(safeTab)) return "more";
+  if (safeTab === "recommends") return "discover";
+  if (safeTab === "friends") return "profile";
+  if (["more", "about", "support", "legal", "admin"].includes(safeTab)) return isNativeAppRuntime() || isAppStoreRuntimeMode() ? "more" : "profile";
   return safeTab;
 }
 
@@ -34261,6 +36460,10 @@ function toggleAppMenu() {
 function syncAppMenuLabel(activeButton = null, tabName = "discover") {
   if (!appMenuLabel) return;
   const secondaryLabels = {
+    library: sonicTinyCopy("Biblioteca", "Library", "Biblioteca"),
+    friends: t("tabFriends"),
+    more: t("tabMore"),
+    recommends: sonicTinyCopy("SonicSearch Recomenda", "SonicSearch Recommends", "SonicSearch Recomienda"),
     filters: t("tabFilters"),
     about: t("tabAbout"),
     support: t("tabSupport"),
@@ -34360,12 +36563,34 @@ function ensureEventsPanelActive() {
 }
 
 function setActiveAppTab(tabName = "discover", options = {}) {
+  mountWebLibraryPanel();
   const openDailyReminder = dailyDjReminderLaunchPending && !appContent?.classList.contains("hidden");
   const openWeeklyReminder = weeklyHighlightsReminderLaunchPending && !appContent?.classList.contains("hidden");
   const safeTab = safeAppTabName(openDailyReminder ? "djs" : openWeeklyReminder ? "profile" : tabName);
   const previousTab = currentActiveAppTabName();
   if (previousTab !== safeTab) {
-    stopAllActivePlayback({ reason: `tab_change_${previousTab}_to_${safeTab}` });
+    const track = currentRecommendation;
+    const hasWebPreview = track && previewPanel && !previewPanel.classList.contains("hidden") &&
+      !isNativeAppRuntime() && !isAppStoreRuntimeMode();
+    const keepSource = hasWebPreview && Boolean(ownedTrackPreviewSource(track, trackPreview));
+    const wasPlaying = keepSource && !trackPreview.paused;
+    if (wasPlaying) trackPreview.pause();
+    stopAllActivePlayback({
+      reason: `tab_change_${previousTab}_to_${safeTab}`,
+      preserve: keepSource ? "preview" : ""
+    });
+    if (hasWebPreview && previousTab === "discover") {
+      previewRecoveryToken += 1;
+      previewRecoveryBusy = false;
+      restoreStoppedDiscoveryPreview(track, { paused: wasPlaying });
+    }
+    if (hasWebPreview && safeTab === "discover" && !keepSource) {
+      const renderToken = recommendationPreviewRenderToken;
+      queueMicrotask(() => {
+        if (track !== currentRecommendation || renderToken !== recommendationPreviewRenderToken || currentActiveAppTabName() !== "discover") return;
+        void renderPreview(track, { fast: true, autoplay: false }).catch(() => null);
+      });
+    }
   }
   activeAppTabName = safeTab;
   const primaryTab = primaryAppTabName(safeTab);
@@ -34375,7 +36600,8 @@ function setActiveAppTab(tabName = "discover", options = {}) {
     appTabBar.querySelectorAll("[data-app-tab-target]").forEach((button) => {
       const targetTab = button.getAttribute("data-app-tab-target") || "";
       const privateForAdmin = targetTab === "admin" && !hasAdminAccess();
-      const disabled = privateForAdmin;
+      const native = isNativeAppRuntime() || isAppStoreRuntimeMode();
+      const disabled = privateForAdmin || targetTab === "friends" || (targetTab === "library" && native) || (targetTab === "more" && !native);
       button.hidden = disabled;
       button.classList.toggle("hidden", disabled);
       button.setAttribute("aria-hidden", disabled ? "true" : "false");
@@ -34389,7 +36615,7 @@ function setActiveAppTab(tabName = "discover", options = {}) {
   }
   appTabPanels.forEach((panel) => {
     const privateForAdmin = panelMatchesAppTab(panel, "admin") && !hasAdminAccess();
-    const disabled = privateForAdmin;
+    const disabled = privateForAdmin || ((isNativeAppRuntime() || isAppStoreRuntimeMode()) && ["friendsPanel", "profileSocialShortcuts", "libraryPanel"].includes(panel.id));
     const isActive = !disabled && panelMatchesAppTab(panel, safeTab);
     panel.hidden = disabled;
     panel.setAttribute("aria-hidden", isActive ? "false" : "true");
@@ -34399,6 +36625,11 @@ function setActiveAppTab(tabName = "discover", options = {}) {
   scrollActiveAppTabIntoView(activeTabButton);
   if (focusPanel) scrollActiveAppPanelIntoView(safeTab);
   updateSignatureBarForTab(safeTab);
+  if (safeTab === "library") {
+    renderLikedTrackHistory();
+    renderDislikedTrackHistory();
+    renderLibrarySyncStatus();
+  }
   if (safeTab === "profile") {
     renderWeeklyHighlights();
     void refreshWeeklyHighlightsReminder();
@@ -34418,6 +36649,10 @@ function setActiveAppTab(tabName = "discover", options = {}) {
   if (safeTab === "discover") {
     ensureDailyRadarReady();
   }
+  if (safeTab === "recommends") {
+    void weeklyRecommendsController?.open();
+  }
+  if (safeTab === "friends") void ensureFriendsReady();
   if (safeTab === "admin") {
     void loadAdminAnalytics();
     void loadAdminOperations();
@@ -34524,6 +36759,13 @@ function setValuesForStorage(setRef, maxEntries = PROGRESS_MAP_LIMIT) {
     .slice(0, maxEntries);
 }
 
+function recommendationHistoryValues(values = []) {
+  const entries = values instanceof Set ? [...values] : Array.isArray(values) ? values : [];
+  // Exposure history must outlive the small preference maps. Keep the newest
+  // entries when bounded so returning listeners do not hear their latest picks again.
+  return entries.map((value) => normalize(value)).filter(Boolean).slice(-RECOMMENDATION_HISTORY_LIMIT);
+}
+
 function hydrateSetFromStorage(setRef, values, maxEntries = PROGRESS_MAP_LIMIT) {
   setRef.clear();
   if (!Array.isArray(values)) return;
@@ -34543,61 +36785,78 @@ function registerSeenArtist(artistName) {
   addArtistKeysToSet(seenArtistsMemory, artistName);
 }
 
+function buildProgressSnapshot() {
+  recalculateRatingStats();
+  return {
+    stats: {
+      likedSongs: totalLikedSongs(),
+      likedArtists: Number(userStats.likedArtists) || 0,
+      likedDiscoveries: Number(userStats.likedDiscoveries) || 0,
+      alreadyKnew: Number(userStats.alreadyKnew) || 0,
+      skipped: Number(userStats.skipped) || 0,
+      ratingCount: Number(userStats.ratingCount) || 0,
+      ratingSum: Number(userStats.ratingSum) || 0,
+      swipeTrainingSignals: Number(userStats.swipeTrainingSignals) || 0,
+      lastSwipeLearningMilestone: Number(userStats.lastSwipeLearningMilestone) || 0
+    },
+    adaptiveModel: {
+      likedStyles: mapEntriesForStorage(adaptiveModel.likedStyles),
+      dislikedStyles: mapEntriesForStorage(adaptiveModel.dislikedStyles),
+      likedArtists: mapEntriesForStorage(adaptiveModel.likedArtists),
+      dislikedArtists: mapEntriesForStorage(adaptiveModel.dislikedArtists),
+      likedEnergies: mapEntriesForStorage(adaptiveModel.likedEnergies),
+      dislikedEnergies: mapEntriesForStorage(adaptiveModel.dislikedEnergies)
+    },
+    spiritSignals: mapEntriesForStorage(spiritSignalsByStyle),
+    spiritState: {
+      currentSpiritId: typeof currentSpiritId === "string" ? currentSpiritId : "",
+      lastReviewedSongLikes: Math.max(0, Number(spiritLastReviewedSongLikes) || 0)
+    },
+    blockedArtists: setValuesForStorage(blockedArtistsMemory),
+    discoveredArtistsInApp: setValuesForStorage(discoveredArtistsInApp),
+    seenArtistsMemory: recommendationHistoryValues(seenArtistsMemory),
+    recentPresentedArtists: recentPresentedArtists.slice(-RECENT_PRESENTED_ARTIST_LIMIT),
+    recentPresentedLabels: recentPresentedLabels.slice(-6),
+    seenTrackKeysMemory: recommendationHistoryValues(seenTrackKeysMemory),
+    seenRecordingIdsMemory: recommendationHistoryValues(seenRecordingIdsMemory),
+    recordingIdentityVersion: 2,
+    knownTrackTitlesMemory: setValuesForStorage(knownTrackTitlesMemory),
+    explicitKnownTrackTitles: setValuesForStorage(knownTrackTitlesMemory),
+    legacyKnownTrackTitles: setValuesForStorage(legacyKnownTrackTitlesMemory),
+    trackRatings: mapEntriesForStorage(trackRatings),
+    trackRatingSignals: mapEntriesForStorage(trackRatingSignals),
+    trackPreferenceSignals: mapEntriesForStorage(trackPreferenceSignals),
+    likedTrackHistory: sanitizeLikedTrackHistory(likedTrackHistory),
+    dislikedTrackHistory: sanitizeLikedTrackHistory(dislikedTrackHistory),
+    libraryRemovedTrackHistory,
+    trackPreviewIssueSignals: mapEntriesForStorage(trackPreviewIssueSignals),
+    trackRecommendationIssueSignals: mapEntriesForStorage(trackRecommendationIssueSignals),
+    trackDataIssueReports: [...sanitizedTrackDataIssueReports([...trackDataIssueReports])],
+    previewReliabilityByStyle: mapEntriesForStorage(previewReliabilityByStyle),
+    quiz: {
+      attemptsByStyle: mapEntriesForStorage(quizAttemptsByStyle, 120),
+      bestScoreByStyle: mapEntriesForStorage(quizBestScoreByStyle, 120),
+      nextOfferCountByStyle: mapEntriesForStorage(quizNextOfferCountByStyle, 120)
+    }
+  };
+}
+
 function saveProgress() {
   if (!progressStorageReady) return;
   const progressKey = storageKeyForSession(PROGRESS_STORAGE_KEY);
-  if (!progressKey) return;
-  try {
-    recalculateRatingStats();
-    const payload = {
-      stats: {
-        likedSongs: totalLikedSongs(),
-        likedArtists: Number(userStats.likedArtists) || 0,
-        likedDiscoveries: Number(userStats.likedDiscoveries) || 0,
-        alreadyKnew: Number(userStats.alreadyKnew) || 0,
-        skipped: Number(userStats.skipped) || 0,
-        ratingCount: Number(userStats.ratingCount) || 0,
-        ratingSum: Number(userStats.ratingSum) || 0,
-        swipeTrainingSignals: Number(userStats.swipeTrainingSignals) || 0,
-        lastSwipeLearningMilestone: Number(userStats.lastSwipeLearningMilestone) || 0
-      },
-      adaptiveModel: {
-        likedStyles: mapEntriesForStorage(adaptiveModel.likedStyles),
-        dislikedStyles: mapEntriesForStorage(adaptiveModel.dislikedStyles),
-        likedArtists: mapEntriesForStorage(adaptiveModel.likedArtists),
-        dislikedArtists: mapEntriesForStorage(adaptiveModel.dislikedArtists),
-        likedEnergies: mapEntriesForStorage(adaptiveModel.likedEnergies),
-        dislikedEnergies: mapEntriesForStorage(adaptiveModel.dislikedEnergies)
-      },
-      spiritSignals: mapEntriesForStorage(spiritSignalsByStyle),
-      spiritState: {
-        currentSpiritId: typeof currentSpiritId === "string" ? currentSpiritId : "",
-        lastReviewedSongLikes: Math.max(0, Number(spiritLastReviewedSongLikes) || 0)
-      },
-      blockedArtists: setValuesForStorage(blockedArtistsMemory),
-      discoveredArtistsInApp: setValuesForStorage(discoveredArtistsInApp),
-      seenArtistsMemory: setValuesForStorage(seenArtistsMemory),
-      recentPresentedArtists: recentPresentedArtists.slice(-RECENT_PRESENTED_ARTIST_LIMIT),
-      seenTrackKeysMemory: setValuesForStorage(seenTrackKeysMemory),
-      knownTrackTitlesMemory: setValuesForStorage(knownTrackTitlesMemory),
-      trackRatings: mapEntriesForStorage(trackRatings),
-      trackRatingSignals: mapEntriesForStorage(trackRatingSignals),
-      trackPreferenceSignals: mapEntriesForStorage(trackPreferenceSignals),
-      likedTrackHistory: sanitizeLikedTrackHistory(likedTrackHistory),
-      dislikedTrackHistory: sanitizeLikedTrackHistory(dislikedTrackHistory),
-      trackPreviewIssueSignals: mapEntriesForStorage(trackPreviewIssueSignals),
-      trackRecommendationIssueSignals: mapEntriesForStorage(trackRecommendationIssueSignals),
-      previewReliabilityByStyle: mapEntriesForStorage(previewReliabilityByStyle),
-      quiz: {
-        attemptsByStyle: mapEntriesForStorage(quizAttemptsByStyle, 120),
-        bestScoreByStyle: mapEntriesForStorage(quizBestScoreByStyle, 120),
-        nextOfferCountByStyle: mapEntriesForStorage(quizNextOfferCountByStyle, 120)
-      }
-    };
-    localStorage.setItem(progressKey, JSON.stringify(payload));
-  } catch (_e) {
-    // ignore storage failures
+  if (!progressKey) {
+    socialState.localSaveState = "session";
+    renderLibrarySyncStatus();
+    return;
   }
+  try {
+    const payload = buildProgressSnapshot();
+    localStorage.setItem(progressKey, JSON.stringify(payload));
+    socialState.localSaveState = "saved";
+  } catch (_e) {
+    socialState.localSaveState = "unavailable";
+  }
+  renderLibrarySyncStatus();
 }
 
 function loadProgress() {
@@ -34625,15 +36884,21 @@ function loadProgress() {
   discoveredArtistsInApp = new Set();
   seenArtistsMemory = new Set();
   recentPresentedArtists = [];
+  recentPresentedLabels = [];
   seenTrackKeysMemory = new Set();
+  seenRecordingIdsMemory = new Set();
   knownTrackTitlesMemory = new Set();
+  legacyKnownTrackTitlesMemory = new Set();
   trackRatings = new Map();
   trackRatingSignals = new Map();
   trackPreferenceSignals = new Map();
   trackPreviewIssueSignals = new Map();
   trackRecommendationIssueSignals = new Map();
+  trackDataIssueReports = new Map();
+  trackDataIssueSaveState = "session";
   likedTrackHistory = [];
   dislikedTrackHistory = [];
+  libraryRemovedTrackHistory = [];
   previewReliabilityByStyle = new Map();
   listeningNarrativeToken = 0;
 
@@ -34672,10 +36937,13 @@ function loadProgress() {
         if (!currentSpiritId) spiritLastReviewedSongLikes = 0;
         hydrateSetFromStorage(blockedArtistsMemory, parsed?.blockedArtists);
         hydrateSetFromStorage(discoveredArtistsInApp, parsed?.discoveredArtistsInApp);
-        hydrateSetFromStorage(seenArtistsMemory, parsed?.seenArtistsMemory);
+        hydrateSetFromStorage(seenArtistsMemory, recommendationHistoryValues(parsed?.seenArtistsMemory), RECOMMENDATION_HISTORY_LIMIT);
         recentPresentedArtists = sanitizeRecentPresentedArtists(parsed?.recentPresentedArtists);
-        hydrateSetFromStorage(seenTrackKeysMemory, parsed?.seenTrackKeysMemory);
-        hydrateSetFromStorage(knownTrackTitlesMemory, parsed?.knownTrackTitlesMemory);
+        recentPresentedLabels = sanitizeRecentPresentedLabels(parsed?.recentPresentedLabels);
+        hydrateSetFromStorage(seenTrackKeysMemory, recommendationHistoryValues(parsed?.seenTrackKeysMemory), RECOMMENDATION_HISTORY_LIMIT);
+        hydrateSetFromStorage(seenRecordingIdsMemory, recommendationHistoryValues(parsed?.seenRecordingIdsMemory), RECOMMENDATION_HISTORY_LIMIT);
+        hydrateSetFromStorage(knownTrackTitlesMemory, migrateExplicitKnownTrackTitles(parsed));
+        hydrateSetFromStorage(legacyKnownTrackTitlesMemory, parsed?.legacyKnownTrackTitles || (Number(parsed?.recordingIdentityVersion) >= 2 ? [] : parsed?.knownTrackTitlesMemory));
         compactArtistIdentitySet(blockedArtistsMemory);
         compactArtistIdentitySet(discoveredArtistsInApp);
         compactArtistIdentitySet(seenArtistsMemory);
@@ -34686,8 +36954,12 @@ function loadProgress() {
         hydrateMapFromStorage(trackPreferenceSignals, parsed?.trackPreferenceSignals);
         likedTrackHistory = sanitizeLikedTrackHistory(parsed?.likedTrackHistory);
         dislikedTrackHistory = sanitizeLikedTrackHistory(parsed?.dislikedTrackHistory);
+        libraryRemovedTrackHistory = Array.isArray(parsed?.libraryRemovedTrackHistory)
+          ? parsed.libraryRemovedTrackHistory.map(entry => likedTrackHistoryEntry(entry, "library_removed", entry?.likedAt || "")).filter(Boolean) : [];
         hydrateMapFromStorage(trackPreviewIssueSignals, parsed?.trackPreviewIssueSignals);
         hydrateMapFromStorage(trackRecommendationIssueSignals, parsed?.trackRecommendationIssueSignals);
+        trackDataIssueReports = sanitizedTrackDataIssueReports(parsed?.trackDataIssueReports);
+        if (trackDataIssueReports.size) trackDataIssueSaveState = "saved";
         hydrateMapFromStorage(previewReliabilityByStyle, parsed?.previewReliabilityByStyle);
         const quizProgress = parsed?.quiz || {};
         hydrateMapFromStorage(quizAttemptsByStyle, quizProgress.attemptsByStyle, 120);
@@ -34707,11 +36979,13 @@ function loadProgress() {
   if (!dislikedTrackHistory.length) {
     dislikedTrackHistory = backfillDislikedTrackHistoryFromSignals();
   }
+  const removedLibraryKeys = new Set(libraryRemovedTrackHistory.map(likedTrackKeyFromEntry));
+  likedTrackHistory = likedTrackHistory.filter(entry => !removedLibraryKeys.has(likedTrackKeyFromEntry(entry)));
+  dislikedTrackHistory = dislikedTrackHistory.filter(entry => !removedLibraryKeys.has(likedTrackKeyFromEntry(entry)));
   [...likedTrackHistory, ...dislikedTrackHistory].forEach((entry) => {
     const trackKey = likedTrackKeyFromEntry(entry);
-    const trackTitle = normalizeTitle(entry?.song || "");
     if (trackKey) seenTrackKeysMemory.add(trackKey);
-    if (trackTitle) knownTrackTitlesMemory.add(trackTitle);
+    rememberRecordingIdentity(entry);
   });
   recalculateRatingStats();
   updateStats();
@@ -34731,6 +37005,11 @@ function safeReadJsonStorage(key) {
   }
 }
 
+// Keep existing preview favorites recoverable after withdrawing the rock section.
+function legacyRockPreviewStorageKey(profileKey = sessionProfileKey()) {
+  return `sonic_search:rock_preview:v1:${String(profileKey || "local")}`;
+}
+
 function profileBackupLastExportKey() {
   return storageKeyForSession(PROFILE_BACKUP_LAST_EXPORT_STORAGE_KEY) || PROFILE_BACKUP_LAST_EXPORT_STORAGE_KEY;
 }
@@ -34738,6 +37017,7 @@ function profileBackupLastExportKey() {
 function profileBackupSignalCount() {
   return Math.max(0,
     totalLikedSongs() +
+    (safeReadJsonStorage(legacyRockPreviewStorageKey())?.likes?.length || 0) +
     (Number(userStats.likedArtists) || 0) +
     (Number(userStats.likedDiscoveries) || 0) +
     (Number(userStats.alreadyKnew) || 0) +
@@ -34799,8 +37079,6 @@ function buildProfileBackupPayload() {
   savePreferences();
   saveProgress();
   const session = normalizeUserSession(currentAuthUser);
-  const preferencesKey = storageKeyForSession(STORAGE_KEY);
-  const progressKey = storageKeyForSession(PROGRESS_STORAGE_KEY);
   const collectibleKey = storageKeyForSession(SPIRIT_COLLECTIBLE_STORAGE_KEY);
   const artSeedKey = storageKeyForSession(SPIRIT_ART_SEED_STORAGE_KEY);
   const calibrationKey = storageKeyForSession(INITIAL_TASTE_CALIBRATION_STORAGE_KEY);
@@ -34812,37 +37090,43 @@ function buildProfileBackupPayload() {
     exportedAt,
     profileKey: sessionProfileKey(session),
     session: {
-      mode: session.mode,
+      mode: isEphemeralSession(session) ? "guest" : session.mode,
       username: session.username,
       email: session.email,
-      provider: session.provider
+      provider: session.provider,
+      providerId: session.providerId
     },
     data: {
-      preferences: safeReadJsonStorage(preferencesKey),
-      progress: safeReadJsonStorage(progressKey),
+      preferences: buildPreferencesSnapshot(),
+      progress: buildProgressSnapshot(),
       collectible: safeReadJsonStorage(collectibleKey),
-      artSeed: artSeedKey ? String(localStorage.getItem(artSeedKey) || "") : "",
+      artSeed: (() => { try { return artSeedKey ? String(localStorage.getItem(artSeedKey) || "") : ""; } catch { return ""; } })(),
       initialTasteCalibration: safeReadJsonStorage(calibrationKey),
       djRecommendations: safeReadJsonStorage(djRecommendationsKey),
+      rockPreview: safeReadJsonStorage(legacyRockPreviewStorageKey(sessionProfileKey(session))),
       usageGuideAcknowledged: true
     }
   };
 }
 
+function downloadProfileBackupPayload(payload, filename) {
+  const json = JSON.stringify(payload, null, 2);
+  const blob = new Blob([json], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = filename;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
 function exportProfileBackup() {
   try {
     const payload = buildProfileBackupPayload();
-    const json = JSON.stringify(payload, null, 2);
-    const blob = new Blob([json], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = profileBackupFilename();
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
-    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-    localStorage.setItem(profileBackupLastExportKey(), payload.exportedAt);
+    downloadProfileBackupPayload(payload, profileBackupFilename());
+    try { localStorage.setItem(profileBackupLastExportKey(), payload.exportedAt); } catch { /* The downloaded backup remains usable without local storage. */ }
     updateProfileBackupStatus();
     showToast(t("profileBackupExported"));
   } catch (_err) {
@@ -34863,6 +37147,8 @@ function validProfileBackupPayload(payload) {
 function restoreProfileBackupPayload(payload) {
   if (!validProfileBackupPayload(payload)) return false;
   let targetSession = normalizeUserSession(payload.session || currentAuthUser || { mode: "guest", username: "" });
+  if (targetSession.mode === "visitor") targetSession = normalizeUserSession({ mode: "guest", username: "" });
+  ephemeralProfileMode = false;
   if (!sessionProfileKey(targetSession)) {
     targetSession = normalizeUserSession(currentAuthUser || { mode: "guest", username: "" });
   }
@@ -34891,6 +37177,9 @@ function restoreProfileBackupPayload(payload) {
   if (djRecommendationsKey && data.djRecommendations && typeof data.djRecommendations === "object") {
     localStorage.setItem(djRecommendationsKey, JSON.stringify(data.djRecommendations));
   }
+  if (data.rockPreview && typeof data.rockPreview === "object") {
+    localStorage.setItem(legacyRockPreviewStorageKey(sessionProfileKey(targetSession)), JSON.stringify(data.rockPreview));
+  }
   if (data.usageGuideAcknowledged) {
     localStorage.setItem(USAGE_GUIDE_ACK_STORAGE_KEY, "yes");
   }
@@ -34898,8 +37187,13 @@ function restoreProfileBackupPayload(payload) {
     const lastExportKey = storageKeyForSession(PROFILE_BACKUP_LAST_EXPORT_STORAGE_KEY, targetSession) || PROFILE_BACKUP_LAST_EXPORT_STORAGE_KEY;
     localStorage.setItem(lastExportKey, payload.exportedAt);
   }
+  if (socialState.session?.access_token && sessionProfileKey(targetSession) !== sessionProfileKey(onlineSocialUserSession())) {
+    // A portable file is not authentication for its original account. Never upload it with another account's token.
+    socialStoreSession(null);
+  }
   persistUserSession(targetSession);
   activateUserSession(targetSession);
+  renderSocialUi({ preserveStatus: true });
   updateProfileBackupStatus();
   showToast(t("profileBackupImported"));
   return true;
@@ -34931,7 +37225,7 @@ async function importProfileBackupFile(file) {
 function saveDynamicCatalogCache() {
   try {
     const dynamicTracks = catalog
-      .filter((track) => isDynamicSource(track.source) || isCatalogExtraTrack(track))
+      .filter((track) => !isReviewedCatalogSource(track.source) && (isDynamicSource(track.source) || isCatalogExtraTrack(track)))
       .slice(-2400);
     localStorage.setItem(DYNAMIC_CATALOG_CACHE_KEY, JSON.stringify(dynamicTracks));
   } catch (_err) {
@@ -34950,9 +37244,16 @@ function loadDynamicCatalogCache() {
     const existingKeys = new Set(catalog.map((track) => normalize(`${track.artist}::${track.song}`)));
     parsed.forEach((track) => {
       if (!track || !track.style || !track.artist || !track.song) return;
+      if (isReviewedCatalogSource(track.source)) return;
       if (!STYLE_BPM_RULES[track.style]) return;
+      // Older dynamic rows used instrumental/all-context defaults without
+      // evidence. Keep recordings and playback, but do not restore those claims.
+      Object.assign(track, normalizeImportedListeningMetadata(
+        track.listeningMetadataVersion === 1 ? track.vocals : track.catalogMetadata?.vocals || track.catalogMetadata?.vocal_profile,
+        track.listeningMetadataVersion === 1 ? track.context : track.catalogMetadata?.context || track.catalogMetadata?.contexts
+      ));
       restoreCatalogExtraTrackHints(track);
-      if (!artistAllowedForStyle(track.style, track.artist)) return;
+      if (!artistAllowedForStyle(track.style, track.artist, track)) return;
       if (!labelAllowedForStyle(track.style, track.label)) return;
       if (trackBlockedForStyle(track.style, track)) return;
       if (hasTrackStyleSignalConflict(track.style, track)) return;
@@ -34964,7 +37265,7 @@ function loadDynamicCatalogCache() {
           artist: track.artist,
           label: track.label,
           durationSec
-        })
+        }, track)
       ) return;
       if (isLikelyGeneratedTrackTitle(track.song)) return;
       if (isLikelyChannelStyleArtistName(track.artist)) return;
@@ -34983,21 +37284,25 @@ function loadDynamicCatalogCache() {
   }
 }
 
+function buildPreferencesSnapshot() {
+  return {
+    style: styleEl?.value || "",
+    context: contextEl?.value || "",
+    energy: energyEl?.value || "",
+    bpm: bpmEl?.value || "",
+    vocals: vocalsEl?.value || "",
+    discoveryMode: Boolean(discoveryModeEl?.checked),
+    knownArtists: knownArtistsEl?.value || "",
+    weights: getWeights()
+  };
+}
+
 function savePreferences() {
+  renderDiscoveryFilterSummary();
   const preferencesKey = storageKeyForSession(STORAGE_KEY);
   if (!preferencesKey) return;
   try {
-    const payload = {
-      style: styleEl?.value || "",
-      context: contextEl?.value || "",
-      energy: energyEl?.value || "",
-      bpm: bpmEl?.value || "",
-      vocals: vocalsEl?.value || "",
-      discoveryMode: Boolean(discoveryModeEl?.checked),
-      knownArtists: knownArtistsEl?.value || "",
-      weights: getWeights()
-    };
-    localStorage.setItem(preferencesKey, JSON.stringify(payload));
+    localStorage.setItem(preferencesKey, JSON.stringify(buildPreferencesSnapshot()));
   } catch (_e) {
     // ignore storage failures
   }
@@ -35012,6 +37317,9 @@ function loadPreferences() {
       if (parsed) {
 
         if (styleEl) styleEl.value = parsed.style || "";
+        if (!isNativeAppRuntime() && !isAppStoreRuntimeMode()) {
+          swipeUserAnchoredStyle = selectableSwipeStyle(styleEl?.value || "");
+        }
         if (contextEl) contextEl.value = parsed.context || "";
         if (energyEl) energyEl.value = parsed.energy || "";
         if (bpmEl) bpmEl.value = parsed.bpm || "";
@@ -35032,6 +37340,7 @@ function loadPreferences() {
     // ignore parsing failures
   }
   updateBpmOptionsForSelectedStyle();
+  renderDiscoveryFilterSummary();
 }
 
 function clearFilters() {
@@ -35050,30 +37359,20 @@ function clearFilters() {
   if (weightBpmEl) weightBpmEl.value = String(DEFAULT_WEIGHTS.bpm);
   if (weightVocalsEl) weightVocalsEl.value = String(DEFAULT_WEIGHTS.vocals);
 
-  knownArtistsMemory = new Set();
-  knownTrackTitlesMemory = new Set();
-  rejectedArtists = new Set();
-  seenTrackKeysMemory = new Set();
-  recommendationMemory = new Set();
-  recommendationMemoryQueue = [];
-  recentTrackHistoryByStyle = new Map();
-  servedTrackCycleByStyle = new Map();
-  servedArtistCycleByStyle = new Map();
+  // Clearing the form must not erase artists/tracks learned from earlier
+  // listening. The explicit profile reset owns that separate operation.
+  if (lastPrefs) lastPrefs = prefsFromManualControls();
   swipeUserAnchoredStyle = "";
-  swipeStyleExposureCounts = new Map();
   recommendationStyleFallbackInfo = null;
   updateBpmOptionsForSelectedStyle();
   suggestionQueueTracks = [];
   suggestionQueueContextKey = "";
   trackInsightCache = new Map();
   currentTrackInsightTrackKey = "";
-  trackPreviewIssueSignals = new Map();
-  trackRecommendationIssueSignals = new Map();
-  previewReliabilityByStyle = new Map();
-  listeningNarrativeToken = 0;
   styleInfoDismissed = false;
   setActiveSmartPreset("");
   if (styleInfoBubble) styleInfoBubble.classList.add("hidden");
+  renderSwipeStyleRail();
   renderSuggestionQueue(null);
   renderTrackInsightPanel(null);
   updateWeightLabels();
@@ -35122,7 +37421,8 @@ function pickRandomTrack(pool = []) {
 function scoreDiversePoolTrack(track, prefs = {}) {
   try {
     const score = Number(recommendationScore(track, prefs));
-    if (Number.isFinite(score) && score > -999999) return score;
+    // A hard rejection must survive the early surprise-pool fallback.
+    if (Number.isFinite(score)) return score;
   } catch (_err) {
     // Some early surprise pools are intentionally broader than the normal scorer.
   }
@@ -35139,14 +37439,15 @@ function diverseTrackEntriesForPool(pool = [], prefs = {}) {
   const normalizedPrefs = normalizeRecommendationPrefs(prefs);
   return diversifyScoredRecommendationEntries(
     tracks.map((track) => {
+      const baseScore = scoreDiversePoolTrack(track, normalizedPrefs);
+      if (!Number.isFinite(baseScore) || baseScore <= -999999) return null;
       const trackKey = recommendationTrackKey(track) || normalize(`${track?.artist || ""}::${track?.song || ""}`);
       const visitNoise = hashUnit(`${currentCurationUserSeed()}::${currentCurationVisitId()}::${curationOpenSeed}::pool::${trackKey}`) - 0.5;
-      const baseScore = Math.max(-8, Math.min(8, scoreDiversePoolTrack(track, normalizedPrefs)));
       return {
         track,
         score: baseScore + visitNoise * (normalizedPrefs.style ? 5.4 : 6.8) + Math.random() * 0.8
       };
-    }),
+    }).filter(Boolean),
     normalizedPrefs
   );
 }
@@ -35392,6 +37693,16 @@ function selectableSwipeStyle(style = "") {
   return cleanStyle;
 }
 
+function syncInferredStyleControl(style = "") {
+  if (styleEl && (isNativeAppRuntime() || isAppStoreRuntimeMode())) styleEl.value = style;
+}
+
+function resetStyleControlForSurprise(style = "") {
+  if (!styleEl) return;
+  styleEl.value = isNativeAppRuntime() || isAppStoreRuntimeMode() ? style : "";
+  updateBpmOptionsForSelectedStyle();
+}
+
 function explicitSwipeAnchorStyle() {
   return selectableSwipeStyle(swipeUserAnchoredStyle);
 }
@@ -35438,6 +37749,7 @@ function swipeCoverageStyleScore(style = "", sourceTrack = null) {
     Math.min(artists, 28) * 0.072 +
     familyPreferenceSignal(styleKey) * 0.62 +
     styleSignal.net * 0.48 +
+    explicitProfilePreferenceScore({ style: styleKey }) +
     hierarchicalStyleAffinityScore(styleKey, {}) * 1.12 +
     openingDiscoveryRampScore(styleKey) * 1.2 +
     recommendationMaturityScore(styleKey, {}, null) * 1.8;
@@ -35649,8 +37961,7 @@ function rankAdaptiveSurpriseStyles(baseTrack = currentRecommendation) {
   const baseFamily = familyOf(baseStyle);
   const excludedArtists = buildGlobalArtistExclusionSet(baseTrack?.artist || "");
   const knownTrackSignals = buildGlobalTrackExclusionSet(
-    baseTrack ? [recommendationTrackKey(baseTrack)] : [],
-    baseTrack?.song ? [baseTrack.song] : []
+    baseTrack ? [recommendationTrackKey(baseTrack)] : []
   );
 
   return getAllSelectableStyles()
@@ -35695,6 +38006,7 @@ function rankAdaptiveSurpriseStyles(baseTrack = currentRecommendation) {
 
       const score =
         adaptiveSignal * 3.6 +
+        explicitProfilePreferenceScore({ style }) +
         rampScore * 1.05 +
         maturityScore * 1.35 +
         Math.min(availablePool.length, 22) * 0.26 +
@@ -35827,7 +38139,47 @@ function pickSurpriseTrackFromAnotherGenre(
   );
 }
 
-function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys = new Set(), blockedTrackTitles = new Set() } = {}) {
+function openingHasTasteSignals() {
+  const maps = [adaptiveModel.likedStyles, adaptiveModel.dislikedStyles, adaptiveModel.likedArtists, adaptiveModel.dislikedArtists, trackPreferenceSignals];
+  return maps.some(map => Array.from(map.values()).some(value => Number.isFinite(Number(value)) && Number(value) !== 0)) ||
+    Boolean(socialState.session?.user?.id && socialState.profile?.id === socialState.session.user.id && socialState.profile?.musical_preferences?.length);
+}
+
+function openingRotationCandidateCohort(styleEntries = [], personalized = false) {
+  let candidates = styleEntries.flatMap(entry => {
+    const styleAffinity = (Number(adaptiveModel.likedStyles.get(entry.style) || 0) - Number(adaptiveModel.dislikedStyles.get(entry.style) || 0)) * 0.9;
+    return entry.pool.map(track => ({ track, quality: entry.qualityScore, affinity: styleAffinity + personalTasteScore(track, {}) }));
+  });
+  if (personalized && candidates.length) {
+    // Rotation is a tie-break among comparable candidates, not a replacement
+    // for the listener's actual feedback. New listeners retain the full safe deck.
+    const bestAffinity = Math.max(...candidates.map(candidate => candidate.affinity));
+    const affinityBand = Math.max(1.25, Math.min(4, Math.abs(bestAffinity) * 0.18));
+    candidates = candidates.filter(candidate => candidate.affinity >= bestAffinity - affinityBand);
+    const bestQuality = Math.max(...candidates.map(candidate => candidate.quality));
+    candidates = candidates.filter(candidate => candidate.quality >= bestQuality - 11);
+  }
+  return Array.from(new Map(candidates.map(({ track }) => [recommendationTrackKey(track), track])).values());
+}
+
+function interleaveOpeningRotationFamilies(tracks) {
+  const families = new Map();
+  for (const track of tracks) {
+    const family = familyOf(track.style) || track.style;
+    if (!families.has(family)) families.set(family, []);
+    families.get(family).push(track);
+  }
+  const roundCount = Math.max(0, ...Array.from(families.values(), group => group.length));
+  const deck = [];
+  for (let index = 0; index < roundCount; index += 1) {
+    for (const group of families.values()) {
+      if (group[index]) deck.push(group[index]);
+    }
+  }
+  return deck;
+}
+
+function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys = new Set(), blockedTrackTitles = new Set(), requireInstantPlayback = false } = {}) {
   const openingHistory = readAnonymousOpeningHistory();
   const recentTrackKeys = new Set(openingHistory.map((entry) => entry.trackKey).filter(Boolean));
   const recentArtistKeys = new Set(openingHistory.slice(0, 10).map((entry) => entry.artistKey).filter(Boolean));
@@ -35839,6 +38191,7 @@ function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys
   if (!styles.length) return null;
   const visitId = currentCurationVisitId();
   const userSeed = currentCurationUserSeed();
+  const personalized = openingHasTasteSignals();
   const styleEntries = styles
     .map((style) => {
       const available = catalogTracksForStyle(style).filter((track) => {
@@ -35847,6 +38200,7 @@ function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys
         if (!isTrackEligibleForRecommendation(track)) return false;
         if (artistSetHasMatch(blockedArtists, track.artist)) return false;
         if (trackBlockedByKnownSignals(track, blockedTrackKeys, blockedTrackTitles)) return false;
+        if (requireInstantPlayback && !trackHasInstantPlaybackRoute(track)) return false;
         return surpriseTrackHasExactBpmAndPreview(track);
       });
       const curated = available.filter((track) => track.source === "friendly_opening_curated_v1");
@@ -35855,7 +38209,7 @@ function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys
       ).values());
       const unseenTracks = basePool.filter((track) => !recentTrackKeys.has(recommendationTrackKey(track)));
       const unseenArtists = unseenTracks.filter((track) => !recentArtistKeys.has(artistMatchKey(track.artist || "")));
-      const pool = unseenArtists.length ? unseenArtists : unseenTracks.length ? unseenTracks : basePool;
+      const pool = unseenArtists.length ? unseenArtists : unseenTracks;
       if (!pool.length) return null;
       const uniqueArtists = new Set(pool.map((track) => artistMatchKey(track.artist)).filter(Boolean)).size;
       const exposureCount = Number(swipeStyleExposureCounts.get(style) || 0);
@@ -35876,27 +38230,22 @@ function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys
         recentRank === 1 ? 22 :
         recentRank < 5 ? 10 :
         recentRank < 10 ? 3.5 : 0;
-      const score =
-        seedNoise * 10.5 +
+      const qualityScore =
         rampScore * 1.25 +
         maturityScore * 0.65 +
         readiness * 1.25 +
-        adaptiveSignal * 0.9 +
         Math.min(pool.length, 28) * 0.11 +
         Math.min(uniqueArtists, 18) * 0.24 -
         exposureCount * 2.8 -
         recentStylePenalty;
-      return { style, pool, score };
+      const score = qualityScore + adaptiveSignal * 0.9 + (personalized ? 0 : seedNoise * 10.5);
+      return { style, pool, score, qualityScore };
     })
     .filter(Boolean)
     .sort((a, b) => b.score - a.score);
 
   if (!styleEntries.length) return null;
-  const rotationDeck = Array.from(new Map(
-    styleEntries
-      .flatMap((entry) => entry.pool)
-      .map((track) => [recommendationTrackKey(track), track])
-  ).values()).sort((a, b) => {
+  const rankedDeck = openingRotationCandidateCohort(styleEntries, personalized).sort((a, b) => {
     const aKey = recommendationTrackKey(a);
     const bKey = recommendationTrackKey(b);
     return (
@@ -35904,6 +38253,7 @@ function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys
       hashString(`friendly-opening-v3::${bKey}`)
     ) || aKey.localeCompare(bKey);
   });
+  const rotationDeck = personalized ? rankedDeck : interleaveOpeningRotationFamilies(rankedDeck);
   if (rotationDeck.length) {
     if (!Number.isFinite(openingRotationSlot)) {
       openingRotationSlot = localOpeningRotationSlot();
@@ -35943,7 +38293,25 @@ function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys
   );
 }
 
-async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, reportProgress = null) {
+function createSurpriseSearchBudget() {
+  const deadline = Date.now() + SURPRISE_SEARCH_BUDGET_MS;
+  const sessionGeneration = recommendationSessionGeneration;
+  const remainingMs = () => recommendationSessionIsCurrent(sessionGeneration)
+    ? Math.max(0, deadline - Date.now())
+    : 0;
+  const wait = (worker, maxWaitMs = SURPRISE_PREVIEW_LOOKUP_MS) => {
+    const remaining = remainingMs();
+    if (!remaining) return Promise.resolve(null);
+    return waitForPromiseWithTimeout(
+      Promise.resolve().then(worker),
+      Math.min(remaining, maxWaitMs),
+      null
+    );
+  };
+  return { remainingMs, wait };
+}
+
+async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, reportProgress = null, budget = createSurpriseSearchBudget()) {
   const update = (percent, message = "") => {
     if (typeof reportProgress !== "function") return;
     reportProgress(percent, message);
@@ -36022,6 +38390,16 @@ async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, rep
     }
     if (instantPool.length >= SURPRISE_FAST_POOL_LIMIT) break;
   }
+  // The first few styles can be exhausted while other local tracks are ready.
+  // Check those before waiting on providers, keeping the same exclusion rules.
+  if (!instantPool.length) {
+    for (const track of catalog) {
+      if (!fastCandidateAllowed(track)) continue;
+      instantPool.push(track);
+      if (!baseFamily || familyOf(track.style) !== baseFamily) instantCrossFamilyPool.push(track);
+      if (instantPool.length >= SURPRISE_FAST_POOL_LIMIT) break;
+    }
+  }
   if (instantCrossFamilyPool.length || instantPool.length) {
     update(86, t("searchOverlayFinishing"));
     const readyPool = instantCrossFamilyPool.length ? instantCrossFamilyPool : instantPool;
@@ -36040,7 +38418,7 @@ async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, rep
     triedTrackKeys.add(key);
     if (!hasReliableBpmForTrack(track)) return null;
     if (surpriseTrackHasExactBpmAndPreview(track)) return track;
-    await resolvePreviewForTrack(track);
+    await budget.wait(() => resolvePreviewForTrack(track));
     if (surpriseTrackHasExactBpmAndPreview(track)) return track;
     if (!exactBpmFallbackTrack && track.existenceVerified !== false && hasReliableBpmForTrack(track)) {
       exactBpmFallbackTrack = track;
@@ -36050,7 +38428,7 @@ async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, rep
 
   update(24, t("searchOverlayGenerating"));
   const fastAttempts = Math.min(28, Math.max(12, Math.floor(catalog.length * 0.12)));
-  for (let attempt = 0; attempt < fastAttempts; attempt += 1) {
+  for (let attempt = 0; attempt < fastAttempts && budget.remainingMs() > 0; attempt += 1) {
     const candidate = pickSurpriseTrackFromAnotherGenre(baseTrack, {
       triedTrackKeys,
       requireCrossGenre: true,
@@ -36081,10 +38459,10 @@ async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, rep
     ...crossGenreStyles,
     ...selectableStyles.filter((style) => !crossGenreStyles.includes(style))
   ].slice(0, 3);
-  for (let index = 0; index < hydrationStyles.length; index += 1) {
+  for (let index = 0; index < hydrationStyles.length && budget.remainingMs() > 0; index += 1) {
     const style = hydrationStyles[index];
     update(60 + index * 6, t("searchOverlayCatalog"));
-    await ensureStyleCoverageFast(style, 1);
+    await budget.wait(() => ensureStyleCoverageFast(style, 1));
     const candidate = pickSurpriseTrackFromAnotherGenre(baseTrack, {
       triedTrackKeys,
       requireCrossGenre: true,
@@ -36134,14 +38512,14 @@ async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, rep
   }
 
   if (exactBpmFallbackTrack) {
-    await resolvePreviewForTrack(exactBpmFallbackTrack);
+    await budget.wait(() => resolvePreviewForTrack(exactBpmFallbackTrack));
     if (surpriseTrackHasExactBpmAndPreview(exactBpmFallbackTrack)) return exactBpmFallbackTrack;
   }
 
   return null;
 }
 
-async function resolveEmergencySurpriseTrack(baseTrack = currentRecommendation, reportProgress = null) {
+async function resolveEmergencySurpriseTrack(baseTrack = currentRecommendation, reportProgress = null, budget = createSurpriseSearchBudget()) {
   const update = (percent, message = "") => {
     if (typeof reportProgress !== "function") return;
     reportProgress(percent, message);
@@ -36166,7 +38544,8 @@ async function resolveEmergencySurpriseTrack(baseTrack = currentRecommendation, 
 
   const validatePool = async (pool = [], maxAttempts = 32) => {
     if (!Array.isArray(pool) || !pool.length) return null;
-    const candidates = orderDiverseTracksForPool(pool, { style: "", context: "", energy: "", bpm: "", vocals: "" });
+    const candidates = orderDiverseTracksForPool(pool, { style: "", context: "", energy: "", bpm: "", vocals: "" })
+      .sort((a, b) => Number(surpriseTrackHasExactBpmAndPreview(b)) - Number(surpriseTrackHasExactBpmAndPreview(a)));
     let attempts = 0;
     while (candidates.length && attempts < maxAttempts) {
       const candidate = candidates.shift();
@@ -36182,7 +38561,8 @@ async function resolveEmergencySurpriseTrack(baseTrack = currentRecommendation, 
       triedTrackKeys.add(key);
       if (!hasReliableBpmForTrack(candidate)) continue;
       if (surpriseTrackHasExactBpmAndPreview(candidate)) return candidate;
-      await resolvePreviewForTrack(candidate);
+      if (!budget.remainingMs()) return null;
+      await budget.wait(() => resolvePreviewForTrack(candidate));
       if (surpriseTrackHasExactBpmAndPreview(candidate)) return candidate;
       if (attempts % 8 === 0) await waitForMainThreadBreath();
     }
@@ -36230,10 +38610,10 @@ async function resolveEmergencySurpriseTrack(baseTrack = currentRecommendation, 
     })
     .slice(0, 4);
 
-  for (let index = 0; index < hydrationStyles.length; index += 1) {
+  for (let index = 0; index < hydrationStyles.length && budget.remainingMs() > 0; index += 1) {
     const style = hydrationStyles[index];
     update(Math.min(97, 94 + index), t("searchOverlayCatalog"));
-    await ensureStyleCoverageFast(style, 1);
+    await budget.wait(() => ensureStyleCoverageFast(style, 1));
     sanitizeCatalogByStyleRules();
     purgeDynamicMismatches(style);
     const stylePool = catalogTracksForStyle(style).filter(
@@ -36270,7 +38650,7 @@ function parseKnownArtists(value) {
     .split(",")
     .map((name) => String(name || "").trim())
     .filter(Boolean)
-    .forEach((name) => addArtistIdentityToSet(known, name));
+    .forEach((name) => addArtistKeysToSet(known, name));
   return known;
 }
 
@@ -36329,11 +38709,49 @@ function buildGlobalTrackExclusionSet(extraTrackKeys = [], extraTrackTitles = []
     const key = normalize(trackKey || "");
     if (key) keySet.add(key);
   });
+  seenRecordingIdsMemory.forEach(key => keySet.add(key));
   (Array.isArray(extraTrackKeys) ? extraTrackKeys : [extraTrackKeys])
     .map((trackKey) => normalize(trackKey || ""))
     .filter(Boolean)
     .forEach((trackKey) => keySet.add(trackKey));
   return { titles: knownTitles, keys: keySet };
+}
+
+function recordingIdentityKeys(track = {}) {
+  // Only recording identifiers, never album IDs or stripped remix titles.
+  const keys = [];
+  const isrc = String(track.isrc || track.recordingIsrc || "").replace(/[-\s]/g, "");
+  if (/^[a-z]{2}[a-z0-9]{3}\d{7}$/i.test(isrc)) keys.push(normalize(`__recording_isrc__${isrc}`));
+  const mbid = String(track.recordingMusicBrainzId || "");
+  if (/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(mbid)) keys.push(normalize(`__recording_mbid__${mbid}`));
+  return keys;
+}
+
+function rememberRecordingIdentity(track) {
+  recordingIdentityKeys(track).forEach(key => seenRecordingIdsMemory.add(key));
+}
+
+function migrateExplicitKnownTrackTitles(progress = {}) {
+  if (Number(progress.recordingIdentityVersion) >= 2) {
+    return Array.isArray(progress.explicitKnownTrackTitles) ? progress.explicitKnownTrackTitles : [];
+  }
+  const legacy = new Set(Array.isArray(progress.knownTrackTitlesMemory) ? progress.knownTrackTitlesMemory : []);
+  const seen = new Set((Array.isArray(progress.seenTrackKeysMemory) ? progress.seenTrackKeysMemory : []).map(key => normalize(String(key))));
+  const history = [...(Array.isArray(progress.likedTrackHistory) ? progress.likedTrackHistory : []), ...(Array.isArray(progress.dislikedTrackHistory) ? progress.dislikedTrackHistory : [])];
+  const automaticTitles = new Set(history.map(track => normalizeTitle(track?.song || "")));
+  for (const track of [...catalog, ...CURATED_FRIENDLY_OPENING_TRACKS]) {
+    if (seen.has(recommendationTrackKey(track))) automaticTitles.add(normalizeTitle(track.song || ""));
+  }
+  // Old payloads lack provenance. Preserve all old values separately and keep
+  // unmatched titles as explicit exclusions; recorded songs use their own keys.
+  const legacySeenKeys = [...seen];
+  return [...legacy].filter(title => {
+    const normalizedTitle = normalizeTitle(String(title || ""));
+    if (!normalizedTitle || automaticTitles.has(normalizedTitle)) return false;
+    // Legacy keys concatenate artist + title. This also covers lazily loaded
+    // subgenres whose tracks are not present in the starter catalog yet.
+    return !legacySeenKeys.some(key => !key.startsWith("__recording_") && key.endsWith(normalizedTitle));
+  });
 }
 
 function trackBlockedByKnownSignals(track, excludedTrackKeys = new Set(), excludedTrackTitles = new Set()) {
@@ -36344,14 +38762,15 @@ function trackBlockedByKnownSignals(track, excludedTrackKeys = new Set(), exclud
     trackKey &&
     dislikedTrackHistory.some((entry) => likedTrackKeyFromEntry(entry) === trackKey)
   ) return true;
-  if (trackKey && anonymousTrackWasRecentlyExposed(trackKey, 50)) return true;
+  if (anonymousTrackWasRecentlyExposed(track)) return true;
   if (trackKey && seenTrackKeysMemory.has(trackKey)) return true;
+  if (recordingIdentityKeys(track).some(key => seenRecordingIdsMemory.has(key) || excludedTrackKeys.has(key))) return true;
   if (trackTitle && knownTrackTitlesMemory.has(trackTitle)) return true;
   if (trackKey && excludedTrackKeys.has(trackKey)) return true;
   return trackMatchesKnownTitle(track, excludedTrackTitles);
 }
 
-function buildGlobalArtistExclusionSet(extraArtists = []) {
+function buildGlobalArtistExclusionSet(extraArtists = [], { includePreviouslyPresented = true } = {}) {
   const typedKnown = parseKnownArtists(knownArtistsEl ? knownArtistsEl.value : "");
   const union = new Set();
   const addAll = (collection) => {
@@ -36362,10 +38781,12 @@ function buildGlobalArtistExclusionSet(extraArtists = []) {
   addAll(blockedArtistsMemory);
   addAll(rejectedArtists);
   addAll(collectSuppressedArtistsFromAdaptiveModel());
-  addAll(discoveredArtistsInApp);
-  addAll(seenArtistsMemory);
-  if (anonymousDiscoverySession()) {
-    addAll(readAnonymousExposureLedger().artists.slice(-8).map((entry) => entry?.artistKey || ""));
+  if (includePreviouslyPresented) {
+    addAll(discoveredArtistsInApp);
+    addAll(seenArtistsMemory);
+    if (anonymousDiscoverySession()) {
+      addAll(readAnonymousExposureLedger().artists.slice(-8).map((entry) => entry?.artistKey || ""));
+    }
   }
   addAll(Array.isArray(extraArtists) ? extraArtists : [extraArtists]);
   return union;
@@ -37142,6 +39563,7 @@ function setYouTubeVideoCandidates(track, videos = []) {
 }
 
 function youtubeVideoCandidatesForTrack(track) {
+  if (isReviewedCatalogSource(track?.source)) return [];
   if (!track) return [];
   const candidates = [];
   const seen = new Set();
@@ -37161,6 +39583,7 @@ function youtubeVideoCandidatesForTrack(track) {
 }
 
 async function resolveYouTubeVideoFromApi(track) {
+  if (isReviewedCatalogSource(track?.source) || reviewedExactAppleProof(track) || catalogRecordingPlayback.has(track)) return null;
   if (!track || trackHasDirectYouTubeVideo(track) || !youtubeApiAvailable) return false;
   const endpoint = resolveMusicApiEndpoint("SONIC_YOUTUBE_SEARCH_API_URL", "/api/youtube-search");
   if (!endpoint) return false;
@@ -37675,12 +40098,12 @@ function extractYouTubeVideoId(url = "") {
   try {
     const normalized = /^https?:\/\//i.test(value) ? value : `https://${value}`;
     const parsed = new URL(normalized);
-    const host = normalize(parsed.hostname || "");
-    if (host.includes("youtu.be")) {
+    const host = parsed.hostname.toLowerCase();
+    if (host === "youtu.be" || host === "www.youtu.be") {
       const directId = String(parsed.pathname || "").replace(/^\/+/, "").split("/")[0] || "";
       return /^[\w-]{6,}$/.test(directId) ? directId : "";
     }
-    if (host.includes("youtube.com")) {
+    if (host === "youtube.com" || host.endsWith(".youtube.com") || host === "youtube-nocookie.com" || host.endsWith(".youtube-nocookie.com")) {
       const watchId = parsed.searchParams.get("v") || "";
       if (/^[\w-]{6,}$/.test(watchId)) return watchId;
       const pathParts = String(parsed.pathname || "")
@@ -37699,7 +40122,7 @@ function extractYouTubeVideoId(url = "") {
 }
 
 function trackHasDirectYouTubeVideo(track) {
-  if (!track) return false;
+  if (!track || isReviewedCatalogSource(track.source)) return false;
   if (youtubeVideoCandidatesForTrack(track).length > 0) return true;
   return Boolean(
     extractYouTubeVideoId(track.youtubeTrackUrl) ||
@@ -37730,6 +40153,10 @@ function isDirectSoundCloudTrackUrl(value = "") {
 }
 
 function directSoundCloudTrackUrl(track) {
+  if (isReviewedCatalogSource(track?.source)) {
+    const reviewed = reviewedCatalogRecording(track);
+    return reviewed?.soundcloudTrackId ? reviewed.recordingUrl : "";
+  }
   const candidates = [track?.soundcloudTrackUrl, track?.soundcloudUrl]
     .map((url) => String(url || "").trim())
     .filter(Boolean);
@@ -37745,6 +40172,7 @@ function trackHasDirectBandcampTrack(track) {
 }
 
 function bandcampTrackIdForEmbed(track) {
+  if (isReviewedCatalogSource(track?.source)) return reviewedCatalogRecording(track)?.bandcampTrackId || "";
   return String(track?.bandcampTrackId || "")
     .replace(/[^\d]/g, "")
     .trim();
@@ -37795,6 +40223,7 @@ function syncYouTubePreviewAttemptForTrack(track) {
 }
 
 function youtubePreviewCanRetry(track) {
+  if (isReviewedCatalogSource(track?.source)) return false;
   return youtubeVideoCandidatesForTrack(track).length > 1;
 }
 
@@ -37974,6 +40403,7 @@ function activePlaybackMatches({ type = "", generation = 0, player = null } = {}
 
 function clearActivePlayback(generation = 0) {
   if (generation && activePlayback?.generation !== generation) return false;
+  cancelDirectPreviewStartWatch();
   setActivePlayback({
     type: "none",
     trackKey: "",
@@ -37997,17 +40427,29 @@ function trackPlaybackLifecycleEvent(eventName = "", source = "", extra = {}) {
 
 function setPreviewPrimaryPlaybackState(state = "ready") {
   if (!previewPlayBtn) return;
-  const normalized = ["ready", "loading", "playing"].includes(state) ? state : "ready";
+  const normalized = ["ready", "loading", "playing", "retry"].includes(state) ? state : "ready";
+  if (previewPanel) previewPanel.dataset.directAudio = String(Boolean(ownedTrackPreviewSource(currentRecommendation, trackPreview)));
   previewPlayBtn.dataset.playbackState = normalized;
   previewPlayBtn.disabled = normalized === "loading";
+  previewPlayBtn.setAttribute("aria-busy", String(normalized === "loading"));
   previewPlayBtn.textContent = normalized === "playing"
     ? sonicTinyCopy("Parar", "Stop", "Parar")
     : normalized === "loading"
       ? sonicTinyCopy("Iniciando...", "Starting...", "Iniciando...")
-      : sonicTinyCopy("Ouvir faixa", "Listen to track", "Escuchar tema");
+      : normalized === "retry"
+        ? sonicTinyCopy("Tentar novamente", "Try again", "Intentar de nuevo")
+        : sonicTinyCopy("Ouvir faixa", "Listen to track", "Escuchar tema");
+  if (normalized === "retry") updateDirectPreviewStatus(previewPlayBtn.dataset.retryReason === "buffer"
+    ? "previewBufferTimedOut" : "previewStartTimedOut");
+  else delete previewPlayBtn.dataset.retryReason;
+  if (normalized === "loading" && activePlayback?.state === "buffering") updateDirectPreviewStatus("previewBuffering");
 }
 
 function stopAllActivePlayback({ reason = "", preserve = "" } = {}) {
+  cancelDirectPreviewStartWatch();
+  if (typeof window.dispatchEvent === "function" && typeof window.CustomEvent === "function") {
+    window.dispatchEvent(new window.CustomEvent("sonic:stop-universal-playback"));
+  }
   const previousPlayback = activePlayback;
   const generation = ++playbackGeneration;
   setActivePlayback({
@@ -38091,6 +40533,7 @@ function stopPlaybackForFeedbackTransition(reason = "feedback_transition") {
   // swap and start that old track again.
   recommendationPreviewRenderToken += 1;
   previewRecoveryToken += 1;
+  previewRecoveryBusy = false;
   return stopAllActivePlayback({ reason });
 }
 
@@ -38129,7 +40572,10 @@ function resetYouTubePreviewEmbed() {
 }
 
 function buildSoundCloudEmbedUrl(track, { autoplay = false } = {}) {
-  const directUrl = directSoundCloudTrackUrl(track);
+  const reviewed = reviewedCatalogRecording(track);
+  const directUrl = reviewed?.soundcloudTrackId
+    ? `https://api.soundcloud.com/tracks/${reviewed.soundcloudTrackId}`
+    : directSoundCloudTrackUrl(track);
   if (!directUrl) return "";
   const params = new URLSearchParams({
     url: directUrl,
@@ -38252,6 +40698,7 @@ function bindSoundCloudWidgetPlaybackEvents(widget, { widgetGeneration = 0, play
     });
     setPreviewPrimaryPlaybackState("playing");
     setTrackPreviewVisualState("playing");
+    if (previewStatus) previewStatus.textContent = t("previewLoaded");
     listeningPrompt?.classList.remove("hidden");
     try {
       trackRecommendationEvent("preview_played", currentRecommendation, lastPrefs || {}, {
@@ -38261,20 +40708,22 @@ function bindSoundCloudWidgetPlaybackEvents(widget, { widgetGeneration = 0, play
     } catch (_err) {}
   });
 
-  const finishPlayback = () => {
-    if (!activePlaybackMatches({ type: "soundcloud", player: widget })) return;
-    clearActivePlayback(activePlayback.generation);
+  const finishPlayback = (status) => {
+    if (widgetGeneration !== soundcloudWidgetGeneration) return;
+    if (activePlaybackMatches({ type: "soundcloud", player: widget })) {
+      clearActivePlayback(activePlayback.generation);
+    }
     setPreviewPrimaryPlaybackState("ready");
-    setTrackPreviewVisualState("ready");
-    if (previewStatus) previewStatus.textContent = t("previewReady");
+    setTrackPreviewVisualState("embed");
+    if (previewStatus) previewStatus.textContent = t(status);
   };
-  bind(events.PAUSE, finishPlayback);
-  bind(events.FINISH, finishPlayback);
+  bind(events.PAUSE, () => finishPlayback("previewPaused"));
+  bind(events.FINISH, () => finishPlayback("previewEnded"));
   bind(events.ERROR, () => {
     trackPlaybackLifecycleEvent("preview_play_failed", "soundcloud_embed", {
       previewKind: "soundcloud_embed"
     });
-    finishPlayback();
+    finishPlayback("previewPlayFailed");
   });
 }
 
@@ -38373,6 +40822,7 @@ function previewAutoplayRequested() {
     audioEnabled &&
     !audioUnavailable &&
     audioVolume > 0.001 &&
+    (isNativeAppRuntime() || isAppStoreRuntimeMode() || currentActiveAppTabName() === "discover") &&
     (typeof document === "undefined" || document.visibilityState !== "hidden")
   );
 }
@@ -38446,14 +40896,10 @@ function previewSourceListLabel(sources = []) {
   return unique.join(" + ");
 }
 
-function fixedPreviewStatusMessage({ audioReady = false, sources = [], fallbackKey = "" } = {}) {
-  const sourceLabel = previewSourceListLabel(sources);
-  if (sourceLabel) {
-    return audioReady
-      ? t("previewAudioWithFixedSources", { sources: sourceLabel })
-      : t("previewFixedSources", { sources: sourceLabel });
-  }
-  return fallbackKey ? t(fallbackKey) : t("previewReady");
+function fixedPreviewStatusMessage(sources = []) {
+  return sources.length
+    ? t("previewFixedSources", { sources: previewSourceListLabel(sources) })
+    : t("previewUnavailable");
 }
 
 function showFixedPreviewPlayers(track, {
@@ -38521,14 +40967,26 @@ function showFixedPreviewPlayers(track, {
 }
 
 function restorePreviewSourceActions(track = currentRecommendation) {
-  if (!track) return;
-  showFixedPreviewPlayers(track, {
+  if (!track || track.source === AUTHORIZED_PREVIEW_SOURCE) return;
+  return showFixedPreviewPlayers(track, {
     includeYoutubeSearch: false,
     autoplayYoutube: false,
     autoplaySoundCloud: false,
     autoplayBandcamp: false,
     expandEmbeds: false
   });
+}
+
+function restoreStoppedDiscoveryPreview(track, { paused = false } = {}) {
+  const sources = restorePreviewSourceActions(track)?.availableSources || [];
+  const hasDirect = Boolean(ownedTrackPreviewSource(track, trackPreview));
+  const hasRoute = hasDirect || sources.length > 0;
+  previewPanel?.classList.remove("has-fixed-embeds");
+  previewPlayBtn?.classList.toggle("hidden", !hasRoute);
+  setPreviewPrimaryPlaybackState("ready");
+  setTrackPreviewVisualState(hasRoute ? "ready" : "external");
+  if (hasDirect) updateDirectPreviewStatus(paused ? "previewPaused" : "previewReady");
+  else if (previewStatus) previewStatus.textContent = fixedPreviewStatusMessage(sources);
 }
 
 function preferredEmbeddedAutoplaySource(track) {
@@ -38538,6 +40996,7 @@ function preferredEmbeddedAutoplaySource(track) {
 }
 
 function startPreferredEmbeddedPreviewAutoplay(track) {
+  if (track?.source === AUTHORIZED_PREVIEW_SOURCE) return { opened: false, source: "" };
   const source = preferredEmbeddedAutoplaySource(track);
   if (!source) return { opened: false, source: "" };
   return {
@@ -38549,26 +41008,24 @@ function startPreferredEmbeddedPreviewAutoplay(track) {
 function resumeCurrentPreviewFromUserGesture() {
   const track = currentRecommendation;
   if (!track || !previewAutoplayRequested()) return false;
-  const embedded = startPreferredEmbeddedPreviewAutoplay(track);
-  if (embedded.opened) return true;
   const previewSource = normalizePreviewUrl(
     ownedTrackPreviewSource(track, trackPreview) ||
     track?.previewUrl ||
     track?.artistPreviewFallback?.previewUrl ||
     ""
   );
-  if (!previewSource) return false;
+  if (!previewSource) return startPreferredEmbeddedPreviewAutoplay(track).opened;
   void attemptRenderedPreviewAutoplay(track, { hasDirectPreview: true });
   return true;
 }
 
 function startEmbeddedPreviewPlaybackFromUserGesture(track, preferredSource = "", { youtubeAttempt = null } = {}) {
-  if (!track) return false;
+  if (!track || track.source === AUTHORIZED_PREVIEW_SOURCE) return false;
   const available = showFixedPreviewPlayers(track, { expandEmbeds: false });
   const source = String(preferredSource || available.preferredSource || "").toLowerCase();
   if (!source) return false;
 
-  primeAudioForDiscoveryGesture();
+  prepareExplicitPreviewAudio();
   const generation = stopAllActivePlayback({ reason: `${source}_preview_start` });
   const type = source === "youtube" || source === "bandcamp" || source === "soundcloud"
     ? source
@@ -38651,11 +41108,24 @@ function startEmbeddedPreviewPlaybackFromUserGesture(track, preferredSource = ""
   }
 
   const requiresExplicitPlayerTap = source === "bandcamp";
-  if (requiresExplicitPlayerTap) {
-    clearActivePlayback(generation);
+  if (requiresExplicitPlayerTap) clearActivePlayback(generation);
+  if (source === "youtube") {
+    setYouTubePreviewActionState({
+      visible: true,
+      canToggle: true,
+      canRetry: youtubePreviewCanRetry(track),
+      expanded: true
+    });
   }
-  setPreviewPrimaryPlaybackState(requiresExplicitPlayerTap ? "ready" : "playing");
+  setPreviewPrimaryPlaybackState("ready");
   setTrackPreviewVisualState("embed");
+  if (previewStatus) {
+    previewStatus.textContent = t(source === "soundcloud"
+      ? "previewSoundcloudFallback"
+      : source === "bandcamp"
+        ? "previewBandcampFallback"
+        : "previewYoutubeFallback");
+  }
   listeningPrompt?.classList.remove("hidden");
   try {
     trackRecommendationEvent("preview_play_attempted", track, lastPrefs || {}, {
@@ -38670,8 +41140,10 @@ function startEmbeddedPreviewPlaybackFromUserGesture(track, preferredSource = ""
 async function attemptRenderedPreviewAutoplay(track, { hasDirectPreview = false } = {}) {
   if (!track || !previewAutoplayRequested()) return false;
   const trackKey = recommendationTrackKey(track);
+  const renderToken = recommendationPreviewRenderToken;
   const isStillCurrentTrack = () =>
-    Boolean(trackKey) && recommendationTrackKey(currentRecommendation) === trackKey;
+    Boolean(trackKey) && recommendationTrackKey(currentRecommendation) === trackKey &&
+    renderToken === recommendationPreviewRenderToken;
   if (!isStillCurrentTrack()) return false;
 
   if (!hasDirectPreview) {
@@ -38687,37 +41159,30 @@ async function attemptRenderedPreviewAutoplay(track, { hasDirectPreview = false 
     });
   } catch (_err) {}
 
+  const playbackAttempt = startTrackPreviewPlayback(trackPreview, { automatic: true });
+  const attemptGeneration = playbackGeneration;
+  const isStillCurrentAttempt = () => isStillCurrentTrack() && attemptGeneration === playbackGeneration;
   try {
-    const playback = await startTrackPreviewPlayback(trackPreview, { automatic: true });
-    if (!isStillCurrentTrack()) return false;
+    const playback = await playbackAttempt;
+    if (!isStillCurrentAttempt()) return false;
     if (!playback?.ok) {
+      if (["stale_playback", "preview_start_timeout"].includes(playback?.reason)) return false;
       return startPreferredEmbeddedPreviewAutoplay(track).opened;
     }
-    setTrackPreviewVisualState("playing");
-    setPreviewPrimaryPlaybackState("playing");
-    if (previewStatus) previewStatus.textContent = t("previewLoaded");
-    listeningPrompt?.classList.remove("hidden");
     return true;
   } catch (error) {
-    if (!isStillCurrentTrack()) return false;
+    if (!isStillCurrentAttempt()) return false;
     trackPlaybackLifecycleEvent("preview_play_failed", "audio_preview_autoplay", {
       previewKind: "direct_audio",
       automatic: true,
       reason: String(error?.name || error?.message || "autoplay_blocked").slice(0, 80)
     });
     const embeddedFallback = startPreferredEmbeddedPreviewAutoplay(track);
-    if (embeddedFallback.opened) {
-      if (previewStatus) {
-        previewStatus.textContent = embeddedFallback.source === "soundcloud"
-          ? t("previewSoundcloudFallback")
-          : t("previewBandcampFallback");
-      }
-      return true;
-    }
+    if (embeddedFallback.opened) return true;
     restorePreviewSourceActions(track);
     setTrackPreviewVisualState("ready");
     setPreviewPrimaryPlaybackState("ready");
-    if (previewStatus) previewStatus.textContent = t("previewReady");
+    updateDirectPreviewStatus(error?.name === "NotAllowedError" ? "previewReady" : "previewPlayFailed");
     return false;
   }
 }
@@ -38820,7 +41285,18 @@ function isGenericArtistBioText(rawText = "") {
     "garimpei esta faixa",
     "faixa localizada via",
     "catálogo dinâmico",
-    "catalogo dinamico"
+    "catalogo dinamico",
+    "top track deezer",
+    "preview oficial",
+    "official preview",
+    "foi curado para ampliar",
+    "curated to expand",
+    "priorizar quando",
+    "melhora busca",
+    "seed local",
+    "seed curado",
+    "entrada curada",
+    "for discovery and adjacent"
   ].some((signal) => text.includes(normalize(signal)));
 }
 
@@ -38832,52 +41308,22 @@ function meaningfulArtistBioText(rawText = "", minLength = 36) {
 }
 
 function localizedArtistNarrativeFallback(track) {
-  const safeTrack = {
-    song: track?.song || "Track",
-    artist: track?.artist || "Artist",
-    label: track?.label || "Catalogo",
-    style: track?.style || "house"
-  };
-  const style = styleLabelByValue(safeTrack.style);
-  const label = sanitizeLabel(safeTrack.label, safeTrack.artist, safeTrack.song);
-  const origin = artistOriginSignalForTrack(track);
-  const originLabel = formatArtistOriginLabel(origin);
-  const canonical = canonicalOriginForArtist(safeTrack.artist);
-  const genre = String(track?.artistGenre || localizedArtistGenreHint(safeTrack.artist, safeTrack.style) || "").trim();
-  const hint = String(track?.artistProfileHint || "").trim();
-  const styleSummary = styleInfoSummaryByLanguage(safeTrack.style);
-  const identity = meaningfulArtistBioText(canonical?.disambiguation || "", 20) ||
-    meaningfulArtistBioText(hint, 36) ||
-    meaningfulArtistBioText(track?.artistBio || "", 45);
-  const knownLabel = isUnknownLabel(label);
-  const genreOrStyle = genre || style;
-  const artistName = safeTrack.artist;
-  const songLine = safeTrack.song ? `"${safeTrack.song}"` : "";
+  const style = recommendationStyleDisplayLabel(track);
+  const styleSummary = trackStyleCertainty(track) === "confirmed"
+    ? styleInfoSummaryByLanguage(track?.style || "")
+    : "";
+  const label = sanitizeLabel(track?.label || "", track?.artist || "", track?.song || "");
+  const entry = [track?.artist, track?.song].filter(Boolean).join(" — ");
   if (currentLanguage === "en") {
-    const identityLine = identity || `${artistName} is connected to ${genreOrStyle}.`;
-    const originLine = originLabel ? `Origin: ${originLabel}.` : "Origin: not confirmed in the local catalog yet.";
-    const catalogLine = knownLabel
-      ? "Albums, formation year, and festival history still need a reliable source before the app states them as facts."
-      : `Catalog trail: start with ${label}, then check Discogs or the artist links for albums, aliases, and live history.`;
-    const entryLine = songLine ? `Track entry here: ${songLine}.` : "";
-    return `${identityLine} ${originLine} Sound lane: ${genreOrStyle}; ${styleSummary} ${entryLine} ${catalogLine}`.trim();
+    const reference = isUnknownLabel(label) ? "" : ` Catalog reference: ${label}.`;
+    return `General musical context for ${entry}: ${style}. ${styleSummary} A verified artist biography is not available yet.${reference}`.replace(/\s+/g, " ").trim();
   }
   if (currentLanguage === "es") {
-    const identityLine = identity || `${artistName} está conectado con ${genreOrStyle}.`;
-    const originLine = originLabel ? `Origen: ${originLabel}.` : "Origen: aún no confirmado en el catálogo local.";
-    const catalogLine = knownLabel
-      ? "Álbumes, año de formación e historial de festivales todavía necesitan una fuente fiable antes de aparecer como hechos."
-      : `Ruta de catálogo: empieza por ${label} y sigue en Discogs o en los enlaces del artista para álbumes, alias e historial en vivo.`;
-    const entryLine = songLine ? `Pista de entrada aquí: ${songLine}.` : "";
-    return `${identityLine} ${originLine} Línea sonora: ${genreOrStyle}; ${styleSummary} ${entryLine} ${catalogLine}`.trim();
+    const reference = isUnknownLabel(label) ? "" : ` Referencia de catálogo: ${label}.`;
+    return `Contexto musical de ${entry}: ${style}. ${styleSummary} Es una descripción general del estilo; faltan datos biográficos verificados del artista.${reference}`.replace(/\s+/g, " ").trim();
   }
-  const identityLine = identity || `${artistName} e um nome/projeto ligado a ${genreOrStyle}.`;
-  const originLine = originLabel ? `Origem: ${originLabel}.` : "Origem: ainda nao confirmada no catalogo local.";
-  const catalogLine = knownLabel
-    ? "Albuns, ano de formacao e historico de festivais ainda precisam de fonte confiavel antes de aparecerem como fato."
-    : `Trilha de catalogo: comece pela gravadora ${label} e siga no Discogs ou nos links do artista para ver albuns, aliases e historico ao vivo.`;
-  const entryLine = songLine ? `Faixa de entrada aqui: ${songLine}.` : "";
-  return `${identityLine} ${originLine} Linha sonora: ${genreOrStyle}; ${styleSummary} ${entryLine} ${catalogLine}`.trim();
+  const reference = isUnknownLabel(label) ? "" : ` Referência de catálogo: ${label}.`;
+  return `Contexto musical de ${entry}: ${style}. ${styleSummary} Esta é uma descrição geral do estilo; faltam dados biográficos verificados do artista.${reference}`.replace(/\s+/g, " ").trim();
 }
 
 function detailedArtistBio(track) {
@@ -38889,8 +41335,10 @@ function detailedArtistBio(track) {
 
   const sourceBio = String(track?.artistBio || "").trim();
   const isGenericDynamicBio = isGenericArtistBioText(sourceBio);
-  if (sourceBio && sourceBio.length > 80 && !isGenericDynamicBio) {
-    return `${humanizeStructuredBioText(sourceBio, track)} ${localizedArtistNarrativeFallback(track)}`.trim();
+  // Imported descriptions can be upload notes, album names or curation hints.
+  // Referenced API biographies are rendered by their separate attribution flow.
+  if (sourceBio && sourceBio.length > 80 && !isGenericDynamicBio && !isDynamicSource(track?.source || "")) {
+    return humanizeStructuredBioText(sourceBio, track);
   }
   return localizedArtistNarrativeFallback(track);
 }
@@ -38900,6 +41348,7 @@ function activeRecommendationKey() {
 }
 
 function trackStillActive(track) {
+  if (catalogRecordingPlayback.has(track) || catalogRecordingPlayback.has(currentRecommendation)) return currentRecommendation === track;
   const activeKey = activeRecommendationKey();
   const trackKey = recommendationTrackKey(track);
   return Boolean(activeKey && trackKey && activeKey === trackKey);
@@ -40194,8 +42643,8 @@ function sonicNewsLocale() {
 }
 
 function sonicNewsDate(value = "", options = {}) {
-  const date = new Date(value);
-  if (!Number.isFinite(date.getTime())) return "";
+  const date = value instanceof Date ? value : sonicArticleDateValue(value);
+  if (!date) return "";
   try {
     return new Intl.DateTimeFormat(sonicNewsLocale(), options).format(date);
   } catch (_error) {
@@ -40207,9 +42656,14 @@ function sonicArticleLocation(article = {}) {
   return [article.venueName, article.city, article.state].map((value) => String(value || "").trim()).filter(Boolean).join(" · ");
 }
 
-function sonicArticleDateValue(value = "") {
-  const date = new Date(value);
-  return Number.isFinite(date.getTime()) ? date : null;
+function sonicArticleDateValue(value) {
+  if (typeof value !== "string") return null;
+  const timestamp = value.trim();
+  if (!/^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2})$/i.test(timestamp)) return null;
+  const date = new Date(timestamp);
+  // Date can roll an out-of-range day into the next month.
+  const calendarDay = new Date(timestamp.slice(0, 10));
+  return Number.isFinite(date.getTime()) && calendarDay.getUTCDate() === Number(timestamp.slice(8, 10)) ? date : null;
 }
 
 function sonicSameCalendarDay(firstDate, secondDate) {
@@ -40247,9 +42701,13 @@ function sonicArticlePublishedLabel(article = {}) {
   }) || sonicNewsCopy("dateMissing");
 }
 
-function sonicArticleEventDate(article = {}, { includeTime = false } = {}) {
+function sonicArticleEventDates(article = {}) {
   const startsAt = sonicArticleDateValue(article.eventStartsAt);
   const endsAt = sonicArticleDateValue(article.eventEndsAt);
+  return { startsAt, endsAt: startsAt && endsAt && endsAt >= startsAt ? endsAt : null };
+}
+
+function sonicArticleEventDate({ startsAt, endsAt }, { includeTime = false } = {}) {
   if (!startsAt) return "";
   if (includeTime && endsAt && sonicSameCalendarDay(startsAt, endsAt)) {
     const date = sonicNewsDate(startsAt, { dateStyle: "long" });
@@ -40265,11 +42723,9 @@ function sonicArticleEventDate(article = {}, { includeTime = false } = {}) {
   return endLabel && endLabel !== startLabel ? `${startLabel} — ${endLabel}` : startLabel;
 }
 
-function sonicArticleEventStatus(article = {}) {
-  const startsAt = sonicArticleDateValue(article.eventStartsAt);
-  const endsAt = sonicArticleDateValue(article.eventEndsAt);
-  const now = Date.now();
+function sonicArticleEventStatus({ startsAt, endsAt }) {
   if (!startsAt) return { key: "news", label: sonicNewsCopy("news") };
+  const now = Date.now();
   if (startsAt.getTime() > now) return { key: "upcoming", label: sonicNewsCopy("upcoming") };
   if (endsAt && endsAt.getTime() >= now) return { key: "ongoing", label: sonicNewsCopy("ongoing") };
   return { key: "ended", label: sonicNewsCopy("ended") };
@@ -40329,7 +42785,7 @@ function pickSonicArticleVisual(article = {}, usedImageKeys = new Set()) {
 
 function sonicArticleMeta(article = {}) {
   const location = sonicArticleLocation(article);
-  const date = sonicArticleEventDate(article) || sonicArticlePublishedLabel(article);
+  const date = sonicArticleEventDate(sonicArticleEventDates(article)) || sonicArticlePublishedLabel(article);
   return [location, date].filter(Boolean).join(" · ") || sonicNewsCopy("headingTitle");
 }
 
@@ -40345,7 +42801,8 @@ function appendSonicEditorialFact(list, label, value) {
 }
 
 function createSonicEditorialCard(article = {}, articleIndex = 0, { usedImageKeys = new Set() } = {}) {
-  const eventStatus = sonicArticleEventStatus(article);
+  const eventDates = sonicArticleEventDates(article);
+  const eventStatus = sonicArticleEventStatus(eventDates);
   const visual = pickSonicArticleVisual(article, usedImageKeys);
   const card = document.createElement("button");
   card.type = "button";
@@ -40421,22 +42878,24 @@ function createSonicEditorialCard(article = {}, articleIndex = 0, { usedImageKey
   publicationDate.textContent = sonicNewsCopy("publishedOn", { date: sonicArticlePublishedLabel(article) });
   publication.append(publicationLabel, publicationDate);
 
-  const event = document.createElement("section");
-  event.className = "sonic-editorial-event";
-  const eventHead = document.createElement("div");
-  const eventLabel = document.createElement("span");
-  eventLabel.textContent = sonicNewsCopy("event");
-  const eventState = document.createElement("strong");
-  eventState.textContent = eventStatus.label;
-  eventHead.append(eventLabel, eventState);
-  const eventName = document.createElement("h6");
-  eventName.textContent = sonicArticleEventName(article);
-  const eventFacts = document.createElement("dl");
-  appendSonicEditorialFact(eventFacts, sonicNewsCopy("when"), sonicArticleEventDate(article) || sonicNewsCopy("noEventDate"));
-  appendSonicEditorialFact(eventFacts, sonicNewsCopy("where"), sonicArticleLocation(article) || sonicNewsCopy("noLocation"));
-  event.append(eventHead, eventName, eventFacts);
-
-  copy.append(kicker, title, excerpt, publication, event);
+  copy.append(kicker, title, excerpt, publication);
+  if (eventDates.startsAt) {
+    const event = document.createElement("section");
+    event.className = "sonic-editorial-event";
+    const eventHead = document.createElement("div");
+    const eventLabel = document.createElement("span");
+    eventLabel.textContent = sonicNewsCopy("event");
+    const eventState = document.createElement("strong");
+    eventState.textContent = eventStatus.label;
+    eventHead.append(eventLabel, eventState);
+    const eventName = document.createElement("h6");
+    eventName.textContent = sonicArticleEventName(article);
+    const eventFacts = document.createElement("dl");
+    appendSonicEditorialFact(eventFacts, sonicNewsCopy("when"), sonicArticleEventDate(eventDates));
+    appendSonicEditorialFact(eventFacts, sonicNewsCopy("where"), sonicArticleLocation(article) || sonicNewsCopy("noLocation"));
+    event.append(eventHead, eventName, eventFacts);
+    copy.appendChild(event);
+  }
   card.append(imageWrap, copy);
   return card;
 }
@@ -40450,7 +42909,7 @@ function normalizeSonicEditorialSearchValue(value = "") {
     .trim();
 }
 
-function sonicEditorialArchiveSearchValue(article = {}) {
+function sonicEditorialArchiveSearchValue(article, statusLabel) {
   return normalizeSonicEditorialSearchValue([
     article.title,
     article.excerpt,
@@ -40459,7 +42918,7 @@ function sonicEditorialArchiveSearchValue(article = {}) {
     article.venueName,
     article.city,
     article.state,
-    sonicArticleEventStatus(article).label,
+    statusLabel,
     sonicArticlePublishedLabel(article)
   ].filter(Boolean).join(" "));
 }
@@ -40477,14 +42936,14 @@ function sonicPublicationMonthLabel(value = "") {
 }
 
 function createSonicEditorialArchiveCard(article = {}, articleIndex = 1, { usedImageKeys = new Set() } = {}) {
-  const eventStatus = sonicArticleEventStatus(article);
+  const eventStatus = sonicArticleEventStatus(sonicArticleEventDates(article));
   const visual = pickSonicArticleVisual(article, usedImageKeys);
   const card = document.createElement("button");
   card.type = "button";
   card.className = "sonic-editorial-archive-card";
   card.dataset.sonicArticleId = String(article.id || "");
   card.dataset.eventState = eventStatus.key;
-  card.dataset.archiveSearch = sonicEditorialArchiveSearchValue(article);
+  card.dataset.archiveSearch = sonicEditorialArchiveSearchValue(article, eventStatus.label);
   card.style.setProperty("--news-index", String(Math.min(articleIndex, 10)));
   card.setAttribute("aria-label", sonicNewsCopy("readArticle", {
     title: article.title || sonicNewsCopy("articleTitleFallback")
@@ -40810,6 +43269,10 @@ function createSonicNewsMediaFigure(media = {}) {
 function openSonicNewsReader(article = {}) {
   if (!sonicNewsReader || !article?.id) return;
   sonicEditorialState.activeArticleId = String(article.id || "");
+  const eventDates = sonicArticleEventDates(article);
+  const eventStatus = sonicArticleEventStatus(eventDates);
+  const eventDateLabel = sonicArticleEventDate(eventDates, { includeTime: true });
+  const location = sonicArticleLocation(article);
   const imageUrl = safeExternalUrl(article.coverImageUrl || "");
   const hero = document.getElementById("sonicNewsReaderHero");
   const image = document.getElementById("sonicNewsReaderImage");
@@ -40833,11 +43296,11 @@ function openSonicNewsReader(article = {}) {
   const facts = document.getElementById("sonicNewsReaderFacts");
   if (facts) {
     facts.innerHTML = "";
-    [
-      [sonicNewsCopy("factPublished"), sonicNewsDate(article.publishedAt, { dateStyle: "long", timeStyle: "short" }) || sonicNewsCopy("dateMissing")],
-      [sonicNewsCopy("factEvent"), sonicArticleEventDate(article, { includeTime: true }) || sonicNewsCopy("noEventDate")],
-      [sonicNewsCopy("factLocation"), sonicArticleLocation(article) || sonicNewsCopy("noLocation")]
-    ].forEach(([label, value]) => {
+    const published = sonicNewsDate(article.publishedAt, { dateStyle: "long", timeStyle: "short" }) || sonicNewsCopy("dateMissing");
+    const entries = [[sonicNewsCopy("factPublished"), published]];
+    if (eventDateLabel) entries.push([sonicNewsCopy("factEvent"), eventDateLabel]);
+    if (location || eventDates.startsAt) entries.push([sonicNewsCopy("factLocation"), location || sonicNewsCopy("noLocation")]);
+    entries.forEach(([label, value]) => {
       const item = document.createElement("div");
       const itemLabel = document.createElement("span");
       const itemValue = document.createElement("strong");
@@ -40903,7 +43366,6 @@ function openSonicNewsReader(article = {}) {
   const serviceSection = document.getElementById("sonicNewsReaderService");
   const serviceList = document.getElementById("sonicNewsReaderServiceList");
   const serviceTitle = document.getElementById("sonicNewsReaderServiceTitle");
-  const eventStatus = sonicArticleEventStatus(article);
   if (serviceTitle) {
     serviceTitle.textContent = eventStatus.key === "ended"
       ? sonicNewsCopy("serviceEnded")
@@ -40915,9 +43377,9 @@ function openSonicNewsReader(article = {}) {
   }
   if (serviceList) {
     serviceList.innerHTML = "";
-    appendNewsReaderServiceItem(serviceList, sonicNewsCopy("when"), sonicArticleEventDate(article, { includeTime: true }));
+    appendNewsReaderServiceItem(serviceList, sonicNewsCopy("when"), eventDateLabel);
     appendNewsReaderServiceItem(serviceList, sonicNewsCopy("hours"), article.serviceInfo?.doorsTime);
-    appendNewsReaderServiceItem(serviceList, sonicNewsCopy("where"), sonicArticleLocation(article));
+    appendNewsReaderServiceItem(serviceList, sonicNewsCopy("where"), location);
     appendNewsReaderServiceItem(serviceList, sonicNewsCopy("address"), article.serviceInfo?.address);
     appendNewsReaderServiceItem(serviceList, sonicNewsCopy("tickets"), article.serviceInfo?.price);
     appendNewsReaderServiceItem(serviceList, sonicNewsCopy("ageRating"), article.serviceInfo?.ageRating);
@@ -40971,8 +43433,8 @@ function setNewsFormValue(id, value = "") {
 }
 
 function localDateTimeInputValue(value = "") {
-  const date = new Date(value);
-  if (!Number.isFinite(date.getTime())) return "";
+  const date = sonicArticleDateValue(value);
+  if (!date) return "";
   const pad = (number) => String(number).padStart(2, "0");
   return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}T${pad(date.getHours())}:${pad(date.getMinutes())}`;
 }
@@ -41795,6 +44257,7 @@ function isLegacyGenericLabelBio(text) {
   const normalizedText = normalize(text || "");
   if (!normalizedText) return false;
   return normalizedText.includes("faixa puxada por pesquisa automatica") ||
+    normalizedText.includes("use a gravadora como uma trilha") ||
     normalizedText.includes("track pulled by automatic search") ||
     normalizedText.includes("track extraido por busqueda automatica");
 }
@@ -41805,7 +44268,7 @@ function buildDynamicLabelSummary(styleValue, labelName) {
   if (isUnknownLabel(cleanLabel)) {
     return `Ainda não tenho uma gravadora confiável para esta faixa, mas o som encaixa bem em ${style}. Se você gostar, o melhor caminho é abrir Discogs, SoundCloud ou Bandcamp do artista e seguir os rastros da cena.`;
   }
-  return `${cleanLabel} ajuda a dar contexto para essa faixa em ${style}. Se a música bater, use a gravadora como uma trilha para achar artistas próximos, releases parecidos e um pouco da cena em volta.`;
+  return `${cleanLabel} é a referência de catálogo associada a esta faixa em ${style}. Pode ser um álbum ou selo; confira a fonte do lançamento antes de atribuir uma gravadora.`;
 }
 
 function localizedLabelNarrativeFallback(track) {
@@ -41816,18 +44279,18 @@ function localizedLabelNarrativeFallback(track) {
     if (isUnknownLabel(rawLabel)) {
       return `I do not have a trusted label for this track yet, but the sound fits ${style}. If it clicks, open the artist on Discogs, SoundCloud, or Bandcamp and follow the scene trail from there.`;
     }
-    return `${label} helps place this ${style} track in a scene. If the sound clicks, use the label as a path to nearby artists, releases, and better references.`;
+    return `${label} is the catalog reference associated with this track. It may be an album or label; check the release source before identifying a record label.`;
   }
   if (currentLanguage === "es") {
     if (isUnknownLabel(rawLabel)) {
       return `Todavía no tengo un sello confiable para este track, pero el sonido encaja con ${style}. Si te conecta, abre Discogs, SoundCloud o Bandcamp del artista y sigue el rastro de la escena.`;
     }
-    return `${label} ayuda a ubicar esta pista de ${style} dentro de una escena. Si el sonido te conecta, úsalo como camino para encontrar artistas y releases cercanos.`;
+    return `${label} es la referencia de catálogo asociada a esta pista. Puede ser un álbum o un sello; consulta la fuente del lanzamiento antes de atribuir un sello.`;
   }
   if (isUnknownLabel(rawLabel)) {
     return `Ainda não tenho uma gravadora confiável para esta faixa, mas o som combina com ${style}. Se bater, abre o artista no Discogs, SoundCloud ou Bandcamp e segue os rastros da cena.`;
   }
-  return `${label} ajuda a colocar essa faixa de ${style} dentro de uma cena. Se o som bater, use a gravadora como caminho para achar artistas próximos, releases e referências melhores.`;
+  return `${label} é a referência de catálogo associada a esta faixa. Pode ser um álbum ou selo; confira a fonte do lançamento antes de atribuir uma gravadora.`;
 }
 
 function detailedLabelBio(track) {
@@ -41837,7 +44300,7 @@ function detailedLabelBio(track) {
   if (profile) return profile[currentLanguage] || profile.pt || localizedLabelNarrativeFallback(track);
 
   const sourceBio = String(track?.labelBio || "").trim();
-  if (sourceBio && sourceBio.length >= 110 && !isLegacyGenericLabelBio(sourceBio) && currentLanguage === "pt") {
+  if (sourceBio && sourceBio.length >= 110 && !isLegacyGenericLabelBio(sourceBio) && !isDynamicSource(track?.source || "") && currentLanguage === "pt") {
     return sourceBio;
   }
   return localizedLabelNarrativeFallback(track);
@@ -42451,8 +44914,7 @@ function spiritCollectibleProfileSignature(spirit, milestoneLikes = 0) {
   return hashString(raw).toString(36);
 }
 
-function readSpiritCollectibleStore() {
-  const key = spiritCollectibleStoreKey();
+function readSpiritCollectibleStore(key = spiritCollectibleStoreKey()) {
   if (!key) return {};
   try {
     const raw = localStorage.getItem(key);
@@ -42464,8 +44926,7 @@ function readSpiritCollectibleStore() {
   }
 }
 
-function saveSpiritCollectibleStore(store) {
-  const key = spiritCollectibleStoreKey();
+function saveSpiritCollectibleStore(store, key = spiritCollectibleStoreKey()) {
   if (!key) return;
   try {
     localStorage.setItem(key, JSON.stringify(store || {}));
@@ -44529,7 +46990,10 @@ function renderAdminFunnel(funnel = {}) {
     ["recommended", sonicTinyCopy("Recebeu recomendação", "Got a recommendation", "Recibió recomendación")],
     ["listened", sonicTinyCopy("Ouviu um preview", "Played a preview", "Escuchó un preview")],
     ["reacted", sonicTinyCopy("Reagiu à faixa", "Reacted to a track", "Reaccionó a la pista")],
-    ["valued", sonicTinyCopy("Salvou ou compartilhou", "Saved or shared", "Guardó o compartió")]
+    ["valued", sonicTinyCopy("Salvou ou compartilhou", "Saved or shared", "Guardó o compartió")],
+    ["replayed", sonicTinyCopy("Reabriu uma faixa salva", "Reopened a saved track", "Reabrió una pista guardada")],
+    ["copied", sonicTinyCopy("Copiou um link de faixa", "Copied a track link", "Copió un enlace de pista")],
+    ["sharedOpened", sonicTinyCopy("Abriu uma faixa por link", "Opened a track link", "Abrió un enlace de pista")]
   ];
   const fragment = document.createDocumentFragment();
   definitions.forEach(([key, label]) => {
@@ -44999,10 +47463,10 @@ function weeklyHighlightsCopy() {
 
 function premiumPromoVisibilityCopy() {
   return {
-    hide: sonicTinyCopy("Ocultar", "Hide", "Ocultar"),
-    hideLabel: sonicTinyCopy("Ocultar detalhes do Sonic Premium", "Hide Sonic Premium details", "Ocultar detalles de Sonic Premium"),
-    show: sonicTinyCopy("Mostrar", "Show", "Mostrar"),
-    showLabel: sonicTinyCopy("Mostrar detalhes do Sonic Premium", "Show Sonic Premium details", "Mostrar detalles de Sonic Premium")
+    hide: sonicTinyCopy("Ocultar Premium", "Hide Premium", "Ocultar Premium"),
+    hideLabel: sonicTinyCopy("Ocultar seção Sonic Premium no perfil", "Hide the Sonic Premium section in your profile", "Ocultar la sección Sonic Premium en el perfil"),
+    show: sonicTinyCopy("Mostrar Premium", "Show Premium", "Mostrar Premium"),
+    showLabel: sonicTinyCopy("Mostrar seção Sonic Premium no perfil", "Show the Sonic Premium section in your profile", "Mostrar la sección Sonic Premium en el perfil")
   };
 }
 
@@ -45041,11 +47505,22 @@ function writePremiumPromoCollapsed(collapsed, session = currentAuthUser) {
 
 function renderPremiumPromoVisibility() {
   const copy = premiumPromoVisibilityCopy();
-  const premium = hasPremiumAccess();
-  const collapsed = !premium && readPremiumPromoCollapsed();
+  const collapsed = readPremiumPromoCollapsed();
+  membershipCard?.classList.toggle("hidden", collapsed);
+  weeklyHighlightsCard?.classList.toggle("hidden", collapsed);
   weeklyHighlightsCard?.classList.toggle("is-collapsed", collapsed);
   weeklyHighlightsBody?.classList.toggle("hidden", collapsed);
-  weeklyHighlightsToggleBtn?.classList.toggle("hidden", premium);
+  premiumPromoShowBtn?.classList.toggle("hidden", !collapsed);
+  if (membershipHideBtn) {
+    membershipHideBtn.textContent = copy.hide;
+    membershipHideBtn.setAttribute("aria-expanded", String(!collapsed));
+    membershipHideBtn.setAttribute("aria-label", copy.hideLabel);
+  }
+  if (premiumPromoShowBtn) {
+    premiumPromoShowBtn.textContent = copy.show;
+    premiumPromoShowBtn.setAttribute("aria-expanded", String(!collapsed));
+    premiumPromoShowBtn.setAttribute("aria-label", copy.showLabel);
+  }
   if (weeklyHighlightsToggleBtn) {
     weeklyHighlightsToggleBtn.setAttribute("aria-expanded", String(!collapsed));
     weeklyHighlightsToggleBtn.setAttribute("aria-label", collapsed ? copy.showLabel : copy.hideLabel);
@@ -45054,11 +47529,11 @@ function renderPremiumPromoVisibility() {
 }
 
 function setPremiumPromoCollapsed(collapsed) {
-  if (hasPremiumAccess()) return;
   writePremiumPromoCollapsed(collapsed);
   renderPremiumPromoVisibility();
   window.requestAnimationFrame(() => {
-    weeklyHighlightsToggleBtn?.focus();
+    const focusTarget = collapsed ? premiumPromoShowBtn : membershipHideBtn;
+    focusTarget?.focus({ preventScroll: true });
   });
 }
 
@@ -45591,7 +48066,7 @@ async function loadPremiumOffers() {
   } finally {
     premiumBillingState.loading = false;
     const isApple = premiumBillingState.channel === "apple";
-    if (premiumRestoreBtn) premiumRestoreBtn.classList.toggle("hidden", !isApple || !premiumBillingState.checkoutReady);
+    if (premiumRestoreBtn) premiumRestoreBtn.classList.toggle("hidden", !isApple);
     const paidProvider = adminAccessState.membership?.provider;
     if (premiumManageBtn) premiumManageBtn.classList.toggle("hidden", !["apple", "stripe"].includes(paidProvider));
   }
@@ -47580,23 +50055,17 @@ function collectibleVariationToken({ forceNewCharacter = false, spiritId = "", m
 
 function spiritCollectibleApiFailureText(code = "", detail = "", status = 0) {
   const normalizedCode = String(code || "").trim();
-  const normalizedDetail = String(detail || "").trim();
-
   if (normalizedCode === "premium_required") return t("spiritCollectibleErrorPremiumRequired");
-  if (normalizedCode === "login_required" || normalizedCode === "owner_required") return t("spiritCollectibleErrorLoginRequired");
+  if (["login_required", "owner_required", "beta_access_required"].includes(normalizedCode) || Number(status) === 401) return t("spiritCollectibleErrorLoginRequired");
   if (normalizedCode === "image_generation_limit_reached") return t("spiritCollectibleErrorLimit");
   if (normalizedCode === "daily_ai_limit_reached") return t("spiritCollectibleErrorDailyLimit");
-  if (normalizedCode === "missing_openai_api_key") return t("spiritCollectibleErrorMissingKey");
+  if (Number(status) === 429) return t("spiritCollectibleErrorServiceBusy");
+  if (["ai_feature_disabled", "missing_openai_api_key", "origin_not_allowed"].includes(normalizedCode)) return t("spiritCollectibleErrorUnavailable");
   if (normalizedCode === "missing_image_output") return t("spiritCollectibleErrorNoImage");
-  if (normalizedCode === "image_generation_pending") return t("spiritCollectibleGenerating");
-  if (["openai_image_failed", "durable_rate_limit_required", "durable_store_required"].includes(normalizedCode)) {
-    return normalizedDetail
-      ? `${t("spiritCollectibleErrorApiPrefix")} ${normalizedDetail}`
-      : t("spiritCollectibleErrorServiceBusy");
-  }
+  if (normalizedCode === "image_generation_pending") return t("spiritCollectibleErrorPending");
+  if (normalizedCode === "openai_image_timeout" || Number(status) === 504) return t("spiritCollectibleErrorTimeout");
   if ([502, 503, 504].includes(Number(status) || 0)) return t("spiritCollectibleErrorServiceBusy");
-  if (normalizedDetail) return `${t("spiritCollectibleErrorApiPrefix")} ${normalizedDetail}`;
-  if (status) return t("spiritCollectibleErrorApiStatus", { status });
+  if (!status && !normalizedCode) return t("spiritCollectibleErrorConnection");
   return t("spiritCollectibleError");
 }
 
@@ -47612,21 +50081,26 @@ async function currentApiAccessToken() {
 
 async function requestSpiritCollectibleFromApi(payload) {
   const endpoint = resolveAiEndpoint("NEONPULSE_IMAGE_API_URL", "/api/spirit-image");
-  spiritCollectibleLastApiError = "";
+  const requestGeneration = spiritCollectibleGenerationToken;
+  const requestProfileKey = spiritCollectibleStoreKey();
+  const requestStillCurrent = () => requestGeneration === spiritCollectibleGenerationToken && requestProfileKey === spiritCollectibleStoreKey();
+  const setRequestError = message => { if (requestStillCurrent()) spiritCollectibleLastApiError = message; };
+  setRequestError("");
   if (!endpoint || !aiImageEnabled()) {
-    spiritCollectibleLastApiError = t("spiritCollectibleErrorUnavailable");
+    setRequestError(t("spiritCollectibleErrorUnavailable"));
     return "";
   }
   if (!aiImageAccessUnlockedForRequest() || aiImageLimitReachedForProfile()) {
-    spiritCollectibleLastApiError = aiImagePremiumRequiredForCurrentUser()
+    setRequestError(aiImagePremiumRequiredForCurrentUser()
       ? t("spiritCollectibleErrorPremiumRequired")
       : aiImageLimitReachedForProfile()
       ? premiumAvatarLimitMessage()
-      : t("spiritCollectibleErrorLoginRequired");
+      : t("spiritCollectibleErrorLoginRequired"));
     return "";
   }
   const token = String(window?.NEONPULSE_IMAGE_API_TOKEN || "").trim();
   const accessToken = await currentApiAccessToken();
+  if (!requestStillCurrent()) return "";
 
   const headers = {
     "Content-Type": "application/json",
@@ -47656,11 +50130,11 @@ async function requestSpiritCollectibleFromApi(payload) {
 
     const body = await response.json().catch(() => ({}));
     if (!response.ok) {
-      spiritCollectibleLastApiError = spiritCollectibleApiFailureText(
+      setRequestError(spiritCollectibleApiFailureText(
         body?.error,
         body?.detail || body?.message,
         response.status
-      );
+      ));
       console.warn("Spirit image API failed.", {
         status: response.status,
         error: body?.error || "",
@@ -47671,23 +50145,23 @@ async function requestSpiritCollectibleFromApi(payload) {
 
     const directUrl = String(body?.imageUrl || body?.url || body?.data?.[0]?.url || "").trim();
     if (directUrl) {
-      recordAiImageCall();
-      spiritCollectibleLastApiError = "";
+      if (requestStillCurrent()) recordAiImageCall();
+      setRequestError("");
       return directUrl;
     }
 
     const b64 = String(body?.b64_json || body?.imageBase64 || body?.data?.[0]?.b64_json || "").trim();
     if (b64) {
-      recordAiImageCall();
-      spiritCollectibleLastApiError = "";
+      if (requestStillCurrent()) recordAiImageCall();
+      setRequestError("");
       return `data:image/png;base64,${b64}`;
     }
-    spiritCollectibleLastApiError = t("spiritCollectibleErrorNoImage");
+    setRequestError(t("spiritCollectibleErrorNoImage"));
     return "";
   } catch (err) {
-    spiritCollectibleLastApiError = err?.name === "AbortError"
+    setRequestError(err?.name === "AbortError"
       ? t("spiritCollectibleErrorTimeout")
-      : spiritCollectibleApiFailureText("", err?.message || "", 0);
+      : spiritCollectibleApiFailureText("", err?.message || "", 0));
     console.warn("Spirit image request failed.", err);
     return "";
   } finally {
@@ -48062,53 +50536,28 @@ function buildLocalSpiritCollectibleImage(
   return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
 }
 
-function spiritGenerationStageKey(percent = 0) {
-  const value = Math.max(0, Math.min(100, Number(percent) || 0));
-  if (value >= 96) return "spiritCollectibleGeneratingDone";
-  if (value >= 74) return "spiritCollectibleGeneratingCard";
-  if (value >= 38) return "spiritCollectibleGeneratingAi";
-  if (value >= 18) return "spiritCollectibleGeneratingPortrait";
-  return "spiritCollectibleGeneratingBrief";
-}
-
-function clearSpiritCollectibleGenerationProgressTimer() {
-  if (!spiritCollectibleProgressTimer) return;
-  window.clearInterval(spiritCollectibleProgressTimer);
-  spiritCollectibleProgressTimer = 0;
-}
-
-function updateSpiritCollectibleGenerationProgress({ active = spiritCollectibleBusy, percent = spiritCollectibleProgressValue, labelKey = "" } = {}) {
-  const safePercent = Math.max(0, Math.min(100, Math.round(Number(percent) || 0)));
-  spiritCollectibleProgressValue = safePercent;
-  if (spiritCollectibleGenerationPanel) spiritCollectibleGenerationPanel.classList.toggle("hidden", !active);
-  if (spiritCollectibleGenerationLabel) spiritCollectibleGenerationLabel.textContent = t(labelKey || spiritGenerationStageKey(safePercent));
-  if (spiritCollectibleGenerationPercent) spiritCollectibleGenerationPercent.textContent = `${safePercent}%`;
-  if (spiritCollectibleGenerationFill) spiritCollectibleGenerationFill.style.width = `${safePercent}%`;
+function updateSpiritCollectibleGenerationProgress({ active = spiritCollectibleBusy, labelKey = "" } = {}) {
+  if (spiritCollectibleGenerationPanel) {
+    spiritCollectibleGenerationPanel.classList.toggle("hidden", !active);
+    spiritCollectibleGenerationPanel.dataset.state = spiritCollectibleBusy ? "loading" : "settled";
+  }
+  if (spiritCollectibleGenerationLabel) spiritCollectibleGenerationLabel.textContent = t(labelKey || "spiritCollectibleGeneratingWait");
 }
 
 function startSpiritCollectibleGenerationProgress() {
-  clearSpiritCollectibleGenerationProgressTimer();
-  spiritCollectibleProgressValue = 7;
-  updateSpiritCollectibleGenerationProgress({ active: true, percent: spiritCollectibleProgressValue, labelKey: "spiritCollectibleGeneratingBrief" });
-  spiritCollectibleProgressTimer = window.setInterval(() => {
-    const current = Math.max(0, Number(spiritCollectibleProgressValue) || 0);
-    const step = current < 28 ? 7 : current < 62 ? 4 : current < 84 ? 2 : 1;
-    const next = Math.min(94, current + step);
-    updateSpiritCollectibleGenerationProgress({ active: true, percent: next });
-  }, 850);
+  spiritCollectibleProgressSettling = false;
+  updateSpiritCollectibleGenerationProgress({ active: true });
 }
 
 function finishSpiritCollectibleGenerationProgress(success = false) {
-  clearSpiritCollectibleGenerationProgressTimer();
   spiritCollectibleProgressSettling = true;
   updateSpiritCollectibleGenerationProgress({
     active: true,
-    percent: 100,
     labelKey: success ? "spiritCollectibleGeneratingDone" : "spiritCollectibleGeneratingFailed"
   });
   window.setTimeout(() => {
     spiritCollectibleProgressSettling = false;
-    if (!spiritCollectibleBusy) updateSpiritCollectibleGenerationProgress({ active: false, percent: success ? 100 : 0 });
+    if (!spiritCollectibleBusy) updateSpiritCollectibleGenerationProgress({ active: false });
   }, success ? 1000 : 1800);
 }
 
@@ -48218,6 +50667,7 @@ async function ensureSpiritCollectible(spirit, spiritText, { forceRegenerate = f
   const userSignature = spiritCollectibleUserSignature();
   const artSignature = spiritCollectibleArtParamsSignature();
   const slotKey = `${spirit.id}::${milestone.likes}::${userSignature}::${artSignature}`;
+  const collectibleStorageKey = spiritCollectibleStoreKey();
   const store = readSpiritCollectibleStore();
   let collectible = store[slotKey] || null;
   if (collectible?.source === "local") {
@@ -48238,6 +50688,7 @@ async function ensureSpiritCollectible(spirit, spiritText, { forceRegenerate = f
     spiritCollectiblePanel.classList.toggle("awaiting-image", !hasImage);
     spiritCollectiblePanel.classList.toggle("is-generating", spiritCollectibleBusy);
     spiritCollectiblePanel.classList.toggle("is-premium-locked", premiumLocked);
+    spiritCollectiblePanel.setAttribute("aria-busy", String(spiritCollectibleBusy));
     if (spiritPremiumGate) {
       spiritPremiumGate.classList.toggle("hidden", !premiumLocked);
       spiritPremiumGate.setAttribute("aria-hidden", premiumLocked ? "false" : "true");
@@ -48256,13 +50707,15 @@ async function ensureSpiritCollectible(spirit, spiritText, { forceRegenerate = f
       spiritCollectiblePlaceholderText.textContent = t(premiumLocked ? "spiritPremiumPlaceholderText" : "spiritCollectiblePlaceholderText");
     }
     if (spiritCollectibleBusy) updateSpiritCollectibleGenerationProgress({ active: true });
-    else if (!spiritCollectibleProgressTimer && !spiritCollectibleProgressSettling) updateSpiritCollectibleGenerationProgress({ active: false, percent: spiritCollectibleProgressValue });
+    else if (!spiritCollectibleProgressSettling) updateSpiritCollectibleGenerationProgress({ active: false });
     if (spiritCollectibleTitle) spiritCollectibleTitle.textContent = t("spiritCollectibleTitle");
     if (spiritCollectibleHint) {
       if (spiritCollectibleBusy) {
         spiritCollectibleHint.textContent = t("spiritCollectibleGenerating");
+      } else if (spiritCollectibleAttemptFailure?.slotKey === slotKey) {
+        spiritCollectibleHint.textContent = spiritCollectibleAttemptFailure.message;
       } else if (!hasImage && asset?.error) {
-        spiritCollectibleHint.textContent = asset.error;
+        spiritCollectibleHint.textContent = t("spiritCollectibleError");
       } else if (premiumLocked && hasImage) {
         spiritCollectibleHint.textContent = t("spiritPremiumExistingHint");
       } else if (premiumLocked) {
@@ -48345,11 +50798,14 @@ async function ensureSpiritCollectible(spirit, spiritText, { forceRegenerate = f
     if (spiritCollectibleRegenerateBtn) {
       spiritCollectibleRegenerateBtn.textContent = spiritCollectibleBusy
         ? t("spiritCollectibleGenerating")
+        : spiritCollectibleAttemptFailure?.slotKey === slotKey
+        ? t("spiritCollectibleRetry")
         : hasImage
         ? t("spiritCollectibleRegenerateAgain")
         : t("spiritCollectibleRegenerate");
       spiritCollectibleRegenerateBtn.disabled = spiritCollectibleBusy || (!hasImage && !requestAvailable);
       spiritCollectibleRegenerateBtn.classList.toggle("hidden", premiumLocked);
+      if (hasImage && !aiConfigFlag("allowImageRegeneration", false)) spiritCollectibleRegenerateBtn.classList.add("hidden");
       if (spiritCollectibleBusy) spiritCollectibleRegenerateBtn.setAttribute("aria-busy", "true");
       else spiritCollectibleRegenerateBtn.removeAttribute("aria-busy");
     }
@@ -48385,6 +50841,8 @@ async function ensureSpiritCollectible(spirit, spiritText, { forceRegenerate = f
       canUseAiForThisAttempt = false;
     }
     spiritCollectibleBusy = true;
+    const generationToken = ++spiritCollectibleGenerationToken;
+    spiritCollectibleAttemptFailure = null;
     startSpiritCollectibleGenerationProgress();
     showToast(t("spiritCollectibleGeneratingStart"));
     const variation = forceRegenerate
@@ -48418,9 +50876,7 @@ async function ensureSpiritCollectible(spirit, spiritText, { forceRegenerate = f
       }
     } catch (error) {
       console.warn("Spirit collectible generation failed.", error);
-      if (collectible?.imageUrl) {
-        keptPreviousCollectible = false;
-      } else if (previousCollectible?.imageUrl) {
+      if (previousCollectible?.imageUrl) {
         collectible = previousCollectible;
         keptPreviousCollectible = true;
       } else {
@@ -48432,17 +50888,31 @@ async function ensureSpiritCollectible(spirit, spiritText, { forceRegenerate = f
           prompt: buildSpiritCollectiblePrompt(spirit, spiritText, likes, milestone.likes, userSignature, profileSignature),
           userSignature,
           profileSignature,
-          error: spiritCollectibleLastApiError || error?.message || t("spiritCollectibleError")
+          error: spiritCollectibleLastApiError || t("spiritCollectibleError")
         };
       }
     } finally {
-      spiritCollectibleBusy = false;
+      if (generationToken === spiritCollectibleGenerationToken && collectibleStorageKey === spiritCollectibleStoreKey()) spiritCollectibleBusy = false;
     }
-    finishSpiritCollectibleGenerationProgress(Boolean(collectible?.imageUrl));
-    if (collectible?.imageUrl && !keptPreviousCollectible) {
-      store[slotKey] = collectible;
-      saveSpiritCollectibleStore(store);
+    const generatedNewImage = Boolean(collectible?.imageUrl) && !keptPreviousCollectible;
+    if (generatedNewImage) {
+      // The user may change account while waiting. Save only to the captured
+      // profile and merge the latest cache rather than overwriting another card.
+      const latestStore = readSpiritCollectibleStore(collectibleStorageKey);
+      latestStore[slotKey] = collectible;
+      saveSpiritCollectibleStore(latestStore, collectibleStorageKey);
     }
+    if (generationToken !== spiritCollectibleGenerationToken || collectibleStorageKey !== spiritCollectibleStoreKey()) return generatedNewImage ? collectible : null;
+    if (currentSpiritId && currentSpiritId !== spirit.id) {
+      const selectedSpirit = spiritById(currentSpiritId);
+      if (selectedSpirit) void ensureSpiritCollectible(selectedSpirit, localizedSpiritCopy(selectedSpirit), { autoGenerate: false });
+      return generatedNewImage ? collectible : null;
+    }
+    if (!generatedNewImage) spiritCollectibleAttemptFailure = {
+      slotKey,
+      message: keptPreviousCollectible ? t("spiritCollectibleAiKeptPrevious") : spiritCollectibleLastApiError || t("spiritCollectibleError")
+    };
+    finishSpiritCollectibleGenerationProgress(generatedNewImage);
     if (forceRegenerate && collectible?.imageUrl) {
       if (keptPreviousCollectible) {
         showToast(t("spiritCollectibleAiKeptPrevious"));
@@ -48657,6 +51127,107 @@ function spiritSignalStrengthLabel(index = 0) {
   return index === 0 ? "mais presente" : index === 1 ? "ganhando corpo" : "em teste";
 }
 
+function soundSystemListeningStyle(entries = spiritProfileStyleEntries()) {
+  for (const entry of entries) {
+    if (!(Number(entry?.score) > 0)) continue;
+    const style = selectableSwipeStyle(entry.style);
+    if (style) return style;
+  }
+  return "";
+}
+
+function soundSystemHistoryEvidence(history = likedTrackHistory) {
+  const batchSize = 10;
+  const dated = (Array.isArray(history) ? history : [])
+    .filter((entry) => entry?.style && entry?.likedAt && Number.isFinite(Date.parse(entry.likedAt)))
+    .slice()
+    .sort((a, b) => Date.parse(b.likedAt) - Date.parse(a.likedAt));
+  if (dated.length < batchSize * 2) return null;
+  const recent = dated.slice(0, batchSize);
+  const previous = dated.slice(batchSize, batchSize * 2);
+  const counts = new Map();
+  recent.forEach((entry) => counts.set(entry.style, (counts.get(entry.style) || 0) + 1));
+  const [style, recentCount] = [...counts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
+  return {
+    label: styleLabelByValue(style),
+    recentCount,
+    previousCount: previous.filter((entry) => entry.style === style).length,
+    batchSize
+  };
+}
+
+function soundSystemHistoryCopy(evidence = soundSystemHistoryEvidence()) {
+  if (!evidence) return sonicTinyCopy(
+    "Os estilos acima resumem os sinais disponíveis. A comparação aparece quando este perfil tiver 20 curtidas com data e estilo.",
+    "The styles above summarize the available signals. A comparison appears once this profile has 20 likes with dates and styles.",
+    "Los estilos de arriba resumen las señales disponibles. La comparación aparece cuando este perfil tenga 20 likes con fecha y estilo."
+  );
+  const { label, recentCount, previousCount, batchSize } = evidence;
+  return sonicTinyCopy(
+    `${label} está em ${recentCount} das suas ${batchSize} curtidas mais recentes com data e estilo, e em ${previousCount} das ${batchSize} anteriores. A comparação usa apenas o histórico salvo neste perfil.`,
+    `${label} appears in ${recentCount} of your ${batchSize} most recent likes with dates and styles, and ${previousCount} of the previous ${batchSize}. This comparison uses only the history saved in this profile.`,
+    `${label} aparece en ${recentCount} de tus ${batchSize} likes más recientes con fecha y estilo, y en ${previousCount} de los ${batchSize} anteriores. La comparación usa solo el historial guardado en este perfil.`
+  );
+}
+
+function renderSoundSystemListening() {
+  const style = soundSystemListeningStyle();
+  if (soundSystemListenBtn) {
+    soundSystemListenBtn.textContent = soundSystemListeningBusy
+      ? sonicTinyCopy("Buscando seu som…", "Finding your sound…", "Buscando tu sonido…")
+      : style
+        ? sonicTinyCopy("Ouvir meu Sound System", "Listen to my Sound System", "Escuchar mi Sound System")
+        : sonicTinyCopy("Começar a descobrir", "Start discovering", "Empezar a descubrir");
+    soundSystemListenBtn.disabled = soundSystemListeningBusy;
+    soundSystemListenBtn.setAttribute("aria-busy", String(soundSystemListeningBusy));
+  }
+  if (soundSystemListenHint) soundSystemListenHint.textContent = style
+    ? sonicTinyCopy(
+        `Comece uma nova descoberta em ${styleLabelByValue(style)}, o sinal mais forte disponível no seu perfil.`,
+        `Start a new discovery in ${styleLabelByValue(style)}, the strongest available signal in your profile.`,
+        `Empieza un nuevo descubrimiento en ${styleLabelByValue(style)}, la señal disponible más fuerte de tu perfil.`
+      )
+    : sonicTinyCopy(
+        "Curta faixas para seu Sound System ganhar uma direção de escuta.",
+        "Like tracks to give your Sound System a listening direction.",
+        "Dale like a pistas para darle una dirección de escucha a tu Sound System."
+      );
+  if (soundSystemHistoryTitle) soundSystemHistoryTitle.textContent = sonicTinyCopy("Seu histórico em contexto", "Your history in context", "Tu historial en contexto");
+  if (soundSystemHistoryText) soundSystemHistoryText.textContent = soundSystemHistoryCopy();
+}
+
+async function startSoundSystemListening() {
+  if (soundSystemListeningBusy || recommendationRunBusy) return false;
+  const style = soundSystemListeningStyle();
+  if (!style) {
+    setActiveAppTab("discover", { focusPanel: true });
+    swipeHeroSurpriseBtn?.focus({ preventScroll: true });
+    return false;
+  }
+  if (!canUseMusicDiscovery()) {
+    showPremiumDiscoveryLimit();
+    return false;
+  }
+  soundSystemListeningBusy = true;
+  try {
+    renderSoundSystemListening();
+    setActiveAppTab("discover");
+    primeAudioForDiscoveryGesture();
+    const generated = await runSwipeStyleRecommendation(style);
+    topSwipeCard?.focus({ preventScroll: true });
+    return generated;
+  } catch (_error) {
+    const message = t("feedbackError");
+    if (feedbackMessage) feedbackMessage.textContent = message;
+    showToast(message);
+    return false;
+  } finally {
+    soundSystemListeningBusy = false;
+    renderSoundSystemListening();
+  }
+}
+
 function renderSpiritInsight(spirit = null, { unlocked = false } = {}) {
   if (!spiritInsightPanel) return;
   const likedSongs = totalLikedSongs();
@@ -48693,6 +51264,7 @@ function renderSpiritInsight(spirit = null, { unlocked = false } = {}) {
       : t("spiritInsightLockedText", { remaining: progress.remaining });
   }
   renderSpiritVitals({ unlocked, likedSongs, progress, selectedSpirit, spiritText, signals, signalText });
+  renderSoundSystemListening();
   if (!spiritSignalList) return;
   spiritSignalList.innerHTML = "";
   const visibleSignals = likedSongs > 0
@@ -49063,9 +51635,10 @@ function hasFineSubgenreEvidence(style = "", track = null, signals = {}) {
 
 function trackFineSubgenreHasRecommendationProof(track = null) {
   const style = normalizeDatasetStyle(track?.style || "");
+  if (isReviewedCatalogSource(track?.source)) return Boolean(reviewedCatalogRecording(track));
   if (!track || !style || !FINE_SUBGENRE_EVIDENCE_STYLES.has(style)) return true;
   if (trackBlockedForStyle(style, track)) return false;
-  if (!artistAllowedForStyle(style, track.artist || "")) return false;
+  if (!artistAllowedForStyle(style, track.artist || "", track)) return false;
   if (hasTrackStyleSignalConflict(style, track)) return false;
   if (isTrustedCuratedCatalogTrack(track)) return true;
 
@@ -49126,10 +51699,12 @@ function dynamicPsyHomonymHasStrongIdentityProof(track = null) {
 }
 
 function trackStyleCertainty(track = null) {
+  if (authorizedPreviewDetails.has(track)) return "confirmed";
+  if (isReviewedCatalogSource(track?.source)) return reviewedCatalogRecording(track) ? "confirmed" : "unsafe";
   if (track && typeof track === "object") applyCuratedTrackMetadata(track);
   const style = normalizeDatasetStyle(track?.style || "");
   if (!track || !style || !STYLE_BPM_RULES[style]) return "unknown";
-  if (!artistAllowedForStyle(style, track.artist || "")) return "unsafe";
+  if (!artistAllowedForStyle(style, track.artist || "", track)) return "unsafe";
   if (hasTrackStyleSignalConflict(style, track)) return "unsafe";
   if (!dynamicPsyHomonymHasStrongIdentityProof(track)) return "unsafe";
   if (isTrustedCuratedCatalogTrack(track)) return "confirmed";
@@ -49196,6 +51771,8 @@ function trackMatchesRequestedSubgenreEvidence(track = null, prefs = {}) {
   if (!requestedStyle) return true;
   const trackStyle = normalizeDatasetStyle(track.style || "");
   if (trackStyle !== requestedStyle) return false;
+  if (authorizedPreviewDetails.has(track)) return true;
+  if (reviewedStyleCatalogs.has(requestedStyle)) return Boolean(reviewedCatalogRecording(track));
   if (!FINE_SUBGENRE_EVIDENCE_STYLES.has(requestedStyle)) return true;
   return trackStyleCertainty(track) === "confirmed";
 }
@@ -49357,6 +51934,18 @@ function applyGenreVibeTheme(styleHint = "", { force = false } = {}) {
 }
 
 function getTrackMetadata(track) {
+  if (catalogRecordingPlayback.has(track) || authorizedPreviewDetails.has(track)) {
+    const duration = trackDurationSecondsForApi(track);
+    return {
+      releaseDate: track.releaseDate || "Catálogo local",
+      duration: duration ? `${String(Math.floor(duration / 60)).padStart(2, "0")}:${String(duration % 60).padStart(2, "0")}` : "—",
+      musicalKey: track.musicalKey || "N/A",
+      catalogRef: `${String(track.label || "").toUpperCase().slice(0, 6)}-${track.style.toUpperCase().slice(0, 4)}`,
+      sourceLabel: trackMetadataSourceLabelFromDetails(track.trackMetadataSourceDetails),
+      sourceDetails: track.trackMetadataSourceDetails || [],
+      attribution: track.trackMetadataAttribution || null
+    };
+  }
   const lookupKey = `${track.song}|${track.artist}`;
   const details = TRACK_METADATA[lookupKey] || {};
 
@@ -49741,6 +52330,7 @@ function contextStyleBoost(track, prefs = {}) {
 }
 
 function energyDistance(a = "", b = "") {
+  if (a === "unknown" || b === "unknown") return 2;
   const order = { low: 0, mid: 1, high: 2, extreme: 3 };
   const left = order[String(a || "")];
   const right = order[String(b || "")];
@@ -49960,6 +52550,12 @@ function trackReleaseFreshnessScore(track) {
   return 0;
 }
 
+function explicitProfilePreferenceScore(track, prefs = {}) {
+  const profile = socialState.profile;
+  if (!socialState.session?.user?.id || profile?.id !== socialState.session.user.id || prefs.style) return 0;
+  return Array.isArray(profile.musical_preferences) && profile.musical_preferences.includes(track?.style) ? 2 : 0;
+}
+
 function personalTasteScore(track, prefs = {}) {
   if (!track) return 0;
   const trackKey = recommendationTrackKey(track);
@@ -49969,6 +52565,7 @@ function personalTasteScore(track, prefs = {}) {
   const trackSignal = Number(trackPreferenceSignals.get(trackKey) || 0);
   let score = 0;
 
+  score += explicitProfilePreferenceScore(track, prefs);
   const learning = adaptiveLearningMultiplier();
   score += trackSignal * 1.3 * learning;
   score += artistLike * 0.72 * learning;
@@ -50014,6 +52611,15 @@ function resetOpeningRotationForIdentity(identity = recommendationSessionIdentit
   openingRotationSlot = null;
   openingRotationSlotPromise = null;
   openingRotationSlotSource = "";
+  openingRotationSlotFrozen = false;
+  const generation = openingRotationGeneration;
+  // Boot begins before the account/local profile is activated. Start a fresh
+  // prefetch for the actual identity instead of leaving its first tap cold.
+  void Promise.resolve().then(() => {
+    if (generation === openingRotationGeneration && openingRotationSessionIdentity === activeRecommendationSessionIdentity) {
+      void ensureOpeningRotationSlot();
+    }
+  });
 }
 
 async function ensureOpeningRotationSlot({ timeoutMs = 950 } = {}) {
@@ -50031,6 +52637,7 @@ async function ensureOpeningRotationSlot({ timeoutMs = 950 } = {}) {
       requestIdentity !== openingRotationSessionIdentity ||
       requestIdentity !== activeRecommendationSessionIdentity
     ) return null;
+    if (openingRotationSlotFrozen) return openingRotationSlot;
     openingRotationSlot = slot;
     openingRotationSlotSource = source;
     return openingRotationSlot;
@@ -50069,6 +52676,10 @@ async function ensureOpeningRotationSlot({ timeoutMs = 950 } = {}) {
 }
 
 let anonymousExposureCache = null;
+let anonymousExposureLookup = null;
+let anonymousExposureStoredSnapshot = null;
+let anonymousExposureNeedsRefresh = false;
+const ANONYMOUS_EXPOSURE_TRACK_LIMIT = 96;
 let globalTrackExposureCounts = new Map();
 let globalArtistExposureCounts = new Map();
 let globalRecentTrackExposureAt = new Map();
@@ -50084,51 +52695,68 @@ function emptyAnonymousExposureLedger() {
   return { version: 2, tracks: [], artists: [] };
 }
 
-function readAnonymousExposureLedger() {
-  if (anonymousExposureCache?.version === 2) return anonymousExposureCache;
+function anonymousExposureRecordingKey(value) {
+  if (typeof value !== "string") return "";
+  if (/^__recording_isrc__[a-z]{2}[a-z0-9]{3}\d{7}$/.test(value) ||
+      /^__recording_mbid__[0-9a-f]{32}$/.test(value)) return value;
+  const id = portableCatalogRecordingId(value);
+  if (id.startsWith("isrc:")) return recordingIdentityKeys({ isrc: id.slice(5) })[0] || "";
+  if (id.startsWith("mbid:")) return recordingIdentityKeys({ recordingMusicBrainzId: id.slice(5) })[0] || "";
+  return id;
+}
+
+function anonymousExposureRecordingKeys(track) {
+  return Array.from(new Set([
+    ...recordingIdentityKeys(track),
+    anonymousExposureRecordingKey(track?.recordingId),
+    anonymousExposureRecordingKey(catalogTrackMetadataText(track, "recording_id"))
+  ].filter(Boolean)));
+}
+
+function invalidateAnonymousExposureFromStorage(event) {
+  if (event.key === null || event.key === ANONYMOUS_EXPOSURE_STORAGE_KEY) anonymousExposureNeedsRefresh = true;
+}
+
+function readAnonymousExposureLedger({ refresh = false } = {}) {
+  if (anonymousExposureCache && !refresh && !anonymousExposureNeedsRefresh) return anonymousExposureCache;
+  anonymousExposureNeedsRefresh = false;
   try {
-    const parsed = JSON.parse(localStorage.getItem(ANONYMOUS_EXPOSURE_STORAGE_KEY) || "[]");
-    if (parsed?.version === 2) {
-      anonymousExposureCache = {
-        version: 2,
-        tracks: Array.isArray(parsed.tracks)
-          ? parsed.tracks.filter((entry) => entry?.trackKey).slice(-50)
-          : [],
-        artists: Array.isArray(parsed.artists)
-          ? parsed.artists.filter((entry) => entry?.artistKey).slice(-20)
-          : []
-      };
-    } else if (Array.isArray(parsed)) {
-      anonymousExposureCache = {
-        version: 2,
-        tracks: parsed
-          .filter((entry) => entry?.trackKey)
-          .slice(-50)
-          .map((entry) => ({
-            trackKey: entry.trackKey,
-            artistKey: entry.artistKey || "",
-            at: Number(entry.at) || 0
-          })),
-        artists: parsed
-          .filter((entry) => entry?.artistKey)
-          .slice(-20)
-          .map((entry) => ({
-            artistKey: entry.artistKey,
-            at: Number(entry.at) || 0
-          }))
-      };
-    } else {
-      anonymousExposureCache = emptyAnonymousExposureLedger();
-    }
+    const snapshot = localStorage.getItem(ANONYMOUS_EXPOSURE_STORAGE_KEY);
+    if (anonymousExposureCache && snapshot === anonymousExposureStoredSnapshot) return anonymousExposureCache;
+    const parsed = JSON.parse(snapshot || "[]");
+    const isLegacy = Array.isArray(parsed);
+    const tracks = isLegacy ? parsed : parsed?.version === 2 && Array.isArray(parsed.tracks) ? parsed.tracks : [];
+    const artists = isLegacy ? parsed : parsed?.version === 2 && Array.isArray(parsed.artists) ? parsed.artists : [];
+    anonymousExposureCache = {
+      version: 2,
+      tracks: tracks.filter(entry => typeof entry?.trackKey === "string" && entry.trackKey)
+        .slice(-ANONYMOUS_EXPOSURE_TRACK_LIMIT)
+        .map(entry => ({
+          trackKey: normalize(entry.trackKey),
+          artistKey: typeof entry.artistKey === "string" ? entry.artistKey : "",
+          at: Number(entry.at) || 0,
+          recordingIds: Array.isArray(entry.recordingIds)
+            ? entry.recordingIds.slice(0, 8).map(anonymousExposureRecordingKey).filter(Boolean)
+            : []
+        })),
+      artists: artists.filter(entry => typeof entry?.artistKey === "string" && entry.artistKey)
+        .slice(-20)
+        .map(entry => ({ artistKey: entry.artistKey, at: Number(entry.at) || 0 }))
+    };
+    anonymousExposureStoredSnapshot = snapshot;
+    anonymousExposureLookup = null;
   } catch (_err) {
-    anonymousExposureCache = emptyAnonymousExposureLedger();
+    // An in-memory copy still protects the active tab if browser storage fails.
+    anonymousExposureCache ||= emptyAnonymousExposureLedger();
   }
   return anonymousExposureCache;
 }
 
 function persistAnonymousExposureLedger() {
   try {
-    localStorage.setItem(ANONYMOUS_EXPOSURE_STORAGE_KEY, JSON.stringify(readAnonymousExposureLedger()));
+    const snapshot = JSON.stringify(readAnonymousExposureLedger());
+    localStorage.setItem(ANONYMOUS_EXPOSURE_STORAGE_KEY, snapshot);
+    anonymousExposureStoredSnapshot = snapshot;
   } catch (_err) {
     // Private browsing still keeps the in-memory windows for the active tab.
   }
@@ -50139,13 +52767,15 @@ function rememberAnonymousExposure(track) {
   const trackKey = recommendationTrackKey(track);
   const artistKey = artistMatchKey(track.artist || "");
   if (!trackKey && !artistKey) return;
-  const ledger = readAnonymousExposureLedger();
+  // Read the current browser history before updating it. Another tab may
+  // have written its latest display before the storage event arrives here.
+  const ledger = readAnonymousExposureLedger({ refresh: true });
   const at = Date.now();
   if (trackKey) {
     ledger.tracks = [
       ...ledger.tracks.filter((entry) => entry.trackKey !== trackKey),
-      { trackKey, artistKey, at }
-    ].slice(-50);
+      { trackKey, artistKey, at, recordingIds: anonymousExposureRecordingKeys(track) }
+    ].slice(-ANONYMOUS_EXPOSURE_TRACK_LIMIT);
   }
   if (artistKey) {
     ledger.artists = [
@@ -50154,6 +52784,7 @@ function rememberAnonymousExposure(track) {
     ].slice(-20);
   }
   anonymousExposureCache = ledger;
+  anonymousExposureLookup = null;
   persistAnonymousExposureLedger();
   void recordGlobalDiscoveryExposure(track);
 }
@@ -50212,16 +52843,24 @@ function anonymousExposurePenalty(track) {
   return penalty + globalExposurePenalty(track);
 }
 
-function anonymousTrackWasRecentlyExposed(trackLike = "", windowSize = 50) {
+function anonymousTrackWasRecentlyExposed(trackLike = "", windowSize = ANONYMOUS_EXPOSURE_TRACK_LIMIT) {
   if (!anonymousDiscoverySession()) return false;
   const trackKey = typeof trackLike === "string"
     ? normalize(trackLike)
     : recommendationTrackKey(trackLike);
   if (!trackKey) return false;
-  const safeWindow = Math.max(1, Math.min(50, Number(windowSize) || 50));
-  return readAnonymousExposureLedger().tracks
-    .slice(-safeWindow)
-    .some((entry) => normalize(entry?.trackKey || "") === trackKey);
+  const { tracks } = readAnonymousExposureLedger();
+  const safeWindow = Math.max(1, Math.min(ANONYMOUS_EXPOSURE_TRACK_LIMIT, Number(windowSize) || ANONYMOUS_EXPOSURE_TRACK_LIMIT));
+  const buildLookup = recent => ({
+    trackKeys: new Set(recent.map(entry => entry.trackKey)),
+    recordingIds: new Set(recent.flatMap(entry => entry.recordingIds || []))
+  });
+  const lookup = safeWindow === ANONYMOUS_EXPOSURE_TRACK_LIMIT
+    ? (anonymousExposureLookup ||= buildLookup(tracks))
+    : buildLookup(tracks.slice(-safeWindow));
+  if (lookup.trackKeys.has(trackKey)) return true;
+  return typeof trackLike !== "string" && lookup.recordingIds.size > 0 &&
+    anonymousExposureRecordingKeys(trackLike).some(id => lookup.recordingIds.has(id));
 }
 
 function anonymousArtistWasRecentlyExposed(artistLike = "", windowSize = 8) {
@@ -50255,6 +52894,7 @@ function discoveryExposureCandidatePayload(tracks = []) {
 }
 
 async function refreshGlobalDiscoveryExposure(tracks = []) {
+  if (!analyticsCollectionAllowed()) return false;
   if (!anonymousDiscoverySession() || typeof fetch !== "function") return false;
   const payload = discoveryExposureCandidatePayload(tracks);
   if (!payload.trackKeys.length && !payload.artistKeys.length) return false;
@@ -50275,8 +52915,12 @@ async function refreshGlobalDiscoveryExposure(tracks = []) {
     body: JSON.stringify({
       action: "snapshot",
       anonymousId: betaAnalyticsAnonymousId(),
+      analytics_consent: true,
+      consent_version: window.SonicPrivacy.version,
+      platform: betaRuntimePlatform(),
       ...payload
     }),
+    signal: window.SonicPrivacy.signal(),
     keepalive: true
   })
     .then((response) => response.ok ? response.json() : null)
@@ -50301,6 +52945,7 @@ async function refreshGlobalDiscoveryExposure(tracks = []) {
 }
 
 async function recordGlobalDiscoveryExposure(track) {
+  if (!analyticsCollectionAllowed()) return false;
   if (!track || !anonymousDiscoverySession() || typeof fetch !== "function") return false;
   const trackKey = recommendationTrackKey(track);
   const artistKey = artistMatchKey(track.artist || "");
@@ -50317,9 +52962,13 @@ async function recordGlobalDiscoveryExposure(track) {
       body: JSON.stringify({
         action: "record",
         anonymousId: betaAnalyticsAnonymousId(),
+        analytics_consent: true,
+        consent_version: window.SonicPrivacy.version,
+        platform: betaRuntimePlatform(),
         trackKey,
         artistKey
       }),
+      signal: window.SonicPrivacy.signal(),
       keepalive: true
     });
     if (!response.ok) return false;
@@ -50417,6 +53066,7 @@ function curationDiversityScore(track, prefs = {}, rawIndex = 0) {
   if (artistKey && seenArtistsMemory.has(artistKey)) score -= 4.6;
   if (artistKey && !seenArtistsMemory.has(artistKey) && !discoveredArtistsInApp.has(artistKey)) score += 3.6;
   score -= anonymousExposurePenalty(track);
+  score -= recentLabelDiversityPenalty(track, prefs);
 
   score += trackReleaseFreshnessScore(track) * 1.85;
   if (trackHasPlayablePreviewExperience(track)) score += 0.45;
@@ -50654,7 +53304,7 @@ function findPrecisionReplacement(
       const bpmOk = trackMatchesBpmPreference(track, prefs.bpm);
       if (!bpmOk) return false;
     }
-    if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist)) return false;
+    if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
     if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
     if (!allowKnownFallback && artistSetHasMatch(excludedArtists, track.artist)) return false;
     if (trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles)) return false;
@@ -50891,7 +53541,8 @@ function styleScopedEligibleTracks(prefs = {}) {
     if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
     if (!prefs.style && !trackAllowedByTasteMaturity(track, prefs)) return false;
     if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
-    if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist)) return false;
+    if (prefs.style && reviewedCatalogRecording(track)) return true;
+    if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
     if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
     const bpmValue = Number(track.bpmExact);
     if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
@@ -50907,7 +53558,7 @@ function buildSuggestionQueueFromPrefs(prefs = {}, anchorTrack = null) {
   const seenArtistKeys = new Set();
   const queue = [];
 
-  const maybeAdd = (track, { ignoreKnown = false, allowSameArtist = false } = {}) => {
+  const maybeAdd = (track, { isAnchor = false } = {}) => {
     if (!track) return false;
     if (prefs.style && track.style !== prefs.style) return false;
     const bpmMatches = !prefs.bpm || trackMatchesBpmPreference(track, prefs.bpm);
@@ -50917,17 +53568,21 @@ function buildSuggestionQueueFromPrefs(prefs = {}, anchorTrack = null) {
     const artistKey = artistMatchKey(track.artist);
     const trackKey = recommendationTrackKey(track);
     if (!artistKey || !trackKey) return false;
-    if (!ignoreKnown && artistSetHasMatch(knownUnion, track.artist)) return false;
-    if (!ignoreKnown && trackBlockedByKnownSignals(track, knownTrackSignals.keys, knownTrackSignals.titles)) return false;
+    if (!isAnchor && artistSetHasMatch(knownUnion, track.artist)) return false;
+    if (!isAnchor && trackBlockedByKnownSignals(track, knownTrackSignals.keys, knownTrackSignals.titles)) return false;
     if (seenKeys.has(trackKey)) return false;
-    if (!allowSameArtist && seenArtistKeys.has(artistKey)) return false;
+    const recordingKeys = recordingIdentityKeys(track);
+    if (recordingKeys.some((key) => seenKeys.has(key))) return false;
+    if (artistSetHasMatch(seenArtistKeys, track.artist)) return false;
     seenKeys.add(trackKey);
-    seenArtistKeys.add(artistKey);
+    recordingKeys.forEach((key) => seenKeys.add(key));
+    addArtistKeysToSet(seenArtistKeys, track.artist);
     queue.push(track);
     return true;
   };
 
-  if (anchorTrack) maybeAdd(anchorTrack, { ignoreKnown: true });
+  // The displayed recording stays as the queue anchor; upcoming cards remain new.
+  if (anchorTrack) maybeAdd(anchorTrack, { isAnchor: true });
 
   const eligible = styleScopedEligibleTracks(prefs);
   const scoredUnknown = diversifyScoredRecommendationEntries(
@@ -50967,23 +53622,6 @@ function buildSuggestionQueueFromPrefs(prefs = {}, anchorTrack = null) {
     scoredFallback.forEach((entry) => {
       if (queue.length >= SUGGESTION_QUEUE_TARGET) return;
       maybeAdd(entry.track);
-    });
-  }
-
-  if (prefs.style && queue.length < Math.min(6, SUGGESTION_QUEUE_TARGET)) {
-    const recycledStylePool = diversifyScoredRecommendationEntries(
-      eligible.map((track) => ({
-        track,
-        score: recommendationScore(track, prefs)
-      })),
-      prefs
-    );
-    recycledStylePool.forEach((entry) => {
-      if (queue.length >= SUGGESTION_QUEUE_TARGET) return;
-      maybeAdd(entry.track, {
-        ignoreKnown: true,
-        allowSameArtist: queue.length >= Math.max(8, SUGGESTION_QUEUE_TARGET - 6)
-      });
     });
   }
 
@@ -51060,54 +53698,149 @@ function recommendationHasStrongFit(track) {
   );
 }
 
+function recommendationFitPresentation(track, prefs = lastPrefs, signals = {}) {
+  prefs = normalizeRecommendationPrefs(prefs);
+  const profileSignal = signals.profileSignal ?? (personalTasteScore(track, prefs) + getAdaptiveScore(track));
+  const learningSignals = signals.learningSignals ?? swipeTrainingSignalCount();
+  if (learningSignals > 0 && profileSignal >= 1.2) return {
+    mode: "profile",
+    label: sonicTinyCopy("Perto do seu gosto", "Close to your taste", "Cerca de tu gusto"),
+    shortReason: sonicTinyCopy("Seu perfil orienta esta escolha.", "Your profile guides this pick.", "Tu perfil orienta esta elección."),
+    reason: sonicTinyCopy("Seus sinais recentes sugerem afinidade com esta direção. Ouça para decidir se combina com seu momento.", "Your recent signals suggest a taste match in this direction. Listen and decide if it suits your moment.", "Tus señales recientes sugieren afinidad con esta dirección. Escucha y decide si encaja con tu momento.")
+  };
+  const filterMatch = (prefs.style && track?.style === prefs.style) ||
+    (prefs.bpm && trackMatchesBpmPreference(track, prefs.bpm)) ||
+    (prefs.context && Array.isArray(track?.context) && track.context.includes(prefs.context)) ||
+    (prefs.energy && track?.energy === prefs.energy) || (prefs.vocals && track?.vocals === prefs.vocals);
+  if (filterMatch) return {
+    mode: "filters",
+    label: sonicTinyCopy("Guiada pelos filtros", "Guided by your filters", "Guiada por tus filtros"),
+    shortReason: sonicTinyCopy("Suas escolhas orientam a seleção.", "Your choices guide the selection.", "Tus elecciones orientan la selección."),
+    reason: prefs.style && track?.style === prefs.style
+      ? sonicTinyCopy(`Você escolheu ${styleLabelByValue(prefs.style)}; essa direção orientou a seleção. Ouça para descobrir se combina com você.`, `You chose ${styleLabelByValue(prefs.style)}; that direction guided this pick. Listen to discover whether it suits you.`, `Elegiste ${styleLabelByValue(prefs.style)}; esa dirección orientó la selección. Escucha para descubrir si encaja contigo.`)
+      : sonicTinyCopy("Seus filtros ajudaram a orientar esta escolha. Ouça para descobrir se ela combina com você.", "Your filters helped guide this pick. Listen to discover whether it suits you.", "Tus filtros ayudaron a orientar esta elección. Escucha para descubrir si encaja contigo.")
+  };
+  return {
+    mode: "explore",
+    label: sonicTinyCopy("Para explorar", "Worth exploring", "Para explorar"),
+    shortReason: sonicTinyCopy("Uma direção para experimentar.", "A direction to try.", "Una dirección para probar."),
+    reason: sonicTinyCopy("Uma direção para experimentar; ainda não há afinidade clara com seus sinais pessoais.", "A direction to try; a clear match with your personal signals is still unknown.", "Una dirección para probar; todavía no hay una afinidad clara con tus señales personales.")
+  };
+}
+
 function recommendationHumanReason(track, prefs = lastPrefs) {
-  const bpmData = resolveBpmDisplay(track);
-  const bpm = bpmData.reasonText || bpmData.lineText || t("bpmUnverifiedLabel");
-  const style = track?.style ? recommendationStyleDisplayLabel(track) : styleLabelByValue(prefs?.style || "");
-  const exactStyle = track?.style ? styleLabelByValue(track.style) : style;
-  const certainty = trackStyleCertainty(track);
-  const energy = energyLabelByValue(track?.energy || prefs?.energy || "");
-  const context = prefs?.context ? contextLabelByValue(prefs.context) : "";
-  const knownUnion = buildGlobalArtistExclusionSet();
-  const isKnown = artistSetHasMatch(knownUnion, track?.artist);
-  const profileSignal = personalTasteScore(track, prefs) + getAdaptiveScore(track);
-  const sourceTrust = trackSourceTrustScore(track);
-  const strongFit = recommendationHasStrongFit(track);
-  const familyLabel = track?.style ? styleFamilyLabel(track.style) : style;
-  const novelty = isKnown
-    ? sonicTinyCopy("artista que ja estava no seu radar", "an artist already in your radar", "artista que ya estaba en tu radar")
-    : sonicTinyCopy("artista novo para testar sem cair no obvio", "a fresh artist to test beyond the obvious", "artista nuevo para probar fuera de lo obvio");
-  const profileSentence = profileSignal >= 1.2
-    ? sonicTinyCopy("Seu historico recente reforca essa direcao.", "Your recent history reinforces this direction.", "Tu historial reciente refuerza esta direccion.")
-    : sourceTrust >= 2
-      ? sonicTinyCopy("A fonte e mais segura que uma busca solta.", "The source is safer than a loose search.", "La fuente es mas segura que una busqueda suelta.")
-      : "";
-  const contextSentence = context
-    ? sonicTinyCopy(`Pelo contexto ${context}, priorizei encaixe de momento antes de fama.`, `For ${context}, I prioritized moment fit over popularity.`, `Para ${context}, priorice encaje de momento antes que fama.`)
-    : "";
+  return recommendationFitPresentation(track, prefs).reason;
+}
 
-  let reason = "";
-  if (certainty === "confirmed" || strongFit) {
-    reason = sonicTinyCopy(
-      `Recomendei por sinais fortes: ${exactStyle}, ${bpm}, ${energy.toLowerCase()} e ${novelty}.`,
-      `Recommended from strong signals: ${exactStyle}, ${bpm}, ${energy.toLowerCase()} and ${novelty}.`,
-      `La elegi por senales fuertes: ${exactStyle}, ${bpm}, ${energy.toLowerCase()} y ${novelty}.`
-    );
-  } else if (certainty === "probable") {
-    reason = sonicTinyCopy(
-      `Coloquei na rota ${familyLabel} com boa evidencia, mas ainda trato ${exactStyle} como provavel: preciso do seu swipe para confirmar.`,
-      `Placed it in the ${familyLabel} lane with good evidence, but I still treat ${exactStyle} as probable: your swipe confirms it.`,
-      `La puse en la ruta ${familyLabel} con buena evidencia, pero aun trato ${exactStyle} como probable: tu swipe confirma.`
-    );
-  } else {
-    reason = sonicTinyCopy(
-      `Leitura cautelosa: ha sinal de ${familyLabel}, mas o app evita cravar ${exactStyle} sem fonte, artista e pulso suficientes.`,
-      `Careful read: there is a ${familyLabel} signal, but the app avoids claiming ${exactStyle} without enough source, artist and pulse evidence.`,
-      `Lectura cautelosa: hay senal de ${familyLabel}, pero la app evita afirmar ${exactStyle} sin suficiente fuente, artista y pulso.`
-    );
-  }
+function recommendationEvidenceSource(track) {
+  const reviewed = reviewedRecordingStyleProof(track);
+  if (reviewed) return {
+    url: reviewed.evidenceUrl,
+    label: reviewed.publisherLabel || (reviewed.appleTrackId
+      ? (reviewed.evidenceUrl.endsWith("/pl.78e98b7f1ea842dc807bd646ab37083e") ? "Apple Music · Big Beat Essentials" : "Apple Music")
+      : sonicTinyCopy("Bandcamp · página da faixa", "Bandcamp · track page", "Bandcamp · página de la pista"))
+  };
+  if (!isTrustedCuratedCatalogTrack(track)) return null;
+  const metadata = catalogTrackMetadata(track);
+  const tags = new Set([...(track.sourceTags || []), ...catalogTrackMetadataList(track, "source_tags")]);
+  try {
+    const evidence = new URL(metadata.genre_evidence_url || "");
+    const release = new URL(metadata.source_url || "");
+    const recording = new URL(track.bandcampTrackUrl || metadata.bandcamp_track_url || metadata.source_url || "");
+    if (evidence.protocol !== "https:" || evidence.username || evidence.password || evidence.port || evidence.pathname === "/") return null;
+    let primary = false;
+    if (tags.has("electronic_label_recordings_v25") && tags.has("publisher_genre_verified") && tags.has("recording_identity_verified") && tags.has("audio_http_checked")) {
+      const publishers = { forest_psy: ["https://parvati-records.com", "https://beatspace-parvati.bandcamp.com"], dark_progressive: ["https://www.zenonrecords.com", "https://zenonrecords.bandcamp.com"] };
+      const pair = publishers[track.style];
+      primary = Boolean(pair && evidence.origin === pair[0] && release.origin === pair[1] && release.pathname.startsWith("/album/") && recording.origin === release.origin && recording.pathname.startsWith("/track/") && /^\d+$/.test(String(track.bandcampTrackId || "")));
+    }
+    if (tags.has("electronic_artist_diversity_v24") && tags.has("publisher_genre_verified") && tags.has("recording_identity_verified")) {
+      primary ||= evidence.hostname.endsWith(".bandcamp.com") && evidence.origin === recording.origin && recording.pathname.startsWith("/track/") && /^\d+$/.test(String(track.bandcampTrackId || metadata.bandcamp_track_id || "")) && textHasSpecificStyleSignal(track.style, track.artistGenre);
+    }
+    if (track.style === "big_room_house" && tags.has("electronic_label_v24") && tags.has("publisher_genre_verified") && tags.has("recording_identity_verified")) {
+      primary ||= evidence.origin === "https://www.revealedrecordings.com" && evidence.pathname.startsWith("/releases/") && evidence.href === release.href;
+    }
+    if (track.style === "progressive_edm" && tags.has("electronic_editorial_v24") && tags.has("apple_identity_verified") && tags.has("editorial_subgenre")) {
+      primary ||= ["protocol-recordings.com", "www.revealedrecordings.com"].includes(evidence.hostname) && release.protocol === "https:" && release.hostname === "music.apple.com" && /^\/[a-z]{2}\/song\//.test(release.pathname);
+    }
+    const publishers = { "parvati-records.com": "Parvati Records", "www.zenonrecords.com": "Zenon Records", "www.revealedrecordings.com": "Revealed Recordings", "protocol-recordings.com": "Protocol Recordings" };
+    const publisher = publishers[evidence.hostname] || "Bandcamp";
+    return primary ? { url: evidence.href, label: sonicTinyCopy(`Subgênero · ${publisher}`, `Subgenre · ${publisher}`, `Subgénero · ${publisher}`) } : null;
+  } catch (_) { return null; }
+}
 
-  return [reason, contextSentence, profileSentence].filter(Boolean).join(" ");
+let recommendationEvidenceView = null;
+let recommendationEvidenceObserverBound = false;
+
+function observeRecommendationEvidencePlayback() {
+  if (recommendationEvidenceObserverBound || typeof document.addEventListener !== "function") return;
+  recommendationEvidenceObserverBound = true;
+  const updateAudio = event => {
+    const view = recommendationEvidenceView;
+    if (event.target !== trackPreview || !view || !view.audioChip.isConnected || view.track !== currentRecommendation ||
+        view.trackKey !== recommendationTrackKey(view.track) || view.recordingId !== catalogTrackMetadataText(view.track, "recording_id") ||
+        view.profileKey !== sessionProfileKey() || !recommendationSessionIsCurrent(view.generation)) return;
+    if (event.type === "error") view.failed = true;
+    if (event.type === "loadeddata") view.failed = false;
+    // Update just the status: source links, disclosure state and keyboard focus
+    // stay in place when media finishes loading or fails after the card paints.
+    view.audioChip.textContent = view.failed && !trackHasExternalPlayableFallback(view.track)
+      ? sonicTinyCopy("Áudio não disponível", "Audio unavailable", "Audio no disponible")
+      : recommendationEvidencePresentation(view.track).audio;
+  };
+  ["loadeddata", "error", "emptied"].forEach(type => document.addEventListener(type, updateAudio, true));
+}
+
+function recommendationEvidencePresentation(track) {
+  const source = recommendationEvidenceSource(track);
+  const style = recommendationStyleDisplayLabel(track);
+  const genre = source
+    ? sonicTinyCopy(`Subgênero com fonte: ${style}`, `Sourced subgenre: ${style}`, `Subgénero con fuente: ${style}`)
+    : trackStyleCertainty(track) === "confirmed"
+      ? sonicTinyCopy(`Estilo do catálogo: ${style}`, `Catalog style: ${style}`, `Estilo del catálogo: ${style}`)
+      : sonicTinyCopy(`Estilo estimado: ${style}`, `Estimated style: ${style}`, `Estilo estimado: ${style}`);
+  const bpm = resolveBpmDisplay(track);
+  const tempo = !bpm.exact
+    ? sonicTinyCopy("BPM não verificado", "BPM unverified", "BPM sin verificar")
+    : bpm.ambiguous
+      ? sonicTinyCopy(`${bpm.exact} BPM · pulso ambíguo`, `${bpm.exact} BPM · ambiguous pulse`, `${bpm.exact} BPM · pulso ambiguo`)
+      : sonicTinyCopy(`BPM informado: ${bpm.exact}`, `Reported BPM: ${bpm.exact}`, `BPM informado: ${bpm.exact}`);
+  const loaded = trackPreview && trackPreviewElementMatchesTrack(track) && trackPreview.readyState >= 2 && !trackPreview.error;
+  const failed = trackPreview && trackPreviewElementMatchesTrack(track) && Boolean(trackPreview.error);
+  const audio = loaded
+    ? sonicTinyCopy("Áudio carregado", "Audio loaded", "Audio cargado")
+    : normalizePreviewUrl(track.previewUrl) && !failed && !(track.previewChecked && track.previewMissing)
+        ? sonicTinyCopy("Prévia para testar", "Preview to try", "Previa para probar")
+        : trackHasExternalPlayableFallback(track)
+          ? sonicTinyCopy("Player externo", "External player", "Reproductor externo")
+          : failed || (track.previewChecked && track.previewMissing)
+            ? sonicTinyCopy("Áudio não disponível", "Audio unavailable", "Audio no disponible")
+            : sonicTinyCopy("Áudio não verificado", "Audio unverified", "Audio sin verificar");
+  return { source, genre, tempo, audio };
+}
+
+function renderRecommendationEvidenceDetails(track, evidence) {
+  const details = document.getElementById("recommendationEvidenceDetails");
+  if (!details) return;
+  const body = document.getElementById("recommendationEvidenceBody");
+  const summary = document.getElementById("recommendationEvidenceSummary");
+  if (summary) summary.textContent = sonicTinyCopy("Fontes e detalhes", "Sources and details", "Fuentes y detalles");
+  if (!body) return;
+  body.replaceChildren();
+  if (!track) { details.open = false; return; }
+  const key = recommendationTrackKey(track);
+  if (details.dataset.trackKey !== key) details.open = false;
+  details.dataset.trackKey = key;
+  const note = document.createElement("p");
+  note.textContent = sonicTinyCopy("Seu feedback orienta a afinidade pessoal. A classificação musical depende das fontes.", "Your feedback guides personal taste matching. Musical classification depends on sources.", "Tu feedback orienta la afinidad personal. La clasificación musical depende de las fuentes.");
+  const sourceLine = document.createElement("p");
+  if (evidence.source) {
+    const link = document.createElement("a");
+    link.href = evidence.source.url; link.target = "_blank"; link.rel = "noopener noreferrer";
+    link.textContent = evidence.source.label;
+    sourceLine.append(link);
+  } else sourceLine.textContent = sonicTinyCopy("Fonte específica do subgênero ainda não disponível.", "A specific subgenre source is not available yet.", "Aún no hay una fuente específica del subgénero.");
+  body.append(sourceLine, note);
 }
 
 function recommendationTrustAnalysis(track, prefs = lastPrefs) {
@@ -51158,19 +53891,15 @@ function recommendationTrustAnalysis(track, prefs = lastPrefs) {
   const cappedScore = ambiguousBpm ? Math.min(score, 74) : score;
   const rounded = Math.round(Math.max(24, Math.min(98, cappedScore)));
   const level = rounded >= 82 ? "high" : rounded >= 64 ? "medium" : "low";
-  const reasonKey = ambiguousBpm
-    ? "recommendationTrustReasonTempoAmbiguous"
-    : level === "high"
-    ? "recommendationTrustReasonHigh"
-    : level === "medium"
-      ? "recommendationTrustReasonMedium"
-      : "recommendationTrustReasonLow";
+  const fit = recommendationFitPresentation(track, prefs, { profileSignal, learningSignals });
 
   return {
     score: rounded,
     level,
-    reason: t(reasonKey, { count: learningSignals }),
-    chip: t("recommendationTrustChip", { score: rounded })
+    reason: fit.reason,
+    chip: fit.label,
+    fitMode: fit.mode,
+    shortReason: fit.shortReason
   };
 }
 
@@ -51193,7 +53922,7 @@ function renderRecommendationTrust(track, prefs = lastPrefs) {
   if (!track) {
     targets.forEach(({ panel, value, reason }) => {
       panel.classList.add("hidden");
-      if (value) value.textContent = "--%";
+      if (value) value.textContent = "—";
       if (reason) reason.textContent = "";
     });
     return;
@@ -51201,20 +53930,24 @@ function renderRecommendationTrust(track, prefs = lastPrefs) {
   const trust = recommendationTrustAnalysis(track, prefs);
   targets.forEach(({ panel, label, value, reason }) => {
     panel.classList.remove("hidden");
-    panel.dataset.level = trust.level;
+    delete panel.dataset.level;
+    panel.dataset.fit = trust.fitMode;
+    panel.setAttribute("aria-label", t("recommendationTrustLabel"));
     if (label) label.textContent = t("recommendationTrustLabel");
-    if (value) value.textContent = `${trust.score}%`;
-    if (reason) reason.textContent = trust.reason;
+    if (value) value.textContent = trust.chip;
+    if (reason) reason.textContent = trust.shortReason;
   });
 }
 
 function renderRecommendationWhy(track, prefs = lastPrefs) {
   if (!recommendationWhyPanel || !recommendationWhyList) return;
   if (!track) {
+    recommendationEvidenceView = null;
     recommendationWhyPanel.classList.add("hidden");
     renderRecommendationTrust(null, prefs);
     if (recommendationWhyText) recommendationWhyText.textContent = "";
     recommendationWhyList.innerHTML = "";
+    renderRecommendationEvidenceDetails(null, null);
     return;
   }
   recommendationWhyPanel.classList.remove("hidden");
@@ -51223,33 +53956,16 @@ function renderRecommendationWhy(track, prefs = lastPrefs) {
   if (recommendationWhyText) recommendationWhyText.textContent = recommendationHumanReason(track, prefs);
   recommendationWhyList.innerHTML = "";
 
-  const bpmData = resolveBpmDisplay(track);
-  const origin = artistOriginSignalForTrack(track);
-  const originLabel = formatArtistOriginLabel(origin);
-  const knownUnion = buildGlobalArtistExclusionSet();
-  const hasStrongFit = recommendationHasStrongFit(track);
-  const sourceTrust = trackSourceTrustScore(track);
-  const profileSignal = personalTasteScore(track, prefs) + getAdaptiveScore(track);
-  const chips = [
-    t("recommendationWhyStyle", { style: track?.style ? recommendationStyleDisplayLabel(track) : styleLabelByValue(prefs?.style || "") }),
-    t("recommendationWhyBpm", { bpm: bpmData.reasonText || bpmData.lineText || t("bpmUnverifiedLabel") }),
-    t("recommendationWhyNovelty", {
-      status: artistSetHasMatch(knownUnion, track.artist) ? t("recommendationWhyKnown") : t("recommendationWhyNew")
-    })
-  ];
-  if (originLabel) chips.push(t("recommendationWhyOrigin", { origin: originLabel }));
-  if (hasStrongFit) chips.push(t("recommendationWhyStrongFit"));
-  if (sourceTrust >= 2 && !bpmData.ambiguous) chips.push(t("recommendationWhyTrustedSource"));
-  if (profileSignal >= 1.2) chips.push(t("recommendationWhyProfileSignal"));
-  chips.push({ text: recommendationTrustAnalysis(track, prefs).chip, className: "confidence" });
-
-  chips.forEach((item) => {
+  const evidence = recommendationEvidencePresentation(track);
+  [evidence.genre, evidence.tempo, evidence.audio].forEach((text, index) => {
     const chip = document.createElement("span");
-    const text = typeof item === "string" ? item : item?.text || "";
-    chip.className = `recommendation-why-chip ${typeof item === "string" ? "" : item?.className || ""}`.trim();
+    chip.className = "recommendation-why-chip";
     chip.textContent = text;
     recommendationWhyList.appendChild(chip);
+    if (index === 2) recommendationEvidenceView = { track, prefs, audioChip: chip, trackKey: recommendationTrackKey(track), recordingId: catalogTrackMetadataText(track, "recording_id"), profileKey: sessionProfileKey(), generation: recommendationSessionGeneration };
   });
+  observeRecommendationEvidencePlayback();
+  renderRecommendationEvidenceDetails(track, evidence);
 }
 
 function renderSonicBadgeList(container, badges = []) {
@@ -51308,33 +54024,19 @@ function emptySwipeProfileCopy() {
   const likedSongs = totalLikedSongs();
   const shownTracks = Math.max(0, Number(seenTrackKeysMemory?.size) || 0);
   const hasProfileHistory = likedSongs > 0 || shownTracks > 0 || likedTrackHistory.length > 0;
-  if (!hasProfileHistory) {
-    return {
-      title: t("topSwipeEmptyTitle"),
-      meta: t("topSwipeEmptyMeta")
-    };
-  }
-  if (currentLanguage === "en") {
-    return {
-      title: likedSongs > 0 ? "Radar calibrated" : "Radar ready",
-      meta: likedSongs > 0
-        ? `${likedSongs} liked tracks in your history. Tap Surprise for the next suggestion.`
-        : `${shownTracks} tracks mapped. Tap Surprise for the next suggestion.`
-    };
-  }
-  if (currentLanguage === "es") {
-    return {
-      title: likedSongs > 0 ? "Radar calibrado" : "Radar listo",
-      meta: likedSongs > 0
-        ? `${likedSongs} likes en tu historial. Toca Sorpresa para la próxima sugerencia.`
-        : `${shownTracks} pistas mapeadas. Toca Sorpresa para la próxima sugerencia.`
-    };
-  }
+  if (!hasProfileHistory) return { title: t("topSwipeEmptyTitle"), meta: t("topSwipeEmptyMeta") };
+  const count = likedSongs || shownTracks;
+  if (currentLanguage === "en") return {
+    title: likedSongs > 0 ? "Your taste, new discoveries" : "Ready for another discovery",
+    meta: `${count} ${likedSongs ? (count === 1 ? "saved track" : "saved tracks") : (count === 1 ? "track explored" : "tracks explored")}. Tap Find a track to keep exploring.`
+  };
+  if (currentLanguage === "es") return {
+    title: likedSongs > 0 ? "Tu gusto, nuevos descubrimientos" : "Tu próxima pista te espera",
+    meta: `${count} ${likedSongs ? (count === 1 ? "pista guardada" : "pistas guardadas") : (count === 1 ? "pista explorada" : "pistas exploradas")}. Toca Escuchar una pista para continuar.`
+  };
   return {
-    title: likedSongs > 0 ? "Radar calibrado" : "Radar pronto",
-    meta: likedSongs > 0
-      ? `${likedSongs} curtidas no histórico. Toque em Surpresa para ouvir a próxima sugestão.`
-      : `${shownTracks} faixas mapeadas. Toque em Surpresa para ouvir a próxima sugestão.`
+    title: likedSongs > 0 ? "Seu gosto, novas descobertas" : "Sua próxima faixa espera por você",
+    meta: `${count} ${likedSongs ? (count === 1 ? "faixa salva" : "faixas salvas") : (count === 1 ? "faixa explorada" : "faixas exploradas")}. Toque em Ouvir uma faixa para continuar.`
   };
 }
 
@@ -51418,6 +54120,13 @@ function recommendationMicroReason(track, prefs = lastPrefs) {
       `Lectura cautelosa: queda como ${familyText}; el subgenero fino solo aparece cuando fuente, artista y pulso coinciden.`
     );
     return truncateByWordBoundary(reason, 154);
+  }
+  if (recentTempoAffinityScore(track) >= 0.65) {
+    return truncateByWordBoundary(sonicTinyCopy(
+      `Pulso próximo das suas curtidas recentes dentro de ${styleText}.`,
+      `A tempo close to your recent likes within ${styleText}.`,
+      `Un pulso cercano a tus likes recientes dentro de ${styleText}.`
+    ), 154);
   }
   if (currentLanguage === "en") {
     if (isKnownArtist) {
@@ -51585,7 +54294,7 @@ function dailyRadarCatalog() {
 
 function dailyRadarSignals() {
   const likedStyles = likedTrackHistory.map((entry) => entry.style).filter(Boolean);
-  const dislikedStyles = dislikedTrackHistory.map((entry) => entry.style).filter(Boolean);
+  const dislikedStyles = dislikedTrackHistory.filter(isTasteDislike).map((entry) => entry.style).filter(Boolean);
   const preferredStyles = [
     lastPrefs?.style || "",
     styleEl?.value || "",
@@ -51665,8 +54374,8 @@ function recordDailyRadarFeedback(item = {}, action = "", previous = "") {
     registerTrackFeedback(track, true, { source: "daily_radar_like" });
     registerSpiritSignal(track.style, 1.2);
   } else if (action === "known") {
-    const title = normalizeTitle(track.song || "");
-    if (title) knownTrackTitlesMemory.add(title);
+    seenTrackKeysMemory.add(recommendationTrackKey(track));
+    rememberRecordingIdentity(track);
     markArtistKnownStatus(track.artist);
   } else if (action === "pass") {
     userStats.skipped += 1;
@@ -51684,6 +54393,7 @@ function openPremiumFromDailyRadar() {
 }
 
 function ensureDailyRadarReady() {
+  if (!isAppStoreRuntimeMode() && window.SonicReleaseFlags?.premiumPromotion !== true) return;
   if (dailyRadarController) { dailyRadarController.refresh(); return; }
   dailyRadarController = window.SonicDailyRadarUi?.create({
     root: document.getElementById("dailyRadarPanel"),
@@ -53434,12 +56144,16 @@ function scheduleSuggestionQueueRefresh(prefs = lastPrefs, anchorTrack = current
 
 function markRecommendationPresented(track) {
   if (!track) return;
+  clearRecommendationRecovery();
   registerSeenArtist(track.artist);
+  if (reviewedCatalogRecording(track)) {
+    for (const key of reviewedCatalogArtistKeys(track)) seenArtistsMemory.add(key);
+  }
   rememberRecentlyPresentedArtist(track.artist);
+  rememberRecentlyPresentedLabel(track);
   const normalizedTrackKey = recommendationTrackKey(track);
-  const normalizedTrackTitle = normalizeTitle(track.song || "");
   if (normalizedTrackKey) seenTrackKeysMemory.add(normalizedTrackKey);
-  if (normalizedTrackTitle) knownTrackTitlesMemory.add(normalizedTrackTitle);
+  rememberRecordingIdentity(track);
   saveProgress();
 }
 
@@ -53698,6 +56412,50 @@ function renderTrackInsightPanel(track = currentRecommendation, prefs = lastPref
   void hydrateTrackInsightForCurrent(track, prefs, { force });
 }
 
+function reviewedStylePlaybackCandidates(prefs) {
+  return styleScopedEligibleTracks(prefs).filter(track =>
+    reviewedCatalogRecording(track) && trackHasReadyPlaybackRoute(track)
+  );
+}
+
+function pickReviewedStyleRecommendation(prefs, {
+  sourceTrack = currentRecommendation,
+  avoidArtistName = "",
+  additionalArtistExclusions = [],
+  excludedTrackKeys = new Set(),
+  excludedTrackTitles = new Set()
+} = {}) {
+  const extraArtists = [sourceTrack?.artist, avoidArtistName, ...additionalArtistExclusions];
+  const sourceArtistKeys = reviewedCatalogArtistKeys(sourceTrack);
+  const sourceKey = recommendationTrackKey(sourceTrack);
+  const candidates = reviewedStylePlaybackCandidates(prefs).filter(track =>
+    recommendationTrackKey(track) !== sourceKey &&
+    !trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles)
+  ).map(track => ({ track, keys: reviewedCatalogArtistKeys(track) }));
+  const tracksOutside = (blocked) => candidates
+    .filter(({ keys }) => ![...keys].some(key => blocked.has(key) || sourceArtistKeys.has(key)))
+    .map(({ track }) => track);
+
+  const fresh = tracksOutside(buildGlobalArtistExclusionSet(extraArtists));
+  const allowsTrackDepth = reviewedStyleAllowsTrackDepth(prefs.style);
+  const preferImmediateAudio = allowsTrackDepth && !isNativeAppRuntime() && !isAppStoreRuntimeMode();
+  const pick = (pool) => {
+    // Keep the extra player tap as a fallback while an eligible verified direct
+    // preview remains. Artist novelty and the selected style/BPM are checked first.
+    const direct = preferImmediateAudio ? pool.filter(trackHasVerifiedImmediateAudioPreview) : [];
+    return pickBestRecommendationCandidate(direct.length ? direct : pool, prefs, { maxWindow: 14, scoreBand: 8.5 });
+  };
+  if (fresh.length || !allowsTrackDepth) {
+    return pick(fresh);
+  }
+  // After the available artist breadth, a different unheard recording can
+  // extend the session while honoring explicit blocks and the recent window.
+  const blocked = buildGlobalArtistExclusionSet(extraArtists, { includePreviouslyPresented: false });
+  const outsideRecent = tracksOutside(new Set([...blocked, ...buildRecentArtistExclusionSet()]));
+  const depth = outsideRecent.length ? outsideRecent : tracksOutside(blocked);
+  return pick(depth);
+}
+
 function pickRecommendation(
   prefs,
   knownArtists,
@@ -53705,6 +56463,11 @@ function pickRecommendation(
   excludedTrackKeys = new Set(),
   excludedTrackTitles = new Set()
 ) {
+  if (hasReviewedStyleCatalog(prefs.style)) {
+    return pickReviewedStyleRecommendation(prefs, {
+      additionalArtistExclusions: [...knownArtists, ...excludedArtists], excludedTrackKeys, excludedTrackTitles
+    });
+  }
   const baseCatalog = prefs.style ? catalogTracksForStyle(prefs.style) : catalog;
   let eligibleCatalog = baseCatalog.filter((track) => {
     if (!isTrackEligibleForRecommendation(track)) return false;
@@ -54170,8 +56933,19 @@ function updateDiscoverySequenceBadges(track) {
 }
 
 function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
+  renderTrackDataReview(track);
   resetSwipeCardPosition();
+  renderSocialDiscussionEntry(track);
   const hasTrack = Boolean(track);
+  const shareButton = document.getElementById("shareTrackBtn");
+  if (shareButton) shareButton.disabled = !hasTrack;
+  const friendsShare = document.getElementById("shareTrackWithFriendsBtn");
+  if (friendsShare) {
+    friendsShare.disabled = !hasTrack;
+    friendsShare.hidden = !hasTrack || isNativeAppRuntime() || isAppStoreRuntimeMode();
+  }
+  const shareStatus = document.getElementById("sharedTrackStatus");
+  if (shareStatus) shareStatus.hidden = true;
   const unknownTrackText = currentLanguage === "en" ? "Untitled track" : currentLanguage === "es" ? "Pista sin titulo" : "Faixa sem titulo";
   const unknownArtistText = currentLanguage === "en" ? "Unknown artist" : currentLanguage === "es" ? "Artista desconocido" : "Artista desconhecido";
   if (swipeFeedbackDeck) swipeFeedbackDeck.classList.toggle("is-empty", !hasTrack);
@@ -54245,7 +57019,7 @@ function captureRecommendationSurfaceSnapshot() {
   };
 }
 
-function restoreRecommendationSurfaceSnapshot(snapshot, { restartPreview = true } = {}) {
+function restoreRecommendationSurfaceSnapshot(snapshot, { restartPreview = true, exactEdition = false } = {}) {
   if (!snapshot?.track) return false;
   const restoredPrefs = normalizeRecommendationPrefs(snapshot.prefs || {
     style: selectableSwipeStyle(snapshot.track.style || ""),
@@ -54257,7 +57031,7 @@ function restoreRecommendationSurfaceSnapshot(snapshot, { restartPreview = true 
   currentRecommendation = snapshot.track;
   currentDiscovery = snapshot.discovery || null;
   lastPrefs = restoredPrefs;
-  renderRecommendation(snapshot.track, restoredPrefs);
+  renderRecommendation(snapshot.track, restoredPrefs, { exactEdition });
   renderDiscovery(currentDiscovery);
   if (resultPanel) resultPanel.classList.remove("hidden");
   if (detailsPanel) detailsPanel.classList.add("hidden");
@@ -54468,13 +57242,15 @@ function instantSwipeStyleCandidates(sourceTrack, plan) {
 function pickInstantSwipeTrack({ sourceTrack = null, positive = true, avoidArtistName = "" } = {}) {
   if (!lastPrefs) return null;
   const basePrefs = normalizeRecommendationPrefs(lastPrefs);
+  if (hasReviewedStyleCatalog(basePrefs.style) && explicitSwipeAnchorStyle() === basePrefs.style) {
+    const track = pickReviewedStyleRecommendation(basePrefs, { sourceTrack, avoidArtistName });
+    return track ? { track, prefs: basePrefs, plan: null } : null;
+  }
   const plan = buildFastSwipeStylePlan({ sourceTrack, positive });
   const styles = instantSwipeStyleCandidates(sourceTrack, plan);
   const sourceKey = recommendationTrackKey(sourceTrack);
-  const sourceTitle = sourceTrack?.song || "";
   const exclusions = buildGlobalTrackExclusionSet(
-    [sourceKey, lastRejectedTrackKey].filter(Boolean),
-    sourceTitle ? [sourceTitle] : []
+    [sourceKey, lastRejectedTrackKey].filter(Boolean)
   );
   const blockedArtists = buildGlobalArtistExclusionSet(
     [sourceTrack?.artist || "", avoidArtistName].filter(Boolean)
@@ -54483,10 +57259,11 @@ function pickInstantSwipeTrack({ sourceTrack = null, positive = true, avoidArtis
   const candidateAllowed = (track, prefs) => {
     if (!track || track === sourceTrack) return false;
     if (!isTrackEligibleForRecommendation(track)) return false;
+    if (plan.explicitAnchor && track.style !== plan.focusStyle) return false;
     if (prefs.style && track.style !== prefs.style) return false;
     if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
     if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
-    if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist)) return false;
+    if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
     if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
     const bpmValue = Number(track.bpmExact);
     if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
@@ -54510,14 +57287,21 @@ function pickInstantSwipeTrack({ sourceTrack = null, positive = true, avoidArtis
     })
     .slice(0, 8);
   for (const requireDirectAudio of [true, false]) {
+    let bestQueued = null;
+    let bestQueuedScore = -Infinity;
     for (const queuedTrack of queuedCandidates) {
       if (requireDirectAudio && !trackHasReliableAudioPreview(queuedTrack)) continue;
       const queuedStyle = selectableSwipeStyle(queuedTrack?.style || "");
       const queuedPrefs = swipeInstantPrefsForStyle(basePrefs, plan, queuedStyle || basePrefs.style);
-      if (candidateAllowed(queuedTrack, queuedPrefs)) {
-        return { track: queuedTrack, prefs: queuedPrefs, plan };
+      if (!candidateAllowed(queuedTrack, queuedPrefs)) continue;
+      const score = getAdaptiveScore(queuedTrack) - recentLabelDiversityPenalty(queuedTrack, queuedPrefs) * 0.25 +
+        (prewarmedSwipeTrackKeys.has(recommendationTrackKey(queuedTrack)) ? 0.75 : 0);
+      if (score > bestQueuedScore) {
+        bestQueued = { track: queuedTrack, prefs: queuedPrefs, plan };
+        bestQueuedScore = score;
       }
     }
+    if (bestQueued) return bestQueued;
   }
 
   const stylesToScan = (styles.length ? styles : [basePrefs.style || ""]).slice(0, 3);
@@ -54549,12 +57333,16 @@ function presentInstantSwipeRecommendation({
 } = {}) {
   if (!track || !prefs || !isTrackEligibleForRecommendation(track)) return false;
   const requestedPrefs = normalizeRecommendationPrefs(prefs);
+  const strictBpm = hasReviewedStyleCatalog(requestedPrefs.style) || (!isNativeAppRuntime() && !isAppStoreRuntimeMode());
+  if (strictBpm && !trackMatchesBpmPreference(track, requestedPrefs.bpm)) return false;
   if (requestedPrefs.style && selectableSwipeStyle(track.style || "") !== requestedPrefs.style) {
     return false;
   }
   if (!trackMatchesRequestedSubgenreEvidence(track, requestedPrefs)) return false;
   if (trackBlockedByKnownSignals(track)) return false;
-  if (recommendationArtistBlockedForPresentation(track)) return false;
+  if (recommendationArtistBlockedForPresentation(track, currentRecommendation, {
+    allowPreviouslyPresented: reviewedStyleAllowsTrackDepth(requestedPrefs.style)
+  })) return false;
   recommendationStyleFallbackInfo = null;
   recommendationBpmFallbackInfo = false;
   const finalPrefs = normalizeRecommendationPrefs({
@@ -54562,13 +57350,13 @@ function presentInstantSwipeRecommendation({
     style: requestedPrefs.style || selectableSwipeStyle(track.style || "") || ""
   });
 
-  if (styleEl) styleEl.value = finalPrefs.style;
+  syncInferredStyleControl(finalPrefs.style);
   if (contextEl) contextEl.value = finalPrefs.context || "";
   if (energyEl) energyEl.value = finalPrefs.energy || "";
   if (bpmEl) bpmEl.value = finalPrefs.bpm || "";
   if (vocalsEl) vocalsEl.value = finalPrefs.vocals || "";
   styleInfoDismissed = false;
-  renderStyleInfoBubble(finalPrefs.style, { reveal: Boolean(finalPrefs.style) });
+  renderStyleInfoBubble(styleEl?.value || "", { reveal: Boolean(styleEl?.value) });
   applyGenreVibeTheme(finalPrefs.style, { force: true });
   renderSwipeStyleRail();
 
@@ -54637,7 +57425,8 @@ function pickInstantOpeningTrack() {
   const openingTrack = pickOpeningSurpriseTrack({
     blockedArtists: buildGlobalArtistExclusionSet(),
     blockedTrackKeys: knownTrackSignals.keys,
-    blockedTrackTitles: knownTrackSignals.titles
+    blockedTrackTitles: knownTrackSignals.titles,
+    requireInstantPlayback: true
   });
   if (openingTrack && trackHasInstantPlaybackRoute(openingTrack)) {
     return {
@@ -54651,81 +57440,102 @@ function pickInstantOpeningTrack() {
       })
     };
   }
-  const curatedOpening = CURATED_FRIENDLY_OPENING_TRACKS.find((track) => (
-    track &&
-    isTrackEligibleForRecommendation(track) &&
-    trackAllowedForFriendlyFirstImpression(track) &&
-    trackHasInstantPlaybackRoute(track) &&
-    !trackBlockedByKnownSignals(track, knownTrackSignals.keys, knownTrackSignals.titles) &&
-    !recommendationArtistBlockedForPresentation(track, null)
-  ));
-  if (curatedOpening) {
-    return {
-      track: curatedOpening,
-      prefs: normalizeRecommendationPrefs({
-        style: curatedOpening.style,
-        context: "",
-        energy: "",
-        bpm: "",
-        vocals: ""
-      })
-    };
-  }
-  const rankedStyles = getAllSelectableStyles()
-    .filter((style) => style && FRIENDLY_FIRST_IMPRESSION_STYLE_SET.has(style))
-    .sort((a, b) => openingDiscoveryRampScore(b) - openingDiscoveryRampScore(a))
-    .slice(0, 6);
+  return null;
+}
 
-  for (const requireDirectAudio of [true, false]) {
-    for (const style of rankedStyles) {
-      const prefs = normalizeRecommendationPrefs({
-        style,
-        context: "",
-        energy: "",
-        bpm: "",
-        vocals: ""
-      });
-      const pool = catalogTracksForStyle(style).filter((track) => {
-        if (!track || !isTrackEligibleForRecommendation(track)) return false;
-        if (!trackAllowedForFriendlyFirstImpression(track)) return false;
-        if (!artistAllowedForStyle(style, track.artist)) return false;
-        if (!labelAllowedForStyle(style, track.label)) return false;
-        if (!trackHasInstantPlaybackRoute(track)) return false;
-        if (requireDirectAudio && !trackHasReliableAudioPreview(track)) return false;
-        return anonymousExposurePenalty(track) < 70;
-      });
-      const candidate = pickBestRecommendationCandidate(pool, prefs, {
-        maxWindow: 16,
-        scoreBand: 9
-      });
-      if (candidate) return { track: candidate, prefs };
+function pickWebOpeningSequenceTrack(prefs = {}, sourceTrack = null, { reaction = "", avoidArtistName = "" } = {}) {
+  if (isNativeAppRuntime() || isAppStoreRuntimeMode() || seenTrackKeysMemory.size >= 5) return null;
+  prefs = normalizeRecommendationPrefs(prefs);
+  // The calibration can guide the first cards without locking the style control.
+  const calibratedStyle = calibratedStyleForManualPrefs(prefs);
+  if (calibratedStyle) prefs = { ...prefs, style: calibratedStyle };
+  if (hasReviewedStyleCatalog(prefs.style)) return null;
+  const styles = new Set(prefs.style ? [prefs.style] : getAllSelectableStyles());
+  const blockedArtists = buildGlobalArtistExclusionSet([sourceTrack?.artist || "", avoidArtistName]);
+  const exclusions = buildGlobalTrackExclusionSet();
+  const sourceStyle = sourceTrack?.style || "";
+  const sourceFamily = familyOf(sourceStyle);
+  const seed = [
+    currentCurationUserSeed(),
+    currentCurationVisitId(),
+    curationOpenSeed,
+    recommendationTrackKey(sourceTrack),
+    seenTrackKeysMemory.size,
+    curationContextSignature(prefs)
+  ].join("::");
+  let bestTrack = null;
+  let bestScore = -Infinity;
+
+  // Use routes already resolved in this browser. In particular, loading or
+  // reshuffling a provider-backed suggestion queue must not pick the next card.
+  for (const track of catalogTracksForStyle(prefs.style)) {
+    if (!styles.has(track.style) || !trackHasVerifiedImmediateAudioPreview(track)) continue;
+    if (!interactionFallbackTrackAllowed(track, prefs, sourceTrack, avoidArtistName, { allowSeen: true, blockedArtists })) continue;
+    if (trackBlockedByKnownSignals(track, exclusions.keys, exclusions.titles)) continue;
+    const styleFit = hierarchicalStyleAffinityScore(track.style, prefs);
+    const sameStyle = track.style === sourceStyle;
+    const sameFamily = sourceFamily && familyOf(track.style) === sourceFamily;
+    const reactionFit = reaction === "like" ? (sameStyle ? 8 : sameFamily ? 4 : 0)
+      : reaction === "pass" && sameStyle ? -4 : 0;
+    // Within an already selected style, mood is advisory. Missing energy is
+    // neutral so reviewed recordings can compete with fully tagged starters.
+    const hasEnergy = track.energy && track.energy !== "unknown";
+    const moodFit =
+      (prefs.context ? contextAffinityScore(track, prefs) * 2 : 0) +
+      (prefs.energy && (hasEnergy || !prefs.style) ? 3 - energyDistance(track.energy, prefs.energy) * 3 : 0);
+    const filterFit =
+      moodFit * (prefs.style ? 0.2 : 1) +
+      (prefs.vocals && track.vocals === prefs.vocals ? 6 : 0);
+    const score =
+      styleFit + personalTasteScore(track, prefs) + reactionFit + filterFit +
+      getAdaptiveScore(track) * 0.5 +
+      trackStyleConfidenceValue(track) * 2 +
+      (hasReliableBpmForTrack(track) ? 0.35 : 0) -
+      previewPenaltyForTrack(track) -
+      Math.min(3, globalExposurePenalty(track) / 15) +
+      hashUnit(`${seed}::${recommendationTrackKey(track)}`) * 9;
+    if (score > bestScore) {
+      bestTrack = track;
+      bestScore = score;
     }
   }
-  return null;
+  return bestTrack;
 }
 
 function pickInstantPrimaryNextTrack(
   sourceTrack = currentRecommendation,
-  requiredStyle = "",
-  { allowSeenTrack = false } = {}
+  requiredStyle = ""
 ) {
   const sourceKey = recommendationTrackKey(sourceTrack);
   const lockedStyle = selectableSwipeStyle(requiredStyle);
+  const authorized = pickAuthorizedPreviewTrack(normalizeRecommendationPrefs({
+    ...(lockedStyle ? lastPrefs : {}),
+    style: lockedStyle
+  }), sourceTrack);
+  if (authorized) return authorized;
+  if (hasReviewedStyleCatalog(lockedStyle)) {
+    return pickReviewedStyleRecommendation(normalizeRecommendationPrefs({ ...lastPrefs, style: lockedStyle }), { sourceTrack });
+  }
+  const webContinuation = !isNativeAppRuntime() && !isAppStoreRuntimeMode();
+  const prefs = normalizeRecommendationPrefs(lockedStyle && webContinuation
+    ? { ...lastPrefs, style: lockedStyle }
+    : { style: lockedStyle });
+  const earlyTrack = pickWebOpeningSequenceTrack(prefs, sourceTrack);
+  if (earlyTrack) return earlyTrack;
+
   const blockedArtists = buildGlobalArtistExclusionSet(sourceTrack?.artist || "");
-  const candidateAllowed = (track, {
-    allowSeenTrack: relaxSeenTrack = allowSeenTrack
-  } = {}) => {
+  const candidateAllowed = (track) => {
     if (!track || track === sourceTrack) return false;
     const trackKey = recommendationTrackKey(track);
     if (!trackKey || trackKey === sourceKey) return false;
     if (artistSetHasMatch(blockedArtists, track.artist)) return false;
     if (lockedStyle && selectableSwipeStyle(track.style || "") !== lockedStyle) return false;
     if (!isTrackEligibleForRecommendation(track)) return false;
-    if (lockedStyle && !trackMatchesRequestedSubgenreEvidence(track, { style: lockedStyle })) return false;
+    if (lockedStyle && !trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
+    if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
     if (!trackHasInstantPlaybackRoute(track)) return false;
-    if (anonymousTrackWasRecentlyExposed(trackKey, 50)) return false;
-    if (!relaxSeenTrack && trackBlockedByKnownSignals(track)) return false;
-    return relaxSeenTrack || anonymousExposurePenalty(track) < 70;
+    if (trackBlockedByKnownSignals(track)) return false;
+    return anonymousExposurePenalty(track) < 70;
   };
 
   const queued = suggestionQueueTracks
@@ -54735,7 +57545,8 @@ function pickInstantPrimaryNextTrack(
       const bKey = recommendationTrackKey(b);
       return (
         Number(prewarmedSwipeTrackKeys.has(bKey)) - Number(prewarmedSwipeTrackKeys.has(aKey)) ||
-        Number(trackHasReliableAudioPreview(b)) - Number(trackHasReliableAudioPreview(a))
+        Number(trackHasReliableAudioPreview(b)) - Number(trackHasReliableAudioPreview(a)) ||
+        getAdaptiveScore(b) - getAdaptiveScore(a)
       );
     });
   if (queued.length) return queued[0];
@@ -54769,19 +57580,20 @@ function tryRunInstantPrimaryRecommendation() {
   if (currentRecommendation && lastPrefs) {
     const anchoredStyle = explicitSwipeAnchorStyle();
     if (!anchoredStyle) swipeUserAnchoredStyle = "";
-    const nextTrack =
-      pickInstantPrimaryNextTrack(currentRecommendation, anchoredStyle) ||
-      (anchoredStyle
-        ? pickInstantPrimaryNextTrack(currentRecommendation, anchoredStyle, { allowSeenTrack: true })
-        : null);
+    const nextTrack = pickInstantPrimaryNextTrack(currentRecommendation, anchoredStyle);
     if (!nextTrack) return false;
-    const nextPrefs = normalizeRecommendationPrefs({
-      style: anchoredStyle || selectableSwipeStyle(nextTrack.style || ""),
-      context: "",
-      energy: "",
-      bpm: "",
-      vocals: ""
-    });
+    const keepFilters = anchoredStyle && (
+      hasReviewedStyleCatalog(anchoredStyle) || (!isNativeAppRuntime() && !isAppStoreRuntimeMode())
+    );
+    const nextPrefs = keepFilters
+      ? normalizeRecommendationPrefs({ ...lastPrefs, style: anchoredStyle })
+      : normalizeRecommendationPrefs({
+        style: anchoredStyle || selectableSwipeStyle(nextTrack.style || ""),
+        context: "",
+        energy: "",
+        bpm: "",
+        vocals: ""
+      });
     playUiSfx("search-start");
     const presented = presentInstantSwipeRecommendation({
       track: nextTrack,
@@ -54795,8 +57607,9 @@ function tryRunInstantPrimaryRecommendation() {
     return presented;
   }
 
-  const opening = pickInstantOpeningTrack();
-  const fallbackTrack = opening?.track || pickInteractionBudgetTrack({
+  const authorized = pickAuthorizedPreviewTrack(normalizeRecommendationPrefs({}), null);
+  const opening = authorized ? null : pickInstantOpeningTrack();
+  const fallbackTrack = authorized || opening?.track || pickInteractionBudgetTrack({
     prefs: { style: "", context: "", energy: "", bpm: "", vocals: "" },
     sourceTrack: null,
     avoidArtistName: ""
@@ -54818,6 +57631,7 @@ function tryRunInstantPrimaryRecommendation() {
     interactionStartedAt
   });
   reportDiscoveryInteractionLatency("first_track", interactionStartedAt, presented);
+  if (presented) openingRotationSlotFrozen = true;
   if (presented) playUiSfx("search-done");
   return presented;
 }
@@ -54828,7 +57642,7 @@ function catalogHasMinimumRecommendationState() {
     .some((style) => catalogTracksForStyle(style).some((track) => (
       track &&
       isTrackEligibleForRecommendation(track) &&
-      artistAllowedForStyle(style, track.artist) &&
+      artistAllowedForStyle(style, track.artist, track) &&
       labelAllowedForStyle(style, track.label) &&
       trackHasReadyPlaybackRoute(track) &&
       anonymousExposurePenalty(track) < 70
@@ -54875,7 +57689,8 @@ function safeFirstRecommendationWarning(message = "", details = {}) {
   }
 }
 
-function showFirstRecommendationFailureSafely() {
+function showFirstRecommendationFailureSafely(generation = recommendationSessionGeneration) {
+  if (!recommendationSessionIsCurrent(generation)) return;
   let failureMessage = "";
   try {
     failureMessage = recommendationFailureMessage();
@@ -54892,6 +57707,7 @@ function showFirstRecommendationFailureSafely() {
   } catch (_error) {
     // Toast failures must not hold the recommendation lock.
   }
+  try { presentRecommendationFailure({ message: failureMessage, generation, announce: false }); } catch (_) { /* Existing retry controls remain available. */ }
 }
 
 function restoreInitialRecommendationUiSafely() {
@@ -54944,9 +57760,11 @@ function runInitialRecommendation({ source = "manual", initialRunner = null } = 
       trackFirstRecommendationEvent("first_recommendation_requested", source, { retry: isRetry });
       if (isRetry) trackFirstRecommendationEvent("first_recommendation_retry", source);
 
-      // The curated opening deck is already part of the shipped bundle. Give
-      // it a second, immediate chance before any catalog or rotation wait.
-      if (tryRunInstantPrimaryRecommendation()) {
+      // Direct callers of this asynchronous path can wait for the bounded
+      // prefetch. The primary tap still has its synchronous audio path below.
+      await openingSlotRequest;
+      assertRecommendationSessionCurrent(sessionGeneration);
+      if (typeof initialRunner !== "function" && tryRunInstantPrimaryRecommendation()) {
         firstRecommendationCompleted = true;
         trackFirstRecommendationEvent("first_recommendation_ready", source, {
           catalogState: "instant_curated"
@@ -54960,7 +57778,7 @@ function runInitialRecommendation({ source = "manual", initialRunner = null } = 
       // The first tap can arrive before the deferred local catalog hydration
       // finishes. Retry the zero-network path now that the local seeds are
       // ready, instead of entering the slower provider-validation pipeline.
-      if (tryRunInstantPrimaryRecommendation()) {
+      if (typeof initialRunner !== "function" && tryRunInstantPrimaryRecommendation()) {
         firstRecommendationCompleted = true;
         trackFirstRecommendationEvent("first_recommendation_ready", source, {
           catalogState: `${readiness.status}_instant_local`
@@ -54987,6 +57805,7 @@ function runInitialRecommendation({ source = "manual", initialRunner = null } = 
       const ready = await runner({ onFallback, readiness });
       assertRecommendationSessionCurrent(sessionGeneration);
       if (ready) {
+        openingRotationSlotFrozen = true;
         firstRecommendationCompleted = true;
         trackFirstRecommendationEvent("first_recommendation_ready", source, {
           catalogState: readiness.status
@@ -54994,6 +57813,7 @@ function runInitialRecommendation({ source = "manual", initialRunner = null } = 
         return true;
       }
       firstRecommendationRetryAvailable = true;
+      showFirstRecommendationFailureSafely(sessionGeneration);
       safeFirstRecommendationWarning("[first-recommendation] no playable route", {
         catalogState: readiness.status,
         reason: "no_playable_route"
@@ -55010,7 +57830,7 @@ function runInitialRecommendation({ source = "manual", initialRunner = null } = 
         catalogState: readiness.status,
         reason: String(error?.message || "unexpected_error").slice(0, 160)
       });
-      showFirstRecommendationFailureSafely();
+      showFirstRecommendationFailureSafely(sessionGeneration);
       trackFirstRecommendationEvent("first_recommendation_failed", source, {
         catalogState: readiness.status,
         reason: "unexpected_error"
@@ -55046,13 +57866,17 @@ async function runPrimaryRecommendationAction({ source = "manual", initialRunner
       currentRecommendation &&
       selectableSwipeStyle(currentRecommendation.style || "") !== manualPrefs.style
     );
-    if (!currentRecommendation || manualContextChanged || manualStyleMismatch) {
+    const hasExplicitFilters = Boolean(explicitSwipeAnchorStyle() ||
+      manualPrefs.context || manualPrefs.energy || manualPrefs.bpm || manualPrefs.vocals);
+    if (!currentRecommendation || manualContextChanged || manualStyleMismatch || hasExplicitFilters) {
       return runManualFilterSurprise();
     }
-    swipeUserAnchoredStyle = manualPrefs.style || "";
   }
   if (!firstRecommendationCompleted && !currentRecommendation) {
-    if (tryRunInstantPrimaryRecommendation()) {
+    // Prefetch normally resolves before this gesture. If the listener taps
+    // earlier, synchronous local playback wins and its slot is then frozen.
+    void ensureOpeningRotationSlot();
+    if (typeof initialRunner !== "function" && tryRunInstantPrimaryRecommendation()) {
       firstRecommendationCompleted = true;
       firstRecommendationRetryAvailable = false;
       trackFirstRecommendationEvent("first_recommendation_ready", source, {
@@ -55064,6 +57888,7 @@ async function runPrimaryRecommendationAction({ source = "manual", initialRunner
     return runInitialRecommendation({ source: requestSource, initialRunner });
   }
   if (tryRunInstantPrimaryRecommendation()) return true;
+  if (hasReviewedStyleCatalog(explicitSwipeAnchorStyle())) return runManualFilterSurprise();
   return runSurpriseRecommendation();
 }
 
@@ -55122,7 +57947,7 @@ function fastNegativeFeedbackTrackAllowed(track, prefs, rejectedTrack, { avoidAr
   if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
   if (!prefs.style && !trackAllowedByTasteMaturity(track, prefs)) return false;
   if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
-  if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist)) return false;
+  if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
   if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
   const bpmValue = Number(track.bpmExact);
   if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
@@ -55130,8 +57955,7 @@ function fastNegativeFeedbackTrackAllowed(track, prefs, rejectedTrack, { avoidAr
   const rejectedKey = recommendationTrackKey(rejectedTrack);
   const activeKey = recommendationTrackKey(currentRecommendation);
   const exclusions = buildGlobalTrackExclusionSet(
-    [rejectedKey, activeKey, lastRejectedTrackKey].filter(Boolean),
-    rejectedTrack?.song ? [rejectedTrack.song] : []
+    [rejectedKey, activeKey, lastRejectedTrackKey].filter(Boolean)
   );
   if (trackBlockedByKnownSignals(track, exclusions.keys, exclusions.titles)) return false;
 
@@ -55201,6 +58025,7 @@ function fastNegativeFeedbackScore(track, prefs, rejectedTrack) {
   if (artistsShareIdentity(track.artist, rejectedTrack?.artist || "")) {
     score -= 12;
   }
+  score += getAdaptiveScore(track) * 0.45;
   score += Math.random() * 0.08;
   return score;
 }
@@ -55208,6 +58033,10 @@ function fastNegativeFeedbackScore(track, prefs, rejectedTrack) {
 function pickFastNegativeFeedbackTrack({ rejectedTrack = currentRecommendation, prefs = lastPrefs, avoidArtistName = "" } = {}) {
   const basePrefs = negativeFeedbackBasePrefs(prefs);
   if (!rejectedTrack || !basePrefs) return null;
+  if (hasReviewedStyleCatalog(basePrefs.style)) {
+    const track = pickReviewedStyleRecommendation(basePrefs, { sourceTrack: rejectedTrack, avoidArtistName });
+    return track ? { track, prefs: basePrefs } : null;
+  }
   const previousArtistKey = artistMatchKey(avoidArtistName || rejectedTrack?.artist || "");
 
   // Never fill the swipe deck with metadata-only tracks. Cover art, BPM and a
@@ -55243,7 +58072,9 @@ function pickFastNegativeFeedbackTrack({ rejectedTrack = currentRecommendation, 
 
 function presentFastNegativeFeedbackRecommendation({ track, prefs, message = "" } = {}) {
   if (!track || !prefs) return false;
-  if (recommendationArtistBlockedForPresentation(track)) return false;
+  if (recommendationArtistBlockedForPresentation(track, currentRecommendation, {
+    allowPreviouslyPresented: reviewedStyleAllowsTrackDepth(prefs.style)
+  })) return false;
   recommendationStyleFallbackInfo = null;
   recommendationBpmFallbackInfo = false;
   const finalPrefs = negativeFeedbackBasePrefs(prefs);
@@ -55252,7 +58083,7 @@ function presentFastNegativeFeedbackRecommendation({ track, prefs, message = "" 
   recommendationRunBusy = true;
   setRecommendationRunBusy(true);
 
-  if (styleEl && finalPrefs.style) styleEl.value = finalPrefs.style;
+  if (finalPrefs.style) syncInferredStyleControl(finalPrefs.style);
   if (contextEl) contextEl.value = finalPrefs.context || "";
   if (energyEl) energyEl.value = finalPrefs.energy || "";
   if (bpmEl) bpmEl.value = finalPrefs.bpm || "";
@@ -55260,7 +58091,7 @@ function presentFastNegativeFeedbackRecommendation({ track, prefs, message = "" 
 
   lastPrefs = finalPrefs;
   styleInfoDismissed = false;
-  renderStyleInfoBubble(finalPrefs.style, { reveal: Boolean(finalPrefs.style) });
+  renderStyleInfoBubble(styleEl?.value || "", { reveal: Boolean(styleEl?.value) });
   applyGenreVibeTheme(finalPrefs.style || track.style || "", { force: true });
   renderSwipeStyleRail();
 
@@ -55431,7 +58262,7 @@ function interactionFallbackTrackAllowed(
   if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
   if (!prefs.style && !allowMatureStyle && !trackAllowedByTasteMaturity(track, prefs)) return false;
   if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
-  if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist)) return false;
+  if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
   if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
   const bpmValue = Number(track.bpmExact);
   if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
@@ -55443,6 +58274,13 @@ function interactionFallbackTrackAllowed(
 
 function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRecommendation, avoidArtistName = "" } = {}) {
   const normalizedPrefs = normalizeRecommendationPrefs(prefs || {});
+  if (hasReviewedStyleCatalog(normalizedPrefs.style)) {
+    return pickReviewedStyleRecommendation(normalizedPrefs, { sourceTrack, avoidArtistName });
+  }
+  if (selectedPreferenceCount(normalizedPrefs)) {
+    const earlyTrack = pickWebOpeningSequenceTrack(normalizedPrefs, sourceTrack, { avoidArtistName });
+    if (earlyTrack) return earlyTrack;
+  }
   const blockedArtists = buildGlobalArtistExclusionSet(
     [sourceTrack?.artist || "", avoidArtistName].filter(Boolean)
   );
@@ -55485,19 +58323,14 @@ function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRe
     }
   }
 
-  // Widening to the global catalog is allowed only when the listener did not
-  // explicitly choose a subgenre. Manual filters are a hard product contract.
+  // Widen genre maturity only when the listener didn't choose a style.
+  // Keep explicit BPM even when searching more of the local catalog.
   if (!normalizedPrefs.style) {
-    const relaxedPrefs = normalizeRecommendationPrefs({
-      ...normalizedPrefs,
-      style: "",
-      bpm: ""
-    });
     for (const allowSeen of [false]) {
       for (const requireDirectAudio of [true, false]) {
         const candidates = [];
         for (const track of catalog) {
-          if (!interactionFallbackTrackAllowed(track, relaxedPrefs, sourceTrack, avoidArtistName, {
+          if (!interactionFallbackTrackAllowed(track, normalizedPrefs, sourceTrack, avoidArtistName, {
             allowSeen,
             allowMatureStyle: true,
             blockedArtists
@@ -55507,7 +58340,7 @@ function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRe
           if (candidates.length >= INTERACTION_FALLBACK_POOL_LIMIT) break;
         }
         if (!candidates.length) continue;
-        const candidate = pickBestRecommendationCandidate(candidates, relaxedPrefs, {
+        const candidate = pickBestRecommendationCandidate(candidates, normalizedPrefs, {
           maxWindow: 18,
           scoreBand: 10
         });
@@ -55528,9 +58361,11 @@ function tryPresentInteractionBudgetRecommendation({
 } = {}) {
   if (recommendationRunBusy || !prefs || !canUseMusicDiscovery()) return false;
   const requestedStyle = selectableSwipeStyle(prefs?.style || "");
-  const track = pickInteractionBudgetTrack({ prefs, sourceTrack, avoidArtistName });
+  const track = pickAuthorizedPreviewTrack(normalizeRecommendationPrefs(prefs), sourceTrack, { avoidArtistName }) ||
+    pickInteractionBudgetTrack({ prefs, sourceTrack, avoidArtistName });
   if (!track) return false;
   if (requestedStyle && selectableSwipeStyle(track.style || "") !== requestedStyle) return false;
+  if (!trackMatchesBpmPreference(track, prefs.bpm)) return false;
   const finalPrefs = normalizeRecommendationPrefs({
     ...prefs,
     style: requestedStyle || selectableSwipeStyle(track.style || "") || ""
@@ -55548,11 +58383,11 @@ function tryPresentInteractionBudgetRecommendation({
 
 async function generateAdaptiveSwipeNext({ sourceTrack = null, positive = true, avoidArtistName = "", message = "" } = {}) {
   if (!lastPrefs) return null;
+  const generation = recommendationSessionGeneration;
   const plan = buildSwipeAdaptiveStylePlan({ sourceTrack, positive });
   if (!plan) return null;
 
   const avoidTrackKey = sourceTrack ? `${sourceTrack.artist}::${sourceTrack.song}` : "";
-  const avoidTrackTitles = sourceTrack?.song ? [sourceTrack.song] : [];
   const basePrefs = normalizeRecommendationPrefs(lastPrefs);
   const triedStyles = new Set();
   // Keep the synchronous fallback bounded on mobile. The prepared queue is the
@@ -55578,13 +58413,13 @@ async function generateAdaptiveSwipeNext({ sourceTrack = null, positive = true, 
       {
         resetRejected: false,
         avoidTrackKey,
-        avoidTrackTitles,
         avoidArtistName,
         allowKnownFallback: false,
         failureSfx: false
       },
       "catalog"
     );
+    if (!recommendationSessionIsCurrent(generation)) return false;
     if (!generated || !currentRecommendation) continue;
 
     const finalStyle = selectableSwipeStyle(currentRecommendation.style || cleanStyle) || cleanStyle;
@@ -55593,13 +58428,13 @@ async function generateAdaptiveSwipeNext({ sourceTrack = null, positive = true, 
       style: finalStyle
     };
 
-    if (styleEl) styleEl.value = finalPrefs.style;
+    syncInferredStyleControl(finalPrefs.style);
     if (contextEl) contextEl.value = finalPrefs.context || "";
     if (energyEl) energyEl.value = finalPrefs.energy || "";
     if (bpmEl) bpmEl.value = finalPrefs.bpm || "";
     if (vocalsEl) vocalsEl.value = finalPrefs.vocals || "";
     styleInfoDismissed = false;
-    renderStyleInfoBubble(finalPrefs.style, { reveal: Boolean(finalPrefs.style) });
+    renderStyleInfoBubble(styleEl?.value || "", { reveal: Boolean(styleEl?.value) });
     applyGenreVibeTheme(finalPrefs.style, { force: true });
     renderSwipeStyleRail();
 
@@ -55621,7 +58456,8 @@ async function generateAdaptiveSwipeNext({ sourceTrack = null, positive = true, 
   return false;
 }
 
-async function advanceAfterSwipeFeedback({ likedTrack, avoidArtistName = "", message = "", positive = true } = {}) {
+async function advanceAfterSwipeFeedback({ likedTrack, avoidArtistName = "", message = "", positive = true, feedbackReason = "taste_mismatch" } = {}) {
+  const recoveryGeneration = recommendationSessionGeneration;
   if (!lastPrefs) {
     if (feedbackMessage && message) feedbackMessage.textContent = message;
     return false;
@@ -55631,7 +58467,33 @@ async function advanceAfterSwipeFeedback({ likedTrack, avoidArtistName = "", mes
     showPremiumDiscoveryLimit();
     return false;
   }
+  if (prefsFromManualControls().bpm) {
+    // A tempo selection remains strict even with no style anchor and an
+    // exhausted queue. In particular, never use the unfiltered swipe ladder.
+    const generated = await runManualFilterSurprise();
+    if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
+    if (generated && feedbackMessage && message) feedbackMessage.textContent = message;
+    return generated;
+  }
+  if (!positive && feedbackReason !== "taste_mismatch") {
+    // Run the same selector as "Outra faixa". Its normal freshness checks
+    // exclude the current card without applying the negative musical ranking.
+    const generated = await runPrimaryRecommendationAction({ source: "feedback_neutral" });
+    if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
+    if (generated && feedbackMessage && message) feedbackMessage.textContent = message;
+    return generated;
+  }
   const anchoredStyle = explicitSwipeAnchorStyle();
+  const earlyPrefs = normalizeRecommendationPrefs({ ...lastPrefs, style: anchoredStyle });
+  const reactionOptions = {
+    reaction: positive ? "like" : "pass",
+    avoidArtistName
+  };
+  const earlyTrack = pickAuthorizedPreviewTrack(earlyPrefs, likedTrack, reactionOptions) ||
+    pickWebOpeningSequenceTrack(earlyPrefs, likedTrack, reactionOptions);
+  if (earlyTrack && presentInstantSwipeRecommendation({ track: earlyTrack, prefs: earlyPrefs, message })) {
+    return true;
+  }
   if (anchoredStyle) {
     const anchoredTrack = pickInstantPrimaryNextTrack(likedTrack, anchoredStyle);
     if (anchoredTrack) {
@@ -55696,12 +58558,14 @@ async function advanceAfterSwipeFeedback({ likedTrack, avoidArtistName = "", mes
         message
       })
     : null;
+  if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
   if (adaptiveResult === true) return true;
   if (shouldExploreAcrossStyles) {
     const fromStyle = styleLabelByValue(likedTrack?.style || currentRecommendation?.style || lastPrefs?.style || "");
     const generatedAcrossStyles = !explicitSwipeAnchorStyle()
       ? await runSurpriseRecommendation()
       : false;
+    if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
     if (generatedAcrossStyles) {
       const toStyle = styleLabelByValue(currentRecommendation?.style || "");
       const deckMessage = fromStyle && toStyle
@@ -55717,9 +58581,9 @@ async function advanceAfterSwipeFeedback({ likedTrack, avoidArtistName = "", mes
     avoidTrackKey,
     avoidArtistName
   });
+  if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
   if (!generated) {
-    if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-    showToast(recommendationFailureMessage());
+    presentRecommendationFailure({ generation: recoveryGeneration });
     return false;
   }
   if (feedbackMessage && message) feedbackMessage.textContent = message;
@@ -55729,12 +58593,15 @@ async function advanceAfterSwipeFeedback({ likedTrack, avoidArtistName = "", mes
 async function likeCurrentTrackFromSwipe(triggerEl = swipeLikeBtn) {
   if (!currentRecommendation) return false;
   const likedTrack = currentRecommendation;
+  const feedbackGeneration = recommendationSessionGeneration;
+  const heard = hasConfirmedRecommendationListening(likedTrack);
   // Stop the liked card before selecting its replacement. Besides silencing
   // the current player immediately, this invalidates late preview/recovery
   // callbacks that could otherwise restart the previous track over the new
   // recommendation.
   stopPlaybackForFeedbackTransition("swipe_like");
   userStats.likedSongs += 1;
+  registerTrackFeedback(likedTrack, true, { source: "swipe_like", heard, deferEffects: true });
   const nextMessage = appendSwipeLearningMessage(t("swipeLikedNext"));
   registerSpiritSignal(likedTrack.style, 1.25);
   playUiSfx("like");
@@ -55753,8 +58620,9 @@ async function likeCurrentTrackFromSwipe(triggerEl = swipeLikeBtn) {
     message: nextMessage,
     positive: true
   });
+  if (!recommendationSessionIsCurrent(feedbackGeneration)) return false;
   schedulePostBootIdleTask(() => {
-    registerTrackFeedback(likedTrack, true, { source: "swipe_like" });
+    if (!recommendationSessionIsCurrent(feedbackGeneration)) return;
     updateStats();
     void runPositiveFeedbackFollowups(triggerEl || swipeTrackCard, followupOptions).catch(() => {});
   }, { delayMs: 180, timeoutMs: 5000 });
@@ -55764,8 +58632,13 @@ async function likeCurrentTrackFromSwipe(triggerEl = swipeLikeBtn) {
 async function passCurrentTrackFromSwipe(triggerEl = swipePassBtn) {
   if (!currentRecommendation || !lastPrefs) return false;
   const rejectedTrack = currentRecommendation;
+  const feedbackGeneration = recommendationSessionGeneration;
+  const feedbackReason = inferNegativeFeedbackReason(rejectedTrack);
   stopPlaybackForFeedbackTransition("swipe_pass");
-  const feedbackReason = inferNegativeFeedbackReason(rejectedTrack, { source: "swipe_pass" });
+  userStats.skipped += 1;
+  registerTrackFeedback(rejectedTrack, false, {
+    source: "swipe_pass", reason: feedbackReason, heard: feedbackReason === "taste_mismatch", deferEffects: true
+  });
   lastRejectedTrackKey = `${rejectedTrack.artist}::${rejectedTrack.song}`;
   const reasonMessage = appendSwipeLearningMessage(
     feedbackReason === "preview_issue" ? t("previewIssueLearned") : t("swipePassedNext")
@@ -55774,19 +58647,16 @@ async function passCurrentTrackFromSwipe(triggerEl = swipePassBtn) {
   syncQuickKnownDecision(null);
   const generated = await advanceAfterSwipeFeedback({
     likedTrack: rejectedTrack,
-    avoidArtistName: rejectedTrack.artist || "",
+    avoidArtistName: feedbackReason === "taste_mismatch" ? rejectedTrack.artist || "" : "",
     message: reasonMessage,
-    positive: false
+    positive: false,
+    feedbackReason
   });
+  if (!recommendationSessionIsCurrent(feedbackGeneration)) return false;
   playUiSfx("dislike");
   if (generated) showToast(t("toastSwapped"));
   schedulePostBootIdleTask(() => {
-    userStats.skipped += 1;
-    registerTrackFeedback(rejectedTrack, false, {
-      source: "swipe_pass",
-      reason: feedbackReason,
-      avoidRepeatArtist: true
-    });
+    if (!recommendationSessionIsCurrent(feedbackGeneration)) return;
     updateStats();
   }, { delayMs: 180, timeoutMs: 5000 });
   return generated;
@@ -55809,42 +58679,44 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard) {
   const animatedEl = swipeAnimationElement(triggerEl);
   if (swipeFeedbackBusy || !currentRecommendation || !animatedEl) return;
   if (direction === "like" && !consumeDailyLike()) return;
+  const generation = recommendationSessionGeneration;
+  const previousTrack = currentRecommendation;
   const interactionStartedAt = discoveryInteractionNow();
-  const previousTrackKey = recommendationTrackKey(currentRecommendation);
+  const previousTrackKey = recommendationTrackKey(previousTrack);
   swipeFeedbackBusy = true;
   animatedEl.classList.remove("is-dragging", "is-returning");
   animateSwipeCommit(animatedEl, direction);
   animatedEl.classList.add(direction === "like" ? "is-accepted" : "is-rejected");
-  const decisionMessage = direction === "like" ? t("toastSongLiked") : t("swipePassedNext");
+  const decisionMessage = direction === "like" ? t("toastSongLiked") : t("swipeStartBusy");
   if (feedbackMessage && decisionMessage) feedbackMessage.textContent = decisionMessage;
-  if (direction === "pass" && decisionMessage) showToast(decisionMessage);
   if (swipeLikeBtn) swipeLikeBtn.disabled = true;
   if (swipePassBtn) swipePassBtn.disabled = true;
   if (topSwipeLikeBtn) topSwipeLikeBtn.disabled = true;
   if (topSwipePassBtn) topSwipePassBtn.disabled = true;
   const commitDelay = direction === "pass" ? SWIPE_PASS_COMMIT_DELAY_MS : SWIPE_LIKE_COMMIT_DELAY_MS;
-  if (commitDelay > 0) await waitMs(commitDelay);
   try {
+    if (commitDelay > 0) await waitMs(commitDelay);
+    if (!recommendationSessionIsCurrent(generation) || previousTrack !== currentRecommendation) return;
     if (direction === "like") await likeCurrentTrackFromSwipe(triggerEl);
     else await passCurrentTrackFromSwipe(triggerEl);
   } finally {
-    swipeFeedbackBusy = false;
-    // renderRecommendation already painted the replacement card. Re-rendering
-    // the whole feedback surface here repeats its expensive signal calculation
-    // and used to keep the click pending for several seconds after the card was
-    // visible. Only clear the gesture state and restore the action controls.
-    resetSwipeCardPosition();
-    const hasCurrentTrack = Boolean(currentRecommendation);
-    if (swipeLikeBtn) swipeLikeBtn.disabled = !hasCurrentTrack;
-    if (swipePassBtn) swipePassBtn.disabled = !hasCurrentTrack;
-    if (topSwipeLikeBtn) topSwipeLikeBtn.disabled = !hasCurrentTrack;
-    if (topSwipePassBtn) topSwipePassBtn.disabled = !hasCurrentTrack;
-    const currentTrackKey = recommendationTrackKey(currentRecommendation);
-    reportDiscoveryInteractionLatency(
-      direction === "like" ? "like" : "dislike",
-      interactionStartedAt,
-      Boolean(currentTrackKey && currentTrackKey !== previousTrackKey)
-    );
+    if (recommendationSessionIsCurrent(generation)) {
+      swipeFeedbackBusy = false;
+      // The replacement already painted the card. Restore only the controls
+      // and gesture state while this swipe still owns the active profile.
+      resetSwipeCardPosition();
+      const hasCurrentTrack = Boolean(currentRecommendation);
+      if (swipeLikeBtn) swipeLikeBtn.disabled = !hasCurrentTrack;
+      if (swipePassBtn) swipePassBtn.disabled = !hasCurrentTrack;
+      if (topSwipeLikeBtn) topSwipeLikeBtn.disabled = !hasCurrentTrack;
+      if (topSwipePassBtn) topSwipePassBtn.disabled = !hasCurrentTrack;
+      const currentTrackKey = recommendationTrackKey(currentRecommendation);
+      reportDiscoveryInteractionLatency(
+        direction === "like" ? "like" : "dislike",
+        interactionStartedAt,
+        Boolean(currentTrackKey && currentTrackKey !== previousTrackKey)
+      );
+    }
   }
 }
 
@@ -55962,13 +58834,19 @@ function scheduleRecommendationDetailRender(track, prefs) {
   });
 }
 
-function renderRecommendation(track, prefs) {
-  track = applyCuratedTrackMetadata(track);
-  if (!track || !isTrackEligibleForRecommendation(track)) return false;
+function renderRecommendation(track, prefs, { exactEdition = false } = {}) {
+  const preparedEdition = exactEdition && weeklyEditionTrackIsPrepared(track);
+  track = preparedEdition ? track : applyCuratedTrackMetadata(track);
+  if (!track || (!preparedEdition && !isTrackEligibleForRecommendation(track))) return false;
+  if (friendsPlaybackContext && !friendsPlaybackMatches(track)) friendsPlaybackContext = null;
+  renderFriendsPlaybackNotice();
+  weeklyRecommendsController?.trackChanged?.(track);
   setActiveAppTab("discover");
   pendingQuickKnownAdvance = null;
   const meta = getTrackMetadata(track);
-  const displayLabel = sanitizeLabel(track.label, track.artist, track.song);
+  const displayLabel = authorizedPreviewDetails.has(track)
+    ? sonicTinyCopy("Prévia autorizada", "Authorized preview", "Vista previa autorizada")
+    : sanitizeLabel(track.label, track.artist, track.song);
 
   if (songTitle) songTitle.textContent = track.song;
   if (artistName) artistName.textContent = track.artist;
@@ -56049,6 +58927,12 @@ function renderRecommendation(track, prefs) {
     enabled: bandcampEnabled,
     title: bandcampEnabled ? "" : t("bandcampUnverified")
   });
+  if (appleMusicLink) {
+    const appleMusicHref = !isNativeAppRuntime() && !isAppStoreRuntimeMode() ? appleMusicRecordingLink(track) : "";
+    appleMusicLink.hidden = !appleMusicHref;
+    appleMusicLink.classList.toggle("hidden", !appleMusicHref);
+    setListenLinkState(appleMusicLink, { href: appleMusicHref, enabled: Boolean(appleMusicHref) });
+  }
   if (knownArtistPrompt) knownArtistPrompt.classList.add("hidden");
   if (noveltyEnjoyPrompt) noveltyEnjoyPrompt.classList.add("hidden");
   renderTrackRating(track);
@@ -56059,7 +58943,12 @@ function renderRecommendation(track, prefs) {
 async function renderPreview(track, options = {}) {
   if (!previewPanel || !previewStatus || !trackPreview || !listeningPrompt) return false;
   const renderToken = ++recommendationPreviewRenderToken;
+  window.clearTimeout(authorizedPreviewExpiryTimer);
   const fastMode = Boolean(options.fast);
+  const exactPublisherRecording = Boolean(reviewedExactAppleProof(track));
+  const exactCatalogReplay = catalogRecordingPlayback.has(track);
+  const exactRecordingOnly = exactPublisherRecording || exactCatalogReplay || options.exactRecordingOnly === true ||
+    weeklyRecommendsController?.requiresExactRecording?.(track) === true || friendsRequiresExactRecording(track);
   const probeTimeoutMs = Math.max(
     120,
     Number(options.probeTimeoutMs) || (fastMode ? FAST_PREVIEW_PROBE_TIMEOUT_MS : PREVIEW_PROBE_TIMEOUT_MS)
@@ -56082,20 +58971,42 @@ async function renderPreview(track, options = {}) {
   setPreviewPrimaryPlaybackState("loading");
   setTrackPreviewVisualState("searching");
   stopAllActivePlayback({ reason: "render_preview" });
+  const renderPlaybackGeneration = playbackGeneration;
+  const autoplayStillRequested = () => options.autoplay !== false &&
+    playbackGeneration === renderPlaybackGeneration && previewAutoplayRequested();
+  if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
+    const url = authorizedPreviewUrl(track);
+    setSoundCloudPreviewActionState();
+    setBandcampPreviewActionState();
+    setYouTubePreviewActionState({ visible: false, canToggle: false, canRetry: false, expanded: false });
+    if (!url || currentRecommendation !== track || !commitTrackPreviewSource(track, url, renderToken)) {
+      markAuthorizedPreviewUnavailable(track, "authorized_preview_unavailable");
+      return false;
+    }
+    trackPreview.classList.remove("hidden");
+    if (previewPlayBtn) {
+      previewPlayBtn.disabled = false;
+      previewPlayBtn.classList.remove("hidden");
+    }
+    listeningPrompt.classList.remove("hidden");
+    setPreviewPrimaryPlaybackState("ready");
+    setTrackPreviewVisualState("ready");
+    previewStatus.textContent = t("previewReady");
+    watchAuthorizedPreviewExpiry(track, renderToken);
+    if (autoplayStillRequested()) await attemptRenderedPreviewAutoplay(track, { hasDirectPreview: true });
+    return Boolean(authorizedPreviewUrl(track) && currentRecommendation === track && renderToken === recommendationPreviewRenderToken);
+  }
   track.artistPreviewFallback = null;
   syncYouTubePreviewAttemptForTrack(track);
   const renderPreviewTrackKey = recommendationTrackKey(track);
   const isStillCurrentPreviewTrack = () =>
     renderToken === recommendationPreviewRenderToken &&
-    recommendationTrackKey(currentRecommendation) === renderPreviewTrackKey;
+    (exactCatalogReplay ? currentRecommendation === track : recommendationTrackKey(currentRecommendation) === renderPreviewTrackKey);
   const preferredImmediateEmbed = preferredEmbeddedAutoplaySource(track);
   const shouldStartImmediateEmbed = Boolean(
-    previewAutoplayRequested() &&
+    autoplayStillRequested() &&
     preferredImmediateEmbed &&
-    (
-      preferredImmediateEmbed === "soundcloud" ||
-      !trackHasReliableAudioPreview(track)
-    )
+    !trackHasReliableAudioPreview(track)
   );
   if (shouldStartImmediateEmbed) {
     const instantEmbed = startPreferredEmbeddedPreviewAutoplay(track);
@@ -56180,7 +59091,7 @@ async function renderPreview(track, options = {}) {
     })
     .catch(() => null);
   const needsSoundCloudEmbedLookup =
-    !trackHasDirectSoundCloudTrack(track) &&
+    !exactPublisherRecording && !exactCatalogReplay && !trackHasDirectSoundCloudTrack(track) &&
     Boolean(track.style && track.artist && track.song);
   if (needsSoundCloudEmbedLookup) {
     const soundCloudLookup = waitForPromiseWithTimeout(
@@ -56211,7 +59122,7 @@ async function renderPreview(track, options = {}) {
     ? directPreviewCandidates[0] || ""
     : "";
   const trustedImmediatePreview = prewarmedPreview ||
-    (trackHasVerifiedImmediateAudioPreview(track) ? normalizePreviewUrl(track.previewUrl) : "");
+    (trackHasVerifiedImmediateAudioPreview(track) ? directPreviewCandidates[0] || "" : "");
   // Do not cross an async boundary before creating a verified external player.
   // Safari preserves autoplay permission only within the initiating tap.
   let playablePreview = "";
@@ -56232,7 +59143,7 @@ async function renderPreview(track, options = {}) {
     canRetryYoutube = youtubePreviewCanRetry(track);
     youtubeAttempt = hasDirectYoutube ? 0 : youtubePreviewSearchAttempt;
   }
-  if (!playablePreview && !hasExternalPlaybackRoute && !fastMode) {
+  if (!playablePreview && !hasExternalPlaybackRoute && !fastMode && !exactRecordingOnly) {
     const artistPreviewProbe = createTrackPreviewProbeElement();
     try {
       artistPreviewFallback = await pickPlayableArtistPreviewFallback(artistPreviewProbe, track, { forceLookup: true });
@@ -56242,10 +59153,10 @@ async function renderPreview(track, options = {}) {
     if (!isStillCurrentPreviewTrack()) return false;
     if (artistPreviewFallback?.previewUrl) playablePreview = artistPreviewFallback.previewUrl;
   }
-  if (!playablePreview && !hasExternalPlaybackRoute && fastMode) {
+  if (!playablePreview && !hasExternalPlaybackRoute && fastMode && options.deferRetry !== false) {
     window.setTimeout(() => {
-      if (!isStillCurrentPreviewTrack()) return;
-      void renderPreview(track).catch(() => {});
+      if (!isStillCurrentPreviewTrack() || playbackGeneration !== renderPlaybackGeneration) return;
+      void renderPreview(track, { ...options, fast: false, exactRecordingOnly }).catch(() => {});
     }, 520);
   }
 
@@ -56269,7 +59180,6 @@ async function renderPreview(track, options = {}) {
     });
     previewPanel.classList.toggle("has-fixed-embeds", fixedPlayers.anyReady);
     setTrackPreviewVisualState("ready");
-    const readyMessage = t("previewReady");
     const artistFallbackMessage = artistPreviewFallback
       ? t("previewArtistFallbackLoaded", {
         song: artistPreviewFallback.song,
@@ -56277,12 +59187,7 @@ async function renderPreview(track, options = {}) {
         original: track.song
       })
       : "";
-    previewStatus.textContent = artistFallbackMessage ||
-      (fixedPlayers.availableSources.length
-        ? fixedPreviewStatusMessage({ audioReady: true, sources: fixedPlayers.availableSources })
-        : hasDirectYoutube
-          ? `${readyMessage} ${t("previewYoutubeOptionalHint")}`
-          : readyMessage);
+    previewStatus.textContent = artistFallbackMessage || t("previewReady");
   } else {
     trackPreview.classList.add("hidden");
     track.previewUrl = "";
@@ -56299,14 +59204,7 @@ async function renderPreview(track, options = {}) {
       if (previewPlayBtn) previewPlayBtn.classList.remove("hidden");
       setPreviewPrimaryPlaybackState("ready");
       setTrackPreviewVisualState("ready");
-      previewStatus.textContent = fixedPreviewStatusMessage({
-        sources: fixedPlayers.availableSources,
-        fallbackKey: fixedPlayers.preferredSource === "soundcloud"
-          ? "previewSoundcloudFallback"
-          : fixedPlayers.preferredSource === "bandcamp"
-            ? "previewBandcampFallback"
-            : "previewYoutubeFallback"
-      });
+      previewStatus.textContent = fixedPreviewStatusMessage(fixedPlayers.availableSources);
     } else {
       const youtubeSearchFallbackReady = showFixedPreviewPlayers(track, {
         includeYoutubeSearch: true,
@@ -56319,7 +59217,7 @@ async function renderPreview(track, options = {}) {
         if (previewPlayBtn) previewPlayBtn.classList.remove("hidden");
         setPreviewPrimaryPlaybackState("ready");
         setTrackPreviewVisualState("ready");
-        previewStatus.textContent = t("previewYoutubeFallback");
+        previewStatus.textContent = fixedPreviewStatusMessage(youtubeSearchFallbackReady.availableSources);
       } else {
         if (previewPlayBtn) {
           previewPlayBtn.disabled = true;
@@ -56338,7 +59236,8 @@ async function renderPreview(track, options = {}) {
       }
     }
   }
-  if (isStillCurrentPreviewTrack() && previewAutoplayRequested()) {
+  listeningPrompt.classList.remove("hidden");
+  if (isStillCurrentPreviewTrack() && autoplayStillRequested()) {
     const autoplayStarted = await attemptRenderedPreviewAutoplay(track, {
       hasDirectPreview: Boolean(playablePreview)
     });
@@ -56399,14 +59298,53 @@ function removePreviewCandidate(track, previewUrl = "") {
 }
 
 async function recoverCurrentPreviewAfterPlaybackIssue(reason = "error") {
-  if (!currentRecommendation || !trackPreview || previewRecoveryBusy) return;
+  if (!currentRecommendation || !trackPreview) return;
   if (trackPreview.dataset.previewProbing === "true") return;
   const track = currentRecommendation;
+  if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
+    markAuthorizedPreviewUnavailable(track, "authorized_preview_playback_failed");
+    return;
+  }
   const surfaceSnapshot = captureRecommendationSurfaceSnapshot();
+  const archivedRecording = weeklyRecommendsController?.requiresExactRecording?.(track) === true || friendsRequiresExactRecording(track);
+  const exactCatalogReplay = catalogRecordingPlayback.has(track);
   const trackKey = recommendationTrackKey(track);
+  if (archivedRecording) {
+    // An error after preparation invalidates that evidence. An explicit retry
+    // must re-run the exact audio check, rather than enter fuzzy discovery recovery.
+    stopAllActivePlayback({ reason: `weekly_preview_${reason}` });
+    for (const [key, cached] of weeklyEditionPreviewCache) {
+      if (recommendationTrackKey(cached.track) === trackKey) weeklyEditionPreviewCache.delete(key);
+    }
+    track.previewChecked = false;
+    track.previewMissing = true;
+    weeklyRecommendsController?.playbackUnavailable?.(track);
+    if (friendsPlaybackMatches(track)) {
+      friendsPlaybackContext.failed = true;
+      friendsController?.playbackUnavailable?.(friendsPlaybackContext.postId);
+      renderFriendsPlaybackNotice();
+    }
+    if (previewStatus) previewStatus.textContent = t("previewUnavailable");
+    setPreviewPrimaryPlaybackState("ready");
+    if (previewPlayBtn) {
+      previewPlayBtn.disabled = true;
+      previewPlayBtn.classList.add("hidden");
+    }
+    listeningPrompt?.classList.remove("hidden");
+    setTrackPreviewVisualState("external");
+    return;
+  }
+  if (previewRecoveryBusy) return;
   const failedPreview = normalizePreviewUrl(ownedTrackPreviewSource(track, trackPreview) || track.previewUrl);
   if (!failedPreview && !trackKey) return;
   stopAllActivePlayback({ reason: `preview_recovery_${reason}` });
+  if (exactCatalogReplay && reason !== "reported" && track.catalogReplayRetried) {
+    resetTrackPreviewElement(trackPreview);
+    trackPreview.classList.add("hidden");
+    restoreStoppedDiscoveryPreview(track);
+    return;
+  }
+  if (exactCatalogReplay) track.catalogReplayRetried = true;
 
   previewRecoveryBusy = true;
   previewRecoveryToken += 1;
@@ -56422,13 +59360,13 @@ async function recoverCurrentPreviewAfterPlaybackIssue(reason = "error") {
     adjustPreviewReliabilitySignal(track.style, -0.28);
     if (previewStatus) previewStatus.textContent = t("previewSearching");
     setTrackPreviewVisualState("searching");
-    const recovered = await renderPreview(track);
+    const recovered = await renderPreview(track, { exactRecordingOnly: exactCatalogReplay });
     if (token !== previewRecoveryToken || !trackStillActive(track)) return;
-    if (!recovered && lastPrefs) {
+    if (!recovered && lastPrefs && !exactCatalogReplay) {
       const replacement = await pickPlayableReplacementForPrefs(lastPrefs, {
         currentTrack: track,
         excludedTrackKeys: new Set(trackKey ? [trackKey] : []),
-        allowKnownFallback: true
+        allowKnownFallback: false
       });
       if (replacement && token === previewRecoveryToken && trackStillActive(track)) {
         currentRecommendation = replacement;
@@ -57758,6 +60696,7 @@ function profileArtistRecommendationStyleEntries(limit = 5) {
     boostStyle(entry?.style, 1.35 * recency);
   });
   dislikedTrackHistory.forEach((entry, index) => {
+    if (!isTasteDislike(entry)) return;
     const recency = 1 / (1 + index * 0.12);
     boostStyle(entry?.style, -0.85 * recency);
   });
@@ -58114,7 +61053,7 @@ function likedTrackHistoryEntry(track, source = "liked", likedAt = new Date().to
   if (!track) return null;
   const key = likedTrackKeyFromEntry(track);
   if (!key) return null;
-  const catalogTrack = trackFromRecommendationKey(key);
+  const catalogTrack = !track.artist || !track.song ? trackFromRecommendationKey(key) : null;
   const base = { ...(catalogTrack || {}), ...(track || {}) };
   const artist = normalizeInlineText(base.artist || "");
   const song = normalizeInlineText(base.song || "");
@@ -58130,6 +61069,7 @@ function likedTrackHistoryEntry(track, source = "liked", likedAt = new Date().to
     label: normalizeInlineText(base.label || "")
   };
   const parsedDate = likedAt ? new Date(likedAt) : null;
+  const bpmExact = tempoAffinityExactBpm(normalizedTrack);
   return {
     key,
     artist,
@@ -58137,8 +61077,15 @@ function likedTrackHistoryEntry(track, source = "liked", likedAt = new Date().to
     universe: musicUniverseOfTrack(base),
     style: normalizedTrack.style,
     bpm: normalizedTrack.bpm,
+    ...(bpmExact ? { bpmExact } : {}),
     energy: normalizedTrack.energy,
     label: normalizedTrack.label,
+    recordingId: catalogRecordingPlayback.get(track) || portableCatalogRecordingId(track.recordingId) ||
+      (!track.key ? catalogTrackRecordingIds(track)[0] || "" : ""),
+    isrc: recordingIdentityKeys(track).some(key => key.startsWith("__recording_isrc__"))
+      ? String(track.isrc || track.recordingIsrc).replace(/[-\s]/g, "").toUpperCase() : "",
+    recordingMusicBrainzId: recordingIdentityKeys(track).some(key => key.startsWith("__recording_mbid__"))
+      ? String(track.recordingMusicBrainzId).toLowerCase() : "",
     spotifyUrl: firstSafeExternalUrl(base.spotifyTrackUrl, base.spotifyUrl) || buildSpotifyTrackLink(normalizedTrack),
     youtubeUrl: firstSafeExternalUrl(base.youtubeTrackUrl, base.youtubeUrl) || buildYouTubeTrackLink(normalizedTrack),
     soundcloudUrl: firstSafeExternalUrl(base.soundcloudTrackUrl, base.soundcloudUrl) || buildSoundCloudTrackLink(normalizedTrack),
@@ -58226,35 +61173,42 @@ function backfillDislikedTrackHistoryFromSignals(limit = LIKED_TRACK_HISTORY_LIM
     .filter(Boolean);
 }
 
-function rememberLikedTrack(track, source = "liked") {
+function finishTrackLibraryFeedback(action) {
+  renderLikedTrackHistory();
+  renderDislikedTrackHistory();
+  renderWeeklyHighlights();
+  queueSocialSync(action);
+}
+
+function rememberLikedTrack(track, source = "liked", { deferEffects = false } = {}) {
   const entry = likedTrackHistoryEntry(track, source, new Date().toISOString());
   if (!entry) return;
+  libraryRemovedTrackHistory = libraryRemovedTrackHistory.filter(item => likedTrackKeyFromEntry(item) !== entry.key);
+  rememberRecordingIdentity(track);
+  if (entry.key) seenTrackKeysMemory.add(entry.key);
   removeDislikedTrackFromHistory(entry.key, { render: false, save: false, silent: true });
   likedTrackHistory = [
     entry,
     ...likedTrackHistory.filter((item) => likedTrackKeyFromEntry(item) !== entry.key)
   ].slice(0, LIKED_TRACK_HISTORY_LIMIT);
-  renderLikedTrackHistory();
-  renderDislikedTrackHistory();
-  renderWeeklyHighlights();
-  queueSocialSync("liked_track");
+  if (!deferEffects) finishTrackLibraryFeedback("liked_track");
+  return true;
 }
 
-function rememberDislikedTrack(track, source = "disliked") {
+function rememberDislikedTrack(track, source = "disliked", { deferEffects = false } = {}) {
   const entry = likedTrackHistoryEntry(track, source, new Date().toISOString());
   if (!entry) return;
+  libraryRemovedTrackHistory = libraryRemovedTrackHistory.filter(item => likedTrackKeyFromEntry(item) !== entry.key);
+  rememberRecordingIdentity(track);
   if (entry.key) seenTrackKeysMemory.add(entry.key);
-  const normalizedTitle = normalizeTitle(entry.song || "");
-  if (normalizedTitle) knownTrackTitlesMemory.add(normalizedTitle);
+
   removeLikedTrackFromHistory(entry.key, { render: false, save: false, silent: true });
   dislikedTrackHistory = [
     entry,
     ...dislikedTrackHistory.filter((item) => likedTrackKeyFromEntry(item) !== entry.key)
   ].slice(0, LIKED_TRACK_HISTORY_LIMIT);
-  renderLikedTrackHistory();
-  renderDislikedTrackHistory();
-  renderWeeklyHighlights();
-  queueSocialSync("disliked_track");
+  if (!deferEffects) finishTrackLibraryFeedback("disliked_track");
+  return true;
 }
 
 function likedTrackDateLabel(value = "") {
@@ -58281,11 +61235,747 @@ function likedTrackMetaParts(entry = {}) {
   return parts;
 }
 
+function discoveryExperienceCopy() {
+  return window.SonicDiscoveryExperience.copy[currentLanguage] || window.SonicDiscoveryExperience.copy.pt;
+}
+
+function webDiscoveryCopy() {
+  return window.SonicDiscoveryExperience.webCopy[currentLanguage] || window.SonicDiscoveryExperience.webCopy.en;
+}
+
+function portableCatalogRecordingId(value) {
+  return typeof window !== "undefined" ? window.SonicDiscoveryExperience?.normalizeRecordingId?.(value) || "" : "";
+}
+
+function catalogTrackRecordingIds(track = {}) {
+  const metadata = catalogTrackMetadata(track);
+  const source = reviewedCatalogHttpsUrl(metadata.source_url || track.sourceUrl);
+  const appleId = source?.hostname === "music.apple.com"
+    ? source.searchParams.get("i") || (/^\/[a-z]{2}\/song\//i.test(source.pathname) ? source.pathname.split("/").at(-1) : "") : "";
+  const spotify = reviewedCatalogHttpsUrl(track.spotifyTrackUrl || track.spotifyUrl);
+  const spotifyId = spotify?.hostname === "open.spotify.com" ? spotify.pathname.match(/^\/track\/([A-Za-z0-9]{22})$/)?.[1] : "";
+  return [...new Set([
+    metadata.recording_id,
+    `apple_music:${appleId || ""}`,
+    `deezer:${track.deezerTrackId || metadata.deezer_track_id || ""}`,
+    `bandcamp:${track.bandcampTrackId || metadata.bandcamp_track_id || ""}`,
+    `soundcloud:${track.soundcloudTrackId || metadata.soundcloud_track_id || ""}`,
+    `isrc:${String(track.isrc || track.recordingIsrc || "").replace(/[-\s]/g, "").toUpperCase()}`,
+    `mbid:${String(track.recordingMusicBrainzId || "").toLowerCase()}`,
+    `spotify:${spotifyId || ""}`,
+    `youtube:${extractYouTubeVideoId(track.youtubeTrackUrl || track.youtubeUrl) || ""}`
+  ].map(portableCatalogRecordingId).filter(Boolean))];
+}
+
+function retainAlternateCatalogRecording(track, preferred) {
+  const recordingId = catalogTrackRecordingIds(track)[0];
+  if (!recordingId || catalogTrackRecordingIds(preferred).includes(recordingId)) return;
+  const key = recommendationTrackKey(track);
+  const alternatives = alternateCatalogRecordings.get(key) || new Map();
+  alternatives.set(`${track.style}:${recordingId}`, track);
+  alternateCatalogRecordings.set(key, alternatives);
+}
+
+function findCatalogReplayTrack(entry) {
+  const key = normalize(entry.key);
+  const explicitId = portableCatalogRecordingId(entry.recordingId);
+  const authorized = explicitId && authorizedPreviewTracks.find(track =>
+    track.recordingId === explicitId && (!entry.style || track.style === entry.style) && isTrackEligibleForRecommendation(track)
+  );
+  if (authorized) return authorized;
+  const candidates = [currentRecommendation, ...catalog, ...CURATED_FRIENDLY_OPENING_TRACKS, ...(alternateCatalogRecordings.get(key)?.values() || [])]
+    .filter(track => track && (!entry.style || track.style === entry.style) && recommendationTrackKey(track) === key && isTrackEligibleForRecommendation(track));
+  const matchesId = (track, id) => catalogTrackRecordingIds(track).includes(id);
+  if (explicitId) return candidates.find(track => matchesId(track, explicitId)) || null;
+
+  // Older history may still have an exact platform link, recording ID or release label.
+  for (const legacyId of catalogTrackRecordingIds(entry)) {
+    const exact = candidates.find(track => matchesId(track, legacyId));
+    if (exact) return exact;
+  }
+  const label = normalize(entry.label || "");
+  const sameRelease = label ? candidates.filter(track => normalize(track.label || "") === label) : [];
+  const pool = sameRelease.length ? sameRelease : candidates;
+  return pool.find(track => reviewedCatalogRecording(track) || reviewedRecordingStyleProof(track)) || pool[0] || null;
+}
+
+async function resolveCatalogReplayTrack(entry, timeoutMs = 8000) {
+  const authorizedCatalogRequest = loadAuthorizedPreviewCatalog();
+  if (authorizedCatalogRequest) await authorizedCatalogRequest;
+  const candidate = findCatalogReplayTrack(entry);
+  if (authorizedPreviewDetails.has(candidate)) return candidate;
+  const needsReviewedStyle = hasReviewedStyleCatalog(entry.style) && !reviewedStyleCatalogs.has(entry.style);
+  if (candidate && !needsReviewedStyle) return candidate;
+  // A legacy core row can exist before its reviewed, same-title style row arrives.
+  const style = entry.style || "";
+  const joiningStyleLoad = externalDatasetStylePromises.has(style);
+  const deadline = Date.now() + timeoutMs;
+  const loadCatalog = () => hydrateExternalDatasetPackInBackground({ style, fetchTimeoutMs: deadline - Date.now() });
+  const hydration = loadCatalog().catch(error => {
+    // An explicit open can join a short background fetch. If that fetch timed
+    // out, retry with the time left in the explicit request's own budget.
+    if (joiningStyleLoad && error?.name === "AbortError" && Date.now() < deadline) return loadCatalog();
+    throw error;
+  });
+  const loaded = await waitForPromiseWithTimeout(hydration.then(() => true), timeoutMs, false);
+  if (!loaded) throw new Error("catalog_replay_load_timeout");
+  return findCatalogReplayTrack(entry);
+}
+
+function prepareCatalogReplayTrack(track, recordingId = "") {
+  if (authorizedPreviewDetails.has(track)) return track;
+  const id = portableCatalogRecordingId(recordingId) || catalogTrackRecordingIds(track)[0];
+  if (!id) return track;
+  const metadata = catalogTrackMetadata(track);
+  // Use the published asset instead of alternates cached by the discovery player.
+  const previewUrl = normalizePreviewUrl(metadata.preview_url || track.previewUrl);
+  const prepared = { ...track, recordingId: id, previewUrl, previewCandidates: previewUrl ? [previewUrl] : [], artistPreviewFallback: null };
+  const youtubeId = id.startsWith("youtube:") ? id.split(":")[1] : extractYouTubeVideoId(metadata.youtube_track_url);
+  prepared.youtubeTrackUrl = prepared.youtubeUrl = youtubeId ? `https://www.youtube.com/watch?v=${youtubeId}` : "";
+  prepared.youtubeVideoCandidates = [];
+  const soundcloudUrl = metadata.soundcloud_track_url || (id.startsWith("soundcloud:") ? directSoundCloudTrackUrl(track) : "");
+  prepared.soundcloudTrackUrl = prepared.soundcloudUrl = soundcloudUrl;
+  if (id.startsWith("apple_music:")) prepared.catalogMetadata = { ...metadata, recording_id: id };
+  if (id.startsWith("deezer:")) prepared.deezerTrackId = id.split(":")[1];
+  catalogRecordingPlayback.set(prepared, id);
+  return prepared;
+}
+
+function catalogTrackShareLink(track, recordingId = "", baseUrl = SONIC_PRODUCTION_ORIGIN) {
+  const exactId = recordingId || catalogRecordingPlayback.get(track) || (!track.key ? catalogTrackRecordingIds(track)[0] : "");
+  const link = window.SonicDiscoveryExperience.buildTrackLink({
+    key: recommendationTrackKey(track), style: track.style, language: currentLanguage, baseUrl,
+    recordingId: exactId
+  });
+  if (!authorizedPreviewTracks.some(candidate => candidate.recordingId === exactId && authorizedPreviewUrl(candidate))) return link;
+  const previewLink = new URL(link);
+  if (previewLink.origin !== window.location.origin) return link;
+  previewLink.searchParams.set("authorizedPreview", "1");
+  return previewLink.href;
+}
+
+async function shareCatalogTrack(track, button) {
+  if (!track?.artist || !track?.song || !track?.style) return;
+  if (button) button.disabled = true;
+  try {
+    const profile = sessionProfileKey();
+    const tab = currentActiveAppTabName();
+    let recordingId = portableCatalogRecordingId(track.recordingId);
+    if (track.key && !recordingId) {
+      const match = await resolveCatalogReplayTrack(track);
+      if (profile !== sessionProfileKey() || tab !== currentActiveAppTabName()) return;
+      if (match) recordingId = catalogTrackRecordingIds(match)[0];
+    }
+    const url = catalogTrackShareLink(track, recordingId,
+      isAppStoreRuntimeMode() ? SONIC_PRODUCTION_ORIGIN : currentAppUrl()?.href || SONIC_PRODUCTION_ORIGIN);
+    const method = "clipboard";
+    try {
+      // Clipboard permission may be denied; retain a selectable, visible link.
+      if (!navigator.clipboard?.writeText) throw new Error("Clipboard unavailable");
+      await navigator.clipboard.writeText(url);
+    } catch (_) {
+      const fallback = document.getElementById("shareLinkFallback");
+      const field = document.getElementById("shareLinkText");
+      if (fallback && field) {
+        setActiveAppTab("discover");
+        fallback.hidden = false;
+        field.value = url;
+        field.focus();
+        field.select();
+      }
+      return;
+    }
+    trackRecommendationEvent("track_link_copied", track, {}, { method, source: "share" });
+    showToast(webDiscoveryCopy().shared);
+  } catch (_) {
+    showToast(webDiscoveryCopy().missing);
+  } finally {
+    if (button) button.disabled = false;
+  }
+}
+
+async function openSharedCatalogTrack() {
+  const request = window.SonicDiscoveryExperience?.parseTrackLink(currentAppUrl()?.href);
+  if (!request) return;
+  const status = document.getElementById("sharedTrackStatus");
+  const showStatus = key => {
+    if (status) { status.textContent = webDiscoveryCopy()[key]; status.hidden = false; }
+  };
+  if (request.invalid || !Object.hasOwn(STYLE_BPM_RULES, request.style)) { showStatus("missing"); return; }
+  const profileKey = sessionProfileKey();
+  const generation = recommendationSessionGeneration;
+  const previousTrack = currentRecommendation;
+  const previousTab = currentActiveAppTabName();
+  const isCurrent = () => recommendationSessionIsCurrent(generation) && profileKey === sessionProfileKey() &&
+    previousTrack === currentRecommendation && previousTab === currentActiveAppTabName() && !recommendationRunBusy;
+  showStatus("opening");
+  try {
+    const found = await resolveCatalogReplayTrack(request, 30000);
+    if (!isCurrent()) {
+      if (status) status.hidden = true;
+      return;
+    }
+    if (!found) { showStatus("missing"); return; }
+    const track = prepareCatalogReplayTrack(found, request.recordingId);
+    stopAllActivePlayback({ reason: "shared_catalog_track" });
+    setActiveAppTab("discover");
+    restoreRecommendationSurfaceSnapshot({ track, prefs: { style: track.style }, discovery: null }, { restartPreview: false });
+    firstRecommendationCompleted = true;
+    markRecommendationPresented(track);
+    updateStats();
+    // Receiving a link is not a play gesture, even when autoplay is enabled.
+    void renderPreview(track, { fast: true, autoplay: false }).catch(() => null);
+    showStatus("opened");
+    document.getElementById("swipeStartPanel")?.scrollIntoView({ block: "start", behavior: "auto" });
+    trackRecommendationEvent("shared_track_opened", track, {}, { source: "share" });
+  } catch (_) {
+    if (isCurrent()) showStatus("loadingFailed");
+    else if (status) status.hidden = true;
+  }
+}
+
+function friendsSessionKey() {
+  const id = socialState.session?.user?.id;
+  return id && librarySessionMatchesOnlineAccount() ? JSON.stringify([id, sessionProfileKey(), recommendationSessionGeneration]) : "";
+}
+
+function friendsPlaybackMatches(track) {
+  return Boolean(friendsPlaybackContext && friendsPlaybackContext.track === track && friendsPlaybackContext.sessionKey === friendsSessionKey());
+}
+
+function friendsRequiresExactRecording(track) {
+  return Boolean(track && friendsExplicitTracks.has(track));
+}
+
+function renderFriendsPlaybackNotice() {
+  const notice = document.getElementById("friendsPlaybackNotice");
+  if (!notice) return;
+  const active = friendsPlaybackMatches(currentRecommendation);
+  notice.hidden = !active;
+  if (!active) return;
+  const text = friendsPlaybackContext.failed
+    ? sonicTinyCopy("Esta prévia não abriu. Volte aos Amigos para tentar novamente ou use a fonte original.", "This preview did not open. Return to Friends to retry or use the original source.", "Esta previa no se abrió. Vuelve a Amigos para reintentar o usa la fuente original.")
+    : sonicTinyCopy("Você abriu uma descoberta de Amigos. A mensagem fica só em Amigos; os comentários desta faixa são gerais e visíveis a outros ouvintes logados.", "You opened a discovery from Friends. Its message stays in Friends; this track’s general comments are visible to other signed-in listeners.", "Abriste un descubrimiento de Amigos. Su mensaje queda en Amigos; los comentarios generales de esta pista son visibles para otros oyentes conectados.");
+  const target = document.getElementById("friendsPlaybackNoticeText");
+  if (target) target.textContent = text;
+}
+
+function friendsTrackSnapshot(track = currentRecommendation) {
+  if (!track?.artist || !track?.song || !Object.hasOwn(STYLE_BPM_RULES, track.style)) return null;
+  const sourceCandidates = [track.bandcampTrackUrl, track.spotifyTrackUrl, track.youtubeTrackUrl, track.soundcloudTrackUrl];
+  if (/^\d+$/.test(String(track.deezerTrackId || ""))) sourceCandidates.unshift(`https://www.deezer.com/track/${track.deezerTrackId}`);
+  const stableSource = sourceCandidates.find(value => {
+    try {
+      const url = new URL(value);
+      if (url.protocol !== "https:" || url.username || url.password) return false;
+      return (url.hostname.endsWith(".bandcamp.com") && /^\/track\/[^/]+\/?$/.test(url.pathname)) ||
+        (url.hostname === "www.deezer.com" && /^\/track\/\d+$/.test(url.pathname)) ||
+        (url.hostname === "open.spotify.com" && /^\/track\/[a-zA-Z0-9]+$/.test(url.pathname)) ||
+        (["www.youtube.com", "youtube.com"].includes(url.hostname) && url.pathname === "/watch" && /^[a-zA-Z0-9_-]{11}$/.test(url.searchParams.get("v") || "")) ||
+        (["soundcloud.com", "www.soundcloud.com"].includes(url.hostname) && /^\/[^/]+\/[^/]+\/?$/.test(url.pathname) && !url.pathname.startsWith("/search"));
+    } catch (_) { return false; }
+  });
+  const key = recommendationTrackKey(track);
+  let url = "";
+  if (stableSource) {
+    const source = new URL(stableSource);
+    if (source.hostname.endsWith(".bandcamp.com") || ["soundcloud.com", "www.soundcloud.com"].includes(source.hostname)) source.pathname = source.pathname.replace(/\/$/, "");
+    const videoId = source.searchParams.get("v");
+    source.search = ["youtube.com", "www.youtube.com"].includes(source.hostname) ? new URLSearchParams({ v: videoId }).toString() : "";
+    source.hash = ""; url = source.href;
+  } else if (key.length <= 300) {
+    try { url = window.SonicDiscoveryExperience?.buildTrackLink({ key, style: track.style, language: currentLanguage }) || ""; } catch (_) {}
+  }
+  return { artist: String(track.artist).slice(0, 160), title: String(track.song).slice(0, 220), style: track.style, catalogId: key, ...(url ? { url } : {}) };
+}
+
+function saveFriendsEntry(entry) {
+  pendingFriendsEntry = entry ? { ...entry, createdAt: Date.now() } : null;
+  try {
+    if (pendingFriendsEntry) sessionStorage.setItem("sonic:friends-entry:v1", JSON.stringify(pendingFriendsEntry));
+    else sessionStorage.removeItem("sonic:friends-entry:v1");
+  } catch (_) { /* The in-page return remains available without storage. */ }
+}
+
+function readFriendsEntry() {
+  let entry = pendingFriendsEntry;
+  try { entry ||= JSON.parse(sessionStorage.getItem("sonic:friends-entry:v1") || "null"); } catch (_) {}
+  if (!entry || !Number.isFinite(entry.createdAt) || Date.now() - entry.createdAt > 30 * 60000) return null;
+  pendingFriendsEntry = entry;
+  return entry;
+}
+
+function captureFriendsInviteFromUrl() {
+  try {
+    const url = new URL(window.location.href);
+    const params = new URLSearchParams(url.hash.slice(1));
+    const token = params.get("friendInvite");
+    if (!token) return false;
+    const valid = /^[A-Za-z0-9_-]{32,128}$/.test(token);
+    if (valid) saveFriendsEntry({ inviteToken: token });
+    params.delete("friendInvite");
+    url.hash = params.toString();
+    window.history.replaceState(window.history.state, document.title, `${url.pathname}${url.search}${url.hash}`);
+    return valid;
+  } catch (_) { /* Never log invite capabilities or authentication URLs. */ }
+  return false;
+}
+
+function makeFriendsInviteUrl(token) {
+  if (!/^[A-Za-z0-9_-]{32,128}$/.test(String(token || ""))) throw new Error("invalid_invite");
+  const url = new URL("/", window.location.origin);
+  url.searchParams.set("tab", "friends"); url.searchParams.set("lang", currentLanguage);
+  url.hash = new URLSearchParams({ friendInvite: token }).toString();
+  return url.href;
+}
+
+async function requestFriendsApi({ action, method = "GET", ...data } = {}) {
+  if (isNativeAppRuntime() || isAppStoreRuntimeMode() || window.SonicReleaseFlags?.friends !== true) throw Object.assign(new Error("friends_unavailable"), { code: "friends_unavailable" });
+  const identity = friendsSessionKey();
+  if (!identity) throw Object.assign(new Error("login_required"), { code: "login_required" });
+  await ensureFreshSocialSession({ clearOnFailure: false });
+  if (identity !== friendsSessionKey()) throw Object.assign(new Error("session_changed"), { code: "session_changed" });
+  const token = await currentApiAccessToken();
+  if (!token || identity !== friendsSessionKey()) throw Object.assign(new Error("login_required"), { code: "login_required" });
+  const endpoint = resolveAppApiUrl("/api/friends");
+  if (!endpoint) throw Object.assign(new Error("friends_unavailable"), { code: "friends_unavailable" });
+  const url = new URL(endpoint, window.location.href);
+  const request = { method, cache: "no-store", headers: { Accept: "application/json", Authorization: `Bearer ${token}` } };
+  if (method === "GET") {
+    url.searchParams.set("action", action || "overview");
+    ["q", "postId", "cursor"].forEach(key => { if (data[key] !== undefined) url.searchParams.set(key, String(data[key])); });
+  } else {
+    request.headers["Content-Type"] = "application/json";
+    request.body = JSON.stringify({ ...data, action });
+  }
+  const response = await fetchWithTimeout(url.href, request, 15000);
+  const payload = await response.json().catch(() => null);
+  if (identity !== friendsSessionKey()) throw Object.assign(new Error("session_changed"), { code: "session_changed" });
+  if (!response.ok || payload?.ok !== true) {
+    const code = String(payload?.error || "friends_request_failed");
+    throw Object.assign(new Error(code), { code, status: response.status });
+  }
+  return payload;
+}
+
+async function ensureFriendsReady() {
+  if (!friendsController || isNativeAppRuntime() || isAppStoreRuntimeMode()) return;
+  const operation = ++friendsEntryOperation;
+  await ensureSocialMvpReady();
+  if (operation !== friendsEntryOperation || currentActiveAppTabName() !== "friends") return;
+  if (authHasOnlineSession()) ensureOnlineSocialUserSession();
+  const entry = readFriendsEntry();
+  const userId = socialState.session?.user?.id || "";
+  const allowedEntry = entry && (!entry.accountId || entry.accountId === userId);
+  if (entry?.accountId && userId && !allowedEntry) saveFriendsEntry(null);
+  const options = allowedEntry ? { inviteToken: entry.inviteToken, composeTrack: entry.composeTrack } : {};
+  const identity = friendsSessionKey();
+  await friendsController.open(options);
+  if (identity && identity === friendsSessionKey() && operation === friendsEntryOperation && pendingFriendsEntry === entry && allowedEntry && !entry.inviteToken) saveFriendsEntry(null);
+}
+
+function startFriendsSignIn() {
+  const url = currentAppUrl();
+  if (url) { url.searchParams.set("tab", "friends"); window.history.replaceState(window.history.state, document.title, `${url.pathname}${url.search}${url.hash}`); }
+  void showAuthScreen();
+}
+
+async function shareCurrentTrackWithFriends() {
+  const track = friendsTrackSnapshot();
+  if (!track) return;
+  saveFriendsEntry({ composeTrack: track, accountId: socialState.session?.user?.id || "" });
+  setActiveAppTab("friends", { focusPanel: true });
+}
+
+async function openFriendsDiscovery(_track, post = {}) {
+  if (!post.id || recommendationRunBusy || swipeFeedbackBusy || firstRecommendationBusy) return { ok: false, reason: "busy" };
+  const identity = friendsSessionKey(), generation = recommendationSessionGeneration;
+  const previous = currentRecommendation;
+  const previousTab = currentActiveAppTabName();
+  const stillCurrent = () => identity && identity === friendsSessionKey() && recommendationSessionIsCurrent(generation) && currentRecommendation === previous && currentActiveAppTabName() === previousTab;
+  recommendationRunBusy = true;
+  prepareExplicitPreviewAudio();
+  try {
+    // Re-authorize the post at the moment of opening, after any friendship/block change.
+    const result = await requestFriendsApi({ action: "post", postId: post.id });
+    if (!stillCurrent()) return { ok: false, reason: "canceled" };
+    const item = { ...result.post?.track, id: `friends:${post.id}` };
+    const prepared = await prepareWeeklyEditionTracks([item], { isCurrent: stillCurrent });
+    const track = prepared.results?.[0]?.status === "playable" ? weeklyEditionPreviewCache.get(weeklyEditionItemKey(item))?.track : null;
+    if (!stillCurrent()) return { ok: false, reason: "canceled" };
+    if (!track) return { ok: false, reason: "unavailable" };
+    friendsExplicitTracks.add(track);
+    friendsPlaybackContext = { track, postId: post.id, sessionKey: identity, failed: false };
+    stopAllActivePlayback({ reason: "friends_exact_recording" });
+    setActiveAppTab("discover");
+    restoreRecommendationSurfaceSnapshot({ track, prefs: { style: track.style }, discovery: null }, { restartPreview: false, exactEdition: true });
+    const playerIsCurrent = () => friendsPlaybackMatches(track) && currentRecommendation === track && currentActiveAppTabName() === "discover";
+    const rendered = await renderPreview(track, { fast: true, exactRecordingOnly: true, deferRetry: false });
+    const ready = rendered && await waitForWeeklyPreviewMedia(track, playerIsCurrent);
+    if (!playerIsCurrent()) return { ok: false, reason: "canceled" };
+    if (!ready) {
+      weeklyEditionPreviewCache.delete(weeklyEditionItemKey(item));
+      track.previewChecked = false; track.previewMissing = true;
+      friendsPlaybackContext.failed = true; renderFriendsPlaybackNotice();
+      return { ok: false, reason: "unavailable" };
+    }
+    firstRecommendationCompleted = true;
+    markRecommendationPresented(track); updateStats(); renderFriendsPlaybackNotice();
+    document.getElementById("swipeStartPanel")?.scrollIntoView({ block: "start", behavior: "auto" });
+    return { ok: true };
+  } catch (_) { return { ok: false, reason: "unavailable" }; }
+  finally { if (recommendationSessionIsCurrent(generation)) recommendationRunBusy = false; }
+}
+
+function selectLibraryTracks(entries) {
+  return window.SonicDiscoveryExperience.selectTracks(entries,
+    document.getElementById("librarySearch")?.value || "",
+    document.getElementById("libraryOrder")?.value || "recent",
+    currentLocale(), styleLabelByValue, document.getElementById("libraryStyle")?.value || "");
+}
+
+let libraryRemovalUndoState = null;
+
+function setLibraryReplayStatus(tone = "", entry = {}) {
+  const status = document.getElementById("libraryReplayStatus");
+  if (!status) return;
+  const title = [entry.song, entry.artist].filter(Boolean).join(" — ");
+  status.textContent = tone === "busy"
+    ? sonicTinyCopy("Uma faixa está sendo preparada. Aguarde um instante e tente de novo.", "A track is being prepared. Wait a moment and try again.", "Se está preparando una pista. Espera un momento e inténtalo de nuevo.")
+    : tone === "loading"
+      ? sonicTinyCopy(`Buscando a gravação de ${title}…`, `Finding the recording of ${title}…`, `Buscando la grabación de ${title}…`)
+      : tone === "error" ? discoveryExperienceCopy().unavailable
+        : tone === "ready" ? sonicTinyCopy("Faixa aberta no player em Descobrir.", "Track opened in the Discover player.", "Pista abierta en el reproductor de Descubrir.") : "";
+  status.hidden = !tone;
+  if (status.dataset) {
+    status.dataset.tone = tone;
+    status.dataset.song = entry.song || "";
+    status.dataset.artist = entry.artist || "";
+  }
+}
+
+function renderLibraryControls() {
+  const select = document.getElementById("libraryStyle");
+  if (select && typeof select.replaceChildren === "function") {
+    const selected = select.value;
+    const styles = [...new Set([...likedTrackHistory, ...dislikedTrackHistory].map(entry => entry.style).concat(selected).filter(Boolean))]
+      .sort((a, b) => styleLabelByValue(a).localeCompare(styleLabelByValue(b), currentLocale()));
+    const options = ["", ...styles].map(style => {
+      const option = document.createElement("option");
+      option.value = style;
+      option.textContent = style ? styleLabelByValue(style) : discoveryExperienceCopy().allStyles;
+      return option;
+    });
+    select.replaceChildren(...options);
+    select.value = selected;
+  }
+  const clear = document.getElementById("libraryFiltersClear");
+  if (clear) clear.disabled = !(document.getElementById("librarySearch")?.value || select?.value ||
+    (document.getElementById("libraryOrder")?.value || "recent") !== "recent");
+  window.SonicDiscoveryExperience?.syncLibraryView?.(document);
+  const replay = document.getElementById("libraryReplayStatus");
+  if (replay && !replay.hidden && replay.dataset) setLibraryReplayStatus(replay.dataset.tone, { song: replay.dataset.song, artist: replay.dataset.artist });
+  renderLibraryUndo();
+}
+
+function renderLibraryUndo() {
+  if (libraryRemovalUndoState && (libraryRemovalUndoState.profileKey !== sessionProfileKey() ||
+      libraryRemovalUndoState.generation !== recommendationSessionGeneration)) libraryRemovalUndoState = null;
+  const panel = document.getElementById("libraryUndo");
+  if (!panel) return;
+  panel.hidden = !libraryRemovalUndoState;
+  if (!libraryRemovalUndoState) return;
+  const text = document.getElementById("libraryUndoText");
+  const count = libraryRemovalUndoState.entries.length;
+  if (text) text.textContent = count === 1
+    ? sonicTinyCopy("Faixa removida da biblioteca.", "Track removed from your library.", "Pista eliminada de tu biblioteca.")
+    : sonicTinyCopy(`${count} faixas removidas da biblioteca.`, `${count} tracks removed from your library.`, `${count} pistas eliminadas de tu biblioteca.`);
+  const button = document.getElementById("libraryUndoBtn");
+  if (button && !button.dataset.libraryUndoBound) {
+    button.dataset.libraryUndoBound = "true";
+    button.addEventListener("click", undoLastLibraryRemoval);
+  }
+}
+
+function offerLibraryRemovalUndo(entries, sentiment) {
+  libraryRemovalUndoState = {
+    profileKey: sessionProfileKey(), generation: recommendationSessionGeneration, sentiment,
+    entries: entries.map(entry => ({ entry: { ...entry }, removedAt: libraryRemovedTrackHistory.find(item =>
+      likedTrackKeyFromEntry(item) === likedTrackKeyFromEntry(entry))?.likedAt || "" }))
+  };
+  renderLibraryUndo();
+}
+
+function undoLastLibraryRemoval() {
+  const pending = libraryRemovalUndoState;
+  libraryRemovalUndoState = null;
+  if (!pending || pending.profileKey !== sessionProfileKey() || pending.generation !== recommendationSessionGeneration) {
+    renderLibraryUndo();
+    return false;
+  }
+  const restored = pending.entries.filter(({ entry, removedAt }) => removedAt && libraryRemovedTrackHistory.some(item =>
+    likedTrackKeyFromEntry(item) === likedTrackKeyFromEntry(entry) && item.likedAt === removedAt) &&
+    ![...likedTrackHistory, ...dislikedTrackHistory].some(item => likedTrackKeyFromEntry(item) === likedTrackKeyFromEntry(entry)))
+    .slice(0, Math.max(0, LIKED_TRACK_HISTORY_LIMIT - (pending.sentiment === "liked" ? likedTrackHistory.length : dislikedTrackHistory.length)))
+    .map(({ entry, removedAt }) => ({ ...entry, likedAt: new Date(Math.max(Date.now(), Date.parse(removedAt) + 1)).toISOString() }));
+  if (restored.length) {
+    mergeCloudLibraryEntries(restored, pending.sentiment);
+    saveProgress();
+    queueSocialSync("library_undo");
+  }
+  renderLikedTrackHistory();
+  renderDislikedTrackHistory();
+  renderWeeklyHighlights();
+  renderLibraryUndo();
+  showToast(restored.length
+    ? restored.length < pending.entries.length
+      ? sonicTinyCopy(`${restored.length} faixas restauradas. Suas escolhas mais recentes foram mantidas.`, `${restored.length} tracks restored. Your newer choices were kept.`, `${restored.length} pistas restauradas. Se conservaron tus decisiones más recientes.`)
+      : sonicTinyCopy("Remoção desfeita.", "Removal undone.", "Eliminación deshecha.")
+    : sonicTinyCopy("A biblioteca mudou. Mantive suas escolhas mais recentes.", "Your library changed. Your newer choices were kept.", "La biblioteca cambió. Se conservaron tus decisiones más recientes."));
+  return restored.length > 0;
+}
+
+function confirmLibraryClear(sentiment, count) {
+  const message = sentiment === "liked"
+    ? sonicTinyCopy(`Remover as ${count} faixas curtidas da biblioteca? Você poderá desfazer esta ação.`, `Remove all ${count} liked tracks from your library? You can undo this action.`, `¿Eliminar las ${count} pistas que te gustan de la biblioteca? Podrás deshacer esta acción.`)
+    : sonicTinyCopy(`Limpar os ${count} descartes da biblioteca? Você poderá desfazer esta ação.`, `Clear all ${count} dismissed tracks from your library? You can undo this action.`, `¿Borrar las ${count} pistas descartadas de la biblioteca? Podrás deshacer esta acción.`);
+  return typeof window.confirm === "function" && window.confirm(message);
+}
+
+const weeklyEditionPreviewCache = new Map();
+
+function weeklyEditionTrackIsPrepared(track) {
+  return Boolean(track?.weeklyVerifiedAudio === true && Object.hasOwn(STYLE_BPM_RULES, track.style) &&
+    (weeklyRecommendsController?.requiresExactRecording?.(track) === true || friendsPlaybackMatches(track)) &&
+    Array.from(weeklyEditionPreviewCache.values()).some(entry => entry.track === track && normalizePreviewUrl(track.previewUrl)));
+}
+
+function weeklyEditionItemKey(item = {}) {
+  return JSON.stringify([item.id || "", item.artist || "", item.title || "", item.style || "", item.url || ""]);
+}
+
+function weeklyExactMetadataMatch(track, match) {
+  if (!match || !match.artist || !(match.song || match.title)) return false;
+  // Retain version words: an edit, remix or live recording is another item.
+  if (normalize(match.song || match.title) !== normalize(track.song)) return false;
+  return normalize(match.artist) === normalize(track.artist);
+}
+
+async function resolveWeeklyEditionCatalogTrack(item, isCurrent) {
+  const requestedKey = recommendationTrackKey({ artist: item.artist, song: item.title });
+  const sourceId = String(item.url || "").match(/^https:\/\/www\.deezer\.com\/track\/(\d+)$/)?.[1] || "";
+  const resolve = () => [...CURATED_FRIENDLY_OPENING_TRACKS, ...catalog].find(candidate => {
+    if (!candidate || candidate.style !== item.style || recommendationTrackKey(candidate) !== requestedKey ||
+      normalize(candidate.artist) !== normalize(item.artist) || normalize(candidate.song) !== normalize(item.title)) return false;
+    const candidateId = String(candidate.deezerTrackId || catalogTrackMetadataText(candidate, "deezer_track_id") || "");
+    return !sourceId || !candidateId || sourceId === candidateId;
+  });
+  let original = resolve();
+  if (!original) {
+    await waitForPromiseWithTimeout(hydrateExternalDatasetPackInBackground({ style: item.style }), 6000, null);
+    if (!isCurrent()) return null;
+    original = resolve();
+  }
+  if (!isCurrent()) return null;
+  // An immutable archived edition may contain a real recording that today's
+  // recommendation-import filters omit. Explicit playback verifies the exact
+  // artist/title and decoded audio, rather than borrowing discovery eligibility.
+  const track = original
+    ? { ...original, previewCandidates: [...(original.previewCandidates || [])], artistPreviewFallback: null }
+    : { artist: item.artist, song: item.title, style: item.style, label: "", bpm: "", energy: "unknown", vocals: "unknown", context: [], vibe: "", source: "weekly_archive_exact_v1", previewCandidates: [], artistPreviewFallback: null };
+  if (sourceId) track.deezerTrackId = sourceId;
+  return track;
+}
+
+async function prepareWeeklyEditionTracks(items = [], context = {}) {
+  const generation = recommendationSessionGeneration;
+  const profileKey = sessionProfileKey();
+  const sessionIsCurrent = () => recommendationSessionIsCurrent(generation) && profileKey === sessionProfileKey() && context.isCurrent?.() !== false;
+  const deadline = Date.now() + 18000;
+  const isCurrent = () => sessionIsCurrent() && Date.now() < deadline;
+  const inputs = (Array.isArray(items) ? items : []).slice(0, 6);
+  const results = new Array(inputs.length);
+  let cursor = 0;
+  const prepare = async item => {
+    if (!isCurrent()) return { item, status: "unconfirmed" };
+    const key = weeklyEditionItemKey(item);
+    const cached = weeklyEditionPreviewCache.get(key);
+    if (cached && cached.expiresAt > Date.now() && normalizePreviewUrl(cached.track.previewUrl)) {
+      return { item, status: "playable" };
+    }
+    weeklyEditionPreviewCache.delete(key);
+    if (!item.artist || !item.title || !item.style) return { item, status: "unavailable" };
+    try {
+      const track = await resolveWeeklyEditionCatalogTrack(item, isCurrent);
+      if (!track || !isCurrent()) return { item, status: "unconfirmed" };
+      let candidates = previewCandidatesForTrack(track);
+      let resolved = null;
+      // Refresh expired links through the exact metadata lookup. Neither search
+      // links nor an embed URL count as a loaded audio preview for this queue.
+      if (!candidates.length) {
+        resolved = await fetchTrackMetadataFromApi(track, { forceLookup: true, timeoutMs: 6500 });
+        if (!isCurrent()) return { item, status: "unconfirmed" };
+        if (weeklyExactMetadataMatch(track, resolved) && normalizePreviewUrl(resolved.previewUrl)) {
+          promotePreviewCandidate(track, resolved.previewUrl);
+          candidates = previewCandidatesForTrack(track);
+        }
+      }
+      const probe = createTrackPreviewProbeElement();
+      let playable = "";
+      try {
+        playable = await pickPlayablePreviewSource(probe, candidates, { timeoutMs: 2200, maxCandidates: 2 });
+        // A dead, otherwise unexpired cached URL gets one fresh exact lookup.
+        if (!playable && candidates.length && !resolved && isCurrent()) {
+          resolved = await fetchTrackMetadataFromApi(track, { forceLookup: true, timeoutMs: 6500 });
+          if (weeklyExactMetadataMatch(track, resolved) && normalizePreviewUrl(resolved.previewUrl) && isCurrent()) {
+            playable = await pickPlayablePreviewSource(probe, [resolved.previewUrl], { timeoutMs: 2200, maxCandidates: 1 });
+          }
+        }
+      } finally { resetTrackPreviewElement(probe); }
+      if (!isCurrent()) return { item, status: "unconfirmed" };
+      if (!playable) return { item, status: "unconfirmed" };
+      track.previewUrl = playable;
+      track.previewCandidates = [playable];
+      track.previewChecked = true;
+      track.previewMissing = false;
+      track.weeklyVerifiedAudio = true;
+      weeklyEditionPreviewCache.set(key, { track, expiresAt: Date.now() + 120000 });
+      return { item, status: "playable" };
+    } catch (_) { return { item, status: "unconfirmed" }; }
+  };
+  // Two workers cap provider/media traffic; the six original rows keep their order.
+  const worker = async () => {
+    while (cursor < inputs.length && isCurrent()) {
+      const position = cursor++;
+      results[position] = await prepare(inputs[position]);
+    }
+  };
+  await waitForPromiseWithTimeout(Promise.all([worker(), worker()]), 18000, null);
+  if (!sessionIsCurrent()) return { ok: false, reason: "canceled", results: [] };
+  return { ok: true, results: inputs.map((item, position) => results[position] || { item, status: "unconfirmed" }) };
+}
+
+function waitForWeeklyPreviewMedia(track, isCurrent, timeoutMs = 5000) {
+  return new Promise(resolve => {
+    let settled = false;
+    const events = ["loadeddata", "canplay", "error", "abort", "emptied"];
+    const finish = ready => {
+      if (settled) return;
+      settled = true;
+      window.clearTimeout(timer);
+      for (const event of events) trackPreview?.removeEventListener(event, check);
+      resolve(ready);
+    };
+    const check = () => {
+      if (!isCurrent() || !trackPreviewElementMatchesTrack(track) || trackPreview?.error) return finish(false);
+      if (Number(trackPreview.readyState) >= 2 && Number(trackPreview.duration) > 0) finish(true);
+    };
+    const timer = window.setTimeout(() => finish(false), timeoutMs);
+    for (const event of events) trackPreview?.addEventListener(event, check);
+    check();
+  });
+}
+
+async function openWeeklyEditionTrack(item = {}, context = {}) {
+  if (recommendationRunBusy || swipeFeedbackBusy || firstRecommendationBusy) return { ok: false, reason: "busy" };
+  if (!item.artist || !item.title || !item.style) return { ok: false, reason: "unavailable" };
+  const profileKey = sessionProfileKey();
+  const generation = recommendationSessionGeneration;
+  const previousTrack = currentRecommendation;
+  const previousTab = currentActiveAppTabName();
+  const stillCurrent = () => recommendationSessionIsCurrent(generation) && profileKey === sessionProfileKey() && previousTrack === currentRecommendation && previousTab === currentActiveAppTabName() && context.isCurrent?.() !== false;
+  recommendationRunBusy = true;
+  prepareExplicitPreviewAudio();
+  try {
+    // Complete exact resolution before presenting anything. A detached fast-mode
+    // retry cannot determine whether this edition's listening session succeeded.
+    const prepared = await prepareWeeklyEditionTracks([item], { isCurrent: stillCurrent });
+    if (!stillCurrent()) return { ok: false, reason: "canceled" };
+    const key = weeklyEditionItemKey(item);
+    const track = prepared.results?.[0]?.status === "playable" ? weeklyEditionPreviewCache.get(key)?.track : null;
+    if (!track) return { ok: false, reason: "unavailable" };
+    stopAllActivePlayback({ reason: "weekly_edition_track" });
+    restoreRecommendationSurfaceSnapshot({ track, prefs: { style: track.style }, discovery: null }, { restartPreview: false, exactEdition: true });
+    const playerIsCurrent = () => recommendationSessionIsCurrent(generation) && profileKey === sessionProfileKey() && currentRecommendation === track && context.isCurrent?.() !== false;
+    const rendered = await renderPreview(track, { fast: true, exactRecordingOnly: true, deferRetry: false });
+    const playable = rendered && await waitForWeeklyPreviewMedia(track, playerIsCurrent);
+    if (!playerIsCurrent()) return { ok: false, reason: "canceled" };
+    if (!playable) {
+      weeklyEditionPreviewCache.delete(key);
+      return { ok: false, reason: "unavailable" };
+    }
+    firstRecommendationCompleted = true;
+    markRecommendationPresented(track);
+    updateStats();
+    trackRecommendationEvent("weekly_track_opened", track, lastPrefs || {}, { source: "weekly_recommends", edition: context.edition || "", position: context.position || 0 });
+    return { ok: Boolean(playable), reason: playable ? "" : "unavailable" };
+  } catch (_) {
+    return { ok: false, reason: "unavailable" };
+  } finally {
+    if (recommendationSessionIsCurrent(generation)) recommendationRunBusy = false;
+  }
+}
+
+async function openSavedLibraryTrack(entry, button) {
+  if (recommendationRunBusy || swipeFeedbackBusy || firstRecommendationBusy) {
+    setLibraryReplayStatus("busy");
+    return;
+  }
+  const profileKey = sessionProfileKey();
+  const sessionGeneration = recommendationSessionGeneration;
+  const previousTrack = currentRecommendation;
+  const previousTab = currentActiveAppTabName();
+  const isCurrent = () => recommendationSessionIsCurrent(sessionGeneration) && profileKey === sessionProfileKey() &&
+    previousTrack === currentRecommendation && previousTab === currentActiveAppTabName();
+  recommendationRunBusy = true;
+  button.disabled = true;
+  button.setAttribute?.("aria-busy", "true");
+  button.textContent = discoveryExperienceCopy().opening;
+  setLibraryReplayStatus("loading", entry);
+  prepareExplicitPreviewAudio();
+  try {
+    const found = await resolveCatalogReplayTrack(entry);
+    if (!isCurrent()) return;
+    if (!found) {
+      setLibraryReplayStatus("error");
+      showToast(discoveryExperienceCopy().unavailable);
+      return;
+    }
+    const track = prepareCatalogReplayTrack(found, entry.recordingId);
+    const recordingId = catalogRecordingPlayback.get(track);
+    const savedIndex = likedTrackHistory.indexOf(entry);
+    if (savedIndex >= 0 && recordingId && !entry.recordingId) {
+      likedTrackHistory[savedIndex] = { ...entry, recordingId };
+      saveProgress();
+      queueSocialSync("saved_recording_identity");
+    }
+    stopAllActivePlayback({ reason: "saved_library_replay" });
+    setActiveAppTab("discover");
+    restoreRecommendationSurfaceSnapshot({ track, prefs: { style: track.style }, discovery: null });
+    setLibraryReplayStatus("ready");
+    trackRecommendationEvent("saved_track_replayed", track, lastPrefs || {}, { source: "library" });
+    document.getElementById("swipeStartPanel")?.scrollIntoView({ block: "start", behavior: "auto" });
+  } catch (_) {
+    if (isCurrent()) {
+      setLibraryReplayStatus("error");
+      showToast(discoveryExperienceCopy().unavailable);
+    }
+  } finally {
+    if (recommendationSessionIsCurrent(sessionGeneration)) recommendationRunBusy = false;
+    button.disabled = false;
+    button.removeAttribute?.("aria-busy");
+    button.textContent = discoveryExperienceCopy().play;
+  }
+}
+
 function renderLikedTrackHistory() {
   if (!summaryLikedTracksList) return;
+  renderLibraryControls();
   summaryLikedTracksList.innerHTML = "";
   if (summaryLikedTracksClearBtn) summaryLikedTracksClearBtn.disabled = likedTrackHistory.length <= 0;
 
+  const countLabel = document.getElementById("libraryLikedCount");
+  if (countLabel) countLabel.textContent = "";
   if (!likedTrackHistory.length) {
     const empty = document.createElement("p");
     empty.className = "liked-track-empty muted";
@@ -58294,7 +61984,16 @@ function renderLikedTrackHistory() {
     return;
   }
 
-  likedTrackHistory.slice(0, LIKED_TRACK_HISTORY_LIMIT).forEach((entry) => {
+  const visibleEntries = selectLibraryTracks(likedTrackHistory);
+  const count = document.getElementById("libraryLikedCount");
+  if (count) count.textContent = discoveryExperienceCopy().count(visibleEntries.length, likedTrackHistory.length);
+  if (!visibleEntries.length) {
+    const empty = document.createElement("p");
+    empty.className = "liked-track-empty muted";
+    empty.textContent = discoveryExperienceCopy().empty;
+    summaryLikedTracksList.appendChild(empty);
+  }
+  visibleEntries.slice(0, LIKED_TRACK_HISTORY_LIMIT).forEach((entry) => {
     const item = document.createElement("article");
     item.className = "liked-track-item";
 
@@ -58318,6 +62017,19 @@ function renderLikedTrackHistory() {
 
     const actions = document.createElement("div");
     actions.className = "liked-track-actions";
+    const play = document.createElement("button");
+    play.type = "button";
+    play.className = "library-play";
+    play.textContent = discoveryExperienceCopy().play;
+    play.setAttribute("aria-label", `${discoveryExperienceCopy().play}: ${entry.song}, ${entry.artist}`);
+    play.addEventListener("click", () => void openSavedLibraryTrack(entry, play));
+    actions.appendChild(play);
+    const share = document.createElement("button");
+    share.type = "button";
+    share.textContent = webDiscoveryCopy().share;
+    share.setAttribute("aria-label", `${webDiscoveryCopy().share}: ${entry.song}, ${entry.artist}`);
+    share.addEventListener("click", () => void shareCatalogTrack(entry, share));
+    actions.appendChild(share);
     [
       { label: t("summaryLikedTrackOpenSpotify"), url: entry.spotifyUrl },
       { label: t("summaryLikedTrackOpenYoutube"), url: entry.youtubeUrl },
@@ -58354,9 +62066,12 @@ function renderLikedTrackHistory() {
 function removeLikedTrackFromHistory(trackKey = "", options = {}) {
   const normalizedKey = normalize(trackKey || "");
   if (!normalizedKey) return false;
+  const removed = likedTrackHistory.find(entry => likedTrackKeyFromEntry(entry) === normalizedKey);
   const before = likedTrackHistory.length;
   likedTrackHistory = likedTrackHistory.filter((entry) => likedTrackKeyFromEntry(entry) !== normalizedKey);
   if (likedTrackHistory.length === before) return false;
+  if (options.save !== false) rememberLibraryRemoval(removed);
+  if (options.save !== false && !options.silent) offerLibraryRemovalUndo([removed], "liked");
   if (options.render !== false) renderLikedTrackHistory();
   if (options.render !== false) renderWeeklyHighlights();
   if (options.save !== false) saveProgress();
@@ -58365,13 +62080,17 @@ function removeLikedTrackFromHistory(trackKey = "", options = {}) {
 }
 
 function clearLikedTrackHistory() {
-  if (!likedTrackHistory.length) return;
+  if (!likedTrackHistory.length || !confirmLibraryClear("liked", likedTrackHistory.length)) return false;
+  const removed = [...likedTrackHistory];
+  likedTrackHistory.forEach(rememberLibraryRemoval);
   likedTrackHistory = [];
+  offerLibraryRemovalUndo(removed, "liked");
   renderLikedTrackHistory();
   renderWeeklyHighlights();
   saveProgress();
   queueSocialSync("profile");
   showToast(t("summaryLikedTracksCleared"));
+  return true;
 }
 
 function dislikedTrackDateLabel(value = "") {
@@ -58386,9 +62105,12 @@ function dislikedTrackDateLabel(value = "") {
 
 function renderDislikedTrackHistory() {
   if (!summaryDislikedTracksList) return;
+  renderLibraryControls();
   summaryDislikedTracksList.innerHTML = "";
   if (summaryDislikedTracksClearBtn) summaryDislikedTracksClearBtn.disabled = dislikedTrackHistory.length <= 0;
 
+  const countLabel = document.getElementById("libraryDislikedCount");
+  if (countLabel) countLabel.textContent = "";
   if (!dislikedTrackHistory.length) {
     const empty = document.createElement("p");
     empty.className = "liked-track-empty muted";
@@ -58397,7 +62119,16 @@ function renderDislikedTrackHistory() {
     return;
   }
 
-  dislikedTrackHistory.slice(0, LIKED_TRACK_HISTORY_LIMIT).forEach((entry) => {
+  const visibleEntries = selectLibraryTracks(dislikedTrackHistory);
+  const count = document.getElementById("libraryDislikedCount");
+  if (count) count.textContent = discoveryExperienceCopy().count(visibleEntries.length, dislikedTrackHistory.length);
+  if (!visibleEntries.length) {
+    const empty = document.createElement("p");
+    empty.className = "liked-track-empty muted";
+    empty.textContent = discoveryExperienceCopy().empty;
+    summaryDislikedTracksList.appendChild(empty);
+  }
+  visibleEntries.slice(0, LIKED_TRACK_HISTORY_LIMIT).forEach((entry) => {
     const item = document.createElement("article");
     item.className = "liked-track-item is-disliked";
 
@@ -58418,6 +62149,15 @@ function renderDislikedTrackHistory() {
     saved.className = "liked-track-date";
     saved.textContent = dislikedTrackDateLabel(entry.likedAt);
     body.appendChild(saved);
+
+    const reason = document.createElement("span");
+    reason.className = "library-dismiss-reason";
+    reason.textContent = entry.source === "unheard_pass"
+      ? sonicTinyCopy("Pulou sem ouvir", "Skipped without listening", "Saltó sin escuchar")
+      : ["preview_issue", "preview_issue_button"].includes(entry.source)
+        ? sonicTinyCopy("Problema no áudio", "Audio problem", "Problema de audio")
+        : sonicTinyCopy("Não curti", "Disliked", "No me gustó");
+    body.appendChild(reason);
 
     const actions = document.createElement("div");
     actions.className = "liked-track-actions";
@@ -58457,9 +62197,12 @@ function renderDislikedTrackHistory() {
 function removeDislikedTrackFromHistory(trackKey = "", options = {}) {
   const normalizedKey = normalize(trackKey || "");
   if (!normalizedKey) return false;
+  const removed = dislikedTrackHistory.find(entry => likedTrackKeyFromEntry(entry) === normalizedKey);
   const before = dislikedTrackHistory.length;
   dislikedTrackHistory = dislikedTrackHistory.filter((entry) => likedTrackKeyFromEntry(entry) !== normalizedKey);
   if (dislikedTrackHistory.length === before) return false;
+  if (options.save !== false) rememberLibraryRemoval(removed);
+  if (options.save !== false && !options.silent) offerLibraryRemovalUndo([removed], "disliked");
   if (options.render !== false) renderDislikedTrackHistory();
   if (options.render !== false) renderWeeklyHighlights();
   if (options.save !== false) saveProgress();
@@ -58468,12 +62211,16 @@ function removeDislikedTrackFromHistory(trackKey = "", options = {}) {
 }
 
 function clearDislikedTrackHistory() {
-  if (!dislikedTrackHistory.length) return;
+  if (!dislikedTrackHistory.length || !confirmLibraryClear("disliked", dislikedTrackHistory.length)) return false;
+  const removed = [...dislikedTrackHistory];
+  dislikedTrackHistory.forEach(rememberLibraryRemoval);
   dislikedTrackHistory = [];
+  offerLibraryRemovalUndo(removed, "disliked");
   renderDislikedTrackHistory();
   renderWeeklyHighlights();
   saveProgress();
   showToast(t("summaryDislikedTracksCleared"));
+  return true;
 }
 
 function socialStandbyMessage() {
@@ -58489,6 +62236,23 @@ function socialSetStatus(message = "", tone = "") {
 }
 
 function socialStoreSession(session = null) {
+  if (socialState.session?.user?.id !== session?.user?.id) {
+    resetLibrarySyncState();
+    socialProfileIdentityHydration = null;
+    socialState.profile = null;
+    socialState.profileAvatarUrl = "";
+    socialCommentsState.loadToken += 1;
+    socialCommentsState.comments = [];
+    socialCommentsState.targetReaction = null;
+    socialCommentsState.error = "";
+    socialCommentsState.loading = false;
+    socialCommentsState.submitting = false;
+    socialCommentsState.liking = false;
+    editingSocialCommentId = "";
+    editingSocialCommentDraft = null; pendingSocialCommentRequest = null;
+    ugcBlockedUserIds = new Set();
+    if (socialCommentsInput) socialCommentsInput.value = "";
+  }
   socialState.session = session || null;
   if (!session) resetAdminAccessState();
   try {
@@ -58497,6 +62261,10 @@ function socialStoreSession(session = null) {
   } catch (error) {
     console.warn("Social session storage unavailable", error);
   }
+  if (typeof window.CustomEvent === "function") {
+    window.dispatchEvent(new window.CustomEvent("sonic:online-session-changed"));
+  }
+
 }
 
 function socialLoadStoredSession() {
@@ -58531,6 +62299,9 @@ function socialStoredRefreshToken(session = socialState.session) {
 }
 
 async function socialRefreshSession(options = {}) {
+  let invalidSession = false;
+  const originalUserId = socialState.session?.user?.id;
+  const originalAccessToken = socialState.session?.access_token;
   if (!socialConfigReady()) return false;
   const refreshToken = socialStoredRefreshToken();
   if (!refreshToken) {
@@ -58543,6 +62314,7 @@ async function socialRefreshSession(options = {}) {
       headers: socialHeaders({ auth: false }),
       body: JSON.stringify({ refresh_token: refreshToken })
     });
+    if (originalUserId !== socialState.session?.user?.id || originalAccessToken !== socialState.session?.access_token) return false;
     const text = await response.text();
     let payload = null;
     if (text) {
@@ -58553,6 +62325,7 @@ async function socialRefreshSession(options = {}) {
       }
     }
     if (!response.ok) {
+      invalidSession = [400, 401, 403].includes(response.status);
       const detail = payload?.msg || payload?.message || payload?.error_description || payload?.error || response.statusText;
       throw new Error(String(detail || sonicTinyCopy(
         "Não consegui renovar a sessão.",
@@ -58576,11 +62349,12 @@ async function socialRefreshSession(options = {}) {
     if (!nextSession.access_token || !nextSession.user?.id) {
       throw new Error("Sessão Supabase incompleta.");
     }
+    if (originalUserId !== socialState.session?.user?.id || originalAccessToken !== socialState.session?.access_token) return false;
     socialStoreSession(nextSession);
     return true;
   } catch (error) {
     console.warn("Could not refresh social session", error);
-    if (options.clearOnFailure) socialStoreSession(null);
+    if (options.clearOnFailure && invalidSession && originalUserId === socialState.session?.user?.id && originalAccessToken === socialState.session?.access_token) socialStoreSession(null);
     return false;
   }
 }
@@ -58607,6 +62381,10 @@ function socialAuthRedirectUrl() {
       if (isSupportedLanguage(lang)) url.searchParams.set("lang", lang);
       const tab = safeAppTabName(currentActiveAppTabName());
       if (tab && tab !== "discover") url.searchParams.set("tab", tab);
+      const incoming = new URLSearchParams(window.location.search || "");
+      for (const [key, pattern] of [["profile", /^[a-z0-9][a-z0-9_]{2,29}$/], ["video", /^[A-Za-z0-9_-]{11}$/], ["track", /^[a-z0-9_ ]{1,300}$/], ["style", /^[a-z0-9_]{1,80}$/]]) {
+        const value = incoming.get(key); if (value && pattern.test(value)) url.searchParams.set(key, value);
+      }
       return url.toString();
     }
   } catch (error) {
@@ -58731,6 +62509,7 @@ function handleSocialOAuthNavigationFailure(error = null, provider = pendingSoci
 }
 
 function startSocialOAuthNavigation(url = "", provider = pendingSocialOAuthProvider || "google") {
+  capturePendingLocalLibraryTransfer();
   const cleanUrl = String(url || "").trim();
   if (!cleanUrl) return false;
   pendingSocialOAuthProvider = provider || "google";
@@ -58899,30 +62678,31 @@ function socialHeaders({ auth = true, prefer = "" } = {}) {
 async function socialRequest(path, options = {}) {
   if (!socialConfigReady()) throw new Error("Supabase social ainda não está configurado.");
   if (options.auth !== false && socialState.session?.access_token) {
-    await ensureFreshSocialSession({ clearOnFailure: true });
+    const userId = socialState.session.user?.id;
+    const fresh = await ensureFreshSocialSession({ clearOnFailure: true });
+    if (!fresh || userId !== socialState.session?.user?.id) throw new Error("session_changed_or_expired");
   }
-  const response = await fetch(socialApiUrl(path), {
-    method: options.method || "GET",
-    headers: {
-      ...socialHeaders({ auth: options.auth !== false, prefer: options.prefer || "" }),
-      ...(options.headers || {})
-    },
-    body: options.body === undefined ? undefined : JSON.stringify(options.body)
-  });
-  const text = await response.text();
-  let payload = null;
-  if (text) {
-    try {
-      payload = JSON.parse(text);
-    } catch {
-      payload = text;
+  const nativeTimeout = typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function";
+  const controller = !nativeTimeout && typeof AbortController === "function" ? new AbortController() : null;
+  const timeout = controller ? setTimeout(() => controller.abort(), 15000) : 0;
+  try {
+    const response = await fetch(socialApiUrl(path), {
+      signal: nativeTimeout ? AbortSignal.timeout(15000) : controller?.signal,
+      method: options.method || "GET",
+      headers: { ...socialHeaders({ auth: options.auth !== false, prefer: options.prefer || "" }), ...(options.headers || {}) },
+      body: options.body === undefined ? undefined : JSON.stringify(options.body)
+    });
+    const text = await response.text();
+    let payload = null;
+    if (text) { try { payload = JSON.parse(text); } catch { payload = text; } }
+    if (!response.ok) {
+      const detail = payload?.msg || payload?.message || payload?.error_description || payload?.error || response.statusText;
+      throw new Error(String(detail || "Falha no Supabase."));
     }
+    return payload;
+  } finally {
+    if (timeout) clearTimeout(timeout);
   }
-  if (!response.ok) {
-    const detail = payload?.msg || payload?.message || payload?.error_description || payload?.error || response.statusText;
-    throw new Error(String(detail || "Falha no Supabase."));
-  }
-  return payload;
 }
 
 async function socialFetchAuthUser(accessToken = "") {
@@ -59016,6 +62796,9 @@ async function socialExchangeAuthCodeForSession(authCode = "") {
 function socialParamsIncludeAuthSignal(params) {
   return Boolean(
     params?.has("access_token") ||
+      params?.has("refresh_token") ||
+      params?.has("provider_token") ||
+      params?.has("provider_refresh_token") ||
       params?.has("error") ||
       params?.has("error_code") ||
       params?.has("error_description") ||
@@ -59037,7 +62820,7 @@ function socialAuthParamsFromUrlString(value = "") {
       if (socialParamsIncludeAuthSignal(searchParams)) return searchParams;
     }
   } catch (error) {
-    console.warn("Could not parse social auth URL", error);
+    console.warn("Could not parse social auth URL");
   }
   return null;
 }
@@ -59058,7 +62841,7 @@ function socialAuthHashParams() {
     }
     return null;
   } catch (error) {
-    console.warn("Could not parse social auth redirect", error);
+    console.warn("Could not parse social auth redirect");
     return null;
   }
 }
@@ -59070,13 +62853,20 @@ function hasPendingSocialAuthRedirect() {
 function socialClearAuthHash() {
   try {
     if (window.history?.replaceState) {
-      const params = new URLSearchParams(window.location.search || "");
-      ["access_token", "refresh_token", "expires_in", "token_type", "type", "provider_token", "provider_refresh_token", "error", "error_code", "error_description", "code", "state"].forEach((key) => params.delete(key));
-      const search = params.toString();
-      window.history.replaceState(null, document.title, `${window.location.pathname}${search ? `?${search}` : ""}`);
+      const url = new URL(window.location.href);
+      const authKeys = ["access_token", "refresh_token", "expires_in", "expires_at", "token_type", "type", "provider_token", "provider_refresh_token", "error", "error_code", "error_description", "code", "state"];
+      authKeys.forEach(key => url.searchParams.delete(key));
+      if (url.hash.length > 1) {
+        const hashParams = new URLSearchParams(url.hash.slice(1));
+        if (socialParamsIncludeAuthSignal(hashParams)) {
+          authKeys.forEach(key => hashParams.delete(key));
+          url.hash = hashParams.toString();
+        }
+      }
+      window.history.replaceState(window.history.state, document.title, `${url.pathname}${url.search}${url.hash}`);
     }
   } catch (error) {
-    console.warn("Could not clear social auth hash", error);
+    console.warn("Could not clear social auth hash");
   }
 }
 
@@ -59084,6 +62874,9 @@ async function socialHandleAuthRedirect() {
   const params = socialAuthHashParams();
   if (!params || !socialConfigReady()) return false;
   const returnTab = requestedAppTabFromUrl("discover");
+  // Keep the consumed values in this local snapshot while optional profile and
+  // library requests run. They no longer belong in the address bar/history.
+  socialClearAuthHash();
   const redirectError = [params.get("error_code"), params.get("error_description") || params.get("error")]
     .filter(Boolean)
     .join(" ");
@@ -59108,7 +62901,7 @@ async function socialHandleAuthRedirect() {
       socialSetStatus(sonicTinyCopy("Perfil conectado.", "Profile connected.", "Perfil conectado."), "ok");
       await continueWithOnlineSocialSession({ sync: false, showGuide: false, targetTab: returnTab });
     } catch (error) {
-      console.warn("Could not exchange social auth code", error);
+      console.warn("Could not exchange social auth code");
       const message = sonicTinyCopy(
         `Recebi o login, mas não consegui criar a sessão: ${socialFriendlyAuthError(error.message)} Tente entrar de novo.`,
         `I received the sign-in, but could not create the session: ${socialFriendlyAuthError(error.message)} Try signing in again.`,
@@ -59154,7 +62947,7 @@ async function socialHandleAuthRedirect() {
     socialSetStatus(sonicTinyCopy("Perfil conectado.", "Profile connected.", "Perfil conectado."), "ok");
     await continueWithOnlineSocialSession({ sync: false, showGuide: false, targetTab: returnTab });
   } catch (error) {
-    console.warn("Could not finish social auth redirect", error);
+    console.warn("Could not finish social auth redirect");
     const message = sonicTinyCopy(
       `Recebi o login, mas não consegui conectar automaticamente: ${socialFriendlyAuthError(error.message)} Tente entrar de novo.`,
       `I received the sign-in, but could not connect automatically: ${socialFriendlyAuthError(error.message)} Try signing in again.`,
@@ -59210,6 +63003,51 @@ function setupNativeSocialAuthBridge() {
   }
 }
 
+function socialProfileResponseCanApply(profile) {
+  const userId = socialState.session?.user?.id;
+  if (!profile?.id || profile.id !== userId || !librarySessionMatchesOnlineAccount()) return false;
+  const current = socialState.profile?.id === userId ? socialState.profile : null;
+  const currentStamp = Date.parse(current?.updated_at || "");
+  const incomingStamp = Date.parse(profile.updated_at || "");
+  return !Number.isFinite(currentStamp) || (Number.isFinite(incomingStamp) && incomingStamp >= currentStamp);
+}
+
+function mountUserProfileIfEnabled() {
+  if (window.SonicReleaseFlags?.publicProfiles !== true || userProfileController) return;
+  userProfileController = window.SonicUserProfile?.mount(document.getElementById("userProfileCard"), {
+    session: () => socialState.session,
+    freshSession: async () => {
+      await ensureFreshSocialSession({ clearOnFailure: false });
+      if (authHasOnlineSession()) {
+        ensureOnlineSocialUserSession();
+        await hydrateSocialProfileIdentity();
+      }
+      return authHasOnlineSession() ? socialState.session : null;
+    },
+    endpoint: () => resolveAppApiUrl("/api/user-profile"),
+    language: () => currentLanguage,
+    suggestName: () => socialSuggestedDisplayName(),
+    suggestUsername: () => socialCleanUsername(socialSuggestedUsername()).slice(0, 30),
+    styleLabel: styleLabelByValue,
+    styles: () => Object.keys(STYLE_BPM_RULES).sort((a, b) => styleLabelByValue(a).localeCompare(styleLabelByValue(b))),
+    signOut: () => void socialSignOut(),
+    signIn: () => void showAuthScreen(),
+    onLoaded: (profile, avatarUrl) => {
+      if (!socialProfileResponseCanApply(profile)) return;
+      socialState.profile = { ...socialState.profile, ...profile };
+      socialState.profileAvatarUrl = avatarUrl;
+      renderSocialCommentsPanel();
+    },
+    onSaved: (profile, avatarUrl) => {
+      if (!socialProfileResponseCanApply(profile)) return;
+      socialState.profile = { ...socialState.profile, ...profile };
+      socialState.profileAvatarUrl = avatarUrl;
+      hydrateSocialProfileInputs(socialState.profile);
+      renderSocialUi({ preserveStatus: true });
+    }
+  }) || null;
+}
+
 async function fetchSocialConfig() {
   if (shouldHideSocialLoginForAppStore()) {
     socialState.config = null;
@@ -59220,16 +63058,21 @@ async function fetchSocialConfig() {
   try {
     const endpoint = resolveAppApiEndpoint(SOCIAL_CONFIG_ENDPOINT);
     if (!endpoint) throw new Error("social_config_endpoint_unavailable");
-    const response = await fetch(endpoint, { cache: "no-store" });
+    const response = await fetchWithTimeout(endpoint, { cache: "no-store" }, 10000);
     const config = await response.json();
     socialState.config = config || null;
     socialState.enabled = Boolean(config?.enabled && config?.supabaseUrl && config?.supabaseAnonKey);
     socialState.ready = true;
+    window.SonicConfigureSocialRelease?.(socialState.enabled ? config.features || {} : {});
+    mountUserProfileIfEnabled();
+    renderSocialCommentsPanel();
+    openSharedSocialVideo();
     return config;
   } catch (error) {
     console.warn("Could not load social config", error);
     socialState.ready = true;
     socialState.enabled = false;
+    window.SonicConfigureSocialRelease?.({});
     return null;
   }
 }
@@ -59258,32 +63101,53 @@ function socialSessionEmail() {
   ).trim();
 }
 
+function socialPublicIdentityText(value = "") {
+  const text = String(value || "").replace(/[\u0000-\u001f\u007f]/g, "").trim().slice(0, 80);
+  return text.includes("@") || /^https?:\/\//i.test(text) ? "" : text;
+}
+
+function socialDefaultIdentityName(value = "") {
+  return !value || /^(sonic[ _]listener|sonic[ _]user|google user|apple user)$/i.test(String(value).trim());
+}
+
+function socialSafeAvatarUrl(value = "") {
+  try {
+    const url = new URL(String(value || ""));
+    return ["https:", "http:"].includes(url.protocol) && !url.username && !url.password ? url.href : "";
+  } catch (_) { return ""; }
+}
+
 function socialSuggestedUsername() {
-  const session = normalizeUserSession(currentAuthUser);
   const metadata = socialSessionMetadata();
-  const emailPrefix = socialSessionEmail().split("@")[0] || "";
-  return socialCleanUsername(
-    metadata.username ||
-      metadata.display_name ||
-      metadata.name ||
-      session.username ||
-      emailPrefix ||
-      "sonic_user"
-  ) || "sonic_user";
+  const name = [metadata.username, metadata.display_name, metadata.full_name, metadata.name]
+    .map(socialPublicIdentityText).find(value => value && !socialDefaultIdentityName(value));
+  return socialCleanUsername(name || "sonic_user") || "sonic_user";
 }
 
 function socialSuggestedDisplayName() {
-  const session = normalizeUserSession(currentAuthUser);
   const metadata = socialSessionMetadata();
-  const emailPrefix = socialSessionEmail().split("@")[0] || "";
-  return String(
-    metadata.display_name ||
-      metadata.full_name ||
-      metadata.name ||
-      session.username ||
-      emailPrefix ||
-      "Sonic listener"
-  ).trim();
+  return [metadata.display_name, metadata.full_name, metadata.name]
+    .map(socialPublicIdentityText).find(value => value && !socialDefaultIdentityName(value)) || "Sonic listener";
+}
+
+function socialCurrentPublicIdentity() {
+  const userId = socialState.session?.user?.id;
+  if (!userId || !librarySessionMatchesOnlineAccount()) return { username: "", displayName: "Sonic listener", avatarUrl: "" };
+  const profile = socialState.profile?.id === userId ? socialState.profile : null;
+  const profileName = socialPublicIdentityText(profile?.display_name || profile?.displayName);
+  const profileUsername = socialPublicIdentityText(profile?.username);
+  const preserveName = profileName && (profile?.profile_public === true || !socialDefaultIdentityName(profileName));
+  const preserveUsername = profileUsername && (profile?.profile_public === true || profileUsername !== "sonic_user");
+  const metadata = socialSessionMetadata();
+  const avatarUrl = profile?.avatar_customized || profile?.avatar_path
+    ? (profile.avatar_path ? socialSafeAvatarUrl(socialState.profileAvatarUrl) : "")
+    : socialSafeAvatarUrl(profile?.avatar_url || profile?.avatarUrl || (profile ? socialState.profileAvatarUrl : "")) || socialSafeAvatarUrl(metadata.avatar_url || metadata.picture);
+  const suggestedName = socialSuggestedDisplayName();
+  return {
+    username: socialCleanUsername(preserveUsername ? profileUsername : socialSuggestedUsername()),
+    displayName: preserveName ? profileName : socialDefaultIdentityName(suggestedName) ? sonicTinyCopy("Você", "You", "Tú") : suggestedName,
+    avatarUrl
+  };
 }
 
 function socialTopStyleValues(limit = 5) {
@@ -59299,25 +63163,14 @@ function socialTopStyleValues(limit = 5) {
 }
 
 function socialCurrentProfilePayload() {
+  if (!librarySessionMatchesOnlineAccount()) return null;
   const session = socialState.session;
   const userId = session?.user?.id;
   if (!userId) return null;
-  const suggestedUsername = socialSuggestedUsername();
-  const suggestedDisplayName = socialSuggestedDisplayName();
-  const profileUsername = socialCleanUsername(socialState.profile?.username || "");
-  const inputUsername = socialCleanUsername(socialUsernameInput?.value || "");
-  const profileDisplayName = String(socialState.profile?.display_name || "").trim();
-  const inputDisplayName = String(socialDisplayNameInput?.value || "").trim();
-  const profileUsesDefaultName = !profileDisplayName || profileDisplayName === "Sonic listener";
-  const profileUsesDefaultUsername = !profileUsername || profileUsername === "sonic_user";
-  const inputUsesDefaultName = !inputDisplayName || inputDisplayName === "Sonic listener";
-  const inputUsesDefaultUsername = !inputUsername || inputUsername === "sonic_user";
-  const username = profileUsesDefaultUsername
-    ? (!inputUsesDefaultUsername ? inputUsername : (suggestedUsername || profileUsername || "sonic_user"))
-    : profileUsername;
-  const displayName = profileUsesDefaultName
-    ? (!inputUsesDefaultName ? inputDisplayName : (suggestedDisplayName || profileDisplayName || username))
-    : profileDisplayName;
+  const profile = socialState.profile?.id === userId ? socialState.profile : null;
+  const { username } = socialCurrentPublicIdentity();
+  const profileName = socialPublicIdentityText(profile?.display_name);
+  const displayName = profileName && (profile?.profile_public === true || !socialDefaultIdentityName(profileName)) ? profileName : socialSuggestedDisplayName();
   const favoriteStyles = socialTopStyleValues(6);
   const universeWeights = musicUniverseWeightsFromHistory(likedTrackHistory);
   const primaryUniverse = Object.entries(universeWeights)
@@ -59326,8 +63179,11 @@ function socialCurrentProfilePayload() {
     id: userId,
     username,
     display_name: displayName,
-    avatar_url: normalizeUserSession(currentAuthUser).avatar || socialState.profile?.avatar_url || null,
-    bio: socialState.profile?.bio || "",
+    // A custom photo/removal is deliberate; OAuth sync must never overwrite it.
+    avatar_url: profile?.avatar_customized
+      ? null
+      : profile?.avatar_url || null,
+    bio: profile?.bio || "",
     favorite_styles: favoriteStyles,
     liked_track_count: likedTrackHistory.length,
     sonic_dna: {
@@ -59345,9 +63201,10 @@ function socialCurrentProfilePayload() {
 }
 
 function socialTrackRowsForSync() {
+  if (!librarySessionMatchesOnlineAccount()) return [];
   const userId = socialState.session?.user?.id;
   if (!userId) return [];
-  return likedTrackHistory.slice(0, SOCIAL_SYNC_LIMIT).map((entry) => ({
+  return likedTrackHistory.map((entry) => ({
     user_id: userId,
     target_type: "track",
     target_key: likedTrackKeyFromEntry(entry),
@@ -59358,11 +63215,15 @@ function socialTrackRowsForSync() {
     metadata: {
       universe: musicUniverseOfTrack(entry),
       bpm: entry.bpm || "",
+      ...(tempoAffinityExactBpm(entry) ? { bpmExact: tempoAffinityExactBpm(entry) } : {}),
       energy: entry.energy || "",
       label: entry.label || "",
       spotifyUrl: entry.spotifyUrl || "",
       youtubeUrl: entry.youtubeUrl || "",
       soundcloudUrl: entry.soundcloudUrl || "",
+      recordingId: entry.recordingId || "",
+      isrc: entry.isrc || "",
+      recordingMusicBrainzId: entry.recordingMusicBrainzId || "",
       likedAt: entry.likedAt || ""
     },
     created_at: entry.likedAt || new Date().toISOString()
@@ -59370,9 +63231,10 @@ function socialTrackRowsForSync() {
 }
 
 function socialDislikedTrackRowsForSync() {
+  if (!librarySessionMatchesOnlineAccount()) return [];
   const userId = socialState.session?.user?.id;
   if (!userId) return [];
-  return dislikedTrackHistory.slice(0, SOCIAL_SYNC_LIMIT).map((entry) => ({
+  return dislikedTrackHistory.map((entry) => ({
     user_id: userId,
     target_key: likedTrackKeyFromEntry(entry),
     sentiment: "disliked",
@@ -59384,11 +63246,15 @@ function socialDislikedTrackRowsForSync() {
     metadata: {
       universe: musicUniverseOfTrack(entry),
       bpm: entry.bpm || "",
+      ...(tempoAffinityExactBpm(entry) ? { bpmExact: tempoAffinityExactBpm(entry) } : {}),
       energy: entry.energy || "",
       label: entry.label || "",
       spotifyUrl: entry.spotifyUrl || "",
       youtubeUrl: entry.youtubeUrl || "",
       soundcloudUrl: entry.soundcloudUrl || "",
+      recordingId: entry.recordingId || "",
+      isrc: entry.isrc || "",
+      recordingMusicBrainzId: entry.recordingMusicBrainzId || "",
       dislikedAt: entry.likedAt || ""
     },
     first_seen_at: entry.likedAt || new Date().toISOString(),
@@ -59416,13 +63282,17 @@ function socialLikedTrackFromRow(row = {}) {
     style: row.style || metadata.style || "",
     universe: metadata.universe || "electronic",
     bpm: metadata.bpm || "",
+    bpmExact: metadata.bpmExact,
     energy: metadata.energy || "",
     label: metadata.label || "",
     spotifyUrl: metadata.spotifyUrl || "",
     youtubeUrl: metadata.youtubeUrl || "",
-    soundcloudUrl: metadata.soundcloudUrl || ""
+    soundcloudUrl: metadata.soundcloudUrl || "",
+    recordingId: metadata.recordingId || "",
+    isrc: metadata.isrc || "",
+    recordingMusicBrainzId: metadata.recordingMusicBrainzId || ""
   };
-  return likedTrackHistoryEntry(track, row.source || "cloud_like", metadata.likedAt || row.created_at || "");
+  return likedTrackHistoryEntry(track, row.source || "cloud_like", metadata.likedAt || row.created_at || row.first_seen_at || "");
 }
 
 function socialDislikedTrackFromRow(row = {}) {
@@ -59434,16 +63304,20 @@ function socialDislikedTrackFromRow(row = {}) {
     style: row.style || metadata.style || "",
     universe: metadata.universe || "electronic",
     bpm: metadata.bpm || "",
+    bpmExact: metadata.bpmExact,
     energy: metadata.energy || "",
     label: metadata.label || "",
     spotifyUrl: metadata.spotifyUrl || "",
     youtubeUrl: metadata.youtubeUrl || "",
-    soundcloudUrl: metadata.soundcloudUrl || ""
+    soundcloudUrl: metadata.soundcloudUrl || "",
+    recordingId: metadata.recordingId || "",
+    isrc: metadata.isrc || "",
+    recordingMusicBrainzId: metadata.recordingMusicBrainzId || ""
   };
   return likedTrackHistoryEntry(
     track,
     row.source || row.reason || "cloud_dislike",
-    metadata.dislikedAt || row.updated_at || row.first_seen_at || ""
+    metadata.removedAt || metadata.dislikedAt || row.updated_at || row.first_seen_at || ""
   );
 }
 
@@ -59465,6 +63339,7 @@ function applyCloudLikedTrackSignals(entries = []) {
       registerTrackPreferenceSignal(entry, 0.95);
     }
     if (trackKey) seenTrackKeysMemory.add(trackKey);
+    rememberRecordingIdentity(entry);
     registerDiscoveredArtist(entry.artist);
   });
   if (likedTrackHistory.length) {
@@ -59477,22 +63352,24 @@ function applyCloudDislikedTrackSignals(entries = []) {
   entries.forEach((entry) => {
     if (!entry) return;
     const trackKey = likedTrackKeyFromEntry(entry);
-    const trackTitle = normalizeTitle(entry.song || "");
-    ensureMapScoreAtLeast(adaptiveModel.dislikedStyles, entry.style, 1);
-    ensureMapScoreAtLeast(adaptiveModel.dislikedArtists, entry.artist, 1);
-    ensureMapScoreAtLeast(adaptiveModel.dislikedEnergies, entry.energy, 0.45);
+    if (isTasteDislike(entry)) {
+      ensureMapScoreAtLeast(adaptiveModel.dislikedStyles, entry.style, 1);
+      ensureMapScoreAtLeast(adaptiveModel.dislikedArtists, entry.artist, 1);
+      ensureMapScoreAtLeast(adaptiveModel.dislikedEnergies, entry.energy, 0.45);
+      if (trackKey) trackPreferenceSignals.set(trackKey, Math.min(-0.95, Number(trackPreferenceSignals.get(trackKey)) || 0));
+    }
     if (trackKey) {
       seenTrackKeysMemory.add(trackKey);
-      trackPreferenceSignals.set(trackKey, Math.min(-0.95, Number(trackPreferenceSignals.get(trackKey)) || 0));
     }
-    if (trackTitle) knownTrackTitlesMemory.add(trackTitle);
+
+    rememberRecordingIdentity(entry);
     registerSeenArtist(entry.artist);
   });
   if (entries.length) {
     userStats.skipped = Math.max(Number(userStats.skipped) || 0, dislikedTrackHistory.length);
     userStats.swipeTrainingSignals = Math.max(
       Number(userStats.swipeTrainingSignals) || 0,
-      likedTrackHistory.length + dislikedTrackHistory.length
+      likedTrackHistory.length + dislikedTrackHistory.filter(isTasteDislike).length
     );
   }
 }
@@ -59508,124 +63385,314 @@ function ensureOnlineSocialUserSession() {
   return true;
 }
 
+function resetLibrarySyncState() {
+  if (socialState.librarySyncOperation && socialState.librarySyncInProgress) socialState.busy = false;
+  socialState.librarySyncOperation = null;
+  socialState.librarySyncInProgress = false;
+  socialState.lastSyncAt = 0;
+  socialState.librarySyncPhase = "idle";
+  socialState.librarySyncedSignature = "";
+  socialState.librarySyncRequested = false;
+  if (socialState.syncTimer) clearTimeout(socialState.syncTimer);
+  socialState.syncTimer = null;
+}
+
+function libraryHistorySignature() {
+  return JSON.stringify([likedTrackHistory, dislikedTrackHistory, libraryRemovedTrackHistory].map(entries =>
+    entries.map(entry => [likedTrackKeyFromEntry(entry), entry.likedAt || "", entry.recordingId || ""]).sort((a, b) => a[0].localeCompare(b[0]))
+  ));
+}
+
+function librarySessionMatchesOnlineAccount() {
+  if (!socialState.session?.access_token || !socialState.session?.user?.id) return false;
+  const currentKey = sessionProfileKey(currentAuthUser);
+  const onlineKey = sessionProfileKey(onlineSocialUserSession());
+  return Boolean(currentKey && onlineKey && currentKey === onlineKey && isOnlineSocialMode(normalizeUserSession(currentAuthUser).mode));
+}
+
+function librarySessionIdentity() {
+  return `${socialState.session?.user?.id || ""}:${sessionProfileKey(currentAuthUser)}`;
+}
+
+function readPendingLocalLibraryTransfer() {
+  if (pendingLocalLibraryTransfer) return pendingLocalLibraryTransfer;
+  try {
+    const value = JSON.parse(sessionStorage.getItem(PENDING_LIBRARY_TRANSFER_STORAGE_KEY) || "null");
+    if (value?.version === 1 && Array.isArray(value.liked) && Array.isArray(value.disliked) && Array.isArray(value.removed)) pendingLocalLibraryTransfer = value;
+  } catch { /* Keep the in-memory copy when session storage is unavailable. */ }
+  return pendingLocalLibraryTransfer;
+}
+
+function storePendingLocalLibraryTransfer(value) {
+  pendingLocalLibraryTransfer = value;
+  try {
+    if (value) sessionStorage.setItem(PENDING_LIBRARY_TRANSFER_STORAGE_KEY, JSON.stringify(value));
+    else sessionStorage.removeItem(PENDING_LIBRARY_TRANSFER_STORAGE_KEY);
+  } catch { /* Never discard the only in-memory copy because storage failed. */ }
+}
+
+function capturePendingLocalLibraryTransfer() {
+  const source = normalizeUserSession(currentAuthUser);
+  if (!["guest", "visitor"].includes(source.mode) || (!likedTrackHistory.length && !dislikedTrackHistory.length && !libraryRemovedTrackHistory.length)) return;
+  const previous = readPendingLocalLibraryTransfer();
+  const unbound = previous?.targetProfileKey ? null : previous;
+  const queued = previous?.targetProfileKey ? [{ ...previous, queued: undefined }, ...(previous.queued || [])] : previous?.queued || [];
+  const merge = (older = [], newer = []) => {
+    const entries = new Map();
+    for (const item of [...older, ...newer]) {
+      const key = likedTrackKeyFromEntry(item);
+      if (key && (!entries.has(key) || (Date.parse(item.likedAt) || 0) >= (Date.parse(entries.get(key).likedAt) || 0))) entries.set(key, { ...item });
+    }
+    return Array.from(entries.values());
+  };
+  storePendingLocalLibraryTransfer({ version: 1, id: unbound?.id || `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`, targetProfileKey: "", createdAt: unbound?.createdAt || new Date().toISOString(), queued,
+    liked: merge(unbound?.liked, likedTrackHistory), disliked: merge(unbound?.disliked, dislikedTrackHistory), removed: merge(unbound?.removed, libraryRemovedTrackHistory) });
+}
+
+function bindPendingLibraryTransferToAccount() {
+  if (!librarySessionMatchesOnlineAccount()) return;
+  const pending = readPendingLocalLibraryTransfer();
+  if (pending && !pending.targetProfileKey) storePendingLocalLibraryTransfer({ ...pending, targetProfileKey: sessionProfileKey(currentAuthUser) });
+  renderPendingLibraryTransfer();
+}
+
+function renderPendingLibraryTransfer() {
+  const root = readPendingLocalLibraryTransfer();
+  const pending = root ? [root, ...(root.queued || [])].find(item => item.targetProfileKey === sessionProfileKey(currentAuthUser)) : null;
+  const available = Boolean(pending && librarySessionMatchesOnlineAccount());
+  if (libraryTransferPrompt) libraryTransferPrompt.hidden = !available;
+  if (libraryTransferHint && available) libraryTransferHint.textContent = sonicTinyCopy(
+    `${pending.liked.length} curtidas e ${pending.disliked.length} descartes da sessão anterior estão guardados. Você escolhe se quer adicioná-los a esta conta.`,
+    `${pending.liked.length} likes and ${pending.disliked.length} rejected tracks from your previous session are kept. You choose whether to add them to this account.`,
+    `${pending.liked.length} likes y ${pending.disliked.length} descartes de la sesión anterior están guardados. Tú eliges si añadirlos a esta cuenta.`
+  );
+  if (libraryTransferHint && available && pending.partialSignature) libraryTransferHint.textContent += sonicTinyCopy(
+    " A biblioteca mantém até 80 curtidas e 80 descartes. Estas faixas restantes continuam nesta cópia da sessão; salve o arquivo para guardá-las.",
+    " The library keeps up to 80 likes and 80 rejected tracks. These remaining tracks stay in this session copy; save the file to keep them.",
+    " La biblioteca conserva hasta 80 likes y 80 descartes. Estas pistas restantes siguen en esta copia de la sesión; guarda el archivo para conservarlas."
+  );
+  if (libraryTransferExportBtn) {
+    libraryTransferExportBtn.textContent = sonicTinyCopy("Salvar cópia das faixas desta sessão", "Save a copy of this session's tracks", "Guardar copia de las pistas de esta sesión");
+    libraryTransferExportBtn.disabled = !available;
+  }
+  if (libraryTransferBtn) {
+    libraryTransferBtn.textContent = sonicTinyCopy("Trazer faixas desta sessão para esta conta", "Add session tracks to this account", "Traer pistas de esta sesión a esta cuenta");
+    libraryTransferBtn.disabled = !available || socialState.librarySyncInProgress || pending.partialSignature === libraryHistorySignature();
+  }
+}
+
+function importPendingLocalLibraryTransfer() {
+  const root = readPendingLocalLibraryTransfer();
+  const pending = root ? [root, ...(root.queued || [])].find(item => item.targetProfileKey === sessionProfileKey(currentAuthUser)) : null;
+  if (!pending || !librarySessionMatchesOnlineAccount()) return false;
+  const liked = mergeCloudLibraryEntries(pending.liked, "liked");
+  const disliked = mergeCloudLibraryEntries(pending.disliked, "disliked");
+  mergeCloudLibraryEntries(pending.removed, "removed");
+  if (liked.length) applyCloudLikedTrackSignals(liked);
+  if (disliked.length) applyCloudDislikedTrackSignals(disliked);
+  // The original guest snapshot remains recoverable if this account cannot persist the merge.
+  saveProgress();
+  renderLikedTrackHistory(); renderDislikedTrackHistory(); updateStats();
+  if (socialState.localSaveState !== "saved") return false;
+  const retained = [...likedTrackHistory, ...dislikedTrackHistory, ...libraryRemovedTrackHistory];
+  const represented = entry => retained.some(item => likedTrackKeyFromEntry(item) === likedTrackKeyFromEntry(entry) && (Date.parse(item.likedAt) || 0) >= (Date.parse(entry.likedAt) || 0));
+  const residual = { ...pending, liked: pending.liked.filter(entry => !represented(entry)), disliked: pending.disliked.filter(entry => !represented(entry)), removed: pending.removed.filter(entry => !represented(entry)), partialSignature: libraryHistorySignature() };
+  const hasRemaining = residual.liked.length || residual.disliked.length || residual.removed.length;
+  const remaining = [root, ...(root.queued || [])].filter(item => item.id !== pending.id).map(({ queued, ...item }) => item);
+  if (hasRemaining) remaining.unshift(residual);
+  storePendingLocalLibraryTransfer(remaining.length ? { ...remaining[0], queued: remaining.slice(1) } : null);
+  renderPendingLibraryTransfer();
+  queueSocialSync("profile");
+  return !hasRemaining;
+}
+
+function buildPendingLibraryTransferBackup() {
+  if (!librarySessionMatchesOnlineAccount()) return null;
+  const root = readPendingLocalLibraryTransfer();
+  const pending = root ? [root, ...(root.queued || [])].find(item => item.targetProfileKey === sessionProfileKey(currentAuthUser)) : null;
+  if (!pending) return null;
+  return { app: PROFILE_BACKUP_APP_ID, version: PROFILE_BACKUP_VERSION, exportedAt: new Date().toISOString(),
+    session: { mode: "guest", username: "" }, data: { progress: {
+      likedTrackHistory: pending.liked, dislikedTrackHistory: pending.disliked, libraryRemovedTrackHistory: pending.removed
+    } } };
+}
+
+function exportPendingLocalLibraryTransfer() {
+  const payload = buildPendingLibraryTransferBackup();
+  if (!payload) return false;
+  try {
+    downloadProfileBackupPayload(payload, `sonic-search-session-tracks-${new Date().toISOString().slice(0, 10)}.json`);
+    return true;
+  } catch { showToast(t("toastError")); return false; }
+}
+
+function rememberLibraryRemoval(entry) {
+  if (!entry) return;
+  const removal = { ...entry, source: "library_removed", likedAt: new Date().toISOString() };
+  libraryRemovedTrackHistory = [removal, ...libraryRemovedTrackHistory.filter(item => likedTrackKeyFromEntry(item) !== likedTrackKeyFromEntry(entry))];
+  queueSocialSync("library_removed");
+}
+
+// Merge by the original action time, not the time an old device reconnects.
+function mergeCloudLibraryEntries(entries = [], sentiment = "liked") {
+  const imported = [];
+  const date = entry => Date.parse(entry?.likedAt || "") || 0;
+  const priority = { liked: 1, disliked: 2, removed: 3 };
+  for (const entry of entries) {
+    const key = likedTrackKeyFromEntry(entry);
+    if (!entry || !key) continue;
+    const histories = [["liked", likedTrackHistory], ["disliked", dislikedTrackHistory], ["removed", libraryRemovedTrackHistory]];
+    const existing = histories.flatMap(([type, items]) => items.filter(item => likedTrackKeyFromEntry(item) === key).map(item => ({ type, item })));
+    if (existing.some(({ type, item }) => date(item) > date(entry) || (date(item) === date(entry) &&
+      (priority[type] > priority[sentiment] || (type === sentiment && (item.recordingId || !entry.recordingId)))))) continue;
+    likedTrackHistory = likedTrackHistory.filter(item => likedTrackKeyFromEntry(item) !== key);
+    dislikedTrackHistory = dislikedTrackHistory.filter(item => likedTrackKeyFromEntry(item) !== key);
+    libraryRemovedTrackHistory = libraryRemovedTrackHistory.filter(item => likedTrackKeyFromEntry(item) !== key);
+    if (sentiment === "liked") likedTrackHistory.push(entry);
+    else if (sentiment === "disliked") dislikedTrackHistory.push(entry);
+    else libraryRemovedTrackHistory.push(entry);
+    imported.push(entry);
+  }
+  likedTrackHistory = sanitizeLikedTrackHistory(likedTrackHistory.sort((a, b) => date(b) - date(a)));
+  dislikedTrackHistory = sanitizeLikedTrackHistory(dislikedTrackHistory.sort((a, b) => date(b) - date(a)));
+  return imported;
+}
+
+function socialLibraryFeedbackRowsForSync() {
+  if (!librarySessionMatchesOnlineAccount()) return [];
+  const likedRows = socialTrackRowsForSync().map(({ target_type, created_at, ...row }) => ({
+    ...row, sentiment: "liked", first_seen_at: created_at, updated_at: created_at
+  }));
+  const removals = libraryRemovedTrackHistory.map(entry => ({
+    user_id: socialState.session?.user?.id, target_key: likedTrackKeyFromEntry(entry),
+    sentiment: "skipped", artist: entry.artist, song: entry.song, style: entry.style,
+    source: "library_removed", metadata: { removedAt: entry.likedAt }, updated_at: entry.likedAt
+  }));
+  return [...likedRows, ...socialDislikedTrackRowsForSync(), ...removals];
+}
+
+function librarySyncCopy() {
+  const copy = (pt, en, es) => sonicTinyCopy(pt, en, es);
+  const offline = typeof navigator !== "undefined" && navigator.onLine === false;
+  const signed = Boolean(socialState.session?.access_token);
+  if (socialState.localSaveState === "unavailable") return { phase: "error", title: copy("Ainda sem cópia neste aparelho", "No saved copy on this device yet", "Aún sin copia en este dispositivo"), hint: copy("O armazenamento está indisponível. Exporte um backup antes de sair.", "Storage is unavailable. Export a backup before leaving.", "El almacenamiento no está disponible. Exporta una copia antes de salir.") };
+  if (isEphemeralSession(normalizeUserSession(currentAuthUser))) return { phase: "local", title: copy("Nesta sessão", "This session", "En esta sesión"), hint: copy("Sem login, este teste começa do zero a cada entrada. Exporte um backup para guardar as faixas.", "Without sign-in, this trial starts fresh each time. Export a backup to keep your tracks.", "Sin login, esta prueba empieza de cero al entrar. Exporta una copia para guardar tus pistas.") };
+  const local = socialState.localSaveState === "saved"
+    ? copy("Salvas neste aparelho", "Saved on this device", "Guardadas en este dispositivo")
+    : copy("Faixas nesta sessão", "Tracks in this session", "Pistas en esta sesión");
+  if (offline) return { phase: "offline", title: local, hint: signed ? copy("Sem internet. A sincronização será tentada ao reconectar.", "Offline. Sync will retry when you reconnect.", "Sin conexión. Se reintentará la sincronización al volver.") : copy("Sem internet. Use a mesma conta online para sincronizar quando a conexão voltar.", "Offline. Use the same online account to sync when connected.", "Sin conexión. Usa la misma cuenta online para sincronizar al volver.") };
+  if (!socialConfigReady()) return { phase: "local", title: local, hint: copy("A sincronização online está indisponível. Você pode exportar um backup do perfil.", "Online sync is unavailable. You can export a profile backup.", "La sincronización online no está disponible. Puedes exportar una copia del perfil.") };
+  if (!signed) return { phase: "local", title: local, hint: copy("Entre com a mesma conta para sincronizar entre aparelhos. Login e sincronização são etapas separadas.", "Sign in to the same account to sync across devices. Sign-in and sync are separate steps.", "Entra con la misma cuenta para sincronizar entre dispositivos. Login y sincronización son pasos separados.") };
+  if (!librarySessionMatchesOnlineAccount()) return { phase: "local", title: local, hint: copy("Este perfil local não corresponde à conta conectada. Entre com a conta deste perfil antes de sincronizar.", "This local profile does not match the signed-in account. Sign in to this profile's account before syncing.", "Este perfil local no coincide con la cuenta conectada. Entra con la cuenta de este perfil antes de sincronizar.") };
+  if (socialSessionExpiresSoon(socialState.session, 0)) return { phase: "pending", title: local, hint: copy("A sessão precisa ser renovada. Tente sincronizar ou entre novamente.", "Your session needs renewal. Retry sync or sign in again.", "Tu sesión necesita renovarse. Reintenta sincronizar o entra de nuevo.") };
+  if (socialState.librarySyncPhase === "syncing") return { phase: "syncing", title: copy("Sincronizando faixas…", "Syncing tracks…", "Sincronizando pistas…"), hint: copy("Conferindo curtidas e descartes da sua conta. A cópia local continua disponível.", "Checking your account's likes and rejected tracks. Your local copy remains available.", "Comprobando los likes y descartes de tu cuenta. Tu copia local sigue disponible.") };
+  if (socialState.librarySyncPhase === "error") return { phase: "error", title: local, hint: copy("Não foi possível confirmar a sincronização. Suas faixas locais continuam aqui; tente novamente.", "Sync could not be confirmed. Your local tracks remain here; try again.", "No se pudo confirmar la sincronización. Tus pistas locales siguen aquí; reinténtalo.") };
+  if (socialState.lastSyncAt && socialState.librarySyncedSignature === libraryHistorySignature()) return { phase: "synced", title: copy("Curtidas e descartes sincronizados", "Likes and rejected tracks synced", "Likes y descartes sincronizados"), hint: copy("Confirmado nesta sessão. Use a mesma conta no outro aparelho e sincronize para recuperar estas faixas.", "Confirmed this session. Use the same account on another device and sync to restore these tracks.", "Confirmado en esta sesión. Usa la misma cuenta en otro dispositivo y sincroniza para recuperar estas pistas.") };
+  return { phase: "pending", title: local, hint: copy("Há uma sincronização a confirmar. A conta conectada, sozinha, não confirma o envio das faixas.", "Sync is awaiting confirmation. Being signed in alone does not confirm your tracks were uploaded.", "Hay una sincronización por confirmar. Tener la cuenta conectada no confirma el envío de las pistas.") };
+}
+
+function libraryStorageUiCopy() {
+  const state = librarySyncCopy();
+  const destination = isNativeAppRuntime() || isAppStoreRuntimeMode()
+    ? sonicTinyCopy("Perfil", "Profile", "Perfil")
+    : sonicTinyCopy("Biblioteca", "Library", "Biblioteca");
+  let saveHint;
+  if (isEphemeralSession(normalizeUserSession(currentAuthUser))) {
+    saveHint = sonicTinyCopy("Curta para guardar nesta sessão. Exporte um backup no Perfil para manter estas faixas depois de sair.", "Like to save in this session. Export a backup in Profile to keep these tracks after leaving.", "Dale me gusta para guardar en esta sesión. Exporta una copia en Perfil para conservar estas pistas al salir.");
+  } else if (state.phase === "synced") {
+    saveHint = sonicTinyCopy("Curta para guardar. A última sincronização da biblioteca foi confirmada.", "Like to save. The last library sync was confirmed.", "Dale me gusta para guardar. Se confirmó la última sincronización de la biblioteca.");
+  } else if (state.phase === "syncing") {
+    saveHint = sonicTinyCopy("Curta para guardar. Sincronizando sua biblioteca…", "Like to save. Syncing your library…", "Dale me gusta para guardar. Sincronizando tu biblioteca…");
+  } else if (socialState.localSaveState === "unavailable") {
+    saveHint = sonicTinyCopy(`Confira em ${destination}: ainda não foi possível guardar uma cópia neste aparelho.`, `Check ${destination}: a copy could not be saved on this device yet.`, `Comprueba ${destination}: aún no se pudo guardar una copia en este dispositivo.`);
+  } else {
+    saveHint = sonicTinyCopy(`Curta para guardar neste aparelho. Confira a sincronização em ${destination}.`, `Like to save on this device. Check sync status in ${destination}.`, `Dale me gusta para guardar en este dispositivo. Comprueba la sincronización en ${destination}.`);
+  }
+  return { saveHint, libraryHint: t("profileLibraryHint") };
+}
+
+function renderLibrarySyncStatus() {
+  renderPendingLibraryTransfer();
+  const copy = librarySyncCopy();
+  const storageCopy = libraryStorageUiCopy();
+  if (typeof document !== "undefined" && document.querySelectorAll) {
+    document.querySelectorAll('[data-web-copy="saveHint"]').forEach(element => { element.textContent = storageCopy.saveHint; });
+  }
+  if (typeof profileLibraryHint !== "undefined" && profileLibraryHint) profileLibraryHint.textContent = storageCopy.libraryHint;
+  if (librarySyncStatus) librarySyncStatus.dataset.state = copy.phase;
+  if (librarySyncTitle) librarySyncTitle.textContent = copy.title;
+  if (librarySyncHint) librarySyncHint.textContent = copy.hint;
+  if (librarySyncRetryBtn) {
+    librarySyncRetryBtn.hidden = !librarySessionMatchesOnlineAccount() || !socialConfigReady();
+    librarySyncRetryBtn.disabled = copy.phase === "syncing" || (typeof navigator !== "undefined" && navigator.onLine === false);
+    librarySyncRetryBtn.textContent = sonicTinyCopy("Sincronizar agora", "Sync now", "Sincronizar ahora");
+  }
+  return copy;
+}
+
+async function socialLibraryRowsFromCloud(path, params, identity) {
+  if (!librarySessionMatchesOnlineAccount()) throw new Error("profile_account_mismatch");
+  const all = [];
+  for (let offset = 0; offset < 10000; offset += SOCIAL_CLOUD_RESTORE_LIMIT) {
+    params.set("offset", String(offset));
+    const rows = await socialRequest(`${path}?${params.toString()}`);
+    if (identity !== librarySessionIdentity() || !librarySessionMatchesOnlineAccount()) throw new Error("session_changed");
+    if (!Array.isArray(rows)) throw new Error("invalid_library_response");
+    all.push(...rows);
+    if (rows.length < SOCIAL_CLOUD_RESTORE_LIMIT) return all;
+  }
+  throw new Error("library_restore_incomplete");
+}
+
 async function restoreSocialLikedTracksFromCloud(options = {}) {
   const userId = socialState.session?.user?.id;
-  if (!userId || !socialConfigReady()) return 0;
+  const identity = librarySessionIdentity();
+  if (!userId || !socialConfigReady() || !librarySessionMatchesOnlineAccount()) return 0;
   try {
-    const params = new URLSearchParams({
-      user_id: `eq.${userId}`,
-      target_type: "eq.track",
-      select: "target_key,artist,song,style,source,metadata,created_at",
-      order: "created_at.desc",
-      limit: String(SOCIAL_CLOUD_RESTORE_LIMIT)
-    });
-    const rows = await socialRequest(`/rest/v1/likes?${params.toString()}`);
-    const existing = new Set(likedTrackHistory.map((entry) => likedTrackKeyFromEntry(entry)).filter(Boolean));
-    const imported = [];
-    (Array.isArray(rows) ? rows : []).forEach((row) => {
-      const entry = socialLikedTrackFromRow(row);
-      const key = likedTrackKeyFromEntry(entry);
-      if (!entry || !key || existing.has(key)) return;
-      existing.add(key);
-      imported.push(entry);
-    });
-    if (!imported.length) {
-      applyCloudLikedTrackSignals([]);
-      updateDiscoverySequenceBadges(currentRecommendation);
-      if (options.render !== false) updateStats();
-      else saveProgress();
-      return 0;
-    }
-    likedTrackHistory = sanitizeLikedTrackHistory([...imported, ...likedTrackHistory]);
-    applyCloudLikedTrackSignals(imported);
-    updateDiscoverySequenceBadges(currentRecommendation);
-    if (options.render !== false) {
-      updateStats();
-      renderLikedTrackHistory();
-    } else {
-      saveProgress();
-    }
-    if (!options.silent) {
-      socialSetStatus(sonicTinyCopy(
-        `Restaurei ${imported.length} curtidas da nuvem.`,
-        `Restored ${imported.length} likes from the cloud.`,
-        `Restauré ${imported.length} likes de la nube.`
-      ), "ok");
-    }
+    const params = new URLSearchParams({ user_id: `eq.${userId}`, target_type: "eq.track",
+      select: "target_key,artist,song,style,source,metadata,created_at", order: "created_at.desc", limit: String(SOCIAL_CLOUD_RESTORE_LIMIT) });
+    const rows = await socialLibraryRowsFromCloud("/rest/v1/likes", params, identity);
+    const imported = mergeCloudLibraryEntries(rows.map(socialLikedTrackFromRow).filter(Boolean), "liked");
+    if (imported.length) applyCloudLikedTrackSignals(imported);
+    else applyCloudLikedTrackSignals([]);
+    saveProgress();
+    if (options.render !== false) { updateStats(); renderLikedTrackHistory(); renderDislikedTrackHistory(); }
     return imported.length;
   } catch (error) {
     console.warn("Could not restore social liked tracks", error);
-    if (!options.silent) {
-      socialSetStatus(sonicTinyCopy(
-        `Não consegui baixar curtidas da nuvem: ${error.message}`,
-        `I could not download cloud likes: ${error.message}`,
-        `No pude descargar likes de la nube: ${error.message}`
-      ), "error");
-    }
+    if (options.strict) throw error;
+    socialState.librarySyncPhase = "error";
+    renderLibrarySyncStatus();
     return 0;
   }
 }
 
 async function restoreSocialDislikedTracksFromCloud(options = {}) {
   const userId = socialState.session?.user?.id;
-  if (!userId || !socialConfigReady()) return 0;
+  const identity = librarySessionIdentity();
+  if (!userId || !socialConfigReady() || !librarySessionMatchesOnlineAccount()) return 0;
   try {
-    const params = new URLSearchParams({
-      user_id: `eq.${userId}`,
-      sentiment: "eq.disliked",
-      select: "target_key,artist,song,style,reason,source,metadata,first_seen_at,updated_at",
-      order: "updated_at.desc",
-      limit: String(SOCIAL_CLOUD_RESTORE_LIMIT)
-    });
-    const rows = await socialRequest(`/rest/v1/track_feedback?${params.toString()}`);
-    const existing = new Set(dislikedTrackHistory.map((entry) => likedTrackKeyFromEntry(entry)).filter(Boolean));
-    const imported = [];
-    const allCloudEntries = [];
-    (Array.isArray(rows) ? rows : []).forEach((row) => {
-      const entry = socialDislikedTrackFromRow(row);
-      const key = likedTrackKeyFromEntry(entry);
-      if (!entry || !key) return;
-      allCloudEntries.push(entry);
-      if (existing.has(key)) return;
-      existing.add(key);
-      imported.push(entry);
-    });
-    const cloudDislikedKeys = new Set(
-      allCloudEntries.map((entry) => likedTrackKeyFromEntry(entry)).filter(Boolean)
-    );
-    if (cloudDislikedKeys.size) {
-      likedTrackHistory = likedTrackHistory.filter(
-        (entry) => !cloudDislikedKeys.has(likedTrackKeyFromEntry(entry))
-      );
+    const params = new URLSearchParams({ user_id: `eq.${userId}`, sentiment: "in.(liked,disliked,skipped)",
+      select: "target_key,sentiment,artist,song,style,reason,source,metadata,first_seen_at,updated_at", order: "updated_at.desc", limit: String(SOCIAL_CLOUD_RESTORE_LIMIT) });
+    const rows = await socialLibraryRowsFromCloud("/rest/v1/track_feedback", params, identity);
+    let imported = 0;
+    for (const row of rows) {
+      const sentiment = row.sentiment === "skipped" && row.source === "library_removed" ? "removed" : row.sentiment;
+      if (!["liked", "disliked", "removed"].includes(sentiment)) continue;
+      const entry = sentiment === "liked" ? socialLikedTrackFromRow(row) : socialDislikedTrackFromRow(row);
+      const accepted = mergeCloudLibraryEntries(entry ? [entry] : [], sentiment);
+      imported += accepted.length;
+      if (sentiment === "disliked") applyCloudDislikedTrackSignals(accepted);
+      else if (sentiment === "liked" && accepted.length) applyCloudLikedTrackSignals(accepted);
     }
-    if (imported.length) {
-      dislikedTrackHistory = sanitizeLikedTrackHistory([...imported, ...dislikedTrackHistory]);
-    }
-    applyCloudDislikedTrackSignals(allCloudEntries);
-    if (options.render !== false) {
-      updateStats();
-      renderLikedTrackHistory();
-      renderDislikedTrackHistory();
-    } else {
-      saveProgress();
-    }
-    if (imported.length && !options.silent) {
-      socialSetStatus(sonicTinyCopy(
-        `Restaurei ${imported.length} descartes da nuvem.`,
-        `Restored ${imported.length} rejected tracks from the cloud.`,
-        `Restauré ${imported.length} pistas descartadas de la nube.`
-      ), "ok");
-    }
-    return imported.length;
+    saveProgress();
+    if (options.render !== false) { updateStats(); renderLikedTrackHistory(); renderDislikedTrackHistory(); }
+    return imported;
   } catch (error) {
     console.warn("Could not restore disliked tracks", error);
-    if (!options.silent) {
-      socialSetStatus(sonicTinyCopy(
-        `Não consegui baixar os descartes da nuvem: ${error.message}`,
-        `I could not download rejected tracks from the cloud: ${error.message}`,
-        `No pude descargar las pistas descartadas de la nube: ${error.message}`
-      ), "error");
-    }
+    if (options.strict) throw error;
+    socialState.librarySyncPhase = "error";
+    renderLibrarySyncStatus();
     return 0;
   }
 }
@@ -59636,7 +63703,55 @@ function hydrateSocialProfileInputs(profile = socialState.profile) {
   if (socialDisplayNameInput && profile.display_name) socialDisplayNameInput.value = profile.display_name;
 }
 
+async function hydrateSocialProfileIdentity() {
+  if (window.SonicReleaseFlags?.publicProfiles !== true || !librarySessionMatchesOnlineAccount()) return null;
+  const userId = socialState.session?.user?.id;
+  const identity = librarySessionIdentity();
+  const key = JSON.stringify([userId, identity, socialSuggestedDisplayName(), socialSuggestedUsername(), socialSafeAvatarUrl(socialSessionMetadata().avatar_url || socialSessionMetadata().picture)]);
+  if (socialProfileIdentityHydration?.key === key) {
+    if (socialProfileIdentityHydration.promise) return socialProfileIdentityHydration.promise;
+    if (socialProfileIdentityHydration.complete) return socialState.profile;
+  }
+  const operation = { key, promise: null, complete: false };
+  socialProfileIdentityHydration = operation;
+  const stillCurrent = () => operation === socialProfileIdentityHydration && userId === socialState.session?.user?.id && identity === librarySessionIdentity() && librarySessionMatchesOnlineAccount();
+  operation.promise = (async () => {
+    try {
+      const accessToken = await currentApiAccessToken();
+      if (!accessToken || !stillCurrent()) return null;
+      const endpoint = resolveAppApiUrl("/api/user-profile");
+      if (!endpoint) return null;
+      const response = await fetchWithTimeout(endpoint, {
+        method: "POST", cache: "no-store",
+        headers: { Accept: "application/json", "Content-Type": "application/json", Authorization: `Bearer ${accessToken}` },
+        // The server derives defaults only from verified Auth metadata. No
+        // local draft, email, photo or visibility choice is sent as identity.
+        body: JSON.stringify({ action: "hydrate-identity" })
+      }, 10000);
+      const payload = await response.json();
+      if (!stillCurrent() || !response.ok || payload?.ok !== true || payload.profile?.id !== userId) return null;
+      const current = socialState.profile?.id === userId ? socialState.profile : null;
+      if (!socialProfileResponseCanApply(payload.profile)) return current;
+      socialState.profile = { ...current, ...payload.profile };
+      socialState.profileAvatarUrl = socialSafeAvatarUrl(payload.avatarUrl);
+      operation.complete = true;
+      hydrateSocialProfileInputs(socialState.profile);
+      renderSocialCommentsPanel();
+      return socialState.profile;
+    } catch (_) {
+      // Identity hydration is retryable. A network failure must not replace an
+      // existing custom profile or leak credentials into diagnostic output.
+      return null;
+    } finally {
+      operation.promise = null;
+    }
+  })();
+  return operation.promise;
+}
+
 async function loadSocialProfile(options = {}) {
+  if (!librarySessionMatchesOnlineAccount()) return null;
+  const identity = librarySessionIdentity();
   const userId = socialState.session?.user?.id;
   if (!userId || !socialConfigReady()) return null;
   try {
@@ -59646,12 +63761,16 @@ async function loadSocialProfile(options = {}) {
       limit: "1"
     });
     const rows = await socialRequest(`/rest/v1/profiles?${params.toString()}`);
+    if (identity !== librarySessionIdentity()) throw new Error("session_changed");
     const profile = Array.isArray(rows) ? rows[0] : null;
-    if (profile) {
+    const appliedProfile = socialProfileResponseCanApply(profile) ? profile : socialState.profile?.id === userId ? socialState.profile : null;
+    if (appliedProfile === profile && profile) {
       socialState.profile = profile;
       hydrateSocialProfileInputs(profile);
     }
-    return profile;
+    const hydrated = await hydrateSocialProfileIdentity();
+    if (identity !== librarySessionIdentity()) throw new Error("session_changed");
+    return hydrated || appliedProfile;
   } catch (error) {
     console.warn("Could not load social profile", error);
     if (!options.silent) {
@@ -59666,19 +63785,34 @@ async function loadSocialProfile(options = {}) {
 }
 
 async function upsertSocialProfile() {
+  if (!librarySessionMatchesOnlineAccount()) throw new Error("profile_account_mismatch");
+  const identity = librarySessionIdentity();
   const payload = socialCurrentProfilePayload();
   if (!payload) return null;
-  const [profile] = await socialRequest("/rest/v1/profiles?on_conflict=id", {
-    method: "POST",
-    prefer: "resolution=merge-duplicates,return=representation",
-    body: [payload]
-  });
+  let profile;
+  if (socialState.profile?.id === payload.id) {
+    // Sync taste only. A background sync cannot revert an explicit profile edit.
+    const { favorite_styles, liked_track_count, sonic_dna, updated_at } = payload;
+    [profile] = await socialRequest(`/rest/v1/profiles?id=eq.${encodeURIComponent(payload.id)}`, {
+      method: "PATCH", prefer: "return=representation",
+      body: { favorite_styles, liked_track_count, sonic_dna, updated_at }
+    });
+  } else {
+    await socialRequest("/rest/v1/profiles?on_conflict=id", {
+      method: "POST", prefer: "resolution=ignore-duplicates,return=minimal", body: [payload]
+    });
+    if (identity !== librarySessionIdentity()) throw new Error("session_changed");
+    // A simultaneous editor save wins; never merge defaults over its identity.
+    profile = await loadSocialProfile({ silent: true });
+  }
+  if (identity !== librarySessionIdentity()) throw new Error("session_changed");
   socialState.profile = profile || payload;
   hydrateSocialProfileInputs(socialState.profile);
-  return socialState.profile;
+  return await hydrateSocialProfileIdentity() || socialState.profile;
 }
 
 async function insertSocialActivity(action = "liked_track", track = null) {
+  if (!librarySessionMatchesOnlineAccount()) return;
   const profile = socialState.profile || socialCurrentProfilePayload();
   const userId = socialState.session?.user?.id;
   if (!userId || !track) return;
@@ -59707,73 +63841,93 @@ async function insertSocialActivity(action = "liked_track", track = null) {
 }
 
 async function syncSocialLikedTracks(options = {}) {
-  if (AUTH_LOGIN_STANDBY) {
-    if (!options.silent) socialSetStatus(socialStandbyMessage(), "ok");
-    renderSocialUi({ preserveStatus: true });
+  if (AUTH_LOGIN_STANDBY || !socialConfigReady() || !librarySessionMatchesOnlineAccount()) {
+    renderLibrarySyncStatus();
     return false;
   }
-  if (!socialConfigReady() || !socialState.session?.access_token) return false;
-  if (socialState.busy && !options.force) return false;
+  if (socialState.librarySyncInProgress) {
+    socialState.librarySyncRequested = true;
+    return false;
+  }
+  if (typeof navigator !== "undefined" && navigator.onLine === false) {
+    socialState.librarySyncPhase = "pending";
+    renderLibrarySyncStatus();
+    return false;
+  }
+  const identity = librarySessionIdentity();
+  const operation = { identity };
+  const assertIdentity = () => { if (socialState.librarySyncOperation !== operation || identity !== librarySessionIdentity() || !librarySessionMatchesOnlineAccount()) throw new Error("session_changed"); };
+  socialState.librarySyncOperation = operation;
+  socialState.librarySyncInProgress = true;
+  socialState.librarySyncPhase = "syncing";
   socialState.busy = true;
   renderSocialUi({ preserveStatus: true });
   try {
-    if (options.restore !== false) {
-      await restoreSocialLikedTracksFromCloud({ silent: true, render: false });
-    }
-    await restoreSocialDislikedTracksFromCloud({ silent: true, render: false });
+    // Both reads must succeed before upload, including restored-session paths.
+    await restoreSocialDislikedTracksFromCloud({ strict: true, render: false });
+    assertIdentity();
+    await restoreSocialLikedTracksFromCloud({ strict: true, render: false });
+    assertIdentity();
     await loadSocialProfile({ silent: true });
+    assertIdentity();
     await upsertSocialProfile();
+    assertIdentity();
+    const signature = libraryHistorySignature();
     const rows = socialTrackRowsForSync();
-    if (rows.length) {
+    const feedbackRows = socialLibraryFeedbackRowsForSync();
+    for (let offset = 0; offset < rows.length; offset += SOCIAL_SYNC_LIMIT) {
+      assertIdentity();
       await socialRequest("/rest/v1/likes?on_conflict=user_id,target_type,target_key", {
-        method: "POST",
-        prefer: "resolution=merge-duplicates,return=minimal",
-        body: rows
+        method: "POST", prefer: "resolution=merge-duplicates,return=minimal", body: rows.slice(offset, offset + SOCIAL_SYNC_LIMIT)
       });
-      if (options.activity !== false) await insertSocialActivity("liked_track", rows[0]);
     }
-    const dislikedRows = socialDislikedTrackRowsForSync();
-    if (dislikedRows.length) {
+    for (let offset = 0; offset < feedbackRows.length; offset += SOCIAL_SYNC_LIMIT) {
+      assertIdentity();
       await socialRequest("/rest/v1/track_feedback?on_conflict=user_id,target_key", {
-        method: "POST",
-        prefer: "resolution=merge-duplicates,return=minimal",
-        body: dislikedRows
+        method: "POST", prefer: "resolution=merge-duplicates,return=minimal", body: feedbackRows.slice(offset, offset + SOCIAL_SYNC_LIMIT)
       });
     }
+    assertIdentity();
     socialState.lastSyncAt = Date.now();
-    if (!options.silent) {
-      socialSetStatus(sonicTinyCopy(
-        "Perfil e curtidas sincronizados.",
-        "Profile and likes synced.",
-        "Perfil y likes sincronizados."
-      ), "ok");
-    }
-    await loadSocialFeed({ silent: true });
-    applyCloudLikedTrackSignals([]);
+    socialState.librarySyncedSignature = signature;
+    socialState.librarySyncPhase = signature === libraryHistorySignature() ? "synced" : "pending";
+    socialSetStatus(librarySyncCopy().title, socialState.librarySyncPhase === "synced" ? "ok" : "");
     updateStats();
+    // Activity/feed availability does not determine whether private tracks were saved.
+    if (options.activity !== false && rows[0]) void insertSocialActivity("liked_track", rows[0]).catch(error => console.warn("Activity feed unavailable", error));
+    void loadSocialFeed({ silent: true });
     return true;
   } catch (error) {
     console.warn("Social sync failed", error);
-    if (!options.silent) {
-      socialSetStatus(sonicTinyCopy(
-        `Não consegui sincronizar: ${error.message}`,
-        `I could not sync: ${error.message}`,
-        `No pude sincronizar: ${error.message}`
-      ), "error");
+    if (socialState.librarySyncOperation === operation && identity === librarySessionIdentity()) {
+      socialState.librarySyncPhase = "error";
+      socialSetStatus(librarySyncCopy().hint, "error");
     }
     return false;
   } finally {
-    socialState.busy = false;
-    renderSocialUi({ preserveStatus: true });
+    // An abandoned account's response cannot release the next account's in-flight operation.
+    if (socialState.librarySyncOperation === operation && identity === librarySessionIdentity()) {
+      socialState.librarySyncOperation = null;
+      socialState.librarySyncInProgress = false;
+      socialState.busy = false;
+      renderSocialUi({ preserveStatus: true });
+      if (socialState.librarySyncRequested) {
+        socialState.librarySyncRequested = false;
+        queueSocialSync("profile");
+      }
+    }
   }
 }
 
 function queueSocialSync(reason = "profile") {
-  if (AUTH_LOGIN_STANDBY) return;
-  if (!socialConfigReady() || !socialState.session?.access_token) return;
+  renderLibrarySyncStatus();
+  if (AUTH_LOGIN_STANDBY || !socialConfigReady() || !librarySessionMatchesOnlineAccount()) return;
+  if (socialState.librarySyncInProgress) { socialState.librarySyncRequested = true; return; }
   if (socialState.syncTimer) clearTimeout(socialState.syncTimer);
+  const identity = librarySessionIdentity();
   socialState.syncTimer = setTimeout(() => {
     socialState.syncTimer = null;
+    if (identity !== librarySessionIdentity() || !librarySessionMatchesOnlineAccount()) return;
     void syncSocialLikedTracks({ silent: true, activity: reason === "liked_track" });
   }, 900);
 }
@@ -59896,14 +64050,28 @@ function socialCommentsSignedIn() {
 }
 
 function socialCommentAuthorMeta() {
-  const profile = socialState.profile || socialCurrentProfilePayload();
-  const username = socialCleanUsername(profile?.username || socialSuggestedUsername() || "");
-  const displayName = String(profile?.display_name || profile?.displayName || socialSuggestedDisplayName() || username || "").trim();
-  return {
-    username,
-    displayName,
-    avatarUrl: String(profile?.avatar_url || profile?.avatarUrl || "").trim()
-  };
+  return socialCurrentPublicIdentity();
+}
+
+function socialCommentAuthorForDisplay(comment = {}) {
+  const author = comment.author || {};
+  const userId = socialState.session?.user?.id;
+  const authorId = String(author.id || comment.userId || comment.user_id || "");
+  if (comment.mine === true && userId && authorId === userId && librarySessionMatchesOnlineAccount()) {
+    const identity = socialCurrentPublicIdentity();
+    const profile = socialState.profile?.id === userId ? socialState.profile : null;
+    const freshAvatar = socialSafeAvatarUrl(author.avatarUrl);
+    const removedPhoto = profile?.avatar_customized && !profile.avatar_path;
+    if (freshAvatar && !removedPhoto) {
+      // Comment reads renew the owner's short-lived photo capability even when
+      // the profile card is hidden. Never revive a removed or replaced photo.
+      try {
+        if (!profile?.avatar_path || decodeURIComponent(new URL(freshAvatar).pathname).endsWith(`/${profile.avatar_path}`)) identity.avatarUrl = freshAvatar;
+      } catch (_) {}
+    }
+    return { ...author, ...identity };
+  }
+  return author;
 }
 
 function socialCommentsTrackTarget(track = currentRecommendation) {
@@ -59942,11 +64110,179 @@ function socialCommentsArtistTarget(track = currentRecommendation) {
   };
 }
 
+function socialCommentsVideoTarget() {
+  if (socialCommentsState.videoSource === "shared" && /^[A-Za-z0-9_-]{11}$/.test(socialCommentsState.sharedVideoId || "")) {
+    const videoId = socialCommentsState.sharedVideoId;
+    return { targetType: "video", targetKey: `youtube:${videoId}`, label: `YouTube · ${videoId}`, metadata: { targetLabel: `YouTube · ${videoId}` } };
+  }
+  const dj = socialCommentsState.videoSource === "dj";
+  const track = dj ? currentDjRecommendation : currentRecommendation;
+  const videoId = dj ? extractYouTubeVideoId(track?.setUrl || "")
+    : youtubeVideoSelectionForTrack(track, youtubePreviewSearchAttempt)?.videoId;
+  if (!/^[A-Za-z0-9_-]{11}$/.test(String(videoId || ""))) return null;
+  const artist = dj ? track?.name : track?.artist;
+  const song = dj ? track?.setTitle : track?.song;
+  const label = [song, artist].filter(Boolean).join(" • ");
+  return { targetType: "video", targetKey: `youtube:${videoId}`, label,
+    metadata: { artist, song, style: track?.style || "", targetLabel: label } };
+}
+
 function currentSocialCommentTarget(targetType = socialCommentsState.targetType) {
-  const safeType = targetType === "artist" ? "artist" : "track";
-  return safeType === "artist"
-    ? socialCommentsArtistTarget(currentRecommendation)
-    : socialCommentsTrackTarget(currentRecommendation);
+  if (targetType === "video") return socialCommentsVideoTarget();
+  return targetType === "artist" ? socialCommentsArtistTarget(currentRecommendation) : socialCommentsTrackTarget(currentRecommendation);
+}
+
+function socialDiscussionCopy(kind) {
+  const labels = {
+    track: ["Comentários e curtidas", "Comments and likes", "Comentarios y me gusta"],
+    video: ["Comentar vídeo", "Discuss video", "Comentar video"],
+    "dj-video": ["Comentários e curtidas do vídeo", "Video comments and likes", "Comentarios y me gusta del video"],
+    title: ["Conversa sobre o vídeo", "Video discussion", "Conversación del video"],
+    empty: ["Seja a primeira pessoa a comentar este vídeo.", "Be the first to discuss this video.", "Sé la primera persona en comentar este video."],
+    placeholder: ["O que você achou deste vídeo?", "What did you think of this video?", "¿Qué te pareció este video?"],
+    profile: ["Meu perfil", "My profile", "Mi perfil"],
+    close: ["Fechar", "Close", "Cerrar"],
+    liked: ["Curtido", "Liked", "Me gusta"],
+    missing: ["Abra um vídeo do YouTube para participar.", "Open a YouTube video to join.", "Abre un video de YouTube para participar."]
+  };
+  return sonicTinyCopy(...(labels[kind] || labels.track));
+}
+
+function renderSocialDiscussionEntry(track = currentRecommendation) {
+  const entry = document.getElementById("trackDiscussionEntry");
+  const hasTarget = Boolean(socialCommentsTrackTarget(track));
+  if (hasTarget && !socialState.ready && !socialDiscussionReadinessRequested && !shouldHideSocialLoginForAppStore()) {
+    socialDiscussionReadinessRequested = true;
+    // Start the existing configuration flow as soon as a track is shown,
+    // without awaiting it in the tap that starts audio or overriding its flags.
+    Promise.resolve().then(() => ensureSocialMvpReady()).finally(() => renderSocialDiscussionEntry(currentRecommendation));
+  }
+  const available = hasTarget && !shouldDisableSocialCommentsForAppStore();
+  if (entry) {
+    entry.hidden = !available;
+    entry.classList.toggle("hidden", !available);
+  }
+  const context = document.getElementById("trackDiscussionContext");
+  if (context) context.textContent = available ? sonicTinyCopy(
+    `Conversa sobre ${track.song} • ${track.artist}`,
+    `Discussion of ${track.song} • ${track.artist}`,
+    `Conversación sobre ${track.song} • ${track.artist}`
+  ) : "";
+  entry?.querySelector("[data-open-discussion]")?.replaceChildren(document.createTextNode(socialDiscussionCopy("track")));
+}
+
+function readSocialDiscussionReturn() {
+  let value = pendingSocialDiscussionReturn;
+  try { value ||= JSON.parse(sessionStorage.getItem("sonic:discussion-return:v1") || "null"); } catch (_) { /* Storage may be unavailable. */ }
+  if (!value || !["track", "artist", "video"].includes(value.targetType) || !Number.isFinite(value.createdAt) || Date.now() - value.createdAt > 30 * 60 * 1000) return null;
+  return value;
+}
+
+function rememberSocialDiscussionReturn() {
+  const target = currentSocialCommentTarget();
+  if (!target) return;
+  // Public track metadata only; no account credentials or comment drafts.
+  const value = {
+    createdAt: Date.now(), targetType: target.targetType,
+    track: target.targetType === "video" ? null : currentRecommendation,
+    videoId: target.targetType === "video" ? target.targetKey.slice(8) : ""
+  };
+  pendingSocialDiscussionReturn = value;
+  try { sessionStorage.setItem("sonic:discussion-return:v1", JSON.stringify(value)); } catch (_) { /* In-page login can still return. */ }
+}
+
+async function resumeSocialDiscussionAfterLogin() {
+  const context = readSocialDiscussionReturn();
+  if (!context || !authHasOnlineSession()) return false;
+  if (context.targetType === "video") {
+    if (!/^[A-Za-z0-9_-]{11}$/.test(context.videoId || "")) return false;
+    socialCommentsState.videoSource = "shared";
+    socialCommentsState.sharedVideoId = context.videoId;
+  } else {
+    const saved = context.track;
+    if (!saved?.artist || !saved?.song || !Object.hasOwn(STYLE_BPM_RULES, saved.style)) return false;
+    const recordingId = portableCatalogRecordingId(saved.recordingId) || catalogTrackRecordingIds(saved)[0];
+    const found = findCatalogReplayTrack({ key: recommendationTrackKey(saved), style: saved.style, recordingId }) || saved;
+    if (!isTrackEligibleForRecommendation(found)) return false;
+    const track = prepareCatalogReplayTrack(found, recordingId);
+    stopAllActivePlayback({ reason: "discussion_login_return" });
+    restoreRecommendationSurfaceSnapshot({ track, prefs: { style: track.style }, discovery: null }, { restartPreview: false });
+    socialCommentsState.videoSource = "track";
+    void renderPreview(track, { fast: true, autoplay: false }).catch(() => null);
+  }
+  setActiveAppTab("discover", { focusPanel: true });
+  pendingSocialDiscussionReturn = null;
+  try { sessionStorage.removeItem("sonic:discussion-return:v1"); } catch (_) { /* No persistent storage. */ }
+  if (!socialDiscussionDialog.open) socialDiscussionDialog.showModal();
+  await loadSocialComments({ targetType: context.targetType });
+  return true;
+}
+
+function openSocialDiscussion(kind = "track") {
+  if (shouldDisableSocialCommentsForAppStore()) return;
+  socialCommentsState.videoSource = kind === "dj-video" ? "dj" : "track";
+  const targetType = kind.includes("video") ? "video" : "track";
+  if (!currentSocialCommentTarget(targetType)) {
+    showToast(targetType === "video" ? socialDiscussionCopy("missing") : t("socialCommentsMissing"));
+    return;
+  }
+  if (!socialDiscussionDialog.open) socialDiscussionDialog.showModal();
+  void loadSocialComments({ targetType });
+}
+
+function socialTrackShareUrl(track) {
+  if (!track?.artist || !track?.song || !track?.style) return "";
+  return catalogTrackShareLink(track, "", currentAppUrl()?.href || SONIC_PRODUCTION_ORIGIN);
+}
+
+function socialVideoShareUrl(videoId) {
+  if (!/^[A-Za-z0-9_-]{11}$/.test(videoId || "")) return "";
+  const url = new URL(window.location.pathname, window.location.origin);
+  url.searchParams.set("video", videoId); url.searchParams.set("lang", currentLanguage); return url.href;
+}
+
+function openSharedSocialVideo() {
+  if (sharedSocialVideoOpened || shouldDisableSocialCommentsForAppStore()) return;
+  const videoId = new URLSearchParams(window.location.search).get("video");
+  if (!/^[A-Za-z0-9_-]{11}$/.test(videoId || "")) return;
+  sharedSocialVideoOpened = true;
+  socialCommentsState.videoSource = "shared"; socialCommentsState.sharedVideoId = videoId;
+  if (!socialDiscussionDialog.open) socialDiscussionDialog.showModal();
+  void loadSocialComments({ targetType: "video" });
+}
+
+async function shareSocialTarget() {
+  const target = currentSocialCommentTarget();
+  const url = target?.targetType === "video" ? socialVideoShareUrl(target.targetKey.slice(8)) : socialTrackShareUrl(currentRecommendation);
+  if (!url) return;
+  try { await navigator.clipboard.writeText(url); showToast(sonicTinyCopy("Link copiado.", "Link copied.", "Enlace copiado.")); }
+  catch (_) { const input = document.getElementById("socialShareLink"); input.hidden = false; input.value = url; input.focus(); input.select(); }
+}
+
+async function likeSocialTarget() {
+  if (socialCommentsState.liking) return false;
+  if (!socialCommentsSignedIn()) { await showSocialCommentsLogin({ startLogin: true }); return false; }
+  const target = currentSocialCommentTarget();
+  if (!target || !["track", "video"].includes(target.targetType)) return false;
+  const token = socialCommentsState.loadToken;
+  const sessionId = socialState.session?.user?.id;
+  socialCommentsState.liking = true;
+  socialCommentsState.error = "";
+  renderSocialCommentsPanel();
+  try {
+    const payload = await socialCommentsRequest(SOCIAL_COMMENTS_ENDPOINT, {
+      method: "POST", body: { action: "like-target", targetType: target.targetType,
+        targetKey: target.targetKey, liked: !socialCommentsState.targetReaction?.liked }
+    });
+    if (token !== socialCommentsState.loadToken || sessionId !== socialState.session?.user?.id) return false;
+    socialCommentsState.targetReaction = payload.targetReaction;
+    return true;
+  } catch (error) {
+    if (token === socialCommentsState.loadToken) socialCommentsState.error = t("socialCommentsReactionFailed");
+    return false;
+  } finally {
+    if (token === socialCommentsState.loadToken) { socialCommentsState.liking = false; renderSocialCommentsPanel(); }
+  }
 }
 
 function applySocialViewerContext(payload = {}) {
@@ -60052,7 +64388,9 @@ async function socialCommentsRequest(path = "", options = {}) {
     ...(options.headers || {})
   };
   if (options.body !== undefined) headers["Content-Type"] = "application/json";
+  const sessionId = socialState.session?.user?.id;
   const accessToken = await currentApiAccessToken();
+  if (sessionId !== socialState.session?.user?.id) throw new Error("session_changed");
   if (accessToken) {
     headers.Authorization = `Bearer ${accessToken}`;
     headers["X-Sonic-Auth-Token"] = accessToken;
@@ -60064,6 +64402,7 @@ async function socialCommentsRequest(path = "", options = {}) {
     cache: "no-store"
   }, SOCIAL_COMMENTS_API_TIMEOUT_MS);
   const text = await response.text();
+  if (sessionId !== socialState.session?.user?.id) throw new Error("session_changed");
   let payload = null;
   if (text) {
     try {
@@ -60072,8 +64411,8 @@ async function socialCommentsRequest(path = "", options = {}) {
       payload = null;
     }
   }
-  if (!response.ok) {
-    const detail = payload?.detail || payload?.error || response.statusText;
+  if (!response.ok || payload?.ok === false || payload?.enabled === false) {
+    const detail = payload?.error || response.statusText;
     throw new Error(String(detail || "comments_request_failed"));
   }
   return payload || {};
@@ -60091,6 +64430,7 @@ function socialCommentDateLabel(value = "") {
 }
 
 function socialCommentsStatusText(targetType = socialCommentsState.targetType) {
+  if (socialCommentsState.error) return socialCommentsState.error;
   if (socialCommentsState.loading) return t("socialCommentsLoading");
   if (!socialCommentsState.enabled) return t("socialCommentsDisabled");
   if (socialCommentsState.setupNeeded || !socialCommentsState.reactionsEnabled) return t("socialCommentsSetupNeeded");
@@ -60109,15 +64449,35 @@ function renderSocialCommentItem(comment = {}) {
 
   const avatar = document.createElement("span");
   avatar.className = "social-comment-avatar";
-  const author = comment.author || {};
-  const displayName = String(author.displayName || author.username || "Sonic listener").trim();
+  const author = socialCommentAuthorForDisplay(comment);
+  const displayName = socialPublicIdentityText(author.displayName) || socialPublicIdentityText(author.username) || "Sonic listener";
   avatar.textContent = displayName.slice(0, 1).toUpperCase() || "S";
+  if (/^https?:\/\//.test(author.avatarUrl || "")) {
+    const photo = document.createElement("img"); photo.src = author.avatarUrl; photo.alt = ""; photo.referrerPolicy = "no-referrer";
+    photo.addEventListener("error", () => { avatar.textContent = displayName.slice(0, 1).toUpperCase() || "S"; }); avatar.replaceChildren(photo);
+  }
   head.appendChild(avatar);
 
   const authorBlock = document.createElement("div");
   authorBlock.className = "social-comment-author";
-  const name = document.createElement("strong");
-  name.textContent = comment.mine ? `${displayName} (${t("socialCommentsMine")})` : displayName;
+  const hasPublicProfile = window.SonicReleaseFlags?.publicProfiles === true && /^[a-z0-9][a-z0-9_]{2,29}$/.test(author.username || "");
+  const canEditOwnProfile = window.SonicReleaseFlags?.publicProfiles === true && comment.mine === true && socialState.session?.user?.id && ugcAuthorId(comment) === socialState.session.user.id && librarySessionMatchesOnlineAccount();
+  const name = document.createElement(canEditOwnProfile || hasPublicProfile ? "button" : "strong");
+  if (canEditOwnProfile) {
+    name.type = "button"; name.className = "comment-profile-link";
+    name.setAttribute("aria-label", sonicTinyCopy("Editar meu perfil", "Edit my profile", "Editar mi perfil"));
+    name.addEventListener("click", () => {
+      socialDiscussionDialog?.close();
+      setActiveAppTab("profile", { focusPanel: true });
+      const card = document.getElementById("userProfileCard");
+      card?.scrollIntoView({ block: "start" });
+      card?.querySelector("[data-profile-edit]")?.focus({ preventScroll: true });
+    });
+  } else if (hasPublicProfile) {
+    name.type = "button"; name.className = "comment-profile-link";
+    name.addEventListener("click", () => { socialDiscussionDialog.close(); userProfileController?.openPublicProfile(author.username); });
+  }
+  name.textContent = comment.mine && displayName !== sonicTinyCopy("Você", "You", "Tú") ? `${displayName} (${t("socialCommentsMine")})` : displayName;
   authorBlock.appendChild(name);
   const meta = document.createElement("span");
   const handle = author.username ? `@${author.username}` : "";
@@ -60134,10 +64494,12 @@ function renderSocialCommentItem(comment = {}) {
     const editor = document.createElement("div");
     editor.className = "social-comment-edit";
     const textarea = document.createElement("textarea");
+    textarea.setAttribute("aria-label", t("socialCommentsSaveEdit"));
     textarea.maxLength = 800;
     textarea.rows = 3;
     textarea.dataset.commentEditInput = comment.id || "";
-    textarea.value = String(comment.body || "").trim();
+    textarea.value = editingSocialCommentDraft?.id === comment.id ? editingSocialCommentDraft.body : String(comment.body || "").trim();
+    textarea.addEventListener("input", () => { editingSocialCommentDraft = { id: comment.id, body: textarea.value }; });
     editor.appendChild(textarea);
     const editorActions = document.createElement("div");
     editorActions.className = "social-comment-edit-actions";
@@ -60232,7 +64594,7 @@ function renderSocialCommentItem(comment = {}) {
 function renderSocialCommentsList() {
   if (!socialCommentsList) return;
   socialCommentsList.innerHTML = "";
-  const targetType = socialCommentsState.targetType === "artist" ? "artist" : "track";
+  const targetType = socialCommentsState.targetType;
   if (socialCommentsState.loading) return;
   if (!socialCommentsState.enabled) {
     return;
@@ -60240,7 +64602,7 @@ function renderSocialCommentsList() {
   if (!socialCommentsState.comments.length) {
     const empty = document.createElement("p");
     empty.className = "social-comments-empty muted";
-    empty.textContent = targetType === "artist" ? t("socialCommentsEmptyArtist") : t("socialCommentsEmptyTrack");
+    empty.textContent = targetType === "video" ? socialDiscussionCopy("empty") : targetType === "artist" ? t("socialCommentsEmptyArtist") : t("socialCommentsEmptyTrack");
     socialCommentsList.appendChild(empty);
     return;
   }
@@ -60250,6 +64612,7 @@ function renderSocialCommentsList() {
 }
 
 function renderSocialCommentsPanel() {
+  renderSocialDiscussionEntry();
   if (!socialCommentsCard) return;
   if (shouldDisableSocialCommentsForAppStore()) {
     socialCommentsCard.classList.add("hidden");
@@ -60259,19 +64622,20 @@ function renderSocialCommentsPanel() {
   }
   socialCommentsCard.hidden = false;
   socialCommentsCard.setAttribute("aria-hidden", "false");
-  const targetType = socialCommentsState.targetType === "artist" ? "artist" : "track";
+  const targetType = socialCommentsState.targetType;
   const target = currentSocialCommentTarget(targetType);
   if (!target) {
     socialCommentsCard.classList.add("hidden");
+    socialDiscussionDialog?.close();
     return;
   }
   socialCommentsCard.classList.remove("hidden");
   if (socialCommentsKicker) socialCommentsKicker.textContent = t("socialCommentsKicker");
   if (socialCommentsTitle) {
-    socialCommentsTitle.textContent = targetType === "artist" ? t("socialCommentsTitleArtist") : t("socialCommentsTitleTrack");
+    socialCommentsTitle.textContent = targetType === "video" ? socialDiscussionCopy("title") : targetType === "artist" ? t("socialCommentsTitleArtist") : t("socialCommentsTitleTrack");
   }
   if (socialCommentsSubtitle) {
-    socialCommentsSubtitle.textContent = targetType === "artist" ? t("socialCommentsSubtitleArtist") : t("socialCommentsSubtitleTrack");
+    socialCommentsSubtitle.textContent = target.label;
   }
   if (socialCommentsCount) {
     socialCommentsCount.textContent = socialCommentsState.comments.length
@@ -60280,39 +64644,55 @@ function renderSocialCommentsPanel() {
   }
   [
     [socialCommentsTrackTab, "track"],
-    [socialCommentsArtistTab, "artist"]
+    [socialCommentsArtistTab, "artist"],
+    [socialCommentsVideoTab, "video"]
   ].forEach(([button, value]) => {
     if (!button) return;
     const active = targetType === value;
-    button.textContent = value === "artist" ? t("socialCommentsTabArtist") : t("socialCommentsTabTrack");
+    button.hidden = (["dj", "shared"].includes(socialCommentsState.videoSource) && value !== "video") || (value === "video" && !socialCommentsVideoTarget());
+    button.textContent = value === "video" ? sonicTinyCopy("Vídeo", "Video", "Video") : value === "artist" ? t("socialCommentsTabArtist") : t("socialCommentsTabTrack");
     button.classList.toggle("active", active);
     button.setAttribute("aria-pressed", active ? "true" : "false");
   });
   if (socialCommentsInput) {
-    socialCommentsInput.placeholder = targetType === "artist"
+    socialCommentsInput.placeholder = targetType === "video" ? socialDiscussionCopy("placeholder") : targetType === "artist"
       ? t("socialCommentsPlaceholderArtist")
       : t("socialCommentsPlaceholderTrack");
+    socialCommentsInput.setAttribute("aria-label", socialCommentsInput.placeholder);
   }
   if (socialCommentsComposerHint) socialCommentsComposerHint.textContent = t("socialCommentsComposerHint");
   if (socialCommentsSubmitBtn) {
     socialCommentsSubmitBtn.textContent = t("socialCommentsSubmit");
-    socialCommentsSubmitBtn.disabled = socialCommentsState.loading || !socialCommentsState.enabled;
+    socialCommentsSubmitBtn.disabled = socialCommentsState.loading || socialCommentsState.submitting || !socialCommentsState.enabled;
   }
   const signed = socialCommentsSignedIn();
   if (socialCommentsLoginText) {
-    socialCommentsLoginText.textContent = signed
-      ? t("socialCommentsLoginText")
-      : socialSessionUiCopy({ configured: socialConfigReady(), signed }).hint;
+    socialCommentsLoginText.textContent = t("socialCommentsLoginText");
   }
   if (socialCommentsLoginBtn) socialCommentsLoginBtn.textContent = t("socialCommentsLoginBtn");
   if (socialCommentsComposer) socialCommentsComposer.classList.toggle("hidden", !signed || !socialCommentsState.enabled);
   if (socialCommentsLoginPrompt) socialCommentsLoginPrompt.classList.toggle("hidden", signed || !socialCommentsState.enabled);
   if (socialCommentsStatus) socialCommentsStatus.textContent = socialCommentsStatusText(targetType);
+  document.getElementById("socialDiscussionProfile").textContent = socialDiscussionCopy("profile");
+  document.getElementById("socialDiscussionClose").textContent = socialDiscussionCopy("close");
+  document.querySelectorAll("[data-open-discussion]").forEach(button => { button.textContent = socialDiscussionCopy(button.dataset.openDiscussion); });
+  const reaction = socialCommentsState.targetReaction;
+  const shareButton = document.getElementById("socialTargetShareBtn");
+  shareButton.hidden = !["track", "video"].includes(targetType); shareButton.textContent = sonicTinyCopy("Compartilhar", "Share", "Compartir");
+  const watchLink = document.getElementById("socialVideoWatchLink");
+  watchLink.hidden = targetType !== "video"; watchLink.textContent = sonicTinyCopy("Ver no YouTube", "Watch on YouTube", "Ver en YouTube");
+  if (targetType === "video" && target?.targetKey) watchLink.href = `https://www.youtube.com/watch?v=${encodeURIComponent(target.targetKey.slice(8))}`;
+  socialTargetLikeBtn.hidden = !["track", "video"].includes(targetType);
+  socialTargetLikeBtn.disabled = socialCommentsState.loading || socialCommentsState.liking || (signed && (!socialCommentsState.enabled || !reaction));
+  socialTargetLikeBtn.setAttribute("aria-pressed", reaction?.liked ? "true" : "false");
+  socialTargetLikeBtn.textContent = `${reaction?.liked ? "♥" : "♡"} ${reaction?.liked ? socialDiscussionCopy("liked") : t("socialCommentsLike")}`;
+  socialTargetLikeCount.textContent = reaction ? sonicTinyCopy(`${reaction.likes} curtidas no Sonic`, `${reaction.likes} likes on Sonic`, `${reaction.likes} me gusta en Sonic`) : "";
   renderSocialCommentsList();
 }
 
 async function loadSocialComments(options = {}) {
   if (!socialCommentsCard) return false;
+  if (options.silent && (!socialDiscussionDialog?.open || editingSocialCommentId)) return false;
   if (shouldDisableSocialCommentsForAppStore()) {
     socialCommentsState.enabled = false;
     socialCommentsState.comments = [];
@@ -60324,21 +64704,30 @@ async function loadSocialComments(options = {}) {
   if (options.silent && socialCommentsAccessBlockedUntil > Date.now()) {
     return false;
   }
-  const targetType = options.targetType === "artist" ? "artist" : socialCommentsState.targetType === "artist" ? "artist" : "track";
+  const requestedType = options.targetType || socialCommentsState.targetType;
+  const targetType = ["track", "artist", "video"].includes(requestedType) ? requestedType : "track";
   const target = currentSocialCommentTarget(targetType);
+  const changed = targetType !== socialCommentsState.targetType || target?.targetKey !== socialCommentsState.targetKey;
   socialCommentsState.targetType = targetType;
-  if (!target) {
-    socialCommentsState.targetKey = "";
-    socialCommentsState.comments = [];
+  const token = ++socialCommentsState.loadToken;
+  socialCommentsState.targetKey = target?.targetKey || "";
+  socialCommentsState.comments = [];
+  socialCommentsState.targetReaction = null;
+  socialCommentsState.error = "";
+  socialCommentsState.liking = false;
+  socialCommentsState.submitting = false;
+  socialCommentsState.canModerate = false;
+  editingSocialCommentId = "";
+  if (changed && socialCommentsInput) { socialCommentsInput.value = ""; document.getElementById("socialShareLink").hidden = true; }
+  socialCommentsState.loading = false;
+  if (!target || !socialCommentsSignedIn()) {
+    socialCommentsState.enabled = true;
     renderSocialCommentsPanel();
     return false;
   }
-  socialCommentsState.targetKey = target.targetKey;
   socialCommentsState.loading = true;
   socialCommentsState.setupNeeded = false;
-  const token = socialCommentsState.loadToken + 1;
-  socialCommentsState.loadToken = token;
-  if (!options.silent) renderSocialCommentsPanel();
+  renderSocialCommentsPanel();
 
   const params = new URLSearchParams({
     targetType: target.targetType,
@@ -60352,6 +64741,7 @@ async function loadSocialComments(options = {}) {
     socialCommentsState.reactionsEnabled = payload.reactionsEnabled !== false && !payload.setupNeeded;
     applySocialViewerContext(payload);
     socialCommentsState.comments = Array.isArray(payload.comments) ? payload.comments : [];
+    socialCommentsState.targetReaction = payload.targetReaction || null;
     return true;
   } catch (error) {
     if (token !== socialCommentsState.loadToken) return false;
@@ -60363,6 +64753,7 @@ async function loadSocialComments(options = {}) {
     }
     socialCommentsState.enabled = false;
     socialCommentsState.comments = [];
+    socialCommentsState.error = t("socialCommentsUnavailable");
     socialCommentsState.canModerate = false;
     socialCommentsState.viewerRole = "anonymous";
     return false;
@@ -60387,11 +64778,19 @@ async function showSocialCommentsLogin({ startLogin = false } = {}) {
   const message = configured ? t("socialCommentsLoginRequired") : t("socialCommentsLoginUnavailable");
   setLoginMessage(message, configured);
   if (startLogin && configured) {
-    await socialSignInWithGoogle();
+    rememberSocialDiscussionReturn();
+    const target = currentSocialCommentTarget();
+    const url = target?.targetType === "video" ? socialVideoShareUrl(target.targetKey.slice(8)) : socialTrackShareUrl(currentRecommendation);
+    if (url) history.replaceState(null, "", url);
+    socialDiscussionDialog?.close();
+    await showAuthScreen();
+    setAuthFeedback(t("socialCommentsLoginRequired"));
   }
 }
 
 async function submitSocialComment() {
+  if (socialCommentsState.submitting) return false;
+  const token = socialCommentsState.loadToken;
   const target = currentSocialCommentTarget(socialCommentsState.targetType);
   if (!target || !socialCommentsInput) {
     if (socialCommentsStatus) socialCommentsStatus.textContent = t("socialCommentsMissing");
@@ -60407,7 +64806,11 @@ async function submitSocialComment() {
     return false;
   }
   const author = socialCommentAuthorMeta();
-  const previousDisabled = Boolean(socialCommentsSubmitBtn?.disabled);
+  const requestSignature = JSON.stringify([socialState.session?.user?.id, target.targetType, target.targetKey, text]);
+  if (pendingSocialCommentRequest?.signature !== requestSignature) pendingSocialCommentRequest = { signature: requestSignature, id: crypto.randomUUID() };
+  const requestId = pendingSocialCommentRequest.id;
+  socialCommentsState.submitting = true;
+  socialCommentsState.error = "";
   if (socialCommentsSubmitBtn) socialCommentsSubmitBtn.disabled = true;
   try {
     const payload = await socialCommentsRequest(SOCIAL_COMMENTS_ENDPOINT, {
@@ -60416,6 +64819,7 @@ async function submitSocialComment() {
         targetType: target.targetType,
         targetKey: target.targetKey,
         body: text,
+        clientRequestId: requestId,
         metadata: {
           ...target.metadata,
           ...author
@@ -60427,7 +64831,9 @@ async function submitSocialComment() {
       renderSocialCommentsPanel();
       return false;
     }
+    if (token !== socialCommentsState.loadToken) return false;
     socialCommentsInput.value = "";
+    pendingSocialCommentRequest = null;
     showToast(t("socialCommentsPosted"));
     await loadSocialComments({ targetType: socialCommentsState.targetType, silent: true });
     return true;
@@ -60436,15 +64842,14 @@ async function submitSocialComment() {
     const message = /content_not_allowed/i.test(String(error?.message || ""))
       ? t("socialCommentsContentNotAllowed")
       : t("socialCommentsPostFailed");
-    if (socialCommentsStatus) socialCommentsStatus.textContent = message;
+    if (token === socialCommentsState.loadToken) socialCommentsState.error = message;
     showToast(message);
-    window.setTimeout(() => {
-      void loadSocialComments({ targetType: socialCommentsState.targetType, silent: true });
-    }, 1600);
     return false;
   } finally {
-    if (socialCommentsSubmitBtn) socialCommentsSubmitBtn.disabled = previousDisabled;
-    renderSocialCommentsPanel();
+    if (token === socialCommentsState.loadToken) {
+      socialCommentsState.submitting = false;
+      renderSocialCommentsPanel();
+    }
   }
 }
 
@@ -60476,6 +64881,7 @@ async function reactSocialComment(commentId = "", desiredValue = 0) {
   if (!comment || !target) return false;
   const previous = Number(comment.reactions?.myReaction) || 0;
   const nextValue = previous === desiredValue ? 0 : desiredValue;
+  const requestToken = socialCommentsState.loadToken;
   try {
     const payload = await socialCommentsRequest(SOCIAL_COMMENTS_ENDPOINT, {
       method: "POST",
@@ -60493,6 +64899,7 @@ async function reactSocialComment(commentId = "", desiredValue = 0) {
       renderSocialCommentsPanel();
       return false;
     }
+    if (requestToken !== socialCommentsState.loadToken) return false;
     applyLocalCommentReaction(commentId, nextValue);
     renderSocialCommentsPanel();
     return true;
@@ -60507,6 +64914,7 @@ function startEditingSocialComment(commentId = "") {
   const id = String(commentId || "").trim();
   if (!id) return false;
   editingSocialCommentId = id;
+  editingSocialCommentDraft = null;
   renderSocialCommentsPanel();
   window.requestAnimationFrame(() => {
     const input = Array.from(socialCommentsList?.querySelectorAll("[data-comment-edit-input]") || [])
@@ -60517,7 +64925,7 @@ function startEditingSocialComment(commentId = "") {
 }
 
 function cancelEditingSocialComment() {
-  editingSocialCommentId = "";
+  editingSocialCommentId = ""; editingSocialCommentDraft = null;
   renderSocialCommentsPanel();
 }
 
@@ -60537,6 +64945,7 @@ async function updateSocialComment(commentId = "") {
     input?.focus?.();
     return false;
   }
+  const requestToken = socialCommentsState.loadToken;
   try {
     const payload = await socialCommentsRequest(SOCIAL_COMMENTS_ENDPOINT, {
       method: "PATCH",
@@ -60548,7 +64957,8 @@ async function updateSocialComment(commentId = "") {
       }
     });
     if (payload?.ok === false) throw new Error(payload?.detail || payload?.error || "comment_update_failed");
-    editingSocialCommentId = "";
+    if (requestToken !== socialCommentsState.loadToken) return false;
+    editingSocialCommentId = ""; editingSocialCommentDraft = null;
     showToast(t("socialCommentsUpdated"));
     await loadSocialComments({ targetType: socialCommentsState.targetType, silent: true });
     return true;
@@ -60572,10 +64982,12 @@ async function deleteSocialComment(commentId = "") {
     targetType: target.targetType,
     targetKey: target.targetKey
   });
+  const requestToken = socialCommentsState.loadToken;
   try {
     await socialCommentsRequest(`${SOCIAL_COMMENTS_ENDPOINT}?${params.toString()}`, {
       method: "DELETE"
     });
+    if (requestToken !== socialCommentsState.loadToken) return false;
     socialCommentsState.comments = socialCommentsState.comments.filter((comment) => comment.id !== commentId);
     showToast(t("socialCommentsDeleted"));
     renderSocialCommentsPanel();
@@ -60648,26 +65060,18 @@ function updateSocialReadiness({ configured = socialConfigReady(), signed = Bool
     socialReadinessLocal,
     socialReadinessLocalValue,
     socialReadinessLocalHint,
-    "ready",
-    sonicTinyCopy("Pronto", "Ready", "Listo"),
-    sonicTinyCopy("Salvo neste aparelho", "Saved on this device", "Guardado en este dispositivo")
+    socialState.localSaveState === "saved" ? "ready" : "waiting",
+    socialState.localSaveState === "saved" ? sonicTinyCopy("Salvo", "Saved", "Guardado") : sonicTinyCopy("Nesta sessão", "This session", "En esta sesión"),
+    socialState.localSaveState === "saved" ? sonicTinyCopy("Salvo neste aparelho", "Saved on this device", "Guardado en este dispositivo")
+      : socialState.localSaveState === "unavailable" ? sonicTinyCopy("Exporte um backup antes de sair", "Export a backup before leaving", "Exporta una copia antes de salir")
+      : sonicTinyCopy("Sem cópia persistida confirmada", "No saved copy confirmed", "Sin copia guardada confirmada")
   );
-  setSocialReadinessItem(
-    socialReadinessCloud,
-    socialReadinessCloudValue,
-    socialReadinessCloudHint,
-    signed ? "ready" : configured ? "waiting" : "locked",
-    signed
-      ? sonicTinyCopy("Ativa", "Active", "Activa")
-      : configured
-        ? sonicTinyCopy("Disponível", "Available", "Disponible")
-        : sonicTinyCopy("Pausada", "Paused", "Pausada"),
-    signed
-      ? sonicTinyCopy("Curtidas prontas para sincronizar", "Likes ready to sync", "Likes listos para sincronizar")
-      : configured
-        ? sonicTinyCopy("Entre para sincronizar", "Sign in to sync", "Entra para sincronizar")
-        : sonicTinyCopy("Configuração ausente", "Configuration missing", "Configuración ausente")
-  );
+  const libraryCopy = librarySyncCopy();
+  setSocialReadinessItem(socialReadinessCloud, socialReadinessCloudValue, socialReadinessCloudHint,
+    libraryCopy.phase === "synced" ? "ready" : configured ? "waiting" : "locked",
+    libraryCopy.phase === "synced" ? sonicTinyCopy("Confirmada", "Confirmed", "Confirmada")
+      : libraryCopy.phase === "syncing" ? sonicTinyCopy("Sincronizando", "Syncing", "Sincronizando")
+      : sonicTinyCopy("Não confirmada", "Unconfirmed", "Sin confirmar"), libraryCopy.hint);
   setSocialReadinessItem(
     socialReadinessInteractions,
     socialReadinessInteractionsValue,
@@ -60695,10 +65099,13 @@ function renderSocialSessionState({ configured = socialConfigReady(), signed = B
 }
 
 function renderSocialUi(options = {}) {
+  renderLibrarySyncStatus();
   syncAdminAnalyticsAccess();
   if (authHasOnlineSession()) void refreshAdminAccess();
   renderMembershipUi();
   renderInitialTasteCalibrationProfileCard();
+  userProfileController?.sync();
+  privacyRequestsController?.sync();
   if (!socialProfileCard) return;
   if (!SOCIAL_PROFILE_ENABLED) {
     socialProfileCard.classList.add("hidden");
@@ -60743,16 +65150,28 @@ function renderSocialUi(options = {}) {
   if (socialGoogleBtn) socialGoogleBtn.disabled = signed || socialState.busy || !googleProviderAvailable;
   if (socialAppleBtn) socialAppleBtn.disabled = signed || socialState.busy || !appleProviderAvailable;
   if (socialSignOutBtn) socialSignOutBtn.disabled = !signed || socialState.busy;
-  if (socialSyncBtn) socialSyncBtn.disabled = !signed || socialState.busy;
+  if (socialSyncBtn) {
+    socialSyncBtn.disabled = !signed || !librarySessionMatchesOnlineAccount() || socialState.busy || (typeof navigator !== "undefined" && navigator.onLine === false);
+    socialSyncBtn.textContent = sonicTinyCopy("Sincronizar faixas", "Sync tracks", "Sincronizar pistas");
+  }
   if (socialRefreshFeedBtn) socialRefreshFeedBtn.disabled = !signed || socialState.busy;
 
-  const profile = socialState.profile || socialCurrentProfilePayload();
-  const displayName = profile?.display_name || socialSuggestedDisplayName();
-  const username = profile?.username || socialSuggestedUsername();
-  if (socialAvatar) socialAvatar.textContent = (displayName || username || "S").slice(0, 1).toUpperCase();
+  const { displayName, username, avatarUrl } = socialCurrentPublicIdentity();
+  if (socialAvatar) {
+    socialAvatar.textContent = (displayName || username || "S").slice(0, 1).toUpperCase();
+    if (signed && avatarUrl) {
+      const photo = document.createElement("img");
+      photo.src = avatarUrl; photo.alt = ""; photo.referrerPolicy = "no-referrer";
+      photo.style.cssText = "width:100%;height:100%;object-fit:cover;border-radius:inherit";
+      photo.onerror = () => { socialAvatar.textContent = (displayName || "S").slice(0, 1).toUpperCase(); };
+      socialAvatar.replaceChildren(photo);
+    }
+  }
   if (socialDisplayName) socialDisplayName.textContent = displayName;
   if (socialHandle) socialHandle.textContent = username ? `@${username}` : "@sonic";
   if (socialCloudLikesCount) socialCloudLikesCount.textContent = String(likedTrackHistory.length);
+  const localLikesMetricLabel = document.getElementById("socialLocalLikesLabel");
+  if (localLikesMetricLabel) localLikesMetricLabel.textContent = sonicTinyCopy("Curtidas neste aparelho", "Likes on this device", "Likes en este dispositivo");
   if (socialTopStyle) socialTopStyle.textContent = resolveFavoriteStyleLabel();
   if (socialMatchHint) {
     const styles = socialTopStyleValues(3).map((style) => styleLabelByValue(style)).filter(Boolean);
@@ -60763,7 +65182,7 @@ function renderSocialUi(options = {}) {
   if (!options.preserveStatus) {
     if (!configured) socialSetStatus(t("socialStatusOfflineLocal"), "error");
     else if (!signed) socialSetStatus(sessionCopy.hint);
-    else socialSetStatus(t("socialStatusConnected"), "ok");
+    else socialSetStatus(librarySyncCopy().hint, socialState.librarySyncPhase === "synced" ? "ok" : "");
   }
 }
 
@@ -61144,8 +65563,8 @@ function updateStats() {
   if (statsLine) {
     statsLine.textContent = t("stats", {
       likedSongs: totalLikedSongs(),
-      likedArtists: userStats.likedArtists,
-      likedDiscoveries: userStats.likedDiscoveries,
+      likedArtists: adaptiveModel.likedArtists.size,
+      likedDiscoveries: discoveredArtistsInApp.size,
       alreadyKnew: userStats.alreadyKnew,
       skipped: userStats.skipped,
       discoveredInApp: discoveredArtistsInApp.size,
@@ -61189,13 +65608,29 @@ async function pickPlayableReplacementForPrefs(
     excludedTrackTitles = new Set(),
     excludedArtists = new Set(),
     allowKnownFallback = false,
-    maxAttempts = 16
+    maxAttempts = 16,
+    searchBudget = createSurpriseSearchBudget()
   } = {}
 ) {
   prefs = normalizeRecommendationPrefs(prefs);
+  if (hasReviewedStyleCatalog(prefs.style)) {
+    return pickReviewedStyleRecommendation(prefs, {
+      sourceTrack: currentTrack,
+      additionalArtistExclusions: excludedArtists,
+      excludedTrackKeys,
+      excludedTrackTitles
+    });
+  }
   const currentKey = recommendationTrackKey(currentTrack);
-  const knownArtists = allowKnownFallback ? new Set() : excludedArtists;
+  const knownArtists = buildGlobalArtistExclusionSet([...excludedArtists]);
   const hardRecentArtists = buildRecentArtistExclusionSet(currentTrack?.artist || "");
+  // Familiar-artist mode may relax exposure history, never an explicit block.
+  const hardArtistExclusions = new Set(hardRecentArtists);
+  [
+    parseKnownArtists(knownArtistsEl ? knownArtistsEl.value : ""),
+    knownArtistsMemory, blockedArtistsMemory, rejectedArtists,
+    collectSuppressedArtistsFromAdaptiveModel()
+  ].forEach((artists) => artists.forEach((artist) => addArtistKeysToSet(hardArtistExclusions, artist)));
   const trackAllowed = (track) =>
     !trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles);
   const basePool = prefs.style ? catalogTracksForStyle(prefs.style) : catalog;
@@ -61204,11 +65639,12 @@ async function pickPlayableReplacementForPrefs(
     if (!isTrackEligibleForRecommendation(track)) return false;
     if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
     if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
-    if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist)) return false;
+    if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
     if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
     if (currentKey && recommendationTrackKey(track) === currentKey) return false;
     if (!trackAllowed(track)) return false;
     if (artistSetHasMatch(hardRecentArtists, track.artist)) return false;
+    if (artistSetHasMatch(hardArtistExclusions, track.artist)) return false;
     if (!allowKnownFallback && artistSetHasMatch(knownArtists, track.artist)) return false;
     return true;
   });
@@ -61239,7 +65675,8 @@ async function pickPlayableReplacementForPrefs(
     tried.add(key);
     attempts += 1;
     if (trackHasPlayablePreviewExperience(candidate)) return candidate;
-    await resolvePreviewForTrack(candidate, { forceLookup: attempts <= 3 });
+    if (!searchBudget.remainingMs()) break;
+    await searchBudget.wait(() => resolvePreviewForTrack(candidate, { forceLookup: attempts <= 3 }));
     if (trackHasPlayablePreviewExperience(candidate)) return candidate;
     candidate.previewChecked = true;
     candidate.previewMissing = true;
@@ -61248,16 +65685,6 @@ async function pickPlayableReplacementForPrefs(
     if (attempts >= maxAttempts) break;
   }
 
-  if (!allowKnownFallback) {
-    return pickPlayableReplacementForPrefs(prefs, {
-      currentTrack,
-      excludedTrackKeys,
-      excludedTrackTitles,
-      excludedArtists,
-      allowKnownFallback: true,
-      maxAttempts: Math.max(8, Math.floor(maxAttempts / 2))
-    });
-  }
   return null;
 }
 
@@ -61268,12 +65695,14 @@ async function ensureCurrentRecommendationPlayable(
     excludedTrackTitles = new Set(),
     excludedArtists = new Set(),
     allowKnownFallback = false,
-    sessionGeneration = recommendationSessionGeneration
+    sessionGeneration = recommendationSessionGeneration,
+    searchBudget = createSurpriseSearchBudget()
   } = {}
 ) {
   assertRecommendationSessionCurrent(sessionGeneration);
   if (!currentRecommendation) return false;
-  await resolvePreviewForTrack(currentRecommendation);
+  const previewCandidate = currentRecommendation;
+  await searchBudget.wait(() => resolvePreviewForTrack(previewCandidate));
   assertRecommendationSessionCurrent(sessionGeneration);
   if (isCatalogExtraTrack(currentRecommendation)) currentRecommendation.existenceVerified = true;
   if (trackHasPlayablePreviewExperience(currentRecommendation)) return true;
@@ -61291,7 +65720,8 @@ async function ensureCurrentRecommendationPlayable(
     excludedTrackKeys,
     excludedTrackTitles,
     excludedArtists,
-    allowKnownFallback
+    allowKnownFallback,
+    searchBudget
   });
   assertRecommendationSessionCurrent(sessionGeneration);
   if (!replacement) return false;
@@ -61310,7 +65740,8 @@ async function generateRecommendationFromPrefs(
     avoidDiscoveryName = "",
     avoidArtistName = "",
     allowKnownFallback = false,
-    sessionGeneration = recommendationSessionGeneration
+    sessionGeneration = recommendationSessionGeneration,
+    searchBudget = createSurpriseSearchBudget()
   } = {}
 ) {
   assertRecommendationSessionCurrent(sessionGeneration);
@@ -61318,15 +65749,63 @@ async function generateRecommendationFromPrefs(
   let recommendationCommitted = false;
   try {
     prefs = normalizeRecommendationPrefs(prefs);
+    if (resetRejected) rejectedArtists = new Set();
+    const authorizedCatalogRequest = loadAuthorizedPreviewCatalog();
+    if (authorizedCatalogRequest) {
+      await authorizedCatalogRequest;
+      assertRecommendationSessionCurrent(sessionGeneration);
+    }
+    if (authorizedPreviewTracks.length) {
+      const excludedTrackKeys = new Set([avoidTrackKey, ...(Array.isArray(avoidTrackKeys) ? avoidTrackKeys : [])]
+        .map(key => normalize(key || "")).filter(Boolean));
+      const excludedTrackTitles = new Set(parseKnownTrackTitles([
+        knownTracksText || quickSurpriseKnownTracksEl?.value || "", ...(Array.isArray(avoidTrackTitles) ? avoidTrackTitles : [])
+      ].join(",")));
+      const track = pickAuthorizedPreviewTrack(prefs, currentRecommendation, { avoidArtistName, excludedTrackKeys, excludedTrackTitles });
+      if (track && presentInstantSwipeRecommendation({ track, prefs })) {
+        recommendationCommitted = true;
+        return true;
+      }
+    }
+    if (hasReviewedStyleCatalog(prefs.style)) {
+      recommendationBlockedByKnown = false;
+      try {
+        await hydrateExternalDatasetPackInBackground({ style: prefs.style });
+      } catch (_error) {
+        return false;
+      }
+      assertRecommendationSessionCurrent(sessionGeneration);
+      const excludedTrackKeys = new Set([avoidTrackKey, ...(Array.isArray(avoidTrackKeys) ? avoidTrackKeys : [])]
+        .map(key => normalize(key || "")).filter(Boolean));
+      const excludedTrackTitles = new Set(parseKnownTrackTitles([
+        knownTracksText || quickSurpriseKnownTracksEl?.value || "",
+        ...(Array.isArray(avoidTrackTitles) ? avoidTrackTitles : [])
+      ].join(",")));
+      const track = pickReviewedStyleRecommendation(prefs, { avoidArtistName, excludedTrackKeys, excludedTrackTitles });
+      if (!track) {
+        // Distinguish exhausted history/exclusions from an empty filter range or
+        // a failed load. Never change the style, relax BPM, or recycle a recording.
+        recommendationBlockedByKnown = reviewedStylePlaybackCandidates(prefs).length > 0;
+        return false;
+      }
+      recommendationCommitted = presentInstantSwipeRecommendation({ track, prefs });
+      return recommendationCommitted;
+    }
   const hardRecentArtistExclusions = buildRecentArtistExclusionSet(
     currentRecommendation?.artist || ""
   );
+  const hardArtistExclusions = new Set(hardRecentArtistExclusions);
+  [
+    parseKnownArtists(knownArtistsEl ? knownArtistsEl.value : ""),
+    knownArtistsMemory, blockedArtistsMemory, rejectedArtists,
+    collectSuppressedArtistsFromAdaptiveModel()
+  ].forEach((artists) => artists.forEach((artist) => addArtistKeysToSet(hardArtistExclusions, artist)));
+  if (avoidArtistName) addArtistKeysToSet(hardArtistExclusions, avoidArtistName);
   recommendationBlockedByKnown = false;
   recommendationStyleFallbackInfo = null;
   recommendationBpmFallbackInfo = false;
   let usedKnownFallback = false;
-  if (resetRejected) rejectedArtists = new Set();
-  await prepareCatalogForFastRecommendation(prefs);
+  await searchBudget.wait(() => prepareCatalogForFastRecommendation(prefs));
   assertRecommendationSessionCurrent(sessionGeneration);
   if (prefs?.style === "slambient" || !prefs?.style) normalizeTrustedSlambientCatalog();
   sanitizeCatalogByStyleRules();
@@ -61339,26 +65818,15 @@ async function generateRecommendationFromPrefs(
 
   const excludedTrackKeys = new Set();
   const excludedTrackTitles = new Set([...knownTrackTitlesMemory]);
-  const hardExcludedTrackKeys = new Set();
-  const hardExcludedTrackTitles = new Set(typedKnownTrackTitles);
-  seenTrackKeysMemory.forEach((trackKey) => {
-    const normalizedTrackKey = normalize(trackKey || "");
-    if (normalizedTrackKey) hardExcludedTrackKeys.add(normalizedTrackKey);
-  });
-  knownTrackTitlesMemory.forEach((trackTitle) => {
-    if (trackTitle) hardExcludedTrackTitles.add(trackTitle);
-  });
   (Array.isArray(avoidTrackTitles) ? avoidTrackTitles : [avoidTrackTitles]).forEach((trackTitleLike) => {
     parseKnownTrackTitles(String(trackTitleLike || "")).forEach((trackTitle) => {
       excludedTrackTitles.add(trackTitle);
-      hardExcludedTrackTitles.add(trackTitle);
     });
   });
   const excludedDiscoveryNames = new Set();
   if (avoidTrackKey) {
     const normalizedAvoidKey = normalize(avoidTrackKey);
     excludedTrackKeys.add(normalizedAvoidKey);
-    hardExcludedTrackKeys.add(normalizedAvoidKey);
   }
   if (Array.isArray(avoidTrackKeys)) {
     avoidTrackKeys
@@ -61366,7 +65834,6 @@ async function generateRecommendationFromPrefs(
       .filter(Boolean)
       .forEach((trackKey) => {
         excludedTrackKeys.add(trackKey);
-        hardExcludedTrackKeys.add(trackKey);
       });
   }
   const globalTrackExclusions = buildGlobalTrackExclusionSet(
@@ -61378,11 +65845,8 @@ async function generateRecommendationFromPrefs(
   if (avoidDiscoveryName) excludedDiscoveryNames.add(normalize(avoidDiscoveryName));
   const sessionExcludedArtists = buildGlobalArtistExclusionSet();
   if (avoidArtistName) addArtistKeysToSet(sessionExcludedArtists, avoidArtistName);
-  let recycleKnownStyleCatalog = false;
   const trackAllowedInSession = (track) =>
-    recycleKnownStyleCatalog
-      ? !trackBlockedByKnownSignals(track, hardExcludedTrackKeys, hardExcludedTrackTitles)
-      : !trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles);
+    !trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles);
   // An explicit style choice is a hard user contract. If its verified pool is
   // exhausted, report that honestly instead of silently switching genres.
   const isStyleFallbackLocked = () => Boolean(prefs?.style);
@@ -61407,31 +65871,14 @@ async function generateRecommendationFromPrefs(
     recommendationBlockedByKnown = hasEligibleInCurrentScope() && !hasEligibleUnknownInCurrentScope();
   };
 
-  const hasRecyclableStyleCandidate = () =>
-    Boolean(prefs.style) &&
-    catalogTracksForStyle(prefs.style).some(
-      (track) =>
-        isTrackEligibleForRecommendation(track) &&
-        trackMatchesRequestedSubgenreEvidence(track, prefs) &&
-        (!prefs.bpm || trackMatchesBpmPreference(track, prefs.bpm)) &&
-        !trackBlockedByKnownSignals(track, hardExcludedTrackKeys, hardExcludedTrackTitles)
-    );
-
-  const shouldRecycleKnownStyleCatalog = () =>
-    Boolean(prefs.style) &&
-    !allowKnownFallback &&
-    hasEligibleInCurrentScope() &&
-    !hasEligibleUnknownInCurrentScope() &&
-    hasRecyclableStyleCandidate();
-
   const applyStyleSwitch = (nextStyle) => {
     if (isStyleFallbackLocked()) return false;
     if (!prefs?.style || !nextStyle || nextStyle === prefs.style) return false;
     const previousStyle = prefs.style;
     prefs.style = nextStyle;
     recommendationStyleFallbackInfo = { from: previousStyle, to: nextStyle };
-    if (styleEl && styleEl.value !== nextStyle) {
-      styleEl.value = nextStyle;
+    if (styleEl && styleEl.value !== nextStyle && (isNativeAppRuntime() || isAppStoreRuntimeMode())) {
+      syncInferredStyleControl(nextStyle);
       styleInfoDismissed = false;
       renderStyleInfoBubble(nextStyle, { reveal: true });
     }
@@ -61449,7 +65896,7 @@ async function generateRecommendationFromPrefs(
     );
     if (freshCandidates.length) return;
 
-    await ensureStyleCoverageFast(prefs.style, 1);
+    await searchBudget.wait(() => ensureStyleCoverageFast(prefs.style, 1));
     assertRecommendationSessionCurrent(sessionGeneration);
     freshCandidates = unseenTrackCandidatesForStyle(
       prefs.style,
@@ -61469,7 +65916,7 @@ async function generateRecommendationFromPrefs(
     );
     if (!fallbackStyle) return;
     applyStyleSwitch(fallbackStyle);
-    await ensureStyleCoverageFast(fallbackStyle, 1);
+    await searchBudget.wait(() => ensureStyleCoverageFast(fallbackStyle, 1));
     assertRecommendationSessionCurrent(sessionGeneration);
     sanitizeCatalogByStyleRules();
     purgeDynamicMismatches(fallbackStyle);
@@ -61489,7 +65936,7 @@ async function generateRecommendationFromPrefs(
     );
     if (!fallbackStyle) return false;
     if (!applyStyleSwitch(fallbackStyle)) return false;
-    await ensureStyleCoverageFast(fallbackStyle, 1);
+    await searchBudget.wait(() => ensureStyleCoverageFast(fallbackStyle, 1));
     assertRecommendationSessionCurrent(sessionGeneration);
     sanitizeCatalogByStyleRules();
     purgeDynamicMismatches(fallbackStyle);
@@ -61504,22 +65951,13 @@ async function generateRecommendationFromPrefs(
   };
 
   const tryKnownFallbackRecommendation = () => {
-    const recycleStyleCatalog = shouldRecycleKnownStyleCatalog();
-    if (!allowKnownFallback && !recycleStyleCatalog) return false;
-    if (recycleStyleCatalog) {
-      recycleKnownStyleCatalog = true;
-      recentTrackHistoryByStyle.set(prefs.style, []);
-      servedTrackCycleByStyle.set(prefs.style, []);
-      servedArtistCycleByStyle.set(prefs.style, []);
-    }
-    const relaxedExcludedArtists = new Set([...rejectedArtists, ...hardRecentArtistExclusions]);
-    if (avoidArtistName) addArtistKeysToSet(relaxedExcludedArtists, avoidArtistName);
+    if (!allowKnownFallback) return false;
     const candidate = pickRecommendation(
       prefs,
       new Set(),
-      relaxedExcludedArtists,
-      recycleStyleCatalog ? hardExcludedTrackKeys : excludedTrackKeys,
-      recycleStyleCatalog ? hardExcludedTrackTitles : excludedTrackTitles
+      hardArtistExclusions,
+      excludedTrackKeys,
+      excludedTrackTitles
     );
     if (
       !candidate ||
@@ -61553,7 +65991,7 @@ async function generateRecommendationFromPrefs(
         if (!isTrackEligibleForRecommendation(track)) return false;
         if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
         if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
-        if (artistSetHasMatch(hardRecentArtistExclusions, track.artist)) return false;
+        if (artistSetHasMatch(hardArtistExclusions, track.artist)) return false;
         if (!trackAllowedInSession(track)) return false;
         return true;
       });
@@ -61577,7 +66015,7 @@ async function generateRecommendationFromPrefs(
     if (!candidate) return false;
 
     currentRecommendation = candidate;
-    usedKnownFallback = true;
+    usedKnownFallback = allowKnownFallback && artistSetHasMatch(sessionExcludedArtists, candidate.artist);
     recommendationBlockedByKnown = false;
     return true;
   };
@@ -61609,16 +66047,16 @@ async function generateRecommendationFromPrefs(
     };
     const pools = [
       exactPool.filter((track) => !artistSetHasMatch(sessionExcludedArtists, track.artist)),
-      exactPool.filter(
+      ...(allowKnownFallback ? [exactPool.filter(
         (track) =>
-          !artistSetHasMatch(hardRecentArtistExclusions, track.artist) &&
+          !artistSetHasMatch(hardArtistExclusions, track.artist) &&
           (!avoidArtistKey || !artistsShareIdentity(track.artist, avoidArtistName))
-      )
+      )] : [])
     ];
     const candidate = pools.map((pool) => pickBest(pool)).find(Boolean);
     if (!candidate) return false;
     currentRecommendation = candidate;
-    usedKnownFallback = true;
+    usedKnownFallback = allowKnownFallback && artistSetHasMatch(sessionExcludedArtists, candidate.artist);
     recommendationBpmFallbackInfo = false;
     recommendationBlockedByKnown = false;
     return true;
@@ -61745,7 +66183,8 @@ async function generateRecommendationFromPrefs(
     let apiValidationAttempts = 0;
     while (currentRecommendation && apiValidationAttempts < 6) {
       if (artistSeedAnchoredForStyle("psycore", currentRecommendation.artist)) break;
-      const profile = await fetchArtistApiProfile(currentRecommendation.artist);
+      const profileArtist = currentRecommendation.artist;
+      const profile = await searchBudget.wait(() => fetchArtistApiProfile(profileArtist));
       assertRecommendationSessionCurrent(sessionGeneration);
       if (!shouldRejectPsycoreByApi(profile)) break;
       const rejectedTrackKey = normalize(`${currentRecommendation.artist}::${currentRecommendation.song}`);
@@ -61791,7 +66230,8 @@ async function generateRecommendationFromPrefs(
   let integrityAttempts = 0;
   const maxIntegrityAttempts = prefs.style ? 10 : 6;
   while (currentRecommendation && integrityAttempts < maxIntegrityAttempts) {
-    await resolvePreviewForTrack(currentRecommendation);
+    const previewCandidate = currentRecommendation;
+    await searchBudget.wait(() => resolvePreviewForTrack(previewCandidate));
     assertRecommendationSessionCurrent(sessionGeneration);
     if (isCatalogExtraTrack(currentRecommendation)) currentRecommendation.existenceVerified = true;
     const currentKey = normalize(`${currentRecommendation.artist}::${currentRecommendation.song}`);
@@ -61842,7 +66282,8 @@ async function generateRecommendationFromPrefs(
       excludedTrackKeys,
       excludedTrackTitles,
       excludedArtists: sessionExcludedArtists,
-      allowKnownFallback: usedKnownFallback
+      allowKnownFallback: usedKnownFallback,
+      searchBudget
     });
     assertRecommendationSessionCurrent(sessionGeneration);
     currentRecommendation = playableReplacement || null;
@@ -61861,7 +66302,7 @@ async function generateRecommendationFromPrefs(
     prefs.style &&
     (
       currentRecommendation.style !== prefs.style ||
-      !artistAllowedForStyle(prefs.style, currentRecommendation.artist) ||
+      !artistAllowedForStyle(prefs.style, currentRecommendation.artist, currentRecommendation) ||
       !labelAllowedForStyle(prefs.style, currentRecommendation.label) ||
       (() => {
         const bpmValue = Number(currentRecommendation.bpmExact);
@@ -61888,17 +66329,19 @@ async function generateRecommendationFromPrefs(
   currentRecommendation = findPrecisionReplacement(
     currentRecommendation,
     prefs,
-    sessionExcludedArtists,
+    usedKnownFallback ? hardArtistExclusions : sessionExcludedArtists,
     excludedTrackKeys,
     excludedTrackTitles,
     {
-      allowKnownFallback: usedKnownFallback
+      allowKnownFallback: false,
+      searchBudget
     }
   );
 
   const finalArtistKey = artistMatchKey(currentRecommendation.artist);
   if (
     !finalArtistKey ||
+    artistSetHasMatch(hardArtistExclusions, currentRecommendation.artist) ||
     (!usedKnownFallback && artistSetHasMatch(sessionExcludedArtists, currentRecommendation.artist))
   ) {
     if (!tryBpmFallbackRecommendation() && !(await tryCrossStyleFallbackRecommendation()) && !tryEmergencyStyleRecommendation()) {
@@ -61924,9 +66367,10 @@ async function generateRecommendationFromPrefs(
       catalogPlayableTrackDepthForArtist(currentRecommendation.artist, currentRecommendation.style, { eligibleOnly: false }) < MIN_TRACKS_PER_ARTIST
     )
   ) {
-    await expandCatalogForArtistDepth(currentRecommendation.artist, currentRecommendation.style, {
+    const depthCandidate = currentRecommendation;
+    await searchBudget.wait(() => expandCatalogForArtistDepth(depthCandidate.artist, depthCandidate.style, {
       target: ARTIST_CATALOG_DEPTH_TARGET
-    });
+    }));
     assertRecommendationSessionCurrent(sessionGeneration);
   }
 
@@ -61935,7 +66379,8 @@ async function generateRecommendationFromPrefs(
     excludedTrackTitles,
     excludedArtists: sessionExcludedArtists,
     allowKnownFallback: usedKnownFallback,
-    sessionGeneration
+    sessionGeneration,
+    searchBudget
   });
   assertRecommendationSessionCurrent(sessionGeneration);
   if (!currentRecommendationPlayable) {
@@ -61956,7 +66401,7 @@ async function generateRecommendationFromPrefs(
     currentDiscovery = null;
     return false;
   }
-  if (artistSetHasMatch(hardRecentArtistExclusions, currentRecommendation.artist)) {
+  if (artistSetHasMatch(hardArtistExclusions, currentRecommendation.artist)) {
     markRecommendationBlockedByKnown();
     currentRecommendation = null;
     currentDiscovery = null;
@@ -61992,7 +66437,7 @@ async function generateRecommendationFromPrefs(
     (
       recommendationSnapshot.style !== prefs.style ||
       !trackMatchesRequestedSubgenreEvidence(recommendationSnapshot, prefs) ||
-      !artistAllowedForStyle(prefs.style, recommendationSnapshot.artist) ||
+      !artistAllowedForStyle(prefs.style, recommendationSnapshot.artist, recommendationSnapshot) ||
       !labelAllowedForStyle(prefs.style, recommendationSnapshot.label) ||
       (() => {
         const bpmValue = Number(recommendationSnapshot.bpmExact);
@@ -62038,7 +66483,8 @@ async function generateRecommendationFromPrefs(
       excludedTrackKeys,
       excludedTrackTitles,
       excludedArtists: sessionExcludedArtists,
-      allowKnownFallback: usedKnownFallback
+      allowKnownFallback: usedKnownFallback,
+      searchBudget
     });
     assertRecommendationSessionCurrent(sessionGeneration);
     if (!playableReplacement) {
@@ -62067,7 +66513,7 @@ async function generateRecommendationFromPrefs(
     (
       recommendationSnapshot.style !== prefs.style ||
       !trackMatchesRequestedSubgenreEvidence(recommendationSnapshot, prefs) ||
-      !artistAllowedForStyle(prefs.style, recommendationSnapshot.artist)
+      !artistAllowedForStyle(prefs.style, recommendationSnapshot.artist, recommendationSnapshot)
     )
   ) {
     markRecommendationBlockedByKnown();
@@ -62148,6 +66594,7 @@ async function generateRecommendationWithOverlay(prefs, options = {}, mode = "de
 }
 
 async function activateSuggestionQueueIndex(index) {
+  const recoveryGeneration = recommendationSessionGeneration;
   if (recommendationRunBusy || !lastPrefs) return false;
   if (!canUseMusicDiscovery()) {
     playUiSfx("error");
@@ -62161,7 +66608,12 @@ async function activateSuggestionQueueIndex(index) {
   if (!Number.isFinite(safeIndex) || safeIndex < 0 || safeIndex > 2) return false;
   const selectedTrack = suggestionQueueTracks[safeIndex];
   if (!selectedTrack) return false;
-  if (recommendationArtistBlockedForPresentation(selectedTrack)) {
+  const knownTrackSignals = buildGlobalTrackExclusionSet();
+  if (
+    recommendationArtistBlockedForPresentation(selectedTrack) ||
+    artistSetHasMatch(buildGlobalArtistExclusionSet(), selectedTrack.artist) ||
+    trackBlockedByKnownSignals(selectedTrack, knownTrackSignals.keys, knownTrackSignals.titles)
+  ) {
     refreshSuggestionQueue(lastPrefs, currentRecommendation);
     return false;
   }
@@ -62169,7 +66621,10 @@ async function activateSuggestionQueueIndex(index) {
     refreshSuggestionQueue(lastPrefs, currentRecommendation);
     return false;
   }
-  if (!trackMatchesRequestedSubgenreEvidence(selectedTrack, lastPrefs)) {
+  if (
+    !trackMatchesRequestedSubgenreEvidence(selectedTrack, lastPrefs) ||
+    (lastPrefs.bpm && !trackMatchesBpmPreference(selectedTrack, lastPrefs.bpm))
+  ) {
     refreshSuggestionQueue(lastPrefs, currentRecommendation);
     return false;
   }
@@ -62191,17 +66646,18 @@ async function activateSuggestionQueueIndex(index) {
     renderRecommendation(selectedTrack, lastPrefs);
     renderDiscovery(currentDiscovery);
     let previewReady = await renderPreview(selectedTrack);
+    if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
     if (!previewReady) {
       const rejectedKey = recommendationTrackKey(selectedTrack);
       const playableReplacement = await pickPlayableReplacementForPrefs(lastPrefs, {
         currentTrack: selectedTrack,
         excludedTrackKeys: new Set(rejectedKey ? [rejectedKey] : []),
-        allowKnownFallback: true
+        allowKnownFallback: false
       });
+      if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
       if (!playableReplacement) {
         clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot });
-        if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-        showToast(recommendationFailureMessage());
+        presentRecommendationFailure({ generation: recoveryGeneration });
         return false;
       }
       activatedTrack = playableReplacement;
@@ -62212,10 +66668,10 @@ async function activateSuggestionQueueIndex(index) {
       renderRecommendation(playableReplacement, lastPrefs);
       renderDiscovery(currentDiscovery);
       previewReady = await renderPreview(playableReplacement);
+      if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
       if (!previewReady) {
         clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot });
-        if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-        showToast(recommendationFailureMessage());
+        presentRecommendationFailure({ generation: recoveryGeneration });
         return false;
       }
     }
@@ -62235,14 +66691,16 @@ async function activateSuggestionQueueIndex(index) {
     activationCommitted = true;
     return true;
   } finally {
-    if (!activationCommitted && surfaceSnapshot?.track) {
-      const snapshotKey = recommendationTrackKey(surfaceSnapshot.track);
-      if (recommendationTrackKey(currentRecommendation) !== snapshotKey) {
-        restoreRecommendationSurfaceSnapshot(surfaceSnapshot);
+    if (recommendationSessionIsCurrent(recoveryGeneration)) {
+      if (!activationCommitted && surfaceSnapshot?.track) {
+        const snapshotKey = recommendationTrackKey(surfaceSnapshot.track);
+        if (recommendationTrackKey(currentRecommendation) !== snapshotKey) {
+          restoreRecommendationSurfaceSnapshot(surfaceSnapshot);
+        }
       }
+      recommendationRunBusy = false;
+      setRecommendationRunBusy(false);
     }
-    recommendationRunBusy = false;
-    setRecommendationRunBusy(false);
   }
 }
 
@@ -62320,7 +66778,7 @@ async function runTasteTune(mode = "") {
   const prefs = prefsForTasteTune(mode);
   if (!prefs.style) return runSurpriseRecommendation();
 
-  if (styleEl) styleEl.value = prefs.style;
+  syncInferredStyleControl(prefs.style);
   if (contextEl) contextEl.value = prefs.context;
   if (energyEl) energyEl.value = prefs.energy;
   if (bpmEl) bpmEl.value = prefs.bpm;
@@ -62353,6 +66811,8 @@ async function runTasteTune(mode = "") {
   }
 
   swipeUserAnchoredStyle = "";
+  resetStyleControlForSurprise(prefs.style);
+  renderSwipeStyleRail();
   lastPrefs = prefs;
   if (rerollBtn) rerollBtn.disabled = false;
   if (eventsPanel) eventsPanel.classList.add("hidden");
@@ -62370,6 +66830,7 @@ async function runTasteTune(mode = "") {
 }
 
 async function runSwipeStyleRecommendation(style = "") {
+  const recoveryGeneration = recommendationSessionGeneration;
   const safeStyle = String(style || "").trim();
   if (!safeStyle || !STYLE_BPM_RULES[safeStyle] || recommendationRunBusy) return false;
 
@@ -62381,12 +66842,14 @@ async function runSwipeStyleRecommendation(style = "") {
     vocals: ""
   };
 
+  swipeUserAnchoredStyle = safeStyle;
   if (styleEl) styleEl.value = prefs.style;
   if (contextEl) contextEl.value = "";
   if (energyEl) energyEl.value = "";
   if (bpmEl) bpmEl.value = "";
   if (vocalsEl) vocalsEl.value = "";
   if (discoveryModeEl) discoveryModeEl.checked = true;
+  updateBpmOptionsForSelectedStyle();
   styleInfoDismissed = false;
   renderStyleInfoBubble(prefs.style, { reveal: true });
   applyGenreVibeTheme(prefs.style, { force: true });
@@ -62394,7 +66857,7 @@ async function runSwipeStyleRecommendation(style = "") {
 
   const previousTrack = currentRecommendation;
   const interactionStartedAt = discoveryInteractionNow();
-  swipeUserAnchoredStyle = safeStyle;
+  savePreferences();
   if (tryPresentInteractionBudgetRecommendation({
     prefs,
     sourceTrack: previousTrack,
@@ -62424,9 +66887,7 @@ async function runSwipeStyleRecommendation(style = "") {
   );
 
   if (!generated) {
-    const fallback = recommendationFailureMessage();
-    if (feedbackMessage) feedbackMessage.textContent = fallback;
-    showToast(fallback);
+    presentRecommendationFailure({ generation: recoveryGeneration });
     return false;
   }
 
@@ -62453,6 +66914,7 @@ async function runSwipeStyleRecommendation(style = "") {
 }
 
 async function runRecommendation() {
+  const recoveryGeneration = recommendationSessionGeneration;
   if (recommendationRunBusy) return;
   const interactionStartedAt = discoveryInteractionNow();
   if (!canUseMusicDiscovery()) {
@@ -62491,7 +66953,7 @@ async function runRecommendation() {
     let recommendationGenerated = false;
     await withSearchOverlay(t("searchOverlayPreparing"), async (update) => {
       update(14, t("searchOverlayPreparing"));
-      if (prefs.style) {
+      if (prefs.style && !hasReviewedStyleCatalog(prefs.style)) {
         update(32, t("searchOverlayCatalog"));
         const coverage = await ensureStyleCoverageFast(prefs.style, 1);
         const stats = coverage.stats || styleCoverageStats(prefs.style);
@@ -62552,12 +67014,12 @@ async function runRecommendation() {
         renderSuggestionQueue(prefs);
         renderTrackInsightPanel(null);
       }
+      presentRecommendationFailure({ generation: recoveryGeneration });
       return;
     }
     if (!recommendationGenerated) {
       playUiSfx("notice");
-      if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-      showToast(recommendationFailureMessage());
+      presentRecommendationFailure({ generation: recoveryGeneration });
       if (surfaceSnapshot?.track) {
         restoreRecommendationSurfaceSnapshot(surfaceSnapshot);
       } else {
@@ -62618,6 +67080,15 @@ function prefsFromManualControls() {
   });
 }
 
+function calibratedStyleForManualPrefs(prefs) {
+  if (prefs.style || !prefs.context || !prefs.energy || isNativeAppRuntime() || isAppStoreRuntimeMode()) return "";
+  if (initialTasteCalibrationState.status !== "completed") return "";
+  const calibrated = initialTasteCalibrationPreferences();
+  return prefs.context === calibrated.context && prefs.energy === calibrated.energy
+    ? calibrated.style
+    : "";
+}
+
 function manualPrefsAreActive(prefs = prefsFromManualControls()) {
   return selectedPreferenceCount(prefs) > 0;
 }
@@ -62628,11 +67099,34 @@ function prefsForSameTargetAction() {
   return lastPrefs ? normalizeRecommendationPrefs(lastPrefs) : null;
 }
 
-async function runManualFilterSurprise() {
-  const prefs = prefsFromManualControls();
-  if (!manualPrefsAreActive(prefs)) return false;
+function hasCommittedRecommendationSince(previousTrackKey = "", sessionGeneration = recommendationSessionGeneration) {
+  const track = currentRecommendation;
+  return Boolean(
+    recommendationSessionIsCurrent(sessionGeneration) &&
+    track?.artist && track?.song &&
+    isTrackEligibleForRecommendation(track) &&
+    recommendationTrackKey(track) !== previousTrackKey
+  );
+}
 
+async function runManualFilterSurprise() {
+  const recoveryGeneration = recommendationSessionGeneration;
+  const controls = prefsFromManualControls();
+  if (!manualPrefsAreActive(controls) || recommendationRunBusy) return false;
+  const prefs = { ...controls, style: controls.style || calibratedStyleForManualPrefs(controls) };
+
+  const sessionGeneration = recommendationSessionGeneration;
+  const requestContext = recommendationContextKey(controls);
+  const requestIsCurrent = () => {
+    if (!recommendationSessionIsCurrent(sessionGeneration)) return false;
+    const currentPrefs = prefsFromManualControls();
+    // The native instant presenter can still mirror a committed style in the form.
+    if (!controls.style && currentPrefs.style === currentRecommendation?.style &&
+        (isNativeAppRuntime() || isAppStoreRuntimeMode())) currentPrefs.style = "";
+    return recommendationContextKey(currentPrefs) === requestContext;
+  };
   const previousTrack = currentRecommendation;
+  const previousTrackKey = recommendationTrackKey(previousTrack);
   const interactionStartedAt = discoveryInteractionNow();
   if (tryPresentInteractionBudgetRecommendation({
     prefs,
@@ -62643,32 +67137,37 @@ async function runManualFilterSurprise() {
       : t("recommendationGenerated"),
     action: "filtered_surprise",
     startedAt: interactionStartedAt
-  })) {
-    swipeUserAnchoredStyle = currentRecommendation?.style || prefs.style || "";
+  }) && requestIsCurrent() && hasCommittedRecommendationSince(previousTrackKey, sessionGeneration)) {
+    swipeUserAnchoredStyle = controls.style;
+    savePreferences();
     playUiSfx("search-done");
     return true;
   }
-  const generated = await generateRecommendationWithOverlay(
-    prefs,
-    {
-      resetRejected: false,
-      avoidTrackKey: previousTrack ? `${previousTrack.artist}::${previousTrack.song}` : "",
-      avoidTrackTitles: previousTrack?.song ? [previousTrack.song] : [],
-      avoidArtistName: previousTrack?.artist || "",
-      allowKnownFallback: false
-    },
-    "catalog"
-  );
+  if (!requestIsCurrent()) return false;
+  let generated = false;
+  try {
+    generated = await generateRecommendationWithOverlay(
+      prefs,
+      {
+        resetRejected: false,
+        avoidTrackKey: previousTrack ? `${previousTrack.artist}::${previousTrack.song}` : "",
+        avoidArtistName: previousTrack?.artist || "",
+        allowKnownFallback: false
+      },
+      "catalog"
+    );
+  } catch (_error) {
+    // The ordinary failure message remains retryable without exposing provider details.
+  }
+  if (!requestIsCurrent()) return false;
 
-  if (!generated) {
-    const fallback = recommendationFailureMessage();
-    if (feedbackMessage) feedbackMessage.textContent = fallback;
-    showToast(fallback);
-    return true;
+  if (!generated || !hasCommittedRecommendationSince(previousTrackKey, sessionGeneration)) {
+    presentRecommendationFailure({ generation: recoveryGeneration });
+    return false;
   }
 
   lastPrefs = prefs;
-  swipeUserAnchoredStyle = currentRecommendation?.style || prefs.style || "";
+  swipeUserAnchoredStyle = controls.style;
   if (rerollBtn) rerollBtn.disabled = false;
   if (eventsPanel) eventsPanel.classList.add("hidden");
   if (eventsIntro) eventsIntro.textContent = t("eventsPrompt");
@@ -62698,6 +67197,7 @@ async function runSurpriseRecommendation({
   skipInitialGuard = false,
   source = "surprise"
 } = {}) {
+  const recoveryGeneration = recommendationSessionGeneration;
   if (!skipInitialGuard) {
     if (firstRecommendationPromise) return firstRecommendationPromise;
     if (!firstRecommendationCompleted && !currentRecommendation) {
@@ -62730,14 +67230,15 @@ async function runSurpriseRecommendation({
 
     const previousTrack = surfaceSnapshot?.track || currentRecommendation;
     let surpriseTrack = null;
+    const searchBudget = createSurpriseSearchBudget();
     await withSearchOverlay(t("searchOverlayPreparing"), async (update) => {
       sonicPerfMark("pick-start", { hasPrevious: Boolean(previousTrack) });
-      surpriseTrack = await pickValidatedSurpriseTrack(previousTrack, update);
+      surpriseTrack = await pickValidatedSurpriseTrack(previousTrack, update, searchBudget);
       assertRecommendationSessionCurrent(sessionGeneration);
       sonicPerfMark("pick-validated", { found: Boolean(surpriseTrack) });
       if (!surpriseTrack) {
         if (typeof onFallback === "function") onFallback("emergency_catalog");
-        surpriseTrack = await resolveEmergencySurpriseTrack(previousTrack, update);
+        surpriseTrack = await resolveEmergencySurpriseTrack(previousTrack, update, searchBudget);
         assertRecommendationSessionCurrent(sessionGeneration);
         sonicPerfMark("pick-emergency", { found: Boolean(surpriseTrack) });
       }
@@ -62746,7 +67247,7 @@ async function runSurpriseRecommendation({
         previousTrack &&
         normalize(surpriseTrack.style || "") === normalize(previousTrack.style || "")
       ) {
-        surpriseTrack = await resolveEmergencySurpriseTrack(previousTrack, update);
+        surpriseTrack = await resolveEmergencySurpriseTrack(previousTrack, update, searchBudget);
         assertRecommendationSessionCurrent(sessionGeneration);
         sonicPerfMark("pick-emergency-same-style", { found: Boolean(surpriseTrack) });
       }
@@ -62756,15 +67257,13 @@ async function runSurpriseRecommendation({
     sonicPerfMark("overlay-done", { found: Boolean(surpriseTrack) });
     if (!surpriseTrack) {
       playUiSfx("notice");
-      if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-      showToast(recommendationFailureMessage());
+      presentRecommendationFailure({ generation: recoveryGeneration });
       if (surfaceSnapshot?.track) restoreRecommendationSurfaceSnapshot(surfaceSnapshot);
       return false;
     }
     if (recommendationArtistBlockedForPresentation(surpriseTrack, previousTrack)) {
       playUiSfx("notice");
-      if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-      showToast(recommendationFailureMessage());
+      presentRecommendationFailure({ generation: recoveryGeneration });
       if (surfaceSnapshot?.track) restoreRecommendationSurfaceSnapshot(surfaceSnapshot);
       return false;
     }
@@ -62778,7 +67277,7 @@ async function runSurpriseRecommendation({
     };
     swipeUserAnchoredStyle = "";
 
-    if (styleEl) styleEl.value = surprisePrefs.style;
+    syncInferredStyleControl(surprisePrefs.style);
     if (contextEl) contextEl.value = surprisePrefs.context;
     if (energyEl) energyEl.value = surprisePrefs.energy;
     if (bpmEl) bpmEl.value = surprisePrefs.bpm;
@@ -62814,15 +67313,14 @@ async function runSurpriseRecommendation({
       const playableReplacement = await pickPlayableReplacementForPrefs(surprisePrefs, {
         currentTrack: surpriseTrack,
         excludedTrackKeys,
-        allowKnownFallback: true
+        allowKnownFallback: false
       });
       assertRecommendationSessionCurrent(sessionGeneration);
       sonicPerfMark("replacement-picked", { found: Boolean(playableReplacement) });
       if (!playableReplacement) {
         clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot });
         playUiSfx("notice");
-        if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-        showToast(recommendationFailureMessage());
+        presentRecommendationFailure({ generation: recoveryGeneration });
         return false;
       }
       surpriseTrack = playableReplacement;
@@ -62838,8 +67336,7 @@ async function runSurpriseRecommendation({
       if (!previewReady) {
         clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot });
         playUiSfx("notice");
-        if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-        showToast(recommendationFailureMessage());
+        presentRecommendationFailure({ generation: recoveryGeneration });
         return false;
       }
     }
@@ -62864,6 +67361,8 @@ async function runSurpriseRecommendation({
     showToast(surpriseMessage);
     playUiSfx("search-done");
 
+    resetStyleControlForSurprise(surpriseTrack.style);
+    renderSwipeStyleRail();
     savePreferences();
     sonicPerfMark("done");
     surpriseCommitted = true;
@@ -62919,7 +67418,7 @@ async function runAdaptiveSurpriseRecommendation() {
     vocals: ""
   };
 
-  if (styleEl) styleEl.value = adaptivePrefs.style;
+  syncInferredStyleControl(adaptivePrefs.style);
   if (contextEl) contextEl.value = adaptivePrefs.context;
   if (energyEl) energyEl.value = adaptivePrefs.energy;
   if (bpmEl) bpmEl.value = adaptivePrefs.bpm;
@@ -62933,7 +67432,6 @@ async function runAdaptiveSurpriseRecommendation() {
     {
       resetRejected: false,
       avoidTrackKey: previousTrack ? `${previousTrack.artist}::${previousTrack.song}` : "",
-      avoidTrackTitles: previousTrack?.song ? [previousTrack.song] : [],
       avoidArtistName: previousTrack?.artist || "",
       allowKnownFallback: false
     },
@@ -62954,7 +67452,7 @@ async function runAdaptiveSurpriseRecommendation() {
     style: finalStyle
   };
 
-  if (styleEl) styleEl.value = finalStyle;
+  resetStyleControlForSurprise(finalStyle);
   if (contextEl) contextEl.value = "";
   if (energyEl) energyEl.value = "";
   if (bpmEl) bpmEl.value = "";
@@ -63001,6 +67499,13 @@ function bindPreferenceAutosave() {
 
   controls.forEach((control) => {
     bind(control, "change", () => {
+      if (control === styleEl) swipeUserAnchoredStyle = selectableSwipeStyle(styleEl?.value || "");
+      if ((control === bpmEl || control === styleEl) && !styleEl?.value && parseBpmRangeValue(bpmEl?.value) &&
+          !isNativeAppRuntime() && !isAppStoreRuntimeMode()) {
+        // Load the core while the listener chooses a tempo so the next gesture
+        // can use its ready previews without waiting on an idle task.
+        void hydrateExternalDatasetPackInBackground().catch(() => null);
+      }
       updateWeightLabels();
       savePreferences();
       suggestionQueueTracks = [];
@@ -63009,7 +67514,6 @@ function bindPreferenceAutosave() {
       if (control === knownArtistsEl) updateStats();
       if ([styleEl, contextEl, energyEl, bpmEl, vocalsEl].includes(control)) setActiveSmartPreset("");
       if (control === styleEl) {
-        swipeUserAnchoredStyle = selectableSwipeStyle(styleEl?.value || "");
         const bpmWasReset = updateBpmOptionsForSelectedStyle();
         if (bpmWasReset) savePreferences();
         styleInfoDismissed = false;
@@ -63019,6 +67523,7 @@ function bindPreferenceAutosave() {
       }
     });
     bind(control, "input", () => {
+      if (control === styleEl) swipeUserAnchoredStyle = selectableSwipeStyle(styleEl?.value || "");
       updateWeightLabels();
       savePreferences();
       suggestionQueueTracks = [];
@@ -63027,7 +67532,6 @@ function bindPreferenceAutosave() {
       if (control === knownArtistsEl) updateStats();
       if ([styleEl, contextEl, energyEl, bpmEl, vocalsEl].includes(control)) setActiveSmartPreset("");
       if (control === styleEl) {
-        swipeUserAnchoredStyle = selectableSwipeStyle(styleEl?.value || "");
         const bpmWasReset = updateBpmOptionsForSelectedStyle();
         if (bpmWasReset) savePreferences();
         styleInfoDismissed = false;
@@ -63293,6 +67797,11 @@ tasteCalibrationOptionButtons.forEach((button) => {
       status: "pending",
       updatedAt: new Date().toISOString()
     });
+    if (field === "mood" && initialTasteCalibrationState.goal === "track" &&
+        !isNativeAppRuntime() && !isAppStoreRuntimeMode()) {
+      const { style } = initialTasteCalibrationPreferences(initialTasteCalibrationState);
+      if (style) void hydrateExternalDatasetPackInBackground({ style }).catch(() => {});
+    }
     if (tasteCalibrationStatus) tasteCalibrationStatus.textContent = "";
     renderInitialTasteCalibrationStep();
     playUiSfx("confirm");
@@ -63354,6 +67863,12 @@ bind(membershipPrimaryBtn, "click", () => {
 bind(membershipRefreshBtn, "click", () => {
   void refreshMembershipAccess();
 });
+bind(membershipHideBtn, "click", () => {
+  setPremiumPromoCollapsed(true);
+});
+bind(premiumPromoShowBtn, "click", () => {
+  setPremiumPromoCollapsed(false);
+});
 bind(weeklyHighlightsToggleBtn, "click", () => {
   setPremiumPromoCollapsed(!readPremiumPromoCollapsed());
 });
@@ -63401,6 +67916,11 @@ bind(socialResendConfirmBtn, "click", () => {
 });
 bind(socialSignOutBtn, "click", () => {
   void socialSignOut();
+});
+bind(libraryTransferBtn, "click", () => { importPendingLocalLibraryTransfer(); });
+bind(libraryTransferExportBtn, "click", () => { exportPendingLocalLibraryTransfer(); });
+bind(librarySyncRetryBtn, "click", () => {
+  void syncSocialLikedTracks({ force: true, activity: false });
 });
 bind(socialSyncBtn, "click", () => {
   void syncSocialLikedTracks({ force: true });
@@ -63494,6 +68014,7 @@ bind(spiritCollectibleDownload, "click", async (event) => {
     }
   }
 });
+bind(soundSystemListenBtn, "click", startSoundSystemListening);
 bind(spiritCollectibleRegenerateBtn, "click", async () => {
   const spirit = spiritById(currentSpiritId || "");
   if (!spirit) {
@@ -63578,12 +68099,30 @@ bind(quizCloseBtn, "click", () => {
   closeQuizOverlay({ playSound: true });
 });
 
+function updateDirectPreviewStatus(status) {
+  if (!previewStatus) return;
+  const track = currentRecommendation;
+  const fallback = track?.artistPreviewFallback;
+  const message = t(status);
+  const text = fallback && !["previewPlayFailed", "previewStartTimedOut", "previewBufferTimedOut"].includes(status)
+    ? `${message} ${t("previewArtistFallbackLoaded", {
+      song: fallback.song,
+      artist: fallback.artist || track.artist,
+      original: track.song
+    })}`
+    : message;
+  if (previewStatus.textContent !== text) previewStatus.textContent = text;
+}
+
+function updatePlayingDirectPreviewStatus() {
+  updateDirectPreviewStatus(trackPreview.muted || trackPreview.volume <= 0.001
+    ? "previewPlayingMuted"
+    : "previewLoaded");
+}
+
 bind(trackPreview, "error", () => {
-  if (!trackPreviewElementMatchesTrack(currentRecommendation)) {
-    resetTrackPreviewElement(trackPreview);
-    return;
-  }
-  stopAllActivePlayback({ reason: "preview_error" });
+  if (!trackPreview?.error || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
+  updateDirectPreviewStatus("previewPlayFailed");
   void recoverCurrentPreviewAfterPlaybackIssue("error");
 });
 
@@ -63592,10 +68131,17 @@ bind(trackPreview, "play", () => {
     resetTrackPreviewElement(trackPreview);
     return;
   }
+  if (currentRecommendation.source === AUTHORIZED_PREVIEW_SOURCE && !authorizedPreviewUrl(currentRecommendation)) {
+    markAuthorizedPreviewUnavailable(currentRecommendation, "authorization_ended");
+    return;
+  }
   let generation = activePlaybackMatches({ type: "preview", player: trackPreview })
     ? activePlayback.generation
     : 0;
   if (!generation) {
+    // Programmatic starts already register their playback generation. A play
+    // directly on the native controls is an explicit request to hear the track.
+    prepareExplicitPreviewAudio();
     generation = stopAllActivePlayback({ reason: "native_preview_play", preserve: "preview" });
   }
   setActivePlayback({
@@ -63603,11 +68149,24 @@ bind(trackPreview, "play", () => {
     trackKey: recommendationTrackKey(currentRecommendation),
     generation,
     player: trackPreview,
-    state: "playing"
+    state: "loading"
   });
+  watchDirectPreviewStart(trackPreview, generation);
+  setPreviewPrimaryPlaybackState("loading");
+  setTrackPreviewVisualState("searching");
+  updateDirectPreviewStatus("previewStarting");
+  listeningPrompt?.classList.remove("hidden");
+});
+
+bind(trackPreview, "playing", () => {
+  if (trackPreview?.paused || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
+  if (!activePlaybackMatches({ type: "preview", player: trackPreview })) return;
+  setActivePlayback({ ...activePlayback, state: "playing" });
+  resetDirectPreviewListeningInterval();
+  sampleDirectPreviewListening();
   setPreviewPrimaryPlaybackState("playing");
   setTrackPreviewVisualState("playing");
-  listeningPrompt?.classList.remove("hidden");
+  updatePlayingDirectPreviewStatus();
   try {
     trackRecommendationEvent("preview_played", currentRecommendation, lastPrefs || {}, {
       source: "audio_preview",
@@ -63616,25 +68175,62 @@ bind(trackPreview, "play", () => {
   } catch (_err) {}
 });
 
+bind(trackPreview, "timeupdate", () => {
+  if (currentRecommendation?.source === AUTHORIZED_PREVIEW_SOURCE && trackPreviewElementMatchesTrack(currentRecommendation) &&
+      !authorizedPreviewUrl(currentRecommendation)) {
+    markAuthorizedPreviewUnavailable(currentRecommendation, "authorization_ended");
+    return;
+  }
+  directPreviewStartWatch?.checkProgress?.();
+  sampleDirectPreviewListening();
+});
+bind(trackPreview, "waiting", handleDirectPreviewBuffering);
+bind(trackPreview, "stalled", handleDirectPreviewBuffering);
+bind(trackPreview, "seeking", () => {
+  if (directPreviewStartWatch?.kind === "buffer") cancelDirectPreviewStartWatch();
+  resetDirectPreviewListeningInterval();
+});
+bind(trackPreview, "seeked", handleDirectPreviewBuffering);
+bind(trackPreview, "volumechange", () => {
+  resetDirectPreviewListeningInterval();
+  if (trackPreview?.paused || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
+  if (activePlaybackMatches({ type: "preview", player: trackPreview }) && activePlayback.state === "playing") {
+    sampleDirectPreviewListening();
+    updatePlayingDirectPreviewStatus();
+  }
+});
+
 const finishDirectPreviewPlayback = () => {
-  if (!trackPreviewElementMatchesTrack(currentRecommendation)) return;
+  resetDirectPreviewListeningInterval();
+  if (!trackPreview?.paused || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
   if (!activePlaybackMatches({ type: "preview", player: trackPreview })) return;
   clearActivePlayback(activePlayback.generation);
   setPreviewPrimaryPlaybackState("ready");
   setTrackPreviewVisualState("ready");
-  if (previewStatus) previewStatus.textContent = t("previewReady");
+  updateDirectPreviewStatus(trackPreview.ended ? "previewEnded" : "previewPaused");
 };
 bind(trackPreview, "pause", finishDirectPreviewPlayback);
 bind(trackPreview, "ended", finishDirectPreviewPlayback);
+bind(trackPreview, "ended", () => {
+  if (!isNativeIosRuntime() || urlRequestsScreenshotMode() || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
+  let seconds = 0;
+  try {
+    for (let index = 0; index < trackPreview.played.length; index += 1) {
+      seconds += trackPreview.played.end(index) - trackPreview.played.start(index);
+    }
+  } catch (_) { return; }
+  if (seconds >= 20) void capacitorPlugin("SonicReviews")?.completedListening({ seconds }).catch(() => null);
+});
 
 bind(previewPlayBtn, "click", async () => {
   if (!trackPreview || previewPlayBtn?.disabled || !currentRecommendation) return;
-  if (activePlayback?.type !== "none" && activePlayback?.state !== "stopped") {
-    stopAllActivePlayback({ reason: "preview_primary_stop" });
-    restorePreviewSourceActions(currentRecommendation);
-    setPreviewPrimaryPlaybackState("ready");
-    setTrackPreviewVisualState("ready");
-    if (previewStatus) previewStatus.textContent = t("previewReady");
+  if (previewPlayBtn.dataset.playbackState === "playing" && activePlayback?.trackKey === recommendationTrackKey(currentRecommendation)) {
+    if (activePlayback.type === "preview") {
+      trackPreview.pause();
+    } else {
+      stopAllActivePlayback({ reason: "preview_primary_stop" });
+      restoreStoppedDiscoveryPreview(currentRecommendation);
+    }
     return;
   }
   const assignedDirectPreviewSource = normalizePreviewUrl(declaredMediaElementSource(trackPreview));
@@ -63657,31 +68253,37 @@ bind(previewPlayBtn, "click", async () => {
       return;
     }
     const opened = startEmbeddedPreviewPlaybackFromUserGesture(currentRecommendation);
-    if (!opened && previewStatus) previewStatus.textContent = t("previewReady");
+    if (!opened) {
+      if (previewStatus) previewStatus.textContent = t("previewPlayFailed");
+    } else if (document.activeElement === previewPlayBtn) {
+      previewPanel?.querySelector(".soundcloud-preview:not(.hidden) iframe, .bandcamp-preview:not(.hidden) iframe, .youtube-preview:not(.hidden) iframe")
+        ?.focus({ preventScroll: true });
+    }
     return;
   }
   primeAudioForDiscoveryGesture();
+  const track = currentRecommendation;
+  const renderToken = recommendationPreviewRenderToken;
   setPreviewPrimaryPlaybackState("loading");
   try {
-    trackRecommendationEvent("preview_play_attempted", currentRecommendation, lastPrefs || {}, {
+    trackRecommendationEvent("preview_play_attempted", track, lastPrefs || {}, {
       source: "audio_preview",
       previewKind: "direct_audio"
     });
   } catch (_err) {}
   try {
     const playback = await startTrackPreviewPlayback(trackPreview, { userInitiated: true });
-    if (!playback?.ok) throw new Error(playback?.reason || "preview_not_started");
-    setTrackPreviewVisualState("playing");
-    setPreviewPrimaryPlaybackState("playing");
-    if (previewStatus) previewStatus.textContent = t("previewLoaded");
-    listeningPrompt?.classList.remove("hidden");
-  } catch (_err) {
+    if (!playback?.ok && !["stale_playback", "preview_start_timeout"].includes(playback?.reason)) {
+      throw new Error(playback?.reason || "preview_not_started");
+    }
+  } catch (error) {
+    if (track !== currentRecommendation || renderToken !== recommendationPreviewRenderToken) return;
     trackPlaybackLifecycleEvent("preview_play_failed", "audio_preview", {
       previewKind: "direct_audio"
     });
     setTrackPreviewVisualState("ready");
     setPreviewPrimaryPlaybackState("ready");
-    if (previewStatus) previewStatus.textContent = t("previewReady");
+    updateDirectPreviewStatus(error?.name === "NotAllowedError" ? "previewReady" : "previewPlayFailed");
   }
 });
 
@@ -63739,9 +68341,7 @@ bind(youtubePreviewToggleBtn, "click", async () => {
   const expanded = Boolean(youtubePreviewWrap && !youtubePreviewWrap.classList.contains("hidden"));
   if (expanded) {
     stopAllActivePlayback({ reason: "youtube_preview_stop" });
-    restorePreviewSourceActions(currentRecommendation);
-    setPreviewPrimaryPlaybackState("ready");
-    setTrackPreviewVisualState("ready");
+    restoreStoppedDiscoveryPreview(currentRecommendation);
     return;
   }
 
@@ -63782,10 +68382,7 @@ bind(soundcloudPreviewToggleBtn, "click", async () => {
   const expanded = Boolean(soundcloudPreviewWrap && !soundcloudPreviewWrap.classList.contains("hidden"));
   if (expanded) {
     stopAllActivePlayback({ reason: "soundcloud_preview_stop" });
-    restorePreviewSourceActions(currentRecommendation);
-    setPreviewPrimaryPlaybackState("ready");
-    setTrackPreviewVisualState("ready");
-    if (previewStatus) previewStatus.textContent = t("previewReady");
+    restoreStoppedDiscoveryPreview(currentRecommendation);
     return;
   }
 
@@ -63854,10 +68451,7 @@ bind(bandcampPreviewToggleBtn, "click", () => {
   const expanded = Boolean(bandcampPreviewWrap && !bandcampPreviewWrap.classList.contains("hidden"));
   if (expanded) {
     stopAllActivePlayback({ reason: "bandcamp_preview_stop" });
-    restorePreviewSourceActions(currentRecommendation);
-    setPreviewPrimaryPlaybackState("ready");
-    setTrackPreviewVisualState("ready");
-    if (previewStatus) previewStatus.textContent = t("previewReady");
+    restoreStoppedDiscoveryPreview(currentRecommendation);
     return;
   }
 
@@ -63909,6 +68503,7 @@ bind(djPreviewNativeBtn, "click", async () => {
 bind(recommendBtn, "click", runRecommendation);
 
 bind(rerollBtn, "click", async () => {
+  const recoveryGeneration = recommendationSessionGeneration;
   const interactionStartedAt = discoveryInteractionNow();
   const targetPrefs = prefsForSameTargetAction();
   if (!targetPrefs) return;
@@ -63952,8 +68547,7 @@ bind(rerollBtn, "click", async () => {
     avoidArtistName: currentRecommendation?.artist || ""
   });
   if (!generated) {
-    if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-    showToast(recommendationFailureMessage());
+    presentRecommendationFailure({ generation: recoveryGeneration });
     return;
   }
 
@@ -63991,7 +68585,10 @@ bind(rerollBtn, "click", async () => {
 });
 
 bind(surpriseBtn, "click", async () => {
-  if (await runManualFilterSurprise()) return;
+  if (manualPrefsAreActive()) {
+    await runManualFilterSurprise();
+    return;
+  }
   await runSurpriseRecommendation();
 });
 
@@ -64066,15 +68663,17 @@ function handleCurrentArtistKnownFallback() {
 }
 
 async function handleKnownArtistYes() {
+  const recoveryGeneration = recommendationSessionGeneration;
+  const recoverySurface = captureRecommendationSurfaceSnapshot();
   if (!currentRecommendation || !lastPrefs) return;
 
   const artistKey = artistMatchKey(currentRecommendation.artist);
   const trackKey = `${currentRecommendation.artist}::${currentRecommendation.song}`;
-  const knownTrackTitle = normalizeTitle(currentRecommendation.song);
   const alreadyMarkedKnown = artistSetHasMatch(knownArtistsMemory, currentRecommendation.artist);
   pendingQuickKnownAdvance = null;
   addArtistIdentityToSet(knownArtistsMemory, currentRecommendation.artist);
-  if (knownTrackTitle) knownTrackTitlesMemory.add(knownTrackTitle);
+  seenTrackKeysMemory.add(recommendationTrackKey(currentRecommendation));
+  rememberRecordingIdentity(currentRecommendation);
   addArtistIdentityToSet(rejectedArtists, currentRecommendation.artist);
   removeArtistIdentityFromSet(discoveredArtistsInApp, currentRecommendation.artist);
   if (!alreadyMarkedKnown) userStats.alreadyKnew += 1;
@@ -64092,19 +68691,13 @@ async function handleKnownArtistYes() {
   let generated = await generateRecommendationWithOverlay(lastPrefs, {
     resetRejected: false,
     avoidTrackKey: trackKey,
-    avoidTrackTitles: knownTrackTitle ? [knownTrackTitle] : [],
     avoidArtistName: currentRecommendation?.artist || "",
     allowKnownFallback: false
   });
   if (!generated) {
-    currentRecommendation = null;
-    currentDiscovery = null;
-    if (resultPanel) resultPanel.classList.add("hidden");
-    if (knownArtistPrompt) knownArtistPrompt.classList.add("hidden");
-    if (noveltyEnjoyPrompt) noveltyEnjoyPrompt.classList.add("hidden");
-    syncQuickKnownDecision(null);
-    if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-    showToast(recommendationFailureMessage());
+    if (!recommendationSessionIsCurrent(recoveryGeneration)) return;
+    if (recoverySurface?.track) restoreRecommendationSurfaceSnapshot(recoverySurface);
+    presentRecommendationFailure({ generation: recoveryGeneration });
     return;
   }
 
@@ -64113,33 +68706,21 @@ async function handleKnownArtistYes() {
     generated = await generateRecommendationWithOverlay(lastPrefs, {
       resetRejected: false,
       avoidTrackKey: trackKey,
-      avoidTrackTitles: knownTrackTitle ? [knownTrackTitle] : [],
       avoidArtistName: currentRecommendation?.artist || "",
       allowKnownFallback: false
     });
     if (!generated) {
-      currentRecommendation = null;
-      currentDiscovery = null;
-      if (resultPanel) resultPanel.classList.add("hidden");
-      if (knownArtistPrompt) knownArtistPrompt.classList.add("hidden");
-      if (noveltyEnjoyPrompt) noveltyEnjoyPrompt.classList.add("hidden");
-      syncQuickKnownDecision(null);
-      if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-      showToast(recommendationFailureMessage());
+      if (!recommendationSessionIsCurrent(recoveryGeneration)) return;
+      if (recoverySurface?.track) restoreRecommendationSurfaceSnapshot(recoverySurface);
+      presentRecommendationFailure({ generation: recoveryGeneration });
       return;
     }
   }
 
   if (artistMatchKey(currentRecommendation.artist) === artistKey) {
-    currentRecommendation = null;
-    currentDiscovery = null;
-    if (resultPanel) resultPanel.classList.add("hidden");
-    if (knownArtistPrompt) knownArtistPrompt.classList.add("hidden");
-    if (noveltyEnjoyPrompt) noveltyEnjoyPrompt.classList.add("hidden");
-    syncQuickKnownDecision(null);
-    if (feedbackMessage) {
-      feedbackMessage.textContent = t("noUnknownOption");
-    }
+    if (!recommendationSessionIsCurrent(recoveryGeneration)) return;
+    if (recoverySurface?.track) restoreRecommendationSurfaceSnapshot(recoverySurface);
+    presentRecommendationFailure({ generation: recoveryGeneration });
     playUiSfx("notice");
     return;
   }
@@ -64281,8 +68862,14 @@ function feedbackMessageForRecommendationIssue(reason = "") {
 }
 
 async function swapAfterPreviewFeedback({ reason = "", source = "preview_dislike", triggerEl = previewDislikeBtn } = {}) {
+  if (RECOMMENDATION_ISSUE_REASONS.has(reason)) {
+    markCurrentTrackDataIssue(reason);
+    return;
+  }
+  const recoveryGeneration = recommendationSessionGeneration;
   if (!currentRecommendation || !lastPrefs) return;
   const rejectedTrack = currentRecommendation;
+  const feedbackDecision = reason || inferNegativeFeedbackReason(rejectedTrack);
   stopPlaybackForFeedbackTransition(source || "preview_dislike");
   userStats.skipped += 1;
   const isPreviewIssue = reason === "preview_issue";
@@ -64294,7 +68881,8 @@ async function swapAfterPreviewFeedback({ reason = "", source = "preview_dislike
   }
   const feedbackReason = registerTrackFeedback(rejectedTrack, false, {
     source,
-    reason: isPreviewIssue ? "preview_issue" : reason,
+    reason: feedbackDecision,
+    heard: feedbackDecision === "taste_mismatch",
     avoidRepeatArtist: !isPreviewIssue && !isRecommendationIssue
   });
   lastRejectedTrackKey = `${rejectedTrack.artist}::${rejectedTrack.song}`;
@@ -64307,6 +68895,11 @@ async function swapAfterPreviewFeedback({ reason = "", source = "preview_dislike
         ? feedbackMessageForRecommendationIssue(feedbackReason)
         : t("swappedNow")
   );
+  if (feedbackReason !== "taste_mismatch" || prefsFromManualControls().bpm) {
+    await advanceAfterSwipeFeedback({ likedTrack: rejectedTrack, message: reasonMessage, positive: false, feedbackReason });
+    if (recommendationSessionIsCurrent(recoveryGeneration)) updateStats();
+    return;
+  }
   if (tryAdvanceNegativeFeedbackInstantly({
     rejectedTrack,
     avoidArtistName: isPreviewIssue || isRecommendationIssue ? "" : rejectedTrack?.artist || "",
@@ -64329,8 +68922,7 @@ async function swapAfterPreviewFeedback({ reason = "", source = "preview_dislike
     avoidArtistName: isPreviewIssue || isRecommendationIssue ? "" : rejectedTrack?.artist || ""
   });
   if (!generated) {
-    if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-    showToast(recommendationFailureMessage());
+    presentRecommendationFailure({ generation: recoveryGeneration });
     return;
   }
   const previewDislikeFallback = applyStyleFallbackMessage({ setFeedback: false }) || applyBpmFallbackMessage({ setFeedback: false });
@@ -64349,18 +68941,25 @@ async function swapAfterPreviewFeedback({ reason = "", source = "preview_dislike
 }
 
 bind(previewIssueBtn, "click", async () => {
-  stopAllActivePlayback({ reason: "preview_issue" });
-  if (currentRecommendation && !trackHasDirectSoundCloudTrack(currentRecommendation)) {
-    if (previewStatus) previewStatus.textContent = t("previewSearching");
-    await resolveSoundCloudEmbedForTrack(currentRecommendation, { force: true });
+  const track = currentRecommendation;
+  if (!track) return;
+  const soundcloudWasOpen = soundcloudPreviewWrap && !soundcloudPreviewWrap.classList.contains("hidden");
+  const generation = stopAllActivePlayback({ reason: "preview_issue" });
+  const exactRecordingOnly = weeklyRecommendsController?.requiresExactRecording?.(track) === true ||
+    friendsRequiresExactRecording(track) || catalogRecordingPlayback.has(track);
+  if (exactRecordingOnly) {
+    await recoverCurrentPreviewAfterPlaybackIssue("reported");
+    return;
   }
+  if (!soundcloudWasOpen && !trackHasDirectSoundCloudTrack(track)) {
+    if (previewStatus) previewStatus.textContent = t("previewSearching");
+    await resolveSoundCloudEmbedForTrack(track, { force: true });
+  }
+  if (track !== currentRecommendation || generation !== playbackGeneration) return;
 
-  if (
-    currentRecommendation &&
-    trackHasDirectSoundCloudTrack(currentRecommendation) &&
-    soundcloudPreviewWrap?.classList.contains("hidden")
-  ) {
-    const opened = showSoundCloudPreviewEmbed(currentRecommendation, { autoplay: false });
+  if (!soundcloudWasOpen && trackHasDirectSoundCloudTrack(track)) {
+    restorePreviewSourceActions(track);
+    const opened = showSoundCloudPreviewEmbed(track, { autoplay: false });
     if (opened) {
       setTrackPreviewVisualState("embed");
       setPreviewPrimaryPlaybackState("ready");
@@ -64383,29 +68982,16 @@ bind(previewDislikeBtn, "click", async () => {
   });
 });
 
-bind(styleIssueBtn, "click", async () => {
-  await swapAfterPreviewFeedback({
-    reason: "style_issue",
-    source: "style_issue_button",
-    triggerEl: styleIssueBtn
-  });
-});
+function markCurrentTrackDataIssue(reason) {
+  if (!currentRecommendation) return;
+  registerTrackFeedback(currentRecommendation, false, { reason, source: "track_data_review" });
+  renderTrackDataReview(currentRecommendation);
+}
 
-bind(bpmIssueBtn, "click", async () => {
-  await swapAfterPreviewFeedback({
-    reason: "bpm_issue",
-    source: "bpm_issue_button",
-    triggerEl: bpmIssueBtn
-  });
-});
-
-bind(imageIssueBtn, "click", async () => {
-  await swapAfterPreviewFeedback({
-    reason: "image_issue",
-    source: "image_issue_button",
-    triggerEl: imageIssueBtn
-  });
-});
+bind(styleIssueBtn, "click", () => markCurrentTrackDataIssue("style_issue"));
+bind(bpmIssueBtn, "click", () => markCurrentTrackDataIssue("bpm_issue"));
+bind(imageIssueBtn, "click", () => markCurrentTrackDataIssue("image_issue"));
+bind(recordingIssueBtn, "click", () => markCurrentTrackDataIssue("recording_issue"));
 
 bind(noveltyLikedBtn, "click", async () => {
   if (!currentRecommendation) return;
@@ -64434,17 +69020,26 @@ bind(noveltyLikedBtn, "click", async () => {
 });
 
 bind(noveltyNotYetBtn, "click", async () => {
+  const recoveryGeneration = recommendationSessionGeneration;
   if (!currentRecommendation || !lastPrefs) return;
   const rejectedTrack = currentRecommendation;
+  const feedbackDecision = inferNegativeFeedbackReason(rejectedTrack);
   stopPlaybackForFeedbackTransition("novelty_not_yet");
   const feedbackReason = registerTrackFeedback(rejectedTrack, false, {
     source: "novelty_not_yet",
+    reason: feedbackDecision,
+    heard: feedbackDecision === "taste_mismatch",
     avoidRepeatArtist: true
   });
   lastRejectedTrackKey = `${rejectedTrack.artist}::${rejectedTrack.song}`;
   const reasonMessage = appendSwipeLearningMessage(
     feedbackReason === "preview_issue" ? t("previewIssueLearned") : t("refinedAfterNo")
   );
+  if (feedbackReason !== "taste_mismatch" || prefsFromManualControls().bpm) {
+    await advanceAfterSwipeFeedback({ likedTrack: rejectedTrack, message: reasonMessage, positive: false, feedbackReason });
+    if (recommendationSessionIsCurrent(recoveryGeneration)) updateStats();
+    return;
+  }
   if (tryAdvanceNegativeFeedbackInstantly({
     rejectedTrack,
     avoidArtistName: rejectedTrack?.artist || "",
@@ -64460,8 +69055,7 @@ bind(noveltyNotYetBtn, "click", async () => {
     avoidArtistName: rejectedTrack?.artist || ""
   });
   if (!generated) {
-    if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-    showToast(recommendationFailureMessage());
+    presentRecommendationFailure({ generation: recoveryGeneration });
     return;
   }
   const noveltyNotYetFallback = applyStyleFallbackMessage({ setFeedback: false }) || applyBpmFallbackMessage({ setFeedback: false });
@@ -64498,19 +69092,74 @@ bind(swipeHeroSurpriseBtn, "click", async () => {
   await runPrimaryRecommendationAction();
 });
 
-bind(swipeStyleRail, "click", async (event) => {
-  const toggle = event.target instanceof Element ? event.target.closest("[data-swipe-style-toggle]") : null;
-  if (toggle) {
-    swipeStyleRailExpanded = !swipeStyleRailExpanded;
-    renderSwipeStyleRail();
+const swipeStyleSearch = document.getElementById("swipeStyleSearch");
+const swipeStyleToggle = document.getElementById("swipeStyleToggle");
+bind(document.getElementById("discoveryFilterChips"), "click", event => {
+  const button = event.target instanceof Element ? event.target.closest("[data-discovery-filter]") : null;
+  if (button) removeDiscoveryFilter(button.dataset.discoveryFilter || "");
+});
+bind(document.getElementById("discoveryFilterClear"), "click", () => removeDiscoveryFilter("all"));
+bind(swipeStyleSearch, "input", () => {
+  renderSwipeStyleRail();
+  if (swipeStyleRail) swipeStyleRail.scrollTop = 0;
+});
+bind(swipeStyleToggle, "click", () => {
+  if (!swipeStyleSearchKey(swipeStyleSearch?.value)) swipeStyleRailExpanded = !swipeStyleRailExpanded;
+  if (swipeStyleSearch) swipeStyleSearch.value = "";
+  renderSwipeStyleRail();
+  if (swipeStyleRail) swipeStyleRail.scrollTop = 0;
+});
+bind(document.getElementById("swipeStyleClear"), "click", () => {
+  if (!styleEl || recommendationRunBusy) return;
+  styleEl.value = "";
+  styleEl.dispatchEvent(new Event("change", { bubbles: true }));
+  swipeStyleSearch?.focus();
+});
+bind(swipeStyleSearch, "keydown", (event) => {
+  if (event.isComposing || !["ArrowDown", "Enter"].includes(event.key)) return;
+  const options = swipeStyleRail?.querySelectorAll("button[data-swipe-style]:enabled");
+  if (!options?.length) return;
+  event.preventDefault();
+  if (event.key === "Enter" && options.length === 1 && swipeStyleSearchKey(swipeStyleSearch.value)) {
+    options[0].click();
     return;
   }
+  options[0].focus();
+});
+bind(swipeStyleRail?.parentElement, "keydown", (event) => {
+  if (event.isComposing || event.key !== "Escape" || swipeStyleToggle?.getAttribute("aria-expanded") !== "true") return;
+  event.preventDefault();
+  swipeStyleRailExpanded = false;
+  if (swipeStyleSearch) swipeStyleSearch.value = "";
+  renderSwipeStyleRail();
+  swipeStyleSearch?.focus();
+});
+bind(swipeStyleRail, "click", async (event) => {
   const target = event.target instanceof Element ? event.target.closest("[data-swipe-style]") : null;
   if (!target) return;
   const style = String(target.getAttribute("data-swipe-style") || "").trim();
-  await runSwipeStyleRecommendation(style);
+  if (!await runSwipeStyleRecommendation(style)) return;
+  swipeStyleRailExpanded = false;
+  if (swipeStyleSearch) swipeStyleSearch.value = "";
+  renderSwipeStyleRail();
+  if (event.detail === 0) topSwipeCard?.focus({ preventScroll: true });
 });
 
+document.querySelectorAll("[data-open-discussion]").forEach(button => {
+  bind(button, "click", () => openSocialDiscussion(button.dataset.openDiscussion));
+});
+bind(document.getElementById("socialDiscussionClose"), "click", () => socialDiscussionDialog.close());
+bind(document.getElementById("socialDiscussionProfile"), "click", () => {
+  socialDiscussionDialog.close();
+  setActiveAppTab("profile");
+  document.getElementById("userProfileCard")?.scrollIntoView({ block: "start" });
+});
+bind(socialTargetLikeBtn, "click", () => void likeSocialTarget());
+bind(document.getElementById("socialTargetShareBtn"), "click", () => void shareSocialTarget());
+bind(socialCommentsVideoTab, "click", () => void loadSocialComments({ targetType: "video" }));
+window.addEventListener("sonic:online-session-changed", () => {
+  if (socialDiscussionDialog?.open) void loadSocialComments();
+});
 bind(socialCommentsTrackTab, "click", () => {
   void loadSocialComments({ targetType: "track" });
 });
@@ -64681,6 +69330,7 @@ bind(likeArtistBtn, "click", async () => {
 });
 
 bind(blockArtistBtn, "click", async () => {
+  const recoveryGeneration = recommendationSessionGeneration;
   if (!currentRecommendation) return;
   const blockedArtistName = String(currentRecommendation.artist || "").trim();
   const blockedArtistKey = artistMatchKey(blockedArtistName);
@@ -64713,8 +69363,7 @@ bind(blockArtistBtn, "click", async () => {
     avoidArtistName: blockedArtistName
   });
   if (!generated) {
-    if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-    showToast(recommendationFailureMessage());
+    presentRecommendationFailure({ generation: recoveryGeneration });
     return;
   }
   const blockArtistFallback = applyStyleFallbackMessage({ setFeedback: false }) || applyBpmFallbackMessage({ setFeedback: false });
@@ -64767,18 +69416,27 @@ bind(newDiscoveryBtn, "click", () => {
 });
 
 bind(skipBtn, "click", async () => {
+  const recoveryGeneration = recommendationSessionGeneration;
   if (!currentRecommendation || !lastPrefs) return;
   const rejectedTrack = currentRecommendation;
+  const feedbackDecision = inferNegativeFeedbackReason(rejectedTrack);
   stopPlaybackForFeedbackTransition("skip");
   userStats.skipped += 1;
   const feedbackReason = registerTrackFeedback(rejectedTrack, false, {
     source: "skip",
+    reason: feedbackDecision,
+    heard: feedbackDecision === "taste_mismatch",
     avoidRepeatArtist: true
   });
   lastRejectedTrackKey = `${rejectedTrack.artist}::${rejectedTrack.song}`;
   const reasonMessage = appendSwipeLearningMessage(
     feedbackReason === "preview_issue" ? t("previewIssueLearned") : t("skipAdjusted")
   );
+  if (feedbackReason !== "taste_mismatch" || prefsFromManualControls().bpm) {
+    await advanceAfterSwipeFeedback({ likedTrack: rejectedTrack, message: reasonMessage, positive: false, feedbackReason });
+    if (recommendationSessionIsCurrent(recoveryGeneration)) updateStats();
+    return;
+  }
   if (tryAdvanceNegativeFeedbackInstantly({
     rejectedTrack,
     avoidArtistName: rejectedTrack?.artist || "",
@@ -64795,8 +69453,7 @@ bind(skipBtn, "click", async () => {
     avoidArtistName: rejectedTrack?.artist || ""
   });
   if (!generated) {
-    if (feedbackMessage) feedbackMessage.textContent = recommendationFailureMessage();
-    showToast(recommendationFailureMessage());
+    presentRecommendationFailure({ generation: recoveryGeneration });
     return;
   }
   const skipFallback = applyStyleFallbackMessage({ setFeedback: false }) || applyBpmFallbackMessage({ setFeedback: false });
@@ -64928,6 +69585,11 @@ bind(appTabBar, "click", (event) => {
   setAppMenuOpen(false);
   setActiveAppTab(nextTab, { focusPanel: true });
 });
+bind(document.getElementById("recommendationRecoveryRetry"), "click", () => void retryRecommendationRecovery());
+bind(document.getElementById("recommendationRecoveryFilters"), "click", () => {
+  if (!recommendationRecoveryState || recommendationRecoveryRetryBusy || recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy) return;
+  setActiveAppTab("filters", { focusPanel: true });
+});
 bind(discoverFiltersBtn, "click", () => {
   setActiveAppTab("filters", { focusPanel: true });
 });
@@ -65046,6 +69708,7 @@ function scheduleLocalBootCatalogHydration() {
 async function bootSonicSearch() {
   if (freshTestResetPending) return;
   loadDynamicCatalogCache();
+  void loadAuthorizedPreviewCatalog();
   void ensureOpeningRotationSlot();
   // Keep a small, curated set of embeddable tracks ready before the first
   // user click. This avoids waiting for the full catalog hydration when a
@@ -65071,6 +69734,7 @@ async function bootSonicSearch() {
   loadLanguage();
   setupNetworkStatusAwareness();
   startNativeReviewMilestones();
+  window.addEventListener("storage", invalidateAnonymousExposureFromStorage);
   void trackBetaAppSession();
   setupNativeSocialAuthBridge();
   setupDailyDjReminderRouting();
@@ -65102,6 +69766,7 @@ async function bootSonicSearch() {
     }
     else if (shouldAutoEnterDiscoveryForAppStore()) startLocalProfileFlow({ preferStored: true, showGuide: false });
     else if (qaPreviewMode) enterQaPreviewMode();
+    else if (!isAppStoreRuntimeMode() && !hasCompletedInitialEntry()) startLocalProfileFlow({ preferStored: true, showGuide: false });
     else if (hasCompletedInitialEntry()) await resumeReturningUserExperience();
     else if (shouldShowAuthOnBootForAppStore()) await showAuthScreen();
     else showIntroScreen();
@@ -65112,7 +69777,105 @@ async function bootSonicSearch() {
   bindPreferenceAutosave();
   ensureAllButtonsHaveAction();
   applyGenreVibeTheme("", { force: true });
-  if (!urlRequestsScreenshotMode()) schedulePostBootHydration();
+  weeklyRecommendsController = window.SonicWeeklyRecommends?.mount(document.getElementById("weeklyRecommendsPanel"), {
+    getLanguage: () => currentLanguage,
+    navigate: tab => setActiveAppTab(tab, { focusPanel: true }),
+    beforeListen: () => stopAllActivePlayback({ reason: "weekly_recommendation" }),
+    listenToTrack: openWeeklyEditionTrack,
+    prepareEditionTracks: prepareWeeklyEditionTracks
+  });
+  if (currentActiveAppTabName() === "recommends") void weeklyRecommendsController?.open();
+  if (!isNativeAppRuntime() && !isAppStoreRuntimeMode()) {
+    captureFriendsInviteFromUrl();
+    friendsController = window.SonicFriends?.mount(document.getElementById("friendsPanel"), {
+      getLanguage: () => currentLanguage,
+      getSessionKey: friendsSessionKey,
+      request: requestFriendsApi,
+      signIn: startFriendsSignIn,
+      makeInviteUrl: makeFriendsInviteUrl,
+      chooseTrack: ({ replace = false } = {}) => {
+        if (replace) {
+          setActiveAppTab("discover", { focusPanel: true });
+          showToast(sonicTinyCopy("Escolha outra gravação em Descobrir e clique Compartilhar com amigos. Seu rascunho continua guardado enquanto você procura.", "Choose another recording in Discover, then click Share with friends. Your draft is kept while you browse.", "Elige otra grabación en Descubrir y pulsa Compartir con amigos. Tu borrador se conserva mientras buscas."));
+          return null;
+        }
+        const track = friendsTrackSnapshot();
+        if (!track) {
+          setActiveAppTab("discover", { focusPanel: true });
+          showToast(sonicTinyCopy("Abra uma faixa em Descobrir e escolha Compartilhar com amigos.", "Open a track in Discover, then choose Share with friends.", "Abre una pista en Descubrir y elige Compartir con amigos."));
+        }
+        return track;
+      },
+      openTrack: openFriendsDiscovery,
+      onBlock: async person => {
+        const blocked = await blockUgcAuthor(person?.id || person);
+        if (blocked) { friendsPlaybackContext = null; renderFriendsPlaybackNotice(); }
+        return blocked;
+      },
+      onReport: async ({ post } = {}) => {
+        if (!post?.id) return false;
+        if (!window.confirm(sonicTinyCopy("Denunciar esta descoberta aos moderadores?", "Report this discovery to moderators?", "¿Denunciar este descubrimiento a los moderadores?"))) return false;
+        await requestFriendsApi({ action: "report", method: "POST", postId: post.id, reason: "inappropriate_content" });
+        return true;
+      }
+    });
+    friendsObservedSessionKey = friendsSessionKey();
+    const syncFriendsAccount = () => {
+      const key = friendsSessionKey();
+      if (key !== friendsObservedSessionKey) {
+        friendsObservedSessionKey = key;
+        friendsEntryOperation++;
+        friendsPlaybackContext = null;
+        friendsController?.sessionChanged();
+        renderFriendsPlaybackNotice();
+        if (currentActiveAppTabName() === "friends") void ensureFriendsReady();
+      }
+    };
+    window.addEventListener("sonic:online-session-changed", syncFriendsAccount);
+    window.addEventListener("sonic:profile-changed", syncFriendsAccount);
+    window.addEventListener("hashchange", () => {
+      if (captureFriendsInviteFromUrl()) setActiveAppTab("friends", { focusPanel: true });
+    });
+    if (currentActiveAppTabName() === "friends") void ensureFriendsReady();
+  }
+  window.SonicUniversalDiscoveryUi?.mount(document.getElementById("universalDiscoveryPanel"), {
+    getProfileKey: () => sessionProfileKey(),
+    getLanguage: () => currentLanguage,
+    beforePlay: () => stopAllActivePlayback({ reason: "universal_preview" })
+  });
+  privacyRequestsController = window.SonicPrivacyRequests?.mount(document.getElementById("privacyRequestsCard"), {
+    session: () => socialState.session,
+    freshSession: async () => {
+      await ensureFreshSocialSession({ clearOnFailure: true });
+      return authHasOnlineSession() ? socialState.session : null;
+    },
+    endpoint: () => resolveAppApiUrl("/api/privacy-requests"),
+    language: () => currentLanguage,
+    signIn: () => void showAuthScreen()
+  });
+  mountUserProfileIfEnabled();
+  window.SonicDiscoveryExperience?.mount({
+    language: () => currentLanguage,
+    online: () => authHasOnlineSession(),
+    storageState: () => libraryStorageUiCopy(),
+    renderLibrary: () => { renderLikedTrackHistory(); renderDislikedTrackHistory(); },
+    openLibrary: () => { trackBetaEvent("saved_library_opened", { count: likedTrackHistory.length }, { source: "library" }); setActiveAppTab("library", { focusPanel: true }); }
+  });
+  bind(document.getElementById("shareTrackBtn"), "click", () => void shareCatalogTrack(currentRecommendation, document.getElementById("shareTrackBtn")));
+  bind(document.getElementById("shareTrackWithFriendsBtn"), "click", () => void shareCurrentTrackWithFriends());
+  bind(document.getElementById("profileFriendsBtn"), "click", () => setActiveAppTab("friends", { focusPanel: true }));
+  bind(document.getElementById("profileMoreBtn"), "click", () => setActiveAppTab("more", { focusPanel: true }));
+  bind(document.getElementById("friendsPlaybackBackBtn"), "click", () => setActiveAppTab("friends", { focusPanel: true }));
+  bind(document.getElementById("shareLinkClose"), "click", () => {
+    document.getElementById("shareLinkFallback").hidden = true;
+    document.getElementById("shareTrackBtn")?.focus();
+  });
+  if (!urlRequestsScreenshotMode()) {
+    const incomingSocialLink = new URLSearchParams(window.location.search);
+    if (incomingSocialLink.has("profile") || incomingSocialLink.has("video")) void ensureSocialMvpReady();
+    schedulePostBootHydration();
+  }
+  if (!pendingSocialAuthRedirect && !shouldShowBetaGateOnBoot({ qaPreviewMode, pendingSocialAuthRedirect })) void openSharedCatalogTrack();
 }
 
 void bootSonicSearch();

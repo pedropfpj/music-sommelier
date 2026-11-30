@@ -6,6 +6,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const cordovaConfig = await readFile(path.join(rootDir, "ios/App/App/config.xml"), "utf8");
+assert.match(cordovaConfig, /<widget[\s>]/, "A clean native copy must include the config.xml resource referenced by Xcode");
 
 async function read(relativePath) {
   return readFile(path.join(rootDir, relativePath), "utf8");
@@ -36,6 +38,12 @@ const runtimeAssetNames = [
   "styles.min.css",
   "daily-djs.css",
   "daily-radar.css",
+  "discovery-experience.js",
+  "discovery-experience.css",
+  "universal-listening.js",
+  "universal-discovery.js",
+  "universal-discovery-ui.js",
+  "universal-discovery.css",
   "catalog-runtime.min.js",
   "daily-djs.js",
   "daily-djs-ui.js",
@@ -44,6 +52,10 @@ const runtimeAssetNames = [
   "sonic-ios-runtime.js",
   "app.min.js"
 ];
+for (const asset of ["discovery-experience.js", "discovery-experience.css"]) {
+  assert.equal(await read(`www/${asset}`), await read(`ios/App/App/public/${asset}`), `Native ${asset} must match the web build`);
+}
+
 const runtimeAssetPattern = new RegExp(
   `(?:${runtimeAssetNames.map((name) => name.replaceAll(".", "\\.")).join("|")})\\?v=([^\"]+)`,
   "g"

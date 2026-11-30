@@ -210,7 +210,9 @@ function createStopHarness({ throwSource = "" } = {}) {
 
   vm.runInContext(`
     var playbackGeneration = 0;
+    var directPreviewStartWatch = null;
     var activePlayback = { type: "none", trackKey: "", generation: 0, player: null, state: "stopped" };
+    ${extractFunction("cancelDirectPreviewStartWatch")}
     ${extractFunction("setActivePlayback")}
     ${extractFunction("activePlaybackMatches")}
     ${extractFunction("clearActivePlayback")}
@@ -265,6 +267,7 @@ function testNegativeFeedbackInvalidatesRejectedPreviewWork() {
   const context = vm.createContext({
     recommendationPreviewRenderToken: 4,
     previewRecoveryToken: 7,
+    previewRecoveryBusy: true,
     stopAllActivePlayback({ reason }) {
       stoppedReasons.push(reason);
       return 12;
@@ -275,12 +278,14 @@ function testNegativeFeedbackInvalidatesRejectedPreviewWork() {
   const generation = context.stopPlaybackForFeedbackTransition("swipe_pass");
   assert.equal(context.recommendationPreviewRenderToken, 5);
   assert.equal(context.previewRecoveryToken, 8);
+  assert.equal(context.previewRecoveryBusy, false);
   assert.deepEqual(stoppedReasons, ["swipe_pass"]);
   assert.equal(generation, 12);
 }
 
 function createPreviewHarness() {
   const playResolvers = [];
+  const listeners = new Map();
   const audio = {
     dataset: {},
     currentSrc: "https://audio.example/stale-previous.m4a",
@@ -289,6 +294,11 @@ function createPreviewHarness() {
     playCalls: 0,
     pauseCalls: 0,
     getAttribute() { return this.src; },
+    addEventListener(type, listener) {
+      if (!listeners.has(type)) listeners.set(type, new Set());
+      listeners.get(type).add(listener);
+    },
+    removeEventListener(type, listener) { listeners.get(type)?.delete(listener); },
     load() {},
     pause() { this.pauseCalls += 1; },
     play() {
@@ -299,29 +309,62 @@ function createPreviewHarness() {
   const context = vm.createContext({
     Promise,
     String,
+    window: { setTimeout, clearTimeout },
     currentRecommendation: { artist: "Fixture", song: "Track", previewUrl: audio.src },
     recommendationPreviewRenderToken: 1,
     recommendationTrackKey: () => "fixture::track",
     trackPreviewElementMatchesTrack: () => true,
-    syncPreviewAudioState() {},
+    audioEnabled: false,
+    audioUnavailable: false,
+    audioVolume: 0.35,
+    setAudioEnabled(enabled) { context.audioEnabled = enabled; },
+    primeAudioFromUserGesture() {},
     trackPreview: audio
   });
+  vm.runInContext(appSource.match(/^const AUTHORIZED_PREVIEW_SOURCE = .+;$/m)[0], context);
+  vm.runInContext(appSource.match(/^const DIRECT_PREVIEW_START_TIMEOUT_MS = .+;$/m)[0], context);
   vm.runInContext(`
     var playbackGeneration = 0;
+    var directPreviewStartWatch = null;
     var activePlayback = { type: "none", trackKey: "", generation: 0, player: null, state: "stopped" };
     ${extractFunction("setActivePlayback")}
     ${extractFunction("activePlaybackMatches")}
     ${extractFunction("clearActivePlayback")}
+    ${extractFunction("cancelDirectPreviewStartWatch")}
+    ${extractFunction("watchDirectPreviewStart")}
     ${extractFunction("declaredMediaElementSource")}
     ${extractFunction("ownedTrackPreviewSource")}
+    ${extractFunction("syncPreviewAudioState")}
+    ${extractFunction("prepareExplicitPreviewAudio")}
     function stopAllActivePlayback() {
+      cancelDirectPreviewStartWatch();
       playbackGeneration += 1;
       setActivePlayback({ type: "none", generation: playbackGeneration, state: "stopped" });
       return playbackGeneration;
     }
     ${extractFunction("startTrackPreviewPlayback")}
   `, context);
-  return { context, audio, playResolvers };
+  return { context, audio, playResolvers, listeners };
+}
+
+async function testLateDirectPlayCannotPauseNewPlayback() {
+  const { context, audio, playResolvers, listeners } = createPreviewHarness();
+  const first = context.startTrackPreviewPlayback(audio, { userInitiated: true });
+  const second = context.startTrackPreviewPlayback(audio, { userInitiated: true });
+  const cancelled = await first;
+  assert.equal(cancelled.ok, false);
+  assert.equal(cancelled.reason, "stale_playback", "The superseded request must settle without waiting for its media promise");
+  playResolvers[1].resolve();
+  assert.equal((await second).ok, true);
+  const pauses = audio.pauseCalls;
+  playResolvers[0].resolve();
+  await Promise.resolve();
+  await Promise.resolve();
+  assert.equal(audio.pauseCalls, pauses, "A late success from the first request must not pause the second playback");
+  assert.equal(context.activePlayback.generation, 2);
+  assert.equal(context.activePlayback.state, "playing");
+  assert.equal(context.directPreviewStartWatch, null, "The completed request must release its timer and listener");
+  assert.equal(listeners.get("playing")?.size, 0, "No listener from the completed or cancelled request may remain");
 }
 
 async function testAutomaticPlaybackAndRapidRequests() {
@@ -338,10 +381,15 @@ async function testAutomaticPlaybackAndRapidRequests() {
   harness.playResolvers[0].resolve();
   const automaticResult = await automatic;
   assert.equal(automaticResult.ok, true);
+  assert.equal(harness.context.audioEnabled, false, "Automatic playback must respect the global mute");
+  assert.equal(harness.audio.muted, true);
   assert.equal(activePlaybackCount(harness.context), 1);
 
   const first = harness.context.startTrackPreviewPlayback(harness.audio, { userInitiated: true });
   const second = harness.context.startTrackPreviewPlayback(harness.audio, { userInitiated: true });
+  assert.equal(harness.context.audioEnabled, true, "An explicit play must enable audio");
+  assert.equal(harness.audio.muted, false);
+  assert.equal(harness.audio.volume, 0.35, "Explicit play must retain the chosen volume");
   assert.equal(harness.audio.playCalls, 3);
   harness.playResolvers[1].resolve();
   harness.playResolvers[2].resolve();
@@ -351,6 +399,9 @@ async function testAutomaticPlaybackAndRapidRequests() {
   assert.equal(secondResult.ok, true);
   assert.equal(activePlaybackCount(harness.context), 1);
   assert.equal(harness.context.activePlayback.generation, 3);
+  harness.context.audioVolume = 0;
+  harness.context.prepareExplicitPreviewAudio();
+  assert.equal(harness.audio.muted, true, "Explicit play must not raise a deliberately zero volume");
 }
 
 function testStaleSoundCloudReadyCannotPlay() {
@@ -391,6 +442,7 @@ const tests = [
   ["all source transitions keep one active authority", testEveryTransitionKeepsOneAuthority],
   ["negative feedback invalidates rejected preview work", testNegativeFeedbackInvalidatesRejectedPreviewWork],
   ["automatic playback works and rapid requests stay singular", testAutomaticPlaybackAndRapidRequests],
+  ["late direct play success cannot pause the current recording", testLateDirectPlayCannotPauseNewPlayback],
   ["stale SoundCloud READY callback cannot restart playback", testStaleSoundCloudReadyCannotPlay]
 ];
 

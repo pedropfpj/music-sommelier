@@ -4,6 +4,8 @@ const handlers = {
   "access-context": require("../lib/api/_access-context"),
   "admin-analytics": require("../lib/api/_admin-analytics"),
   "artist-profile": require("../lib/api/_artist-profile"),
+  "authorized-audio": require("../lib/api/_authorized-audio"),
+  "authorized-catalog": require("../lib/api/_authorized-catalog"),
   "beta-access": require("../lib/api/_beta-access"),
   "beta-events": require("../lib/api/_beta-events"),
   comments: require("../lib/api/_comments"),
@@ -13,6 +15,7 @@ const handlers = {
   "deezer-preview": require("../lib/api/_deezer-preview"),
   "discovery-exposure": require("../lib/api/_discovery-exposure"),
   "event-radar": require("../lib/api/_event-radar"),
+  friends: require("../lib/api/_friends"),
   "lastfm-artist": require("../lib/api/_lastfm-artist"),
   "music-universes": require("../lib/api/_music-universes"),
   "news-editor": require("../lib/api/_news-editor"),
@@ -24,6 +27,8 @@ const handlers = {
   "track-insight": require("../lib/api/_track-insight"),
   "track-metadata": require("../lib/api/_track-metadata"),
   "universal-catalog": require("../lib/api/_universal-catalog"),
+  "user-profile": require("../lib/api/_user-profile"),
+  "privacy-requests": require("../lib/api/_privacy-requests"),
   waitlist: require("../lib/api/_waitlist")
 };
 

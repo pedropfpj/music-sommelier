@@ -20,6 +20,7 @@ let requests = 0;
 let nextTimer = 0;
 let contentHidden = false;
 let overlayOpen = false;
+let completedListeningAvailable = false;
 const playback = { state: "stopped" };
 const timers = new Map();
 const listeners = new Map();
@@ -45,6 +46,7 @@ const context = createContext({
   isNativeIosRuntime: () => true,
   recommendationTrackKey: (track) => track.key,
   capacitorPlugin(name) {
+    if (name === "SonicReviews" && completedListeningAvailable) return { completedListening() {} };
     if (name === "SonicAppReviews") return { async request() { requests += 1; return { requested: true }; } };
     return null;
   }
@@ -116,5 +118,14 @@ await callback();
 assert.equal(requests, 1);
 resume();
 assert.equal(timers.size, 0, "cooldown prevents repeated requests");
+
+completedListeningAvailable = true;
+const beforePreferredFlow = JSON.stringify([...storage]);
+execute("startNativeReviewMilestones()");
+record("preview_played", "preferred-native-flow");
+resume();
+assert.equal(JSON.stringify([...storage]), beforePreferredFlow, "A binary with listening-day review support must not run the older independent counters");
+assert.equal(timers.size, 0, "Only one native review policy can be active");
+assert.equal(requests, 1, "The older policy cannot issue a second review request");
 
 console.log("Native review prompt: neutral milestone, deferred request and cooldown passed.");

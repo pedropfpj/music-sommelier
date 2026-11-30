@@ -14,7 +14,11 @@ const PSYTRANCE_CATALOG_STYLES = new Set([
   "full_on_morning", "progressive_psy", "hi_tech", "dark_progressive", "goa_trance",
   "psy_comercial", "slambient"
 ]);
+const PROVIDER_BOUND_PSYTRANCE_TRACK_KEYS = new Set([
+  "braincell::hanging out under the trees"
+]);
 const BLOCKED_PSYTRANCE_TRACK_KEYS = new Set([
+  ...PROVIDER_BOUND_PSYTRANCE_TRACK_KEYS,
   "furious::don't change your style",
   "furious::hang your head",
   "furious::punk bashin' boogie",
@@ -141,10 +145,21 @@ function catalogMetadata(row = {}) {
 function catalogTrackPassesPsytranceIntegrity(row = {}) {
   const style = String(row.style || "").trim().toLowerCase();
   if (!PSYTRANCE_CATALOG_STYLES.has(style)) return true;
-  const trackKey = `${normalizedCatalogText(row.artist)}::${normalizedCatalogText(row.song)}`;
-  if (BLOCKED_PSYTRANCE_TRACK_KEYS.has(trackKey)) return false;
-
   const metadata = catalogMetadata(row);
+  const deezerId = String(row.deezerTrackId || row.deezer_track_id || metadata.deezer_track_id || "");
+  const itunesId = String(row.itunesTrackId || row.itunes_track_id || metadata.itunes_track_id || "");
+  const hasProviderId = /^\d+$/.test(deezerId) || /^\d+$/.test(itunesId);
+  if (deezerId === "3603698542" || itunesId === "1846331779") return false;
+  const trackKey = `${normalizedCatalogText(row.artist)}::${normalizedCatalogText(row.song)}`;
+  if (BLOCKED_PSYTRANCE_TRACK_KEYS.has(trackKey) && (!PROVIDER_BOUND_PSYTRANCE_TRACK_KEYS.has(trackKey) || !hasProviderId)) return false;
+  if (!hasProviderId && ["hanging out under the trees", "hanging out under the trees (original mix)"].includes(normalizedCatalogText(row.song))) {
+    const credits = String(row.artist || "").replace(/\([^)]*\)/g, " ")
+      .split(/\s*(?:&|,|;)\s*|\s+(?:and|feat\.?|ft\.?|featuring|x|with)\s+/i)
+      .map(normalizedCatalogIdentity).filter(Boolean);
+    if (credits.length && credits.every(credit => ["braincell", "mandala", "undercover babas"].includes(credit)) &&
+      credits.some(credit => ["braincell", "undercover babas"].includes(credit))) return false;
+  }
+
   const releaseGenres = normalizedCatalogText(metadata.album_genres || metadata.release_genres || "");
   if (!releaseGenres) return true;
   const hardWrongGenre = /\b(?:alternative|alternativo|rock|rockabilly|reggae|hip\s*hop|rap|r\s*and\s*b|rhythm\s+and\s+blues|country|folk|sertanejo|gospel|classical|classico|orchestral)\b/;
@@ -192,7 +207,8 @@ async function fetchCatalogTable(config, table, params) {
     const detail = payload?.message || payload?.error || response.statusText;
     throw new Error(detail || `Could not fetch ${table}`);
   }
-  return Array.isArray(payload) ? payload : [];
+  if (!Array.isArray(payload)) throw new Error("invalid_catalog_response");
+  return payload;
 }
 
 function baseParams({ limit, style, offset = 0 }) {
@@ -227,11 +243,14 @@ async function fetchTracks(config, { style, q, limit, offset }) {
     params.set("or", `(artist.ilike.*${clean}*,song.ilike.*${clean}*)`);
   }
   const rows = await fetchCatalogTable(config, "catalog_tracks", params);
-  return rows.filter((row) => (
-    catalogTrackPassesPsytranceIntegrity(row) &&
-    catalogTrackPassesTechnoIdentity(row) &&
-    catalogTrackPassesStyleBpm(row)
-  ));
+  return {
+    scanned: rows.length,
+    tracks: rows.filter((row) => (
+      catalogTrackPassesPsytranceIntegrity(row) &&
+      catalogTrackPassesTechnoIdentity(row) &&
+      catalogTrackPassesStyleBpm(row)
+    ))
+  };
 }
 
 module.exports = async function handler(req, res) {
@@ -274,10 +293,11 @@ module.exports = async function handler(req, res) {
   try {
     const includeArtists = !type || type === "artists" || type === "all";
     const includeTracks = !type || type === "tracks" || type === "all";
-    const [artists, tracks] = await Promise.all([
+    const [artists, trackPage] = await Promise.all([
       includeArtists ? fetchArtists(config, { style, q, limit, offset }) : Promise.resolve([]),
-      includeTracks ? fetchTracks(config, { style, q, limit, offset }) : Promise.resolve([])
+      includeTracks ? fetchTracks(config, { style, q, limit, offset }) : Promise.resolve({ tracks: [], scanned: 0 })
     ]);
+    const tracks = trackPage.tracks;
     sendJson(req, res, 200, {
       ok: true,
       enabled: true,
@@ -287,6 +307,10 @@ module.exports = async function handler(req, res) {
       count: {
         artists: artists.length,
         tracks: tracks.length
+      },
+      pagination: {
+        scanned: { artists: artists.length, tracks: trackPage.scanned },
+        hasMore: artists.length >= limit || trackPage.scanned >= limit
       },
       artists,
       tracks

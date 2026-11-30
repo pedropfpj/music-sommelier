@@ -10,6 +10,7 @@
         window.SONIC_SEARCH_LOCAL_FILE_MODE = true;
       }
     </script>
+    <script src="release-flags.js?v=20261110trust2"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="description" content="Find an electronic track for the moment with swipe, preview, context, and fewer repeats." />
@@ -31,7 +32,7 @@
     <link rel="apple-touch-icon" href="assets/image-bank/png/logos/sonic-search-logo-square-updated.png?v=20260609logo1" />
     <link rel="privacy-policy" href="privacy.html" />
     <link rel="terms-of-service" href="terms.html" />
-    <link rel="preload" href="styles.min.css?v=20260917mobilegrid1" as="style" />
+    <link rel="preload" href="styles.min.css?v=20261130production1" as="style" />
     <link rel="preload" href="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" as="image" type="image/png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -75,9 +76,16 @@
         display: none !important;
       }
     </style>
-    <link rel="stylesheet" href="styles.min.css?v=20260917mobilegrid1" />
+    <link rel="stylesheet" href="styles.min.css?v=20261130production1" />
+    <link rel="stylesheet" href="privacy-requests.css?v=20260922privacy1" />
+    <link rel="stylesheet" href="user-profile.css?v=20261105profiles1" />
+    <link rel="stylesheet" href="friends.css?v=20261110trust2" />
+    <link rel="stylesheet" href="universal-discovery.css?v=20261023recovery1" />
     <link rel="stylesheet" href="daily-djs.css?v=20260902radarcommerce1" />
     <link rel="stylesheet" href="daily-radar.css?v=20260917radaricons1" />
+    <link rel="stylesheet" href="weekly-recommends.css?v=20261116weekly4" />
+    <link rel="stylesheet" href="discovery-experience.css?v=20261130production1" />
+    <script src="privacy-controls.js?v=20260922privacy1"></script>
     <script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
       window.SONIC_PRIVACY_ANALYTICS_STORAGE_KEY = "sonic_search:privacy:analytics:v1";
@@ -86,7 +94,8 @@
           const protocol = String(window.location.protocol || "");
           const host = String(window.location.hostname || "");
           const localHost = /^(localhost|127\.0\.0\.1|::1)$/i.test(host);
-          if (!/^https?:$/.test(protocol) || localHost || window.SONIC_SEARCH_APP_STORE_MODE || window.__sonicAnalyticsLoaded) return;
+          if (!window.SonicPrivacy?.allowed() || !/^https?:$/.test(protocol) || localHost || window.SONIC_SEARCH_APP_STORE_MODE || window.__sonicAnalyticsLoaded) return;
+          window.va("beforeSend", (event) => window.SonicPrivacy?.allowed() ? event : null);
           window.__sonicAnalyticsLoaded = true;
           const script = document.createElement("script");
           script.defer = true;
@@ -214,7 +223,7 @@
       <div>
         <p class="privacy-consent-title">Privacidade primeiro</p>
         <p class="privacy-consent-copy">
-          Usamos dados essenciais para segurança, preferências e perfil local. Não usamos cookies de anúncio ou tracking. Analytics do site só entra se você aceitar.
+          Usamos dados essenciais para o app funcionar. Se aceitar, mediremos visitas, sessões e descobertas com identificadores aleatórios e Vercel Insights. Você pode recusar ou mudar sua escolha em Privacidade.
           <a href="privacy.html">Privacidade</a>
           <span aria-hidden="true">·</span>
           <a href="cookies.html">Cookies</a>
@@ -300,11 +309,10 @@
             <span id="betaGateDescThree">DJs, selectors e fãs intensos têm prioridade.</span>
           </p>
           <div id="betaGateMetrics" class="beta-gate-metrics" aria-label="Sinais atuais do produto">
-            <span><strong>98k+</strong> <span id="betaMetricSearchable">músicas buscáveis</span></span>
-            <span><strong>16.484</strong> <span id="betaMetricAudited">faixas auditadas</span></span>
-            <span><strong>5.179</strong> <span id="betaMetricArtists">artistas indexados</span></span>
-            <span><strong>169</strong> <span id="betaMetricStyles">subgêneros</span></span>
+            <span><strong id="betaCatalogTitlesCount" data-catalog-count="9215">9.215</strong> <span id="betaMetricCatalogTitles">faixas catalogadas</span></span>
+            <span><strong id="betaCatalogStylesCount" data-catalog-count="169">169</strong> <span id="betaMetricStyles">subgêneros</span></span>
           </div>
+          <p id="betaCatalogScope" class="muted">Catálogo desta versão. A confirmação de estilo e áudio varia por faixa.</p>
           <div id="betaProofGrid" class="beta-proof-grid" aria-label="Por que testar agora">
             <div>
               <strong id="betaProofOneTitle">Radar pessoal</strong>
@@ -718,12 +726,19 @@
           <strong id="dailyLikeQuotaText">Curtidas ilimitadas</strong>
         </div>
         <button class="app-tab-btn active" type="button" data-app-tab-target="discover" data-primary-app-tab aria-pressed="true" aria-current="page">Descobrir</button>
+        <button class="app-tab-btn" type="button" data-app-tab-target="library" data-primary-app-tab aria-pressed="false">Biblioteca</button>
         <button class="app-tab-btn" type="button" data-app-tab-target="djs" data-primary-app-tab aria-pressed="false">DJs</button>
         <button class="app-tab-btn" type="button" data-app-tab-target="news" data-primary-app-tab aria-pressed="false">Jornal</button>
+        <button class="app-tab-btn hidden" type="button" data-app-tab-target="friends" aria-pressed="false" hidden>Amigos</button>
         <button class="app-tab-btn" type="button" data-app-tab-target="profile" data-primary-app-tab aria-pressed="false">Perfil</button>
-        <button class="app-tab-btn" type="button" data-app-tab-target="more" data-primary-app-tab aria-pressed="false">Mais</button>
+        <button class="app-tab-btn hidden" type="button" data-app-tab-target="more" data-native-primary-app-tab aria-pressed="false" hidden>Mais</button>
       </nav>
 
+      <section id="profileSocialShortcuts" class="panel profile-social-shortcuts app-tab-panel" data-app-tab="profile" aria-label="Amigos e opções" aria-hidden="true" hidden>
+        <button id="profileFriendsBtn" class="secondary" type="button">Amigos e descobertas</button>
+        <button id="profileMoreBtn" class="secondary" type="button">Mais opções</button>
+      </section>
+      <section id="friendsPanel" class="panel app-tab-panel" data-app-tab="friends" aria-label="Amigos e descobertas compartilhadas" aria-hidden="true" hidden></section>
       <section id="morePanel" class="panel more-panel app-tab-panel" data-app-tab="more" aria-labelledby="moreTitle" aria-hidden="true" hidden>
         <header class="more-panel-head">
           <div>
@@ -733,6 +748,12 @@
           <p id="moreIntro" class="section-hint muted">Ajuda, contato e informações importantes em um só lugar.</p>
         </header>
         <div id="moreRouteGrid" class="more-route-grid" aria-label="Outras áreas do Sonic Search">
+          <button class="more-route-card" type="button" data-more-tab-target="recommends" aria-describedby="moreRecommendsDescription">
+            <span id="moreRecommendsKicker" class="more-route-kicker">DESCOBERTAS DA SEMANA</span>
+            <strong id="moreRecommendsTitle">SonicSearch Recomenda</strong>
+            <span id="moreRecommendsDescription">Uma nova seleção de faixas a cada semana.</span>
+            <i aria-hidden="true">→</i>
+          </button>
           <button class="more-route-card" type="button" data-more-tab-target="about" aria-describedby="moreAboutDescription">
             <span id="moreAboutKicker" class="more-route-kicker">CONHEÇA</span>
             <strong id="moreAboutTitle">Sobre o Sonic</strong>
@@ -1251,7 +1272,7 @@
         </aside>
       </section>
 
-      <section id="dailyRadarPanel" class="daily-radar-panel app-tab-panel active" data-app-tab="discover" aria-label="Radar diário de faixas" hidden></section>
+      <section id="universalDiscoveryPanel" class="panel universal-discovery-panel app-tab-panel active hidden" data-app-tab="discover" aria-label="Expansão musical em teste" hidden></section>
 
       <section id="swipeStartPanel" class="panel swipe-start-panel app-tab-panel active" data-app-tab="discover" aria-labelledby="swipeHeroTitle">
         <div class="swipe-start-head">
@@ -1267,6 +1288,20 @@
             <span aria-hidden="true">→</span>
           </button>
         </div>
+        <aside id="recommendationRecovery" class="recommendation-recovery" aria-labelledby="recommendationRecoveryTitle" hidden>
+          <span class="recommendation-recovery-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v5h5" /></svg>
+          </span>
+          <div class="recommendation-recovery-copy" role="status" aria-live="polite" aria-atomic="true">
+            <h4 id="recommendationRecoveryTitle">Nenhuma nova faixa por enquanto</h4>
+            <p id="recommendationRecoveryText"></p>
+            <p id="recommendationRecoveryStyle" class="recommendation-recovery-style" hidden></p>
+          </div>
+          <div class="recommendation-recovery-actions">
+            <button id="recommendationRecoveryRetry" class="primary" type="button">Tentar novamente</button>
+            <button id="recommendationRecoveryFilters" class="secondary" type="button">Ajustar filtros</button>
+          </div>
+        </aside>
         <div class="swipe-start-stage">
           <article id="topSwipeCard" class="swipe-track-card swipe-hero-card is-empty" role="group" aria-label="Arraste para direita para curtir ou esquerda para não curtir" aria-keyshortcuts="ArrowLeft ArrowRight Escape" tabindex="0">
             <span class="swipe-stamp swipe-stamp-like">Curti</span>
@@ -1283,9 +1318,9 @@
               <h4 id="topSwipeTitle">Preparando sua primeira faixa</h4>
               <p id="topSwipeMeta" class="muted">O Sonic Search abre uma carta para você ouvir, curtir ou passar.</p>
               <div id="topSwipeBadges" class="swipe-status-badges" aria-label="Sinais da recomendação"></div>
-              <div id="topRecommendationTrustPanel" class="recommendation-trust-panel compact hidden" aria-label="Confiança da recomendação">
-                <span id="topRecommendationTrustLabel">Confiança</span>
-                <strong id="topRecommendationTrustValue">--%</strong>
+              <div id="topRecommendationTrustPanel" class="recommendation-trust-panel compact hidden" aria-label="Para você">
+                <span id="topRecommendationTrustLabel">Para você</span>
+                <strong id="topRecommendationTrustValue">—</strong>
                 <small id="topRecommendationTrustReason"></small>
               </div>
               <p id="topSwipeReason" class="swipe-card-reason hidden"></p>
@@ -1304,9 +1339,121 @@
               <button id="topSwipeLikeBtn" class="swipe-action-btn like" type="button" disabled>Curti</button>
             </div>
           </div>
+          <div id="previewPanel" class="preview-panel hidden">
+            <p id="previewStatus" class="muted" role="status" aria-live="polite" aria-atomic="true">Procurando um preview tocável...</p>
+            <audio id="trackPreview" class="auto-audio" controls preload="none" aria-label="Prévia da faixa"></audio>
+            <button id="previewPlayBtn" class="preview-play-btn" type="button" aria-describedby="previewStatus">Tocar preview</button>
+            <div id="soundcloudPreviewWrap" class="soundcloud-preview hidden">
+              <iframe
+                id="soundcloudPreviewFrame"
+                class="soundcloud-preview-frame"
+                title="Preview SoundCloud"
+                loading="eager"
+                allow="autoplay"
+              ></iframe>
+            </div>
+            <div id="bandcampPreviewWrap" class="bandcamp-preview hidden">
+              <iframe
+                id="bandcampPreviewFrame"
+                class="bandcamp-preview-frame"
+                title="Preview Bandcamp"
+                loading="eager"
+                allow="autoplay"
+              ></iframe>
+            </div>
+            <div id="youtubePreviewWrap" class="youtube-preview hidden">
+              <iframe
+                id="youtubePreviewFrame"
+                class="youtube-preview-frame"
+                title="Preview YouTube"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div id="youtubePreviewActions" class="youtube-preview-actions preview-source-actions hidden">
+              <button id="youtubePreviewToggleBtn" class="secondary" type="button">Abrir player no app</button>
+              <button type="button" data-open-discussion="video" class="secondary">Comentar vídeo</button>
+              <button id="youtubePreviewRetryBtn" class="secondary hidden" type="button">Tentar outro vídeo</button>
+              <button id="soundcloudPreviewToggleBtn" class="secondary soundcloud-inline-btn hidden" type="button">Tocar SoundCloud no app</button>
+              <button id="bandcampPreviewToggleBtn" class="secondary bandcamp-inline-btn hidden" type="button">Tocar Bandcamp no app</button>
+              <a id="soundcloudPreviewSearchLink" class="secondary soundcloud-search-link hidden" href="#" target="_blank" rel="noopener noreferrer">Buscar no SoundCloud</a>
+            </div>
+            <div id="listeningPrompt" class="known-prompt hidden">
+              <p>O som conectou?</p>
+              <div class="feedback-buttons">
+                <button id="previewLikeBtn">Conectou</button>
+                <button id="previewIssueBtn" class="secondary" type="button">Não tocou</button>
+                <button id="previewDislikeBtn" class="secondary">Não conectou, troca</button>
+              </div>
+            </div>
+          </div>
+          <section id="discoveryFilterSummary" class="discovery-filter-summary" aria-labelledby="discoveryFilterTitle">
+            <div class="discovery-filter-heading">
+              <h4 id="discoveryFilterTitle">Filtros da próxima faixa</h4>
+              <button id="discoveryFilterClear" type="button" hidden>Limpar filtros</button>
+            </div>
+            <div id="discoveryFilterChips" class="discovery-filter-chips" role="group" aria-labelledby="discoveryFilterTitle" hidden></div>
+            <p id="discoveryFilterHint">Exploração livre. Ajuste a descoberta quando quiser uma direção.</p>
+            <p id="discoveryFilterStatus" class="discovery-filter-status" role="status" aria-live="polite" aria-atomic="true"></p>
+          </section>
+          <div id="trackDiscussionEntry" class="social-discussion-entry hidden" hidden>
+            <p id="trackDiscussionContext" class="muted"></p>
+            <button type="button" data-open-discussion="track" class="secondary" aria-haspopup="dialog" aria-controls="socialDiscussionDialog" aria-describedby="trackDiscussionContext">Comentários e curtidas</button>
+          </div>
+          <details id="trackDataReview" class="track-data-review" hidden>
+            <summary id="trackDataReviewSummary">Revisar dados</summary>
+            <div class="track-data-review-body">
+              <p id="trackDataReviewHint">Marque um problema nos dados desta faixa. Você pode continuar ouvindo.</p>
+              <div class="track-data-review-actions" role="group" aria-labelledby="trackDataReviewSummary">
+                <button id="styleIssueBtn" class="secondary" type="button">Subgênero errado</button>
+                <button id="bpmIssueBtn" class="secondary" type="button">BPM estranho</button>
+                <button id="imageIssueBtn" class="secondary" type="button">Imagem errada</button>
+                <button id="recordingIssueBtn" class="secondary" type="button">Faixa ou versão errada</button>
+              </div>
+              <p id="trackDataReviewStatus" class="track-data-review-status" role="status" aria-live="polite" aria-atomic="true"></p>
+            </div>
+          </details>
+          <details class="listening-platforms"><summary data-experience-copy="outside">Ouvir nas plataformas</summary><div class="listen-links">
+            <a id="spotifyLink" class="listen-btn spotify-btn" href="#" target="_blank" rel="noopener noreferrer">Ouvir no Spotify</a>
+            <a id="spotifyArtistLink" class="listen-btn spotify-artist-btn" href="#" target="_blank" rel="noopener noreferrer">Abrir artista</a>
+            <a id="youtubeLink" class="listen-btn youtube-btn" href="#" target="_blank" rel="noopener noreferrer">Ouvir no YouTube</a>
+            <a id="soundcloudLink" class="listen-btn soundcloud-btn" href="#" target="_blank" rel="noopener noreferrer">Ouvir no SoundCloud</a>
+            <a id="bandcampLink" class="listen-btn bandcamp-btn" href="#" target="_blank" rel="noopener noreferrer">Ouvir no Bandcamp</a>
+            <a id="appleMusicLink" class="listen-btn hidden" target="_blank" rel="noopener noreferrer" hidden>Abrir no Apple Music</a>
+          </div></details>
+          <div class="discovery-utilities">
+            <button id="discoveryLibraryBtn" class="discovery-library-shortcut" type="button" data-experience-copy="library">Minhas faixas</button>
+            <button id="shareTrackBtn" class="discovery-library-shortcut" type="button" disabled data-web-copy="share">Copiar link da faixa</button>
+          </div>
+          <button id="shareTrackWithFriendsBtn" class="discovery-library-shortcut friends-track-share" type="button" disabled hidden>Compartilhar com amigos</button>
+          <aside id="friendsPlaybackNotice" class="friends-playback-notice" role="status" hidden>
+            <p id="friendsPlaybackNoticeText"></p>
+            <button id="friendsPlaybackBackBtn" class="secondary" type="button">Voltar aos Amigos</button>
+          </aside>
+          <p id="discoverySaveHint" class="discovery-save-hint" data-web-copy="saveHint">Curta para guardar. Suas faixas ficam neste navegador.</p>
+          <p id="sharedTrackStatus" class="shared-track-status" role="status" aria-live="polite" hidden></p>
+          <div id="shareLinkFallback" class="share-link-fallback" hidden>
+            <label for="shareLinkText" data-web-copy="copyManually">Copie este link para compartilhar</label>
+            <input id="shareLinkText" type="url" readonly />
+            <button id="shareLinkClose" type="button" data-web-copy="close">Fechar</button>
+          </div>
           <p id="topSwipeHint" class="muted swipe-hint">O fluxo principal fica leve; filtros e contexto estão nas outras abas.</p>
         </div>
       </section>
+
+      <section id="weeklyTeaser" class="panel app-tab-panel active" data-app-tab="discover" aria-labelledby="weeklyTeaserTitle">
+        <button id="weeklyTeaserButton" class="weekly-teaser-button" type="button" aria-controls="weeklyRecommendsPanel">
+          <span class="weekly-teaser-mark" aria-hidden="true">SS</span>
+          <span class="weekly-teaser-copy"><small id="weeklyTeaserKicker">TODA SEMANA</small><strong id="weeklyTeaserTitle">SonicSearch Recomenda</strong><span id="weeklyTeaserText">Uma nova seleção de faixas a cada semana.</span></span>
+          <span class="weekly-teaser-cta"><span id="weeklyTeaserOpen">Explorar a semana</span><span aria-hidden="true">↗</span></span>
+        </button>
+      </section>
+
+      <section id="dailyRadarPanel" class="daily-radar-panel app-tab-panel active" data-app-tab="discover" aria-label="Radar diário de faixas" hidden></section>
+
+      <section id="weeklyRecommendsPanel" class="panel app-tab-panel" data-app-tab="recommends" aria-labelledby="weeklyRecommendsTitle" aria-hidden="true" hidden></section>
 
       <section id="djDiscoveryPanel" class="panel dj-discovery-panel app-tab-panel" data-app-tab="djs" aria-labelledby="djDiscoveryTitle">
         <div class="section-head dj-discovery-head">
@@ -1430,6 +1577,7 @@
                   <small id="djPreviewRecoveryHint">Se este vídeo estiver bloqueado, outro set entra automaticamente.</small>
                 </div>
               </div>
+              <button type="button" data-open-discussion="dj-video" class="secondary">Comentários e curtidas do vídeo</button>
               <p id="djPreviewMeta" class="muted dj-preview-meta">O player aparece quando uma carta de DJ estiver ativa.</p>
             </section>
             <div class="dj-swipe-column">
@@ -1734,7 +1882,7 @@
           <article>
             <h4 id="aboutFlowTitle">Como usar</h4>
             <ol class="about-flow-list">
-              <li id="aboutFlowStepOne">Toque em Surpresa e escute o preview.</li>
+              <li id="aboutFlowStepOne">Toque em Ouvir uma faixa e escute o preview.</li>
               <li id="aboutFlowStepTwo">Curta, passe ou marque se já conhecia.</li>
               <li id="aboutFlowStepThree">Use o Filtro manual quando quiser subgênero, BPM ou contexto específico.</li>
               <li id="aboutFlowStepFour">Revise curtidas, descartes e seu Sound System no Perfil.</li>
@@ -1762,6 +1910,18 @@
             <h4 id="swipeDeckTitle">Escolha uma direção sonora</h4>
             <p id="swipeDeckHint" class="muted">Use um subgênero para abrir uma sequência mais coerente.</p>
           </div>
+          <div class="swipe-style-search">
+            <div class="swipe-style-search-field">
+              <label id="swipeStyleSearchLabel" for="swipeStyleSearch">Buscar subgênero</label>
+              <input id="swipeStyleSearch" type="search" placeholder="Digite o nome do subgênero" autocomplete="off" aria-controls="swipeStyleRail" />
+            </div>
+            <button id="swipeStyleToggle" class="secondary swipe-style-browse" type="button" aria-controls="swipeStyleRail" aria-expanded="false">Ver todos os 169 estilos</button>
+          </div>
+          <div id="swipeStyleSelection" class="swipe-style-selection" hidden>
+            <span id="swipeStyleSelectedLabel"></span>
+            <button id="swipeStyleClear" class="secondary" type="button">Remover filtro</button>
+          </div>
+          <p id="swipeStyleSearchStatus" class="swipe-style-search-status" role="status" aria-atomic="true"></p>
           <div id="swipeStyleRail" class="swipe-style-rail" aria-label="Rotas rápidas de descoberta"></div>
         </div>
 
@@ -2103,14 +2263,15 @@
       </section>
 
       <section id="resultPanel" class="panel hidden app-tab-panel active" data-app-tab="discover" aria-live="polite">
+        <details class="discovery-detail-drawer" id="discoveryDetailDrawer"><summary data-experience-copy="details">Sobre esta faixa e mais opções</summary>
         <h3>Sua faixa</h3>
         <article id="primaryTrackCard" class="result-card main-track" role="group" aria-label="Arraste para direita para curtir ou esquerda para não curtir" aria-keyshortcuts="ArrowLeft ArrowRight Escape" tabindex="0">
           <p class="chip" id="matchReason"></p>
           <p id="generatedBadge" class="generated-badge">Encontrada agora</p>
           <div id="trackStatusBadges" class="swipe-status-badges track-status-badges" aria-label="Sinais da faixa"></div>
-          <div id="recommendationTrustPanel" class="recommendation-trust-panel hidden" aria-label="Confiança da recomendação">
-            <span id="recommendationTrustLabel">Confiança</span>
-            <strong id="recommendationTrustValue">--%</strong>
+          <div id="recommendationTrustPanel" class="recommendation-trust-panel hidden" aria-label="Para você">
+            <span id="recommendationTrustLabel">Para você</span>
+            <strong id="recommendationTrustValue">—</strong>
             <small id="recommendationTrustReason"></small>
           </div>
           <span class="swipe-stamp primary-swipe-stamp swipe-stamp-like">Curti</span>
@@ -2152,73 +2313,16 @@
             <p id="recommendationWhyTitle" class="recommendation-why-title">Por que entrou no radar</p>
             <p id="recommendationWhyText" class="recommendation-why-text"></p>
             <div id="recommendationWhyList" class="recommendation-why-list"></div>
+            <details id="recommendationEvidenceDetails" class="recommendation-evidence">
+              <summary id="recommendationEvidenceSummary">Fontes e detalhes</summary>
+              <div id="recommendationEvidenceBody" class="recommendation-evidence-body"></div>
+            </details>
           </div>
           <div id="genreGuidePanel" class="genre-guide-panel hidden">
             <p id="genreGuideTitle" class="genre-guide-title">Sobre o subgênero</p>
             <p id="genreGuideText" class="genre-guide-text muted"></p>
           </div>
           <p id="listeningNarrative" class="listening-narrative hidden"></p>
-          <div class="listen-links">
-            <a id="spotifyLink" class="listen-btn spotify-btn" href="#" target="_blank" rel="noopener noreferrer">Ouvir no Spotify</a>
-            <a id="spotifyArtistLink" class="listen-btn spotify-artist-btn" href="#" target="_blank" rel="noopener noreferrer">Abrir artista</a>
-            <a id="youtubeLink" class="listen-btn youtube-btn" href="#" target="_blank" rel="noopener noreferrer">Ouvir no YouTube</a>
-            <a id="soundcloudLink" class="listen-btn soundcloud-btn" href="#" target="_blank" rel="noopener noreferrer">Ouvir no SoundCloud</a>
-            <a id="bandcampLink" class="listen-btn bandcamp-btn" href="#" target="_blank" rel="noopener noreferrer">Ouvir no Bandcamp</a>
-          </div>
-          <div id="previewPanel" class="preview-panel hidden">
-            <p id="previewStatus" class="muted">Procurando um preview tocável...</p>
-            <audio id="trackPreview" class="auto-audio" controls preload="none"></audio>
-            <button id="previewPlayBtn" class="preview-play-btn" type="button">Tocar preview</button>
-            <div id="soundcloudPreviewWrap" class="soundcloud-preview hidden">
-              <iframe
-                id="soundcloudPreviewFrame"
-                class="soundcloud-preview-frame"
-                title="Preview SoundCloud"
-                loading="eager"
-                allow="autoplay"
-              ></iframe>
-            </div>
-            <div id="bandcampPreviewWrap" class="bandcamp-preview hidden">
-              <iframe
-                id="bandcampPreviewFrame"
-                class="bandcamp-preview-frame"
-                title="Preview Bandcamp"
-                loading="eager"
-                allow="autoplay"
-              ></iframe>
-            </div>
-            <div id="youtubePreviewWrap" class="youtube-preview hidden">
-              <iframe
-                id="youtubePreviewFrame"
-                class="youtube-preview-frame"
-                title="Preview YouTube"
-                loading="lazy"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen
-              ></iframe>
-            </div>
-            <div id="youtubePreviewActions" class="youtube-preview-actions preview-source-actions hidden">
-              <button id="youtubePreviewToggleBtn" class="secondary" type="button">Abrir player no app</button>
-              <button id="youtubePreviewRetryBtn" class="secondary hidden" type="button">Tentar outro vídeo</button>
-              <button id="soundcloudPreviewToggleBtn" class="secondary soundcloud-inline-btn hidden" type="button">Tocar SoundCloud no app</button>
-              <button id="bandcampPreviewToggleBtn" class="secondary bandcamp-inline-btn hidden" type="button">Tocar Bandcamp no app</button>
-              <a id="soundcloudPreviewSearchLink" class="secondary soundcloud-search-link hidden" href="#" target="_blank" rel="noopener noreferrer">Buscar no SoundCloud</a>
-            </div>
-            <div id="listeningPrompt" class="known-prompt hidden">
-            <p>O som conectou?</p>
-              <div class="feedback-buttons">
-                <button id="previewLikeBtn">Conectou</button>
-                <button id="previewIssueBtn" class="secondary">Não tocou</button>
-                <button id="previewDislikeBtn" class="secondary">Não conectou, troca</button>
-              </div>
-              <div class="feedback-buttons recommendation-issue-buttons hidden" aria-label="Corrigir recomendação" aria-hidden="true">
-                <button id="styleIssueBtn" class="secondary" type="button">Subgênero errado</button>
-                <button id="bpmIssueBtn" class="secondary" type="button">BPM estranho</button>
-                <button id="imageIssueBtn" class="secondary" type="button">Imagem errada</button>
-              </div>
-            </div>
-          </div>
           <div id="radioBrowserPanel" class="radio-browser-panel hidden" aria-live="polite">
             <div class="radio-browser-head">
               <div>
@@ -2269,33 +2373,7 @@
         <details id="resultMoreDetails" class="result-more-details">
           <summary id="resultMoreSummary">Mais sobre esta faixa</summary>
 
-        <article id="socialCommentsCard" class="result-card social-comments-card hidden" aria-labelledby="socialCommentsTitle">
-          <div class="social-comments-head">
-            <div>
-              <p id="socialCommentsKicker" class="section-kicker">Conversa</p>
-              <h4 id="socialCommentsTitle">Discussão da faixa</h4>
-              <p id="socialCommentsSubtitle" class="muted">Comente o que a faixa entrega na pista.</p>
-            </div>
-            <span id="socialCommentsCount" class="social-comments-count">0</span>
-          </div>
-          <div class="social-comments-tabs" role="tablist" aria-label="Tipo de discussão">
-            <button id="socialCommentsTrackTab" class="social-comments-tab active" type="button" data-comments-target="track" aria-pressed="true">Faixa</button>
-            <button id="socialCommentsArtistTab" class="social-comments-tab" type="button" data-comments-target="artist" aria-pressed="false">Artista</button>
-          </div>
-          <div id="socialCommentsComposer" class="social-comments-composer hidden">
-            <textarea id="socialCommentsInput" maxlength="800" rows="3" placeholder="Escreva um comentário sobre essa faixa"></textarea>
-            <div class="social-comments-compose-actions">
-              <p id="socialCommentsComposerHint" class="muted">Seu comentário aparece para outros ouvintes logados.</p>
-              <button id="socialCommentsSubmitBtn" class="primary" type="button">Publicar comentário</button>
-            </div>
-          </div>
-          <div id="socialCommentsLoginPrompt" class="social-comments-login-prompt hidden">
-            <p id="socialCommentsLoginText" class="muted">Faça login para comentar ou curtir esta conversa. Sem login, você ainda pode ouvir e salvar no perfil local.</p>
-            <button id="socialCommentsLoginBtn" class="primary" type="button">Entrar para participar</button>
-          </div>
-          <p id="socialCommentsStatus" class="muted social-comments-status" role="status" aria-live="polite"></p>
-          <div id="socialCommentsList" class="social-comments-list"></div>
-        </article>
+
 
         <article id="suggestionQueueCard" class="result-card suggestion-queue hidden">
           <div class="queue-head">
@@ -2360,7 +2438,7 @@
               <span class="swipe-stamp swipe-stamp-pass">Não curti</span>
               <p id="swipeKicker" class="swipe-kicker">Swipe da track</p>
               <h4 id="swipeTrackTitle">Abra a primeira carta</h4>
-              <p id="swipeTrackMeta" class="muted">Toque em Surpresa, escute e decida no swipe.</p>
+              <p id="swipeTrackMeta" class="muted">Ouça uma faixa e use Curti ou Não curti para afinar o radar.</p>
               <div class="swipe-track-signals">
                 <span id="swipeStyleChip" class="genre-signal">Estilo</span>
                 <span id="swipeBpmChip">BPM</span>
@@ -2420,6 +2498,7 @@
           </div>
           <p id="feedbackMessage" class="feedback-message" role="status" aria-live="polite"></p>
         </div>
+        </details>
       </section>
 
       <section id="detailsPanel" class="panel artist-hub-panel hidden app-tab-panel active" data-app-tab="discover">
@@ -2498,6 +2577,14 @@
             </article>
           </div>
           <div id="spiritSignalList" class="spirit-signal-list"></div>
+          <div class="spirit-listen-path">
+            <button id="soundSystemListenBtn" class="primary listen-btn sound-system-listen-btn" type="button" aria-describedby="soundSystemListenHint">Começar a descobrir</button>
+            <p id="soundSystemListenHint" class="muted">Curta faixas para seu Sound System ganhar uma direção de escuta.</p>
+          </div>
+          <details class="sound-system-history">
+            <summary id="soundSystemHistoryTitle">Seu histórico em contexto</summary>
+            <p id="soundSystemHistoryText" class="muted">A comparação aparece quando este perfil tiver 20 curtidas com data e estilo.</p>
+          </details>
         </div>
         <article id="spiritCard" class="spirit-card hidden">
           <div class="spirit-avatar-wrap">
@@ -2514,7 +2601,7 @@
               <p id="spiritCollectibleTitle" class="spirit-visual-title">Arte única do seu Sound System</p>
               <span id="spiritRankBadge" class="chip alt">Sistema básico</span>
             </div>
-            <p id="spiritCollectibleHint" class="muted spirit-visual-hint">O app escolhe o visual automaticamente pelo seu gosto.</p>
+            <p id="spiritCollectibleHint" class="muted spirit-visual-hint" role="status" aria-live="polite" aria-atomic="true">O app escolhe o visual automaticamente pelo seu gosto.</p>
             <section id="spiritPremiumGate" class="spirit-premium-gate hidden" aria-labelledby="spiritPremiumGateTitle" aria-hidden="true">
               <div class="spirit-premium-gate-head">
                 <span class="spirit-premium-lock" aria-hidden="true">
@@ -2539,8 +2626,7 @@
             </section>
             <div id="spiritCollectibleGenerationPanel" class="spirit-generation-progress hidden" role="status" aria-live="polite" aria-atomic="true">
               <div class="spirit-generation-progress-head">
-                <span id="spiritCollectibleGenerationLabel">Preparando briefing eletrônico...</span>
-                <strong id="spiritCollectibleGenerationPercent">0%</strong>
+                <span id="spiritCollectibleGenerationLabel">Criando a arte do seu Sound System. Pode levar até 2 minutos.</span>
               </div>
               <div class="spirit-generation-progress-track" aria-hidden="true">
                 <span id="spiritCollectibleGenerationFill"></span>
@@ -2579,6 +2665,7 @@
         </article>
       </section>
 
+      <section id="libraryPanel" class="panel app-tab-panel" data-app-tab="library" aria-label="Biblioteca" aria-hidden="true" hidden></section>
       <section id="summaryPanel" class="panel app-tab-panel" data-app-tab="profile">
         <div class="summary-panel-head">
           <div>
@@ -2590,7 +2677,68 @@
             <button id="summaryShareInstagramBtn" class="instagram-share-btn summary-share-story-btn" type="button">Compartilhar status nos Stories</button>
           </div>
         </div>
-        <article id="membershipCard" class="membership-card" data-plan="free" aria-labelledby="membershipTitle">
+        <section class="profile-library-section" data-library-view="liked" aria-labelledby="profileLibraryTitle">
+          <div class="profile-library-head">
+            <div>
+              <p id="profileLibraryKicker" class="summary-kicker">Biblioteca do radar</p>
+              <h4 id="profileLibraryTitle">Faixas que ensinaram o radar</h4>
+              <p id="profileLibraryHint" class="muted">Curtidas e descartes ficam aqui para você revisar e o app evitar repetição.</p>
+            </div>
+          </div>
+          <div id="librarySyncStatus" class="library-sync-status" data-state="local">
+            <div role="status" aria-live="polite" aria-atomic="true">
+              <strong id="librarySyncTitle">Verificando suas faixas</strong>
+              <p id="librarySyncHint" class="muted">Conferindo a cópia deste aparelho e a conexão com sua conta.</p>
+            </div>
+            <button id="librarySyncRetryBtn" class="secondary" type="button" hidden>Sincronizar agora</button>
+          </div>
+          <div id="libraryTransferPrompt" class="library-transfer-prompt" hidden>
+            <p id="libraryTransferHint" class="muted"></p>
+            <button id="libraryTransferBtn" class="secondary" type="button">Trazer faixas desta sessão para esta conta</button>
+            <button id="libraryTransferExportBtn" class="secondary" type="button">Salvar cópia das faixas desta sessão</button>
+          </div>
+          <div id="libraryViews" class="library-views" role="group" aria-label="Seções da biblioteca">
+            <button type="button" data-library-view="liked" data-experience-copy="liked" aria-pressed="true" class="active">Curtidas</button>
+            <button type="button" data-library-view="disliked" data-experience-copy="disliked" aria-pressed="false">Descartadas</button>
+          </div>
+          <div class="library-tools">
+            <label><span data-experience-copy="search">Buscar nas suas faixas</span><input id="librarySearch" type="search" maxlength="120" placeholder="Faixa, artista ou estilo" autocomplete="off" /></label>
+            <label><span data-experience-copy="sort">Ordenar faixas</span><select id="libraryOrder"><option value="recent" data-experience-copy="recent">Mais recentes</option><option value="title" data-experience-copy="title">Nome da faixa</option><option value="artist" data-experience-copy="artist">Artista</option></select></label>
+            <label><span data-experience-copy="style">Filtrar por estilo</span><select id="libraryStyle"><option value="" data-experience-copy="allStyles">Todos os estilos</option></select></label>
+          </div>
+          <button id="libraryFiltersClear" class="secondary library-clear-filters" type="button" data-experience-copy="clearFilters" disabled>Limpar busca e filtros</button>
+          <p id="libraryReplayStatus" class="library-replay-status" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+          <div id="libraryUndo" class="library-undo" hidden>
+            <p id="libraryUndoText" role="status" aria-live="polite" aria-atomic="true"></p>
+            <button id="libraryUndoBtn" class="secondary" type="button" data-experience-copy="undo">Desfazer</button>
+          </div>
+          <div class="profile-library-grid">
+            <article class="profile-stat-card wide liked-track-history-card" data-library-kind="liked">
+              <div class="liked-track-history-head">
+                <div>
+                  <h4 id="summaryLikedTracksTitle">Faixas curtidas</h4>
+                  <p id="summaryLikedTracksHint" class="muted">Salvas para ouvir de novo.</p>
+                </div>
+                <button id="summaryLikedTracksClearBtn" class="secondary liked-track-clear-btn" type="button">Limpar</button>
+              </div>
+              <p id="libraryLikedCount" class="library-result-count" role="status" aria-live="polite"></p>
+              <div id="summaryLikedTracksList" class="liked-track-list"></div>
+            </article>
+            <article class="profile-stat-card wide liked-track-history-card disliked-track-history-card" data-library-kind="disliked" hidden>
+              <div class="liked-track-history-head">
+                <div>
+                  <h4 id="summaryDislikedTracksTitle">Faixas descartadas</h4>
+                  <p id="summaryDislikedTracksHint" class="muted">Descartes ajudam o radar a não insistir.</p>
+                </div>
+                <button id="summaryDislikedTracksClearBtn" class="secondary liked-track-clear-btn" type="button">Limpar</button>
+              </div>
+              <p id="libraryDislikedCount" class="library-result-count" role="status" aria-live="polite"></p>
+              <div id="summaryDislikedTracksList" class="liked-track-list disliked-track-list"></div>
+            </article>
+          </div>
+        </section>
+        <button id="premiumPromoShowBtn" class="premium-visibility-btn premium-promo-show-btn hidden" type="button" aria-controls="membershipCard weeklyHighlightsCard" aria-expanded="false">Mostrar Premium</button>
+        <article id="membershipCard" class="membership-card hidden" data-plan="free" aria-labelledby="membershipTitle">
           <div class="membership-card-signal" aria-hidden="true">
             <span></span><span></span><span></span><span></span><span></span>
           </div>
@@ -2600,7 +2748,10 @@
                 <p id="membershipKicker" class="summary-kicker">SEU PLANO</p>
                 <h4 id="membershipTitle">Sonic Free</h4>
               </div>
-              <span id="membershipBadge" class="membership-badge">Gratuito</span>
+              <div class="membership-heading-actions">
+                <span id="membershipBadge" class="membership-badge">Gratuito</span>
+                <button id="membershipHideBtn" class="premium-visibility-btn" type="button" aria-controls="membershipCard weeklyHighlightsCard" aria-expanded="true">Ocultar Premium</button>
+              </div>
             </div>
             <p id="membershipDescription" class="membership-description">Descoberta eletrônica essencial, com curtidas ilimitadas.</p>
             <ul id="membershipFeatureList" class="membership-feature-list" aria-label="Recursos do plano">
@@ -2617,7 +2768,7 @@
             </div>
           </div>
         </article>
-        <section id="weeklyHighlightsCard" class="weekly-highlights-card" data-access="locked" aria-labelledby="weeklyHighlightsTitle">
+        <section id="weeklyHighlightsCard" class="weekly-highlights-card hidden" data-access="locked" aria-labelledby="weeklyHighlightsTitle">
           <header class="weekly-highlights-head">
             <div class="weekly-highlights-heading-copy">
               <p id="weeklyHighlightsKicker" class="summary-kicker">MINHA SEMANA SONIC</p>
@@ -2626,9 +2777,9 @@
             </div>
             <div class="weekly-highlights-head-actions">
               <span id="weeklyHighlightsBadge" class="weekly-highlights-badge">PREMIUM</span>
-              <button id="weeklyHighlightsToggleBtn" class="weekly-highlights-toggle-btn" type="button" aria-controls="weeklyHighlightsBody" aria-expanded="true" aria-label="Ocultar detalhes do Sonic Premium">
-                <span id="weeklyHighlightsToggleLabel">Ocultar</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m7 10 5 5 5-5"></path></svg>
+              <button id="weeklyHighlightsToggleBtn" class="weekly-highlights-toggle-btn" type="button" aria-controls="membershipCard weeklyHighlightsCard" aria-expanded="true" aria-label="Ocultar seção Sonic Premium no perfil">
+                <span id="weeklyHighlightsToggleLabel">Ocultar Premium</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m7 7 10 10M17 7 7 17"></path></svg>
               </button>
             </div>
           </header>
@@ -2712,37 +2863,6 @@
           <p id="apiHealthStatus" class="muted api-health-status">Verificando integrações...</p>
           <div id="apiHealthGrid" class="api-health-grid"></div>
         </section>
-        <section class="profile-library-section" aria-labelledby="profileLibraryTitle">
-          <div class="profile-library-head">
-            <div>
-              <p id="profileLibraryKicker" class="summary-kicker">Biblioteca do radar</p>
-              <h4 id="profileLibraryTitle">Faixas que ensinaram o radar</h4>
-              <p id="profileLibraryHint" class="muted">Curtidas e descartes ficam aqui para você revisar e o app evitar repetição.</p>
-            </div>
-          </div>
-          <div class="profile-library-grid">
-            <article class="profile-stat-card wide liked-track-history-card">
-              <div class="liked-track-history-head">
-                <div>
-                  <h4 id="summaryLikedTracksTitle">Faixas curtidas</h4>
-                  <p id="summaryLikedTracksHint" class="muted">Salvas para ouvir de novo.</p>
-                </div>
-                <button id="summaryLikedTracksClearBtn" class="secondary liked-track-clear-btn" type="button">Limpar</button>
-              </div>
-              <div id="summaryLikedTracksList" class="liked-track-list"></div>
-            </article>
-            <article class="profile-stat-card wide liked-track-history-card disliked-track-history-card">
-              <div class="liked-track-history-head">
-                <div>
-                  <h4 id="summaryDislikedTracksTitle">Faixas descartadas</h4>
-                  <p id="summaryDislikedTracksHint" class="muted">Descartes ajudam o radar a não insistir.</p>
-                </div>
-                <button id="summaryDislikedTracksClearBtn" class="secondary liked-track-clear-btn" type="button">Limpar</button>
-              </div>
-              <div id="summaryDislikedTracksList" class="liked-track-list disliked-track-list"></div>
-            </article>
-          </div>
-        </section>
         <article id="profileBackupCard" class="profile-backup-card">
           <div>
             <p id="profileBackupKicker" class="summary-kicker">Perfil local portátil</p>
@@ -2763,6 +2883,98 @@
               </div>
             </details>
             <input id="profileBackupImportInput" class="hidden" type="file" accept="application/json,.json" />
+          </div>
+        </article>
+        <article id="privacyRequestsCard" class="profile-backup-card privacy-requests-card">
+          <div>
+            <h4 data-request-copy="title">Conta, dados e atendimento</h4>
+            <p data-request-copy="intro">Solicite exclusão da conta online, cópia ou correção dos dados e análise de reembolso.</p>
+            <p data-request-copy="notice">O registro inicia o atendimento; a exclusão ou o reembolso depende do processamento.</p>
+            <a href="account-deletion.html">Exclusão de conta e contato alternativo</a>
+          </div>
+          <div>
+            <div data-request-login><p data-request-copy="login">Entre na sua conta para registrar ou consultar solicitações.</p><button type="button" data-request-signin data-request-copy="signIn">Entrar na conta</button></div>
+            <form hidden>
+              <label><span data-request-copy="kind">Tipo de solicitação</span><select name="kind">
+                <option value="delete_account" data-request-copy="delete_account">Excluir minha conta e dados online</option>
+                <option value="export" data-request-copy="export">Receber cópia dos dados online</option>
+                <option value="correction" data-request-copy="correction">Corrigir dados</option>
+                <option value="refund" data-request-copy="refund">Cancelamento, arrependimento ou reembolso</option>
+              </select></label>
+              <label><span data-request-copy="message">Detalhes (opcional, até 2.000 caracteres). Não envie senhas, CPF ou dados de cartão.</span><textarea name="message" maxlength="2000" rows="3"></textarea></label>
+              <label data-request-confirm><input type="checkbox" name="confirmDeletion" required /><span data-request-copy="confirm">Confirmo que quero solicitar a exclusão da minha conta e dos dados online associados.</span></label>
+              <button type="submit" data-request-copy="send">Registrar solicitação</button>
+              <button type="button" data-request-refresh data-request-copy="refresh">Consultar meus protocolos</button>
+            </form>
+            <p role="status" aria-live="polite" data-request-status></p>
+            <ul data-request-list></ul>
+          </div>
+        </article>
+        <article id="userProfileCard" class="user-profile-card">
+          <header>
+            <div><p class="profile-kicker" data-profile-copy="kicker">SUA PRESENÇA NO SONIC</p>
+              <h4 data-profile-copy="title">Um perfil. Novas conexões.</h4>
+              <p class="profile-intro" data-profile-copy="intro">Apresente-se pelo que você gosta de ouvir. Você escolhe o que compartilhar.</p>
+            </div><span class="user-profile-badge" data-profile-badge>Privado</span>
+          </header>
+          <p class="user-profile-demo" data-profile-demo data-profile-copy="demo" hidden></p>
+          <div data-profile-login-panel><p data-profile-copy="loginHint">Use sua conta online para guardar foto e bio no site e no iPhone.</p>
+            <button type="button" data-profile-login data-profile-copy="login">Entre para criar seu perfil</button>
+          </div>
+          <p class="user-profile-status" data-profile-status role="status" aria-live="polite"></p>
+          <button type="button" data-profile-retry data-profile-copy="retry" hidden>Tentar novamente</button>
+          <div data-profile-content hidden>
+            <div class="user-profile-identity"><div class="user-profile-avatar" data-profile-avatar aria-hidden="true">S</div>
+              <div><strong data-profile-own-name></strong><p data-profile-own-handle></p>
+                <button type="button" data-profile-edit data-profile-copy="edit">Editar perfil</button>
+              </div>
+            </div>
+            <p data-profile-own-bio hidden></p>
+            <div class="user-profile-styles" data-profile-own-styles></div>
+            <div class="user-profile-actions"><button type="button" data-profile-share data-profile-copy="share">Compartilhar perfil</button><button type="button" data-profile-signout data-profile-copy="signout">Sair da conta</button></div>
+            <label data-profile-link-panel hidden><span data-profile-copy="manualLink">Copie este link</span><input data-profile-link readonly type="url" /></label>
+            <div class="user-profile-layout">
+              <form novalidate hidden>
+                <div class="user-profile-actions"><button type="button" data-profile-photo data-profile-copy="photo">Escolher foto</button>
+                  <button type="button" data-profile-remove data-profile-copy="remove">Remover foto</button>
+                  <input name="photo" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto" hidden />
+                </div><small data-profile-copy="photoHint">JPG, PNG ou WebP, até 8 MB. Recorte quadrado automático.</small>
+                <div class="user-profile-fields">
+                  <label for="userProfileName"><span data-profile-copy="name">Como você quer ser chamado?</span><input id="userProfileName" name="displayName" type="text" maxlength="80" autocomplete="nickname" required /></label>
+                  <label for="userProfileUsername"><span data-profile-copy="handle">Seu nome de usuário</span>
+                    <input id="userProfileUsername" name="username" type="text" maxlength="30" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="username" aria-describedby="userProfileUsernameHint" required />
+                    <small id="userProfileUsernameHint" data-profile-copy="handleHint">De 3 a 30 caracteres: letras sem acento, números e _.</small>
+                  </label>
+                  <label for="userProfileBio"><span data-profile-copy="bio">Sua bio</span>
+                    <textarea id="userProfileBio" name="bio" maxlength="280" rows="4" aria-describedby="userProfileBioHint userProfileBioCount"></textarea>
+                    <small id="userProfileBioHint" data-profile-copy="bioHint">Conte um pouco sobre você e o som que te move.</small><small id="userProfileBioCount" data-profile-bio-count>0/280</small>
+                  </label>
+                </div>
+                <fieldset class="profile-preferences"><legend data-profile-copy="preferences">Seu gosto musical</legend>
+                  <p data-profile-copy="preferencesHint">Escolha até 12 estilos para orientar suas descobertas. Isso não publica seu histórico.</p>
+                  <label class="user-profile-fields"><span data-profile-copy="findStyle">Buscar estilo</span><input type="search" data-profile-style-search autocomplete="off" /></label>
+                  <small data-profile-style-count role="status"></small>
+                  <div class="profile-style-options" data-profile-style-options></div>
+                </fieldset>
+                <fieldset><legend data-profile-copy="privacy">Quem pode ver seu perfil?</legend>
+                  <label class="profile-choice"><input name="public" type="checkbox" aria-describedby="userProfileVisibilityHint" /><span data-profile-copy="public">Aparecer para outras pessoas no Sonic</span></label>
+                  <small id="userProfileVisibilityHint" data-profile-copy="publicHint">Quem tem uma conta no Sonic poderá ver seu nome e @usuário.</small>
+                  <label class="profile-choice"><input name="shareLink" type="checkbox" /><span data-profile-copy="shareLink">Permitir que qualquer pessoa com o link veja meu perfil, mesmo sem conta</span></label>
+                  <label class="profile-choice"><input name="sharePhoto" type="checkbox" /><span data-profile-copy="sharePhoto">Mostrar minha foto</span></label>
+                  <label class="profile-choice"><input name="shareBio" type="checkbox" /><span data-profile-copy="shareBio">Mostrar minha bio</span></label>
+                  <label class="profile-choice"><input name="shareStyles" type="checkbox" /><span data-profile-copy="shareStyles">Mostrar meus estilos favoritos</span></label>
+                </fieldset>
+                <div class="user-profile-actions"><button type="submit" data-profile-save data-profile-copy="save">Salvar perfil</button>
+                  <button type="button" data-profile-cancel data-profile-copy="cancel">Descartar alterações</button>
+                </div>
+              </form>
+              <aside class="user-profile-preview"><h5 data-profile-copy="preview">É assim que as outras pessoas verão você</h5>
+                <div data-profile-private-preview><strong data-profile-copy="privateTitle">Por enquanto, só você.</strong><p data-profile-copy="privateHint">Ative a visibilidade para fazer parte da comunidade com este perfil.</p></div>
+                <div data-profile-public-preview hidden><div class="user-profile-avatar" data-profile-preview-avatar aria-hidden="true">S</div>
+                  <p><strong data-profile-preview-name></strong></p><p data-profile-preview-handle></p><p data-profile-preview-bio hidden></p><div class="user-profile-styles" data-profile-preview-styles></div>
+                </div>
+              </aside>
+            </div><p class="legal-inline-note" data-profile-copy="privateNote">Seu histórico, descartes, dados da conta e Sonic DNA não fazem parte do perfil público. Publicações que você fizer na comunidade continuam visíveis por suas próprias regras.</p>
           </div>
         </article>
         <article id="socialProfileCard" class="social-profile-card hidden" aria-hidden="true">
@@ -2837,7 +3049,7 @@
             <div class="social-metrics-grid">
               <div>
                 <span id="socialCloudLikesCount">0</span>
-                <p>curtidas na nuvem</p>
+                <p id="socialLocalLikesLabel">Curtidas neste aparelho</p>
               </div>
               <div>
                 <span id="socialTopStyle">Sem leitura ainda</span>
@@ -3115,7 +3327,7 @@
           pt: {
             aria: "Preferências de privacidade",
             title: "Privacidade primeiro",
-            body: "Usamos dados essenciais para segurança, preferências e perfil local. Não usamos cookies de anúncio ou tracking. Analytics do site só entra se você aceitar.",
+            body: "Usamos dados essenciais para o app funcionar. Se aceitar, mediremos visitas, sessões e descobertas com identificadores aleatórios e Vercel Insights. Você pode recusar ou mudar sua escolha em Privacidade.",
             privacy: "Privacidade",
             cookies: "Cookies",
             essential: "Só essenciais",
@@ -3124,7 +3336,7 @@
           en: {
             aria: "Privacy preferences",
             title: "Privacy first",
-            body: "We use essential data for security, preferences, and your local profile. We do not use advertising or tracking cookies. Site analytics only loads if you accept.",
+            body: "We use essential data to run the app. If you accept, we measure visits, sessions and discoveries with random identifiers and Vercel Insights. You can decline or change your choice in Privacy.",
             privacy: "Privacy",
             cookies: "Cookies",
             essential: "Essential only",
@@ -3133,7 +3345,7 @@
           es: {
             aria: "Preferencias de privacidad",
             title: "Privacidad primero",
-            body: "Usamos datos esenciales para seguridad, preferencias y tu perfil local. No usamos cookies de anuncios ni tracking. Analytics del sitio solo se activa si aceptas.",
+            body: "Usamos datos esenciales para el funcionamiento. Si aceptas, medimos visitas, sesiones y descubrimientos con identificadores aleatorios y Vercel Insights. Puedes rechazarlo o cambiar tu elección en Privacidad.",
             privacy: "Privacidad",
             cookies: "Cookies",
             essential: "Solo esenciales",
@@ -3178,17 +3390,7 @@
         }
 
         function readChoice() {
-          try {
-            return localStorage.getItem(key) || "";
-          } catch (_) {
-            return "no";
-          }
-        }
-
-        function writeChoice(value) {
-          try {
-            localStorage.setItem(key, value);
-          } catch (_) {}
+          return window.SonicPrivacy?.choice() || "";
         }
 
         function syncBannerLayoutMode() {
@@ -3210,7 +3412,7 @@
         }
 
         function choose(value) {
-          writeChoice(value);
+          if (!window.SonicPrivacy?.setChoice(value)) return;
           hideBanner();
           if (value === "yes" && typeof window.loadSonicAnalytics === "function") {
             window.loadSonicAnalytics();
@@ -3247,12 +3449,61 @@
       })();
     </script>
     <script async src="https://w.soundcloud.com/player/api.js"></script>
-    <script defer src="universal-music.js?v=20260911universal1"></script>
-    <script defer src="catalog-runtime.min.js?v=20260820catalog21"></script>
+    <script defer src="universal-music.js?v=20260912catalogpilot1"></script>
+    <script defer src="universal-listening.js?v=20261023recovery1"></script>
+    <script defer src="universal-discovery.js?v=20261023recovery1"></script>
+    <script defer src="universal-discovery-ui.js?v=20261023recovery1"></script>
+    <dialog id="socialDiscussionDialog" class="social-discussion-dialog" aria-labelledby="socialCommentsTitle">
+        <article id="socialCommentsCard" class="result-card social-comments-card hidden" aria-labelledby="socialCommentsTitle">
+          <div class="social-discussion-toolbar">
+            <button id="socialDiscussionProfile" type="button" class="secondary">Meu perfil</button>
+            <button id="socialDiscussionClose" type="button" class="secondary">Fechar</button>
+          </div>
+          <div class="social-comments-head">
+            <div>
+              <p id="socialCommentsKicker" class="section-kicker">Conversa</p>
+              <h4 id="socialCommentsTitle">Discussão da faixa</h4>
+              <p id="socialCommentsSubtitle" class="muted">Comente o que a faixa entrega na pista.</p>
+            </div>
+            <span id="socialCommentsCount" class="social-comments-count">0</span>
+          </div>
+          <div class="social-comments-tabs" role="group" aria-label="Tipo de discussão">
+            <button id="socialCommentsTrackTab" class="social-comments-tab active" type="button" data-comments-target="track" aria-pressed="true">Faixa</button>
+            <button id="socialCommentsArtistTab" class="social-comments-tab" type="button" data-comments-target="artist" aria-pressed="false">Artista</button>
+            <button id="socialCommentsVideoTab" class="social-comments-tab" type="button" data-comments-target="video" aria-pressed="false">Vídeo</button>
+          </div>
+          <div class="social-discussion-reaction">
+            <button id="socialTargetLikeBtn" type="button" class="secondary" aria-pressed="false">Curtir</button>
+            <button id="socialTargetShareBtn" type="button" class="secondary">Compartilhar</button>
+            <a id="socialVideoWatchLink" target="_blank" rel="noopener noreferrer" hidden>Ver no YouTube</a>
+            <input id="socialShareLink" readonly type="url" aria-label="Link para compartilhar" hidden />
+            <span id="socialTargetLikeCount" class="muted" aria-live="polite"></span>
+          </div>
+          <div id="socialCommentsComposer" class="social-comments-composer hidden">
+            <textarea aria-labelledby="socialCommentsTitle" id="socialCommentsInput" maxlength="800" rows="3" placeholder="Escreva um comentário sobre essa faixa"></textarea>
+            <div class="social-comments-compose-actions">
+              <p id="socialCommentsComposerHint" class="muted">Comentário geral: visível a outros ouvintes logados. Para compartilhar só com amigos aceitos, use Amigos.</p>
+              <button id="socialCommentsSubmitBtn" class="primary" type="button">Publicar comentário</button>
+            </div>
+          </div>
+          <div id="socialCommentsLoginPrompt" class="social-comments-login-prompt hidden">
+            <p id="socialCommentsLoginText" class="muted">Entre com Google ou Apple para identificar sua participação e editar seus comentários. Depois do login, você volta à conversa desta faixa. Ouvir continua disponível sem conta.</p>
+            <button id="socialCommentsLoginBtn" class="primary" type="button">Entrar para participar</button>
+          </div>
+          <p id="socialCommentsStatus" class="muted social-comments-status" role="status" aria-live="polite"></p>
+          <div id="socialCommentsList" class="social-comments-list"></div>
+        </article>
+    </dialog>
+    <script defer src="user-profile.js?v=20261109weekly3"></script>
+    <script defer src="privacy-requests.js?v=20260922privacy1"></script>
+    <script defer src="catalog-runtime.min.js?v=20261116houseopening"></script>
     <script defer src="daily-djs.js?v=20260911sonicstart1"></script>
     <script defer src="daily-djs-ui.js?v=20260911sonicstart1"></script>
     <script defer src="daily-radar.js?v=20260911sonicstart1"></script>
     <script defer src="daily-radar-ui.js?v=20260917radaricons1"></script>
-    <script defer src="app.min.js?v=20260911universal1"></script>
+    <script defer src="friends.js?v=20261110trust2"></script>
+    <script defer src="weekly-recommends.js?v=20261116weekly4"></script>
+    <script defer src="discovery-experience.js?v=20261130production1"></script>
+    <script defer src="app.min.js?v=20261130production1"></script>
   </body>
 </html>
