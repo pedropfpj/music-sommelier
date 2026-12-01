@@ -179,6 +179,7 @@ const SONIC_UNIVERSAL_MUSIC = typeof globalThis !== "undefined"
 const SONIC_MULTI_UNIVERSE_UI_ENABLED = typeof window !== "undefined" && window.SONIC_MULTI_UNIVERSE_UI_ENABLED === true;
 
 function musicUniverseOfStyle(style = "", fallback = "electronic") {
+  if (["rock", "punk", "new_wave"].includes(String(style).trim().toLowerCase())) return "rock_metal";
   const normalizedStyle = SONIC_UNIVERSAL_MUSIC?.normalizeKey
     ? SONIC_UNIVERSAL_MUSIC.normalizeKey(style)
     : String(style || "").trim().toLowerCase();
@@ -4796,7 +4797,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261110-reviewed-v26";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261201-rock-wave-v1";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const REVIEWED_STYLE_CATALOG_PATHS = {
@@ -4847,7 +4848,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261130production1";
+const SONIC_APP_BUILD_ID = "20261201rockwave1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10731,7 +10732,7 @@ const STYLE_FAMILY_DISCOVERY_BRIDGES = {
     "jungle"
   ]
 };
-const SWIPE_FULL_STYLE_COVERAGE_LIMIT = 169;
+const SWIPE_FULL_STYLE_COVERAGE_LIMIT = 172;
 const SWIPE_LEARNING_MILESTONES = [10, 20, 30];
 const BACKGROUND_WARMUP_STYLE_LIMIT = 4;
 let trackInsightCache = new Map();
@@ -19128,6 +19129,10 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
     const reviewedProof = sourceTag === `dataset_local_runtime_${style}`
       ? reviewedStyleCatalogs.get(style)?.records.get(rawRow.recording_id) : null;
     const reviewed = reviewedProof && reviewedCatalogRowMatches(rawRow, reviewedProof);
+    // New styles require their bound, reviewed recording metadata. Core loading
+    // and native builds must not import an unverified generic substitute.
+    if (["rock", "punk", "new_wave"].includes(style) && !reviewed) return;
+    if (rawRow.source === "web_rock_wave_v1_20261201" && !reviewed) return;
     const label = pickDatasetValue(fields, ["label", "record_label", "release_label", "album", "imprint"]);
     const country = pickDatasetValue(fields, ["country", "origin_country", "artist_country", "pais", "nacionalidade"]);
     const area = pickDatasetValue(fields, ["city", "origin_city", "state", "region", "area", "cidade"]);
@@ -22994,6 +22999,7 @@ function resolveTrackDurationSeconds(track) {
 
 function isTrackEligibleForRecommendation(track) {
   if (!track) return false;
+  if (["rock", "punk", "new_wave"].includes(track.style) && (isNativeAppRuntime() || isAppStoreRuntimeMode() || !reviewedCatalogRecording(track))) return false;
   if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
     return Boolean(authorizedPreviewUrl(track)) && !trackBlockedForStyle(track.style, track);
   }
@@ -25107,6 +25113,7 @@ function familyLabelByValue(family = "") {
 }
 
 function styleBpmShortLabel(style = "") {
+  if (["rock", "punk", "new_wave"].includes(style)) return "";
   const rule = STYLE_BPM_RULES[style];
   if (!rule) return t("bpm");
   const min = Number(rule.min) || 0;
@@ -25159,7 +25166,7 @@ function renderSwipeStyleRail() {
     ? allStyles.filter(style => {
       const name = swipeStyleSearchKey(styleLabelByValue(style));
       const key = swipeStyleSearchKey(style);
-      return terms.every(term => name.includes(term) || key.includes(term));
+      return terms.every(term => name.includes(term) || key.includes(term) || name.replace(/ /g, "").includes(term.replace(/ /g, "")));
     })
     : swipeDiscoveryRailStyles();
   const focusedStyle = swipeStyleRail.contains(document.activeElement)
@@ -28982,6 +28989,7 @@ function styleInfoSummaryByLanguage(style) {
 }
 
 function styleBpmInfoText(style) {
+  if (["rock", "punk", "new_wave"].includes(style)) return sonicTinyCopy("BPM não informado nesta seleção.", "BPM is not supplied for this selection.", "Esta selección no informa el BPM.");
   const bpm = STYLE_BPM_RULES[style];
   if (!bpm || !Number.isFinite(bpm.min) || !Number.isFinite(bpm.max)) {
     return `${t("styleInfoBpmLabel")}: -`;
@@ -61470,13 +61478,14 @@ function renderFriendsPlaybackNotice() {
 
 function friendsTrackSnapshot(track = currentRecommendation) {
   if (!track?.artist || !track?.song || !Object.hasOwn(STYLE_BPM_RULES, track.style)) return null;
-  const sourceCandidates = [track.bandcampTrackUrl, track.spotifyTrackUrl, track.youtubeTrackUrl, track.soundcloudTrackUrl];
-  if (/^\d+$/.test(String(track.deezerTrackId || ""))) sourceCandidates.unshift(`https://www.deezer.com/track/${track.deezerTrackId}`);
+  const sourceCandidates = [appleMusicRecordingLink(track), track.bandcampTrackUrl, track.spotifyTrackUrl, track.youtubeTrackUrl, track.soundcloudTrackUrl];
+  if (!sourceCandidates[0] && /^\d+$/.test(String(track.deezerTrackId || ""))) sourceCandidates.unshift(`https://www.deezer.com/track/${track.deezerTrackId}`);
   const stableSource = sourceCandidates.find(value => {
     try {
       const url = new URL(value);
       if (url.protocol !== "https:" || url.username || url.password) return false;
-      return (url.hostname.endsWith(".bandcamp.com") && /^\/track\/[^/]+\/?$/.test(url.pathname)) ||
+      return (url.hostname === "music.apple.com" && /^\/[a-z]{2}\/(?:album|song)\//.test(url.pathname)) ||
+        (url.hostname.endsWith(".bandcamp.com") && /^\/track\/[^/]+\/?$/.test(url.pathname)) ||
         (url.hostname === "www.deezer.com" && /^\/track\/\d+$/.test(url.pathname)) ||
         (url.hostname === "open.spotify.com" && /^\/track\/[a-zA-Z0-9]+$/.test(url.pathname)) ||
         (["www.youtube.com", "youtube.com"].includes(url.hostname) && url.pathname === "/watch" && /^[a-zA-Z0-9_-]{11}$/.test(url.searchParams.get("v") || "")) ||
@@ -61488,13 +61497,13 @@ function friendsTrackSnapshot(track = currentRecommendation) {
   if (stableSource) {
     const source = new URL(stableSource);
     if (source.hostname.endsWith(".bandcamp.com") || ["soundcloud.com", "www.soundcloud.com"].includes(source.hostname)) source.pathname = source.pathname.replace(/\/$/, "");
-    const videoId = source.searchParams.get("v");
-    source.search = ["youtube.com", "www.youtube.com"].includes(source.hostname) ? new URLSearchParams({ v: videoId }).toString() : "";
+    const videoId = source.searchParams.get("v"), appleId = source.searchParams.get("i");
+    source.search = ["youtube.com", "www.youtube.com"].includes(source.hostname) ? new URLSearchParams({ v: videoId }).toString() : source.hostname === "music.apple.com" && appleId ? new URLSearchParams({ i: appleId }).toString() : "";
     source.hash = ""; url = source.href;
   } else if (key.length <= 300) {
     try { url = window.SonicDiscoveryExperience?.buildTrackLink({ key, style: track.style, language: currentLanguage }) || ""; } catch (_) {}
   }
-  return { artist: String(track.artist).slice(0, 160), title: String(track.song).slice(0, 220), style: track.style, catalogId: key, ...(url ? { url } : {}) };
+  return { artist: String(track.artist).slice(0, 160), title: String(track.song).slice(0, 220), style: track.style, catalogId: trackAppleRecordingId(track) ? `apple_music:${trackAppleRecordingId(track)}` : key, ...(url ? { url } : {}) };
 }
 
 function saveFriendsEntry(entry) {
@@ -61782,11 +61791,13 @@ function weeklyExactMetadataMatch(track, match) {
 async function resolveWeeklyEditionCatalogTrack(item, isCurrent) {
   const requestedKey = recommendationTrackKey({ artist: item.artist, song: item.title });
   const sourceId = String(item.url || "").match(/^https:\/\/www\.deezer\.com\/track\/(\d+)$/)?.[1] || "";
+  const appleSource = (() => { try { const url = new URL(item.url); return url.hostname === "music.apple.com" ? url.searchParams.get("i") || url.pathname.split("/").at(-1) : ""; } catch (_) { return ""; } })();
+  const appleId = /^[1-9]\d{0,19}$/.test(appleSource) ? appleSource : "";
   const resolve = () => [...CURATED_FRIENDLY_OPENING_TRACKS, ...catalog].find(candidate => {
     if (!candidate || candidate.style !== item.style || recommendationTrackKey(candidate) !== requestedKey ||
       normalize(candidate.artist) !== normalize(item.artist) || normalize(candidate.song) !== normalize(item.title)) return false;
     const candidateId = String(candidate.deezerTrackId || catalogTrackMetadataText(candidate, "deezer_track_id") || "");
-    return !sourceId || !candidateId || sourceId === candidateId;
+    return (!sourceId || !candidateId || sourceId === candidateId) && (!appleId || trackAppleRecordingId(candidate) === appleId);
   });
   let original = resolve();
   if (!original) {
@@ -61802,6 +61813,7 @@ async function resolveWeeklyEditionCatalogTrack(item, isCurrent) {
     ? { ...original, previewCandidates: [...(original.previewCandidates || [])], artistPreviewFallback: null }
     : { artist: item.artist, song: item.title, style: item.style, label: "", bpm: "", energy: "unknown", vocals: "unknown", context: [], vibe: "", source: "weekly_archive_exact_v1", previewCandidates: [], artistPreviewFallback: null };
   if (sourceId) track.deezerTrackId = sourceId;
+  if (appleId) track.catalogMetadata = { ...(track.catalogMetadata || {}), recording_id: `apple_music:${appleId}`, source_url: item.url };
   return track;
 }
 
@@ -69723,8 +69735,45 @@ function scheduleLocalBootCatalogHydration() {
   });
 }
 
+// Reuse the ordinary selector, reviewed-catalog loader, filters and player.
+// Native builds retain their current selector and reviewed-style paths.
+function configureWebRockWaveDiscovery() {
+  if (isNativeAppRuntime() || isAppStoreRuntimeMode() || !styleEl) return;
+  Object.assign(STYLE_TO_FAMILY, { rock: "rock", punk: "rock", new_wave: "rock" });
+  // Broad bounds are a filter domain, not estimated tempos for these recordings.
+  Object.assign(STYLE_BPM_RULES, { rock: { min: 0, max: 300 }, punk: { min: 0, max: 300 }, new_wave: { min: 0, max: 300 } });
+  Object.assign(DATASET_STYLE_ALIASES, { punkrock: "punk", punk_rock: "punk", newwave: "new_wave", darkwave: "darkwave", dark_wave: "darkwave" });
+  Object.assign(REVIEWED_STYLE_CATALOG_PATHS, {
+    rock: "data/rock-web-reviewed-recordings.json",
+    punk: "data/punk-web-reviewed-recordings.json",
+    new_wave: "data/new-wave-web-reviewed-recordings.json",
+    darkwave: "data/darkwave-web-reviewed-recordings.json"
+  });
+  Object.assign(STYLE_SEARCH_TERMS, { rock: "rock", punk: "punk rock", new_wave: "new wave" });
+  const descriptions = {
+    pt: { rock: "Guitarras em primeiro plano, do rock alternativo ao indie e à psicodelia.", punk: "Guitarras diretas, urgência e energia: descobertas do punk rock.", new_wave: "Guitarras e sintetizadores se encontram em canções de New Wave.", darkwave: "A face sombria do pós-punk: baixo, sintetizadores e atmosferas melancólicas." },
+    en: { rock: "Guitar-led discoveries across alternative, indie and psychedelic rock.", punk: "Direct guitars, urgency and energy: discoveries from punk rock.", new_wave: "Guitars and synthesizers meet in New Wave songs.", darkwave: "The darker side of post-punk: bass, synthesizers and melancholic atmospheres." },
+    es: { rock: "Guitarras en primer plano, del rock alternativo al indie y la psicodelia.", punk: "Guitarras directas, urgencia y energía: descubrimientos del punk rock.", new_wave: "Guitarras y sintetizadores se encuentran en canciones de New Wave.", darkwave: "El lado oscuro del post-punk: bajo, sintetizadores y atmósferas melancólicas." }
+  };
+  for (const language of ["pt", "en", "es"]) {
+    Object.assign(STYLE_HUMAN_INFO[language], descriptions[language]);
+    STYLE_FAMILY_INFO[language].rock = descriptions[language].rock;
+  }
+  if (!styleEl.querySelector('[data-web-rock-wave]')) {
+    const group = document.createElement("optgroup");
+    group.dataset.webRockWave = "true"; group.label = "Rock / Wave";
+    for (const [key, label] of [["rock", "Rock"], ["punk", "Punk Rock"], ["new_wave", "New Wave"], ["darkwave", "Dark Wave"]]) {
+      const option = Array.from(styleEl.options).find(item => item.value === key) || document.createElement("option");
+      option.value = key; option.textContent = label; group.append(option);
+    }
+    styleEl.insertBefore(group, styleEl.querySelector("optgroup"));
+    SWIPE_DISCOVERY_STYLE_DECK.splice(2, 0, "rock", "punk", "new_wave");
+  }
+}
+
 async function bootSonicSearch() {
   if (freshTestResetPending) return;
+  configureWebRockWaveDiscovery();
   loadDynamicCatalogCache();
   void loadAuthorizedPreviewCatalog();
   void ensureOpeningRotationSlot();

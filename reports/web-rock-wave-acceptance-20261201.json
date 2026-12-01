@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-01",
+  "checkedAt": "2026-12-01T10:20:20.175896+00:00",
+  "branch": "codex/web-rock-wave-preview-20261201",
+  "base": "cca9cd03",
+  "originMain": "88c93cad96d5d0a6fca071386156b73224db2c68",
+  "preview": "http://127.0.0.1:8803/__lab",
+  "preservedSocialPreview": {
+    "url": "http://127.0.0.1:8802/__lab",
+    "commit": "cca9cd03",
+    "report": "reports/friend-messages-acceptance-20261201.json",
+    "unchanged": true
+  },
+  "featureAcceptancePassed": true,
+  "allRepositoryChecksGreen": false,
+  "providerVerification": {
+    "report": "reports/web-rock-wave-provider-verification-20261201.json",
+    "originalAudio": true,
+    "decodedRecordings": 93,
+    "styles": {
+      "rock": {
+        "count": 27,
+        "artists": 16
+      },
+      "punk": {
+        "count": 24,
+        "artists": 24
+      },
+      "new_wave": {
+        "count": 18,
+        "artists": 18
+      },
+      "darkwave": {
+        "count": 24,
+        "artists": 22
+      }
+    },
+    "excluded": []
+  },
+  "fullApplication": {
+    "report": "reports/web-rock-wave-app-acceptance-20261201.json",
+    "passed": true,
+    "originalAudioSamples": 10,
+    "checks": [
+      "normal searchable style selector",
+      "two distinct original-audio samples per style",
+      "provider-bound recording proof",
+      "preference persistence",
+      "PT/EN/ES",
+      "unknown BPM denied by strict filters",
+      "electronic options/catalog and real House playback preserved",
+      "private share with exact Apple recording ID",
+      "393 and 1440px layouts",
+      "native selector unchanged"
+    ]
+  },
+  "regressions": [
+    {
+      "test": "friend-messages",
+      "code": 0,
+      "output": "Private messages passed: real handlers/PostgreSQL, accepted-only access, outsiders/forged authors denied, exact track DTO, concurrent retries, moderation, pagination, persistence, deletion, removal/block revocation and RLS/RPC denial.\n"
+    },
+    {
+      "test": "friends-app-bridge",
+      "code": 0,
+      "output": "Friends app bridge passed: authenticated body-only capabilities, stale-account guards, explicit draft, private note isolation, fresh post authorization and truthful exact-media acknowledgement.\n"
+    },
+    {
+      "test": "universal-music-foundation",
+      "code": 0,
+      "output": "Universal music foundation test passed: 13 universes, Sonic DNA v2, secure catalog gate, and web/iPhone parity.\n"
+    },
+    {
+      "test": "rock-preview",
+      "code": 0,
+      "output": "Rock preview passed: 45 recordings, 6 styles, 100 complete no-repeat rounds, artist diversity, explicit restart, profile isolation, storage failure, unsafe URL rejection and balanced core selection.\n"
+    },
+    {
+      "test": "discovery-experience",
+      "code": 0,
+      "output": "Discovery experience passed: accented search, multi-term match, localized style search, stable saved data, replay, profile isolation and tab isolation.\n"
+    },
+    {
+      "test": "discovery-filter-summary",
+      "code": 0,
+      "output": "{\"engine\":\"chromium\",\"passed\":true,\"checks\":[\"five active filters\",\"remove only one\",\"preserved playing source and learned history\",\"next-action preferences aligned\",\"reload persistence\",\"profile isolation\",\"both clear actions preserve learning\",\"PT/EN/ES\",\"320/393/1440 touch targets\"],\"media\":\"generated test tone; not catalog coverage\"}\n"
+    },
+    {
+      "test": "recommendation-safety",
+      "code": 0,
+      "output": "Recommendation safety contract passed: manual subgenres and rejection history are hard constraints.\n"
+    },
+    {
+      "test": "recording-identity",
+      "code": 0,
+      "output": "Recording identity passed: title collisions, legacy migration, persistence, distinct mixes, profiles, collaboration credits, joint acts, and exhaustion.\nPrimary CTA passed: explicit style exhaustion stays filtered; unfiltered discovery stays exploratory.\n",
+      "fixtureRepair": "Loads current tempo helper and label-memory hook; identity assertions retained"
+    },
+    {
+      "test": "weekly-preview-preparation",
+      "code": 0,
+      "output": "Weekly preview preparation passed: browser-decoded exact audio, expired/dead URL recovery, strict version identity, retry/cache, bounded workers, canceled profiles, and presentation only after media readiness.\n"
+    },
+    {
+      "test": "filtered-search-budget",
+      "code": 0,
+      "output": "Filtered search passed: 7 hung provider attempts share 8000ms; previous card retained.\n"
+    },
+    {
+      "test": "friends-full-app",
+      "code": 0,
+      "output": "CHECK full app guest entry\nCHECK real Profile navigation\nCHECK More access and return\nCHECK authenticated root transport\nCHECK explicit friends alias\nCHECK request and acceptance\nCHECK chosen recording share and draft continuity\nCHECK fresh authorized Friends Listen → Discover, real decoded WAV readiness/progress and unplayable failure\nCHECK third-account direct post denial\nCHECK new-document OAuth and same-document invitation return\nPASS full app Friends: guest/navigation, explicit identity/request/accept/share, draft continuity, exact Listen → Discover with decoded fixture WAV and safe unplayable failure, private post denial, invitation login return and responsive screens. Real handler + PGlite; local auth/media fixtures; no production calls or writes.\n"
+    },
+    {
+      "test": "friend-messages-full-app",
+      "code": 0,
+      "output": "CHECK Profile, public search privacy, decline, new request and acceptance\nCHECK private text, reply, persisted delivery and lost-response retry without duplication\nCHECK Discover → friend picker → private exact recording → actual player audio; safe unavailable fallback\nPASS full app private conversations, requests, sending discovered music, exact player path, access denial, retry and responsive/account isolation.\n"
+    },
+    {
+      "test": "web-discovery-continuity-browser",
+      "command": [
+        "node",
+        "scripts/test-web-discovery-continuity-browser.mjs",
+        "chromium",
+        "http://127.0.0.1:8803/",
+        "tab",
+        "desktop"
+      ],
+      "code": 0,
+      "output": "{\"engine\":\"chromium\",\"profile\":\"desktop\",\"scenario\":\"tab\",\"build\":\"20261201rockwave1\",\"initial\":{\"tab\":\"discover\",\"key\":\"midsiderraulzito\",\"status\":\"Tocando prévia.\",\"time\":20,\"ownedSource\":true,\"playing\":true,\"paused\":false,\"token\":2,\"recoveryToken\":1,\"recoveryBusy\":false,\"delayedProbe\":false,\"probeFinished\":false},\"before\":{\"tab\":\"discover\",\"key\":\"pragmatix  grooveboxgame on\",\"status\":\"Procurando um preview tocável...\",\"time\":0,\"ownedSource\":false,\"playing\":false,\"paused\":true,\"token\":3,\"recoveryToken\":1,\"recoveryBusy\":false,\"delayedProbe\":true,\"probeFinished\":false},\"left\":{\"tab\":\"news\",\"key\":\"pragmatix  grooveboxgame on\",\"status\":\"Prévia indisponível aqui. Use as plataformas para ouvir.\",\"time\":0,\"ownedSource\":false,\"playing\":false,\"paused\":true,\"token\":3,\"recoveryToken\":2,\"recoveryBusy\":false,\"delayedProbe\":true,\"probeFinished\":false},\"after\":{\"tab\":\"news\",\"key\":\"pragmatix  grooveboxgame on\",\"status\":\"Prévia pronta. Dê play para ouvir.\",\"time\":0,\"ownedSource\":true,\"playing\":false,\"paused\":true,\"token\":3,\"recoveryToken\":2,\"recoveryBusy\":false,\"delayedProbe\":false,\"probeFinished\":true},\"returned\":{\"tab\":\"discover\",\"key\":\"pragmatix  grooveboxgame on\",\"status\":\"Prévia pronta. Dê play para ouvir.\",\"time\":0,\"ownedSource\":true,\"playing\":false,\"paused\":true,\"token\":3,\"recoveryToken\":2,\"recoveryBusy\":false,\"delayedProbe\":false,\"probeFinished\":true},\"resumed\":{\"tab\":\"discover\",\"key\":\"pragmatix  grooveboxgame on\",\"status\":\"Tocando prévia.\",\"time\":24,\"ownedSource\":true,\"playing\":true,\"paused\":false,\"token\":3,\"recoveryToken\":2,\"recoveryBusy\":false,\"delayedProbe\":false,\"probeFinished\":true}}\n"
+    }
+  ],
+  "knownBaselineFailure": {
+    "test": "reviewed-recording-catalog",
+    "code": 1,
+    "output": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Ready Apple routes ship in the core before remote enrichment\n    at file:///Users/pedrofreire/.codex/worktrees/sonic-web-styles-20261201/scripts/test-reviewed-recording-catalog.mjs:177:10 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v24.22.3\n",
+    "baselineCommit": "cca9cd03",
+    "reproducedOnBaseline": true,
+    "assertion": "Ready Apple routes ship in the core before remote enrichment",
+    "location": "scripts/test-reviewed-recording-catalog.mjs:177",
+    "unchangedElectronicCore": {
+      "full_on_night": {
+        "identical": true,
+        "records": 12
+      },
+      "house": {
+        "identical": true,
+        "records": 12
+      },
+      "big_beat": {
+        "identical": true,
+        "records": 12
+      }
+    }
+  },
+  "build": {
+    "passed": true,
+    "command": "node scripts/build-web-assets.mjs",
+    "appBundleSha256": "e2587b3c1b2dc73c1d957d13fc6f68fb0c9c254415829ee6107e5a9a79953eb7",
+    "runtimeRecords": 2064,
+    "runtimeCoreOnly": true
+  },
+  "syntaxAndDiffCheckPassed": true,
+  "previewHealth": {
+    "social": 200,
+    "styles": 200,
+    "fictitiousAccounts": [
+      "Ana",
+      "Bia",
+      "Caio"
+    ]
+  },
+  "limits": [
+    "Local loopback previews, no public hosting or production deployment",
+    "Real handlers and persistent PGlite; Auth and moderation Storage simulated",
+    "Remote Supabase/PostgREST/OAuth/Storage not exercised",
+    "Original audio checked for this 93-recording selection and live UI samples; not every track in the complete catalog",
+    "Provider availability can change",
+    "Native selector gating checked in browser; no native build or device test",
+    "One catalog assertion already fails on the unchanged social baseline"
+  ]
+}

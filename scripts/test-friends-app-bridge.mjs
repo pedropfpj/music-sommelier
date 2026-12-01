@@ -23,6 +23,7 @@ function fixture() {
     ensureFreshSocialSession: async () => {}, currentApiAccessToken: async () => 'fixture-bearer',
     resolveAppApiUrl: path => path,
     fetchWithTimeout: async (url, options, timeout) => { calls.push(['fetch', url, options, timeout]); return { ok: true, json: async () => ({ ok: true }) }; },
+    appleMusicRecordingLink: () => "", trackAppleRecordingId: () => "",
     STYLE_BPM_RULES: { house: {} }, recommendationTrackKey: t => `${t.artist}::${t.song}`,
     ensureSocialMvpReady: async () => {}, authHasOnlineSession: () => true, ensureOnlineSocialUserSession() {},
     activeTab: 'friends', currentActiveAppTabName: () => c.activeTab, friendsController: { open: async options => calls.push(['open', options]) },
@@ -98,6 +99,12 @@ function fixture() {
   assert.equal(c.readFriendsEntry().accountId, 'account-a');
   assert.equal(c.friendsTrackSnapshot({ artist: 'Artist', song: 'Track', style: 'house', soundcloudTrackUrl: 'https://soundcloud.com/artist/recording/?context=private' }).url, 'https://soundcloud.com/artist/recording');
   assert.equal(c.friendsTrackSnapshot({ artist: 'Artist', song: 'Track', style: 'house', bandcampTrackUrl: 'https://label.bandcamp.com/track/recording/' }).url, 'https://label.bandcamp.com/track/recording');
+  c.appleMusicRecordingLink = () => 'https://music.apple.com/br/album/exact-recording/123?i=456';
+  c.trackAppleRecordingId = () => '456';
+  delete c.currentRecommendation.deezerTrackId;
+  const apple = plain(c.friendsTrackSnapshot());
+  assert.equal(apple.url, 'https://music.apple.com/br/album/exact-recording/123?i=456');
+  assert.equal(apple.catalogId, 'apple_music:456');
 }
 const post = { id: 'post-fixture', text: 'PRIVATE NOTE MUST STAY IN FRIENDS', track: { artist: 'Exact Artist', title: 'Exact Track', style: 'house' } };
 {

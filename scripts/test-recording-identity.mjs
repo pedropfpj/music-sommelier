@@ -71,7 +71,7 @@ const ctx = {
   window: { SonicDiscoveryExperience: require("../discovery-experience.js") }, URL, catalogRecordingPlayback: new WeakMap(),
   seenTrackKeysMemory: new Set(), seenRecordingIdsMemory: new Set(), knownTrackTitlesMemory: new Set(), dislikedTrackHistory: [],
   catalog: [], CURATED_FRIENDLY_OPENING_TRACKS: [],
-  registerSeenArtist() {}, rememberRecentlyPresentedArtist() {}, saveProgress() {}, clearRecommendationRecovery() {},
+  registerSeenArtist() {}, rememberRecentlyPresentedArtist() {}, rememberRecentlyPresentedLabel() {}, saveProgress() {}, clearRecommendationRecovery() {},
   reviewedCatalogRecording: () => null,
   anonymousTrackWasRecentlyExposed: () => false,
   trackFromRecommendationKey: () => null, normalizeInlineText: value => String(value || '').trim(),
@@ -82,7 +82,7 @@ const names = ['normalize', 'normalizeTitle', 'strictTitleMatch', 'recommendatio
   'portableCatalogRecordingId', 'catalogTrackRecordingIds', 'catalogTrackMetadata', 'reviewedCatalogHttpsUrl', 'extractYouTubeVideoId',
   'recordingIdentityKeys', 'rememberRecordingIdentity', 'migrateExplicitKnownTrackTitles',
   'trackMatchesKnownTitle', 'trackBlockedByKnownSignals', 'markRecommendationPresented',
-  'likedTrackKeyFromEntry', 'likedTrackHistoryEntry', 'canonicalArtistIdentity', 'artistMatchKey',
+  'likedTrackKeyFromEntry', 'tempoAffinityExactBpm', 'likedTrackHistoryEntry', 'canonicalArtistIdentity', 'artistMatchKey',
   'artistCreditComponents', 'artistMatchingKeys', 'addArtistKeysToSet', 'artistSetHasMatch',
   'artistsShareIdentity', 'parseKnownArtists'];
 vm.createContext(ctx);

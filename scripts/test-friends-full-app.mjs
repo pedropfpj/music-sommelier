@@ -51,7 +51,7 @@ async function newPage() {
       const requested = request.postDataJSON();
       const exact = selectedRecording && requested.artist === selectedRecording.artist && requested.song === selectedRecording.title;
       if (exact) metadataLookups.push({ page: pages.indexOf(page), artist: requested.artist, title: requested.song, mode: mediaMode });
-      return route.fulfill({ json: { best: exact ? { artist: requested.artist, song: requested.song, previewUrl: `https://friends-audio.fixture.test/${mediaMode === 'ready' ? 'ready' : 'unavailable'}.wav` } : null } });
+      return route.fulfill({ json: { best: exact ? { artist: requested.artist, song: requested.song, ...(requested.itunesTrackId ? { id: requested.itunesTrackId, source: 'itunes' } : {}), previewUrl: `https://friends-audio.fixture.test/${mediaMode === 'ready' ? 'ready' : 'unavailable'}.wav` } : null } });
     }
     const api = url.pathname.startsWith('/api/');
     const labProtocol = url.origin === lab.origin;

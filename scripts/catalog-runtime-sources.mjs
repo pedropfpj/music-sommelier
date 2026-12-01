@@ -6,6 +6,7 @@ export const FULL_ON_NIGHT_PUBLISHER_SOURCES = [
 export const HOUSE_OPENING_SOURCE = "house_opening_editorial_v31_20261110";
 
 export const CATALOG_RUNTIME_SOURCE_FILES = Array.from(new Set([
+  "data/web-rock-wave-recordings-v1.json",
   "data/electronic_editorial_recordings_v26_20261110.csv",
   "data/full_on_night_recordings_v26_20261110.csv",
   ...FULL_ON_NIGHT_PUBLISHER_SOURCES.map(source => `data/${source}.csv`),
