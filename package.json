@@ -93,6 +93,8 @@
     "preview:social-profiles": "node scripts/social-profile-lab.mjs",
     "test:social-profiles:remote": "node scripts/test-social-profiles-remote.mjs",
     "preview:social-staging": "node scripts/social-staging-runtime.mjs",
+    "preview:friend-messages": "node scripts/friend-messages-preview.mjs",
+    "test:friend-messages": "node scripts/test-friend-messages.mjs && node scripts/test-friend-messages-full-app.mjs",
     "test:friends": "node scripts/test-friends-integration.mjs && node scripts/test-private-friendship-security.mjs && node scripts/test-friends-budget-isolation.mjs && node scripts/test-friends-app-bridge.mjs && node scripts/test-friends-ui.mjs && node scripts/test-friends-full-app.mjs"
   },
   "dependencies": {

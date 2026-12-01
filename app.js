@@ -20112,7 +20112,9 @@ function normalizePreviewUrl(value = "") {
   if (!/^https?:\/\//i.test(raw)) return "";
   try {
     const parsed = new URL(raw);
-    if (parsed.protocol === "http:") parsed.protocol = "https:";
+    // Keep same-origin loopback media usable in the local development preview.
+    const localPreview = ["localhost", "127.0.0.1", "[::1]"].includes(parsed.hostname) && parsed.origin === window.location.origin;
+    if (parsed.protocol === "http:" && !localPreview) parsed.protocol = "https:";
     const normalized = parsed.toString();
     return previewUrlIsExpired(normalized) ? "" : normalized;
   } catch (_err) {
@@ -26056,7 +26058,7 @@ const I18N = {
     socialCommentsReport: "Denunciar",
     socialCommentsBlockUser: "Bloquear usuário",
     socialCommentsReportConfirm: "Denunciar este comentário para a moderação do Sonic Search?",
-    socialCommentsBlockConfirm: "Bloquear este usuário? A amizade será removida, as descobertas entre vocês ficarão indisponíveis e os comentários dele serão ocultados.",
+    socialCommentsBlockConfirm: "Bloquear este usuário? A amizade será removida, a conversa e suas mensagens serão removidas, as descobertas entre vocês ficarão indisponíveis e os comentários dele serão ocultados.",
     socialCommentsReported: "Denúncia enviada à moderação.",
     socialCommentsBlocked: "Usuário bloqueado. Os comentários dele foram ocultados.",
     socialCommentsReportFailed: "Não foi possível enviar a denúncia agora.",
@@ -26991,7 +26993,7 @@ const I18N = {
     socialCommentsReport: "Report",
     socialCommentsBlockUser: "Block user",
     socialCommentsReportConfirm: "Report this comment to Sonic Search moderation?",
-    socialCommentsBlockConfirm: "Block this user? This removes the friendship, revokes shared discoveries between you and hides their comments.",
+    socialCommentsBlockConfirm: "Block this user? This removes the friendship and its messages, revokes shared discoveries between you and hides their comments.",
     socialCommentsReported: "Report sent to moderation.",
     socialCommentsBlocked: "User blocked. Their comments are now hidden.",
     socialCommentsReportFailed: "The report could not be sent right now.",
@@ -27926,7 +27928,7 @@ const I18N = {
     socialCommentsReport: "Denunciar",
     socialCommentsBlockUser: "Bloquear usuario",
     socialCommentsReportConfirm: "¿Denunciar este comentario a la moderación de Sonic Search?",
-    socialCommentsBlockConfirm: "¿Bloquear a este usuario? Se eliminará la amistad, se revocarán los descubrimientos entre ustedes y se ocultarán sus comentarios.",
+    socialCommentsBlockConfirm: "¿Bloquear a este usuario? Se eliminarán la amistad y sus mensajes, se revocarán los descubrimientos entre ustedes y se ocultarán sus comentarios.",
     socialCommentsReported: "Denuncia enviada a moderación.",
     socialCommentsBlocked: "Usuario bloqueado. Sus comentarios quedaron ocultos.",
     socialCommentsReportFailed: "No fue posible enviar la denuncia ahora.",
@@ -29739,6 +29741,7 @@ function applyLanguage() {
   setText("[data-app-tab-target='friends']", t("tabFriends"));
   setText("#profileFriendsBtn", sonicTinyCopy("Amigos e descobertas", "Friends and discoveries", "Amigos y descubrimientos"));
   setText("#profileMoreBtn", sonicTinyCopy("Mais opções", "More options", "Más opciones"));
+  setText("#sendTrackToFriendBtn", sonicTinyCopy("Enviar para amigo", "Send to a friend", "Enviar a un amigo"));
   setText("#shareTrackWithFriendsBtn", sonicTinyCopy("Compartilhar com amigos", "Share with friends", "Compartir con amigos"));
   setText("#friendsPlaybackBackBtn", sonicTinyCopy("Voltar aos Amigos", "Back to Friends", "Volver a Amigos"));
   friendsController?.refresh?.();
@@ -56939,6 +56942,11 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   const hasTrack = Boolean(track);
   const shareButton = document.getElementById("shareTrackBtn");
   if (shareButton) shareButton.disabled = !hasTrack;
+  const directShare = document.getElementById("sendTrackToFriendBtn");
+  if (directShare) {
+    directShare.disabled = !hasTrack;
+    directShare.hidden = !hasTrack || window.SonicReleaseFlags?.friendMessages !== true || isNativeAppRuntime() || isAppStoreRuntimeMode();
+  }
   const friendsShare = document.getElementById("shareTrackWithFriendsBtn");
   if (friendsShare) {
     friendsShare.disabled = !hasTrack;
@@ -61543,7 +61551,7 @@ async function requestFriendsApi({ action, method = "GET", ...data } = {}) {
   const request = { method, cache: "no-store", headers: { Accept: "application/json", Authorization: `Bearer ${token}` } };
   if (method === "GET") {
     url.searchParams.set("action", action || "overview");
-    ["q", "postId", "cursor"].forEach(key => { if (data[key] !== undefined) url.searchParams.set(key, String(data[key])); });
+    ["q", "postId", "cursor", "relationshipId", "messageId", "before"].forEach(key => { if (data[key] !== undefined) url.searchParams.set(key, String(data[key])); });
   } else {
     request.headers["Content-Type"] = "application/json";
     request.body = JSON.stringify({ ...data, action });
@@ -61568,7 +61576,7 @@ async function ensureFriendsReady() {
   const userId = socialState.session?.user?.id || "";
   const allowedEntry = entry && (!entry.accountId || entry.accountId === userId);
   if (entry?.accountId && userId && !allowedEntry) saveFriendsEntry(null);
-  const options = allowedEntry ? { inviteToken: entry.inviteToken, composeTrack: entry.composeTrack } : {};
+  const options = allowedEntry ? { inviteToken: entry.inviteToken, composeTrack: entry.composeTrack, directTrack: entry.directTrack } : {};
   const identity = friendsSessionKey();
   await friendsController.open(options);
   if (identity && identity === friendsSessionKey() && operation === friendsEntryOperation && pendingFriendsEntry === entry && allowedEntry && !entry.inviteToken) saveFriendsEntry(null);
@@ -61587,6 +61595,14 @@ async function shareCurrentTrackWithFriends() {
   setActiveAppTab("friends", { focusPanel: true });
 }
 
+async function sendCurrentTrackToFriend() {
+  if (window.SonicReleaseFlags?.friendMessages !== true) return;
+  const track = friendsTrackSnapshot();
+  if (!track) return;
+  saveFriendsEntry({ directTrack: track, accountId: socialState.session?.user?.id || "" });
+  setActiveAppTab("friends", { focusPanel: true });
+}
+
 async function openFriendsDiscovery(_track, post = {}) {
   if (!post.id || recommendationRunBusy || swipeFeedbackBusy || firstRecommendationBusy) return { ok: false, reason: "busy" };
   const identity = friendsSessionKey(), generation = recommendationSessionGeneration;
@@ -61596,10 +61612,12 @@ async function openFriendsDiscovery(_track, post = {}) {
   recommendationRunBusy = true;
   prepareExplicitPreviewAudio();
   try {
-    // Re-authorize the post at the moment of opening, after any friendship/block change.
-    const result = await requestFriendsApi({ action: "post", postId: post.id });
+    // Re-authorize the shared recording at opening, after any friendship/block change.
+    const result = await requestFriendsApi(post.privateMessage === true
+      ? { action: "message", relationshipId: post.relationshipId, messageId: post.id }
+      : { action: "post", postId: post.id });
     if (!stillCurrent()) return { ok: false, reason: "canceled" };
-    const item = { ...result.post?.track, id: `friends:${post.id}` };
+    const item = { ...(post.privateMessage === true ? result.message?.track : result.post?.track), id: `friends:${post.id}` };
     const prepared = await prepareWeeklyEditionTracks([item], { isCurrent: stillCurrent });
     const track = prepared.results?.[0]?.status === "playable" ? weeklyEditionPreviewCache.get(weeklyEditionItemKey(item))?.track : null;
     if (!stillCurrent()) return { ok: false, reason: "canceled" };
@@ -69862,6 +69880,7 @@ async function bootSonicSearch() {
     openLibrary: () => { trackBetaEvent("saved_library_opened", { count: likedTrackHistory.length }, { source: "library" }); setActiveAppTab("library", { focusPanel: true }); }
   });
   bind(document.getElementById("shareTrackBtn"), "click", () => void shareCatalogTrack(currentRecommendation, document.getElementById("shareTrackBtn")));
+  bind(document.getElementById("sendTrackToFriendBtn"), "click", () => void sendCurrentTrackToFriend());
   bind(document.getElementById("shareTrackWithFriendsBtn"), "click", () => void shareCurrentTrackWithFriends());
   bind(document.getElementById("profileFriendsBtn"), "click", () => setActiveAppTab("friends", { focusPanel: true }));
   bind(document.getElementById("profileMoreBtn"), "click", () => setActiveAppTab("more", { focusPanel: true }));

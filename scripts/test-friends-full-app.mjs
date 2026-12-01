@@ -32,6 +32,7 @@ for (let i = 0; i < sampleCount; i++) audioBytes.writeInt16LE(Math.round(Math.si
 const action = (page, name) => page.locator(`#friendsPanel [data-friends-action="${name}"]`).first();
 const pane = async (page, name) => { const button = action(page, name); if (await button.isVisible()) await button.click(); };
 async function tab(page, name) {
+  if (name === 'friends') { await tab(page,'profile'); await page.locator('#profileFriendsBtn').click(); return; }
   const target = page.locator(`#appTabBar [data-app-tab-target=${name}]`);
   const menu = page.locator('#appMenuBtn');
   if (await menu.isVisible() && await menu.getAttribute('aria-expanded') !== 'true') await menu.click();
@@ -72,7 +73,7 @@ async function enter(page, suffix = '') {
   await page.goto(`${preview.baseUrl}/?qa=1&lang=pt&recommendation=0&tab=friends${suffix}`, { waitUntil: 'domcontentloaded' });
   await page.waitForSelector('#friendsPanel[data-friends-mounted=true]');
   await page.waitForFunction(() => window.SonicReleaseFlags?.friends === true);
-  await page.locator('#appTabBar [data-app-tab-target=friends]').waitFor({ state: 'visible' });
+  await page.locator('#friendsPanel').waitFor({ state: 'visible' });
 }
 async function login(page, name) {
   await page.evaluate(session => { socialStoreSession(session); ensureOnlineSocialUserSession(); setActiveAppTab('friends'); }, lab.session(name));
@@ -92,7 +93,7 @@ try {
   console.log('CHECK full app guest entry');
   await ana.locator('#friendsPanel').getByRole('button', { name: 'Entrar na minha conta' }).waitFor();
   assert.equal(calls.length, 0, 'Guest entry performs no Friends reads or writes');
-  assert.deepEqual(await ana.locator('#appTabBar [data-primary-app-tab]:not([hidden])').allTextContents(), ['Descobrir', 'DJs', 'Jornal', 'Amigos', 'Perfil']);
+  assert.deepEqual(await ana.locator('#appTabBar [data-primary-app-tab]:not([hidden])').allTextContents(), ['Descobrir', 'Biblioteca', 'DJs', 'Jornal', 'Perfil']);
   await tab(ana, 'profile');
   console.log('CHECK real Profile navigation');
   await ana.locator('#profileMoreBtn').click();

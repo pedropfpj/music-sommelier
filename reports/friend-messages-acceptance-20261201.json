@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-01",
+  "base": "88c93cad96d5d0a6fca071386156b73224db2c68",
+  "branch": "codex/web-friends-preview-20261201",
+  "preview": "http://127.0.0.1:8802/__lab",
+  "environment": "Local fictional accounts only; real handlers and PGlite; Auth/Storage simulated; no production changes",
+  "serverIntegration": {
+    "passed": true,
+    "command": "node scripts/test-friend-messages.mjs",
+    "checks": [
+      "pending/crossed requests require explicit acceptance",
+      "two participants only; third-party and forged sender denied",
+      "unique retries and conflict fingerprints",
+      "deleted content never resurrected",
+      "pagination and restart persistence",
+      "block/remove revocation and new friendship isolation",
+      "moderation and text/track validation",
+      "direct SQL/RPC denied; restrictive RLS defeats permissive grant"
+    ]
+  },
+  "fullApplication": {
+    "passed": true,
+    "checks": [
+      "Profile search, decline, accept",
+      "text and replies",
+      "lost response retry idempotency",
+      "explicit recipient and track selection",
+      "draft continuity",
+      "exact playback with decoded fixture WAV",
+      "unavailable audio preserves discovery",
+      "no private text in public comments",
+      "third-party denied",
+      "account switch clears private state",
+      "375 and 1440px no overflow"
+    ],
+    "mediaEvidence": {
+      "readyState": 4,
+      "duration": 8,
+      "currentTime": 0.205107,
+      "source": "https://friends-audio.fixture.test/ready.wav"
+    },
+    "calls": [
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "ana"
+      },
+      {
+        "method": "POST",
+        "action": "settings",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "bia"
+      },
+      {
+        "method": "POST",
+        "action": "settings",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "search",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "search",
+        "account": "ana"
+      },
+      {
+        "method": "POST",
+        "action": "request",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "search",
+        "account": "ana"
+      },
+      {
+        "method": "POST",
+        "action": "respond",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "search",
+        "account": "ana"
+      },
+      {
+        "method": "POST",
+        "action": "request",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "search",
+        "account": "ana"
+      },
+      {
+        "method": "POST",
+        "action": "respond",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "conversation",
+        "account": "ana"
+      },
+      {
+        "method": "POST",
+        "action": "send-message",
+        "account": "ana"
+      },
+      {
+        "method": "POST",
+        "action": "send-message",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "conversation",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "conversation",
+        "account": "bia"
+      },
+      {
+        "method": "POST",
+        "action": "send-message",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "conversation",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "conversation",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "conversation",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "ana"
+      },
+      {
+        "method": "POST",
+        "action": "send-message",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "conversation",
+        "account": "ana"
+      },
+      {
+        "method": "GET",
+        "action": "conversation",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "message",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "message",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "bia"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "caio"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "caio"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "caio"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "caio"
+      },
+      {
+        "method": "POST",
+        "action": "settings",
+        "account": "caio"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "caio"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "caio"
+      },
+      {
+        "method": "GET",
+        "action": "message",
+        "account": "caio"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "caio"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "caio"
+      },
+      {
+        "method": "GET",
+        "action": "overview",
+        "account": "caio"
+      },
+      {
+        "method": "GET",
+        "action": "feed",
+        "account": "caio"
+      }
+    ],
+    "errors": []
+  },
+  "localPreview": {
+    "passed": true,
+    "origin": "http://127.0.0.1:8802",
+    "auth": "simulated Auth via actual browser callback",
+    "transport": "real HTTP APIs and persistent PGlite; no browser interception",
+    "audio": {
+      "source": "http://127.0.0.1:8802/__lab-tone.wav",
+      "time": 0.652302,
+      "duration": 8
+    },
+    "errors": []
+  },
+  "regressions": [
+    {
+      "test": "friends-integration",
+      "code": 0,
+      "output": "{\"passed\":true,\"checks\":[\"real handlers + persistent PGlite + idempotent additive migration\",\"private opt-in search\",\"explicit consented alias; no OAuth/photo/history leakage\",\"invite preview is nonmutating/revocable/hashed\",\"mutual requests/accept/cancel/remove and stale retries\",\"friends-only feed and direct post reads\",\"durable explicit posts and owner-only deletion\",\"moderation authorization without email\",\"two-direction blocks and stale block versions\",\"service-only RPCs and restrictive RLS\"]}\n"
+    },
+    {
+      "test": "private-friendship-security",
+      "code": 0,
+      "output": "Private friendship security passed: service-only SQL/RPC, unchanged public profiles, explicit mutual acceptance, third-account denial, direct-post/feed revocation, block versions, retry tombstones and owner-only invite revocation. Fresh local PostgreSQL fixtures only.\n"
+    },
+    {
+      "test": "friends-budget-isolation",
+      "code": 0,
+      "output": "Friends budget isolation passed: friends browsing cannot consume comments allowance; both durable limits and account isolation remain enforced. Local fixture identities only.\n"
+    },
+    {
+      "test": "friends-app-bridge",
+      "code": 0,
+      "output": "Friends app bridge passed: authenticated body-only capabilities, stale-account guards, explicit draft, private note isolation, fresh post authorization and truthful exact-media acknowledgement.\n"
+    },
+    {
+      "test": "friends-ui",
+      "code": 0,
+      "output": "PASS search editing/late response coherence and explicit replacement navigation with draft continuity\nPASS explicit friends identity, private search, request confirmation/cancel/accept, no photos or automatic writes\nPASS explicit track/text sharing, error-safe idempotent retry, exact play acknowledgment/source fallback, separate comments, remove/C-denial and responsive layouts\nPASS private capability preview/request/decline/revocation; no UUID link or automatic friendship\nPASS confirmed block/delete cache purge, text safety, late feed/settings/share isolation and account B draft preservation\nPASS account A/B late-read isolation, EN/ES, large text and no script errors. All people/posts/transport are fixtures; no real accounts or messages used.\n"
+    },
+    {
+      "test": "user-profile",
+      "code": 0,
+      "output": "User profile tests passed: authorization, private defaults, publication allowlist, image validation/metadata removal, cancel-safe failures, removal, account budget and sync protection.\n"
+    },
+    {
+      "test": "user-profile-sql",
+      "code": 0,
+      "output": "Profile privacy migration passed in PostgreSQL: idempotency, preserved data, owner-only rows, cross-account denial, anonymous denial, safe public projection and private photo bucket.\n"
+    },
+    {
+      "test": "user-profile-privacy-surfaces",
+      "code": 0,
+      "output": "Profile privacy surfaces passed: comments, fallback storage, post creation and legacy feed snapshots never replay client-provided or OAuth photo URLs.\n"
+    },
+    {
+      "test": "social-identity-session",
+      "code": 0,
+      "output": "Social identity session passed: generic metadata bootstrap, custom/removal protection, no email-derived identity, A/B late-response isolation, historical own comments and edit route, early OAuth/PKCE cleanup with recording/comment context retained. No real account writes.\n"
+    },
+    {
+      "test": "auth-recommendation-isolation",
+      "code": 0,
+      "output": "Auth recommendation isolation contract passed.\n"
+    },
+    {
+      "test": "weekly-preview-preparation",
+      "code": 0,
+      "output": "Weekly preview preparation passed: browser-decoded exact audio, expired/dead URL recovery, strict version identity, retry/cache, bounded workers, canceled profiles, and presentation only after media readiness.\n"
+    },
+    {
+      "test": "weekly-preview-session",
+      "code": 0,
+      "output": "PASS 2-stage same-edition filtering, all six sources preserved, real audio playing/time progression, next/resume/end\nPASS queue cap of three is separate from four confirmed previews\nPASS zero-ready source fallback, recheck, honest singular count and EN/ES\nPASS alien copied items and ambiguous duplicate results cannot enter a session\nPASS delayed preparation cannot cross edition/profile changes and preserves source browsing\nPASS playback failure demotes availability/count and accessible 320/393/852/1440 layouts\nWeekly preview controller passed. Browser audio genuinely played a local test tone; external provider verification belongs to the app bridge acceptance checks.\n"
+    }
+  ],
+  "existingFriendsFullApplication": {
+    "passed": true,
+    "command": "node scripts/test-friends-full-app.mjs"
+  },
+  "build": {
+    "passed": true,
+    "command": "node scripts/build-web-assets.mjs"
+  },
+  "limits": [
+    "Remote Supabase/PostgREST, genuine OAuth sessions and real moderation storage not exercised",
+    "Musical providers replaced by explicitly synthetic audio fixtures",
+    "No remote concurrent PostgreSQL load test",
+    "No production migration or deployment",
+    "Native apps unchanged"
+  ]
+}

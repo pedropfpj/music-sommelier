@@ -8,13 +8,14 @@ import crypto from 'node:crypto';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { PGlite } from '@electric-sql/pglite';
+import { serveMessagePreview, injectMessagePreview, previewCsp } from './friend-messages-preview-fixtures.mjs';
 const require = createRequire(import.meta.url);
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const users = {
   ana: { id: '11111111-1111-4111-8111-111111111111', email: 'ana@example.test', user_metadata: { display_name: 'Ana', username: 'ana_lab' } },
   bia: { id: '22222222-2222-4222-8222-222222222222', email: 'bia@example.test', user_metadata: { display_name: 'Bia', username: 'bia_lab' } }
 };
-export async function createSocialLab({ port = 8801, dataDir = path.join(os.tmpdir(), 'sonic-social-profile-lab'), friends = false } = {}) {
+export async function createSocialLab({ port = 8801, dataDir = path.join(os.tmpdir(), 'sonic-social-profile-lab'), friends = false, messages = false, previewMessages = false } = {}) {
   await fs.mkdir(dataDir, { recursive: true });
   const db = new PGlite(path.join(dataDir, 'postgres'));
   if (!(await db.query("select to_regclass('public.profiles') as table_name")).rows[0].table_name) {
@@ -36,6 +37,7 @@ export async function createSocialLab({ port = 8801, dataDir = path.join(os.tmpd
   }
   await db.exec(await fs.readFile(path.join(root,'supabase/migrations/20261105000400_public_profile_links.sql'),'utf8'));
   if (friends) await db.exec(await fs.readFile(path.join(root,'supabase/migrations/20261110040007_private_friendships.sql'),'utf8'));
+  if (messages) await db.exec(await fs.readFile(path.join(root,'supabase/migrations/20261201000100_friend_messages.sql'),'utf8'));
   await db.exec('grant select,insert,update,delete on taste_snapshots,track_feedback,feedback_events,spirit_profiles,spirit_cards to authenticated;');
   const previousEnv = { ...process.env }, originalFetch = global.fetch;
   // Prevent inherited production settings from participating in the test process.
@@ -95,6 +97,7 @@ export async function createSocialLab({ port = 8801, dataDir = path.join(os.tmpd
     let body={}; try { body=JSON.parse(bytes.toString() || '{}'); } catch (_) {}
     const route=url.pathname;
     try {
+      if (previewMessages) { res.setHeader('Content-Security-Policy',previewCsp); if(serveMessagePreview(req,res,url,body,origin))return; }
       if (route.startsWith('/api/') || route.startsWith('/rest/') || route.startsWith('/auth/')) requests.push({ method:req.method,path:route });
       if (route==='/auth/v1/user') return json(res,userFrom(req)?200:401,userFrom(req) || {message:'Invalid local session'});
       if (route==='/auth/v1/logout') return json(res,200,{});
@@ -104,14 +107,14 @@ export async function createSocialLab({ port = 8801, dataDir = path.join(os.tmpd
       }
       if (route==='/auth/v1/settings') return json(res,200,{external:{google:true,apple:true}});
       if (route==='/auth/v1/authorize' || route==='/__lab') {
-        const redirect=url.searchParams.get('redirect_to') || origin+'/?lang=pt&tab=profile';
+        const redirect=url.searchParams.get('redirect_to') || origin+(previewMessages?'/?qa=1&recommendation=0&lang=pt&tab=friends':'/?lang=pt&tab=profile');
         const safe=new URL(redirect); if(safe.origin!==origin) return json(res,400,{error:'Local redirects only'});
         const links=Object.keys(users).map(name=>`<p><a href="/__login?account=${name}&return=${encodeURIComponent(safe.href)}">Entrar como ${users[name].user_metadata.display_name}</a></p>`).join('');
-        res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});return res.end(`<html lang="pt"><title>Contas de teste — Sonic</title><body style="background:#081328;color:#edf7ff;font:20px system-ui;padding:3rem"><h1>Ambiente local de teste</h1><p>Autenticação simulada. APIs reais e PostgreSQL local persistente. Nenhum dado de produção.</p>${links}<a href="/?lang=pt" style="color:#80ffdc">Continuar como visitante</a></body></html>`);
+        res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});return res.end(`<html lang="pt"><title>Contas de teste — Sonic</title><style>a{color:#80ffdc}</style><body style="background:#081328;color:#edf7ff;font:20px system-ui;padding:3rem"><h1>Ambiente local de teste</h1><p>Autenticação simulada. APIs reais e PostgreSQL local persistente. Nenhum dado de produção.</p>${links}<a href="/?lang=pt" style="color:#80ffdc">Continuar como visitante</a></body></html>`);
       }
       if (route==='/__login') {
         const name=url.searchParams.get('account'); if(!users[name]) return json(res,400,{});
-        const dest=new URL(url.searchParams.get('return') || origin+'/?lang=pt&tab=profile'); if(dest.origin!==origin)return json(res,400,{});
+        const dest=new URL(url.searchParams.get('return') || origin+(previewMessages?'/?qa=1&recommendation=0&lang=pt&tab=friends':'/?lang=pt&tab=profile')); if(dest.origin!==origin)return json(res,400,{});
         // Implicit callback is supported by the existing app. Only this fixture issues these tokens.
         dest.hash=new URLSearchParams({access_token:`lab-${name}`,refresh_token:`lab-refresh-${name}`,expires_in:'3600',token_type:'bearer'}).toString();
         res.writeHead(302,{Location:dest.href}); return res.end();
@@ -147,13 +150,14 @@ export async function createSocialLab({ port = 8801, dataDir = path.join(os.tmpd
       const relative=route==='/'?'index.html':decodeURIComponent(route).replace(/^\//,'');
       const file=path.resolve(root,relative), ext=path.extname(file);
       if(!file.startsWith(root+path.sep) || /(^|\/)\./.test(relative) || !['.html','.js','.css','.json','.svg','.png','.jpg','.webp','.ico','.woff2'].includes(ext))return json(res,404,{});
-      const content=await fs.readFile(file);const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp'};
+      let content=await fs.readFile(file);if(previewMessages && relative==='index.html')content=injectMessagePreview(content);const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp'};
       res.writeHead(200,{'Content-Type':mime[ext] || 'application/octet-stream','Cache-Control':'no-store'});return res.end(content);
     }catch(error){if(!res.headersSent)json(res,500,{error:'local_lab_error',message:error.message});else res.end();}
   });
   await new Promise(resolve=>server.listen(port,'127.0.0.1',resolve)); origin=`http://127.0.0.1:${server.address().port}`;
   Object.assign(process.env,{ NODE_ENV:'test',SUPABASE_URL:origin,SUPABASE_AUTH_URL:origin+'/auth/v1',SUPABASE_ANON_KEY:'lab-anon',SUPABASE_SERVICE_ROLE_KEY:'lab-service',SONIC_SOCIAL_ENABLED:'true',SONIC_PUBLIC_PROFILES_ENABLED:'true',SONIC_TRACK_VIDEO_SOCIAL_V2_ENABLED:'true',SONIC_SOCIAL_COMMENTS_ENABLED:'true',SONIC_REQUIRE_DURABLE_RATE_LIMITS:'false',SONIC_SOCIAL_COMMENTS_DAILY_LIMIT:'10000',SONIC_PROFILE_EDIT_DAILY_LIMIT:'10000',SONIC_COMMUNITY_EMAIL_ENABLED:'false',SONIC_SOCIAL_VALIDATE_PROVIDERS:'false' });
   process.env.SONIC_FRIENDS_ENABLED = friends ? 'true' : 'false';
+  process.env.SONIC_FRIEND_MESSAGES_ENABLED = messages ? 'true' : 'false';
   global.fetch=(url,options)=>{if(new URL(url).origin!==origin)throw new Error('External network disabled in local social lab');return originalFetch(url,options);};
   return { origin,db,requests,failures,session,async close(){await new Promise(resolve=>server.close(resolve));await db.close();global.fetch=originalFetch;for(const key of Object.keys(process.env))if(!(key in previousEnv))delete process.env[key];Object.assign(process.env,previousEnv);} };
 }

@@ -121,3 +121,45 @@
   .friends-actions > .friends-button { flex: 1 1 130px; }
 }
 @media (prefers-reduced-motion: reduce) { .sonic-friends * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* Individual conversations use the same type and colors as the existing circle. */
+.sonic-friends[data-messages-enabled=true] .friends-views { display:flex; flex-wrap:wrap; gap:.5rem; margin-bottom:1.5rem; }
+.sonic-friends[data-messages-enabled=true] .friends-views button[aria-pressed=true] { background:var(--friends-mint);color:#102b24; }
+.sonic-friends[data-friends-view=messages] .friends-columns { display:none; }
+.friend-messages[hidden] { display:none !important; }
+.friend-messages-layout { display:grid;grid-template-columns:minmax(200px, .7fr) minmax(0, 1.6fr);border:1px solid var(--friends-line);border-radius:10px;overflow:hidden;background:#091b24; }
+.friend-message-people { padding:1.25rem;background:#0e252d;border-right:1px solid var(--friends-line);min-width:0; }
+.friend-message-people h4,.friend-message-header h4 { font-size:1.3rem;margin:.5rem 0; }
+.friend-message-people ul { list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem; }
+.friend-message-person { display:flex;align-items:center;gap:.6rem;width:100%;min-height:64px;padding:.7rem;text-align:left;background:transparent;border:1px solid #35565b;border-radius:6px;color:var(--friends-text); }
+.friend-message-person[aria-pressed=true] { background:#153b34;border-color:var(--friends-mint); }
+.friend-message-person strong,.friend-message-person small { display:block;overflow-wrap:anywhere; }
+.friend-message-person small { font-size:.875rem;color:var(--friends-muted); }
+.friend-message-thread { min-width:0;padding:1.25rem; }
+.friend-message-header { display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:1px solid var(--friends-line);padding-bottom:.75rem; }
+.friend-message-header p { font-size:.875rem;color:var(--friends-muted);max-width:38ch; }
+.friend-message-feedback { min-height:1.5rem;font-size:.95rem;color:#cff5e8; }
+.friend-message-log { list-style:none;margin:0;padding:1rem 0;display:flex;flex-direction:column;gap:.85rem;max-height:440px;overflow:auto;overscroll-behavior:contain; }
+.friend-message { align-self:flex-start;max-width:90%;min-width:120px;padding:1rem;border:1px solid #39565f;border-radius:10px 10px 10px 0;background:#102a34;overflow-wrap:anywhere; }
+.friend-message.is-mine { align-self:flex-end;background:#153b34;border-color:#406e61;border-radius:10px 10px 0 10px; }
+.friend-message-who { font-size:.875rem;font-weight:600;color:var(--friends-mint); }
+.friend-message-body { font-size:1rem;line-height:1.55;white-space:pre-wrap;margin:.5rem 0; }
+.friend-message time { display:block;font-size:.8rem;color:var(--friends-muted); }
+.friend-message-empty { padding:1.5rem .5rem;color:var(--friends-muted); }
+.friend-message-track { border-left:3px solid var(--friends-mint);padding:.5rem .75rem;margin:.75rem 0;overflow-wrap:anywhere;background:#071e27; }
+.friend-message-track span { font-size:.8rem;color:var(--friends-cyan); }
+.friend-message-track strong { display:block;font:700 1.15rem/1.4 "Syne",sans-serif;margin:.3rem 0; }
+.friend-message-track p { margin:.3rem 0 .75rem;font-size:.95rem; }
+.friend-message-track .friends-source { margin-left:.5rem; }
+.friend-message-send { display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-top:.65rem; }
+.friend-message-thread form { border-top:1px solid var(--friends-line);padding-top:.75rem; }
+@media(max-width:680px) {
+ .friend-messages-layout{grid-template-columns:1fr;}
+ .friend-message-people{border-right:0;border-bottom:1px solid var(--friends-line);padding:1rem;}
+ .friend-message-people ul{display:flex;overflow:auto;max-height:180px;}
+ .friend-message-people li{flex:0 0 180px;}
+ .friend-message-thread{padding:1rem;}
+ .friend-message{max-width:95%;}
+ .friend-message-log{max-height:360px;}
+ .friend-message-send{align-items:stretch;flex-direction:column;gap:.4rem;}
+}
