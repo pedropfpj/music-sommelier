@@ -175,6 +175,10 @@ const DISCOVER_ROCK_SHORTCUT_STYLES = [
   "rock", "alternative_rock", "indie_rock", "classic_rock", "hard_rock",
   "psychedelic_rock", "grunge", "shoegaze", "post_punk"
 ];
+const DISCOVER_FEATURED_STYLE_SHORTCUTS = [
+  "house", "techno", "drum_and_bass", "psytrance", "edm", "hardstyle",
+  "ambient", "deep_house", "liquid_dnb"
+];
 const WEB_ROCK_WAVE_STYLES = {
   rock: {
     labels: { pt: "Rock", en: "Rock", es: "Rock" },
@@ -4960,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207genres1";
+const SONIC_APP_BUILD_ID = "20261207styles1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -9907,6 +9911,10 @@ const discoverGenreSearch = document.getElementById("discoverGenreSearch");
 const discoverGenreResults = document.getElementById("discoverGenreResults");
 const discoverGenreClear = document.getElementById("discoverGenreClear");
 const discoverRockShortcuts = document.getElementById("discoverRockShortcuts");
+const discoverStyleShortcuts = document.getElementById("discoverStyleShortcuts");
+const discoverStyleBrowse = document.getElementById("discoverStyleBrowse");
+const discoverShortcutOptions = new Map();
+const discoverShortcutGroupLabels = new Map();
 const adminAnalyticsTabBtn = document.getElementById("adminAnalyticsTabBtn");
 const adminAnalyticsPanel = document.getElementById("adminAnalyticsPanel");
 const adminAnalyticsRefreshBtn = document.getElementById("adminAnalyticsRefreshBtn");
@@ -25425,15 +25433,76 @@ function clearDiscoverGenreSearch({ focus = false } = {}) {
   renderDiscoverGenreResults();
 }
 
-function updateDiscoverRockShortcuts(selectedStyle, busy) {
-  if (!discoverRockShortcuts || discoverRockShortcuts.hidden) return;
-  for (const button of discoverRockShortcuts.querySelectorAll("button[data-style]")) {
-    const style = button.dataset.style;
-    const label = styleLabelByValue(style);
-    if (button.textContent !== label) button.textContent = label;
-    button.setAttribute("aria-pressed", String(style === selectedStyle));
-    button.setAttribute("aria-disabled", String(busy));
+function updateDiscoverStyleShortcuts(selectedStyle, busy) {
+  for (const [option, button] of discoverShortcutOptions) {
+    const pressed = String(option.value === selectedStyle);
+    if (button.getAttribute("aria-pressed") !== pressed) button.setAttribute("aria-pressed", pressed);
+    if (button.getAttribute("aria-disabled") !== String(busy)) button.setAttribute("aria-disabled", String(busy));
   }
+}
+
+function localizeDiscoverStyleShortcuts() {
+  for (const [option, button] of discoverShortcutOptions) button.textContent = option.text;
+  for (const [group, summary] of discoverShortcutGroupLabels) summary.textContent = group.label;
+}
+
+async function handleDiscoverStyleShortcut(event) {
+  const button = event.currentTarget;
+  if (discoveryActionBusy() || !await runSwipeStyleRecommendation(button.dataset.style)) return;
+  if (currentActiveAppTabName() !== "discover") return;
+  const fromSubgenres = discoverStyleBrowse?.contains(button);
+  if ((event.detail === 0 && document.activeElement === button) ||
+      (fromSubgenres && discoverStyleBrowse.contains(document.activeElement))) {
+    topSwipeCard?.focus({ preventScroll: true });
+  }
+  if (fromSubgenres) discoverStyleBrowse.open = false;
+  if (discoverStyleShortcuts?.contains(button)) {
+    topSwipeCard?.scrollIntoView({ block: "nearest", behavior: "instant" });
+  }
+}
+
+function mountDiscoverStyleShortcuts() {
+  const available = new Map(Array.from(styleEl.options).filter(option => option.value).map(option => [option.value, option]));
+  const appendShortcut = (style, target) => {
+    const option = available.get(style);
+    if (!option) return;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.style = style;
+    bind(button, "click", handleDiscoverStyleShortcut);
+    discoverShortcutOptions.set(option, button);
+    available.delete(style);
+    target.append(button);
+  };
+
+  const rock = discoverRockShortcuts?.querySelector(".discover-rock-options");
+  if (rock) {
+    for (const style of DISCOVER_ROCK_SHORTCUT_STYLES) appendShortcut(style, rock);
+    discoverRockShortcuts.hidden = false;
+  }
+
+  const featured = discoverStyleShortcuts?.querySelector(".discover-style-featured");
+  const groups = discoverStyleShortcuts?.querySelector(".discover-style-groups");
+  if (featured && groups) {
+    for (const style of DISCOVER_FEATURED_STYLE_SHORTCUTS) appendShortcut(style, featured);
+    for (const group of styleEl.querySelectorAll("optgroup")) {
+      const options = Array.from(group.querySelectorAll("option")).filter(option => available.has(option.value));
+      if (!options.length) continue;
+      const details = document.createElement("details");
+      details.dataset.styleGroup = group.dataset.webRockWave ? "rock_wave" : group.querySelector("option").value;
+      details.setAttribute("name", "discover-style-groups");
+      const summary = document.createElement("summary");
+      const choices = document.createElement("div");
+      choices.className = "discover-style-group-options discover-shortcut-options";
+      for (const option of options) appendShortcut(option.value, choices);
+      discoverShortcutGroupLabels.set(group, summary);
+      details.append(summary, choices);
+      groups.append(details);
+    }
+    discoverStyleShortcuts.hidden = false;
+  }
+  localizeDiscoverStyleShortcuts();
+  updateDiscoverStyleShortcuts(styleEl.value, discoveryActionBusy());
 }
 
 function discoveryFilterSummaryCopy() {
@@ -25457,7 +25526,7 @@ function discoveryFilterSummaryCopy() {
 
 function renderDiscoveryFilterSummary() {
   const busy = discoveryActionBusy();
-  updateDiscoverRockShortcuts(styleEl?.value || "", busy);
+  updateDiscoverStyleShortcuts(styleEl?.value || "", busy);
   for (const button of discoverGenreResults?.children || []) {
     button.setAttribute("aria-disabled", String(busy));
   }
@@ -30041,6 +30110,8 @@ function applyLanguage() {
     discoverGenreSearch.placeholder = sonicTinyCopy("Ex.: Rock, House ou Drum & Bass", "E.g. Rock, House or Drum & Bass", "Ej.: Rock, House o Drum & Bass");
   }
   setText("#discoverRockTitle", sonicTinyCopy("Explore o rock", "Explore Rock", "Explora el rock"));
+  setText("#discoverStyleTitle", sonicTinyCopy("Explore outros gêneros", "Explore more genres", "Explora otros géneros"));
+  setText("#discoverStyleBrowseLabel", sonicTinyCopy("Ver subgêneros por gênero", "Browse subgenres by genre", "Ver subgéneros por género"));
   renderAdminAnalyticsCopy();
   if (appTabBar) appTabBar.setAttribute("aria-label", sonicTinyCopy("Navegação principal do app", "Main app navigation", "Navegación principal de la app"));
   setText("#djDiscoveryKicker", sonicTinyCopy("Radar de selectors", "Selector radar", "Radar de selectors"));
@@ -30308,8 +30379,6 @@ function applyLanguage() {
   setText("#swipeDeckTitle", t("swipeDeckTitle"));
   setText("#swipeDeckHint", t("swipeDeckHint"));
   setText("#swipeHeroSurpriseBtn", primaryRecommendationActionLabel());
-  renderSwipeStyleRail();
-  renderDiscoverGenreResults();
   setText("#topSwipeHint", t("topSwipeHint"));
   setText("#swipeKicker", t("swipeKicker"));
   setText("#swipeHint", t("swipeHint"));
@@ -30454,6 +30523,9 @@ function applyLanguage() {
   renderSuggestionQueue(lastPrefs);
   renderTrackInsightPanel(currentRecommendation, { deferHydrate: true });
   localizeOptionLabels();
+  localizeDiscoverStyleShortcuts();
+  renderSwipeStyleRail();
+  renderDiscoverGenreResults();
   syncQuickSurpriseStyleOptions();
   if (styleInfoCloseBtn) styleInfoCloseBtn.setAttribute("aria-label", t("styleInfoCloseAria"));
   if (!styleEl?.value) {
@@ -70070,24 +70142,7 @@ function configureWebRockWaveDiscovery() {
   styleEl.insertBefore(group, styleEl.querySelector("optgroup"));
   SWIPE_DISCOVERY_STYLE_DECK.splice(2, 0, "rock", "alternative_rock", "indie_rock", "punk", "new_wave");
   if (discoverGenreBrowser) discoverGenreBrowser.hidden = false;
-
-  const shortcuts = discoverRockShortcuts?.querySelector(".discover-rock-options");
-  if (!shortcuts) return;
-  for (const style of DISCOVER_ROCK_SHORTCUT_STYLES) {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.dataset.style = style;
-    bind(button, "click", async (event) => {
-      if (discoveryActionBusy()) return;
-      const generated = await runSwipeStyleRecommendation(style);
-      if (generated && event.detail === 0 && document.activeElement === button) {
-        topSwipeCard?.focus({ preventScroll: true });
-      }
-    });
-    shortcuts.append(button);
-  }
-  discoverRockShortcuts.hidden = false;
-  updateDiscoverRockShortcuts(styleEl.value, false);
+  mountDiscoverStyleShortcuts();
 }
 
 async function bootSonicSearch() {
