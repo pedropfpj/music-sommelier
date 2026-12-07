@@ -4964,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207trends6";
+const SONIC_APP_BUILD_ID = "20261207trends7";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -25585,6 +25585,11 @@ function discoverTrendsLink(url, label, className = "") {
   return link;
 }
 
+function discoverTrendsStoreBadgePath() {
+  const language = Object.hasOwn(DISCOVER_TRENDS_COPY, currentLanguage) ? currentLanguage : "pt";
+  return `assets/itunes-store/${language}.svg`;
+}
+
 function discoverTrendsPreview(track) {
   if (track.previewStatus !== "available" || track.previewSource !== "iTunes") return null;
   const id = String(track.previewTrackId || "");
@@ -25637,11 +25642,11 @@ function syncDiscoverTrendsPlayback() {
   store.href = active.link;
   const badge = store.querySelector("img");
   badge.alt = copy.store;
-  const badgePath = `assets/itunes-store/${Object.hasOwn(DISCOVER_TRENDS_COPY, currentLanguage) ? currentLanguage : "pt"}.svg`;
+  const badgePath = discoverTrendsStoreBadgePath();
   if (badge.getAttribute("src") !== badgePath) badge.src = badgePath;
 }
 
-function discoverTrendsRow(track, index, provider, copy) {
+function discoverTrendsRow(track, index, provider, copy, period) {
   const href = discoverTrendsUrl(track?.url, host => host === provider.host);
   if (!href || typeof track?.title !== "string" || typeof track?.artist !== "string") return null;
   const item = document.createElement("li");
@@ -25650,17 +25655,29 @@ function discoverTrendsRow(track, index, provider, copy) {
   rank.className = "discover-trends-rank";
   rank.setAttribute("aria-hidden", "true");
   rank.textContent = String(index + 1);
-  const artwork = discoverTrendsUrl(track.artworkUrl, host => host === "coverartarchive.org" || /^is\d+-ssl\.mzstatic\.com$/.test(host));
+  const appleArtwork = discoverTrendsUrl(track.artworkUrl, host => /^is\d+-ssl\.mzstatic\.com$/.test(host));
+  const artwork = appleArtwork || discoverTrendsUrl(track.artworkUrl, host => host === "coverartarchive.org");
+  const fallbackArtwork = discoverTrendsUrl(track.artworkFallbackUrl, host => host === "coverartarchive.org");
+  const preview = discoverTrendsPreview(track);
+  const entry = { track, preview, artwork };
   const cover = document.createElement("span");
   cover.className = "discover-trends-cover";
   cover.setAttribute("aria-hidden", "true");
   if (artwork) {
     const image = new Image(48, 48);
     image.alt = "";
-    image.loading = "lazy";
+    image.loading = period === "quarter" ? "eager" : "lazy";
     image.decoding = "async";
     image.referrerPolicy = "no-referrer";
-    image.addEventListener("error", () => image.remove(), { once: true });
+    image.addEventListener("error", () => {
+      if (fallbackArtwork && image.src !== fallbackArtwork) {
+        entry.artwork = fallbackArtwork;
+        image.src = fallbackArtwork;
+      } else {
+        entry.artwork = "";
+        image.remove();
+      }
+    });
     image.src = artwork;
     cover.append(image);
   }
@@ -25673,10 +25690,26 @@ function discoverTrendsRow(track, index, provider, copy) {
   artist.className = "discover-trends-artist";
   artist.textContent = track.artist;
   names.append(title, artist);
+  let count;
   if (Number.isSafeInteger(track.listenCount) && track.listenCount > 0) {
-    const count = document.createElement("small");
+    count = document.createElement("small");
     count.className = "discover-trends-meta";
     count.textContent = `${track.listenCount.toLocaleString(currentLocale())} ${copy.listens}`;
+  }
+  if (period === "quarter" && appleArtwork && preview) {
+    const details = document.createElement("span");
+    details.className = "discover-trends-details";
+    if (count) details.append(count);
+    const store = discoverTrendsLink(preview.link, "", "discover-trends-artwork-store");
+    store.setAttribute("aria-label", copy.openTrack(track.title, "iTunes Store"));
+    const badge = new Image();
+    badge.alt = copy.store;
+    badge.height = 30;
+    badge.src = discoverTrendsStoreBadgePath();
+    store.append(badge);
+    details.append(store);
+    names.append(details);
+  } else if (count) {
     names.append(count);
   }
   const link = discoverTrendsLink(href, copy.open, "discover-trends-action");
@@ -25689,7 +25722,7 @@ function discoverTrendsRow(track, index, provider, copy) {
   button.className = "discover-trends-play";
   button.dataset.trendsPlay = String(track.id);
   button.setAttribute("aria-controls", "previewPanel");
-  discoverTrendsButtonTracks.set(button, { track, preview: discoverTrendsPreview(track), artwork });
+  discoverTrendsButtonTracks.set(button, entry);
   actions.append(button, link);
   item.append(rank, cover, names, actions);
   return item;
@@ -25727,7 +25760,7 @@ function renderDiscoverTrends() {
     button.setAttribute("aria-pressed", String(period === discoverTrendsPeriod));
   }
   const rows = provider && Array.isArray(chart.data.tracks)
-    ? chart.data.tracks.slice(0, 8).map((track, index) => discoverTrendsRow(track, index, provider, copy)).filter(Boolean) : [];
+    ? chart.data.tracks.slice(0, 8).map((track, index) => discoverTrendsRow(track, index, provider, copy, chart.data.period)).filter(Boolean) : [];
   const focusedTrack = results.contains(document.activeElement) && document.activeElement.dataset.trendsPlay;
   results.replaceChildren(...rows);
   if (focusedTrack) {

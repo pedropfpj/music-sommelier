@@ -7,6 +7,7 @@ const handlerPath = require.resolve("../lib/api/_discover-trends.js");
 const recordingId = "aaaaaaaa-aaaa-4aaa-aaaa-aaaaaaaaaaaa";
 const releaseId = "bbbbbbbb-bbbb-4bbb-bbbb-bbbbbbbbbbbb";
 const previewUrl = "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/bb/cc/demo/sample.m4a";
+const artworkUrl = "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/example/cover.jpg/100x100bb.jpg";
 
 function appleSong(id, properties = {}) {
   return {
@@ -90,7 +91,7 @@ async function alternateReleaseCase(t, ambiguous) {
       appleSong(200, { collectionName: "Exact - Single", trackName: "Exact (Acoustic)" }),
       appleSong(201, { collectionName: "Exact - Single", artistName: "Tribute Artist" }),
       appleSong(202, { collectionName: "Exact - Single", trackTimeMillis: 135000 }),
-      appleSong(secondEdition && ambiguous ? 206 : 203, { collectionName: "Exact - Single" })
+      appleSong(secondEdition && ambiguous ? 206 : 203, { collectionName: "Exact - Single", artworkUrl100: artworkUrl })
     ] };
   });
   assert.equal(tracks[0].id, recordingId);
@@ -102,6 +103,7 @@ test("an official later digital release can supply the exact ranked recording", 
   const track = await alternateReleaseCase(t, false);
   assert.equal(track.previewStatus, "available");
   assert.equal(track.previewTrackId, "203");
+  assert.equal(track.artworkUrl, "");
 });
 
 test("an ambiguous alternate release never substitutes another recording", async t => {
@@ -123,11 +125,13 @@ const comeOverMbid = "53b9351d-c7af-4755-9f16-5549bb91d125";
 const normalMbid = "98faaa53-eb11-4a49-9b69-33262055efb7";
 const comeOver = appleSong(6777857413, {
   trackName: "Come Over", artistName: "BTS", collectionName: "Come Over - Single",
-  collectionId: 6777857411, trackTimeMillis: 178604, trackExplicitness: "notExplicit"
+  collectionId: 6777857411, trackTimeMillis: 178604, trackExplicitness: "notExplicit",
+  artworkUrl100: `${artworkUrl}?unused=1`
 });
 const normal = appleSong(1868482080, {
   trackName: "NORMAL", artistName: "BTS", collectionName: "ARIRANG",
-  collectionId: 1868481904, trackTimeMillis: 181649, trackExplicitness: "explicit"
+  collectionId: 1868481904, trackTimeMillis: 181649, trackExplicitness: "explicit",
+  artworkUrl100: artworkUrl.replace("mzstatic.com/", "mzstatic.com.invalid/")
 });
 
 function btsChart() {
@@ -135,7 +139,7 @@ function btsChart() {
   chart.payload.recordings = [
     { recording_mbid: comeOverMbid, track_name: "Come Over", caa_release_mbid: releaseId },
     { recording_mbid: normalMbid, track_name: "NORMAL", caa_release_mbid: recordingId }
-  ].map(row => ({ ...row, artist_name: "BTS", release_name: "ARIRANG", listen_count: 100 }));
+  ].map(row => ({ ...row, artist_name: "BTS", release_name: "ARIRANG", listen_count: 100, caa_id: 321 }));
   return chart;
 }
 
@@ -156,6 +160,10 @@ test("a cold quarterly chart can look up reviewed recordings without the release
   assert.deepEqual(tracks.map(track => [track.id, track.previewStatus, track.previewTrackId]), [
     [comeOverMbid, "available", "6777857413"], [normalMbid, "available", "1868482080"]
   ]);
+  assert.equal(tracks[0].artworkUrl, artworkUrl);
+  assert.equal(tracks[0].artworkFallbackUrl, `https://coverartarchive.org/release/${releaseId}/321-250`);
+  assert.equal(tracks[1].artworkUrl, `https://coverartarchive.org/release/${recordingId}/321-250`);
+  assert.equal(tracks[1].artworkFallbackUrl, undefined);
 });
 
 test("reviewed recordings still reject a mismatched release or edited recording", async t => {

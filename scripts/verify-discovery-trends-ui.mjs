@@ -24,6 +24,12 @@ const listeningTrack = {
   url: "https://listenbrainz.org/track/42a5cb17-6346-4450-bf91-4e3908d4483d/",
   artworkUrl: null, listenCount: 240
 };
+const quarterlyArtwork = "https://is1-ssl.mzstatic.com/image/thumb/sonic-test/cover.jpg/100x100bb.jpg";
+const quarterlyFallback = "https://coverartarchive.org/release/sonic-test/front-250";
+const noPreviewTrack = {
+  id: "8bd89f32-6434-4311-82bd-d4f82198820a", title: "Fixture unavailable track",
+  url: "https://listenbrainz.org/track/8bd89f32-6434-4311-82bd-d4f82198820a/", previewStatus: "unavailable"
+};
 const paramsFor = period => `/api/discover-trends?period=${period}`;
 const now = Date.now();
 
@@ -32,15 +38,20 @@ function payloadFor(period) {
   const days = { week: 7, month: 30, quarter: 90 };
   const track = period === "day" ? catalogTrack : { ...listeningTrack, title: `Fixture ${period} track` };
   const previewTrackId = period === "day" ? track.id : String(1000000000 + periods.indexOf(period));
-  const preview = period === "quarter" ? { previewStatus: "unavailable" } : {
+  const preview = {
     previewStatus: "available", previewSource: "iTunes", previewTrackId,
     previewUrl: `https://audio-ssl.itunes.apple.com/sonic-test/${previewTrackId}.wav`,
     previewTrackUrl: `https://music.apple.com/br/song/${previewTrackId}`
   };
+  const tracks = [{ ...track, ...preview }];
+  if (period === "quarter") {
+    Object.assign(tracks[0], { artworkUrl: quarterlyArtwork, artworkFallbackUrl: quarterlyFallback });
+    tracks.push({ ...listeningTrack, ...noPreviewTrack });
+  }
   return {
     period, source, updatedAt: new Date(now).toISOString(),
     from: days[period] ? new Date(now - days[period] * 86400000).toISOString() : null,
-    to: days[period] ? new Date(now).toISOString() : null, tracks: [{ ...track, ...preview }]
+    to: days[period] ? new Date(now).toISOString() : null, tracks
   };
 }
 
@@ -105,8 +116,15 @@ async function checkPreviewInteraction(page) {
     assert.equal(page.url(), url);
   }
   await openPeriod(page, "quarter");
-  assert.equal(await page.locator(`${results} [data-trends-play]`).isDisabled(), true);
-  assert.equal(await page.locator(`${results} [data-trends-action]`).count(), 1);
+  assert.equal(await page.locator(`${results} [data-trends-play="${noPreviewTrack.id}"]`).isDisabled(), true);
+  assert.equal(await page.locator(`${results} [data-trends-action]`).count(), 2);
+  await page.waitForFunction(source => {
+    const image = document.querySelector("#discoverTrends .discover-trends-cover img");
+    return image?.currentSrc === source && image.naturalWidth === 16;
+  }, quarterlyFallback);
+  const store = page.locator(`${results} .discover-trends-artwork-store`);
+  assert.equal(await store.getAttribute("href"), payloadFor("quarter").tracks[0].previewTrackUrl);
+  assert.equal(await store.locator("img").getAttribute("src"), "assets/itunes-store/pt.svg");
 }
 
 function deferred() {
@@ -283,6 +301,9 @@ try {
   let pendingPeriod = null;
   let delayedResponse;
   page.on("pageerror", error => errors.push(error.message));
+  await page.route(quarterlyArtwork, route => route.fulfill({ status: 404, body: "" }));
+  await page.route(quarterlyFallback, route => route.fulfill({ contentType: "image/svg+xml",
+    body: '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"><rect width="16" height="16" fill="#3c7657"/></svg>' }));
   await page.route("**/api/**", async route => {
     const request = route.request();
     const url = new URL(request.url());
