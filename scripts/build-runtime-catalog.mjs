@@ -243,6 +243,40 @@ function fullOnNightOpeningPriority(row) {
     reviewedRecordingRow(row) && previewIsCurrent(row.preview_url));
 }
 
+export function applyDiscoveryPreviewRepair(row, repair) {
+  if (!row || row.style !== repair.style || row.artist !== repair.artist || row.song !== repair.song) {
+    throw new Error(`Playback repair must match an existing recording: ${repair.style} / ${repair.artist} / ${repair.song}`);
+  }
+  const { provider, id, recordingUrl, previewUrl } = repair;
+  const recording = new URL(recordingUrl);
+  const recordingId = `${provider}:${id}`;
+  if (recording.protocol !== 'https:' || !/^[1-9]\d*$/.test(id) ||
+      (reviewedRecordingRow(row) && row.recording_id !== recordingId)) {
+    throw new Error(`Conflicting playback repair identity: ${recordingId}`);
+  }
+  if (provider === 'apple_music') {
+    const preview = new URL(previewUrl);
+    if (recording.origin !== 'https://music.apple.com' ||
+        (recording.searchParams.get('i') || recording.pathname.split('/').at(-1)) !== id ||
+        preview.origin !== 'https://audio-ssl.itunes.apple.com' || preview.search || preview.hash ||
+        !/^\/itunes-assets\/AudioPreview\d+\/.+\.m4a$/.test(preview.pathname) ||
+        !Number.isFinite(Number(row.duration_sec)) || !Number.isFinite(repair.durationSeconds) ||
+        Math.abs(Number(row.duration_sec) - repair.durationSeconds) > 2.5) {
+      throw new Error(`Unbound Apple audio: ${recordingId}`);
+    }
+    return { ...row, recording_id: recordingId, source_url: recording.href, preview_url: preview.href };
+  }
+  const previousUrls = [row.source_url, row.bandcamp_track_url];
+  const release = repair.releaseUrl ? new URL(repair.releaseUrl) : null;
+  const matchesRelease = release?.origin === recording.origin && release.pathname.startsWith('/album/') &&
+    previousUrls.includes(release.href);
+  if (provider === 'bandcamp' && recording.hostname.endsWith('.bandcamp.com') && recording.pathname.startsWith('/track/') &&
+      (previousUrls.includes(recording.href) || matchesRelease)) {
+    return { ...row, recording_id: recordingId, source_url: recording.href, bandcamp_track_id: id, bandcamp_track_url: recording.href };
+  }
+  throw new Error(`Unbound playback repair: ${recordingId}`);
+}
+
 export function selectCoreTracks(rows, limit = CORE_TRACKS_PER_STYLE) {
   // Keep the opening label selections available before the full shard loads.
   const candidates = rows[0]?.style === "full_on_night"
@@ -287,6 +321,16 @@ export async function buildRuntimeCatalog() {
     } catch (error) {
       if (error?.code !== "ENOENT" || WEB_ROCK_SUBGENRE_SOURCES.has(sourceFile)) throw error;
     }
+  }
+
+  const repairs = JSON.parse(await readFile(path.join(rootDir, 'data/web-discovery-preview-repairs-v1.json'), 'utf8'));
+  if (repairs.version !== 1 || !Array.isArray(repairs.records)) throw new Error('Invalid discovery playback repairs');
+  const repairedTracks = new Set();
+  for (const repair of repairs.records) {
+    const key = `${token(repair.style)}::${token(repair.artist)}::${token(repair.song)}`;
+    if (repairedTracks.has(key)) throw new Error(`Duplicate playback repair: ${key}`);
+    deduped.set(key, applyDiscoveryPreviewRepair(deduped.get(key), repair));
+    repairedTracks.add(key);
   }
 
   const byStyle = new Map();

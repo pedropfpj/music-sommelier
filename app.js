@@ -4910,7 +4910,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261207styles2";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261207audio1";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const REVIEWED_STYLE_CATALOG_PATHS = {
@@ -4964,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207styles2";
+const SONIC_APP_BUILD_ID = "20261207audio1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -22344,12 +22344,10 @@ function isPendingWebPreviewRedirect(value) {
 
 function trackHasReadyPlaybackRoute(track) {
   if (trackHasExternalPlayableFallback(track)) return true;
-  if (!trackHasReliableAudioPreview(track)) return false;
-  if (!isPendingWebPreviewRedirect(track?.previewUrl)) return true;
-  if (prewarmedSwipeTrackKeys.has(recommendationTrackKey(track))) return true;
-  // A catalog URL that requires resolving a provider request is not a ready
-  // audio source. Keep it usable after a real probe or for an exact lookup.
-  return previewCandidatesForTrack(track).some(url => !isPendingWebPreviewRedirect(url));
+  const candidates = previewCandidatesForTrack(track);
+  if (candidates.some(url => !isPendingWebPreviewRedirect(url))) return true;
+  // An unresolved provider redirect is usable only after a successful probe.
+  return candidates.length > 0 && prewarmedSwipeTrackKeys.has(recommendationTrackKey(track));
 }
 
 function trackHasVerifiedImmediateAudioPreview(track) {
@@ -57439,7 +57437,7 @@ function captureRecommendationSurfaceSnapshot() {
   };
 }
 
-function restoreRecommendationSurfaceSnapshot(snapshot, { restartPreview = true, exactEdition = false } = {}) {
+function restoreRecommendationSurfaceSnapshot(snapshot, { restartPreview = true, exactEdition = false, autoplay = true } = {}) {
   if (!snapshot?.track) return false;
   const restoredPrefs = normalizeRecommendationPrefs(snapshot.prefs || {
     style: selectableSwipeStyle(snapshot.track.style || ""),
@@ -57457,7 +57455,7 @@ function restoreRecommendationSurfaceSnapshot(snapshot, { restartPreview = true,
   if (detailsPanel) detailsPanel.classList.add("hidden");
   if (rerollBtn) rerollBtn.disabled = false;
   if (restartPreview) {
-    void renderPreview(snapshot.track, { fast: true }).catch(() => null);
+    void renderPreview(snapshot.track, { fast: true, autoplay }).catch(() => null);
   }
   return true;
 }
@@ -58775,6 +58773,7 @@ function tryPresentInteractionBudgetRecommendation({
   prefs = lastPrefs,
   sourceTrack = currentRecommendation,
   avoidArtistName = "",
+  requireDirectAudio = false,
   message = "",
   action = "discovery",
   startedAt = discoveryInteractionNow()
@@ -58784,6 +58783,7 @@ function tryPresentInteractionBudgetRecommendation({
   const track = pickAuthorizedPreviewTrack(normalizeRecommendationPrefs(prefs), sourceTrack, { avoidArtistName }) ||
     pickInteractionBudgetTrack({ prefs, sourceTrack, avoidArtistName });
   if (!track) return false;
+  if (requireDirectAudio && track.source !== AUTHORIZED_PREVIEW_SOURCE && !trackHasVerifiedImmediateAudioPreview(track)) return false;
   if (requestedStyle && selectableSwipeStyle(track.style || "") !== requestedStyle) return false;
   if (!trackMatchesBpmPreference(track, prefs.bpm)) return false;
   const finalPrefs = normalizeRecommendationPrefs({
@@ -66046,6 +66046,7 @@ async function pickPlayableReplacementForPrefs(
     excludedTrackTitles = new Set(),
     excludedArtists = new Set(),
     allowKnownFallback = false,
+    requireReadyRoute = false,
     maxAttempts = 16,
     searchBudget = createSurpriseSearchBudget()
   } = {}
@@ -66098,10 +66099,11 @@ async function pickPlayableReplacementForPrefs(
     }))
     .sort((a, b) => b.score - a.score);
 
-  const knownPlayable = scored.filter((entry) => trackHasPlayablePreviewExperience(entry.track));
+  const hasPlayableRoute = requireReadyRoute ? trackHasReadyPlaybackRoute : trackHasPlayablePreviewExperience;
+  const knownPlayable = scored.filter((entry) => hasPlayableRoute(entry.track));
   const queue = [
     ...knownPlayable,
-    ...scored.filter((entry) => !trackHasPlayablePreviewExperience(entry.track))
+    ...scored.filter((entry) => !hasPlayableRoute(entry.track))
   ];
   const tried = new Set();
   let attempts = 0;
@@ -66112,10 +66114,10 @@ async function pickPlayableReplacementForPrefs(
     if (!candidate || !key || tried.has(key)) continue;
     tried.add(key);
     attempts += 1;
-    if (trackHasPlayablePreviewExperience(candidate)) return candidate;
+    if (hasPlayableRoute(candidate)) return candidate;
     if (!searchBudget.remainingMs()) break;
     await searchBudget.wait(() => resolvePreviewForTrack(candidate, { forceLookup: attempts <= 3 }));
-    if (trackHasPlayablePreviewExperience(candidate)) return candidate;
+    if (hasPlayableRoute(candidate)) return candidate;
     candidate.previewChecked = true;
     candidate.previewMissing = true;
     adjustTrackPreviewIssueSignal(candidate, 0.18);
@@ -66133,6 +66135,7 @@ async function ensureCurrentRecommendationPlayable(
     excludedTrackTitles = new Set(),
     excludedArtists = new Set(),
     allowKnownFallback = false,
+    requireReadyRoute = false,
     sessionGeneration = recommendationSessionGeneration,
     searchBudget = createSurpriseSearchBudget()
   } = {}
@@ -66143,7 +66146,7 @@ async function ensureCurrentRecommendationPlayable(
   await searchBudget.wait(() => resolvePreviewForTrack(previewCandidate));
   assertRecommendationSessionCurrent(sessionGeneration);
   if (isCatalogExtraTrack(currentRecommendation)) currentRecommendation.existenceVerified = true;
-  if (trackHasPlayablePreviewExperience(currentRecommendation)) return true;
+  if ((requireReadyRoute ? trackHasReadyPlaybackRoute : trackHasPlayablePreviewExperience)(currentRecommendation)) return true;
 
   const rejected = currentRecommendation;
   const rejectedKey = recommendationTrackKey(rejected);
@@ -66159,6 +66162,7 @@ async function ensureCurrentRecommendationPlayable(
     excludedTrackTitles,
     excludedArtists,
     allowKnownFallback,
+    requireReadyRoute,
     searchBudget
   });
   assertRecommendationSessionCurrent(sessionGeneration);
@@ -66230,12 +66234,12 @@ async function generateRecommendationFromPrefs(
       recommendationCommitted = presentInstantSwipeRecommendation({ track, prefs });
       return recommendationCommitted;
     }
-    if (preferReadyStylePreview && REVIEWED_EXACT_APPLE_STYLES.has(prefs.style)) {
+    if (preferReadyStylePreview && prefs.style) {
       // Load verified clips before trying legacy provider IDs for an explicit style.
       await searchBudget.wait(() => hydrateExternalDatasetPackInBackground({ style: prefs.style }));
       assertRecommendationSessionCurrent(sessionGeneration);
       const track = pickInteractionBudgetTrack({ prefs, sourceTrack: previousSurfaceSnapshot?.track, avoidArtistName });
-      if (trackHasVerifiedImmediateAudioPreview(track) && presentInstantSwipeRecommendation({ track, prefs })) {
+      if (trackHasInstantPlaybackRoute(track) && presentInstantSwipeRecommendation({ track, prefs })) {
         recommendationCommitted = true;
         return true;
       }
@@ -66828,6 +66832,7 @@ async function generateRecommendationFromPrefs(
     excludedTrackTitles,
     excludedArtists: sessionExcludedArtists,
     allowKnownFallback: usedKnownFallback,
+    requireReadyRoute: preferReadyStylePreview,
     sessionGeneration,
     searchBudget
   });
@@ -66916,9 +66921,10 @@ async function generateRecommendationFromPrefs(
   currentDiscovery = discoverySnapshot;
   renderRecommendation(recommendationSnapshot, prefs);
   renderDiscovery(discoverySnapshot);
-  let previewReady = await renderPreview(recommendationSnapshot);
+  let previewReady = await renderPreview(recommendationSnapshot, { exactRecordingOnly: preferReadyStylePreview });
   assertRecommendationSessionCurrent(sessionGeneration);
-  if (!previewReady) {
+  const replacementLimit = preferReadyStylePreview ? 3 : 1;
+  for (let attempt = 0; !previewReady && attempt < replacementLimit; attempt += 1) {
     const rejectedSnapshot = recommendationSnapshot;
     const rejectedKey = recommendationTrackKey(rejectedSnapshot);
     if (rejectedKey) excludedTrackKeys.add(rejectedKey);
@@ -66933,14 +66939,11 @@ async function generateRecommendationFromPrefs(
       excludedTrackTitles,
       excludedArtists: sessionExcludedArtists,
       allowKnownFallback: usedKnownFallback,
+      requireReadyRoute: preferReadyStylePreview,
       searchBudget
     });
     assertRecommendationSessionCurrent(sessionGeneration);
-    if (!playableReplacement) {
-      markRecommendationBlockedByKnown();
-      clearFailedRecommendationSurface({ fallbackSnapshot: previousSurfaceSnapshot });
-      return false;
-    }
+    if (!playableReplacement) break;
     recommendationSnapshot = playableReplacement;
     currentRecommendation = playableReplacement;
     discoverySnapshot = discoveryModeEl.checked
@@ -66948,13 +66951,19 @@ async function generateRecommendationFromPrefs(
       : null;
     renderRecommendation(recommendationSnapshot, prefs);
     renderDiscovery(discoverySnapshot);
-    previewReady = await renderPreview(recommendationSnapshot);
+    previewReady = await renderPreview(recommendationSnapshot, { exactRecordingOnly: preferReadyStylePreview });
     assertRecommendationSessionCurrent(sessionGeneration);
-    if (!previewReady) {
-      markRecommendationBlockedByKnown();
+  }
+  if (!previewReady) {
+    markRecommendationBlockedByKnown();
+    if (preferReadyStylePreview && previousSurfaceSnapshot?.track) {
+      restoreRecommendationSurfaceSnapshot(previousSurfaceSnapshot, {
+        autoplay: previousSurfaceSnapshot.track.style === prefs.style
+      });
+    } else {
       clearFailedRecommendationSurface({ fallbackSnapshot: previousSurfaceSnapshot });
-      return false;
     }
+    return false;
   }
   applyBpmFallbackMessage({ setFeedback: false });
   if (
@@ -66995,7 +67004,11 @@ async function generateRecommendationFromPrefs(
       previousSurfaceSnapshot?.track &&
       (!currentTrackKey || currentTrackKey !== previousTrackKey)
     ) {
-      restoreRecommendationSurfaceSnapshot(previousSurfaceSnapshot);
+      if (preferReadyStylePreview && previousSurfaceSnapshot.track.style !== prefs.style) {
+        restoreRecommendationSurfaceSnapshot(previousSurfaceSnapshot, { autoplay: false });
+      } else {
+        restoreRecommendationSurfaceSnapshot(previousSurfaceSnapshot);
+      }
     }
   }
 }
@@ -67306,11 +67319,13 @@ async function runSwipeStyleRecommendation(style = "") {
 
   const previousTrack = currentRecommendation;
   const interactionStartedAt = discoveryInteractionNow();
+  const preferReadyStylePreview = !isNativeAppRuntime() && !isAppStoreRuntimeMode();
   savePreferences();
   if (tryPresentInteractionBudgetRecommendation({
     prefs,
     sourceTrack: previousTrack,
     avoidArtistName: previousTrack?.artist || "",
+    requireDirectAudio: preferReadyStylePreview && !externalDatasetImportedStyles.has(safeStyle),
     message: t("swipeStyleDeckGenerated", { style: styleLabelByValue(safeStyle) }),
     action: "style_deck",
     startedAt: interactionStartedAt
@@ -67330,7 +67345,7 @@ async function runSwipeStyleRecommendation(style = "") {
       resetRejected: false,
       avoidTrackKey: previousTrack ? `${previousTrack.artist}::${previousTrack.song}` : "",
       avoidArtistName: previousTrack?.artist || "",
-      preferReadyStylePreview: !isNativeAppRuntime() && !isAppStoreRuntimeMode(),
+      preferReadyStylePreview,
       allowKnownFallback: false
     },
     "catalog"
