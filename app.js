@@ -4910,7 +4910,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261207audio1";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261207audio2";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const REVIEWED_STYLE_CATALOG_PATHS = {
@@ -4964,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207audio1";
+const SONIC_APP_BUILD_ID = "20261207audio2";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -24770,6 +24770,7 @@ function addDynamicTrackToCatalog({
   if (isReviewedCatalogSource(source) && !reviewed) return false;
   const recordingIdentity = { style, artist: artistName, song: songName, source, bpmExact, catalogMetadata, sourceTags, bandcampTrackUrl, bandcampTrackId };
   const incomingProof = reviewedRecordingStyleProof(recordingIdentity);
+  const incomingPlaybackRepair = source.startsWith("dynamic_dataset_local_runtime_") && sourceTags.includes("discovery_preview_repair_v1");
   if (REVIEWED_EXACT_APPLE_STYLES.has(style) && sourceTags.includes("reviewed_recording_style_v27") &&
       (!incomingProof?.applePreviewAsset || !reviewedPublisherApplePreviewMatches(incomingProof, previewUrl))) return false;
   const curatedInput = applyCuratedTrackMetadata({
@@ -24822,7 +24823,8 @@ function addDynamicTrackToCatalog({
   if (existingKeys.has(key)) {
     const exactIndex = catalog.findIndex(track => recommendationTrackKey(track) === key && canonicalArtistIdentity(track.artist) === canonicalArtistIdentity(artistName) && normalize(track.song) === normalize(songName));
     const existing = catalog[exactIndex];
-    if (exactIndex >= 0 && (reviewed || incomingProof) && !reviewedRecordingStyleProof(existing) && !reviewedCatalogRecording(existing)) {
+    const canReplacePreview = incomingPlaybackRepair && existing?.style === style;
+    if (exactIndex >= 0 && (reviewed || incomingProof || canReplacePreview) && !reviewedRecordingStyleProof(existing) && !reviewedCatalogRecording(existing)) {
       reviewedReplacementIndex = exactIndex;
     } else if (existing?.style === style && (reviewed || source.startsWith("dynamic_dataset_local_runtime_"))) {
       const currentIds = catalogTrackRecordingIds(existing);
@@ -58690,18 +58692,25 @@ function interactionFallbackTrackAllowed(
   return true;
 }
 
-function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRecommendation, avoidArtistName = "" } = {}) {
+function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRecommendation, avoidArtistName = "", preferRepairedPreview = false } = {}) {
   const normalizedPrefs = normalizeRecommendationPrefs(prefs || {});
   if (hasReviewedStyleCatalog(normalizedPrefs.style)) {
     return pickReviewedStyleRecommendation(normalizedPrefs, { sourceTrack, avoidArtistName });
+  }
+  const blockedArtists = buildGlobalArtistExclusionSet(
+    [sourceTrack?.artist || "", avoidArtistName].filter(Boolean)
+  );
+  if (preferRepairedPreview && normalizedPrefs.style) {
+    const repaired = catalogTracksForStyle(normalizedPrefs.style).filter(track =>
+      track.sourceTags?.includes("discovery_preview_repair_v1") && trackHasVerifiedImmediateAudioPreview(track) &&
+      interactionFallbackTrackAllowed(track, normalizedPrefs, sourceTrack, avoidArtistName, { blockedArtists })
+    );
+    if (repaired.length) return pickBestRecommendationCandidate(repaired, normalizedPrefs, { maxWindow: 12, scoreBand: 7 });
   }
   if (selectedPreferenceCount(normalizedPrefs)) {
     const earlyTrack = pickWebOpeningSequenceTrack(normalizedPrefs, sourceTrack, { avoidArtistName });
     if (earlyTrack) return earlyTrack;
   }
-  const blockedArtists = buildGlobalArtistExclusionSet(
-    [sourceTrack?.artist || "", avoidArtistName].filter(Boolean)
-  );
   const pools = [];
   if (Array.isArray(suggestionQueueTracks) && suggestionQueueTracks.length) {
     pools.push(suggestionQueueTracks.slice(0, SUGGESTION_QUEUE_TARGET));
@@ -58773,7 +58782,7 @@ function tryPresentInteractionBudgetRecommendation({
   prefs = lastPrefs,
   sourceTrack = currentRecommendation,
   avoidArtistName = "",
-  requireDirectAudio = false,
+  preferRepairedPreview = false,
   message = "",
   action = "discovery",
   startedAt = discoveryInteractionNow()
@@ -58781,9 +58790,8 @@ function tryPresentInteractionBudgetRecommendation({
   if (recommendationRunBusy || !prefs || !canUseMusicDiscovery()) return false;
   const requestedStyle = selectableSwipeStyle(prefs?.style || "");
   const track = pickAuthorizedPreviewTrack(normalizeRecommendationPrefs(prefs), sourceTrack, { avoidArtistName }) ||
-    pickInteractionBudgetTrack({ prefs, sourceTrack, avoidArtistName });
+    pickInteractionBudgetTrack({ prefs, sourceTrack, avoidArtistName, preferRepairedPreview });
   if (!track) return false;
-  if (requireDirectAudio && track.source !== AUTHORIZED_PREVIEW_SOURCE && !trackHasVerifiedImmediateAudioPreview(track)) return false;
   if (requestedStyle && selectableSwipeStyle(track.style || "") !== requestedStyle) return false;
   if (!trackMatchesBpmPreference(track, prefs.bpm)) return false;
   const finalPrefs = normalizeRecommendationPrefs({
@@ -66238,7 +66246,9 @@ async function generateRecommendationFromPrefs(
       // Load verified clips before trying legacy provider IDs for an explicit style.
       await searchBudget.wait(() => hydrateExternalDatasetPackInBackground({ style: prefs.style }));
       assertRecommendationSessionCurrent(sessionGeneration);
-      const track = pickInteractionBudgetTrack({ prefs, sourceTrack: previousSurfaceSnapshot?.track, avoidArtistName });
+      const track = pickInteractionBudgetTrack({
+        prefs, sourceTrack: previousSurfaceSnapshot?.track, avoidArtistName, preferRepairedPreview: true
+      });
       if (trackHasInstantPlaybackRoute(track) && presentInstantSwipeRecommendation({ track, prefs })) {
         recommendationCommitted = true;
         return true;
@@ -67321,11 +67331,11 @@ async function runSwipeStyleRecommendation(style = "") {
   const interactionStartedAt = discoveryInteractionNow();
   const preferReadyStylePreview = !isNativeAppRuntime() && !isAppStoreRuntimeMode();
   savePreferences();
-  if (tryPresentInteractionBudgetRecommendation({
+  if ((!preferReadyStylePreview || externalDatasetImportedStyles.has(safeStyle)) && tryPresentInteractionBudgetRecommendation({
     prefs,
     sourceTrack: previousTrack,
     avoidArtistName: previousTrack?.artist || "",
-    requireDirectAudio: preferReadyStylePreview && !externalDatasetImportedStyles.has(safeStyle),
+    preferRepairedPreview: preferReadyStylePreview,
     message: t("swipeStyleDeckGenerated", { style: styleLabelByValue(safeStyle) }),
     action: "style_deck",
     startedAt: interactionStartedAt

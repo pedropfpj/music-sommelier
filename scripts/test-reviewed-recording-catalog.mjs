@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { createAppRuntimeTestContext } from './app-runtime-test-harness.mjs';
-import { mergeRows } from './build-runtime-catalog.mjs';
+import { applyDiscoveryPreviewRepair, mergeRows } from './build-runtime-catalog.mjs';
 
 const json = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
 const core = await json('../data/runtime-catalog-v1/core.json');
@@ -258,4 +258,20 @@ for (const row of technoRows) {
   assert.equal(technoContext.hasReliableBpmForTrack(track), false);
   assert.deepEqual(Array.from(technoContext.previewCandidatesForTrack({ ...track, previewCandidates: [wrongMaster] })), [row.preview_url]);
 }
+const repairData = await json('../data/web-discovery-preview-repairs-v1.json');
+const ambientRepair = repairData.records.find(row => row.style === 'ambient' && row.provider === 'apple_music');
+const ambientShard = await json('../data/runtime-catalog-v1/styles/ambient.json');
+const repairedAmbient = ambientShard.find(row => row.recording_id === `apple_music:${ambientRepair.id}`);
+const oldAmbient = { ...repairedAmbient, preview_url: 'https://sonicsearch.app/api/deezer-preview?id=80' };
+delete oldAmbient.recording_id;
+oldAmbient.source_tags = oldAmbient.source_tags.replace(/;?discovery_preview_repair_v1/, '');
+assert.throws(() => applyDiscoveryPreviewRepair({ ...oldAmbient, style: 'downtempo' }, ambientRepair), /existing recording/);
+assert.throws(() => applyDiscoveryPreviewRepair({ ...oldAmbient, duration_sec: '25' }, ambientRepair), /Unbound Apple/);
+const repairContext = createAppRuntimeTestContext();
+repairContext.catalog.length = 0;
+repairContext.mergeExternalDatasetRows([oldAmbient], 'dataset_local_runtime_ambient');
+repairContext.mergeExternalDatasetRows([repairedAmbient], 'dataset_local_runtime_ambient');
+const matchedAmbient = repairContext.catalog.filter(track => track.artist === ambientRepair.artist && track.song === ambientRepair.song);
+assert.equal(matchedAmbient.length, 1);
+assert.equal(matchedAmbient[0].previewUrl, ambientRepair.previewUrl);
 console.log('Reviewed recording catalog passed: cold core and shards, exact Full-on Night, House and Techno previews, strict recording/style/BPM/history gates, cache reload, and atomic master replacement without artist-wide permission.');

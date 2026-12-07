@@ -254,6 +254,17 @@ export function applyDiscoveryPreviewRepair(row, repair) {
       (reviewedRecordingRow(row) && row.recording_id !== recordingId)) {
     throw new Error(`Conflicting playback repair identity: ${recordingId}`);
   }
+  const artist = repair.creditedArtist || row.artist;
+  if (repair.creditedArtist && !artist.split(/[&,]/).some(credit => token(credit) === token(row.artist))) {
+    throw new Error(`Official recording credit does not include the catalog artist: ${recordingId}`);
+  }
+  const verified = {
+    ...row,
+    artist,
+    recording_id: recordingId,
+    source_url: recording.href,
+    source_tags: [row.source_tags, 'discovery_preview_repair_v1'].filter(Boolean).join(';')
+  };
   if (provider === 'apple_music') {
     const preview = new URL(previewUrl);
     if (recording.origin !== 'https://music.apple.com' ||
@@ -264,15 +275,19 @@ export function applyDiscoveryPreviewRepair(row, repair) {
         Math.abs(Number(row.duration_sec) - repair.durationSeconds) > 2.5) {
       throw new Error(`Unbound Apple audio: ${recordingId}`);
     }
-    return { ...row, recording_id: recordingId, source_url: recording.href, preview_url: preview.href };
+    return { ...verified, preview_url: preview.href };
   }
   const previousUrls = [row.source_url, row.bandcamp_track_url];
   const release = repair.releaseUrl ? new URL(repair.releaseUrl) : null;
-  const matchesRelease = release?.origin === recording.origin && release.pathname.startsWith('/album/') &&
-    previousUrls.includes(release.href);
+  const matchesDuration = Number.isFinite(Number(row.duration_sec)) && Number.isFinite(repair.durationSeconds) &&
+    Math.abs(Number(row.duration_sec) - repair.durationSeconds) <= 2.5;
+  const matchesRelease = release?.origin === recording.origin && (
+    (release.pathname.startsWith('/album/') && (previousUrls.includes(release.href) || matchesDuration)) ||
+    (release.href === recording.href && matchesDuration)
+  );
   if (provider === 'bandcamp' && recording.hostname.endsWith('.bandcamp.com') && recording.pathname.startsWith('/track/') &&
       (previousUrls.includes(recording.href) || matchesRelease)) {
-    return { ...row, recording_id: recordingId, source_url: recording.href, bandcamp_track_id: id, bandcamp_track_url: recording.href };
+    return { ...verified, bandcamp_track_id: id, bandcamp_track_url: recording.href };
   }
   throw new Error(`Unbound playback repair: ${recordingId}`);
 }
@@ -329,7 +344,11 @@ export async function buildRuntimeCatalog() {
   for (const repair of repairs.records) {
     const key = `${token(repair.style)}::${token(repair.artist)}::${token(repair.song)}`;
     if (repairedTracks.has(key)) throw new Error(`Duplicate playback repair: ${key}`);
-    deduped.set(key, applyDiscoveryPreviewRepair(deduped.get(key), repair));
+    const fixed = applyDiscoveryPreviewRepair(deduped.get(key), repair);
+    const fixedKey = `${token(fixed.style)}::${token(fixed.artist)}::${token(fixed.song)}`;
+    if (fixedKey !== key && deduped.has(fixedKey)) throw new Error(`Duplicate corrected recording credit: ${fixedKey}`);
+    deduped.delete(key);
+    deduped.set(fixedKey, fixed);
     repairedTracks.add(key);
   }
 
