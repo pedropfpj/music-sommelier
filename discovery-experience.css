@@ -27,6 +27,24 @@
 #swipeStartPanel #trackPreview { width:100%; margin-bottom:10px; }
 #swipeStartPanel #previewPlayBtn { width:100%; min-height:48px; border-radius:10px; font-family:inherit; }
 #swipeStartPanel #previewPlayBtn[data-playback-state="retry"] { display:block; background:#baf3d8; color:#10231e; border:1px solid #baf3d8; font-weight:700; }
+.discover-trends-preview-credit:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.18rem 0.65rem;
+  color: #b1c5bd;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+.discover-trends-preview-credit a {
+  display: inline-flex;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  padding-inline: 3px;
+}
+.discover-trends-preview-credit img { display:block; width:auto; height:30px; }
+.discover-trends-preview-credit a:focus-visible { outline:2px solid #9effcc; outline-offset:2px; }
 #swipeStartPanel #listeningPrompt > p, #swipeStartPanel #previewLikeBtn, #swipeStartPanel #previewDislikeBtn { display:none; }
 #swipeStartPanel #listeningPrompt { border:0; margin:8px 0 0; padding:0; background:transparent; }
 #swipeStartPanel #previewIssueBtn { font-size:13px; min-height:44px; background:transparent; color:#c5d8d9; border-color:#456369; }
@@ -362,9 +380,10 @@ html:not([data-web-audience="true"]) #discoverTrends,
   background: #101d20;
 }
 
-#discoverTrends :is([data-trends-period], .discover-trends-action, [data-trends-retry]) {
+#discoverTrends :is([data-trends-period], .discover-trends-action, .discover-trends-play, [data-trends-retry]) {
   display: inline-flex;
   min-height: 44px;
+  box-sizing: border-box;
   align-items: center;
   justify-content: center;
   padding: 0.37rem 0.68rem;
@@ -478,10 +497,89 @@ html:not([data-web-audience="true"]) #discoverTrends,
   font: 600 0.74rem/1.3 "Chakra Petch", sans-serif;
 }
 
-.discover-trends-action {
+.discover-trends-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.42rem;
   flex: 0 0 auto;
+}
+
+.discover-trends-action {
   min-width: 44px;
-  max-width: min(37%, 10rem);
+}
+
+#discoverTrends .discover-trends-play {
+  min-width: 6.8rem;
+  gap: 0.42rem;
+  border-color: #7c9e73;
+  background: #243929;
+  color: var(--trends-accent);
+  cursor: pointer;
+}
+
+.discover-trends-play::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 0.64rem;
+  height: 0.69rem;
+  box-sizing: border-box;
+  background: currentColor;
+  clip-path: polygon(12% 0, 100% 50%, 12% 100%);
+}
+
+#discoverTrends .discover-trends-play:hover:not([data-playback-state="loading"], [data-playback-state="unavailable"]) {
+  border-color: var(--trends-accent);
+  background: #344a2e;
+}
+
+#discoverTrends .discover-trends-play[data-playback-state="playing"] {
+  border-color: var(--trends-accent);
+  background: var(--trends-accent);
+  color: #18261c;
+}
+
+#discoverTrends .discover-trends-play[data-playback-state="playing"]:hover {
+  background: #e7f6c7;
+}
+
+.discover-trends-play[data-playback-state="playing"]::before {
+  background: linear-gradient(to right, currentColor 32%, transparent 32% 68%, currentColor 68%);
+  clip-path: none;
+}
+
+#discoverTrends .discover-trends-play[data-playback-state="loading"] {
+  cursor: wait;
+}
+
+.discover-trends-play[data-playback-state="loading"]::before {
+  height: 0.64rem;
+  border: 1px solid currentColor;
+  border-inline-end-color: transparent;
+  border-radius: 50%;
+  background: transparent;
+  clip-path: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .discover-trends-play[data-playback-state="loading"]::before {
+    animation: discover-trends-loading 0.8s linear infinite;
+  }
+}
+
+@keyframes discover-trends-loading {
+  to { transform: rotate(360deg); }
+}
+
+#discoverTrends .discover-trends-play[data-playback-state="unavailable"] {
+  border-color: #41584c;
+  background: #182924;
+  color: var(--trends-muted);
+  cursor: default;
+  opacity: 1;
+}
+
+.discover-trends-play[data-playback-state="unavailable"]::before {
+  content: none;
 }
 
 .discover-trends-status,
@@ -520,5 +618,17 @@ html:not([data-web-audience="true"]) #discoverTrends,
   #discoverTrends [data-trends-period],
   #discoverTrends .discover-trends-action {
     padding-inline: 0.26rem;
+  }
+}
+
+@media (max-width: 440px) {
+  .discover-trends-row {
+    display: grid;
+    grid-template-columns: 1.4rem auto minmax(0, 1fr);
+  }
+
+  .discover-trends-actions {
+    grid-column: 3;
+    flex-wrap: wrap;
   }
 }

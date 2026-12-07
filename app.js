@@ -4964,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207trends2";
+const SONIC_APP_BUILD_ID = "20261207trends3";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -25526,7 +25526,10 @@ const DISCOVER_TRENDS_COPY = {
     apple: "Apple Music Brasil", itunes: "iTunes Store Brasil", listenbrainz: "Comunidade ListenBrainz", quarterScope: "Último trimestre fechado",
     loading: "Carregando tendências…", empty: "Ainda não há dados para este período.",
     unavailable: "O ranking está indisponível agora.", retry: "Tentar novamente", stale: "Última atualização disponível",
-    listens: "escutas", open: "Abrir", openTrack: (title, source) => `Abrir ${title} em ${source}`
+    listens: "escutas", open: "Abrir", openTrack: (title, source) => `Abrir ${title} em ${source}`,
+    ready: "Prévia", loadingPreview: "Iniciando…", playing: "Pausar", paused: "Continuar", retryPreview: "Tentar de novo", unavailablePreview: "Sem prévia",
+    playTrack: title => `Tocar prévia de ${title}`, pauseTrack: title => `Pausar prévia de ${title}`, resumeTrack: title => `Continuar prévia de ${title}`,
+    noPreview: title => `Prévia indisponível para ${title}`, courtesy: "Prévia fornecida pelo iTunes", store: "Obtenha no iTunes Store"
   },
   en: {
     title: "Trending now", periodsLabel: "Chart period",
@@ -25534,7 +25537,10 @@ const DISCOVER_TRENDS_COPY = {
     apple: "Apple Music Brazil", itunes: "iTunes Store Brazil", listenbrainz: "ListenBrainz community", quarterScope: "Last completed quarter",
     loading: "Loading trends…", empty: "There’s no data for this period yet.",
     unavailable: "The chart is unavailable right now.", retry: "Try again", stale: "Last available update",
-    listens: "listens", open: "Open", openTrack: (title, source) => `Open ${title} on ${source}`
+    listens: "listens", open: "Open", openTrack: (title, source) => `Open ${title} on ${source}`,
+    ready: "Preview", loadingPreview: "Starting…", playing: "Pause", paused: "Resume", retryPreview: "Try again", unavailablePreview: "No preview",
+    playTrack: title => `Play preview of ${title}`, pauseTrack: title => `Pause preview of ${title}`, resumeTrack: title => `Resume preview of ${title}`,
+    noPreview: title => `Preview unavailable for ${title}`, courtesy: "Preview provided courtesy of iTunes", store: "Get it on the iTunes Store"
   },
   es: {
     title: "Tendencias del momento", periodsLabel: "Período de la lista",
@@ -25542,7 +25548,10 @@ const DISCOVER_TRENDS_COPY = {
     apple: "Apple Music Brasil", itunes: "iTunes Store Brasil", listenbrainz: "Comunidad ListenBrainz", quarterScope: "Último trimestre completo",
     loading: "Cargando tendencias…", empty: "Aún no hay datos para este período.",
     unavailable: "La lista no está disponible ahora.", retry: "Intentar de nuevo", stale: "Última actualización disponible",
-    listens: "escuchas", open: "Abrir", openTrack: (title, source) => `Abrir ${title} en ${source}`
+    listens: "escuchas", open: "Abrir", openTrack: (title, source) => `Abrir ${title} en ${source}`,
+    ready: "Vista previa", loadingPreview: "Iniciando…", playing: "Pausar", paused: "Continuar", retryPreview: "Volver a intentar", unavailablePreview: "Sin vista previa",
+    playTrack: title => `Reproducir vista previa de ${title}`, pauseTrack: title => `Pausar vista previa de ${title}`, resumeTrack: title => `Continuar vista previa de ${title}`,
+    noPreview: title => `Vista previa no disponible para ${title}`, courtesy: "Vista previa cortesía de iTunes", store: "Consíguelo en iTunes Store"
   }
 };
 const DISCOVER_TRENDS_SOURCES = {
@@ -25551,7 +25560,10 @@ const DISCOVER_TRENDS_SOURCES = {
   listenbrainz: { host: "listenbrainz.org", label: "listenbrainz", url: "https://listenbrainz.org/stats/" }
 };
 const discoverTrendsChart = new Map();
+const discoverTrendsTrackDetails = new WeakMap();
+const discoverTrendsButtonTracks = new WeakMap();
 const discoverTrendsPanel = document.getElementById("discoverTrends");
+const discoverTrendsPreviewCredit = document.querySelector("[data-trends-preview-credit]");
 let discoverTrendsPeriod = "day";
 let discoverTrendsObserved = false;
 
@@ -25571,6 +25583,58 @@ function discoverTrendsLink(url, label, className = "") {
   link.className = className;
   link.textContent = label;
   return link;
+}
+
+function discoverTrendsPreview(track) {
+  if (track.previewStatus !== "available" || track.previewSource !== "iTunes") return null;
+  const id = String(track.previewTrackId || "");
+  if (!/^[1-9]\d{0,19}$/.test(id)) return null;
+  const url = discoverTrendsUrl(track.previewUrl, host => host === "audio-ssl.itunes.apple.com" || host === "audio-ssl.mzstatic.com");
+  const link = discoverTrendsUrl(track.previewTrackUrl, host => host === "music.apple.com" || host === "itunes.apple.com");
+  if (!url || !link) return null;
+  const store = new URL(link);
+  const storeId = store.searchParams.get("i") || store.pathname.match(/\/(?:id)?([1-9]\d{0,19})\/?$/)?.[1];
+  return storeId === id ? { id, url, link } : null;
+}
+
+function renderDiscoverTrendsPlayButton(button, copy) {
+  const { preview, track } = discoverTrendsButtonTracks.get(button);
+  const active = discoverTrendsTrackDetails.get(currentRecommendation);
+  const selected = Boolean(preview && active?.id === preview.id);
+  const playerState = previewPlayBtn?.dataset.playbackState;
+  const state = !preview ? "unavailable" : !selected ? "ready" :
+    playerState === "loading" || playerState === "playing" || playerState === "retry" ? playerState :
+    trackPreview?.paused && !trackPreview.ended && trackPreview.currentTime > 0 ? "paused" : "ready";
+  const labels = { loading: copy.loadingPreview, retry: copy.retryPreview, unavailable: copy.unavailablePreview };
+  const names = { playing: copy.pauseTrack, paused: copy.resumeTrack, unavailable: copy.noPreview };
+  button.textContent = labels[state] || copy[state];
+  button.dataset.playbackState = state;
+  button.disabled = state === "unavailable";
+  button.setAttribute("aria-disabled", String(state === "loading" || button.disabled));
+  button.setAttribute("aria-busy", String(state === "loading"));
+  button.setAttribute("aria-pressed", String(state === "playing"));
+  button.setAttribute("aria-label", (names[state] || copy.playTrack)(track.title));
+}
+
+function syncDiscoverTrendsPlayback() {
+  const copy = DISCOVER_TRENDS_COPY[currentLanguage] || DISCOVER_TRENDS_COPY.pt;
+  for (const button of discoverTrendsPanel?.querySelectorAll("[data-trends-play]") || []) {
+    renderDiscoverTrendsPlayButton(button, copy);
+  }
+  const active = discoverTrendsTrackDetails.get(currentRecommendation);
+  if (!discoverTrendsPreviewCredit) return;
+  discoverTrendsPreviewCredit.hidden = !active;
+  if (!active) {
+    if (previewPanel) delete previewPanel.dataset.trendsRecordingId;
+    return;
+  }
+  previewPanel.dataset.trendsRecordingId = active.id;
+  discoverTrendsPreviewCredit.querySelector("span").textContent = copy.courtesy;
+  const store = discoverTrendsPreviewCredit.querySelector("a");
+  store.href = active.link;
+  const badge = store.querySelector("img");
+  badge.alt = copy.store;
+  badge.src = `assets/itunes-store/${Object.hasOwn(DISCOVER_TRENDS_COPY, currentLanguage) ? currentLanguage : "pt"}.svg`;
 }
 
 function discoverTrendsRow(track, index, provider, copy) {
@@ -25614,7 +25678,16 @@ function discoverTrendsRow(track, index, provider, copy) {
   const link = discoverTrendsLink(href, copy.open, "discover-trends-action");
   link.dataset.trendsAction = "";
   link.setAttribute("aria-label", copy.openTrack(track.title, copy[provider.label]));
-  item.append(rank, cover, names, link);
+  const actions = document.createElement("span");
+  actions.className = "discover-trends-actions";
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "discover-trends-play";
+  button.dataset.trendsPlay = String(track.id);
+  button.setAttribute("aria-controls", "previewPanel");
+  discoverTrendsButtonTracks.set(button, { track, preview: discoverTrendsPreview(track), artwork });
+  actions.append(button, link);
+  item.append(rank, cover, names, actions);
   return item;
 }
 
@@ -25651,7 +25724,12 @@ function renderDiscoverTrends() {
   }
   const rows = provider && Array.isArray(chart.data.tracks)
     ? chart.data.tracks.slice(0, 8).map((track, index) => discoverTrendsRow(track, index, provider, copy)).filter(Boolean) : [];
+  const focusedTrack = results.contains(document.activeElement) && document.activeElement.dataset.trendsPlay;
   results.replaceChildren(...rows);
+  if (focusedTrack) {
+    [...results.querySelectorAll("[data-trends-play]")].find(button => button.dataset.trendsPlay === focusedTrack)?.focus({ preventScroll: true });
+  }
+  syncDiscoverTrendsPlayback();
   results.hidden = !rows.length;
   const loading = !chart.data && !chart.error;
   results.setAttribute("aria-busy", String(loading));
@@ -25675,7 +25753,7 @@ function loadDiscoverTrends(period, { force = false } = {}) {
   discoverTrendsChart.set(period, state);
   renderDiscoverTrends();
   const route = resolveAppApiEndpoint(`/api/discover-trends?period=${encodeURIComponent(period)}`);
-  void fetchWithTimeout(route, { headers: { Accept: "application/json" } }, 14500)
+  void fetchWithTimeout(route, { headers: { Accept: "application/json" } }, 18000)
     .then(async response => {
       if (!response.ok) throw new Error("trends_unavailable");
       const chart = await response.json();
@@ -25706,6 +25784,47 @@ function ensureDiscoverTrendsReady() {
   } else {
     loadDiscoverTrends(discoverTrendsPeriod);
   }
+}
+
+function playDiscoverTrendsPreview(button) {
+  const entry = discoverTrendsButtonTracks.get(button);
+  if (!entry?.preview || button.getAttribute("aria-disabled") === "true" || currentActiveAppTabName() !== "discover" || discoveryActionBusy()) return;
+  if (discoverTrendsTrackDetails.get(currentRecommendation)?.id === entry.preview.id) {
+    toggleDiscoverTrendsPlayer(currentRecommendation);
+    return;
+  }
+  const track = {
+    artist: entry.track.artist, song: entry.track.title, style: "", label: "", bpm: "", energy: "unknown",
+    vocals: "unknown", context: [], vibe: "", source: "discover_trends", coverArtUrl: entry.artwork,
+    previewUrl: entry.preview.url, previewCandidates: [entry.preview.url],
+    catalogMetadata: { recording_id: `apple_music:${entry.preview.id}`, source_url: entry.preview.link }
+  };
+  discoverTrendsTrackDetails.set(track, entry.preview);
+  previewRecoveryToken += 1;
+  previewRecoveryBusy = false;
+  restoreRecommendationSurfaceSnapshot({ track, prefs: lastPrefs }, { restartPreview: false });
+  // This render commits the known recording synchronously, inside the tap Safari requires.
+  void renderPreview(track, { autoplay: false });
+  toggleDiscoverTrendsPlayer(track);
+}
+
+function toggleDiscoverTrendsPlayer(track) {
+  if (track !== currentRecommendation || previewPlayBtn?.dataset.playbackState === "loading") return;
+  if (trackPreviewElementMatchesTrack(track) && !trackPreview.paused) {
+    trackPreview.pause();
+    return;
+  }
+  const preview = discoverTrendsTrackDetails.get(track);
+  if (!preview) return;
+  const resumeAt = trackPreviewElementMatchesTrack(track) && !trackPreview.ended
+    ? Number(trackPreview.dataset.previewRetryPosition || trackPreview.currentTime) || 0 : 0;
+  setPreviewPrimaryPlaybackState("loading");
+  void startTrackPreviewPlayback(trackPreview, { userInitiated: true, resumeAt }).catch(error => {
+    if (currentRecommendation !== track || activePlaybackMatches({ type: "preview", player: trackPreview })) return;
+    setTrackPreviewVisualState("ready");
+    setPreviewPrimaryPlaybackState(error?.name === "NotAllowedError" ? "ready" : "retry");
+    updateDirectPreviewStatus(error?.name === "NotAllowedError" ? "previewReady" : "previewPlayFailed");
+  });
 }
 
 function renderDiscoverGenreResults() {
@@ -34404,7 +34523,7 @@ async function startTrackPreviewPlayback(audioEl = trackPreview, {
     if (!started.ok) return started;
     if (!activePlaybackMatches({ type: "preview", generation, player: audioEl })) {
       try {
-        audioEl.pause();
+        if (!activePlaybackMatches({ type: "preview", player: audioEl })) audioEl.pause();
       } catch (_err) {}
       return { ok: false, reason: "stale_playback" };
     }
@@ -41085,6 +41204,7 @@ function setPreviewPrimaryPlaybackState(state = "ready") {
     ? "previewBufferTimedOut" : "previewStartTimedOut");
   else delete previewPlayBtn.dataset.retryReason;
   if (normalized === "loading" && activePlayback?.state === "buffering") updateDirectPreviewStatus("previewBuffering");
+  if (discoverTrendsPanel && !isNativeAppRuntime() && !isAppStoreRuntimeMode()) syncDiscoverTrendsPlayback();
 }
 
 function stopAllActivePlayback({ reason = "", preserve = "" } = {}) {
@@ -41620,7 +41740,7 @@ function restorePreviewSourceActions(track = currentRecommendation) {
 }
 
 function restoreStoppedDiscoveryPreview(track, { paused = false } = {}) {
-  const sources = restorePreviewSourceActions(track)?.availableSources || [];
+  const sources = discoverTrendsTrackDetails.has(track) ? [] : restorePreviewSourceActions(track)?.availableSources || [];
   const hasDirect = Boolean(ownedTrackPreviewSource(track, trackPreview));
   const hasRoute = hasDirect || sources.length > 0;
   previewPanel?.classList.remove("has-fixed-embeds");
@@ -57579,17 +57699,18 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   resetSwipeCardPosition();
   renderSocialDiscussionEntry(track);
   const hasTrack = Boolean(track);
+  const chartPreview = discoverTrendsTrackDetails.has(track);
   const shareButton = document.getElementById("shareTrackBtn");
-  if (shareButton) shareButton.disabled = !hasTrack;
+  if (shareButton) shareButton.disabled = !hasTrack || chartPreview;
   const directShare = document.getElementById("sendTrackToFriendBtn");
   if (directShare) {
-    directShare.disabled = !hasTrack;
-    directShare.hidden = !hasTrack || window.SonicReleaseFlags?.friendMessages !== true || isNativeAppRuntime() || isAppStoreRuntimeMode();
+    directShare.disabled = !hasTrack || chartPreview;
+    directShare.hidden = !hasTrack || chartPreview || window.SonicReleaseFlags?.friendMessages !== true || isNativeAppRuntime() || isAppStoreRuntimeMode();
   }
   const friendsShare = document.getElementById("shareTrackWithFriendsBtn");
   if (friendsShare) {
-    friendsShare.disabled = !hasTrack;
-    friendsShare.hidden = !hasTrack || isNativeAppRuntime() || isAppStoreRuntimeMode();
+    friendsShare.disabled = !hasTrack || chartPreview;
+    friendsShare.hidden = !hasTrack || chartPreview || isNativeAppRuntime() || isAppStoreRuntimeMode();
   }
   const shareStatus = document.getElementById("sharedTrackStatus");
   if (shareStatus) shareStatus.hidden = true;
@@ -57642,8 +57763,8 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   setGenreSignalChip(topSwipeStyleChip, track);
   if (topSwipeBpmChip) topSwipeBpmChip.textContent = bpm;
   if (topSwipeEnergyChip) topSwipeEnergyChip.textContent = `${t("energyPrefix")} ${energy}`;
-  if (topSwipeLikeBtn) topSwipeLikeBtn.disabled = false;
-  if (topSwipePassBtn) topSwipePassBtn.disabled = false;
+  if (topSwipeLikeBtn) topSwipeLikeBtn.disabled = chartPreview;
+  if (topSwipePassBtn) topSwipePassBtn.disabled = chartPreview;
   if (swipeTrackTitle) swipeTrackTitle.textContent = track.song || unknownTrackText;
   if (swipeTrackMeta) {
     swipeTrackMeta.textContent = `${track.artist || unknownArtistText} • ${sanitizeLabel(track.label, track.artist, track.song)}`;
@@ -57651,8 +57772,8 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   setGenreSignalChip(swipeStyleChip, track);
   if (swipeBpmChip) swipeBpmChip.textContent = bpm;
   if (swipeEnergyChip) swipeEnergyChip.textContent = `${t("energyPrefix")} ${energy}`;
-  if (swipeLikeBtn) swipeLikeBtn.disabled = false;
-  if (swipePassBtn) swipePassBtn.disabled = false;
+  if (swipeLikeBtn) swipeLikeBtn.disabled = chartPreview;
+  if (swipePassBtn) swipePassBtn.disabled = chartPreview;
   renderTrackCardSignals(track, prefs);
   syncQuickKnownDecision(track);
 }
@@ -59415,7 +59536,7 @@ function handleSwipePointerMove(event) {
 }
 
 function handleSwipeKeyboard(event, element) {
-  if (!element || !currentRecommendation || swipeFeedbackBusy) return;
+  if (!element || !currentRecommendation || swipeFeedbackBusy || discoverTrendsTrackDetails.has(currentRecommendation)) return;
   if (event.key === "Escape") {
     event.preventDefault();
     resetSwipeElementPosition(element);
@@ -59438,7 +59559,7 @@ function shouldIgnoreSwipePointerStart(event) {
 }
 
 function beginSwipePointer(event, element) {
-  if (!element || !currentRecommendation || swipeFeedbackBusy) return;
+  if (!element || !currentRecommendation || swipeFeedbackBusy || discoverTrendsTrackDetails.has(currentRecommendation)) return;
   if (typeof event.button === "number" && event.button > 0) return;
   if (shouldIgnoreSwipePointerStart(event)) return;
   element.classList.remove("is-returning", "is-accepted", "is-rejected");
@@ -59493,8 +59614,9 @@ function scheduleRecommendationDetailRender(track, prefs) {
 
 function renderRecommendation(track, prefs, { exactEdition = false } = {}) {
   const preparedEdition = exactEdition && weeklyEditionTrackIsPrepared(track);
-  track = preparedEdition ? track : applyCuratedTrackMetadata(track);
-  if (!track || (!preparedEdition && !isTrackEligibleForRecommendation(track))) return false;
+  const chartPreview = discoverTrendsTrackDetails.has(track);
+  track = preparedEdition || chartPreview ? track : applyCuratedTrackMetadata(track);
+  if (!track || (!preparedEdition && !chartPreview && !isTrackEligibleForRecommendation(track))) return false;
   if (friendsPlaybackContext && !friendsPlaybackMatches(track)) friendsPlaybackContext = null;
   renderFriendsPlaybackNotice();
   weeklyRecommendsController?.trackChanged?.(track);
@@ -59523,7 +59645,7 @@ function renderRecommendation(track, prefs, { exactEdition = false } = {}) {
   // deck was already prepared. Keep the deck's "Agora" slot anchored to the
   // track the listener is actually seeing, so a stale card is never presented
   // as current or reused by the next swipe.
-  if (Array.isArray(suggestionQueueTracks) && suggestionQueueTracks.length) {
+  if (!chartPreview && Array.isArray(suggestionQueueTracks) && suggestionQueueTracks.length) {
     const renderedTrackKey = recommendationTrackKey(track);
     const queueAnchorKey = recommendationTrackKey(suggestionQueueTracks[0]);
     if (renderedTrackKey && renderedTrackKey !== queueAnchorKey) {
@@ -59631,6 +59753,20 @@ async function renderPreview(track, options = {}) {
   const renderPlaybackGeneration = playbackGeneration;
   const autoplayStillRequested = () => options.autoplay !== false &&
     playbackGeneration === renderPlaybackGeneration && previewAutoplayRequested();
+  const chartPreview = discoverTrendsTrackDetails.get(track);
+  if (chartPreview) {
+    setSoundCloudPreviewActionState();
+    setBandcampPreviewActionState();
+    setYouTubePreviewActionState({ visible: false, canToggle: false, canRetry: false, expanded: false });
+    if (currentRecommendation !== track || !commitTrackPreviewSource(track, chartPreview.url, renderToken)) return false;
+    trackPreview.classList.remove("hidden");
+    previewPlayBtn?.classList.remove("hidden");
+    listeningPrompt.classList.remove("hidden");
+    setPreviewPrimaryPlaybackState("ready");
+    setTrackPreviewVisualState("ready");
+    updateDirectPreviewStatus("previewReady");
+    return true;
+  }
   if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
     const url = authorizedPreviewUrl(track);
     setSoundCloudPreviewActionState();
@@ -59958,6 +60094,13 @@ async function recoverCurrentPreviewAfterPlaybackIssue(reason = "error") {
   if (!currentRecommendation || !trackPreview) return;
   if (trackPreview.dataset.previewProbing === "true") return;
   const track = currentRecommendation;
+  if (discoverTrendsTrackDetails.has(track)) {
+    stopAllActivePlayback({ reason: "trend_preview_error", preserve: "preview" });
+    setPreviewPrimaryPlaybackState("retry");
+    setTrackPreviewVisualState("ready");
+    updateDirectPreviewStatus("previewPlayFailed");
+    return;
+  }
   if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
     markAuthorizedPreviewUnavailable(track, "authorized_preview_playback_failed");
     return;
@@ -68926,6 +69069,10 @@ bind(trackPreview, "ended", () => {
 
 bind(previewPlayBtn, "click", async () => {
   if (!trackPreview || previewPlayBtn?.disabled || !currentRecommendation) return;
+  if (discoverTrendsTrackDetails.has(currentRecommendation)) {
+    toggleDiscoverTrendsPlayer(currentRecommendation);
+    return;
+  }
   if (previewPlayBtn.dataset.playbackState === "playing" && activePlayback?.trackKey === recommendationTrackKey(currentRecommendation)) {
     if (activePlayback.type === "preview") {
       trackPreview.pause();
@@ -70306,8 +70453,12 @@ bind(document.getElementById("recommendationRecoveryFilters"), "click", () => {
   setActiveAppTab("filters", { focusPanel: true });
 });
 bind(discoverTrendsPanel, "click", event => {
-  const target = event.target instanceof Element ? event.target.closest("[data-trends-period], [data-trends-retry]") : null;
+  const target = event.target instanceof Element ? event.target.closest("[data-trends-period], [data-trends-retry], [data-trends-play]") : null;
   if (!target) return;
+  if (target.hasAttribute("data-trends-play")) {
+    playDiscoverTrendsPreview(target);
+    return;
+  }
   if (target.hasAttribute("data-trends-retry")) {
     discoverTrendsPanel.querySelector('[data-trends-period][aria-pressed="true"]')?.focus();
     loadDiscoverTrends(discoverTrendsPeriod, { force: true });

@@ -31,11 +31,82 @@ function payloadFor(period) {
   const source = period === "day" ? "apple_music" : "listenbrainz";
   const days = { week: 7, month: 30, quarter: 90 };
   const track = period === "day" ? catalogTrack : { ...listeningTrack, title: `Fixture ${period} track` };
+  const previewTrackId = period === "day" ? track.id : String(1000000000 + periods.indexOf(period));
+  const preview = period === "quarter" ? { previewStatus: "unavailable" } : {
+    previewStatus: "available", previewSource: "iTunes", previewTrackId,
+    previewUrl: `https://audio-ssl.itunes.apple.com/sonic-test/${previewTrackId}.wav`,
+    previewTrackUrl: `https://music.apple.com/br/song/${previewTrackId}`
+  };
   return {
     period, source, updatedAt: new Date(now).toISOString(),
     from: days[period] ? new Date(now - days[period] * 86400000).toISOString() : null,
-    to: days[period] ? new Date(now).toISOString() : null, tracks: [track]
+    to: days[period] ? new Date(now).toISOString() : null, tracks: [{ ...track, ...preview }]
   };
+}
+
+function testPreviewAudio() {
+  const sampleRate = 8000;
+  const dataSize = 12 * sampleRate * 2;
+  const audio = Buffer.alloc(44 + dataSize);
+  audio.write("RIFF", 0);
+  audio.writeUInt32LE(audio.length - 8, 4);
+  audio.write("WAVEfmt ", 8);
+  audio.writeUInt32LE(16, 16);
+  audio.writeUInt16LE(1, 20);
+  audio.writeUInt16LE(1, 22);
+  audio.writeUInt32LE(sampleRate, 24);
+  audio.writeUInt32LE(2 * sampleRate, 28);
+  audio.writeUInt16LE(2, 32);
+  audio.writeUInt16LE(16, 34);
+  audio.write("data", 36);
+  audio.writeUInt32LE(dataSize, 40);
+  for (let sample = 0; sample < dataSize / 2; sample++) {
+    audio.writeInt16LE(Math.round(700 * Math.sin(2 * Math.PI * 440 * sample / sampleRate)), 44 + 2 * sample);
+  }
+  return audio;
+}
+
+async function checkPreviewInteraction(page) {
+  const audio = testPreviewAudio();
+  await page.route("https://audio-ssl.itunes.apple.com/sonic-test/**", route => {
+    const bytes = route.request().headers().range?.match(/^bytes=(\d+)-(\d*)$/);
+    const start = Number(bytes?.[1] || 0);
+    const end = Math.min(bytes?.[2] ? Number(bytes[2]) : audio.length - 1, audio.length - 1);
+    return route.fulfill({ status: bytes ? 206 : 200, body: audio.subarray(start, end + 1), headers: {
+      "content-type": "audio/wav", "accept-ranges": "bytes",
+      ...(bytes ? { "content-range": `bytes ${start}-${end}/${audio.length}` } : {})
+    } });
+  });
+  const url = page.url();
+  for (const period of ["day", "month"]) {
+    await openPeriod(page, period);
+    const track = payloadFor(period).tracks[0];
+    const button = page.locator(`${results} [data-trends-play]`);
+    await button.click();
+    await page.waitForFunction(track => {
+      const audio = document.getElementById("trackPreview");
+      return audio.currentSrc === track.previewUrl && !audio.paused && !audio.muted && audio.currentTime > 0.15 &&
+        audio.played.length > 0 && document.getElementById("topSwipeTitle").textContent === track.title;
+    }, track);
+    assert.equal(await button.getAttribute("aria-pressed"), "true");
+    assert.equal(await page.locator("#previewPanel").getAttribute("data-trends-recording-id"), track.previewTrackId);
+    const credit = page.locator("[data-trends-preview-credit]");
+    assert.ok(await credit.isVisible());
+    assert.equal(await credit.locator("a").getAttribute("href"), track.previewTrackUrl);
+    await button.click();
+    await page.waitForFunction(() => document.querySelector("[data-trends-play]").dataset.playbackState === "paused");
+    const pausedAt = await page.locator("#trackPreview").evaluate(audio => audio.currentTime);
+    await button.click();
+    await page.waitForFunction(pausedAt => {
+      const audio = document.getElementById("trackPreview");
+      return !audio.paused && audio.currentTime > pausedAt + 0.1;
+    }, pausedAt);
+    assert.equal(await page.locator("#appTabBar [aria-current=page]").getAttribute("data-app-tab-target"), "discover");
+    assert.equal(page.url(), url);
+  }
+  await openPeriod(page, "quarter");
+  assert.equal(await page.locator(`${results} [data-trends-play]`).isDisabled(), true);
+  assert.equal(await page.locator(`${results} [data-trends-action]`).count(), 1);
 }
 
 function deferred() {
@@ -258,6 +329,7 @@ try {
 
   assert.deepEqual([...new Set(requests.map(request => request.period))].sort(), periods.slice().sort());
   assert.ok(requests.every(request => request.method === "GET"));
+  await checkPreviewInteraction(page);
   await checkResponsive(page);
   await checkLocales(page);
   assert.deepEqual(errors, []);
@@ -265,7 +337,7 @@ try {
   await checkAppStoreGuard(browser, preview.baseUrl);
 
   if (process.env.SONIC_TRENDS_LIVE === "true") await checkLive(preview.baseUrl);
-  console.log(`Trends UI passed on ${engine}: four periods, source links, stale-response protection, unavailable and empty states, PT/EN/ES, genre search, 320/393/1440px layouts and the App Store runtime guard.`);
+  console.log(`Trends UI passed on ${engine}: four periods, preview playback and transport, source links, stale-response protection, unavailable and empty states, PT/EN/ES, genre search, 320/393/1440px layouts and the App Store runtime guard.`);
 } finally {
   await browser?.close();
   await preview.stop();
