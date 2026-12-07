@@ -21858,6 +21858,117 @@ html.premium-dialog-open body {
   box-shadow: 0 0 0 3px rgba(126, 232, 198, 0.1);
 }
 
+.discover-genre-browser {
+  min-width: 0;
+  padding: 0.64rem clamp(0.55rem, 2vw, 0.9rem);
+  border: 1px solid #354c5c;
+  border-radius: 8px;
+  background: #0b1523;
+}
+
+.discover-genre-browser label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #f0fbf8;
+  font: 700 0.98rem/1.25 "Syne", sans-serif;
+}
+
+.discover-genre-field {
+  position: relative;
+}
+
+#discoverGenreSearch {
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: 0.55rem 5.1rem 0.55rem 0.7rem;
+  border: 1px solid #416477;
+  border-radius: 6px;
+  background: #101f2e;
+  color: #f2fbff;
+  font-size: 1rem;
+}
+
+#discoverGenreSearch::placeholder {
+  color: #abc1cc;
+  opacity: 1;
+}
+
+#discoverGenreSearch:placeholder-shown {
+  padding-inline-end: 0.7rem;
+}
+
+#discoverGenreSearch::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+#discoverGenreClear {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0.1rem;
+  padding-inline: 0.65rem;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #a6f1df;
+  font: 700 0.82rem/1.2 "Chakra Petch", sans-serif;
+}
+
+#discoverGenreStatus {
+  margin: 0;
+  color: #c4d9e2;
+  font-size: 0.83rem;
+}
+
+#discoverGenreStatus:not(:empty) {
+  margin-block-start: 0.5rem;
+}
+
+#discoverGenreResults:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr));
+  align-items: stretch;
+  gap: 0.28rem;
+  max-block-size: 12rem;
+  margin-block-start: 0.45rem;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+
+#discoverGenreResults button {
+  min-height: 44px;
+  padding: 0.36rem 0.62rem;
+  border: 1px solid #395260;
+  border-radius: 6px;
+  background: #101f2e;
+  color: #e2edf1;
+  font: 700 0.85rem/1.2 "Chakra Petch", sans-serif;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+#discoverGenreResults button:hover:not([aria-disabled="true"]) {
+  border-color: #77dfc5;
+  color: #fff;
+}
+
+#discoverGenreResults button[aria-disabled="true"] {
+  cursor: wait;
+}
+
+#discoverGenreSearch:focus-visible,
+#discoverGenreClear:focus-visible,
+#discoverGenreResults button:focus-visible {
+  outline: 2px solid #a6f1df;
+  outline-offset: -3px;
+}
+
+@media (max-width: 480px) {
+  #discoverGenreResults:not([hidden]) {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.35rem), 1fr));
+  }
+}
+
 .discover-rock-shortcuts {
   min-width: 0;
   padding: 0.6rem clamp(0.55rem, 2vw, 0.9rem) 0.7rem;

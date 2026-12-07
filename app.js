@@ -4960,7 +4960,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207rock3";
+const SONIC_APP_BUILD_ID = "20261207genres1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -9902,6 +9902,10 @@ const appTabBar = document.getElementById("appTabBar");
 const morePanel = document.getElementById("morePanel");
 const moreRouteGrid = document.getElementById("moreRouteGrid");
 const discoverFiltersBtn = document.getElementById("discoverFiltersBtn");
+const discoverGenreBrowser = document.getElementById("discoverGenreBrowser");
+const discoverGenreSearch = document.getElementById("discoverGenreSearch");
+const discoverGenreResults = document.getElementById("discoverGenreResults");
+const discoverGenreClear = document.getElementById("discoverGenreClear");
 const discoverRockShortcuts = document.getElementById("discoverRockShortcuts");
 const adminAnalyticsTabBtn = document.getElementById("adminAnalyticsTabBtn");
 const adminAnalyticsPanel = document.getElementById("adminAnalyticsPanel");
@@ -25386,6 +25390,41 @@ function discoveryFilterControls() {
   return { style: styleEl, context: contextEl, energy: energyEl, bpm: bpmEl, vocals: vocalsEl };
 }
 
+function discoveryActionBusy() {
+  return recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy;
+}
+
+function renderDiscoverGenreResults() {
+  if (!discoverGenreSearch || !discoverGenreResults || discoverGenreBrowser?.hidden) return;
+  const query = swipeStyleSearchKey(discoverGenreSearch.value);
+  const styles = query ? matchSwipeStyles(getAllSelectableStyles(), query) : [];
+  const focusedStyle = discoverGenreResults.contains(document.activeElement) ? document.activeElement.dataset.discoverStyle : "";
+  const busy = discoveryActionBusy();
+  const buttons = styles.map(style => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.discoverStyle = style;
+    button.textContent = styleLabelByValue(style);
+    button.setAttribute("aria-disabled", String(busy));
+    return button;
+  });
+  discoverGenreResults.hidden = !buttons.length;
+  discoverGenreResults.replaceChildren(...buttons);
+  if (discoverGenreClear) discoverGenreClear.hidden = !discoverGenreSearch.value;
+  const resultCopy = styles.length === 1 ? "discoverGenreOneResult" : "discoverGenreResultCount";
+  setText("#discoverGenreStatus", query ? t(styles.length ? resultCopy : "discoverGenreNoResults", { count: styles.length }) : "");
+  if (focusedStyle) {
+    (buttons.find(button => button.dataset.discoverStyle === focusedStyle) || discoverGenreSearch).focus({ preventScroll: true });
+  }
+}
+
+function clearDiscoverGenreSearch({ focus = false } = {}) {
+  if (!discoverGenreSearch) return;
+  if (focus) discoverGenreSearch.focus();
+  discoverGenreSearch.value = "";
+  renderDiscoverGenreResults();
+}
+
 function updateDiscoverRockShortcuts(selectedStyle, busy) {
   if (!discoverRockShortcuts || discoverRockShortcuts.hidden) return;
   for (const button of discoverRockShortcuts.querySelectorAll("button[data-style]")) {
@@ -25417,8 +25456,11 @@ function discoveryFilterSummaryCopy() {
 }
 
 function renderDiscoveryFilterSummary() {
-  const busy = Boolean(recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy);
+  const busy = discoveryActionBusy();
   updateDiscoverRockShortcuts(styleEl?.value || "", busy);
+  for (const button of discoverGenreResults?.children || []) {
+    button.setAttribute("aria-disabled", String(busy));
+  }
   const summary = document.getElementById("discoveryFilterSummary");
   const chips = document.getElementById("discoveryFilterChips");
   if (!summary || !chips) return;
@@ -26264,6 +26306,9 @@ const I18N = {
     swipeStyleNoResults: "Nenhum subgênero encontrado. Tente outro nome.",
     swipeStyleOneResult: "1 subgênero encontrado",
     swipeStyleResultCount: "{count} subgêneros encontrados",
+    discoverGenreNoResults: "Nenhum gênero encontrado. Tente outro nome.",
+    discoverGenreOneResult: "1 gênero encontrado",
+    discoverGenreResultCount: "{count} gêneros encontrados",
     swipeKicker: "Swipe da faixa",
     discoverySequence: "Faixa #{number}",
     heardTrackSequence: "Faixa apresentada #{number}",
@@ -27203,6 +27248,9 @@ const I18N = {
     swipeStyleNoResults: "No subgenres found. Try another name.",
     swipeStyleOneResult: "1 subgenre found",
     swipeStyleResultCount: "{count} subgenres found",
+    discoverGenreNoResults: "No genres found. Try another name.",
+    discoverGenreOneResult: "1 genre found",
+    discoverGenreResultCount: "{count} genres found",
     swipeKicker: "Track swipe",
     discoverySequence: "Track #{number}",
     heardTrackSequence: "Track shown #{number}",
@@ -28142,6 +28190,9 @@ const I18N = {
     swipeStyleNoResults: "No se encontraron subgéneros. Prueba con otro nombre.",
     swipeStyleOneResult: "1 subgénero encontrado",
     swipeStyleResultCount: "{count} subgéneros encontrados",
+    discoverGenreNoResults: "No se encontraron géneros. Prueba con otro nombre.",
+    discoverGenreOneResult: "1 género encontrado",
+    discoverGenreResultCount: "{count} géneros encontrados",
     swipeKicker: "Swipe de la pista",
     discoverySequence: "Pista #{number}",
     heardTrackSequence: "Pista presentada #{number}",
@@ -29982,6 +30033,13 @@ function applyLanguage() {
     "Supervisa uso, contenido y estado de las integraciones."
   ));
   setText("#discoverFiltersBtnLabel", sonicTinyCopy("Ajustar descoberta", "Tune discovery", "Ajustar descubrimiento"));
+  setText("#discoverGenreLabel", sonicTinyCopy("Buscar gêneros", "Search genres", "Buscar géneros"));
+  setText("#discoverGenreClear", sonicTinyCopy("Limpar", "Clear", "Borrar"));
+  discoverGenreClear?.setAttribute("aria-label", t("swipeStyleClearSearch"));
+  discoverGenreResults?.setAttribute("aria-label", sonicTinyCopy("Gêneros encontrados", "Matching genres", "Géneros encontrados"));
+  if (discoverGenreSearch) {
+    discoverGenreSearch.placeholder = sonicTinyCopy("Ex.: Rock, House ou Drum & Bass", "E.g. Rock, House or Drum & Bass", "Ej.: Rock, House o Drum & Bass");
+  }
   setText("#discoverRockTitle", sonicTinyCopy("Explore o rock", "Explore Rock", "Explora el rock"));
   renderAdminAnalyticsCopy();
   if (appTabBar) appTabBar.setAttribute("aria-label", sonicTinyCopy("Navegação principal do app", "Main app navigation", "Navegación principal de la app"));
@@ -30251,6 +30309,7 @@ function applyLanguage() {
   setText("#swipeDeckHint", t("swipeDeckHint"));
   setText("#swipeHeroSurpriseBtn", primaryRecommendationActionLabel());
   renderSwipeStyleRail();
+  renderDiscoverGenreResults();
   setText("#topSwipeHint", t("topSwipeHint"));
   setText("#swipeKicker", t("swipeKicker"));
   setText("#swipeHint", t("swipeHint"));
@@ -69832,6 +69891,35 @@ bind(document.getElementById("recommendationRecoveryFilters"), "click", () => {
 bind(discoverFiltersBtn, "click", () => {
   setActiveAppTab("filters", { focusPanel: true });
 });
+bind(discoverGenreSearch, "input", () => {
+  renderDiscoverGenreResults();
+  if (discoverGenreResults) discoverGenreResults.scrollTop = 0;
+});
+bind(discoverGenreClear, "click", () => clearDiscoverGenreSearch({ focus: true }));
+bind(discoverGenreBrowser, "keydown", event => {
+  if (event.isComposing || !discoverGenreSearch?.value) return;
+  if (event.key === "Escape") {
+    event.preventDefault();
+    clearDiscoverGenreSearch({ focus: true });
+    return;
+  }
+  if (event.target !== discoverGenreSearch || !["ArrowDown", "Enter"].includes(event.key) || discoveryActionBusy()) return;
+  const first = discoverGenreResults?.firstElementChild;
+  if (!first) return;
+  event.preventDefault();
+  first.focus();
+  if (event.key === "Enter" && discoverGenreResults.childElementCount === 1) first.click();
+});
+bind(discoverGenreResults, "click", async event => {
+  const button = event.target instanceof Element ? event.target.closest("button[data-discover-style]") : null;
+  if (!button || !discoverGenreSearch || discoveryActionBusy()) return;
+  const query = discoverGenreSearch.value;
+  if (!await runSwipeStyleRecommendation(button.dataset.discoverStyle) || discoverGenreSearch.value !== query) return;
+  if (document.activeElement === button || document.activeElement === discoverGenreSearch) {
+    topSwipeCard?.focus({ preventScroll: event.detail !== 0 });
+  }
+  clearDiscoverGenreSearch();
+});
 bind(morePanel, "click", (event) => {
   const target = event.target instanceof Element ? event.target.closest("[data-more-tab-target]") : null;
   if (!target || !morePanel?.contains(target)) return;
@@ -69981,6 +70069,7 @@ function configureWebRockWaveDiscovery() {
   }
   styleEl.insertBefore(group, styleEl.querySelector("optgroup"));
   SWIPE_DISCOVERY_STYLE_DECK.splice(2, 0, "rock", "alternative_rock", "indie_rock", "punk", "new_wave");
+  if (discoverGenreBrowser) discoverGenreBrowser.hidden = false;
 
   const shortcuts = discoverRockShortcuts?.querySelector(".discover-rock-options");
   if (!shortcuts) return;
@@ -69989,7 +70078,7 @@ function configureWebRockWaveDiscovery() {
     button.type = "button";
     button.dataset.style = style;
     bind(button, "click", async (event) => {
-      if (recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy) return;
+      if (discoveryActionBusy()) return;
       const generated = await runSwipeStyleRecommendation(style);
       if (generated && event.detail === 0 && document.activeElement === button) {
         topSwipeCard?.focus({ preventScroll: true });

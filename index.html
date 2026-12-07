@@ -32,7 +32,7 @@
     <link rel="apple-touch-icon" href="assets/image-bank/png/logos/sonic-search-logo-square-updated.png?v=20260609logo1" />
     <link rel="privacy-policy" href="privacy.html" />
     <link rel="terms-of-service" href="terms.html" />
-    <link rel="preload" href="styles.min.css?v=20261207rock3" as="style" />
+    <link rel="preload" href="styles.min.css?v=20261207genres1" as="style" />
     <link rel="preload" href="assets/image-bank/png/logos/sonic-search-logo-horizontal-updated.png?v=20260713fluid1" as="image" type="image/png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -76,7 +76,7 @@
         display: none !important;
       }
     </style>
-    <link rel="stylesheet" href="styles.min.css?v=20261207rock3" />
+    <link rel="stylesheet" href="styles.min.css?v=20261207genres1" />
     <link rel="stylesheet" href="privacy-requests.css?v=20260922privacy1" />
     <link rel="stylesheet" href="user-profile.css?v=20261105profiles1" />
     <link rel="stylesheet" href="friends.css?v=20261201messages1" />
@@ -1287,6 +1287,15 @@
             <span id="discoverFiltersBtnLabel">Ajustar descoberta</span>
             <span aria-hidden="true">→</span>
           </button>
+        </div>
+        <div id="discoverGenreBrowser" class="discover-genre-browser" role="search" aria-labelledby="discoverGenreLabel" hidden>
+          <label id="discoverGenreLabel" for="discoverGenreSearch">Buscar gêneros</label>
+          <div class="discover-genre-field">
+            <input id="discoverGenreSearch" type="search" placeholder="Ex.: Rock, House ou Drum &amp; Bass" autocomplete="off" spellcheck="false" aria-controls="discoverGenreResults" />
+            <button id="discoverGenreClear" type="button" aria-label="Limpar busca" hidden>Limpar</button>
+          </div>
+          <p id="discoverGenreStatus" role="status" aria-atomic="true"></p>
+          <div id="discoverGenreResults" role="group" aria-label="Gêneros encontrados" hidden></div>
         </div>
         <section id="discoverRockShortcuts" class="discover-rock-shortcuts" aria-labelledby="discoverRockTitle" hidden>
           <h4 id="discoverRockTitle">Explore o rock</h4>
@@ -3516,6 +3525,6 @@
     <script defer src="friends.js?v=20261201messages1"></script>
     <script defer src="weekly-recommends.js?v=20261116weekly4"></script>
     <script defer src="discovery-experience.js?v=20261207listen2"></script>
-    <script defer src="app.min.js?v=20261207rock3"></script>
+    <script defer src="app.min.js?v=20261207genres1"></script>
   </body>
 </html>
