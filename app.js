@@ -4910,7 +4910,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261207audio3";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261207audio4";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const REVIEWED_STYLE_CATALOG_PATHS = {
@@ -4964,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207audio3";
+const SONIC_APP_BUILD_ID = "20261207audio4";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -14410,10 +14410,20 @@ const VERIFIED_PSYTRANCE_HOMONYM_TRACKS = [
   }
 ];
 
-const REVIEWED_EXACT_APPLE_STYLES = new Set(["house", "full_on_night", "techno"]);
+const REVIEWED_EXACT_APPLE_STYLES = new Set(["house", "full_on_night", "techno", "soulful_house"]);
 const HOUSE_OPENING_EDITORIAL_URL = "https://music.apple.com/us/playlist/house-nation/pl.75f03abb293e4430a5f550d058c6f6a0";
 const TECHNO_OPENING_EDITORIAL_URL = "https://music.apple.com/us/playlist/techno-essentials/pl.de1ac365ed3549698bcd6e099db5171d";
 const REVIEWED_RECORDING_STYLE_PROOFS_V26 = [
+  {
+    style: "soulful_house",
+    artist: "Kerri Chandler & Nae",
+    song: "Caged Bird (Full Vocal Media Mix)",
+    recordingUrl: "https://music.apple.com/us/album/caged-bird-full-vocal-media-mix/1772767442?i=1772767443",
+    evidenceUrl: "https://www.traxsource.com/track/12823328/caged-bird-full-vocal-media-mix",
+    appleTrackId: "1772767443",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/9d/4e/c7/9d4ec737-b00e-0690-db44-86272d59e8c7/",
+    bpmExact: 124
+  },
   {
     style: "techno",
     artist: "Octave One",
@@ -58725,13 +58735,6 @@ function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRe
 
   for (const allowSeen of [false]) {
     for (const requireDirectAudio of [true, false]) {
-      if (preferRepairedPreview && normalizedPrefs.style && !requireDirectAudio) {
-        const repairedEmbeds = catalogTracksForStyle(normalizedPrefs.style).filter(track =>
-          track.sourceTags?.includes("discovery_preview_repair_v1") && trackHasEmbeddableBandcampTrack(track) &&
-          interactionFallbackTrackAllowed(track, normalizedPrefs, sourceTrack, avoidArtistName, { blockedArtists, allowSeen })
-        );
-        if (repairedEmbeds.length) return pickBestRecommendationCandidate(repairedEmbeds, normalizedPrefs, { maxWindow: 12, scoreBand: 7 });
-      }
       const seenKeys = new Set();
       for (const pool of pools) {
         const candidates = [];

@@ -270,6 +270,11 @@ export function applyDiscoveryPreviewRepair(row, repair) {
   if (repair.creditedSong && (!evidence || provider !== 'apple_music' || !song.startsWith(`${row.song} (`) || !song.endsWith(')'))) {
     throw new Error(`Official release title does not match the catalog track: ${recordingId}`);
   }
+  if (repair.reviewedExactEdition && (!evidence || provider !== 'apple_music' || !repair.creditedSong)) {
+    throw new Error(`Missing evidence for reviewed edition: ${recordingId}`);
+  }
+  const editionTags = repair.reviewedExactEdition
+    ? ['reviewed_recording_style_v27', 'recording_identity_verified', 'audio_browser_verified'] : [];
   const verified = {
     ...row,
     artist,
@@ -278,7 +283,7 @@ export function applyDiscoveryPreviewRepair(row, repair) {
     source_url: recording.href,
     ...(evidence ? { genre_evidence_url: evidence.href } : {}),
     ...(repair.bpm ? { bpm: String(repair.bpm) } : {}),
-    source_tags: [row.source_tags, 'discovery_preview_repair_v1'].filter(Boolean).join(';')
+    source_tags: [row.source_tags, 'discovery_preview_repair_v1', ...editionTags].filter(Boolean).join(';')
   };
   if (provider === 'apple_music') {
     const preview = new URL(previewUrl);

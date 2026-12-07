@@ -274,4 +274,16 @@ repairContext.mergeExternalDatasetRows([repairedAmbient], 'dataset_local_runtime
 const matchedAmbient = repairContext.catalog.filter(track => track.artist === ambientRepair.artist && track.song === ambientRepair.song);
 assert.equal(matchedAmbient.length, 1);
 assert.equal(matchedAmbient[0].previewUrl, ambientRepair.previewUrl);
+const soulfulRepair = repairData.records.find(row => row.reviewedExactEdition);
+const soulfulShard = await json('../data/runtime-catalog-v1/styles/soulful_house.json');
+const soulfulRow = soulfulShard.find(row => row.recording_id === `apple_music:${soulfulRepair.id}`);
+repairContext.mergeExternalDatasetRows([soulfulRow], 'dataset_local_runtime_soulful_house');
+const soulfulTrack = repairContext.catalog.find(track => track.catalogMetadata?.recording_id === soulfulRow.recording_id);
+assert.equal(soulfulTrack?.song, 'Caged Bird (Full Vocal Media Mix)');
+assert.equal(soulfulTrack?.artist, 'Kerri Chandler & Nae');
+assert.equal(repairContext.trackMatchesRequestedSubgenreEvidence(soulfulTrack, { style: 'soulful_house' }), true);
+assert.equal(repairContext.isTrackEligibleForRecommendation(soulfulTrack), true);
+assert.equal(repairContext.reviewedExactAppleProof(soulfulTrack)?.bpmExact, 124);
+assert.deepEqual(Array.from(repairContext.previewCandidatesForTrack({ ...soulfulTrack, previewCandidates: [wrongMaster] })), [soulfulRow.preview_url]);
+
 console.log('Reviewed recording catalog passed: cold core and shards, exact Full-on Night, House and Techno previews, strict recording/style/BPM/history gates, cache reload, and atomic master replacement without artist-wide permission.');
