@@ -4910,7 +4910,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261207audio4";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261207audio5";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const REVIEWED_STYLE_CATALOG_PATHS = {
@@ -4964,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207audio4";
+const SONIC_APP_BUILD_ID = "20261207audio5";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -14410,10 +14410,30 @@ const VERIFIED_PSYTRANCE_HOMONYM_TRACKS = [
   }
 ];
 
-const REVIEWED_EXACT_APPLE_STYLES = new Set(["house", "full_on_night", "techno", "soulful_house"]);
+const REVIEWED_EXACT_APPLE_STYLES = new Set(["house", "full_on_night", "techno", "soulful_house", "speedcore"]);
 const HOUSE_OPENING_EDITORIAL_URL = "https://music.apple.com/us/playlist/house-nation/pl.75f03abb293e4430a5f550d058c6f6a0";
 const TECHNO_OPENING_EDITORIAL_URL = "https://music.apple.com/us/playlist/techno-essentials/pl.de1ac365ed3549698bcd6e099db5171d";
 const REVIEWED_RECORDING_STYLE_PROOFS_V26 = [
+  {
+    style: "speedcore",
+    artist: "M1dy",
+    song: "Face Is",
+    recordingUrl: "https://music.apple.com/us/album/face-is/1104431810?i=1104431927",
+    evidenceUrl: "https://m1dy.bandcamp.com/track/face-is",
+    appleTrackId: "1104431927",
+    applePreviewAsset: "/itunes-assets/AudioPreview115/v4/1d/a7/1c/1da71cf0-e8a8-9fc0-a07b-f8a9d6d71b2b/",
+    bpmExact: null
+  },
+  {
+    style: "speedcore",
+    artist: "M1dy",
+    song: "959BPM",
+    recordingUrl: "https://music.apple.com/us/album/959bpm/1106817225?i=1106817250",
+    evidenceUrl: "https://m1dy.bandcamp.com/track/959bpm",
+    appleTrackId: "1106817250",
+    applePreviewAsset: "/itunes-assets/AudioPreview125/v4/0d/08/90/0d0890a9-c948-214a-a717-a241fd0af42d/",
+    bpmExact: null
+  },
   {
     style: "soulful_house",
     artist: "Kerri Chandler & Nae",
@@ -15419,6 +15439,12 @@ const PSYTRANCE_RECORDING_QUARANTINE = [{
 }];
 
 const TRACK_STYLE_BLOCKLIST = [
+  {
+    style: "speedcore",
+    artist: "Hellfish",
+    song: "Destined For Destruction (Angerfist Remix)",
+    reason: "O remix lançado pela Thunderdome Music é hardcore."
+  },
   {
     family: "psytrance",
     artist: "Furious",

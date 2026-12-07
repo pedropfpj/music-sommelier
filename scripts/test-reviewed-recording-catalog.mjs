@@ -274,7 +274,7 @@ repairContext.mergeExternalDatasetRows([repairedAmbient], 'dataset_local_runtime
 const matchedAmbient = repairContext.catalog.filter(track => track.artist === ambientRepair.artist && track.song === ambientRepair.song);
 assert.equal(matchedAmbient.length, 1);
 assert.equal(matchedAmbient[0].previewUrl, ambientRepair.previewUrl);
-const soulfulRepair = repairData.records.find(row => row.reviewedExactEdition);
+const soulfulRepair = repairData.records.find(row => row.style === 'soulful_house' && row.reviewedExactEdition);
 const soulfulShard = await json('../data/runtime-catalog-v1/styles/soulful_house.json');
 const soulfulRow = soulfulShard.find(row => row.recording_id === `apple_music:${soulfulRepair.id}`);
 repairContext.mergeExternalDatasetRows([soulfulRow], 'dataset_local_runtime_soulful_house');
@@ -285,5 +285,20 @@ assert.equal(repairContext.trackMatchesRequestedSubgenreEvidence(soulfulTrack, {
 assert.equal(repairContext.isTrackEligibleForRecommendation(soulfulTrack), true);
 assert.equal(repairContext.reviewedExactAppleProof(soulfulTrack)?.bpmExact, 124);
 assert.deepEqual(Array.from(repairContext.previewCandidatesForTrack({ ...soulfulTrack, previewCandidates: [wrongMaster] })), [soulfulRow.preview_url]);
+
+const speedcoreShard = await json('../data/runtime-catalog-v1/styles/speedcore.json');
+const speedcoreRepairs = speedcoreShard.filter(row => ['apple_music:1104431927', 'apple_music:1106817250'].includes(row.recording_id));
+assert.equal(speedcoreRepairs.length, 2);
+repairContext.mergeExternalDatasetRows(speedcoreRepairs, 'dataset_local_runtime_speedcore');
+for (const repaired of speedcoreRepairs) {
+  const track = repairContext.catalog.find(candidate => candidate.catalogMetadata?.recording_id === repaired.recording_id);
+  assert.equal(repairContext.trackStyleCertainty(track), 'confirmed');
+  assert.equal(repairContext.trackHasVerifiedImmediateAudioPreview(track), true);
+  assert.equal(repairContext.hasReliableBpmForTrack(track), false);
+}
+const otherGenre = { artist: 'Hellfish', song: 'Destined For Destruction (Angerfist Remix)' };
+assert.equal(repairContext.trackBlockedForStyle('speedcore', otherGenre), true);
+assert.equal(repairContext.trackBlockedForStyle('hardcore', otherGenre), false);
+assert.equal(repairContext.trackBlockedForStyle('speedcore', { ...otherGenre, song: 'Destined For Destruction' }), false);
 
 console.log('Reviewed recording catalog passed: cold core and shards, exact Full-on Night, House and Techno previews, strict recording/style/BPM/history gates, cache reload, and atomic master replacement without artist-wide permission.');

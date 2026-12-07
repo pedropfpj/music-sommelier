@@ -270,7 +270,7 @@ export function applyDiscoveryPreviewRepair(row, repair) {
   if (repair.creditedSong && (!evidence || provider !== 'apple_music' || !song.startsWith(`${row.song} (`) || !song.endsWith(')'))) {
     throw new Error(`Official release title does not match the catalog track: ${recordingId}`);
   }
-  if (repair.reviewedExactEdition && (!evidence || provider !== 'apple_music' || !repair.creditedSong)) {
+  if (repair.reviewedExactEdition && (!evidence || provider !== 'apple_music')) {
     throw new Error(`Missing evidence for reviewed edition: ${recordingId}`);
   }
   const editionTags = repair.reviewedExactEdition
