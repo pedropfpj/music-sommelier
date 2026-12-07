@@ -91,6 +91,7 @@ const trackA = { artist: "Artist A", song: "Track A" };
 const trackB = { artist: "Artist B", song: "Track B" };
 const player = fakeAudio();
 const context = {
+  AUTHORIZED_PREVIEW_SOURCE: "authorized_web_preview",
   REVIEWED_CATALOG_SOURCE_PREFIX: "dynamic_dataset_local_reviewed_",
   reviewedExactAppleProof: () => null,
   trackPreview: player,
@@ -139,6 +140,7 @@ assert.equal(
   "The declared source owned by the visible card must win over stale WebKit currentSrc"
 );
 player.currentSrc = player.src;
+player.dataset.previewRetryPosition = "4.5";
 
 context.currentRecommendation = trackA;
 context.recommendationPreviewRenderToken = 3;
@@ -153,7 +155,9 @@ assert.equal(
   "Ignoring a stale completion must not overwrite the player"
 );
 
+assert.equal(player.dataset.previewRetryPosition, "4.5", "A stale commit must not clear the current recording's position");
 context.reset(player);
+assert.equal(player.dataset.previewRetryPosition, undefined, "A new player or recording must not inherit a retry position");
 assert.equal(player.dataset.previewTrackKey, undefined);
 assert.equal(player.dataset.previewRenderToken, undefined);
 

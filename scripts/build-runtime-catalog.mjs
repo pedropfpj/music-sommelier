@@ -1,7 +1,12 @@
 import { mkdir, readFile, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { CATALOG_RUNTIME_SOURCE_FILES, FULL_ON_NIGHT_PUBLISHER_SOURCES, HOUSE_OPENING_SOURCE } from "./catalog-runtime-sources.mjs";
+import {
+  CATALOG_RUNTIME_SOURCE_FILES,
+  FULL_ON_NIGHT_OPENING_SOURCES,
+  FULL_ON_NIGHT_PUBLISHER_SOURCES,
+  HOUSE_OPENING_SOURCE
+} from "./catalog-runtime-sources.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
@@ -220,9 +225,18 @@ export function mergeRows(current, candidate) {
   );
 }
 
+function fullOnNightOpeningPriority(row) {
+  return Number(FULL_ON_NIGHT_OPENING_SOURCES.includes(row.source) &&
+    reviewedRecordingRow(row) && previewIsCurrent(row.preview_url));
+}
+
 export function selectCoreTracks(rows, limit = CORE_TRACKS_PER_STYLE) {
+  // Keep the opening label selections available before the full shard loads.
+  const candidates = rows[0]?.style === "full_on_night"
+    ? rows.slice().sort((a, b) => fullOnNightOpeningPriority(b) - fullOnNightOpeningPriority(a))
+    : rows;
   const artists = new Map();
-  for (const row of rows) {
+  for (const row of candidates) {
     const key = token(row.artist);
     if (!artists.has(key)) artists.set(key, []);
     artists.get(key).push(row);

@@ -15972,11 +15972,20 @@ body.is-recommending #topSwipeCard.swipe-hero-card.is-empty .swipe-preview-pulse
   gap: 0.3rem;
 }
 
-.swipe-style-search-field label {
+.swipe-style-group-field {
+  flex: 1 1 11rem;
+  min-width: 0;
+  display: grid;
+  gap: 0.3rem;
+}
+
+.swipe-style-search-field label,
+.swipe-style-group-field label {
   font-size: 0.82rem;
 }
 
-.swipe-style-search-field input {
+.swipe-style-search-field input,
+.swipe-style-group-field select {
   width: 100%;
   min-height: 44px;
   font-size: 1rem;
@@ -15986,6 +15995,21 @@ body.is-recommending #topSwipeCard.swipe-hero-card.is-empty .swipe-preview-pulse
 .swipe-style-selection button {
   min-height: 44px;
   padding: 0.42rem 0.72rem;
+}
+
+@media (max-width: 600px) {
+  .swipe-style-search-field {
+    flex-basis: 100%;
+  }
+
+  .swipe-style-group-field {
+    flex-basis: 9rem;
+  }
+
+  .swipe-style-browse {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
 }
 
 .swipe-style-selection:not([hidden]) {

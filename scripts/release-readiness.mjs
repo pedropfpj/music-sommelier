@@ -12,6 +12,12 @@ const withPublicSmoke = process.argv.includes("--public");
 const publicUrl = String(process.env.SONIC_APPSTORE_SMOKE_BASE_URL || "https://sonicsearch.app").replace(/\/+$/, "");
 const excludedTests = new Set([
   "test-preview-server.mjs",
+  // These checks expect separately started preview servers.
+  "test-friend-messages-preview.mjs",
+  "test-rock-wave-discovery.mjs",
+  "test-web-discovery-continuity-browser.mjs",
+  // Run the cloud suite explicitly against a disposable staging project.
+  "test-social-profiles-remote.mjs",
   // This intentionally probes many third-party audio URLs and is kept as an
   // explicit deep test so provider throttling cannot create false releases.
   "test-niche-subgenre-stress.mjs"

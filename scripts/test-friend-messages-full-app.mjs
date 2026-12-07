@@ -61,7 +61,7 @@ async function newPage() {
       if (!real) return route.fulfill({ json: { ok: true, enabled: false, items: [], tracks: [], providers: [] } });
       const headers = request.headers();
       const body = request.postDataBuffer();
-      if (url.pathname === '/api/friends') calls.push({ method: request.method(), action: request.method() === 'POST' ? request.postDataJSON().action : url.searchParams.get('action'), account: headers.authorization?.replace('Bearer lab-', '') || 'guest' });
+      if (url.pathname === '/api/friends') calls.push({ method: request.method(), action: request.method() === 'POST' ? request.postDataJSON().action : url.searchParams.get('action'), account: headers.authorization?.replace('Bearer lab-', '') || 'guest', before: url.searchParams.get('before') });
       const response = await originalFetch(lab.origin + url.pathname + url.search, { method: request.method(), headers: { ...(headers.authorization ? { Authorization: headers.authorization } : {}), ...(headers['content-type'] ? { 'Content-Type': headers['content-type'] } : {}) }, ...(body ? { body } : {}) });
       if (url.pathname === '/api/friends' && request.method() === 'POST' && request.postDataJSON().action === 'send-message' && loseSendResponse) { loseSendResponse = false; await response.arrayBuffer(); return route.fulfill({ status: 503, json: { ok: false, error: 'friends_unavailable' } }); }
       return route.fulfill({ status: response.status, contentType: response.headers.get('content-type') || 'application/json', body: Buffer.from(await response.arrayBuffer()) });
@@ -165,13 +165,64 @@ try {
     assert.ok(size.width<=size.viewport+1 && size.scroll<=Math.ceil(size.panel)+1,JSON.stringify(size));
     await bia.screenshot({path:path.join(output,`messages-${width}.png`),fullPage:true});
   }
+
+  const relationshipId = stored.relationship_id;
+  const olderMessage = (await lab.db.query('select id from friend_messages order by sequence limit 1')).rows[0];
+  await lab.db.query(`insert into friend_messages(relationship_id,sender_id,client_request_id,request_fingerprint,body)
+    select $1,$2,gen_random_uuid(),'fixture','Mensagem paginada ' || n from generate_series(1,54) n`, [relationshipId,users.ana.id]);
+  await messageAction(bia,'refresh').click();
+  await bia.locator('.friend-message-body').getByText('Mensagem paginada 54',{exact:true}).waitFor();
+  const log = bia.locator('.friend-message-log');
+  assert.equal(await log.locator('.friend-message').count(),50);
+  await log.evaluate(log => { log.scrollTop = 0; });
+  const firstRecent = log.locator(`[data-message-id="${await log.locator('.friend-message').first().getAttribute('data-message-id')}"]`).first();
+  const getOffset = row => row.getBoundingClientRect().top - row.parentElement.getBoundingClientRect().top;
+  const firstRecentOffset = await firstRecent.evaluate(getOffset);
+  await messageAction(bia,'older').click();
+  await log.getByText('Oi Bia! Uma descoberta só para você.',{exact:true}).waitFor();
+  assert.equal(await log.locator('.friend-message').count(),57);
+  const afterPagingOffset = await firstRecent.evaluate(getOffset);
+  assert.ok(Math.abs(afterPagingOffset-firstRecentOffset)<=1,`Opening older messages moved the visible row from ${firstRecentOffset}px to ${afterPagingOffset}px`);
+
+  await ana.evaluate(async ({relationshipId,messageId}) => {
+    await requestFriendsApi({action:'delete-message',method:'POST',relationshipId,messageId});
+    await requestFriendsApi({action:'send-message',method:'POST',relationshipId,clientRequestId:crypto.randomUUID(),text:'Nova mensagem após abrir o histórico'});
+  }, {relationshipId,messageId:olderMessage.id});
+  await messageAction(bia,'refresh').click();
+  await log.getByText('Nova mensagem após abrir o histórico',{exact:true}).waitFor();
+  await log.locator(`[data-message-id="${olderMessage.id}"]`).getByText('Mensagem removida',{exact:true}).waitFor();
+  assert.equal(await log.locator('.friend-message').count(),58);
+  const afterRefreshOffset = await firstRecent.evaluate(getOffset);
+  assert.ok(Math.abs(afterRefreshOffset-firstRecentOffset)<=1,`Refreshing moved the visible row from ${firstRecentOffset}px to ${afterRefreshOffset}px`);
+  await bia.locator('#friendMessageText').fill('Resposta depois de paginar');
+  const callsBeforeReply = calls.length;
+  await send(bia);
+  await log.getByText('Resposta depois de paginar',{exact:true}).waitFor();
+  assert.equal(await log.locator('.friend-message').count(),59,'Sending preserves the loaded history');
+  const replyReads = calls.slice(callsBeforeReply).filter(call=>call.account==='bia' && call.action==='conversation');
+  assert.ok(replyReads.length && replyReads.every(call=>!call.before),'Sending refreshes the newest page without re-fetching older pages');
+
+  await lab.db.query(`insert into friend_messages(relationship_id,sender_id,client_request_id,request_fingerprint,body)
+    select $1,$2,gen_random_uuid(),'fixture','Mensagem em sequência ' || n from generate_series(1,53) n`, [relationshipId,users.ana.id]);
+  await bia.locator('#friendMessageText').fill('Resposta a mais de cinquenta mensagens');
+  await send(bia);
+  await log.getByText('Resposta a mais de cinquenta mensagens',{exact:true}).waitFor();
+  assert.equal(await log.locator('.friend-message').count(),113,'Catch-up bridges the gap when a burst exceeds one page');
+  const ownOldMessage = log.locator('.friend-message').filter({hasText:'Resposta depois de paginar'});
+  const ownOldId = await ownOldMessage.getAttribute('data-message-id');
+  bia.once('dialog', dialog => dialog.accept());
+  await ownOldMessage.locator('[data-message-action=delete]').click();
+  await log.locator(`li[data-message-id="${ownOldId}"]`).getByText('Mensagem removida',{exact:true}).waitFor();
+  assert.equal(await log.locator('.friend-message').count(),113,'Deleting a historical message updates its row in place');
+  console.log('CHECK older pages and scroll position survive refresh and send, including older deletions');
+
   await bia.locator('#friendMessageText').fill('Rascunho privado da Bia');
   await bia.evaluate(session=>{socialStoreSession(session);ensureOnlineSocialUserSession();window.dispatchEvent(new Event('sonic:online-session-changed'));},lab.session('caio'));
   await bia.locator('.friends-own-identity strong').filter({hasText:'Caio Reservado'}).waitFor();await pane(bia,'messages');
   assert.ok(!(await bia.locator('#friendsPanel').innerText()).includes('Oi Bia!'));
   assert.equal(await bia.locator('#friendMessageText').count(),0,'Account switch clears conversation and draft');
   assert.deepEqual(errors,[]);
-  await fs.writeFile(path.join(output,'report.json'),JSON.stringify({passed:true,checks:['Profile search, decline, accept','text and replies','lost response retry idempotency','explicit recipient and track selection','draft continuity','exact playback with decoded fixture WAV','unavailable audio preserves discovery','no private text in public comments','third-party denied','account switch clears private state','375 and 1440px no overflow'],mediaEvidence,calls,errors},null,2));
+  await fs.writeFile(path.join(output,'report.json'),JSON.stringify({passed:true,checks:['Profile search, decline, accept','text and replies','lost response retry idempotency','explicit recipient and track selection','draft continuity','exact playback with decoded fixture WAV','unavailable audio preserves discovery','no private text in public comments','third-party denied','older pages survive refresh and send','account switch clears private state','375 and 1440px no overflow'],mediaEvidence,calls,errors},null,2));
   console.log('PASS full app private conversations, requests, sending discovered music, exact player path, access denial, retry and responsive/account isolation.');
 } catch(error) {
   const diagnostics=[];

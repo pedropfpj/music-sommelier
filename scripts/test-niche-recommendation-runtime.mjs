@@ -15,6 +15,9 @@ const report = JSON.parse(fs.readFileSync(path.join(rootDir, "reports", "underre
 const appSource = fs.readFileSync(path.join(rootDir, "app.js"), "utf8");
 const appBuildId = appSource.match(/const SONIC_APP_BUILD_ID = "([^"]+)";/)?.[1] || "";
 assert.ok(appBuildId, "The app source must declare a build id");
+const catalogSource = fs.readFileSync(path.join(rootDir, "catalog-runtime.js"), "utf8");
+const catalogVersion = catalogSource.match(/const VERSION = "([^"]+)";/)?.[1] || "";
+assert.ok(catalogVersion, "The catalog loader must declare a version");
 
 function directPlayback(track = {}) {
   return Boolean(
@@ -35,14 +38,14 @@ async function fetchOk(relativePath, expectedType) {
 
 const indexResponse = await fetchOk("index.html", /text\/html/i);
 const indexHtml = await indexResponse.text();
-assert.match(indexHtml, /catalog-runtime\.min\.js\?v=20261105catalog24/, "The served app does not reference the current catalog bundle");
+assert.ok(indexHtml.includes(`catalog-runtime.min.js?v=${catalogVersion}`), "The served app does not reference the current catalog bundle");
 assert.ok(indexHtml.includes(`app.min.js?v=${appBuildId}`), "The served app does not reference the current app bundle");
-const runtimeBundle = await (await fetchOk("catalog-runtime.min.js", /text\/javascript|application\/javascript/i)).text();
+const runtimeBundle = await (await fetchOk(`catalog-runtime.min.js?v=${catalogVersion}`, /text\/javascript|application\/javascript/i)).text();
 const appBundle = await (await fetchOk("app.min.js", /text\/javascript|application\/javascript/i)).text();
-assert.match(runtimeBundle, /20261105-catalog-v24/, "The served catalog loader is stale");
+assert.ok(runtimeBundle.includes(catalogVersion), "The served catalog loader is stale");
 assert.ok(appBundle.includes(appBuildId), "The served app bundle is stale");
 
-const manifestResponse = await fetchOk("data/runtime-catalog-v1/manifest.json", /application\/json/i);
+const manifestResponse = await fetchOk(`data/runtime-catalog-v1/manifest.json?v=${catalogVersion}`, /application\/json/i);
 const manifest = await manifestResponse.json();
 const styles = Object.keys(report.perStyle || {});
 assert.equal(styles.length, 24, "The live recommendation smoke test must cover every expanded niche style");
@@ -54,7 +57,7 @@ let minimumDirectRoutes = Infinity;
 for (const style of styles) {
   const shardPath = manifest.styles?.[style];
   assert.ok(shardPath, `${style} is missing from the served runtime manifest`);
-  const response = await fetchOk(`data/runtime-catalog-v1/${shardPath}`, /application\/json/i);
+  const response = await fetchOk(`data/runtime-catalog-v1/${shardPath}?v=${catalogVersion}`, /application\/json/i);
   const tracks = await response.json();
   const playableByArtist = new Map();
 

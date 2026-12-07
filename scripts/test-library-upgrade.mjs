@@ -120,6 +120,21 @@ for (const source of ['unheard_pass', 'preview_issue', 'preview_issue_button']) 
   assert.deepEqual(rows, before, 'Library filtering never mutates saved rows');
 }
 {
+  const rows = [
+    { ...track('exact'), artist: 'Zélia', song: 'Água', bpm: '120-130', bpmExact: 124.5 },
+    { ...track('numeric', 'techno'), song: 'Máquina 124.5', bpm: '124.5' },
+    { ...track('estimated'), bpm: '120-130' },
+    { ...track('other-tempo', 'techno'), bpmExact: 132 }
+  ];
+  const keys = (query, style = '') => experience.selectTracks(rows, query, 'recent', 'pt', value => value, style).map(entry => entry.key);
+  assert.deepEqual(keys('124.5'), ['exact', 'numeric'], 'A bare number matches exact tempo and keeps title matches');
+  assert.deepEqual(keys('124,5 BPM Água'), ['exact'], 'Explicit tempo matches exact evidence with localized decimals and other words');
+  assert.deepEqual(keys('BPM 124.5'), ['exact'], 'Stored estimates and numeric titles cannot match an explicit BPM');
+  assert.deepEqual(keys('house 124.5bpm', 'techno'), [], 'Exact tempo still combines with an explicit style filter');
+  assert.deepEqual(keys('TECHNO 132 BPM'), ['other-tempo']);
+  assert.deepEqual(keys('132 bpm 124.5 bpm'), [], 'Conflicting explicit exact tempos cannot match');
+}
+{
   const { c, status } = harness();
   c.recommendationRunBusy = true;
   const button = { disabled: false, textContent: 'Ouvir aqui' };

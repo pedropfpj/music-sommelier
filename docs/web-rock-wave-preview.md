@@ -60,7 +60,7 @@ node scripts/build-web-assets.mjs
 
 O teste da segunda prévia usa a página e o bundle completos, sem substituir funções do app nem respostas de áudio. Verifica duas gravações distintas de cada estilo com áudio original, House como regressão eletrônica, preferências após recarga, busca em três idiomas, rejeição de BPM desconhecido em filtro estrito, envio privado à Bia com o mesmo ID Apple e telas de 393 e 1440 pixels sem overflow. A simulação do runtime de App Store verifica o seletor preservado; não substitui um teste no dispositivo.
 
-Há uma pendência anterior: `test-reviewed-recording-catalog.mjs` exige na linha 177 que todas as sete gravações publicadas de Full On Night estejam no catálogo inicial. O mesmo teste falha no commit social `cca9cd03`, antes desta expansão. Os registros iniciais de Full On Night, House e Big Beat foram comparados com essa base e permanecem idênticos. A seleção eletrônica não foi alterada para contornar essa asserção. O teste de identidade de gravações tinha duas dependências ausentes no contexto isolado; o fixture foi atualizado sem retirar suas asserções.
+Na prévia de 1º de dezembro, o teste de catálogo já apontava quatro gravações de Full-On Night fora do núcleo inicial. O teste de identidade de gravações também precisou de duas dependências no contexto isolado para executar as asserções originais.
 
 Os testes sociais cobrem autorização, terceiros negados, pedidos cruzados, persistência, repetição de envio, bloqueios e remoção. Ainda faltam validação em Supabase/PostgREST remoto, OAuth e Storage reais e concorrência remota. O áudio real foi verificado para as 93 gravações desta seleção e para amostras no fluxo completo, não para todo o catálogo. A disponibilidade futura do provedor pode mudar.
 
@@ -69,3 +69,13 @@ Os testes sociais cobrem autorização, terceiros negados, pedidos cruzados, per
 Esta entrega fica local. Para testar em outro ambiente, levar juntos os arquivos de app/API, os catálogos revisados e os bundles gerados. Amigos e mensagens exigem a migração e as flags descritas no guia social; não há nova migração específica para os estilos. Antes de produção, validar a autenticação e o backend reais no ambiente de teste. Nenhuma publicação ou anúncio externo foi realizado.
 
 Sugestão de anúncio: **O Sonic Search está ganhando mais estilos: experimente Rock, Punk Rock, New Wave e Dark Wave na prévia web.**
+
+## Revisão de 7 de dezembro
+
+O build web `20261207review1` mantém doze gravações de Full-On Night no núcleo inicial, com doze créditos distintos. Inclui as sete edições de Nightfusion e Sectar e cinco da revalidação posterior. As 28 gravações da revalidação continuam no arquivo completo do estilo. O teste HTTP de estilos de nicho confere as versões do catálogo e dos bundles publicadas no HTML.
+
+Na prévia web, os grupos eletrônicos aparecem com os rótulos corretos em português, inglês e espanhol. O seletor e os detalhes de Dark Wave refletem a ausência de BPM confirmado na seleção revisada. Os quatro estilos filtram somente gravações com BPM conhecido quando o usuário escolhe um intervalo.
+
+As conversas preservam as mensagens anteriores já carregadas e a posição de leitura ao atualizar. A atualização automática consulta as mensagens recentes, e a atualização manual reconcilia as páginas abertas, incluindo exclusões. Os testes de prévia que exigem um servidor separado e a suíte de Supabase remoto têm execução explícita. A verificação automática usa os testes autossuficientes.
+
+A produção ainda serve o build de 30 de novembro. O endereço do Supabase de homologação documentado nesta base não resolve em DNS. A ativação das conversas depende de uma homologação ativa para aplicar a migração e validar autenticação, PostgREST e armazenamento de moderação.

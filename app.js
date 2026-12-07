@@ -4797,13 +4797,19 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261201-rock-wave-v1";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261207review1";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const REVIEWED_STYLE_CATALOG_PATHS = {
   batida: "data/batida-reviewed-recordings.json",
   french_house: "data/french-house-reviewed-recordings.json",
   bleep_techno: "data/bleep-techno-reviewed-recordings.json"
+};
+const WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS = {
+  rock: "data/rock-web-reviewed-recordings.json",
+  punk: "data/punk-web-reviewed-recordings.json",
+  new_wave: "data/new-wave-web-reviewed-recordings.json",
+  darkwave: "data/darkwave-web-reviewed-recordings.json"
 };
 const REVIEWED_CATALOG_SOURCE_PREFIX = "dynamic_dataset_local_reviewed_";
 const reviewedStyleCatalogs = new Map();
@@ -4848,7 +4854,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261201rockwave1";
+const SONIC_APP_BUILD_ID = "20261207listen2";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -20454,6 +20460,7 @@ function resetTrackPreviewElement(audioEl) {
   } finally {
     delete audioEl.dataset.previewTrackKey;
     delete audioEl.dataset.previewRenderToken;
+    delete audioEl.dataset.previewRetryPosition;
   }
 }
 
@@ -25112,8 +25119,13 @@ function familyLabelByValue(family = "") {
   return labels[family] || family || "";
 }
 
+function webRockWaveSelectionLacksBpm(style) {
+  return Object.hasOwn(WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS, style) &&
+    REVIEWED_STYLE_CATALOG_PATHS[style] === WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS[style];
+}
+
 function styleBpmShortLabel(style = "") {
-  if (["rock", "punk", "new_wave"].includes(style)) return "";
+  if (webRockWaveSelectionLacksBpm(style)) return "";
   const rule = STYLE_BPM_RULES[style];
   if (!rule) return t("bpm");
   const min = Number(rule.min) || 0;
@@ -25159,16 +25171,13 @@ function renderSwipeStyleRail() {
   const toggle = document.getElementById("swipeStyleToggle");
   const selection = document.getElementById("swipeStyleSelection");
   const status = document.getElementById("swipeStyleSearchStatus");
-  const terms = swipeStyleSearchKey(search?.value).split(" ").filter(Boolean);
+  const query = swipeStyleSearchKey(search?.value);
   const allStyles = swipeDiscoveryRailStyles({ expanded: true });
-  const browsing = swipeStyleRailExpanded || terms.length > 0;
-  const styles = browsing
-    ? allStyles.filter(style => {
-      const name = swipeStyleSearchKey(styleLabelByValue(style));
-      const key = swipeStyleSearchKey(style);
-      return terms.every(term => name.includes(term) || key.includes(term) || name.replace(/ /g, "").includes(term.replace(/ /g, "")));
-    })
-    : swipeDiscoveryRailStyles();
+  const activeGroup = syncSwipeStyleGroups();
+  const browsing = swipeStyleRailExpanded || Boolean(query || activeGroup);
+  const groupStyles = activeGroup && new Set(Array.from(activeGroup.querySelectorAll("option"), option => option.value));
+  const candidates = groupStyles ? allStyles.filter(style => groupStyles.has(style)) : allStyles;
+  const styles = browsing ? matchSwipeStyles(candidates, query) : swipeDiscoveryRailStyles();
   const focusedStyle = swipeStyleRail.contains(document.activeElement)
     ? document.activeElement.dataset.swipeStyle
     : "";
@@ -25179,7 +25188,8 @@ function renderSwipeStyleRail() {
   if (search) search.placeholder = t("swipeStyleSearchPlaceholder");
   setText("#swipeStyleSearchLabel", t("swipeStyleSearchLabel"));
   if (toggle) {
-    const toggleCopy = terms.length ? "swipeStyleClearSearch" : browsing ? "swipeShowFocusedStyles" : "swipeShowAllStyles";
+    const toggleCopy = query ? "swipeStyleClearSearch" : activeGroup ? "swipeStyleClearGroup"
+      : browsing ? "swipeShowFocusedStyles" : "swipeShowAllStyles";
     toggle.textContent = t(toggleCopy, { count: allStyles.length });
     toggle.setAttribute("aria-expanded", String(browsing));
   }
@@ -25189,8 +25199,10 @@ function renderSwipeStyleRail() {
     setText("#swipeStyleClear", t("swipeStyleClear"));
   }
   if (status) {
-    const message = !terms.length ? "" : !styles.length ? t("swipeStyleNoResults")
-      : t(styles.length === 1 ? "swipeStyleOneResult" : "swipeStyleResultCount", { count: styles.length });
+    const resultCopy = styles.length === 1 ? "swipeStyleOneResult" : "swipeStyleResultCount";
+    const emptyCopy = activeGroup ? "swipeStyleNoGroupResults" : "swipeStyleNoResults";
+    const message = query || activeGroup
+      ? t(styles.length ? resultCopy : emptyCopy, { count: styles.length }) : "";
     if (status.textContent !== message) status.textContent = message;
   }
 
@@ -25206,17 +25218,53 @@ function renderSwipeStyleRail() {
 
     const label = document.createElement("span");
     label.textContent = styleLabelByValue(style);
-    const meta = document.createElement("small");
-    const familyLabel = familyLabelByValue(familyOf(style));
-    meta.textContent = [styleBpmShortLabel(style), familyLabel].filter(Boolean).join(" • ");
-
-    button.append(label, meta);
+    const familyLabel = webRockWaveSelectionLacksBpm(style)
+      ? (activeGroup?.dataset.webRockWave ? "" : "Rock / Wave")
+      : familyLabelByValue(familyOf(style));
+    const metadata = [styleBpmShortLabel(style), familyLabel].filter(Boolean).join(" • ");
+    button.append(label);
+    if (metadata) {
+      const meta = document.createElement("small");
+      meta.textContent = metadata;
+      button.append(meta);
+    }
     buttons.appendChild(button);
   });
 
   swipeStyleRail.hidden = !styles.length;
   swipeStyleRail.replaceChildren(buttons);
   if (focusedStyle) (focusedButton || search)?.focus({ preventScroll: true });
+}
+
+function syncSwipeStyleGroups() {
+  const picker = document.getElementById("swipeStyleGroup");
+  if (!picker) return null;
+  const groups = Array.from(styleEl?.querySelectorAll("optgroup") || []);
+  const current = picker.value;
+  const labels = [t("swipeStyleAllGroups"), ...groups.map(group => group.label)];
+  setText("#swipeStyleGroupLabel", t("swipeStyleGroupLabel"));
+  if (picker.options.length !== labels.length || labels.some((label, index) => picker.options[index].textContent !== label)) {
+    picker.replaceChildren(...labels.map((label, index) => new Option(label, index ? String(index) : "")));
+    picker.value = groups[Number(current) - 1] ? current : "";
+  }
+  return groups[Number(picker.value) - 1] || null;
+}
+
+function matchSwipeStyles(styles, query) {
+  if (!query) return styles;
+  const compact = query.replaceAll(" ", "");
+  const terms = query.split(" ");
+  const alias = ["dnb", "db", "drumbass", "drumnbass"].includes(compact) ? "drum_and_bass"
+    : DATASET_STYLE_ALIASES[compact] || DATASET_STYLE_ALIASES[query.replaceAll(" ", "_")];
+  return styles.map(style => {
+    const keys = [style, styleLabelByValue(style)].map(swipeStyleSearchKey);
+    if (style === alias || keys.some(key => key.replaceAll(" ", "") === compact)) return { style, rank: 0 };
+    if (keys.some(key => key.startsWith(query))) return { style, rank: 1 };
+    if (terms.every(term => keys.some(key => key.includes(term) || key.replaceAll(" ", "").includes(term)))) {
+      return { style, rank: 2 };
+    }
+    return null;
+  }).filter(Boolean).sort((a, b) => a.rank - b.rank).map(entry => entry.style);
 }
 
 function swipeStyleSearchKey(value = "") {
@@ -26085,6 +26133,10 @@ const I18N = {
     swipeStyleSearchLabel: "Buscar subgênero",
     swipeStyleSearchPlaceholder: "Digite o nome do subgênero",
     swipeStyleClearSearch: "Limpar busca",
+    swipeStyleGroupLabel: "Grupo de estilos",
+    swipeStyleAllGroups: "Todos os grupos",
+    swipeStyleClearGroup: "Limpar grupo",
+    swipeStyleNoGroupResults: "Nenhum subgênero neste grupo. Mude a busca ou o grupo.",
     swipeStyleSelected: "Filtro de subgênero: {style}",
     swipeStyleClear: "Remover filtro",
     swipeStyleNoResults: "Nenhum subgênero encontrado. Tente outro nome.",
@@ -27020,6 +27072,10 @@ const I18N = {
     swipeStyleSearchLabel: "Search subgenres",
     swipeStyleSearchPlaceholder: "Enter a subgenre name",
     swipeStyleClearSearch: "Clear search",
+    swipeStyleGroupLabel: "Style group",
+    swipeStyleAllGroups: "All groups",
+    swipeStyleClearGroup: "Clear group",
+    swipeStyleNoGroupResults: "No subgenres in this group. Change the search or group.",
     swipeStyleSelected: "Subgenre filter: {style}",
     swipeStyleClear: "Remove filter",
     swipeStyleNoResults: "No subgenres found. Try another name.",
@@ -27955,6 +28011,10 @@ const I18N = {
     swipeStyleSearchLabel: "Buscar subgénero",
     swipeStyleSearchPlaceholder: "Escribe el nombre del subgénero",
     swipeStyleClearSearch: "Borrar búsqueda",
+    swipeStyleGroupLabel: "Grupo de estilos",
+    swipeStyleAllGroups: "Todos los grupos",
+    swipeStyleClearGroup: "Borrar grupo",
+    swipeStyleNoGroupResults: "No hay subgéneros en este grupo. Cambia la búsqueda o el grupo.",
     swipeStyleSelected: "Filtro de subgénero: {style}",
     swipeStyleClear: "Quitar filtro",
     swipeStyleNoResults: "No se encontraron subgéneros. Prueba con otro nombre.",
@@ -28989,7 +29049,7 @@ function styleInfoSummaryByLanguage(style) {
 }
 
 function styleBpmInfoText(style) {
-  if (["rock", "punk", "new_wave"].includes(style)) return sonicTinyCopy("BPM não informado nesta seleção.", "BPM is not supplied for this selection.", "Esta selección no informa el BPM.");
+  if (webRockWaveSelectionLacksBpm(style)) return sonicTinyCopy("BPM não informado nesta seleção.", "BPM is not supplied for this selection.", "Esta selección no informa el BPM.");
   const bpm = STYLE_BPM_RULES[style];
   if (!bpm || !Number.isFinite(bpm.min) || !Number.isFinite(bpm.max)) {
     return `${t("styleInfoBpmLabel")}: -`;
@@ -29309,7 +29369,7 @@ function localizeOptionLabels() {
   Object.entries(labels.energy).forEach(([value, text]) => setOption(energyEl, value, text));
   Object.entries(labels.vocals).forEach(([value, text]) => setOption(vocalsEl, value, text));
   Object.entries(labels.styleSpecial || {}).forEach(([value, text]) => setOption(styleEl, value, text));
-  Array.from(styleEl.querySelectorAll("optgroup")).forEach((group, index) => {
+  Array.from(styleEl.querySelectorAll("optgroup:not([data-web-rock-wave])")).forEach((group, index) => {
     if (labels.styleGroups?.[index]) group.label = labels.styleGroups[index];
   });
   updateBpmOptionsForSelectedStyle({ resetInvalid: false });
@@ -29318,7 +29378,7 @@ function localizeOptionLabels() {
 function updateBpmOptionsForSelectedStyle({ resetInvalid = true } = {}) {
   if (!styleEl || !bpmEl) return false;
   const selectedStyle = String(styleEl.value || "").trim();
-  const styleRule = selectedStyle ? STYLE_BPM_RULES[selectedStyle] : null;
+  const styleRule = webRockWaveSelectionLacksBpm(selectedStyle) ? null : STYLE_BPM_RULES[selectedStyle];
   let resetApplied = false;
 
   Array.from(bpmEl.options).forEach((option) => {
@@ -33635,7 +33695,7 @@ function cancelDirectPreviewStartWatch() {
   directPreviewStartWatch?.finish({ ok: false, reason: "stale_playback" });
 }
 
-function watchDirectPreviewStart(audioEl, generation, { buffering = false } = {}) {
+function watchDirectPreviewStart(audioEl, generation, { buffering = false, resumeAt = 0 } = {}) {
   if (audioEl !== trackPreview) return null;
   if (directPreviewStartWatch?.generation === generation && directPreviewStartWatch.player === audioEl) {
     return directPreviewStartWatch;
@@ -33688,22 +33748,24 @@ function watchDirectPreviewStart(audioEl, generation, { buffering = false } = {}
     if (settled) return;
     watch.finish({ ok: false, reason: "preview_start_timeout" });
     if (!stillCurrent() || !source) return;
-    // Cancel the old network/play request before offering an explicit retry.
-    // A slow response must never start playing behind a later card or tab.
-    stopAllActivePlayback({ reason: buffering ? "preview_buffer_timeout" : "preview_start_timeout" });
+    // Cancel the old request before retrying the same recording and position.
+    const retryPosition = buffering ? position : resumeAt;
+    const interrupted = buffering || retryPosition > 0;
+    const reason = interrupted ? "preview_buffer_timeout" : "preview_start_timeout";
+    stopAllActivePlayback({ reason });
     audioEl.dataset.previewTrackKey = trackKey;
     audioEl.dataset.previewRenderToken = String(renderToken);
+    if (retryPosition > 0) audioEl.dataset.previewRetryPosition = String(retryPosition);
     audioEl.src = source;
     restorePreviewSourceActions(track);
     previewPlayBtn?.classList.remove("hidden");
-    if (previewPlayBtn) previewPlayBtn.dataset.retryReason = buffering ? "buffer" : "start";
+    if (previewPlayBtn) previewPlayBtn.dataset.retryReason = interrupted ? "buffer" : "start";
     setPreviewPrimaryPlaybackState("retry");
     setTrackPreviewVisualState("ready");
-    updateDirectPreviewStatus(buffering ? "previewBufferTimedOut" : "previewStartTimedOut");
     listeningPrompt?.classList.remove("hidden");
     trackPlaybackLifecycleEvent("preview_play_failed", "audio_preview", {
       previewKind: "direct_audio",
-      reason: buffering ? "preview_buffer_timeout" : "preview_start_timeout"
+      reason
     });
   }, DIRECT_PREVIEW_START_TIMEOUT_MS);
   return watch;
@@ -33725,7 +33787,8 @@ function handleDirectPreviewBuffering() {
 
 async function startTrackPreviewPlayback(audioEl = trackPreview, {
   userInitiated = false,
-  automatic = false
+  automatic = false,
+  resumeAt = 0
 } = {}) {
   if (!audioEl || (!userInitiated && !automatic)) {
     return { ok: false, reason: "playback_not_requested" };
@@ -33756,7 +33819,7 @@ async function startTrackPreviewPlayback(audioEl = trackPreview, {
       audioEl.dataset.previewRenderToken = String(playbackRenderToken);
     }
     audioEl.load();
-    audioEl.currentTime = 0;
+    audioEl.currentTime = resumeAt;
   } catch (_err) {
     // The play attempt below will expose the actual media error.
   }
@@ -33769,7 +33832,7 @@ async function startTrackPreviewPlayback(audioEl = trackPreview, {
   });
   syncPreviewAudioState();
 
-  const startWatch = watchDirectPreviewStart(audioEl, generation);
+  const startWatch = watchDirectPreviewStart(audioEl, generation, { resumeAt });
   try {
     const playing = Promise.resolve(audioEl.play()).then(() => ({ ok: true, generation }));
     const started = await (startWatch ? Promise.race([playing, startWatch.promise]) : playing);
@@ -61242,7 +61305,11 @@ function likedTrackMetaParts(entry = {}) {
   const parts = [];
   const artist = formatSummaryArtistName(track.artist || "");
   const style = track.style ? recommendationStyleDisplayLabel(track) : "";
-  const bpm = resolveBpmDisplay(track).range || "";
+  const exactBpm = tempoAffinityExactBpm(entry);
+  const savedRange = String(entry.bpm || "").trim();
+  const bpm = exactBpm
+    ? `${exactBpm.toLocaleString(currentLocale(), { useGrouping: false, maximumFractionDigits: 20 })} BPM`
+    : savedRange ? t("bpmEstimatedRange", { range: `${savedRange} BPM` }) : "";
   const energy = track.energy ? energyLabelByValue(track.energy) : "";
   if (artist) parts.push(artist);
   if (style) parts.push(style);
@@ -68294,6 +68361,10 @@ bind(previewPlayBtn, "click", async () => {
   primeAudioForDiscoveryGesture();
   const track = currentRecommendation;
   const renderToken = recommendationPreviewRenderToken;
+  const resumeAt = previewPlayBtn.dataset.playbackState === "retry" &&
+    trackPreview.dataset.previewRenderToken === String(renderToken)
+    ? Number(trackPreview.dataset.previewRetryPosition) || 0
+    : 0;
   setPreviewPrimaryPlaybackState("loading");
   try {
     trackRecommendationEvent("preview_play_attempted", track, lastPrefs || {}, {
@@ -68302,7 +68373,7 @@ bind(previewPlayBtn, "click", async () => {
     });
   } catch (_err) {}
   try {
-    const playback = await startTrackPreviewPlayback(trackPreview, { userInitiated: true });
+    const playback = await startTrackPreviewPlayback(trackPreview, { userInitiated: true, resumeAt });
     if (!playback?.ok && !["stale_playback", "preview_start_timeout"].includes(playback?.reason)) {
       throw new Error(playback?.reason || "preview_not_started");
     }
@@ -69124,20 +69195,27 @@ bind(swipeHeroSurpriseBtn, "click", async () => {
 
 const swipeStyleSearch = document.getElementById("swipeStyleSearch");
 const swipeStyleToggle = document.getElementById("swipeStyleToggle");
+const swipeStyleGroup = document.getElementById("swipeStyleGroup");
 bind(document.getElementById("discoveryFilterChips"), "click", event => {
   const button = event.target instanceof Element ? event.target.closest("[data-discovery-filter]") : null;
   if (button) removeDiscoveryFilter(button.dataset.discoveryFilter || "");
 });
 bind(document.getElementById("discoveryFilterClear"), "click", () => removeDiscoveryFilter("all"));
-bind(swipeStyleSearch, "input", () => {
+function renderSwipeStyleRailFromStart() {
   renderSwipeStyleRail();
-  if (swipeStyleRail) swipeStyleRail.scrollTop = 0;
-});
+  if (swipeStyleRail) swipeStyleRail.scrollTo(0, 0);
+}
+bind(swipeStyleSearch, "input", renderSwipeStyleRailFromStart);
+bind(swipeStyleGroup, "change", renderSwipeStyleRailFromStart);
 bind(swipeStyleToggle, "click", () => {
-  if (!swipeStyleSearchKey(swipeStyleSearch?.value)) swipeStyleRailExpanded = !swipeStyleRailExpanded;
-  if (swipeStyleSearch) swipeStyleSearch.value = "";
-  renderSwipeStyleRail();
-  if (swipeStyleRail) swipeStyleRail.scrollTop = 0;
+  if (swipeStyleSearchKey(swipeStyleSearch?.value)) {
+    swipeStyleSearch.value = "";
+  } else if (swipeStyleGroup?.value) {
+    swipeStyleGroup.value = "";
+  } else {
+    swipeStyleRailExpanded = !swipeStyleRailExpanded;
+  }
+  renderSwipeStyleRailFromStart();
 });
 bind(document.getElementById("swipeStyleClear"), "click", () => {
   if (!styleEl || recommendationRunBusy) return;
@@ -69161,7 +69239,8 @@ bind(swipeStyleRail?.parentElement, "keydown", (event) => {
   event.preventDefault();
   swipeStyleRailExpanded = false;
   if (swipeStyleSearch) swipeStyleSearch.value = "";
-  renderSwipeStyleRail();
+  if (swipeStyleGroup) swipeStyleGroup.value = "";
+  renderSwipeStyleRailFromStart();
   swipeStyleSearch?.focus();
 });
 bind(swipeStyleRail, "click", async (event) => {
@@ -69171,7 +69250,8 @@ bind(swipeStyleRail, "click", async (event) => {
   if (!await runSwipeStyleRecommendation(style)) return;
   swipeStyleRailExpanded = false;
   if (swipeStyleSearch) swipeStyleSearch.value = "";
-  renderSwipeStyleRail();
+  if (swipeStyleGroup) swipeStyleGroup.value = "";
+  renderSwipeStyleRailFromStart();
   if (event.detail === 0) topSwipeCard?.focus({ preventScroll: true });
 });
 
@@ -69743,12 +69823,7 @@ function configureWebRockWaveDiscovery() {
   // Broad bounds are a filter domain, not estimated tempos for these recordings.
   Object.assign(STYLE_BPM_RULES, { rock: { min: 0, max: 300 }, punk: { min: 0, max: 300 }, new_wave: { min: 0, max: 300 } });
   Object.assign(DATASET_STYLE_ALIASES, { punkrock: "punk", punk_rock: "punk", newwave: "new_wave", darkwave: "darkwave", dark_wave: "darkwave" });
-  Object.assign(REVIEWED_STYLE_CATALOG_PATHS, {
-    rock: "data/rock-web-reviewed-recordings.json",
-    punk: "data/punk-web-reviewed-recordings.json",
-    new_wave: "data/new-wave-web-reviewed-recordings.json",
-    darkwave: "data/darkwave-web-reviewed-recordings.json"
-  });
+  Object.assign(REVIEWED_STYLE_CATALOG_PATHS, WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS);
   Object.assign(STYLE_SEARCH_TERMS, { rock: "rock", punk: "punk rock", new_wave: "new wave" });
   const descriptions = {
     pt: { rock: "Guitarras em primeiro plano, do rock alternativo ao indie e à psicodelia.", punk: "Guitarras diretas, urgência e energia: descobertas do punk rock.", new_wave: "Guitarras e sintetizadores se encontram em canções de New Wave.", darkwave: "A face sombria do pós-punk: baixo, sintetizadores e atmosferas melancólicas." },

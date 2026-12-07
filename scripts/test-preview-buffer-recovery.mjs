@@ -153,7 +153,8 @@ try {
     try {
       await present(f.page, held.url);
       const before = await f.page.evaluate(musicalSnapshot);
-      await start(f.page); await waiting(f.page);
+      await start(f.page); const buffered = await waiting(f.page);
+      assert.ok(buffered.time >= 1, 'The interruption must occur after audible playback');
       await f.page.waitForFunction(() => previewPlayBtn.dataset.playbackState === 'retry', undefined, { timeout: 11000 });
       assert.equal(await f.page.locator('#previewPlayBtn').isVisible(), true);
       assert.equal(await f.page.locator('#previewPlayBtn').isEnabled(), true);
@@ -163,12 +164,23 @@ try {
         assert.match(await f.page.locator('#previewStatus').innerText(), expected);
       }
       assert.deepEqual(await f.page.evaluate(musicalSnapshot), before, 'Long buffering must not modify filters, recording, or musical feedback');
+      await f.page.evaluate(() => {
+        window.retryStartedAt = null;
+        trackPreview.addEventListener('playing', () => {
+          window.retryStartedAt = trackPreview.currentTime;
+        }, { once: true });
+      });
       held.release();
       await f.page.locator('#previewPlayBtn').click();
-      await f.page.waitForFunction(() => !trackPreview.paused && trackPreview.currentTime > 0.2, undefined, { timeout: 5000 });
+      await f.page.waitForFunction(() => window.retryStartedAt !== null, undefined, { timeout: 5000 });
+      const replayedAt = await f.page.evaluate(() => window.retryStartedAt);
+      assert.ok(Math.abs(replayedAt - buffered.time) <= 0.35,
+        `Retry must resume the interrupted preview near ${buffered.time}s, started at ${replayedAt}s`);
+      await f.page.waitForFunction(time => !trackPreview.paused && trackPreview.currentTime > time + 0.2,
+        buffered.time, { timeout: 5000 });
       assert.deepEqual(await f.page.evaluate(musicalSnapshot), before);
       assert.deepEqual(f.errors, []);
-      report.scenarios.push('buffer starvation exceeds eight seconds -> visible retry -> same recording/source plays without taste changes');
+      report.scenarios.push('buffer starvation exceeds eight seconds -> visible retry -> same recording resumes at the interruption point without taste changes');
     } finally { held.release(); await f.close(); }
   }
   {

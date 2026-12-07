@@ -4,9 +4,11 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 const {chromium}=await import(process.env.SONIC_PLAYWRIGHT_MODULE || 'playwright');
 const origin=process.env.STYLES_PREVIEW_URL || 'http://127.0.0.1:8803';
+const outputDir='.vercel/rock-wave-acceptance';
+const reportPath=process.env.STYLES_ACCEPTANCE_REPORT || `${outputDir}/result.json`;
 const browser=await chromium.launch({headless:true,executablePath:process.env.SONIC_CHROMIUM_EXECUTABLE || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'});
 const contexts=[],pages=[],errors=[],samples=[];
-await fs.mkdir('.vercel/rock-wave-acceptance',{recursive:true});
+await fs.mkdir(outputDir,{recursive:true});
 async function login(name) {
  const context=await browser.newContext({viewport:{width:1280,height:900},reducedMotion:'reduce'});contexts.push(context);
  const page=await context.newPage();pages.push(page);page.setDefaultTimeout(20000);page.on('pageerror',err=>errors.push(err.message));
@@ -39,19 +41,42 @@ try {
  await ana.waitForFunction(expected=>typeof styleEl!=='undefined'&&styleEl?.value===expected && sessionProfileKey(),saved.style,{timeout:30000});
  assert.equal(await ana.evaluate(()=>sessionProfileKey()),saved.key);console.log('CHECK selected-style preference survives reload');
  await ana.locator('#rockWavePreviewFilters').click();
- for(const language of ['en','es','pt']) {
+ for(const [language, otherElectronic, missingBpm] of [
+  ['en','Other relevant electronic styles','BPM is not supplied for this selection.'],
+  ['es','Otros estilos electrónicos relevantes','Esta selección no informa el BPM.'],
+  ['pt','Outros eletrônicos relevantes','BPM não informado nesta seleção.']
+ ]) {
   await ana.evaluate(lang=>setLanguage(lang),language);
   await ana.locator('#swipeStyleSearch').fill('newwave');await ana.locator('[data-swipe-style=new_wave]').waitFor();
   await ana.locator('#swipeStyleSearch').fill('punkrock');await ana.locator('[data-swipe-style=punk]').waitFor();
+  await ana.locator('#swipeStyleSearch').fill('dark wave');
+  const darkWavePill=ana.locator('[data-swipe-style=darkwave]');
+  await darkWavePill.waitFor();
+  assert.doesNotMatch(await darkWavePill.textContent(),/\d.*BPM/);
+  await ana.evaluate(()=>renderStyleInfoBubble('darkwave',{reveal:true}));
+  assert.equal(await ana.locator('#styleInfoBpm').textContent(),missingBpm);
+  assert.equal(await ana.locator('#style optgroup[data-web-rock-wave]').getAttribute('label'),'Rock / Wave');
+  assert.deepEqual(await ana.locator('#style optgroup:not([data-web-rock-wave])').evaluateAll(groups=>groups.map(group=>group.label)),[
+   'Psytrance / Trance','Techno','EDM / Festival','House','Drum and Bass / Bass Music','Hard Dance',otherElectronic
+  ]);
   assert.equal(await ana.locator('#style option[value=punk]').textContent(),'Punk Rock');
  }
  // Unknown tempo must not be invented or pass a strict BPM request.
  const filters=await ana.evaluate(async()=>{
-  await hydrateExternalDatasetPackInBackground({style:'rock'});
-  const rows=reviewedStylePlaybackCandidates({style:'rock'});
-  return {rows:rows.length,bpm:rows.map(t=>t.bpmExact),strict:styleScopedEligibleTracks({style:'rock',bpm:'140-160'}).length,aliases:[normalizeDatasetStyle('Punk Rock'),normalizeDatasetStyle('New Wave'),normalizeDatasetStyle('Dark Wave')],universe:musicUniverseOfTrack({style:'rock'})};
+  const coverage=[];
+  for(const style of ['rock','punk','new_wave','darkwave']) {
+   await hydrateExternalDatasetPackInBackground({style});
+   const rows=reviewedStylePlaybackCandidates({style});
+   const bpm='145-155';
+   coverage.push({style,rows:rows.length,bpm:rows.map(track=>track.bpmExact),strict:reviewedStylePlaybackCandidates({style,bpm}).length});
+  }
+  return {coverage,aliases:[normalizeDatasetStyle('Punk Rock'),normalizeDatasetStyle('New Wave'),normalizeDatasetStyle('Dark Wave')],universe:musicUniverseOfTrack({style:'rock'})};
  });
- assert.ok(filters.rows>=8);assert.ok(filters.bpm.every(b=>!b));assert.equal(filters.strict,0);assert.deepEqual(filters.aliases,['punk','new_wave','darkwave']);assert.equal(filters.universe,'rock_metal');
+ for(const {style,rows,bpm,strict} of filters.coverage) {
+  assert.ok(rows>=8,style);assert.ok(bpm.every(value=>!value),style);assert.equal(strict,0,style);
+ }
+ assert.ok(await ana.locator('#bpm option[value="145-155"]').isEnabled());
+ assert.deepEqual(filters.aliases,['punk','new_wave','darkwave']);assert.equal(filters.universe,'rock_metal');
  // Existing electronic options and their catalog remain available.
  const electronic=await ana.evaluate(async()=>{await hydrateExternalDatasetPackInBackground({style:'house'});return {selectable:selectableSwipeStyle('house'),count:catalog.filter(t=>t.style==='house'&&isTrackEligibleForRecommendation(t)).length};});
  assert.equal(electronic.selectable,'house');assert.ok(electronic.count>0);
@@ -72,14 +97,15 @@ try {
   await ana.setViewportSize({width,height:width===393?852:960});await ana.locator('#rockWavePreviewFilters').click();await ana.locator('#swipeStyleSearch').fill('');
   await ana.locator('[data-web-rock-wave]').count();
   const size=await ana.evaluate(()=>({width:document.documentElement.scrollWidth,viewport:innerWidth}));assert.ok(size.width<=size.viewport+1,JSON.stringify(size));
-  await ana.screenshot({path:`.vercel/rock-wave-acceptance/styles-${width}.png`,fullPage:true});
+  await ana.screenshot({path:`${outputDir}/styles-${width}.png`,fullPage:true});
  }
  const native=await browser.newContext();contexts.push(native);const np=await native.newPage();await np.addInitScript(()=>window.SONIC_SEARCH_APP_STORE_MODE=true);await np.goto(origin+'/?qa=1&lang=pt&recommendation=0');await np.waitForFunction(()=>typeof getAllSelectableStyles==='function'&&getAllSelectableStyles().length>0);
  assert.equal(await np.locator('#style option[value=rock]').count(),0);assert.equal(await np.locator('#style option[value=punk]').count(),0);assert.equal(await np.locator('#style option[value=new_wave]').count(),0);
+ assert.match(await np.evaluate(()=>styleBpmInfoText('darkwave')),/80-130 BPM/);
  assert.deepEqual(errors,[]);
- await fs.writeFile('reports/web-rock-wave-app-acceptance-20261201.json',JSON.stringify({passed:true,origin,samples,filters,electronic,checks:['normal searchable style selector','two distinct original-audio samples per style','provider-bound recording proof','preference persistence','PT/EN/ES','unknown BPM denied by strict filters','electronic options/catalog and real House playback preserved','private share with exact Apple recording ID','393 and 1440px layouts','native selector unchanged'],errors},null,2)+'\n');
+ await fs.writeFile(reportPath,JSON.stringify({passed:true,origin,samples,filters,electronic,checks:['normal searchable style selector','two distinct original-audio samples per style','provider-bound recording proof','preference persistence','PT/EN/ES and correct genre groups','unknown BPM disclosures and strict filters','electronic options/catalog and real House playback preserved','private share with exact Apple recording ID','393 and 1440px layouts','native selector and Dark Wave BPM unchanged'],errors},null,2)+'\n');
  console.log('PASS Rock/Wave discovery, actual provider playback, preferences, filters, sharing and responsive/native isolation.');
 } catch(err) {
- for(const [i,p]of pages.entries()) {await p.screenshot({path:`.vercel/rock-wave-acceptance/failure-${i}.png`,fullPage:true}).catch(()=>{});const state=await p.evaluate(()=>({tab:currentActiveAppTabName(),style:styleEl.value,track:currentRecommendation&&{artist:currentRecommendation.artist,title:currentRecommendation.song,style:currentRecommendation.style},reviewed:[...reviewedStyleCatalogs.keys()],counts:['rock','punk','new_wave','darkwave'].map(style=>[style,catalog.filter(t=>t.style===style).length,catalog.filter(t=>t.style===style&&isTrackEligibleForRecommendation(t)).length]),audio:{src:trackPreview.currentSrc,readyState:trackPreview.readyState,error:trackPreview.error?.code},body:document.body.innerText.slice(-3500)})).catch(()=>null);console.log(JSON.stringify({i,state,errors}));}
+ for(const [i,p]of pages.entries()) {await p.screenshot({path:`${outputDir}/failure-${i}.png`,fullPage:true}).catch(()=>{});const state=await p.evaluate(()=>({tab:currentActiveAppTabName(),style:styleEl.value,track:currentRecommendation&&{artist:currentRecommendation.artist,title:currentRecommendation.song,style:currentRecommendation.style},reviewed:[...reviewedStyleCatalogs.keys()],counts:['rock','punk','new_wave','darkwave'].map(style=>[style,catalog.filter(t=>t.style===style).length,catalog.filter(t=>t.style===style&&isTrackEligibleForRecommendation(t)).length]),audio:{src:trackPreview.currentSrc,readyState:trackPreview.readyState,error:trackPreview.error?.code},body:document.body.innerText.slice(-3500)})).catch(()=>null);console.log(JSON.stringify({i,state,errors}));}
  throw err;
 } finally {await browser.close();}

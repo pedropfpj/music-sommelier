@@ -41,6 +41,46 @@ try {
   await page.goto(`${preview.baseUrl}/?qa=1&lang=pt&recommendation=0`, { waitUntil: 'domcontentloaded' });
   await page.waitForFunction(() => typeof styleSelectionCoverageSnapshot === 'function');
   await page.locator('#discoverFiltersBtn').click();
+  const search = page.locator('#swipeStyleSearch');
+  const group = page.locator('#swipeStyleGroup');
+  const styleButtons = page.locator('#swipeStyleRail [data-swipe-style]');
+  await search.fill('DnB');
+  assert.equal(await styleButtons.first().getAttribute('data-swipe-style'), 'drum_and_bass');
+  await search.press('ArrowDown');
+  assert.equal(await page.evaluate(() => document.activeElement.dataset.swipeStyle), 'drum_and_bass');
+  await styleButtons.first().press('Escape');
+  assert.ok(await search.evaluate(input => input === document.activeElement));
+  assert.equal(await search.inputValue(), '');
+  await group.selectOption({ label: 'Rock / Wave' });
+  assert.deepEqual((await styleButtons.evaluateAll(buttons => buttons.map(button => button.dataset.swipeStyle))).sort(),
+    ['darkwave', 'new_wave', 'punk', 'rock']);
+  await search.fill('drum & bass');
+  assert.equal(await styleButtons.count(), 0);
+  assert.match(await page.locator('#swipeStyleSearchStatus').textContent(), /neste grupo/);
+  await group.selectOption('');
+  assert.equal(await styleButtons.first().getAttribute('data-swipe-style'), 'drum_and_bass');
+  await search.fill('house');
+  assert.equal(await styleButtons.first().getAttribute('data-swipe-style'), 'house');
+  assert.equal(await page.locator('#style').inputValue(), '', 'Browsing must not apply the recommendation style');
+  await search.press('Escape');
+  for (const [language, allGroups] of [['en', 'All groups'], ['es', 'Todos los grupos'], ['pt', 'Todos os grupos']]) {
+    await page.evaluate(language => setLanguage(language, { persist: false }), language);
+    assert.equal(await group.locator('option[value=""]').textContent(), allGroups);
+  }
+  await group.selectOption({ label: 'Rock / Wave' });
+  for (const width of [320, 375, 1440]) {
+    await page.setViewportSize({ width, height: width === 1440 ? 1000 : 812 });
+    const controls = page.locator('.swipe-style-search');
+    assert.ok(await controls.evaluate(el => el.scrollWidth <= Math.ceil(el.getBoundingClientRect().width) + 1));
+    assert.ok(await group.evaluate(el => el.getBoundingClientRect().height >= 44));
+    if (width !== 375) {
+      await page.locator('.filters-discovery-strip').screenshot({ path: `${output}/styles-browser-${width}.png` });
+    }
+  }
+  await group.press('Escape');
+  await page.setViewportSize({ width: 375, height: 812 });
+  assert.equal(await group.inputValue(), '');
+  console.log('CHECK style groups, DnB aliases, exact results first, keyboard focus, layout and three languages');
   await page.locator('#precisionFiltersSummary').click();
   const style = page.locator('#style'), hint = page.locator('#styleSelectionCoverageHint');
   const historyBefore = await page.evaluate(() => {
@@ -50,19 +90,20 @@ try {
   });
   await style.selectOption('full_on_night');
   await waitForRequest('full_on_night');
+  await page.evaluate(() => hydrateExternalDatasetPackInBackground());
   assert.deepEqual(await page.evaluate(() => styleSelectionCoverageSnapshot('full_on_night')), { status: 'unloaded' });
   assert.equal(await hint.isVisible(), false, 'A partial core or pending shard is not zero reviewed coverage');
   assert.equal(await hint.textContent(), '');
   await style.focus(); holds.get('full_on_night').release();
   await page.waitForFunction(() => styleSelectionCoverageSnapshot('full_on_night').status === 'loaded');
   const fullNight = await page.evaluate(() => styleSelectionCoverageSnapshot('full_on_night'));
-  assert.deepEqual(fullNight, { status: 'loaded', artists: 8 }, 'The actual Full-on Night shard has eight distinct confirmed eligible artist credits');
-  assert.equal(await hint.isVisible(), false, 'Eight confirmed artist credits do not receive the short-selection warning');
+  assert.deepEqual(fullNight, { status: 'loaded', artists: 36 }, 'Full-On Night includes the eight original credits and the 28 revalidated additions');
+  assert.equal(await hint.isVisible(), false, 'A selection with 36 confirmed artist credits does not receive the short-selection warning');
   assert.equal(await style.inputValue(), 'full_on_night');
   assert.equal(await page.evaluate(() => document.activeElement === document.getElementById('style')), true, 'An asynchronous count update preserves keyboard focus');
   assert.ok((await style.getAttribute('aria-describedby')).split(/\s+/).includes('styleSelectionCoverageHint'));
   assert.equal(await hint.getAttribute('role'), 'status');
-  console.log('CHECK cold Full-on Night shard pending/loaded with eight confirmed artist credits');
+  console.log(`CHECK cold Full-On Night shard pending/loaded with ${fullNight.artists} confirmed artist credits`);
   await style.selectOption('big_beat');
   await page.waitForFunction(() => styleSelectionCoverageSnapshot('big_beat').status === 'loaded');
   const bigBeat = await page.evaluate(() => styleSelectionCoverageSnapshot('big_beat'));
@@ -85,14 +126,20 @@ try {
   await page.waitForFunction(() => externalDatasetImportedStyles.has('freeform'));
   assert.equal(await style.inputValue(), 'big_beat');
   assert.equal(await hint.isVisible(), false, 'An older style response cannot overwrite the newly selected style with its empty/short warning');
-  await page.evaluate(() => {
-    // Exercise the localized short-selection help with the single older Bandcamp recording.
+  const keptBandcampRecording = await page.evaluate(() => {
+    // Keep the one known Bandcamp recording so future Apple additions cannot change this fixture.
+    const recording = catalog.find(track => track.style === 'full_on_night' &&
+      reviewedRecordingStyleProof(track)?.bandcampTrackId === '734106270');
+    if (!recording) return false;
     for (let i = catalog.length - 1; i >= 0; i--) {
-      if (catalog[i].style === 'full_on_night' && reviewedRecordingStyleProof(catalog[i])?.applePreviewAsset) catalog.splice(i, 1);
+      if (catalog[i].style === 'full_on_night' && catalog[i] !== recording) catalog.splice(i, 1);
     }
     rebuildCatalogStyleIndex();
+    return true;
   });
+  assert.equal(keptBandcampRecording, true, 'The one-artist fixture must use the existing verified Bandcamp recording');
   await style.selectOption('full_on_night'); await hint.waitFor({ state: 'visible' });
+  assert.deepEqual(await page.evaluate(() => styleSelectionCoverageSnapshot('full_on_night')), { status: 'loaded', artists: 1 });
   await page.locator('#styleInfoCloseBtn').click();
   assert.equal(await hint.isVisible(), true, 'Coverage is persistent field help, not a dismissible tooltip');
   for (const [language, phrase] of [['en', 'Short selection: 1 artist'], ['es', 'Selección corta: 1 artista'], ['pt', 'Seleção curta: 1 artista']]) {
@@ -114,5 +161,5 @@ try {
   assert.equal(requests.filter(style => style === 'full_on_night').length, 1, 'Input/change and language updates share one existing shard request');
   assert.deepEqual(errors, []);
   await fs.writeFile(`${output}/report.json`, JSON.stringify({ passed: true, network: 'providers and optional APIs offline; actual local runtime shards plus bounded empty/error fixtures', fullNight, bigBeat, threshold: '<6 distinct artists with confirmed and eligible recordings', viewports: [375, 1440], languages: ['pt', 'en', 'es'], lateStyleIsolation: true, unhydratedNeverZero: true, noAudioAvailabilityClaim: true, requests, errors }, null, 2) + '\n');
-  console.log('PASS actual cold Full-on Night8/Big Beat6, post-hydration update, no premature/error zero, empty recut, late style cancellation, keyboard help, PT/EN/ES,375/1440 and unchanged history. Providers offline.');
+  console.log('PASS actual cold Full-On Night and Big Beat coverage, post-hydration update, no premature/error zero, empty recut, late style cancellation, keyboard help, PT/EN/ES, 375/1440 and unchanged history. Providers offline.');
 } finally { for (const hold of holds.values()) hold.release(); await browser.close(); await preview.stop(); }

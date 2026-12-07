@@ -31,10 +31,10 @@ try {
   }
   await page.evaluate(() => {
     likedTrackHistory = [
-      likedTrackHistoryEntry({ artist: 'Zélia', song: 'Água', style: 'house', bpm: 124 }, 'liked', '2026-11-01T12:00:00Z'),
-      likedTrackHistoryEntry({ artist: 'Outro Artista', song: 'Máquina', style: 'techno', bpm: 132 }, 'liked', '2026-11-02T12:00:00Z')
+      likedTrackHistoryEntry({ artist: 'Zélia', song: 'Água', style: 'house', bpm: '120-130', bpmExact: 124.5 }, 'liked', '2026-11-01T12:00:00Z'),
+      likedTrackHistoryEntry({ artist: 'Outro Artista', song: 'Máquina 124.5', style: 'techno', bpm: '120-130' }, 'liked', '2026-11-02T12:00:00Z')
     ];
-    dislikedTrackHistory = [likedTrackHistoryEntry({ artist: 'Terceiro Artista', song: 'Outra Máquina', style: 'techno', bpm: 132 }, 'unheard_pass', '2026-11-03T12:00:00Z')];
+    dislikedTrackHistory = [likedTrackHistoryEntry({ artist: 'Terceiro Artista', song: 'Outra Máquina', style: 'techno', bpm: '130-135', bpmExact: 132 }, 'unheard_pass', '2026-11-03T12:00:00Z')];
     libraryRemovedTrackHistory = []; recommendationRunBusy = false; swipeFeedbackBusy = false; firstRecommendationBusy = false;
     setActiveAppTab('library'); renderLikedTrackHistory(); renderDislikedTrackHistory();
   });
@@ -44,6 +44,17 @@ try {
   assert.equal(await page.locator('#appTabBar [data-primary-app-tab]').evaluateAll(buttons => buttons.filter(button => !button.hidden).length), 5);
   assert.equal(await page.locator('#summaryLikedTracksList .liked-track-item').count(), 2);
   assert.equal(await page.locator('[data-library-kind="disliked"]').isVisible(), false);
+  assert.match(await page.locator('#librarySearch').getAttribute('placeholder'), /BPM/);
+  await page.locator('#librarySearch').fill('124.5');
+  assert.equal(await page.locator('#summaryLikedTracksList .liked-track-item').count(), 2);
+  await page.locator('#librarySearch').fill('zelia 124,5 bpm');
+  assert.equal(await page.locator('#summaryLikedTracksList .liked-track-item').count(), 1);
+  assert.match(await page.locator('#summaryLikedTracksList .liked-track-meta').innerText(), /124,5 BPM/);
+  await page.evaluate(() => setLanguage('en', { persist: false }));
+  assert.match(await page.locator('#summaryLikedTracksList .liked-track-meta').innerText(), /124\.5 BPM/);
+  await page.evaluate(() => setLanguage('es', { persist: false }));
+  assert.match(await page.locator('#summaryLikedTracksList .liked-track-meta').innerText(), /124,5 BPM/);
+  await page.evaluate(() => setLanguage('pt', { persist: false }));
   await page.locator('#libraryStyle').selectOption('house');
   await page.locator('#librarySearch').fill('agua zelia');
   const row = page.locator('#summaryLikedTracksList .liked-track-item');
@@ -71,6 +82,10 @@ try {
   await page.locator('button[data-library-view="disliked"]').click();
   assert.equal(await page.locator('[data-library-kind="liked"]').isVisible(), false);
   assert.equal(await page.locator('#summaryDislikedTracksList').isVisible(), true);
+  await page.locator('#librarySearch').fill('BPM 132');
+  assert.equal(await page.locator('#summaryDislikedTracksList .liked-track-item').count(), 1);
+  assert.match(await page.locator('#summaryDislikedTracksList .liked-track-meta').innerText(), /132 BPM/);
+  await page.locator('#librarySearch').fill('');
   assert.equal(await page.locator('#summaryDislikedTracksList .library-dismiss-reason').innerText(), 'Pulou sem ouvir');
   await page.locator('#summaryDislikedTracksList .liked-track-remove').click();
   await page.locator('#libraryUndoBtn').click();
@@ -115,7 +130,7 @@ try {
   await page.waitForFunction(() => document.getElementById('libraryUndo').hidden);
   assert.equal(await page.evaluate(() => undoLastLibraryRemoval()), false, 'An undo from the old profile cannot affect this session');
   assert.deepEqual(errors, []);
-  const report = { engine, passed: true, source: process.env.SONIC_LIBRARY_APP_SOURCE ? 'explicit app source/bundle override; generated local fixtures; all provider writes blocked' : 'current app.js; generated local library fixtures; all provider writes blocked', scenarios: ['dedicated web/native destination', 'combined accented search and style', 'individual and bulk undo', 'bulk cancellation', 'category and language preservation', 'honest busy replay', '320/393/1440 touch layout', 'profile isolation'], errors };
+  const report = { engine, passed: true, source: process.env.SONIC_LIBRARY_APP_SOURCE ? 'explicit app source/bundle override; generated local fixtures; all provider writes blocked' : 'current app.js; generated local library fixtures; all provider writes blocked', scenarios: ['dedicated web/native destination', 'combined accented search and style', 'exact BPM search and localized display', 'individual and bulk undo', 'bulk cancellation', 'category and language preservation', 'honest busy replay', '320/393/1440 touch layout', 'profile isolation'], errors };
   await fs.writeFile(new URL('results.json', output), JSON.stringify(report, null, 2));
   console.log(JSON.stringify(report));
 } finally { await context.close(); await browser.close(); await preview.stop(); }

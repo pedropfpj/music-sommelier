@@ -150,6 +150,11 @@ assert.ok(distinct(published.flatMap(row => row.independentArtistGroup.appleArti
 assert.ok(distinct(published.map(row => row.audioVerification.sha256)));
 const fullNightRows = fullNight.filter(row => published.some(edition => edition.recordingId === row.recording_id));
 assert.equal(fullNightRows.length, 7);
+const fullNightCore = core.filter(row => row.style === 'full_on_night');
+assert.equal(fullNightCore.length, 12, 'Including the exact label editions must preserve the initial style budget');
+assert.ok(distinct(fullNightCore.map(row => row.artist)), 'The initial selection must span twelve artist credits');
+assert.equal(fullNightCore.filter(row => row.source === 'full_on_night_revalidated_20261117').length, 5,
+  'The cold catalog also keeps five recordings from the later revalidation');
 const fullNightContext = createAppRuntimeTestContext();
 fullNightContext.catalog.length = 0;
 const nightSeeds = JSON.stringify(fullNightContext.STYLE_ARTIST_SEEDS);
@@ -174,7 +179,7 @@ for (const edition of published) {
   assert.equal(row.preview_url, edition.audioVerification.previewUrl);
   assert.equal(row.preview_url, edition.lookupObservation.previewUrl);
   assert.ok(edition.audioVerification.currentTimeAfter > 0 && !edition.audioVerification.pausedAfter);
-  assert.ok(core.some(candidate => candidate.recording_id === edition.recordingId), 'Ready Apple routes ship in the core before remote enrichment');
+  assert.ok(fullNightCore.some(candidate => candidate.recording_id === edition.recordingId), 'Ready Apple routes ship in the core before remote enrichment');
   assert.equal(fullNightContext.isTrackEligibleForRecommendation(track), true);
   assert.equal(fullNightContext.trackStyleCertainty(track), 'confirmed');
   assert.equal(fullNightContext.trackMatchesRequestedSubgenreEvidence(track, { style: 'full_on_night' }), true);

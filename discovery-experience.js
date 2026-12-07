@@ -1,9 +1,9 @@
 (function (root) {
   "use strict";
   const copy = {
-    pt: { search: "Buscar nas suas faixas", placeholder: "Faixa, artista ou estilo", sort: "Ordenar faixas", recent: "Mais recentes", title: "Nome da faixa", artist: "Artista", empty: "Nenhuma faixa encontrada. Tente outro nome ou estilo.", play: "Ouvir aqui", opening: "Abrindo…", unavailable: "Não encontrei um preview desta faixa. Use os links da sua biblioteca para ouvir.", details: "Sobre esta faixa e mais opções", library: "Minhas faixas", outside: "Ouvir nas plataformas", preview: "Preview e fontes de áudio", count: (n, total) => `${n} de ${total} ${total === 1 ? "faixa" : "faixas"}` },
-    en: { search: "Search your tracks", placeholder: "Track, artist or style", sort: "Sort tracks", recent: "Most recent", title: "Track name", artist: "Artist", empty: "No tracks found. Try another name or style.", play: "Listen here", opening: "Opening…", unavailable: "No preview found for this track. Use the links in your library to listen.", details: "About this track and more options", library: "My tracks", outside: "Listen on other platforms", preview: "Preview and audio sources", count: (n, total) => `${n} of ${total} ${total === 1 ? "track" : "tracks"}` },
-    es: { search: "Buscar en tus pistas", placeholder: "Pista, artista o estilo", sort: "Ordenar pistas", recent: "Más recientes", title: "Nombre de la pista", artist: "Artista", empty: "No se encontraron pistas. Prueba otro nombre o estilo.", play: "Escuchar aquí", opening: "Abriendo…", unavailable: "No encontré un preview de esta pista. Usa los enlaces de tu biblioteca para escuchar.", details: "Sobre esta pista y más opciones", library: "Mis pistas", outside: "Escuchar en otras plataformas", preview: "Preview y fuentes de audio", count: (n, total) => `${n} de ${total} ${total === 1 ? "pista" : "pistas"}` }
+    pt: { search: "Buscar nas suas faixas", placeholder: "Faixa, artista, estilo ou BPM", sort: "Ordenar faixas", recent: "Mais recentes", title: "Nome da faixa", artist: "Artista", empty: "Nenhuma faixa encontrada. Tente outro nome ou estilo.", play: "Ouvir aqui", opening: "Abrindo…", unavailable: "Não encontrei um preview desta faixa. Use os links da sua biblioteca para ouvir.", details: "Sobre esta faixa e mais opções", library: "Minhas faixas", outside: "Ouvir nas plataformas", preview: "Preview e fontes de áudio", count: (n, total) => `${n} de ${total} ${total === 1 ? "faixa" : "faixas"}` },
+    en: { search: "Search your tracks", placeholder: "Track, artist, style or BPM", sort: "Sort tracks", recent: "Most recent", title: "Track name", artist: "Artist", empty: "No tracks found. Try another name or style.", play: "Listen here", opening: "Opening…", unavailable: "No preview found for this track. Use the links in your library to listen.", details: "About this track and more options", library: "My tracks", outside: "Listen on other platforms", preview: "Preview and audio sources", count: (n, total) => `${n} of ${total} ${total === 1 ? "track" : "tracks"}` },
+    es: { search: "Buscar en tus pistas", placeholder: "Pista, artista, estilo o BPM", sort: "Ordenar pistas", recent: "Más recientes", title: "Nombre de la pista", artist: "Artista", empty: "No se encontraron pistas. Prueba otro nombre o estilo.", play: "Escuchar aquí", opening: "Abriendo…", unavailable: "No encontré un preview de esta pista. Usa los enlaces de tu biblioteca para escuchar.", details: "Sobre esta pista y más opciones", library: "Mis pistas", outside: "Escuchar en otras plataformas", preview: "Preview y fuentes de audio", count: (n, total) => `${n} de ${total} ${total === 1 ? "pista" : "pistas"}` }
   };
   Object.assign(copy.pt, { liked: "Curtidas", disliked: "Descartadas", style: "Filtrar por estilo", allStyles: "Todos os estilos", clearFilters: "Limpar busca e filtros", undo: "Desfazer", views: "Seções da biblioteca" });
   Object.assign(copy.en, { liked: "Liked", disliked: "Dismissed", style: "Filter by style", allStyles: "All styles", clearFilters: "Clear search and filters", undo: "Undo", views: "Library sections" });
@@ -45,11 +45,24 @@
     return url.href;
   }
   function selectTracks(entries, query = "", order = "recent", locale = "pt", labelStyle = value => value, style = "") {
-    const terms = normalize(query).split(/\s+/).filter(Boolean);
+    const explicitTempos = new Set();
+    const textQuery = normalize(query).replace(/(?:^|\s)(?:(\d+(?:[.,]\d+)?)\s*bpm|bpm\s*(\d+(?:[.,]\d+)?))(?=\s|$)/g,
+      (_phrase, numberFirst, bpmFirst) => {
+        explicitTempos.add(Number((numberFirst || bpmFirst).replace(",", ".")));
+        return " ";
+      });
+    if (explicitTempos.size > 1) return [];
+    const terms = textQuery.split(/\s+/).filter(Boolean).map(text => ({
+      text,
+      bpm: /^\d+(?:[.,]\d+)?$/.test(text) ? Number(text.replace(",", ".")) : null
+    }));
     const matches = entries.filter(entry => {
       if (style && entry.style !== style) return false;
+      const savedTempo = Number(entry.bpmExact);
+      const bpm = Number.isFinite(savedTempo) && savedTempo > 0 ? savedTempo : null;
+      if (explicitTempos.size && !explicitTempos.has(bpm)) return false;
       const text = normalize([entry.song, entry.artist, entry.style, labelStyle(entry.style)].join(" "));
-      return terms.every(term => text.includes(term));
+      return terms.every(term => text.includes(term.text) || (term.bpm !== null && term.bpm === bpm));
     });
     if (order === "title" || order === "artist") {
       const key = order === "title" ? "song" : "artist";
