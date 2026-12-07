@@ -8,8 +8,13 @@ export const FULL_ON_NIGHT_PUBLISHER_SOURCES = [
 ];
 export const HOUSE_OPENING_SOURCE = "house_opening_editorial_v31_20261110";
 
+export const WEB_ROCK_SUBGENRE_SOURCES = new Map([
+  "alternative_rock", "indie_rock", "classic_rock", "hard_rock", "psychedelic_rock", "grunge", "shoegaze", "post_punk"
+].map(style => [`data/${style.replaceAll("_", "-")}-web-reviewed-recordings.json`, style]));
+
 export const CATALOG_RUNTIME_SOURCE_FILES = Array.from(new Set([
   "data/web-rock-wave-recordings-v1.json",
+  ...WEB_ROCK_SUBGENRE_SOURCES.keys(),
   "data/electronic_editorial_recordings_v26_20261110.csv",
   "data/full_on_night_recordings_v26_20261110.csv",
   ...FULL_ON_NIGHT_PUBLISHER_SOURCES.map(source => `data/${source}.csv`),

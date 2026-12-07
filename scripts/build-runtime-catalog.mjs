@@ -5,7 +5,8 @@ import {
   CATALOG_RUNTIME_SOURCE_FILES,
   FULL_ON_NIGHT_OPENING_SOURCES,
   FULL_ON_NIGHT_PUBLISHER_SOURCES,
-  HOUSE_OPENING_SOURCE
+  HOUSE_OPENING_SOURCE,
+  WEB_ROCK_SUBGENRE_SOURCES
 } from "./catalog-runtime-sources.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -120,7 +121,18 @@ async function readRows(relativePath) {
       try { return rowsFromJson(JSON.parse(line)); } catch { return []; }
     });
   }
-  return rowsFromJson(JSON.parse(text));
+  const payload = JSON.parse(text);
+  const reviewedStyle = WEB_ROCK_SUBGENRE_SOURCES.get(relativePath);
+  if (!reviewedStyle) return rowsFromJson(payload);
+  if (payload?.version !== 1 || payload.style !== reviewedStyle || !Array.isArray(payload.records) || !payload.records.length) {
+    throw new Error(`Invalid reviewed Rock catalog: ${relativePath}`);
+  }
+  return payload.records.map(({ row, proof }) => {
+    if (row?.style !== reviewedStyle || proof?.style !== reviewedStyle || !row.recording_id || row.recording_id !== proof.recordingId) {
+      throw new Error(`Mismatched reviewed Rock recording: ${relativePath}`);
+    }
+    return row;
+  });
 }
 
 function rowFields(row) {
@@ -272,7 +284,7 @@ export async function buildRuntimeCatalog() {
         deduped.set(key, deduped.has(key) ? mergeRows(deduped.get(key), compact) : compact);
       }
     } catch (error) {
-      if (error?.code !== "ENOENT") throw error;
+      if (error?.code !== "ENOENT" || WEB_ROCK_SUBGENRE_SOURCES.has(sourceFile)) throw error;
     }
   }
 
@@ -296,6 +308,7 @@ export async function buildRuntimeCatalog() {
   await mkdir(path.join(outputDir, "styles"), { recursive: true });
   const manifest = { version: 1, core: "core.json", catalogSummary, styles: {}, counts: {} };
   const core = [];
+  const onDemandRockStyles = new Set(WEB_ROCK_SUBGENRE_SOURCES.values());
   let runtimeBytes = 0;
   for (const [style, rows] of Array.from(byStyle.entries()).sort(([a], [b]) => a.localeCompare(b))) {
     const fileName = `${token(style)}.json`;
@@ -304,7 +317,8 @@ export async function buildRuntimeCatalog() {
     runtimeBytes += Buffer.byteLength(payload);
     manifest.styles[style] = `styles/${fileName}`;
     manifest.counts[style] = rows.length;
-    core.push(...selectCoreTracks(rows));
+    // These tracks can only become eligible with their on-demand style proof.
+    if (!onDemandRockStyles.has(style)) core.push(...selectCoreTracks(rows));
   }
   const corePayload = `${JSON.stringify(core)}\n`;
   await writeFile(path.join(outputDir, "core.json"), corePayload);

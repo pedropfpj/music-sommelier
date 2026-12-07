@@ -2,7 +2,7 @@
   "use strict";
 
   const BASE_PATH = "data/runtime-catalog-v1";
-  const VERSION = "20261207review1";
+  const VERSION = "20261207rock2";
   let manifestPromise = null;
   let corePromise = null;
   const stylePromises = new Map();

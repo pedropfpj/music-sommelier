@@ -78,4 +78,23 @@ Na prévia web, os grupos eletrônicos aparecem com os rótulos corretos em port
 
 As conversas preservam as mensagens anteriores já carregadas e a posição de leitura ao atualizar. A atualização automática consulta as mensagens recentes, e a atualização manual reconcilia as páginas abertas, incluindo exclusões. Os testes de prévia que exigem um servidor separado e a suíte de Supabase remoto têm execução explícita. A verificação automática usa os testes autossuficientes.
 
-A produção ainda serve o build de 30 de novembro. O endereço do Supabase de homologação documentado nesta base não resolve em DNS. A ativação das conversas depende de uma homologação ativa para aplicar a migração e validar autenticação, PostgREST e armazenamento de moderação.
+No início dessa revisão, a produção ainda servia o build de 30 de novembro e o Supabase de homologação precisava ser retomado. A rodada seguinte validou as conversas no ambiente restaurado e publicou o build `20261207listen2`.
+
+## Novos subgêneros de Rock na prévia web
+
+O build local `20261207rock2` tem oito novos subgêneros em **Descobrir → Ajustar descoberta → Grupo de estilos → Rock / Wave**. O grupo reúne 12 opções com as quatro anteriores, Rock, Punk Rock, New Wave e Dark Wave. Cada novo subgênero tem 16 gravações de 16 artistas distintos. São 128 gravações novas no catálogo web, sem repetir IDs Apple ou pares de artista e título entre as novas seleções.
+
+| Subgênero | Fonte editorial principal |
+| --- | --- |
+| Rock alternativo | [2000s Alternative Essentials](https://music.apple.com/us/playlist/2000s-alternative-essentials/pl.7f3a307b0f2e49b1b521b4d4d5c21c7c) |
+| Indie Rock | [Indie Rock Essentials](https://music.apple.com/us/playlist/indie-rock-essentials/pl.15715388d59545aca206a966842392df) |
+| Rock clássico | [Classic Rock Deep Cuts](https://music.apple.com/us/playlist/classic-rock-deep-cuts/pl.5f3e1fe727d34739a6db6de6133b4f39) |
+| Hard Rock | [’80s Hard Rock Essentials](https://music.apple.com/us/playlist/80s-hard-rock-essentials/pl.1fc2abf23de54b8fa8ca8de78196f228) |
+| Rock psicodélico | [Psychedelic Rock Essentials](https://music.apple.com/us/playlist/psychedelic-rock-essentials/pl.5b365739c6094beca818cb82b76d43f8) |
+| Grunge | [I Miss Grunge](https://music.apple.com/us/playlist/i-miss-grunge/pl.5feba9fd5ea441a29aeb3597c8314384) |
+| Shoegaze | [Essential Shoegaze and Dreampop](https://music.apple.com/us/playlist/essential-shoegaze-and-dreampop/pl.776b4981379d454daafa878734c9d2f7) |
+| Pós-punk | [Post-Punk Essentials](https://music.apple.com/us/playlist/post-punk-essentials/pl.397f9243a6f442eca2399c65402677e1) |
+
+As provas de identidade e de classificação ficam em `data/*-web-reviewed-recordings.json`. Os 128 trechos da Apple Music foram executados no Chromium e carregam sob demanda por subgênero. O app aceita a escolha de estilo em português, inglês e espanhol e só recomenda uma gravação validada para o estilo pedido. As gravações entraram com BPM desconhecido e ficam fora dos filtros estritos por tempo.
+
+Para abrir a prévia com dados de teste separados, execute `STYLES_PREVIEW_PORT=8804 node scripts/rock-wave-preview.mjs` e abra [a prévia local](http://127.0.0.1:8804/__lab). Entre como Ana e toque em **Explorar Rock**. Use `node scripts/test-web-rock-catalog.mjs` para testar as provas e os arquivos compilados. A expansão está preparada localmente para o Web.

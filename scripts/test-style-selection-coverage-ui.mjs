@@ -53,7 +53,8 @@ try {
   assert.equal(await search.inputValue(), '');
   await group.selectOption({ label: 'Rock / Wave' });
   assert.deepEqual((await styleButtons.evaluateAll(buttons => buttons.map(button => button.dataset.swipeStyle))).sort(),
-    ['darkwave', 'new_wave', 'punk', 'rock']);
+    ['alternative_rock', 'classic_rock', 'darkwave', 'grunge', 'hard_rock', 'indie_rock',
+      'new_wave', 'post_punk', 'psychedelic_rock', 'punk', 'rock', 'shoegaze']);
   await search.fill('drum & bass');
   assert.equal(await styleButtons.count(), 0);
   assert.match(await page.locator('#swipeStyleSearchStatus').textContent(), /neste grupo/);

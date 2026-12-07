@@ -170,6 +170,111 @@ const STYLE_TO_FAMILY = {
   vocal_trance: "trance"
 };
 
+const WEB_ROCK_WAVE_GROUP_LABEL = "Rock / Wave";
+const WEB_ROCK_WAVE_STYLES = {
+  rock: {
+    labels: { pt: "Rock", en: "Rock", es: "Rock" },
+    descriptions: {
+      pt: "Guitarras em primeiro plano, do rock alternativo ao indie e à psicodelia.",
+      en: "Guitar-led discoveries across alternative, indie and psychedelic rock.",
+      es: "Guitarras en primer plano, del rock alternativo al indie y la psicodelia."
+    }
+  },
+  alternative_rock: {
+    labels: { pt: "Rock alternativo", en: "Alternative Rock", es: "Rock alternativo" },
+    descriptions: {
+      pt: "Canções que abrem espaço para distorção, contrastes e arranjos menos previsíveis.",
+      en: "Songs that make room for distortion, contrast and less predictable arrangements.",
+      es: "Canciones que dan espacio a la distorsión, los contrastes y los arreglos menos previsibles."
+    }
+  },
+  indie_rock: {
+    labels: { pt: "Indie Rock", en: "Indie Rock", es: "Indie Rock" },
+    descriptions: {
+      pt: "Guitarras, melodias e diferentes abordagens vindas das cenas independentes.",
+      en: "Guitars, melodies and different approaches from independent scenes.",
+      es: "Guitarras, melodías y distintas propuestas de las escenas independientes."
+    }
+  },
+  classic_rock: {
+    labels: { pt: "Rock clássico", en: "Classic Rock", es: "Rock clásico" },
+    descriptions: {
+      pt: "Riffs, solos e gravações das décadas que consolidaram o rock.",
+      en: "Riffs, solos and recordings from the decades that shaped rock.",
+      es: "Riffs, solos y grabaciones de las décadas que consolidaron el rock."
+    }
+  },
+  hard_rock: {
+    labels: { pt: "Hard Rock", en: "Hard Rock", es: "Hard Rock" },
+    descriptions: {
+      pt: "Riffs amplificados, bateria em destaque e vocais intensos.",
+      en: "Amplified riffs, prominent drums and intense vocals.",
+      es: "Riffs amplificados, baterías en primer plano y voces intensas."
+    }
+  },
+  psychedelic_rock: {
+    labels: { pt: "Rock psicodélico", en: "Psychedelic Rock", es: "Rock psicodélico" },
+    descriptions: {
+      pt: "Timbres alterados, efeitos de estúdio e estruturas que dão espaço à improvisação.",
+      en: "Altered tones, studio effects and structures that leave room for improvisation.",
+      es: "Timbres alterados, efectos de estudio y estructuras que dan espacio a la improvisación."
+    }
+  },
+  grunge: {
+    labels: { pt: "Grunge", en: "Grunge", es: "Grunge" },
+    descriptions: {
+      pt: "Distorção crua e mudanças de dinâmica entre versos contidos e refrões pesados.",
+      en: "Raw distortion and dynamic shifts between restrained verses and heavy choruses.",
+      es: "Distorsión cruda y cambios de dinámica entre estrofas contenidas y estribillos pesados."
+    }
+  },
+  shoegaze: {
+    labels: { pt: "Shoegaze", en: "Shoegaze", es: "Shoegaze" },
+    descriptions: {
+      pt: "Camadas de guitarra com reverb, distorção e vozes misturadas à instrumentação.",
+      en: "Layers of guitar reverb and distortion with vocals blended into the instrumentation.",
+      es: "Capas de guitarras con reverberación, distorsión y voces mezcladas con la instrumentación."
+    }
+  },
+  punk: {
+    labels: { pt: "Punk Rock", en: "Punk Rock", es: "Punk Rock" },
+    descriptions: {
+      pt: "Guitarras diretas, urgência e energia nas descobertas do punk rock.",
+      en: "Direct guitars, urgency and energy in punk rock discoveries.",
+      es: "Guitarras directas, urgencia y energía en los descubrimientos del punk rock."
+    }
+  },
+  post_punk: {
+    labels: { pt: "Pós-punk", en: "Post-punk", es: "Post-punk" },
+    descriptions: {
+      pt: "Baixo em destaque, guitarras angulares e experimentação nascida do punk.",
+      en: "Prominent bass, angular guitars and experimentation that grew out of punk.",
+      es: "Bajo en primer plano, guitarras angulares y experimentación surgida del punk."
+    }
+  },
+  new_wave: {
+    labels: { pt: "New Wave", en: "New Wave", es: "New Wave" },
+    descriptions: {
+      pt: "Guitarras e sintetizadores se encontram em canções de New Wave.",
+      en: "Guitars and synthesizers meet in New Wave songs.",
+      es: "Guitarras y sintetizadores se encuentran en canciones de New Wave."
+    }
+  },
+  darkwave: {
+    labels: { pt: "Dark Wave", en: "Dark Wave", es: "Dark Wave" },
+    descriptions: {
+      pt: "A face sombria do pós-punk com baixo, sintetizadores e atmosferas melancólicas.",
+      en: "The darker side of post-punk with bass, synthesizers and melancholic atmospheres.",
+      es: "El lado oscuro del post-punk con bajo, sintetizadores y atmósferas melancólicas."
+    }
+  }
+};
+
+function isWebOnlyRockWaveStyle(style) {
+  // Darkwave was already available independently in the native catalog.
+  return style !== "darkwave" && Object.hasOwn(WEB_ROCK_WAVE_STYLES, style);
+}
+
 const SONIC_UNIVERSAL_MUSIC = typeof globalThis !== "undefined"
   ? globalThis.SonicUniversalMusic || null
   : null;
@@ -179,7 +284,7 @@ const SONIC_UNIVERSAL_MUSIC = typeof globalThis !== "undefined"
 const SONIC_MULTI_UNIVERSE_UI_ENABLED = typeof window !== "undefined" && window.SONIC_MULTI_UNIVERSE_UI_ENABLED === true;
 
 function musicUniverseOfStyle(style = "", fallback = "electronic") {
-  if (["rock", "punk", "new_wave"].includes(String(style).trim().toLowerCase())) return "rock_metal";
+  if (isWebOnlyRockWaveStyle(String(style).trim().toLowerCase())) return "rock_metal";
   const normalizedStyle = SONIC_UNIVERSAL_MUSIC?.normalizeKey
     ? SONIC_UNIVERSAL_MUSIC.normalizeKey(style)
     : String(style || "").trim().toLowerCase();
@@ -4797,7 +4902,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261207review1";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261207rock2";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const REVIEWED_STYLE_CATALOG_PATHS = {
@@ -4805,12 +4910,9 @@ const REVIEWED_STYLE_CATALOG_PATHS = {
   french_house: "data/french-house-reviewed-recordings.json",
   bleep_techno: "data/bleep-techno-reviewed-recordings.json"
 };
-const WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS = {
-  rock: "data/rock-web-reviewed-recordings.json",
-  punk: "data/punk-web-reviewed-recordings.json",
-  new_wave: "data/new-wave-web-reviewed-recordings.json",
-  darkwave: "data/darkwave-web-reviewed-recordings.json"
-};
+const WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS = Object.fromEntries(
+  Object.keys(WEB_ROCK_WAVE_STYLES).map(style => [style, `data/${style.replaceAll("_", "-")}-web-reviewed-recordings.json`])
+);
 const REVIEWED_CATALOG_SOURCE_PREFIX = "dynamic_dataset_local_reviewed_";
 const reviewedStyleCatalogs = new Map();
 const alternateCatalogRecordings = new Map();
@@ -4854,7 +4956,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207listen2";
+const SONIC_APP_BUILD_ID = "20261207rock2";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19137,7 +19239,7 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
     const reviewed = reviewedProof && reviewedCatalogRowMatches(rawRow, reviewedProof);
     // New styles require their bound, reviewed recording metadata. Core loading
     // and native builds must not import an unverified generic substitute.
-    if (["rock", "punk", "new_wave"].includes(style) && !reviewed) return;
+    if (isWebOnlyRockWaveStyle(style) && !reviewed) return;
     if (rawRow.source === "web_rock_wave_v1_20261201" && !reviewed) return;
     const label = pickDatasetValue(fields, ["label", "record_label", "release_label", "album", "imprint"]);
     const country = pickDatasetValue(fields, ["country", "origin_country", "artist_country", "pais", "nacionalidade"]);
@@ -19601,6 +19703,7 @@ function trackBpmRangeOverlapsPreference(track, selectedBpm = "") {
   const selectedRange = parseBpmRangeValue(selectedBpm);
   if (!selectedRange || !track) return false;
   if (trackMatchesBpmPreference(track, selectedBpm)) return true;
+  if (webRockWaveSelectionLacksBpm(track.style)) return false;
   const trackRange = parseBpmRangeValue(track.bpm || "") || parseBpmRangeValue(styleBpmRangeCompact(track.style));
   return bpmRangesOverlap(trackRange, selectedRange);
 }
@@ -23006,7 +23109,7 @@ function resolveTrackDurationSeconds(track) {
 
 function isTrackEligibleForRecommendation(track) {
   if (!track) return false;
-  if (["rock", "punk", "new_wave"].includes(track.style) && (isNativeAppRuntime() || isAppStoreRuntimeMode() || !reviewedCatalogRecording(track))) return false;
+  if (isWebOnlyRockWaveStyle(track.style) && (isNativeAppRuntime() || isAppStoreRuntimeMode() || !reviewedCatalogRecording(track))) return false;
   if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
     return Boolean(authorizedPreviewUrl(track)) && !trackBlockedForStyle(track.style, track);
   }
@@ -24687,7 +24790,7 @@ function addDynamicTrackToCatalog({
     song: songName,
     artist: artistName,
     label: cleanLabel,
-    bpm: mapBpmToRange(bpmNumber || fallbackBpm),
+    bpm: !bpmNumber && reviewed && webRockWaveSelectionLacksBpm(style) ? "" : mapBpmToRange(bpmNumber || fallbackBpm),
     bpmExact: bpmNumber || undefined,
     energy: reviewed || publisherCheckedRecording ? "unknown" : energyFromBpm(bpmNumber || fallbackBpm),
     ...normalizeImportedListeningMetadata(vocals, context),
@@ -25219,7 +25322,7 @@ function renderSwipeStyleRail() {
     const label = document.createElement("span");
     label.textContent = styleLabelByValue(style);
     const familyLabel = webRockWaveSelectionLacksBpm(style)
-      ? (activeGroup?.dataset.webRockWave ? "" : "Rock / Wave")
+      ? (activeGroup?.dataset.webRockWave ? "" : WEB_ROCK_WAVE_GROUP_LABEL)
       : familyLabelByValue(familyOf(style));
     const metadata = [styleBpmShortLabel(style), familyLabel].filter(Boolean).join(" • ");
     button.append(label);
@@ -25257,7 +25360,9 @@ function matchSwipeStyles(styles, query) {
   const alias = ["dnb", "db", "drumbass", "drumnbass"].includes(compact) ? "drum_and_bass"
     : DATASET_STYLE_ALIASES[compact] || DATASET_STYLE_ALIASES[query.replaceAll(" ", "_")];
   return styles.map(style => {
-    const keys = [style, styleLabelByValue(style)].map(swipeStyleSearchKey);
+    const rockLabels = WEB_ROCK_WAVE_STYLES[style]?.labels;
+    const labels = rockLabels ? Object.values(rockLabels) : [];
+    const keys = [style, styleLabelByValue(style), ...labels].map(swipeStyleSearchKey);
     if (style === alias || keys.some(key => key.replaceAll(" ", "") === compact)) return { style, rank: 0 };
     if (keys.some(key => key.startsWith(query))) return { style, rank: 1 };
     if (terms.every(term => keys.some(key => key.includes(term) || key.replaceAll(" ", "").includes(term)))) {
@@ -29369,6 +29474,10 @@ function localizeOptionLabels() {
   Object.entries(labels.energy).forEach(([value, text]) => setOption(energyEl, value, text));
   Object.entries(labels.vocals).forEach(([value, text]) => setOption(vocalsEl, value, text));
   Object.entries(labels.styleSpecial || {}).forEach(([value, text]) => setOption(styleEl, value, text));
+  styleEl.querySelectorAll("optgroup[data-web-rock-wave] option").forEach((option) => {
+    const labels = WEB_ROCK_WAVE_STYLES[option.value]?.labels;
+    if (labels) option.textContent = labels[currentLanguage] || labels.pt;
+  });
   Array.from(styleEl.querySelectorAll("optgroup:not([data-web-rock-wave])")).forEach((group, index) => {
     if (labels.styleGroups?.[index]) group.label = labels.styleGroups[index];
   });
@@ -39339,6 +39448,7 @@ function bpmSourceLabel(track) {
 }
 
 function styleBpmRangeCompact(style) {
+  if (webRockWaveSelectionLacksBpm(style)) return "";
   const rule = STYLE_BPM_RULES[style];
   if (!rule || !Number.isFinite(rule.min) || !Number.isFinite(rule.max)) return "";
   if (rule.min === rule.max) return String(rule.min);
@@ -39348,7 +39458,8 @@ function styleBpmRangeCompact(style) {
 function resolveBpmDisplay(track) {
   const exactBpm = resolveExactBpm(track);
   const rawRangeText = String(track?.bpm || "").trim();
-  const rangeText = rawRangeText || styleBpmRangeCompact(track?.style);
+  const rangeText = !exactBpm && webRockWaveSelectionLacksBpm(track?.style)
+    ? "" : rawRangeText || styleBpmRangeCompact(track?.style);
   if (exactBpm > 0) {
     const perceived = perceivedHalfTimeBpm(track, exactBpm);
     const sourceLabel = bpmSourceLabel(track);
@@ -59574,10 +59685,8 @@ function knownArtistsForSummary(limit = 12) {
 }
 
 function quizBpmRangeLabel(style = "") {
-  const rule = STYLE_BPM_RULES[String(style || "").trim()];
-  if (!rule || !Number.isFinite(rule.min) || !Number.isFinite(rule.max)) return "";
-  if (rule.min === rule.max) return `${rule.min} BPM`;
-  return `${rule.min}-${rule.max} BPM`;
+  const range = styleBpmRangeCompact(String(style || "").trim());
+  return range ? `${range} BPM` : "";
 }
 
 function quizShuffle(values = []) {
@@ -61306,7 +61415,7 @@ function likedTrackMetaParts(entry = {}) {
   const artist = formatSummaryArtistName(track.artist || "");
   const style = track.style ? recommendationStyleDisplayLabel(track) : "";
   const exactBpm = tempoAffinityExactBpm(entry);
-  const savedRange = String(entry.bpm || "").trim();
+  const savedRange = webRockWaveSelectionLacksBpm(track.style) ? "" : String(entry.bpm || "").trim();
   const bpm = exactBpm
     ? `${exactBpm.toLocaleString(currentLocale(), { useGrouping: false, maximumFractionDigits: 20 })} BPM`
     : savedRange ? t("bpmEstimatedRange", { range: `${savedRange} BPM` }) : "";
@@ -69818,32 +69927,40 @@ function scheduleLocalBootCatalogHydration() {
 // Reuse the ordinary selector, reviewed-catalog loader, filters and player.
 // Native builds retain their current selector and reviewed-style paths.
 function configureWebRockWaveDiscovery() {
-  if (isNativeAppRuntime() || isAppStoreRuntimeMode() || !styleEl) return;
-  Object.assign(STYLE_TO_FAMILY, { rock: "rock", punk: "rock", new_wave: "rock" });
-  // Broad bounds are a filter domain, not estimated tempos for these recordings.
-  Object.assign(STYLE_BPM_RULES, { rock: { min: 0, max: 300 }, punk: { min: 0, max: 300 }, new_wave: { min: 0, max: 300 } });
-  Object.assign(DATASET_STYLE_ALIASES, { punkrock: "punk", punk_rock: "punk", newwave: "new_wave", darkwave: "darkwave", dark_wave: "darkwave" });
+  if (isNativeAppRuntime() || isAppStoreRuntimeMode() || !styleEl || styleEl.querySelector("[data-web-rock-wave]")) return;
+
   Object.assign(REVIEWED_STYLE_CATALOG_PATHS, WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS);
-  Object.assign(STYLE_SEARCH_TERMS, { rock: "rock", punk: "punk rock", new_wave: "new wave" });
-  const descriptions = {
-    pt: { rock: "Guitarras em primeiro plano, do rock alternativo ao indie e à psicodelia.", punk: "Guitarras diretas, urgência e energia: descobertas do punk rock.", new_wave: "Guitarras e sintetizadores se encontram em canções de New Wave.", darkwave: "A face sombria do pós-punk: baixo, sintetizadores e atmosferas melancólicas." },
-    en: { rock: "Guitar-led discoveries across alternative, indie and psychedelic rock.", punk: "Direct guitars, urgency and energy: discoveries from punk rock.", new_wave: "Guitars and synthesizers meet in New Wave songs.", darkwave: "The darker side of post-punk: bass, synthesizers and melancholic atmospheres." },
-    es: { rock: "Guitarras en primer plano, del rock alternativo al indie y la psicodelia.", punk: "Guitarras directas, urgencia y energía: descubrimientos del punk rock.", new_wave: "Guitarras y sintetizadores se encuentran en canciones de New Wave.", darkwave: "El lado oscuro del post-punk: bajo, sintetizadores y atmósferas melancólicas." }
-  };
-  for (const language of ["pt", "en", "es"]) {
-    Object.assign(STYLE_HUMAN_INFO[language], descriptions[language]);
-    STYLE_FAMILY_INFO[language].rock = descriptions[language].rock;
-  }
-  if (!styleEl.querySelector('[data-web-rock-wave]')) {
-    const group = document.createElement("optgroup");
-    group.dataset.webRockWave = "true"; group.label = "Rock / Wave";
-    for (const [key, label] of [["rock", "Rock"], ["punk", "Punk Rock"], ["new_wave", "New Wave"], ["darkwave", "Dark Wave"]]) {
-      const option = Array.from(styleEl.options).find(item => item.value === key) || document.createElement("option");
-      option.value = key; option.textContent = label; group.append(option);
+  Object.assign(DATASET_STYLE_ALIASES, {
+    altrock: "alternative_rock", rockalternativo: "alternative_rock",
+    rockindie: "indie_rock", rockclassico: "classic_rock", rockclasico: "classic_rock",
+    psychrock: "psychedelic_rock", rockpsicodelico: "psychedelic_rock",
+    punkrock: "punk", punk_rock: "punk", pospunk: "post_punk", pos_punk: "post_punk",
+    newwave: "new_wave", darkwave: "darkwave", dark_wave: "darkwave"
+  });
+
+  const group = document.createElement("optgroup");
+  group.dataset.webRockWave = "true";
+  group.label = WEB_ROCK_WAVE_GROUP_LABEL;
+  for (const [style, { labels, descriptions }] of Object.entries(WEB_ROCK_WAVE_STYLES)) {
+    if (isWebOnlyRockWaveStyle(style)) {
+      STYLE_TO_FAMILY[style] = "rock";
+      // These bounds are a filter domain, not measured tempos.
+      STYLE_BPM_RULES[style] = { min: 0, max: 300 };
+      STYLE_SEARCH_TERMS[style] = labels.en.toLowerCase();
     }
-    styleEl.insertBefore(group, styleEl.querySelector("optgroup"));
-    SWIPE_DISCOVERY_STYLE_DECK.splice(2, 0, "rock", "punk", "new_wave");
+    for (const [language, description] of Object.entries(descriptions)) {
+      STYLE_HUMAN_INFO[language][style] = description;
+    }
+    const option = Array.from(styleEl.options).find(item => item.value === style) || document.createElement("option");
+    option.value = style;
+    option.textContent = labels[currentLanguage] || labels.pt;
+    group.append(option);
   }
+  for (const [language, description] of Object.entries(WEB_ROCK_WAVE_STYLES.rock.descriptions)) {
+    STYLE_FAMILY_INFO[language].rock = description;
+  }
+  styleEl.insertBefore(group, styleEl.querySelector("optgroup"));
+  SWIPE_DISCOVERY_STYLE_DECK.splice(2, 0, "rock", "alternative_rock", "indie_rock", "punk", "new_wave");
 }
 
 async function bootSonicSearch() {

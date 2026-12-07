@@ -31,7 +31,7 @@
     {
       slug: "rock_metal",
       labels: { pt: "Rock e metal", en: "Rock & metal", es: "Rock y metal" },
-      genres: ["rock", "indie_rock", "alternative_rock", "new_wave", "punk", "post_punk", "metal", "progressive_metal", "hardcore_punk"]
+      genres: ["rock", "indie_rock", "alternative_rock", "classic_rock", "hard_rock", "psychedelic_rock", "grunge", "shoegaze", "new_wave", "punk", "post_punk", "metal", "progressive_metal", "hardcore_punk"]
     },
     {
       slug: "hip_hop_rap",
