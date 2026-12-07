@@ -6,6 +6,7 @@ import {
   FULL_ON_NIGHT_OPENING_SOURCES,
   FULL_ON_NIGHT_PUBLISHER_SOURCES,
   HOUSE_OPENING_SOURCE,
+  TECHNO_OPENING_SOURCE,
   WEB_ROCK_SUBGENRE_SOURCES
 } from "./catalog-runtime-sources.mjs";
 
@@ -220,7 +221,7 @@ export function playbackScore(row) {
 function reviewedRecordingRow(row) {
   const source = String(row?.source || "");
   const tags = String(row?.source_tags || "").split(/[;,|]/).map(value => value.trim());
-  return ["web_rock_wave_v1_20261201", "big_beat_editorial_v26_20261110", "full_on_night_recordings_v26_20261110", HOUSE_OPENING_SOURCE, ...FULL_ON_NIGHT_PUBLISHER_SOURCES].includes(source) &&
+  return ["web_rock_wave_v1_20261201", "big_beat_editorial_v26_20261110", "full_on_night_recordings_v26_20261110", HOUSE_OPENING_SOURCE, TECHNO_OPENING_SOURCE, ...FULL_ON_NIGHT_PUBLISHER_SOURCES].includes(source) &&
     tags.includes("recording_identity_verified") && /^(?:apple_music|bandcamp):\d+$/.test(row.recording_id || "");
 }
 

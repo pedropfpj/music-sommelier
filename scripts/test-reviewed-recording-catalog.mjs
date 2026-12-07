@@ -239,4 +239,23 @@ for (const edition of houseSelection.tracks) {
 }
 const houseCore = core.filter(row => row.style === 'house');
 assert.ok(houseCore.filter(row => houseRows.some(reviewed => reviewed.recording_id === row.recording_id)).length >= 10);
-console.log('Reviewed recording catalog passed: cold core and shards, seven exact Full-on Night previews, 33 exact House previews, strict recording/style/BPM/history gates, cache reload, and atomic master replacement without artist-wide permission.');
+const technoShard = await json('../data/runtime-catalog-v1/styles/techno.json');
+const technoRows = technoShard.filter(row => row.source === 'techno_opening_editorial_20261207');
+assert.equal(technoRows.length, 8);
+assert.equal(new Set(technoRows.map(row => row.artist)).size, technoRows.length);
+const technoCore = core.filter(row => row.style === 'techno');
+assert.ok(technoRows.every(row => technoCore.some(coreRow => coreRow.recording_id === row.recording_id)));
+const technoContext = createAppRuntimeTestContext();
+technoContext.catalog.length = 0;
+technoContext.mergeExternalDatasetRows(technoCore, 'dataset_local_runtime_techno');
+for (const row of technoRows) {
+  const track = technoContext.catalog.find(candidate => candidate.catalogMetadata.recording_id === row.recording_id);
+  const proof = technoContext.reviewedExactAppleProof(track);
+  assert.equal(proof?.recordingUrl, row.source_url);
+  assert.equal(proof?.evidenceUrl, row.genre_evidence_url);
+  assert.equal(technoContext.isTrackEligibleForRecommendation(track), true);
+  assert.equal(technoContext.trackHasVerifiedImmediateAudioPreview(track), true);
+  assert.equal(technoContext.hasReliableBpmForTrack(track), false);
+  assert.deepEqual(Array.from(technoContext.previewCandidatesForTrack({ ...track, previewCandidates: [wrongMaster] })), [row.preview_url]);
+}
+console.log('Reviewed recording catalog passed: cold core and shards, exact Full-on Night, House and Techno previews, strict recording/style/BPM/history gates, cache reload, and atomic master replacement without artist-wide permission.');

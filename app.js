@@ -4910,7 +4910,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261207rock2";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261207styles2";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const REVIEWED_STYLE_CATALOG_PATHS = {
@@ -4964,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207styles1";
+const SONIC_APP_BUILD_ID = "20261207styles2";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -14410,9 +14410,90 @@ const VERIFIED_PSYTRANCE_HOMONYM_TRACKS = [
   }
 ];
 
-const REVIEWED_EXACT_APPLE_STYLES = new Set(["house", "full_on_night"]);
+const REVIEWED_EXACT_APPLE_STYLES = new Set(["house", "full_on_night", "techno"]);
 const HOUSE_OPENING_EDITORIAL_URL = "https://music.apple.com/us/playlist/house-nation/pl.75f03abb293e4430a5f550d058c6f6a0";
+const TECHNO_OPENING_EDITORIAL_URL = "https://music.apple.com/us/playlist/techno-essentials/pl.de1ac365ed3549698bcd6e099db5171d";
 const REVIEWED_RECORDING_STYLE_PROOFS_V26 = [
+  {
+    style: "techno",
+    artist: "Octave One",
+    song: "Black Water",
+    recordingUrl: "https://music.apple.com/us/song/black-water/1677705392",
+    evidenceUrl: TECHNO_OPENING_EDITORIAL_URL,
+    appleTrackId: "1677705392",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/77/21/c5/7721c575-dd3b-5062-9b8b-a8a9acea4aa8/",
+    bpmExact: null
+  },
+  {
+    style: "techno",
+    artist: "Kevin Saunderson & E-Dancer",
+    song: "Forces",
+    recordingUrl: "https://music.apple.com/us/song/forces/1239813840",
+    evidenceUrl: TECHNO_OPENING_EDITORIAL_URL,
+    appleTrackId: "1239813840",
+    applePreviewAsset: "/itunes-assets/AudioPreview115/v4/5b/61/57/5b615739-aff8-62e2-e477-01a11a0e3120/",
+    bpmExact: null
+  },
+  {
+    style: "techno",
+    artist: "Ellen Allien",
+    song: "Take A Stand",
+    recordingUrl: "https://music.apple.com/us/song/take-a-stand/1678592330",
+    evidenceUrl: TECHNO_OPENING_EDITORIAL_URL,
+    appleTrackId: "1678592330",
+    applePreviewAsset: "/itunes-assets/AudioPreview116/v4/17/f7/b8/17f7b81b-f8b5-3d6f-a9d6-eb4b5e5bca17/",
+    bpmExact: null
+  },
+  {
+    style: "techno",
+    artist: "Karenn",
+    song: "Pace Yourself",
+    recordingUrl: "https://music.apple.com/us/song/pace-yourself/924898822",
+    evidenceUrl: TECHNO_OPENING_EDITORIAL_URL,
+    appleTrackId: "924898822",
+    applePreviewAsset: "/itunes-assets/AudioPreview125/v4/5f/fe/d6/5ffed61e-c2b3-55f4-7605-3c912f4c61b0/",
+    bpmExact: null
+  },
+  {
+    style: "techno",
+    artist: "Deetron",
+    song: "Endless",
+    recordingUrl: "https://music.apple.com/us/song/endless/1148693104",
+    evidenceUrl: TECHNO_OPENING_EDITORIAL_URL,
+    appleTrackId: "1148693104",
+    applePreviewAsset: "/itunes-assets/AudioPreview115/v4/73/0e/fd/730efdfb-4971-69d6-b612-8991f7214636/",
+    bpmExact: null
+  },
+  {
+    style: "techno",
+    artist: "Norman Nodge",
+    song: "Signal Response",
+    recordingUrl: "https://music.apple.com/us/song/signal-response/979544530",
+    evidenceUrl: TECHNO_OPENING_EDITORIAL_URL,
+    appleTrackId: "979544530",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/3b/0b/14/3b0b1468-4ca3-84ca-e5e8-f5f7e6033087/",
+    bpmExact: null
+  },
+  {
+    style: "techno",
+    artist: "Robert Hood",
+    song: "SH-101",
+    recordingUrl: "https://music.apple.com/us/song/sh-101/316706660",
+    evidenceUrl: TECHNO_OPENING_EDITORIAL_URL,
+    appleTrackId: "316706660",
+    applePreviewAsset: "/itunes-assets/AudioPreview211/v4/21/da/8e/21da8edf-51c5-c515-04f0-ebfc29095c50/",
+    bpmExact: null
+  },
+  {
+    style: "techno",
+    artist: "Mike Huckaby",
+    song: "The Tresor Track",
+    recordingUrl: "https://music.apple.com/us/song/the-tresor-track/1621839113",
+    evidenceUrl: TECHNO_OPENING_EDITORIAL_URL,
+    appleTrackId: "1621839113",
+    applePreviewAsset: "/itunes-assets/AudioPreview221/v4/6a/fc/76/6afc76b7-17bc-2e58-300a-588d9a8133a4/",
+    bpmExact: null
+  },
   {
     "style": "big_beat",
     "artist": "The Chemical Brothers",
@@ -66097,6 +66178,7 @@ async function generateRecommendationFromPrefs(
     avoidDiscoveryName = "",
     avoidArtistName = "",
     allowKnownFallback = false,
+    preferReadyStylePreview = false,
     sessionGeneration = recommendationSessionGeneration,
     searchBudget = createSurpriseSearchBudget()
   } = {}
@@ -66147,6 +66229,16 @@ async function generateRecommendationFromPrefs(
       }
       recommendationCommitted = presentInstantSwipeRecommendation({ track, prefs });
       return recommendationCommitted;
+    }
+    if (preferReadyStylePreview && REVIEWED_EXACT_APPLE_STYLES.has(prefs.style)) {
+      // Load verified clips before trying legacy provider IDs for an explicit style.
+      await searchBudget.wait(() => hydrateExternalDatasetPackInBackground({ style: prefs.style }));
+      assertRecommendationSessionCurrent(sessionGeneration);
+      const track = pickInteractionBudgetTrack({ prefs, sourceTrack: previousSurfaceSnapshot?.track, avoidArtistName });
+      if (trackHasVerifiedImmediateAudioPreview(track) && presentInstantSwipeRecommendation({ track, prefs })) {
+        recommendationCommitted = true;
+        return true;
+      }
     }
   const hardRecentArtistExclusions = buildRecentArtistExclusionSet(
     currentRecommendation?.artist || ""
@@ -67238,6 +67330,7 @@ async function runSwipeStyleRecommendation(style = "") {
       resetRejected: false,
       avoidTrackKey: previousTrack ? `${previousTrack.artist}::${previousTrack.song}` : "",
       avoidArtistName: previousTrack?.artist || "",
+      preferReadyStylePreview: !isNativeAppRuntime() && !isAppStoreRuntimeMode(),
       allowKnownFallback: false
     },
     "catalog"

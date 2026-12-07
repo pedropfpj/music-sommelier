@@ -7,6 +7,7 @@ export const FULL_ON_NIGHT_PUBLISHER_SOURCES = [
   "full_on_night_revalidated_20261117"
 ];
 export const HOUSE_OPENING_SOURCE = "house_opening_editorial_v31_20261110";
+export const TECHNO_OPENING_SOURCE = "techno_opening_editorial_20261207";
 
 export const WEB_ROCK_SUBGENRE_SOURCES = new Map([
   "alternative_rock", "indie_rock", "classic_rock", "hard_rock", "psychedelic_rock", "grunge", "shoegaze", "post_punk"
@@ -19,6 +20,7 @@ export const CATALOG_RUNTIME_SOURCE_FILES = Array.from(new Set([
   "data/full_on_night_recordings_v26_20261110.csv",
   ...FULL_ON_NIGHT_PUBLISHER_SOURCES.map(source => `data/${source}.csv`),
   `data/${HOUSE_OPENING_SOURCE}.csv`,
+  `data/${TECHNO_OPENING_SOURCE}.csv`,
   "data/electronic_label_recordings_v25_20261105.csv",
   "data/electronic_artist_diversity_v24_20261105.csv",
   "data/electronic_editorial_v24_20261105.csv",
