@@ -118,3 +118,57 @@ test("optional preview outages preserve the ranking", async t => {
   assert.equal(track.title, "Exact");
   assert.equal(track.previewStatus, "unavailable");
 });
+
+const comeOverMbid = "53b9351d-c7af-4755-9f16-5549bb91d125";
+const normalMbid = "98faaa53-eb11-4a49-9b69-33262055efb7";
+const comeOver = appleSong(6777857413, {
+  trackName: "Come Over", artistName: "BTS", collectionName: "Come Over - Single",
+  collectionId: 6777857411, trackTimeMillis: 178604, trackExplicitness: "notExplicit"
+});
+const normal = appleSong(1868482080, {
+  trackName: "NORMAL", artistName: "BTS", collectionName: "ARIRANG",
+  collectionId: 1868481904, trackTimeMillis: 181649, trackExplicitness: "explicit"
+});
+
+function btsChart() {
+  const chart = listenBrainzChart();
+  chart.payload.recordings = [
+    { recording_mbid: comeOverMbid, track_name: "Come Over", caa_release_mbid: releaseId },
+    { recording_mbid: normalMbid, track_name: "NORMAL", caa_release_mbid: recordingId }
+  ].map(row => ({ ...row, artist_name: "BTS", release_name: "ARIRANG", listen_count: 100 }));
+  return chart;
+}
+
+test("a cold quarterly chart can look up reviewed recordings without the release providers", async t => {
+  const requests = [];
+  const tracks = await request(t, "quarter", url => {
+    requests.push(url.hostname);
+    if (url.hostname === "api.listenbrainz.org") {
+      assert.equal(url.searchParams.get("range"), "quarter");
+      return btsChart();
+    }
+    assert.equal(url.hostname, "itunes.apple.com");
+    assert.equal(url.searchParams.get("id"), "6777857413,1868482080");
+    assert.equal(url.searchParams.get("country"), "br");
+    return { results: [comeOver, normal] };
+  });
+  assert.deepEqual(requests, ["api.listenbrainz.org", "itunes.apple.com"]);
+  assert.deepEqual(tracks.map(track => [track.id, track.previewStatus, track.previewTrackId]), [
+    [comeOverMbid, "available", "6777857413"], [normalMbid, "available", "1868482080"]
+  ]);
+});
+
+test("reviewed recordings still reject a mismatched release or edited recording", async t => {
+  const tracks = await request(t, "quarter", url => {
+    if (url.hostname === "api.listenbrainz.org") return btsChart();
+    if (url.hostname !== "itunes.apple.com") return null;
+    return { results: [
+      { ...comeOver, collectionId: 100 },
+      { ...normal, trackExplicitness: "cleaned" },
+      { ...normal, trackId: 1885720624, collectionId: 1885720384, trackTimeMillis: 184480 }
+    ] };
+  });
+  assert.deepEqual(tracks.map(track => [track.id, track.previewStatus, track.previewUrl]), [
+    [comeOverMbid, "unavailable", undefined], [normalMbid, "unavailable", undefined]
+  ]);
+});
