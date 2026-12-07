@@ -258,11 +258,26 @@ export function applyDiscoveryPreviewRepair(row, repair) {
   if (repair.creditedArtist && !artist.split(/[&,]/).some(credit => token(credit) === token(row.artist))) {
     throw new Error(`Official recording credit does not include the catalog artist: ${recordingId}`);
   }
+  const evidence = repair.genreEvidenceUrl ? new URL(repair.genreEvidenceUrl) : null;
+  if (evidence && (evidence.protocol !== 'https:' || evidence.username || evidence.password || evidence.port || evidence.pathname === '/')) {
+    throw new Error(`Invalid genre evidence: ${recordingId}`);
+  }
+  if (repair.bpm !== undefined && (!evidence || !Number.isFinite(repair.bpm) || repair.bpm <= 0 ||
+      (row.bpm && Math.abs(Number(row.bpm) - repair.bpm) > 1))) {
+    throw new Error(`Conflicting or unsupported BPM: ${recordingId}`);
+  }
+  const song = repair.creditedSong || row.song;
+  if (repair.creditedSong && (!evidence || provider !== 'apple_music' || !song.startsWith(`${row.song} (`) || !song.endsWith(')'))) {
+    throw new Error(`Official release title does not match the catalog track: ${recordingId}`);
+  }
   const verified = {
     ...row,
     artist,
+    song,
     recording_id: recordingId,
     source_url: recording.href,
+    ...(evidence ? { genre_evidence_url: evidence.href } : {}),
+    ...(repair.bpm ? { bpm: String(repair.bpm) } : {}),
     source_tags: [row.source_tags, 'discovery_preview_repair_v1'].filter(Boolean).join(';')
   };
   if (provider === 'apple_music') {
