@@ -7,7 +7,7 @@ Registro simples para separar integracoes aprovadas, opt-in e pendentes. Atualiz
 | Provedor | Status | Uso no app | Caminho tecnico | Cuidados |
 | --- | --- | --- | --- | --- |
 | iTunes Search | Aprovado por padrao | previews, genero, metadados basicos | cliente + `/api/track-metadata` | API publica documentada para websites/JSONP; manter cache, limite e atribuicao visivel |
-| Apple Music RSS | Feed público | ranking atual da loja brasileira | `/api/discover-trends?period=day` | preservar ordem, identificar a fonte e abrir a faixa na Apple Music |
+| Apple Music RSS e iTunes RSS | Feeds públicos | mais tocadas da Apple Music ou ranking da iTunes Store no Brasil | `/api/discover-trends?period=day` | preservar ordem, identificar o feed efetivamente usado e abrir a faixa na Apple Music |
 | ListenBrainz | Estatísticas públicas CC0 | escutas da comunidade por semana, mês e trimestre | `/api/discover-trends` | consultar agregados sem dados individuais, informar datas e atribuir a fonte |
 | MusicBrainz | Aprovado via backend | origem, area, ano, tags | `/api/artist-profile` | User-Agent proprio e intervalo minimo de 1s |
 | Cover Art Archive | Aprovado via backend | capas de releases/faixas | `/api/cover-art` | usar MusicBrainz no backend com User-Agent/cache/limite; imagens seguem copyright dos titulares |

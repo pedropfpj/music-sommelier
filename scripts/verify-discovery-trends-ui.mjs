@@ -170,7 +170,7 @@ async function checkLive(baseUrl) {
     assert.equal(response.status, 200, `Live trends request ${period}`);
     const data = await response.json();
     assert.equal(data.period, period);
-    assert.ok(["apple_music", "listenbrainz"].includes(data.source), `${period} has a named source`);
+    assert.ok((period === "day" ? ["apple_music", "itunes"] : ["listenbrainz"]).includes(data.source), `${period} has a named source`);
     assert.ok(Number.isFinite(Date.parse(data.updatedAt)), `${period} has a valid update date`);
     for (const field of ["from", "to"]) {
       assert.ok(data[field] === null || Number.isFinite(Date.parse(data[field])), `${period} has a valid ${field} bound`);
@@ -183,7 +183,7 @@ async function checkLive(baseUrl) {
       const url = new URL(track.url);
       assert.equal(url.protocol, "https:");
       assert.equal(url.username || url.password || url.port, "");
-      if (data.source === "apple_music") {
+      if (data.source !== "listenbrainz") {
         assert.equal(url.hostname, "music.apple.com");
         assert.equal(url.searchParams.get("i") || url.pathname.split("/").at(-1), String(track.id));
       } else {

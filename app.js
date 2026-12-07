@@ -4964,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207trends1";
+const SONIC_APP_BUILD_ID = "20261207trends2";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -25523,7 +25523,7 @@ const DISCOVER_TRENDS_COPY = {
   pt: {
     title: "Tendências do momento", periodsLabel: "Período do ranking",
     day: "Hoje", week: "Semana", month: "Mês", quarter: "Últimos meses",
-    apple: "Apple Music Brasil", listenbrainz: "Comunidade ListenBrainz", quarterScope: "Último trimestre fechado",
+    apple: "Apple Music Brasil", itunes: "iTunes Store Brasil", listenbrainz: "Comunidade ListenBrainz", quarterScope: "Último trimestre fechado",
     loading: "Carregando tendências…", empty: "Ainda não há dados para este período.",
     unavailable: "O ranking está indisponível agora.", retry: "Tentar novamente", stale: "Última atualização disponível",
     listens: "escutas", open: "Abrir", openTrack: (title, source) => `Abrir ${title} em ${source}`
@@ -25531,7 +25531,7 @@ const DISCOVER_TRENDS_COPY = {
   en: {
     title: "Trending now", periodsLabel: "Chart period",
     day: "Today", week: "Week", month: "Month", quarter: "Recent months",
-    apple: "Apple Music Brazil", listenbrainz: "ListenBrainz community", quarterScope: "Last completed quarter",
+    apple: "Apple Music Brazil", itunes: "iTunes Store Brazil", listenbrainz: "ListenBrainz community", quarterScope: "Last completed quarter",
     loading: "Loading trends…", empty: "There’s no data for this period yet.",
     unavailable: "The chart is unavailable right now.", retry: "Try again", stale: "Last available update",
     listens: "listens", open: "Open", openTrack: (title, source) => `Open ${title} on ${source}`
@@ -25539,7 +25539,7 @@ const DISCOVER_TRENDS_COPY = {
   es: {
     title: "Tendencias del momento", periodsLabel: "Período de la lista",
     day: "Hoy", week: "Semana", month: "Mes", quarter: "Últimos meses",
-    apple: "Apple Music Brasil", listenbrainz: "Comunidad ListenBrainz", quarterScope: "Último trimestre completo",
+    apple: "Apple Music Brasil", itunes: "iTunes Store Brasil", listenbrainz: "Comunidad ListenBrainz", quarterScope: "Último trimestre completo",
     loading: "Cargando tendencias…", empty: "Aún no hay datos para este período.",
     unavailable: "La lista no está disponible ahora.", retry: "Intentar de nuevo", stale: "Última actualización disponible",
     listens: "escuchas", open: "Abrir", openTrack: (title, source) => `Abrir ${title} en ${source}`
@@ -25547,6 +25547,7 @@ const DISCOVER_TRENDS_COPY = {
 };
 const DISCOVER_TRENDS_SOURCES = {
   apple_music: { host: "music.apple.com", label: "apple", url: "https://music.apple.com/br/playlist/top-100-brasil/pl.11ac7cc7d09741c5822e8c66e5c7edbb" },
+  itunes: { host: "music.apple.com", label: "itunes", url: "https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewTop?cc=br&id=132006&popId=1" },
   listenbrainz: { host: "listenbrainz.org", label: "listenbrainz", url: "https://listenbrainz.org/stats/" }
 };
 const discoverTrendsChart = new Map();
@@ -25619,7 +25620,7 @@ function discoverTrendsRow(track, index, provider, copy) {
 
 function discoverTrendsDateLabel(data) {
   const date = new Intl.DateTimeFormat(currentLocale(), {
-    dateStyle: "medium", timeZone: data.source === "apple_music" ? "America/Sao_Paulo" : "UTC"
+    dateStyle: "medium", timeZone: data.period === "day" ? "America/Sao_Paulo" : "UTC"
   });
   if (data.from && data.to) {
     const first = new Date(data.from);
@@ -25678,7 +25679,8 @@ function loadDiscoverTrends(period, { force = false } = {}) {
     .then(async response => {
       if (!response.ok) throw new Error("trends_unavailable");
       const chart = await response.json();
-      if (chart.period !== period || chart.source !== (period === "day" ? "apple_music" : "listenbrainz") || !Array.isArray(chart.tracks)) throw new Error("invalid_trends_chart");
+      const sources = period === "day" ? ["apple_music", "itunes"] : ["listenbrainz"];
+      if (chart.period !== period || !sources.includes(chart.source) || !Array.isArray(chart.tracks)) throw new Error("invalid_trends_chart");
       state.data = chart;
       state.expiresAt = Date.now() + 5 * 60 * 1000;
     })
