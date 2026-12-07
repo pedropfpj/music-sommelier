@@ -4964,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207trends3";
+const SONIC_APP_BUILD_ID = "20261207trends4";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -25602,9 +25602,11 @@ function renderDiscoverTrendsPlayButton(button, copy) {
   const active = discoverTrendsTrackDetails.get(currentRecommendation);
   const selected = Boolean(preview && active?.id === preview.id);
   const playerState = previewPlayBtn?.dataset.playbackState;
-  const state = !preview ? "unavailable" : !selected ? "ready" :
-    playerState === "loading" || playerState === "playing" || playerState === "retry" ? playerState :
-    trackPreview?.paused && !trackPreview.ended && trackPreview.currentTime > 0 ? "paused" : "ready";
+  const hasMedia = selected && trackPreviewElementMatchesTrack(currentRecommendation);
+  let state = preview ? "ready" : "unavailable";
+  if (selected && (playerState === "loading" || playerState === "retry")) state = playerState;
+  else if (hasMedia && playerState === "playing" && !trackPreview.paused) state = "playing";
+  else if (hasMedia && trackPreview.paused && !trackPreview.ended && trackPreview.currentTime > 0) state = "paused";
   const labels = { loading: copy.loadingPreview, retry: copy.retryPreview, unavailable: copy.unavailablePreview };
   const names = { playing: copy.pauseTrack, paused: copy.resumeTrack, unavailable: copy.noPreview };
   button.textContent = labels[state] || copy[state];
@@ -25613,7 +25615,8 @@ function renderDiscoverTrendsPlayButton(button, copy) {
   button.setAttribute("aria-disabled", String(state === "loading" || button.disabled));
   button.setAttribute("aria-busy", String(state === "loading"));
   button.setAttribute("aria-pressed", String(state === "playing"));
-  button.setAttribute("aria-label", (names[state] || copy.playTrack)(track.title));
+  button.setAttribute("aria-label", state === "loading" || state === "retry"
+    ? `${labels[state]} ${track.title}` : (names[state] || copy.playTrack)(track.title));
 }
 
 function syncDiscoverTrendsPlayback() {
@@ -25634,7 +25637,8 @@ function syncDiscoverTrendsPlayback() {
   store.href = active.link;
   const badge = store.querySelector("img");
   badge.alt = copy.store;
-  badge.src = `assets/itunes-store/${Object.hasOwn(DISCOVER_TRENDS_COPY, currentLanguage) ? currentLanguage : "pt"}.svg`;
+  const badgePath = `assets/itunes-store/${Object.hasOwn(DISCOVER_TRENDS_COPY, currentLanguage) ? currentLanguage : "pt"}.svg`;
+  if (badge.getAttribute("src") !== badgePath) badge.src = badgePath;
 }
 
 function discoverTrendsRow(track, index, provider, copy) {
@@ -25819,7 +25823,11 @@ function toggleDiscoverTrendsPlayer(track) {
   const resumeAt = trackPreviewElementMatchesTrack(track) && !trackPreview.ended
     ? Number(trackPreview.dataset.previewRetryPosition || trackPreview.currentTime) || 0 : 0;
   setPreviewPrimaryPlaybackState("loading");
-  void startTrackPreviewPlayback(trackPreview, { userInitiated: true, resumeAt }).catch(error => {
+  void startTrackPreviewPlayback(trackPreview, { userInitiated: true, resumeAt }).then(playback => {
+    if (!playback?.ok && !["stale_playback", "preview_start_timeout"].includes(playback?.reason)) {
+      throw new Error(playback?.reason || "preview_not_started");
+    }
+  }).catch(error => {
     if (currentRecommendation !== track || activePlaybackMatches({ type: "preview", player: trackPreview })) return;
     setTrackPreviewVisualState("ready");
     setPreviewPrimaryPlaybackState(error?.name === "NotAllowedError" ? "ready" : "retry");
@@ -41204,7 +41212,7 @@ function setPreviewPrimaryPlaybackState(state = "ready") {
     ? "previewBufferTimedOut" : "previewStartTimedOut");
   else delete previewPlayBtn.dataset.retryReason;
   if (normalized === "loading" && activePlayback?.state === "buffering") updateDirectPreviewStatus("previewBuffering");
-  if (discoverTrendsPanel && !isNativeAppRuntime() && !isAppStoreRuntimeMode()) syncDiscoverTrendsPlayback();
+  if (discoverTrendsTrackDetails.has(currentRecommendation) || discoverTrendsPreviewCredit?.hidden === false) syncDiscoverTrendsPlayback();
 }
 
 function stopAllActivePlayback({ reason = "", preserve = "" } = {}) {
