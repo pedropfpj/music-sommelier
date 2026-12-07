@@ -171,6 +171,10 @@ const STYLE_TO_FAMILY = {
 };
 
 const WEB_ROCK_WAVE_GROUP_LABEL = "Rock / Wave";
+const DISCOVER_ROCK_SHORTCUT_STYLES = [
+  "rock", "alternative_rock", "indie_rock", "classic_rock", "hard_rock",
+  "psychedelic_rock", "grunge", "shoegaze", "post_punk"
+];
 const WEB_ROCK_WAVE_STYLES = {
   rock: {
     labels: { pt: "Rock", en: "Rock", es: "Rock" },
@@ -4956,7 +4960,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207rock2";
+const SONIC_APP_BUILD_ID = "20261207rock3";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -9898,6 +9902,7 @@ const appTabBar = document.getElementById("appTabBar");
 const morePanel = document.getElementById("morePanel");
 const moreRouteGrid = document.getElementById("moreRouteGrid");
 const discoverFiltersBtn = document.getElementById("discoverFiltersBtn");
+const discoverRockShortcuts = document.getElementById("discoverRockShortcuts");
 const adminAnalyticsTabBtn = document.getElementById("adminAnalyticsTabBtn");
 const adminAnalyticsPanel = document.getElementById("adminAnalyticsPanel");
 const adminAnalyticsRefreshBtn = document.getElementById("adminAnalyticsRefreshBtn");
@@ -25381,6 +25386,17 @@ function discoveryFilterControls() {
   return { style: styleEl, context: contextEl, energy: energyEl, bpm: bpmEl, vocals: vocalsEl };
 }
 
+function updateDiscoverRockShortcuts(selectedStyle, busy) {
+  if (!discoverRockShortcuts || discoverRockShortcuts.hidden) return;
+  for (const button of discoverRockShortcuts.querySelectorAll("button[data-style]")) {
+    const style = button.dataset.style;
+    const label = styleLabelByValue(style);
+    if (button.textContent !== label) button.textContent = label;
+    button.setAttribute("aria-pressed", String(style === selectedStyle));
+    button.setAttribute("aria-disabled", String(busy));
+  }
+}
+
 function discoveryFilterSummaryCopy() {
   return {
     title: sonicTinyCopy("Filtros da próxima faixa", "Next track filters", "Filtros de la próxima pista"),
@@ -25401,12 +25417,13 @@ function discoveryFilterSummaryCopy() {
 }
 
 function renderDiscoveryFilterSummary() {
+  const busy = Boolean(recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy);
+  updateDiscoverRockShortcuts(styleEl?.value || "", busy);
   const summary = document.getElementById("discoveryFilterSummary");
   const chips = document.getElementById("discoveryFilterChips");
   if (!summary || !chips) return;
   const copy = discoveryFilterSummaryCopy();
   const controls = discoveryFilterControls();
-  const busy = Boolean(recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy);
   const focusedField = chips.contains(document.activeElement)
     ? document.activeElement.closest("[data-discovery-filter]")?.dataset.discoveryFilter : "";
   const fragment = document.createDocumentFragment();
@@ -29965,6 +29982,7 @@ function applyLanguage() {
     "Supervisa uso, contenido y estado de las integraciones."
   ));
   setText("#discoverFiltersBtnLabel", sonicTinyCopy("Ajustar descoberta", "Tune discovery", "Ajustar descubrimiento"));
+  setText("#discoverRockTitle", sonicTinyCopy("Explore o rock", "Explore Rock", "Explora el rock"));
   renderAdminAnalyticsCopy();
   if (appTabBar) appTabBar.setAttribute("aria-label", sonicTinyCopy("Navegação principal do app", "Main app navigation", "Navegación principal de la app"));
   setText("#djDiscoveryKicker", sonicTinyCopy("Radar de selectors", "Selector radar", "Radar de selectors"));
@@ -58874,6 +58892,7 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard) {
   const interactionStartedAt = discoveryInteractionNow();
   const previousTrackKey = recommendationTrackKey(previousTrack);
   swipeFeedbackBusy = true;
+  renderDiscoveryFilterSummary();
   animatedEl.classList.remove("is-dragging", "is-returning");
   animateSwipeCommit(animatedEl, direction);
   animatedEl.classList.add(direction === "like" ? "is-accepted" : "is-rejected");
@@ -58892,6 +58911,7 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard) {
   } finally {
     if (recommendationSessionIsCurrent(generation)) {
       swipeFeedbackBusy = false;
+      renderDiscoveryFilterSummary();
       // The replacement already painted the card. Restore only the controls
       // and gesture state while this swipe still owns the active profile.
       resetSwipeCardPosition();
@@ -69961,6 +69981,24 @@ function configureWebRockWaveDiscovery() {
   }
   styleEl.insertBefore(group, styleEl.querySelector("optgroup"));
   SWIPE_DISCOVERY_STYLE_DECK.splice(2, 0, "rock", "alternative_rock", "indie_rock", "punk", "new_wave");
+
+  const shortcuts = discoverRockShortcuts?.querySelector(".discover-rock-options");
+  if (!shortcuts) return;
+  for (const style of DISCOVER_ROCK_SHORTCUT_STYLES) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.style = style;
+    bind(button, "click", async (event) => {
+      if (recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy) return;
+      const generated = await runSwipeStyleRecommendation(style);
+      if (generated && event.detail === 0 && document.activeElement === button) {
+        topSwipeCard?.focus({ preventScroll: true });
+      }
+    });
+    shortcuts.append(button);
+  }
+  discoverRockShortcuts.hidden = false;
+  updateDiscoverRockShortcuts(styleEl.value, false);
 }
 
 async function bootSonicSearch() {
