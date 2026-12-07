@@ -158,9 +158,10 @@ async function openPeriod(page, period) {
 async function checkTrack(page, period) {
   const payload = payloadFor(period);
   const expected = payload.tracks[0];
-  await page.locator(results).getByText(expected.title, { exact: true }).waitFor();
-  await page.locator(results).getByText(expected.artist, { exact: true }).waitFor();
-  const link = page.locator(results).locator(`a[href="${expected.url}"]`);
+  const row = page.locator(`${results} li`).filter({ has: page.getByText(expected.title, { exact: true }) });
+  await row.getByText(expected.title, { exact: true }).waitFor();
+  await row.getByText(expected.artist, { exact: true }).waitFor();
+  const link = row.locator(`a[href="${expected.url}"]`);
   assert.equal(await link.count(), 1, `${period} links to the exact recording page`);
   assert.equal(await link.getAttribute("target"), "_blank");
   assert.match(await link.getAttribute("rel"), /noopener/);
