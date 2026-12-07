@@ -69,6 +69,7 @@
     { "source": "/api/cover-art", "destination": "/api/music?route=cover-art" },
     { "source": "/api/daily-radar", "destination": "/api/music?route=daily-radar" },
     { "source": "/api/deezer-preview", "destination": "/api/music?route=deezer-preview" },
+    { "source": "/api/discover-trends", "destination": "/api/music?route=discover-trends" },
     { "source": "/api/discovery-exposure", "destination": "/api/music?route=discovery-exposure" },
     { "source": "/api/event-radar", "destination": "/api/music?route=event-radar" },
     { "source": "/api/lastfm-artist", "destination": "/api/music?route=lastfm-artist" },

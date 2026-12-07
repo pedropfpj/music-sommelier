@@ -314,3 +314,211 @@ html:not([data-web-audience="true"]) #swipeStartPanel .swipe-start-stage > #trac
 .library-views button:focus-visible, .library-clear-filters:focus-visible, .library-undo button:focus-visible { outline:2px solid #9effcc; outline-offset:3px; }
 @media (max-width:700px) { .profile-library-section .library-tools { grid-template-columns:minmax(0,1fr) minmax(0,1fr); } .profile-library-section .library-tools > label:first-child { grid-column:1/-1; } }
 @media (max-width:600px) { .profile-library-section .library-tools { grid-template-columns:minmax(0,1fr); } .profile-library-section .library-tools > label:first-child { grid-column:auto; } }
+
+/* A ranked listening chart with the same typography as the discovery player. */
+html:not([data-web-audience="true"]) #discoverTrends,
+#discoverTrends[hidden],
+#discoverTrends :is([data-trends-results], [data-trends-source], [data-trends-retry])[hidden] {
+  display: none !important;
+}
+
+#discoverTrends {
+  --trends-accent: #d7eda3;
+  --trends-ink: #eef5ec;
+  --trends-muted: #b1c5bd;
+  --trends-line: #324442;
+  width: 100%;
+  min-width: 0;
+  padding: clamp(0.8rem, 2.4vw, 1.35rem);
+  box-sizing: border-box;
+  border: 1px solid #3c5145;
+  border-block-start: 2px solid #8eab67;
+  background: radial-gradient(ellipse at 4% 0%, #1e3025, transparent 52%), #0c181b;
+  color: var(--trends-ink);
+}
+
+.discover-trends-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.72rem 1.3rem;
+  margin-block-end: 0.75rem;
+}
+
+#discoverTrendsTitle {
+  margin: 0;
+  font: 800 clamp(1.12rem, 3vw, 1.55rem)/1.18 "Syne", sans-serif;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.discover-trends-periods {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, auto));
+  max-width: 100%;
+  border: 1px solid #465950;
+  border-radius: 7px;
+  background: #101d20;
+}
+
+#discoverTrends :is([data-trends-period], .discover-trends-action, [data-trends-retry]) {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.37rem 0.68rem;
+  border: 1px solid #4d6758;
+  border-radius: 6px;
+  background: #152723;
+  color: var(--trends-ink);
+  font: 700 0.82rem/1.25 "Chakra Petch", sans-serif;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: none;
+  overflow-wrap: anywhere;
+}
+
+#discoverTrends [data-trends-period] {
+  min-width: 0;
+  border-color: transparent;
+  border-radius: 5px;
+  background: transparent;
+  color: #c6d7ce;
+}
+
+#discoverTrends [data-trends-period] + [data-trends-period] {
+  border-inline-start-color: var(--trends-line);
+}
+
+#discoverTrends [data-trends-period][aria-pressed="true"] {
+  border-color: var(--trends-accent);
+  background: var(--trends-accent);
+  color: #18261c;
+}
+
+#discoverTrends :is([data-trends-period], .discover-trends-action, [data-trends-retry]):hover:not([aria-pressed="true"]) {
+  border-color: #9ebc89;
+  background: #22362b;
+  color: #fff;
+}
+
+#discoverTrends :is(button, a):focus-visible {
+  outline: 2px solid var(--trends-accent);
+  outline-offset: 2px;
+}
+
+.discover-trends-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.discover-trends-row {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.46rem, 1.6vw, 0.9rem);
+  min-width: 0;
+  padding-block: 0.54rem;
+  border-block-start: 1px solid var(--trends-line);
+}
+
+.discover-trends-rank {
+  flex: 0 0 clamp(1.4rem, 4vw, 2rem);
+  color: #a6b99e;
+  font: 700 0.87rem/1 "Chakra Petch", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.discover-trends-row:first-child .discover-trends-rank {
+  color: var(--trends-accent);
+}
+
+.discover-trends-cover {
+  display: block;
+  flex: 0 0 auto;
+  width: clamp(2.15rem, 6vw, 2.75rem);
+  aspect-ratio: 1;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #253933;
+}
+
+.discover-trends-cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.discover-trends-copy {
+  display: grid;
+  flex: 1 1 14rem;
+  gap: 0.18rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.discover-trends-title {
+  margin: 0;
+  color: var(--trends-ink);
+  font: 700 clamp(0.93rem, 2.5vw, 1.05rem)/1.25 "Syne", sans-serif;
+}
+
+.discover-trends-artist,
+.discover-trends-meta {
+  margin: 0;
+  color: var(--trends-muted);
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.discover-trends-meta {
+  color: #aebfa7;
+  font: 600 0.74rem/1.3 "Chakra Petch", sans-serif;
+}
+
+.discover-trends-action {
+  flex: 0 0 auto;
+  min-width: 44px;
+  max-width: min(37%, 10rem);
+}
+
+.discover-trends-status,
+.discover-trends-source {
+  margin: 0;
+  color: var(--trends-muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.discover-trends-source:empty {
+  display: none;
+}
+
+.discover-trends-status:not(:empty),
+.discover-trends-source:not(:empty) {
+  padding-block: 0.55rem 0;
+  border-block-start: 1px solid var(--trends-line);
+}
+
+.discover-trends-source a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--trends-accent);
+  text-underline-offset: 0.17em;
+}
+
+@media (max-width: 620px) {
+  .discover-trends-periods {
+    width: 100%;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  #discoverTrends [data-trends-period],
+  #discoverTrends .discover-trends-action {
+    padding-inline: 0.26rem;
+  }
+}

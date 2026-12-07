@@ -13,6 +13,7 @@ const handlers = {
   "cover-art": require("../lib/api/_cover-art"),
   "daily-radar": require("../lib/api/_daily-radar"),
   "deezer-preview": require("../lib/api/_deezer-preview"),
+  "discover-trends": require("../lib/api/_discover-trends"),
   "discovery-exposure": require("../lib/api/_discovery-exposure"),
   "event-radar": require("../lib/api/_event-radar"),
   friends: require("../lib/api/_friends"),

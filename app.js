@@ -4964,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207audio5";
+const SONIC_APP_BUILD_ID = "20261207trends1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -25519,6 +25519,193 @@ function discoveryActionBusy() {
   return recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy;
 }
 
+const DISCOVER_TRENDS_COPY = {
+  pt: {
+    title: "Tendências do momento", periodsLabel: "Período do ranking",
+    day: "Hoje", week: "Semana", month: "Mês", quarter: "Últimos meses",
+    apple: "Apple Music Brasil", listenbrainz: "Comunidade ListenBrainz", quarterScope: "Último trimestre fechado",
+    loading: "Carregando tendências…", empty: "Ainda não há dados para este período.",
+    unavailable: "O ranking está indisponível agora.", retry: "Tentar novamente", stale: "Última atualização disponível",
+    listens: "escutas", open: "Abrir", openTrack: (title, source) => `Abrir ${title} em ${source}`
+  },
+  en: {
+    title: "Trending now", periodsLabel: "Chart period",
+    day: "Today", week: "Week", month: "Month", quarter: "Recent months",
+    apple: "Apple Music Brazil", listenbrainz: "ListenBrainz community", quarterScope: "Last completed quarter",
+    loading: "Loading trends…", empty: "There’s no data for this period yet.",
+    unavailable: "The chart is unavailable right now.", retry: "Try again", stale: "Last available update",
+    listens: "listens", open: "Open", openTrack: (title, source) => `Open ${title} on ${source}`
+  },
+  es: {
+    title: "Tendencias del momento", periodsLabel: "Período de la lista",
+    day: "Hoy", week: "Semana", month: "Mes", quarter: "Últimos meses",
+    apple: "Apple Music Brasil", listenbrainz: "Comunidad ListenBrainz", quarterScope: "Último trimestre completo",
+    loading: "Cargando tendencias…", empty: "Aún no hay datos para este período.",
+    unavailable: "La lista no está disponible ahora.", retry: "Intentar de nuevo", stale: "Última actualización disponible",
+    listens: "escuchas", open: "Abrir", openTrack: (title, source) => `Abrir ${title} en ${source}`
+  }
+};
+const DISCOVER_TRENDS_SOURCES = {
+  apple_music: { host: "music.apple.com", label: "apple", url: "https://music.apple.com/br/playlist/top-100-brasil/pl.11ac7cc7d09741c5822e8c66e5c7edbb" },
+  listenbrainz: { host: "listenbrainz.org", label: "listenbrainz", url: "https://listenbrainz.org/stats/" }
+};
+const discoverTrendsChart = new Map();
+const discoverTrendsPanel = document.getElementById("discoverTrends");
+let discoverTrendsPeriod = "day";
+let discoverTrendsObserved = false;
+
+function discoverTrendsUrl(value, allowedHost) {
+  try {
+    const url = new URL(value);
+    if (url.protocol === "https:" && !url.username && !url.password && !url.port && allowedHost(url.hostname)) return url.href;
+  } catch (_error) {}
+  return "";
+}
+
+function discoverTrendsLink(url, label, className = "") {
+  const link = document.createElement("a");
+  link.href = url;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.className = className;
+  link.textContent = label;
+  return link;
+}
+
+function discoverTrendsRow(track, index, provider, copy) {
+  const href = discoverTrendsUrl(track?.url, host => host === provider.host);
+  if (!href || typeof track?.title !== "string" || typeof track?.artist !== "string") return null;
+  const item = document.createElement("li");
+  item.className = "discover-trends-row";
+  const rank = document.createElement("span");
+  rank.className = "discover-trends-rank";
+  rank.setAttribute("aria-hidden", "true");
+  rank.textContent = String(index + 1);
+  const artwork = discoverTrendsUrl(track.artworkUrl, host => host === "coverartarchive.org" || /^is\d+-ssl\.mzstatic\.com$/.test(host));
+  const cover = document.createElement("span");
+  cover.className = "discover-trends-cover";
+  cover.setAttribute("aria-hidden", "true");
+  if (artwork) {
+    const image = new Image(48, 48);
+    image.alt = "";
+    image.loading = "lazy";
+    image.decoding = "async";
+    image.referrerPolicy = "no-referrer";
+    image.addEventListener("error", () => image.remove(), { once: true });
+    image.src = artwork;
+    cover.append(image);
+  }
+  const names = document.createElement("span");
+  names.className = "discover-trends-copy";
+  const title = document.createElement("strong");
+  title.className = "discover-trends-title";
+  title.textContent = track.title;
+  const artist = document.createElement("span");
+  artist.className = "discover-trends-artist";
+  artist.textContent = track.artist;
+  names.append(title, artist);
+  if (Number.isSafeInteger(track.listenCount) && track.listenCount > 0) {
+    const count = document.createElement("small");
+    count.className = "discover-trends-meta";
+    count.textContent = `${track.listenCount.toLocaleString(currentLocale())} ${copy.listens}`;
+    names.append(count);
+  }
+  const link = discoverTrendsLink(href, copy.open, "discover-trends-action");
+  link.dataset.trendsAction = "";
+  link.setAttribute("aria-label", copy.openTrack(track.title, copy[provider.label]));
+  item.append(rank, cover, names, link);
+  return item;
+}
+
+function discoverTrendsDateLabel(data) {
+  const date = new Intl.DateTimeFormat(currentLocale(), {
+    dateStyle: "medium", timeZone: data.source === "apple_music" ? "America/Sao_Paulo" : "UTC"
+  });
+  if (data.from && data.to) {
+    const first = new Date(data.from);
+    const last = new Date(data.to);
+    if (Number.isFinite(+first) && Number.isFinite(+last) && first <= last) {
+      return date.formatRange ? date.formatRange(first, last) : `${date.format(first)} – ${date.format(last)}`;
+    }
+  }
+  const updated = new Date(data.updatedAt || NaN);
+  return Number.isFinite(+updated) ? date.format(updated) : "";
+}
+
+function renderDiscoverTrends() {
+  if (!discoverTrendsPanel || isNativeAppRuntime() || isAppStoreRuntimeMode()) return;
+  const copy = DISCOVER_TRENDS_COPY[currentLanguage] || DISCOVER_TRENDS_COPY.pt;
+  const chart = discoverTrendsChart.get(discoverTrendsPeriod) || {};
+  const provider = DISCOVER_TRENDS_SOURCES[chart.data?.source];
+  const status = discoverTrendsPanel.querySelector("[data-trends-status]");
+  const results = discoverTrendsPanel.querySelector("[data-trends-results]");
+  const source = discoverTrendsPanel.querySelector("[data-trends-source]");
+  const retry = discoverTrendsPanel.querySelector("[data-trends-retry]");
+  discoverTrendsPanel.querySelector("[data-trends-heading]").textContent = copy.title;
+  discoverTrendsPanel.querySelector("[data-trends-period-group]").setAttribute("aria-label", copy.periodsLabel);
+  for (const button of discoverTrendsPanel.querySelectorAll("[data-trends-period]")) {
+    const period = button.dataset.trendsPeriod;
+    button.textContent = copy[period];
+    button.setAttribute("aria-pressed", String(period === discoverTrendsPeriod));
+  }
+  const rows = provider && Array.isArray(chart.data.tracks)
+    ? chart.data.tracks.slice(0, 8).map((track, index) => discoverTrendsRow(track, index, provider, copy)).filter(Boolean) : [];
+  results.replaceChildren(...rows);
+  results.hidden = !rows.length;
+  const loading = !chart.data && !chart.error;
+  results.setAttribute("aria-busy", String(loading));
+  status.textContent = chart.error ? copy.unavailable : loading ? copy.loading : rows.length ? "" : copy.empty;
+  retry.textContent = copy.retry;
+  retry.hidden = !chart.error;
+
+  source.hidden = !provider || !rows.length;
+  source.replaceChildren();
+  if (!source.hidden) {
+    const details = [discoverTrendsPeriod === "quarter" ? copy.quarterScope : "", discoverTrendsDateLabel(chart.data), chart.data.stale ? copy.stale : ""].filter(Boolean);
+    source.append(discoverTrendsLink(provider.url, copy[provider.label]));
+    if (details.length) source.append(` · ${details.join(" · ")}`);
+  }
+}
+
+function loadDiscoverTrends(period, { force = false } = {}) {
+  const cached = discoverTrendsChart.get(period);
+  if (cached?.pending || !force && cached?.expiresAt > Date.now()) return;
+  const state = { pending: true, data: cached?.data };
+  discoverTrendsChart.set(period, state);
+  renderDiscoverTrends();
+  const route = resolveAppApiEndpoint(`/api/discover-trends?period=${encodeURIComponent(period)}`);
+  void fetchWithTimeout(route, { headers: { Accept: "application/json" } }, 14500)
+    .then(async response => {
+      if (!response.ok) throw new Error("trends_unavailable");
+      const chart = await response.json();
+      if (chart.period !== period || chart.source !== (period === "day" ? "apple_music" : "listenbrainz") || !Array.isArray(chart.tracks)) throw new Error("invalid_trends_chart");
+      state.data = chart;
+      state.expiresAt = Date.now() + 5 * 60 * 1000;
+    })
+    .catch(() => {
+      if (state.data) state.data = { ...state.data, stale: true };
+      else state.error = true;
+    })
+    .finally(() => {
+      state.pending = false;
+      if (discoverTrendsPeriod === period) renderDiscoverTrends();
+    });
+}
+
+function ensureDiscoverTrendsReady() {
+  if (!discoverTrendsPanel || discoverTrendsObserved || isNativeAppRuntime() || isAppStoreRuntimeMode()) return;
+  discoverTrendsObserved = true;
+  renderDiscoverTrends();
+  if (typeof IntersectionObserver === "function") {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) loadDiscoverTrends(discoverTrendsPeriod);
+    }, { rootMargin: "180px" });
+    observer.observe(discoverTrendsPanel);
+  } else {
+    loadDiscoverTrends(discoverTrendsPeriod);
+  }
+}
+
 function renderDiscoverGenreResults() {
   if (!discoverGenreSearch || !discoverGenreResults || discoverGenreBrowser?.hidden) return;
   const query = swipeStyleSearchKey(discoverGenreSearch.value);
@@ -30643,6 +30830,7 @@ function applyLanguage() {
   localizeDiscoverStyleShortcuts();
   renderSwipeStyleRail();
   renderDiscoverGenreResults();
+  renderDiscoverTrends();
   syncQuickSurpriseStyleOptions();
   if (styleInfoCloseBtn) styleInfoCloseBtn.setAttribute("aria-label", t("styleInfoCloseAria"));
   if (!styleEl?.value) {
@@ -37064,7 +37252,7 @@ function setActiveAppTab(tabName = "discover", options = {}) {
   }
   appTabPanels.forEach((panel) => {
     const privateForAdmin = panelMatchesAppTab(panel, "admin") && !hasAdminAccess();
-    const disabled = privateForAdmin || ((isNativeAppRuntime() || isAppStoreRuntimeMode()) && ["friendsPanel", "profileSocialShortcuts", "libraryPanel"].includes(panel.id));
+    const disabled = privateForAdmin || ((isNativeAppRuntime() || isAppStoreRuntimeMode()) && ["friendsPanel", "profileSocialShortcuts", "libraryPanel", "discoverTrends"].includes(panel.id));
     const isActive = !disabled && panelMatchesAppTab(panel, safeTab);
     panel.hidden = disabled;
     panel.setAttribute("aria-hidden", isActive ? "false" : "true");
@@ -37096,6 +37284,7 @@ function setActiveAppTab(tabName = "discover", options = {}) {
     }
   }
   if (safeTab === "discover") {
+    ensureDiscoverTrendsReady();
     ensureDailyRadarReady();
   }
   if (safeTab === "recommends") {
@@ -70113,6 +70302,18 @@ bind(document.getElementById("recommendationRecoveryRetry"), "click", () => void
 bind(document.getElementById("recommendationRecoveryFilters"), "click", () => {
   if (!recommendationRecoveryState || recommendationRecoveryRetryBusy || recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy) return;
   setActiveAppTab("filters", { focusPanel: true });
+});
+bind(discoverTrendsPanel, "click", event => {
+  const target = event.target instanceof Element ? event.target.closest("[data-trends-period], [data-trends-retry]") : null;
+  if (!target) return;
+  if (target.hasAttribute("data-trends-retry")) {
+    discoverTrendsPanel.querySelector('[data-trends-period][aria-pressed="true"]')?.focus();
+    loadDiscoverTrends(discoverTrendsPeriod, { force: true });
+    return;
+  }
+  discoverTrendsPeriod = target.dataset.trendsPeriod;
+  renderDiscoverTrends();
+  loadDiscoverTrends(discoverTrendsPeriod);
 });
 bind(discoverFiltersBtn, "click", () => {
   setActiveAppTab("filters", { focusPanel: true });
