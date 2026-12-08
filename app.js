@@ -4964,7 +4964,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261207trends7";
+const SONIC_APP_BUILD_ID = "20261208room1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -37247,9 +37247,11 @@ function primaryAppTabName(tabName = "discover") {
 
 function setAppMenuOpen(open = false) {
   const isOpen = Boolean(open);
+  const restoreFocus = !isOpen && document.body?.classList.contains("app-nav-open");
   document.body?.classList.toggle("app-nav-open", isOpen);
   if (appMenuBtn) appMenuBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
   if (appMenuBackdrop) appMenuBackdrop.setAttribute("aria-hidden", isOpen ? "false" : "true");
+  if (restoreFocus) appMenuBtn?.focus?.({ preventScroll: true });
 }
 
 function toggleAppMenu() {

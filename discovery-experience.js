@@ -81,8 +81,29 @@
     });
     section.querySelectorAll("[data-library-kind]").forEach(panel => { panel.hidden = panel.dataset.libraryKind !== view; });
   }
+  function mountListeningRoom(doc) {
+    const html = doc?.documentElement;
+    if (html?.dataset?.webAudience !== "true" || html.dataset.sonicNativeApp === "true" ||
+        html.classList?.contains("sonic-ios-app") || html.classList?.contains("app-store-mode")) return;
+    const panel = doc.getElementById("swipeStartPanel");
+    const stage = panel?.querySelector(".swipe-start-stage");
+    const controls = ["discoverGenreBrowser", "discoverRockShortcuts", "discoverStyleShortcuts"]
+      .map(id => doc.getElementById(id)).filter(Boolean);
+    if (!stage || !controls.length) return;
+    let shelf = doc.getElementById("discoverExplore");
+    if (!shelf) {
+      shelf = doc.createElement("div");
+      shelf.id = "discoverExplore";
+      shelf.className = "discover-explore";
+    }
+    // Move the existing controls, keeping listeners, IDs and keyboard order.
+    // Native builds retain their original layout.
+    for (const control of controls) shelf.append(control);
+    stage.after(shelf);
+  }
   function mount(adapter) {
     const doc = root.document;
+    mountListeningRoom(doc);
     const c = () => copy[adapter.language()] || copy.pt;
     function render() {
       doc.querySelectorAll("[data-experience-copy]").forEach(el => { el.textContent = c()[el.dataset.experienceCopy] || ""; });
