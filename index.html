@@ -3468,7 +3468,7 @@
         }
 
         if (appStoreMode) {
-          writeChoice("no");
+          window.SonicPrivacy?.setChoice("no");
           hideBanner();
           settingsButtons.forEach((button) => {
             button.hidden = true;
