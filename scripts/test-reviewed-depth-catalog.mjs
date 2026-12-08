@@ -112,6 +112,10 @@ for (const style of styles) {
     const proof = app.reviewedCatalogRecording(track);
     assert.equal(app.isTrackEligibleForRecommendation(track), true, proof.recordingId);
     assert.equal(app.trackMatchesRequestedSubgenreEvidence(track, { style }), true);
+    assert.equal(app.artistAllowedForStyle(style, track.artist, track), true,
+      `${proof.recordingId}: the final manual-style guard must honor the same bound recording as the picker`);
+    assert.equal(app.labelAllowedForStyle(style, track.label), true,
+      `${proof.recordingId}: a selected recording must also survive the final label guard`);
     assert.equal(app.trackMatchesRequestedSubgenreEvidence(track, { style: style === 'house' ? 'techno' : 'house' }), false);
     const exact = Number(proof.bpmExact) || 0;
     assert.equal(Number(track.bpmExact) || 0, exact, 'Published exact BPM must survive import');
@@ -122,6 +126,14 @@ for (const style of styles) {
     if (style === 'twilight_psy' && track.artist === 'Tickets' && track.song === 'Technical Tickets') {
       assert.equal(exact, 152, 'The issuing label explicitly publishes 152 BPM');
       assert.equal(app.trackMatchesBpmPreference(track, '145-155'), true);
+    }
+    if (style === 'full_on_morning' && track.artist === 'Life Extension') {
+      assert.equal(app.artistAllowedForStyle(style, track.artist), false,
+        'A recording receipt must not expand the global artist whitelist');
+      assert.equal(app.artistAllowedForStyle(style, track.artist, { ...track, song: track.song + ' (Unreviewed Version)' }), false,
+        'The reviewed recording exception must not authorize a different recording by that artist');
+      assert.equal(app.artistAllowedForStyle(style, track.artist, { ...track, style: 'full_on' }), false,
+        'A reviewed recording must not authorize a different requested style');
     }
     assert.equal(unauthorized.reviewedCatalogRecording(track), null, 'Copied tracks cannot supply their own authority');
     assert.equal(unauthorized.isTrackEligibleForRecommendation(track), false);

@@ -4910,7 +4910,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261208depth1";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261208depth2";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS = {
@@ -4972,7 +4972,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261208depth1";
+const SONIC_APP_BUILD_ID = "20261208depth2";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -21672,7 +21672,7 @@ function artistAllowedForStyle(style, artistName, recording = null) {
   if (isCuratorBlockedArtistName(artistName)) return false;
   if (recording && normalizeDatasetStyle(recording.style || "") === style &&
       canonicalArtistIdentity(recording.artist || "") === canonicalArtistIdentity(artistName || "") &&
-      reviewedRecordingStyleProof(recording)) return true;
+      (reviewedRecordingStyleProof(recording) || reviewedCatalogRecording(recording))) return true;
   const strictWhitelist = STYLE_STRICT_WHITELISTS[style] || [];
   if (strictWhitelist.length && !strictWhitelist.some((seed) => isArtistMatch(artistName, seed))) {
     return false;

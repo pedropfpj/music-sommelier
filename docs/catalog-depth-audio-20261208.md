@@ -2,7 +2,7 @@
 
 ## Catálogo e variedade
 
-Candidata `20261208depth1`: 257 gravações novas nos 13 estilos abaixo e quatro gravações oficiais para recuperar cobertura de Hardgroove Techno. O catálogo gerado soma 10.168 gravações em 180 estilos; o núcleo inicial permanece com 2.064 gravações.
+Candidata `20261208depth2`: 257 gravações novas nos 13 estilos abaixo e quatro gravações oficiais para recuperar cobertura de Hardgroove Techno. O catálogo gerado soma 10.168 gravações em 180 estilos; o núcleo inicial permanece com 2.064 gravações.
 
 | Estilo | Novas gravações | Elegíveis antes → depois | Artistas independentes entregues no percurso |
 | --- | ---: | ---: | ---: |
@@ -31,6 +31,12 @@ A ampliação é aditiva: não ativa a política de profundidade dos catálogos 
 ## Áudio das gravações novas
 
 As 261 gravações tiveram progresso real em navegador, vinculadas aos IDs dos provedores. As provas distinguem prévia direta de amostra do stream oficial do Bandcamp; as amostras não validam por si só o widget no app. Os coletores de Morning, Techno e Hardgroove limitaram as respostas a 192 KiB; o coletor Psy interrompeu após o teste curto, mas não mediu o total de bytes transferidos. Nenhum URL assinado de stream é publicado no catálogo.
+
+## Validação final dos artistas
+
+A campanha inicial da candidata `51df4854` encontrou uma divergência real: 169 dos 261 registros novos passavam na elegibilidade por gravação, mas a validação posterior do artista consultava apenas a lista antiga. Full-On Morning mostrou o efeito em navegador: Life Extension — Equal In Life era selecionada e a interface restaurava a faixa anterior. A correção reconhece a prova vinculada à mesma gravação, artista e estilo no guard final, sem cadastrar um artista em outros gêneros. Os testes exigem que a gravação sem prova ou com edição/estilo adulterado continue bloqueada.
+
+A campanha Chromium anterior foi interrompida após 64 estilos observados (62 áudios confirmados); as falhas de Psycore e Full-On Morning e todas as tentativas foram preservadas. A campanha WebKit também foi interrompida quando o defeito foi confirmado. As campanhas interrompidas são diagnósticos, não aceitação completa; a candidata corrigida terá execução completa nova.
 
 ## Áudio dos 180 estilos
 
