@@ -21,7 +21,8 @@ assert.throws(() => handler.validateProfile({ ...draft, photo: 123 }), /invalid_
 assert.throws(() => handler.validateProfile({ ...draft, bio: 'Eu vou te matar' }), /profile_text_not_allowed/);
 assert.equal(handler.publicProfile({ profile_public: false }), null);
 assert.deepEqual(handler.validateProfile({ ...draft, username: ' ANA_SONIC ', preferences: ['idm', 'idm'] }).musical_preferences, ['idm']);
-assert.throws(() => handler.validateProfile({ ...draft, preferences: ['rock'] }), /invalid_preferences/);
+assert.deepEqual(handler.validateProfile({ ...draft, preferences: ['rock'] }).musical_preferences, ['rock']);
+assert.throws(() => handler.validateProfile({ ...draft, preferences: ['not_a_real_music_style'] }), /invalid_preferences/);
 assert.throws(() => handler.validateProfile({ ...draft, preferences: Array(13).fill('idm') }), /invalid_preferences/);
 assert.deepEqual(handler.publicProfile({ profile_public: true, show_styles: true, favorite_styles: ['private'], musical_preferences: ['idm'] }).styles, ['idm']);
 assert.deepEqual(handler.publicProfile({ profile_public: true, show_styles: true, favorite_styles: ['private'] }).styles, []);

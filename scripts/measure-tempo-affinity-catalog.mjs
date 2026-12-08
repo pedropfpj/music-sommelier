@@ -65,7 +65,7 @@ if (sample) {
   Object.assign(report, { prefs, likes: likes.map(describe), likedHistory: c.likedTrackHistory.map(entry => ({ artist: entry.artist, song: entry.song, bpmExact: entry.bpmExact, style: entry.style })), beforeScores, afterScores, before: describe(before), after: describe(after), changedSelection: c.recommendationTrackKey(before) !== c.recommendationTrackKey(after), trainingSignals: c.userStats.swipeTrainingSignals });
   const baselineSource = process.env.SONIC_TEMPO_BASELINE_SOURCE
     ? await fs.readFile(process.env.SONIC_TEMPO_BASELINE_SOURCE, 'utf8')
-    : execFileSync('git', ['show', 'a21bc74d:app.js'], { cwd: fileURLToPath(new URL('../', import.meta.url)), encoding: 'utf8' });
+    : execFileSync('git', ['show', 'a21bc74d:app.js'], { cwd: fileURLToPath(new URL('../', import.meta.url)), encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 });
   const b = createAppRuntimeTestContext(baselineSource);
   b.currentAuthUser = { mode: 'login', username: 'real-tempo-probe' };
   b.currentCurationUserSeed = () => 'real-tempo-probe'; b.currentCurationVisitId = () => 'real-tempo-probe-visit'; b.curationOpenSeed = 'real-tempo-probe-open';

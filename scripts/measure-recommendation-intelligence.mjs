@@ -14,7 +14,7 @@ const steps = Math.max(1, Math.min(20, Number(args.steps) || 10));
 const seeds = (args.seeds || '2321').split(',').map(Number).filter(Number.isFinite);
 const profiles = [['psycore', '175+'], ['dark_psy', '155-175'], ['techno', '124-132'], ['house', '124-132'], ['slambient', '155-175']];
 const manifest = JSON.parse(await fs.readFile(new URL('../data/runtime-catalog-v1/manifest.json', import.meta.url), 'utf8'));
-const sources = await Promise.all([['baseline', baseline], ['candidate', candidate]].map(async ([name, file]) => ({ name, file, source: file === 'git:a21bc74d' ? execFileSync('git', ['show', 'a21bc74d:app.js'], { cwd: root, encoding: 'utf8' }) : await fs.readFile(file, 'utf8') })));
+const sources = await Promise.all([['baseline', baseline], ['candidate', candidate]].map(async ([name, file]) => ({ name, file, source: file === 'git:a21bc74d' ? execFileSync('git', ['show', 'a21bc74d:app.js'], { cwd: root, encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 }) : await fs.readFile(file, 'utf8') })));
 const rows = Object.fromEntries(await Promise.all(profiles.map(async ([style]) => [style, JSON.parse(await fs.readFile(new URL(`../data/runtime-catalog-v1/${manifest.styles[style]}`, import.meta.url), 'utf8'))])));
 
 function create(source, style, bpm, seed) {
