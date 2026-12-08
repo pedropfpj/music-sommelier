@@ -4910,9 +4910,17 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261207trends5";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261208depth1";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
+const ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS = {
+  ...Object.fromEntries([
+    "dark_experimental", "dark_progressive", "forest_psy", "full_on", "full_on_morning",
+    "hypnotic_techno", "industrial_techno", "peak_time_techno", "progressive_trance",
+    "psybreaks", "speedcore", "twilight_psy", "witch_house"
+  ].map(style => [style, `data/${style}-depth-reviewed-20261208.json`])),
+  hardgroove_techno: "data/hardgroove-audio-reviewed-20261208.json"
+};
 const REVIEWED_STYLE_CATALOG_PATHS = {
   batida: "data/batida-reviewed-recordings.json",
   french_house: "data/french-house-reviewed-recordings.json",
@@ -4964,7 +4972,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261208room1";
+const SONIC_APP_BUILD_ID = "20261208depth1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19195,7 +19203,7 @@ function pickAuthorizedPreviewTrack(prefs, sourceTrack = currentRecommendation, 
     (!prefs.vocals || track.vocals === prefs.vocals) &&
     recommendationTrackKey(track) !== recommendationTrackKey(sourceTrack) &&
     !recordingIdentityKeys(track).some(key => seenSource.includes(key)) &&
-    !artistSetHasMatch(blocked, track.artist) && !recommendationArtistBlockedForPresentation(track, sourceTrack) &&
+    !artistSetHasTrackMatch(blocked, track) && !recommendationArtistBlockedForPresentation(track, sourceTrack) &&
     !trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles)
   );
   return pickBestRecommendationCandidate(pool, prefs, {
@@ -19696,10 +19704,11 @@ async function loadExternalDatasetRuntimeRows(style = "", fetchTimeoutMs = EXTER
   const rows = runtime && typeof runtime.loadCore === "function" && typeof runtime.loadStyle === "function"
     ? (cleanStyle ? runtime.loadStyle(cleanStyle) : runtime.loadCore())
     : readExternalDatasetRowsFromPath(path, fetchTimeoutMs);
-  if (!hasReviewedStyleCatalog(cleanStyle)) return rows;
+  const reviewedPath = REVIEWED_STYLE_CATALOG_PATHS[cleanStyle] || ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS[cleanStyle];
+  if (!reviewedPath) return rows;
 
   const reviewedRequest = reviewedStyleCatalogs.get(cleanStyle)?.rows ?? fetchWithTimeout(
-    `${REVIEWED_STYLE_CATALOG_PATHS[cleanStyle]}?v=${SONIC_APP_BUILD_ID}`,
+    `${reviewedPath}?v=${SONIC_APP_BUILD_ID}`,
     { cache: "no-cache" }, fetchTimeoutMs
   ).then(async response => {
     if (!response.ok) throw new Error("reviewed_style_catalog_unavailable");
@@ -21452,6 +21461,16 @@ function removeArtistIdentityFromSet(setRef, nameLike = "") {
 function artistSetHasMatch(setRef, nameLike = "") {
   if (!setRef?.size) return false;
   for (const key of artistMatchingKeys(nameLike)) {
+    if (setRef.has(key)) return true;
+  }
+  return false;
+}
+
+function artistSetHasTrackMatch(setRef, track) {
+  if (!setRef?.size || !track) return false;
+  // A reviewed recording carries verified aliases, group members and remix
+  // credits. Use the same identity at selection time as at presentation time.
+  for (const key of reviewedCatalogArtistKeys(track)) {
     if (setRef.has(key)) return true;
   }
   return false;
@@ -38789,7 +38808,7 @@ function rankAdaptiveSurpriseStyles(baseTrack = currentRecommendation) {
         : catalogTracksForStyle(style).filter((track) => {
             if (!track) return false;
             if (!isTrackEligibleForRecommendation(track)) return false;
-            if (artistSetHasMatch(excludedArtists, track.artist)) return false;
+            if (artistSetHasTrackMatch(excludedArtists, track)) return false;
             return !trackBlockedByKnownSignals(track, knownTrackSignals.keys, knownTrackSignals.titles);
           });
       if (!availablePool.length) return null;
@@ -38883,7 +38902,7 @@ function pickSurpriseTrackFromAnotherGenre(
       isTrackEligibleForRecommendation(track) &&
       trackAllowedByPhase(track) &&
       styleIsDifferent(track) &&
-      !artistSetHasMatch(blockedArtists, track.artist) &&
+      !artistSetHasTrackMatch(blockedArtists, track) &&
       trackAllowed(track)
   );
   const emergencyPool = catalog.filter(
@@ -38893,7 +38912,7 @@ function pickSurpriseTrackFromAnotherGenre(
       track?.song &&
       trackAllowedByPhase(track) &&
       styleIsDifferent(track) &&
-      !artistSetHasMatch(blockedArtists, track.artist) &&
+      !artistSetHasTrackMatch(blockedArtists, track) &&
       trackAllowed(track)
   );
   if (!eligible.length) return pickDiverseTrackFromPool(emergencyPool, surprisePrefs);
@@ -38908,7 +38927,7 @@ function pickSurpriseTrackFromAnotherGenre(
   const notTried = (track) => !triedTrackKeys.has(recommendationTrackKey(track));
   const notCurrentTrack = (track) => recommendationTrackKey(track) !== baseTrackKey;
   const notCurrentArtist = (track) => artistMatchKey(track.artist) !== baseArtistKey;
-  const unknownArtist = (track) => !preferUnknownArtists || !artistSetHasMatch(blockedArtists, track.artist);
+  const unknownArtist = (track) => !preferUnknownArtists || !artistSetHasTrackMatch(blockedArtists, track);
   const differentStyle = (track) => styleIsDifferent(track);
   const verifiedTrack = (track) => track.existenceVerified !== false;
   const withPreview = (track) => trackHasPlayablePreviewExperience(track);
@@ -39000,7 +39019,7 @@ function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys
         if (!track) return false;
         if (!trackAllowedForFriendlyFirstImpression(track)) return false;
         if (!isTrackEligibleForRecommendation(track)) return false;
-        if (artistSetHasMatch(blockedArtists, track.artist)) return false;
+        if (artistSetHasTrackMatch(blockedArtists, track)) return false;
         if (trackBlockedByKnownSignals(track, blockedTrackKeys, blockedTrackTitles)) return false;
         if (requireInstantPlayback && !trackHasInstantPlaybackRoute(track)) return false;
         return surpriseTrackHasExactBpmAndPreview(track);
@@ -39143,7 +39162,7 @@ async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, rep
     const key = trackKeyOf(track);
     if (!key || (baseTrackKey && key === baseTrackKey)) return false;
     if (baseStyleKey && normalize(track.style || "") === baseStyleKey) return false;
-    if (artistSetHasMatch(blockedArtists, track.artist)) return false;
+    if (artistSetHasTrackMatch(blockedArtists, track)) return false;
     if (!trackAllowed(track)) return false;
     if (
       baseTrack
@@ -39215,7 +39234,7 @@ async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, rep
     if (!key || triedTrackKeys.has(key)) return null;
     if (baseTrackKey && key === baseTrackKey) return null;
     if (baseStyleKey && normalize(track.style || "") === baseStyleKey) return null;
-    if (artistSetHasMatch(blockedArtists, track.artist)) return null;
+    if (artistSetHasTrackMatch(blockedArtists, track)) return null;
     if (!trackAllowed(track)) return null;
     triedTrackKeys.add(key);
     if (!hasReliableBpmForTrack(track)) return null;
@@ -39283,7 +39302,7 @@ async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, rep
     if (trackKeyOf(track) === trackKeyOf(baseTrack)) return false;
     if (baseStyleKey && normalize(track.style || "") === baseStyleKey) return false;
     if (baseFamily && familyOf(track.style) === baseFamily) return false;
-    if (artistSetHasMatch(blockedArtists, track.artist)) return false;
+    if (artistSetHasTrackMatch(blockedArtists, track)) return false;
     if (!trackAllowed(track)) return false;
     if (!baseTrack && !trackAllowedForFriendlyFirstImpression(track)) return false;
     if (!trackAllowedByTasteMaturity(track, { style: "", context: "", energy: "", bpm: "", vocals: "" })) return false;
@@ -39300,7 +39319,7 @@ async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, rep
     if (!isTrackEligibleForRecommendation(track)) return false;
     if (trackKeyOf(track) === trackKeyOf(baseTrack)) return false;
     if (baseStyleKey && normalize(track.style || "") === baseStyleKey) return false;
-    if (artistSetHasMatch(blockedArtists, track.artist)) return false;
+    if (artistSetHasTrackMatch(blockedArtists, track)) return false;
     if (!trackAllowed(track)) return false;
     if (!baseTrack && !trackAllowedForFriendlyFirstImpression(track)) return false;
     if (!trackAllowedByTasteMaturity(track, { style: "", context: "", energy: "", bpm: "", vocals: "" })) return false;
@@ -39357,7 +39376,7 @@ async function resolveEmergencySurpriseTrack(baseTrack = currentRecommendation, 
       if (baseTrackKey && key === baseTrackKey) continue;
       if (!differentStyle(candidate)) continue;
       if (baseArtistKey && artistMatchKey(candidate.artist) === baseArtistKey) continue;
-      if (artistSetHasMatch(blockedArtists, candidate.artist)) continue;
+      if (artistSetHasTrackMatch(blockedArtists, candidate)) continue;
       if (!trackAllowed(candidate)) continue;
       if (!trackAllowedByPhase(candidate)) continue;
       triedTrackKeys.add(key);
@@ -39376,7 +39395,7 @@ async function resolveEmergencySurpriseTrack(baseTrack = currentRecommendation, 
     if (!isTrackEligibleForRecommendation(track)) return false;
     if (!differentStyle(track)) return false;
     if (baseFamily && familyOf(track.style) === baseFamily) return false;
-    if (artistSetHasMatch(blockedArtists, track.artist)) return false;
+    if (artistSetHasTrackMatch(blockedArtists, track)) return false;
     if (!trackAllowed(track)) return false;
     if (!trackAllowedByPhase(track)) return false;
     return true;
@@ -39388,7 +39407,7 @@ async function resolveEmergencySurpriseTrack(baseTrack = currentRecommendation, 
   const strictDifferentStylePool = catalog.filter((track) => {
     if (!isTrackEligibleForRecommendation(track)) return false;
     if (!differentStyle(track)) return false;
-    if (artistSetHasMatch(blockedArtists, track.artist)) return false;
+    if (artistSetHasTrackMatch(blockedArtists, track)) return false;
     if (!trackAllowed(track)) return false;
     if (!trackAllowedByPhase(track)) return false;
     return true;
@@ -39423,7 +39442,7 @@ async function resolveEmergencySurpriseTrack(baseTrack = currentRecommendation, 
         isTrackEligibleForRecommendation(track) &&
         trackAllowedByPhase(track) &&
         differentStyle(track) &&
-        !artistSetHasMatch(blockedArtists, track.artist) &&
+        !artistSetHasTrackMatch(blockedArtists, track) &&
         trackAllowed(track)
     );
     candidate = await validatePool(stylePool, 24);
@@ -39434,7 +39453,7 @@ async function resolveEmergencySurpriseTrack(baseTrack = currentRecommendation, 
     if (!isTrackEligibleForRecommendation(track)) return false;
     if (!differentStyle(track)) return false;
     if (baseTrackKey && recommendationTrackKey(track) === baseTrackKey) return false;
-    if (artistSetHasMatch(blockedArtists, track.artist)) return false;
+    if (artistSetHasTrackMatch(blockedArtists, track)) return false;
     if (!trackAllowed(track)) return false;
     if (!trackAllowedByPhase(track)) return false;
     return surpriseTrackHasExactBpmAndPreview(track);
@@ -39636,7 +39655,7 @@ function unseenTrackCandidatesForStyle(
     if (!trackMatchesRequestedSubgenreEvidence(track, { ...prefs, style })) return false;
     if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm) && !trackBpmRangeOverlapsPreference(track, prefs.bpm)) return false;
     const artistKey = artistMatchKey(track.artist);
-    if (!artistKey || artistSetHasMatch(blockedArtists, track.artist)) return false;
+    if (!artistKey || artistSetHasTrackMatch(blockedArtists, track)) return false;
     const trackKey = recommendationTrackKey(track);
     if (!trackKey || blockedTrackKeys.has(trackKey)) return false;
     if (trackMatchesKnownTitle(track, blockedTrackTitles)) return false;
@@ -52577,7 +52596,12 @@ function trackMatchesRequestedSubgenreEvidence(track = null, prefs = {}) {
   const trackStyle = normalizeDatasetStyle(track.style || "");
   if (trackStyle !== requestedStyle) return false;
   if (authorizedPreviewDetails.has(track)) return true;
-  if (reviewedStyleCatalogs.has(requestedStyle)) return Boolean(reviewedCatalogRecording(track));
+  if (reviewedStyleCatalogs.has(requestedStyle)) {
+    if (reviewedCatalogRecording(track)) return true;
+    // Depth packs add bound recordings; existing recordings still need their
+    // original genre evidence and never lose eligibility just because a pack loaded.
+    if (!Object.prototype.hasOwnProperty.call(ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS, requestedStyle)) return false;
+  }
   if (!FINE_SUBGENRE_EVIDENCE_STYLES.has(requestedStyle)) return true;
   return trackStyleCertainty(track) === "confirmed";
 }
@@ -54111,7 +54135,7 @@ function findPrecisionReplacement(
     }
     if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
     if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
-    if (!allowKnownFallback && artistSetHasMatch(excludedArtists, track.artist)) return false;
+    if (!allowKnownFallback && artistSetHasTrackMatch(excludedArtists, track)) return false;
     if (trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles)) return false;
     if (prefs.energy && energyDistance(track.energy, prefs.energy) > 2) return false;
     return true;
@@ -54373,15 +54397,15 @@ function buildSuggestionQueueFromPrefs(prefs = {}, anchorTrack = null) {
     const artistKey = artistMatchKey(track.artist);
     const trackKey = recommendationTrackKey(track);
     if (!artistKey || !trackKey) return false;
-    if (!isAnchor && artistSetHasMatch(knownUnion, track.artist)) return false;
+    if (!isAnchor && artistSetHasTrackMatch(knownUnion, track)) return false;
     if (!isAnchor && trackBlockedByKnownSignals(track, knownTrackSignals.keys, knownTrackSignals.titles)) return false;
     if (seenKeys.has(trackKey)) return false;
     const recordingKeys = recordingIdentityKeys(track);
     if (recordingKeys.some((key) => seenKeys.has(key))) return false;
-    if (artistSetHasMatch(seenArtistKeys, track.artist)) return false;
+    if (artistSetHasTrackMatch(seenArtistKeys, track)) return false;
     seenKeys.add(trackKey);
     recordingKeys.forEach((key) => seenKeys.add(key));
-    addArtistKeysToSet(seenArtistKeys, track.artist);
+    for (const key of reviewedCatalogArtistKeys(track)) seenArtistKeys.add(key);
     queue.push(track);
     return true;
   };
@@ -54392,7 +54416,7 @@ function buildSuggestionQueueFromPrefs(prefs = {}, anchorTrack = null) {
   const eligible = styleScopedEligibleTracks(prefs);
   const scoredUnknown = diversifyScoredRecommendationEntries(
     eligible
-      .filter((track) => !artistSetHasMatch(knownUnion, track.artist))
+      .filter((track) => !artistSetHasTrackMatch(knownUnion, track))
       .map((track) => ({ track, score: recommendationScore(track, prefs) })),
     prefs
   );
@@ -54849,7 +54873,7 @@ function recommendationBadgeItems(track, prefs = lastPrefs, { saved = false } = 
   if (!track) return [];
   const styleCertainty = trackStyleCertainty(track);
   const knownUnion = buildGlobalArtistExclusionSet();
-  const isKnown = artistSetHasMatch(knownUnion, track.artist);
+  const isKnown = artistSetHasTrackMatch(knownUnion, track);
   const strongFit = recommendationHasStrongFit(track);
   const hasAudioPreview = trackHasConfirmedAudioPreview(track);
   const hasExternalPlayer = trackHasExternalPlayableFallback(track);
@@ -54904,7 +54928,7 @@ function recommendationMicroReason(track, prefs = lastPrefs) {
   const context = prefs?.context ? contextLabelByValue(prefs.context) : "";
   const contextText = context ? context.toLowerCase() : "";
   const knownArtists = buildGlobalArtistExclusionSet();
-  const isKnownArtist = artistSetHasMatch(knownArtists, track.artist);
+  const isKnownArtist = artistSetHasTrackMatch(knownArtists, track);
   const profileSignal = personalTasteScore(track, prefs) + getAdaptiveScore(track);
   const sourceTrust = trackSourceTrustScore(track);
   const strongFit = recommendationHasStrongFit(track);
@@ -56919,7 +56943,7 @@ async function prewarmFriendlyOpeningTrack() {
         trackAllowedForFriendlyFirstImpression(track) &&
         FRIENDLY_FIRST_IMPRESSION_STYLE_SET.has(selectableSwipeStyle(track.style || "")) &&
         trackHasReliableAudioPreview(track) &&
-        !artistSetHasMatch(blockedArtists, track.artist) &&
+        !artistSetHasTrackMatch(blockedArtists, track) &&
         !trackBlockedByKnownSignals(track, knownTrackSignals.keys, knownTrackSignals.titles)
       ))
     ];
@@ -57292,7 +57316,7 @@ function pickRecommendation(
   const previousArtistKey = artistMatchKey(currentRecommendation?.artist || "");
   const artistAllowed = (track) => {
     const artistKey = artistMatchKey(track.artist);
-    return Boolean(artistKey) && !artistSetHasMatch(excludedArtists, track.artist) && !artistSetHasMatch(knownArtists, track.artist);
+    return Boolean(artistKey) && !artistSetHasTrackMatch(excludedArtists, track) && !artistSetHasTrackMatch(knownArtists, track);
   };
   const trackAllowed = (track) => !trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles);
   const styleLockedPool = eligibleCatalog;
@@ -58078,7 +58102,7 @@ function pickInstantSwipeTrack({ sourceTrack = null, positive = true, avoidArtis
     if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
     const bpmValue = Number(track.bpmExact);
     if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
-    if (artistSetHasMatch(blockedArtists, track.artist)) return false;
+    if (artistSetHasTrackMatch(blockedArtists, track)) return false;
     if (trackBlockedByKnownSignals(track, exclusions.keys, exclusions.titles)) return false;
     if (!hasReliableBpmForTrack(track)) return false;
     return trackHasReadyPlaybackRoute(track);
@@ -58339,7 +58363,7 @@ function pickInstantPrimaryNextTrack(
     if (!track || track === sourceTrack) return false;
     const trackKey = recommendationTrackKey(track);
     if (!trackKey || trackKey === sourceKey) return false;
-    if (artistSetHasMatch(blockedArtists, track.artist)) return false;
+    if (artistSetHasTrackMatch(blockedArtists, track)) return false;
     if (lockedStyle && selectableSwipeStyle(track.style || "") !== lockedStyle) return false;
     if (!isTrackEligibleForRecommendation(track)) return false;
     if (lockedStyle && !trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
@@ -58773,7 +58797,7 @@ function fastNegativeFeedbackTrackAllowed(track, prefs, rejectedTrack, { avoidAr
   const blockedArtists = buildGlobalArtistExclusionSet(
     [avoidArtistName].filter(Boolean)
   );
-  if (artistSetHasMatch(blockedArtists, track.artist)) return false;
+  if (artistSetHasTrackMatch(blockedArtists, track)) return false;
 
   return true;
 }
@@ -59077,7 +59101,7 @@ function interactionFallbackTrackAllowed(
   if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
   const bpmValue = Number(track.bpmExact);
   if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
-  if (artistSetHasMatch(blockedArtists, track.artist)) return false;
+  if (artistSetHasTrackMatch(blockedArtists, track)) return false;
   if (recommendationArtistBlockedForPresentation(track, sourceTrack)) return false;
   if (!allowSeen && trackBlockedByKnownSignals(track)) return false;
   return true;
@@ -62149,7 +62173,8 @@ async function resolveCatalogReplayTrack(entry, timeoutMs = 8000) {
   if (authorizedCatalogRequest) await authorizedCatalogRequest;
   const candidate = findCatalogReplayTrack(entry);
   if (authorizedPreviewDetails.has(candidate)) return candidate;
-  const needsReviewedStyle = hasReviewedStyleCatalog(entry.style) && !reviewedStyleCatalogs.has(entry.style);
+  const needsReviewedStyle = (hasReviewedStyleCatalog(entry.style) || isReviewedCatalogSource(candidate?.source)) &&
+    !reviewedStyleCatalogs.has(entry.style);
   if (candidate && !needsReviewedStyle) return candidate;
   // A legacy core row can exist before its reviewed, same-title style row arrives.
   const style = entry.style || "";
@@ -66503,9 +66528,9 @@ async function pickPlayableReplacementForPrefs(
     if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
     if (currentKey && recommendationTrackKey(track) === currentKey) return false;
     if (!trackAllowed(track)) return false;
-    if (artistSetHasMatch(hardRecentArtists, track.artist)) return false;
-    if (artistSetHasMatch(hardArtistExclusions, track.artist)) return false;
-    if (!allowKnownFallback && artistSetHasMatch(knownArtists, track.artist)) return false;
+    if (artistSetHasTrackMatch(hardRecentArtists, track)) return false;
+    if (artistSetHasTrackMatch(hardArtistExclusions, track)) return false;
+    if (!allowKnownFallback && artistSetHasTrackMatch(knownArtists, track)) return false;
     return true;
   });
   if (!pool.length) return null;
@@ -66740,7 +66765,7 @@ async function generateRecommendationFromPrefs(
         isTrackEligibleForRecommendation(track) &&
         trackMatchesRequestedSubgenreEvidence(track, prefs) &&
         (!prefs.bpm || trackMatchesBpmPreference(track, prefs.bpm)) &&
-        !artistSetHasMatch(sessionExcludedArtists, track.artist) &&
+        !artistSetHasTrackMatch(sessionExcludedArtists, track) &&
         trackAllowedInSession(track)
     );
   const markRecommendationBlockedByKnown = () => {
@@ -66856,7 +66881,7 @@ async function generateRecommendationFromPrefs(
         isTrackEligibleForRecommendation(track) &&
         trackMatchesRequestedSubgenreEvidence(track, prefs) &&
         (!prefs.bpm || trackMatchesBpmPreference(track, prefs.bpm)) &&
-        !artistSetHasMatch(sessionExcludedArtists, track.artist) &&
+        !artistSetHasTrackMatch(sessionExcludedArtists, track) &&
         trackAllowedInSession(track)
     );
 
@@ -66867,7 +66892,7 @@ async function generateRecommendationFromPrefs(
         if (!isTrackEligibleForRecommendation(track)) return false;
         if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
         if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
-        if (artistSetHasMatch(hardArtistExclusions, track.artist)) return false;
+        if (artistSetHasTrackMatch(hardArtistExclusions, track)) return false;
         if (!trackAllowedInSession(track)) return false;
         return true;
       });
@@ -66891,7 +66916,7 @@ async function generateRecommendationFromPrefs(
     if (!candidate) return false;
 
     currentRecommendation = candidate;
-    usedKnownFallback = allowKnownFallback && artistSetHasMatch(sessionExcludedArtists, candidate.artist);
+    usedKnownFallback = allowKnownFallback && artistSetHasTrackMatch(sessionExcludedArtists, candidate);
     recommendationBlockedByKnown = false;
     return true;
   };
@@ -66922,17 +66947,17 @@ async function generateRecommendationFromPrefs(
       return pickBestRecommendationCandidate(pool, prefs, { scoreFn: bpmFallbackScore, maxWindow: 5, scoreBand: 1.8 });
     };
     const pools = [
-      exactPool.filter((track) => !artistSetHasMatch(sessionExcludedArtists, track.artist)),
+      exactPool.filter((track) => !artistSetHasTrackMatch(sessionExcludedArtists, track)),
       ...(allowKnownFallback ? [exactPool.filter(
         (track) =>
-          !artistSetHasMatch(hardArtistExclusions, track.artist) &&
+          !artistSetHasTrackMatch(hardArtistExclusions, track) &&
           (!avoidArtistKey || !artistsShareIdentity(track.artist, avoidArtistName))
       )] : [])
     ];
     const candidate = pools.map((pool) => pickBest(pool)).find(Boolean);
     if (!candidate) return false;
     currentRecommendation = candidate;
-    usedKnownFallback = allowKnownFallback && artistSetHasMatch(sessionExcludedArtists, candidate.artist);
+    usedKnownFallback = allowKnownFallback && artistSetHasTrackMatch(sessionExcludedArtists, candidate);
     recommendationBpmFallbackInfo = false;
     recommendationBlockedByKnown = false;
     return true;
@@ -66962,7 +66987,7 @@ async function generateRecommendationFromPrefs(
             isTrackEligibleForRecommendation(track) &&
             trackAllowedByTasteMaturity(track, prefs) &&
             (!prefs.bpm || trackMatchesBpmPreference(track, prefs.bpm)) &&
-            !artistSetHasMatch(sessionExcludedArtists, track.artist) &&
+            !artistSetHasTrackMatch(sessionExcludedArtists, track) &&
             !excludedTrackKeys.has(recommendationTrackKey(track)) &&
             trackAllowedInSession(track)
         );
@@ -67016,7 +67041,7 @@ async function generateRecommendationFromPrefs(
         (track) =>
           normalize(`${track.artist}::${track.song}`) !== normalizedAvoidTrack &&
           trackAllowedByTasteMaturity(track, prefs) &&
-          !artistSetHasMatch(sessionExcludedArtists, track.artist) &&
+          !artistSetHasTrackMatch(sessionExcludedArtists, track) &&
           trackAllowedInSession(track)
       );
       if (fallbackPool.length) {
@@ -67038,7 +67063,7 @@ async function generateRecommendationFromPrefs(
         isTrackEligibleForRecommendation(track) &&
         trackMatchesRequestedSubgenreEvidence(track, prefs) &&
         (!prefs.bpm || trackMatchesBpmPreference(track, prefs.bpm)) &&
-        !artistSetHasMatch(sessionExcludedArtists, track.artist) &&
+        !artistSetHasTrackMatch(sessionExcludedArtists, track) &&
         trackAllowedInSession(track)
     );
     if (strictPool.length > 0) {
@@ -67217,8 +67242,8 @@ async function generateRecommendationFromPrefs(
   const finalArtistKey = artistMatchKey(currentRecommendation.artist);
   if (
     !finalArtistKey ||
-    artistSetHasMatch(hardArtistExclusions, currentRecommendation.artist) ||
-    (!usedKnownFallback && artistSetHasMatch(sessionExcludedArtists, currentRecommendation.artist))
+    artistSetHasTrackMatch(hardArtistExclusions, currentRecommendation) ||
+    (!usedKnownFallback && artistSetHasTrackMatch(sessionExcludedArtists, currentRecommendation))
   ) {
     if (!tryBpmFallbackRecommendation() && !(await tryCrossStyleFallbackRecommendation()) && !tryEmergencyStyleRecommendation()) {
       markRecommendationBlockedByKnown();
@@ -67278,7 +67303,7 @@ async function generateRecommendationFromPrefs(
     currentDiscovery = null;
     return false;
   }
-  if (artistSetHasMatch(hardArtistExclusions, currentRecommendation.artist)) {
+  if (artistSetHasTrackMatch(hardArtistExclusions, currentRecommendation)) {
     markRecommendationBlockedByKnown();
     currentRecommendation = null;
     currentDiscovery = null;
@@ -67496,7 +67521,7 @@ async function activateSuggestionQueueIndex(index) {
   const knownTrackSignals = buildGlobalTrackExclusionSet();
   if (
     recommendationArtistBlockedForPresentation(selectedTrack) ||
-    artistSetHasMatch(buildGlobalArtistExclusionSet(), selectedTrack.artist) ||
+    artistSetHasTrackMatch(buildGlobalArtistExclusionSet(), selectedTrack) ||
     trackBlockedByKnownSignals(selectedTrack, knownTrackSignals.keys, knownTrackSignals.titles)
   ) {
     refreshSuggestionQueue(lastPrefs, currentRecommendation);
@@ -69565,7 +69590,7 @@ async function handleKnownArtistYes() {
 
   const artistKey = artistMatchKey(currentRecommendation.artist);
   const trackKey = `${currentRecommendation.artist}::${currentRecommendation.song}`;
-  const alreadyMarkedKnown = artistSetHasMatch(knownArtistsMemory, currentRecommendation.artist);
+  const alreadyMarkedKnown = artistSetHasTrackMatch(knownArtistsMemory, currentRecommendation);
   pendingQuickKnownAdvance = null;
   addArtistIdentityToSet(knownArtistsMemory, currentRecommendation.artist);
   seenTrackKeysMemory.add(recommendationTrackKey(currentRecommendation));

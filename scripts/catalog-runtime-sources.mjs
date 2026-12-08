@@ -13,9 +13,24 @@ export const WEB_ROCK_SUBGENRE_SOURCES = new Map([
   "alternative_rock", "indie_rock", "classic_rock", "hard_rock", "psychedelic_rock", "grunge", "shoegaze", "post_punk"
 ].map(style => [`data/${style.replaceAll("_", "-")}-web-reviewed-recordings.json`, style]));
 
+export const REVIEWED_DEPTH_SOURCES = new Map([
+  "dark_experimental", "dark_progressive", "forest_psy", "full_on", "full_on_morning",
+  "hypnotic_techno", "industrial_techno", "peak_time_techno", "progressive_trance",
+  "psybreaks", "speedcore", "twilight_psy", "witch_house"
+].map(style => [`data/${style}-depth-reviewed-20261208.json`, style]));
+
+export const REVIEWED_PLAYBACK_RECOVERY_SOURCES = new Map([
+  ["data/hardgroove-audio-reviewed-20261208.json", "hardgroove_techno"]
+]);
+export const REVIEWED_RUNTIME_SOURCES = new Map([
+  ...WEB_ROCK_SUBGENRE_SOURCES, ...REVIEWED_DEPTH_SOURCES, ...REVIEWED_PLAYBACK_RECOVERY_SOURCES
+]);
+
 export const CATALOG_RUNTIME_SOURCE_FILES = Array.from(new Set([
   "data/web-rock-wave-recordings-v1.json",
   ...WEB_ROCK_SUBGENRE_SOURCES.keys(),
+  ...REVIEWED_DEPTH_SOURCES.keys(),
+  ...REVIEWED_PLAYBACK_RECOVERY_SOURCES.keys(),
   "data/electronic_editorial_recordings_v26_20261110.csv",
   "data/full_on_night_recordings_v26_20261110.csv",
   ...FULL_ON_NIGHT_PUBLISHER_SOURCES.map(source => `data/${source}.csv`),

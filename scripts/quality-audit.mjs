@@ -526,6 +526,16 @@ function parseCsvRecords(text) {
 function jsonRows(payload) {
   if (Array.isArray(payload)) return payload;
   if (!payload || typeof payload !== "object") return [];
+  if (payload.version === 1 && payload.style && Array.isArray(payload.records)) {
+    return payload.records.map(({ row, proof }) => {
+      if (row?.style !== payload.style || proof?.style !== payload.style ||
+          !row.recording_id || row.recording_id !== proof.recordingId ||
+          row.source_url !== proof.recordingUrl || row.genre_evidence_url !== proof.evidenceUrl) {
+        throw new Error("Unbound reviewed catalog recording");
+      }
+      return row;
+    });
+  }
   for (const key of ["rows", "artists", "tracks", "items", "data"]) {
     if (Array.isArray(payload[key])) return payload[key];
   }

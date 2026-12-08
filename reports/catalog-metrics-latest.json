@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-09-02T16:22:52.116Z",
+  "generatedAt": "2026-12-08T17:39:08.322Z",
   "current": {
-    "auditedTracks": 10030,
-    "uniqueArtists": 3841,
+    "auditedTracks": 10840,
+    "uniqueArtists": 4441,
     "indexedArtists": 5179,
     "searchableTracks": 98401,
-    "labels": 6314,
+    "labels": 6399,
     "styles": 169,
-    "externalArtists": 3815,
+    "externalArtists": 4415,
     "criticalCount": 0,
     "warningCount": 82,
-    "noteCount": 9313
+    "noteCount": 10082
   },
   "previous": {
-    "auditedTracks": 10030,
-    "uniqueArtists": 3841,
+    "auditedTracks": 10836,
+    "uniqueArtists": 4440,
     "indexedArtists": 5179,
     "searchableTracks": 98401,
-    "labels": 6314,
+    "labels": 6398,
     "styles": 169,
-    "externalArtists": 3815,
-    "criticalCount": 2,
+    "externalArtists": 4414,
+    "criticalCount": 0,
     "warningCount": 82,
-    "noteCount": 9313
+    "noteCount": 10078
   },
   "delta": {
     "auditedTracks": {
-      "previous": 10030,
-      "current": 10030,
-      "delta": 0,
-      "added": 0,
+      "previous": 10836,
+      "current": 10840,
+      "delta": 4,
+      "added": 4,
       "removed": 0
     },
     "searchableTracks": {
@@ -40,10 +40,10 @@
       "removed": 0
     },
     "uniqueArtists": {
-      "previous": 3841,
-      "current": 3841,
-      "delta": 0,
-      "added": 0,
+      "previous": 4440,
+      "current": 4441,
+      "delta": 1,
+      "added": 1,
       "removed": 0
     },
     "indexedArtists": {
@@ -54,10 +54,10 @@
       "removed": 0
     },
     "labels": {
-      "previous": 6314,
-      "current": 6314,
-      "delta": 0,
-      "added": 0,
+      "previous": 6398,
+      "current": 6399,
+      "delta": 1,
+      "added": 1,
       "removed": 0
     },
     "styles": {
@@ -68,18 +68,18 @@
       "removed": 0
     },
     "externalArtists": {
-      "previous": 3815,
-      "current": 3815,
-      "delta": 0,
-      "added": 0,
+      "previous": 4414,
+      "current": 4415,
+      "delta": 1,
+      "added": 1,
       "removed": 0
     },
     "criticalCount": {
-      "previous": 2,
+      "previous": 0,
       "current": 0,
-      "delta": -2,
+      "delta": 0,
       "added": 0,
-      "removed": 2
+      "removed": 0
     },
     "warningCount": {
       "previous": 82,
@@ -89,10 +89,10 @@
       "removed": 0
     },
     "noteCount": {
-      "previous": 9313,
-      "current": 9313,
-      "delta": 0,
-      "added": 0,
+      "previous": 10078,
+      "current": 10082,
+      "delta": 4,
+      "added": 4,
       "removed": 0
     }
   }

@@ -7,7 +7,8 @@ import {
   FULL_ON_NIGHT_PUBLISHER_SOURCES,
   HOUSE_OPENING_SOURCE,
   TECHNO_OPENING_SOURCE,
-  WEB_ROCK_SUBGENRE_SOURCES
+  WEB_ROCK_SUBGENRE_SOURCES,
+  REVIEWED_RUNTIME_SOURCES
 } from "./catalog-runtime-sources.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -123,14 +124,14 @@ async function readRows(relativePath) {
     });
   }
   const payload = JSON.parse(text);
-  const reviewedStyle = WEB_ROCK_SUBGENRE_SOURCES.get(relativePath);
+  const reviewedStyle = REVIEWED_RUNTIME_SOURCES.get(relativePath);
   if (!reviewedStyle) return rowsFromJson(payload);
   if (payload?.version !== 1 || payload.style !== reviewedStyle || !Array.isArray(payload.records) || !payload.records.length) {
-    throw new Error(`Invalid reviewed Rock catalog: ${relativePath}`);
+    throw new Error(`Invalid reviewed catalog: ${relativePath}`);
   }
   return payload.records.map(({ row, proof }) => {
     if (row?.style !== reviewedStyle || proof?.style !== reviewedStyle || !row.recording_id || row.recording_id !== proof.recordingId) {
-      throw new Error(`Mismatched reviewed Rock recording: ${relativePath}`);
+      throw new Error(`Mismatched reviewed recording: ${relativePath}`);
     }
     return row;
   });
@@ -221,7 +222,7 @@ export function playbackScore(row) {
 function reviewedRecordingRow(row) {
   const source = String(row?.source || "");
   const tags = String(row?.source_tags || "").split(/[;,|]/).map(value => value.trim());
-  return ["web_rock_wave_v1_20261201", "big_beat_editorial_v26_20261110", "full_on_night_recordings_v26_20261110", HOUSE_OPENING_SOURCE, TECHNO_OPENING_SOURCE, ...FULL_ON_NIGHT_PUBLISHER_SOURCES].includes(source) &&
+  return ["style_depth_reviewed_20261208", "web_rock_wave_v1_20261201", "big_beat_editorial_v26_20261110", "full_on_night_recordings_v26_20261110", HOUSE_OPENING_SOURCE, TECHNO_OPENING_SOURCE, ...FULL_ON_NIGHT_PUBLISHER_SOURCES].includes(source) &&
     tags.includes("recording_identity_verified") && /^(?:apple_music|bandcamp):\d+$/.test(row.recording_id || "");
 }
 
@@ -354,7 +355,7 @@ export async function buildRuntimeCatalog() {
         deduped.set(key, deduped.has(key) ? mergeRows(deduped.get(key), compact) : compact);
       }
     } catch (error) {
-      if (error?.code !== "ENOENT" || WEB_ROCK_SUBGENRE_SOURCES.has(sourceFile)) throw error;
+      if (error?.code !== "ENOENT" || REVIEWED_RUNTIME_SOURCES.has(sourceFile)) throw error;
     }
   }
 
@@ -402,7 +403,11 @@ export async function buildRuntimeCatalog() {
     manifest.styles[style] = `styles/${fileName}`;
     manifest.counts[style] = rows.length;
     // These tracks can only become eligible with their on-demand style proof.
-    if (!onDemandRockStyles.has(style)) core.push(...selectCoreTracks(rows));
+    if (!onDemandRockStyles.has(style)) {
+      // Additive recordings require their on-demand proof before importing;
+      // keep startup on the existing core rather than guessing their genre.
+      core.push(...selectCoreTracks(rows.filter(row => row.source !== "style_depth_reviewed_20261208")));
+    }
   }
   const corePayload = `${JSON.stringify(core)}\n`;
   await writeFile(path.join(outputDir, "core.json"), corePayload);

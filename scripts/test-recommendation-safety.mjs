@@ -143,7 +143,7 @@ assert.doesNotMatch(
 );
 assert.match(
   instantPrimaryPicker,
-  /buildGlobalArtistExclusionSet\(sourceTrack\?\.artist[\s\S]*artistSetHasMatch\(blockedArtists,\s*track\.artist\)/,
+  /buildGlobalArtistExclusionSet\(sourceTrack\?\.artist[\s\S]*artistSetHasTrackMatch\(blockedArtists,\s*track\)/,
   "Other-track must exclude every artist already presented in the session"
 );
 
@@ -157,7 +157,7 @@ assert.match(
 const playableReplacement = functionSource("pickPlayableReplacementForPrefs");
 assert.match(
   playableReplacement,
-  /buildRecentArtistExclusionSet\(currentTrack\?\.artist[\s\S]*artistSetHasMatch\(hardRecentArtists,\s*track\.artist\)/,
+  /buildRecentArtistExclusionSet\(currentTrack\?\.artist[\s\S]*artistSetHasTrackMatch\(hardRecentArtists,\s*track\)/,
   "Preview recovery must not replace a failed track with another track by the same recent artist"
 );
 
