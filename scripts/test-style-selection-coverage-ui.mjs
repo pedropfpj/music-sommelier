@@ -10,6 +10,9 @@ const browser = await chromium.launch({ headless: true, executablePath: process.
 const output = fileURLToPath(new URL('../.vercel/style-selection-coverage/', import.meta.url));
 await fs.mkdir(output, { recursive: true });
 const holds = new Map(), seen = new Set(), requests = [];
+// This fixture must empty every source for its style. Full-On Morning also
+// imports a reviewed depth package, so an empty runtime shard is not empty.
+const emptyRuntimeStyle = 'ambient_house';
 async function waitForRequest(style) {
   const deadline = Date.now() + 10000;
   while (!seen.has(style)) {
@@ -32,7 +35,7 @@ try {
     if (style) {
       requests.push(style); seen.add(style);
       if (holds.has(style)) await holds.get(style).promise;
-      if (['full_on_morning', 'freeform'].includes(style)) return route.fulfill({ json: [] });
+      if ([emptyRuntimeStyle, 'freeform'].includes(style)) return route.fulfill({ json: [] });
       if (style === 'slambient') return route.fulfill({ status: 503, json: { error: 'fixture_unavailable' } });
     }
     return route.continue();
@@ -111,10 +114,13 @@ try {
   assert.equal(bigBeat.artists, 6, 'The actual reviewed Big Beat recordings contribute six distinct confirmed eligible artists');
   assert.equal(await hint.isVisible(), false, 'Six confirmed artists do not receive the short-selection warning');
   console.log('CHECK actual Big Beat six confirmed artists, no short warning');
-  await page.evaluate(() => { for (let i = catalog.length - 1; i >= 0; i--) if (catalog[i].style === 'full_on_morning') catalog.splice(i, 1); rebuildCatalogStyleIndex(); });
-  await style.selectOption('full_on_morning');
+  assert.equal(await page.evaluate(style => Boolean(REVIEWED_STYLE_CATALOG_PATHS[style] || ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS[style]), emptyRuntimeStyle), false,
+    'The empty runtime fixture must not leave another reviewed source available to rehydrate it');
+  await page.evaluate(style => { for (let i = catalog.length - 1; i >= 0; i--) if (catalog[i].style === style) catalog.splice(i, 1); rebuildCatalogStyleIndex(); }, emptyRuntimeStyle);
+  await style.selectOption(emptyRuntimeStyle);
   await hint.waitFor({ state: 'visible' });
-  assert.deepEqual(await page.evaluate(() => styleSelectionCoverageSnapshot('full_on_morning')), { status: 'loaded', artists: 0 });
+  const emptyRecut = await page.evaluate(style => styleSelectionCoverageSnapshot(style), emptyRuntimeStyle);
+  assert.deepEqual(emptyRecut, { status: 'loaded', artists: 0 });
   assert.ok((await hint.innerText()).includes('Outras opções podem existir no catálogo'), 'A completed empty fixture does not claim the whole catalog is empty');
   await style.selectOption('slambient');
   await waitForRequest('slambient');
@@ -161,6 +167,6 @@ try {
   await page.evaluate(() => { window.SonicCatalogRuntime = savedCoverageRuntime; renderStyleSelectionCoverage(styleEl.value); });
   assert.equal(requests.filter(style => style === 'full_on_night').length, 1, 'Input/change and language updates share one existing shard request');
   assert.deepEqual(errors, []);
-  await fs.writeFile(`${output}/report.json`, JSON.stringify({ passed: true, network: 'providers and optional APIs offline; actual local runtime shards plus bounded empty/error fixtures', fullNight, bigBeat, threshold: '<6 distinct artists with confirmed and eligible recordings', viewports: [375, 1440], languages: ['pt', 'en', 'es'], lateStyleIsolation: true, unhydratedNeverZero: true, noAudioAvailabilityClaim: true, requests, errors }, null, 2) + '\n');
+  await fs.writeFile(`${output}/report.json`, JSON.stringify({ passed: true, network: 'providers and optional APIs offline; actual local runtime shards plus bounded empty/error fixtures', fullNight, bigBeat, emptyRecut: { style: emptyRuntimeStyle, ...emptyRecut }, threshold: '<6 distinct artists with confirmed and eligible recordings', viewports: [375, 1440], languages: ['pt', 'en', 'es'], lateStyleIsolation: true, unhydratedNeverZero: true, noAudioAvailabilityClaim: true, requests, errors }, null, 2) + '\n');
   console.log('PASS actual cold Full-On Night and Big Beat coverage, post-hydration update, no premature/error zero, empty recut, late style cancellation, keyboard help, PT/EN/ES, 375/1440 and unchanged history. Providers offline.');
 } finally { for (const hold of holds.values()) hold.release(); await browser.close(); await preview.stop(); }

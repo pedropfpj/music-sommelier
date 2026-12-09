@@ -475,6 +475,9 @@ async function tryPlaybackControl(locator) {
 }
 
 async function playEmbedded(frame,provider) {
+  // Provider play controls can be toggles: do not pause audio while it is
+  // accumulating the required evidence window.
+  if(await frame.evaluate(()=>Boolean(window.__sonicAudioObserved?.().some(media=>media.src&&!media.paused&&media.ready>=2))).catch(()=>false)) return false;
   const patterns={
     bandcamp:['#big_play_button','#play.embeddedplaybutton','.playbutton','.play-button','button[aria-label*="Play" i]','a[title*="Play" i]','.play'],
     soundcloud:['.playButton','button[title="Play"]','button[aria-label="Play"]','.sc-button-play'],
@@ -521,6 +524,8 @@ async function soundcloudSnapshot(page,expectedUrl) {
 }
 
 async function playNativeControl(page) {
+  const playback=await page.evaluate(()=>({paused:trackPreview.paused,state:document.getElementById('previewPlayBtn')?.dataset.playbackState}));
+  if(!playback.paused||['loading','playing'].includes(playback.state)) return null;
   if(await tryPlaybackControl(page.locator('#previewPlayBtn:not([disabled])[data-playback-state="ready"],#previewPlayBtn:not([disabled])[data-playback-state="retry"]'))) return 'native-play';
   const media=page.locator('#trackPreview[controls]');
   if (!await media.isVisible().catch(()=>false)||!await media.evaluate(node=>node.paused)) return null;

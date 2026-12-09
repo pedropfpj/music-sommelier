@@ -46,6 +46,11 @@ try {
         await button.click();
         await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
         assert.equal(await page.evaluate(() => currentActiveAppTabName()), tab);
+        if (tab === "profile") await page.waitForFunction(() => {
+          const title = document.getElementById("summaryPanelTitle").getBoundingClientRect();
+          const hero = document.querySelector("#appContent > .hero").getBoundingClientRect();
+          return title.top >= hero.bottom - 1 && title.bottom <= innerHeight;
+        }, undefined, { timeout: 2500 });
         const layout = await page.evaluate(() => ({ width: innerWidth, scroll: document.documentElement.scrollWidth, navParent: document.getElementById("appTabBar").parentElement.className, active: document.activeElement?.dataset?.appTabTarget, background: getComputedStyle(document.body).backgroundColor }));
         assert.ok(layout.scroll <= width + 1, `${width}/${lang}/${tab} overflow ${JSON.stringify(layout)}`);
         assert.ok(layout.navParent.includes("hero"));

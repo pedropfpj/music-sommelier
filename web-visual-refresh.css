@@ -41,6 +41,8 @@ html.sonic-web-refresh #appContent > :is(.app-tab-panel,#swipeStartPanel,#result
 html.sonic-web-refresh #appContent :is([hidden],.hidden) { display: none !important; }
 html.sonic-web-refresh #appContent > .hero { position: sticky; top: 0; z-index: 180; display: grid; grid-template-columns: 165px minmax(0,1fr) auto; align-items: center; gap: 16px; padding: 22px 0; margin: 0 0 28px; border: 0; border-bottom: 1px solid #304650; border-radius: 0; background: #11191e !important; box-shadow: none; overflow: visible; transition: none !important; }
 html.sonic-web-refresh #appContent > .app-tab-panel { scroll-margin-top: 140px; }
+/* Navigation measures the rendered panel, never a skipped 540px placeholder. */
+html.sonic-web-refresh #appContent > .app-tab-panel.active { content-visibility: visible !important; contain-intrinsic-size: none !important; }
 html.sonic-web-refresh #appContent > .hero::after,
 html.sonic-web-refresh #appContent .hero :is(#heroDesc,#heroKicker,#heroTitle) { display: none; }
 html.sonic-web-refresh #appContent .hero .hero-brand { display: block; grid-column: 1; grid-row: 1; grid-template-columns: none; min-width: 0; width: 165px; padding: 0; }

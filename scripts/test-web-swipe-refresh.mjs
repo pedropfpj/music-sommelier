@@ -11,6 +11,8 @@ const preview = await startTestPreviewServer();
 const browser = await pw[engine].launch();
 const context = await browser.newContext({ ...pw.devices[engine === "webkit" ? "iPhone 13" : "Pixel 7"], locale: "pt-BR", reducedMotion: "no-preference", serviceWorkers: "block" });
 const page = await context.newPage();
+const requestedWidth = Number(process.env.SONIC_SWIPE_TEST_WIDTH || 0);
+if (requestedWidth) await page.setViewportSize({ ...page.viewportSize(), width: requestedWidth });
 const errors = [];
 page.on("pageerror", error => errors.push(error.message));
 const pendingCovers = [];
@@ -42,6 +44,15 @@ async function pointer(type, pointerId, x, y, extra = {}) {
 async function history() {
   return page.evaluate(() => ({ likes: likedTrackHistory.length, passes: dislikedTrackHistory.length, signals: userStats.swipeTrainingSignals }));
 }
+async function horizontalExtent() {
+  return page.evaluate(() => ({
+    viewport: document.documentElement.clientWidth,
+    document: document.documentElement.scrollWidth,
+    body: document.body.scrollWidth,
+    inner: innerWidth,
+    ghosts: document.querySelectorAll(".web-swipe-exit-ghost").length
+  }));
+}
 async function present(index = 0, cover = "") {
   return page.evaluate(({ index, cover }) => {
     stopPlaybackForFeedbackTransition("swipe_fixture_selection");
@@ -65,6 +76,7 @@ try {
   }
   await page.locator("html.sonic-web-refresh").waitFor();
   report.build = await page.evaluate(() => SONIC_APP_BUILD_ID);
+  report.viewport = page.viewportSize();
   await present();
   await page.waitForTimeout(230);
   const original = await history();
@@ -110,22 +122,38 @@ try {
 
   const votedKey = await present(0);
   await page.waitForTimeout(230);
+  const beforeDrag = await horizontalExtent();
   await pointer("pointerdown", 17, 60, 250);
   await pointer("pointermove", 17, 230, 252);
   const immediate = await page.evaluate(() => {
     topSwipeCard.dispatchEvent(new PointerEvent("pointerup", { bubbles: true, pointerId: 17, isPrimary: true, pointerType: "touch", clientX: 230, clientY: 252 }));
     void completeSwipeFeedback("like", topSwipeCard);
     const ghost = document.querySelector(".web-swipe-exit-ghost");
-    return { busy: swipeFeedbackBusy, ghosts: document.querySelectorAll(".web-swipe-exit-ghost").length, duplicateIds: ghost?.querySelectorAll("[id]").length || 0, inert: ghost?.inert, ghostMedia: ghost?.querySelectorAll("audio,video,iframe").length || 0 };
+    window.swipeGhostFrameSamples = [];
+    const startedAt = performance.now();
+    const sample = () => {
+      const activeGhost = document.querySelector(".web-swipe-exit-ghost");
+      window.swipeGhostFrameSamples.push({ elapsedMs: Math.round(performance.now() - startedAt), viewport: document.documentElement.clientWidth, document: document.documentElement.scrollWidth, body: document.body.scrollWidth, ghost: Boolean(activeGhost), ghostRight: activeGhost ? Math.round(activeGhost.getBoundingClientRect().right) : null });
+      if (activeGhost && performance.now() - startedAt < 500) requestAnimationFrame(sample);
+    };
+    sample();
+    return { busy: swipeFeedbackBusy, ghosts: document.querySelectorAll(".web-swipe-exit-ghost").length, duplicateIds: ghost?.querySelectorAll("[id]").length || 0, inert: ghost?.inert, ghostMedia: ghost?.querySelectorAll("audio,video,iframe").length || 0, extent: { viewport: document.documentElement.clientWidth, document: document.documentElement.scrollWidth, body: document.body.scrollWidth, inner: innerWidth } };
   });
   assert.equal(immediate.ghosts, 1);
   assert.equal(immediate.inert, true);
   assert.equal(immediate.duplicateIds, 0);
   assert.equal(immediate.ghostMedia, 0);
+  await page.waitForTimeout(80);
+  const duringExit = await horizontalExtent();
   await page.waitForFunction(key => recommendationTrackKey(currentRecommendation) !== key && !swipeFeedbackBusy, votedKey, { timeout: 30000 });
   assert.equal(await page.evaluate(key => likedTrackHistory.filter(row => likedTrackKeyFromEntry(row) === key).length, votedKey), 1);
   await page.waitForTimeout(450);
   assert.equal(await page.locator(".web-swipe-exit-ghost, .web-swipe-reaction").count(), 0);
+  const frameSamples = await page.evaluate(() => window.swipeGhostFrameSamples);
+  for (const sample of frameSamples) {
+    assert.ok(sample.document <= sample.viewport && sample.body <= sample.viewport, `Exit ghost must not widen horizontal scrolling: ${JSON.stringify(sample)}`);
+  }
+  report.horizontalExtent = { beforeDrag, immediate: immediate.extent, after80ms: duringExit, animationFrames: frameSamples, settled: await horizontalExtent() };
   report.checks.push("one actual like commits, next actual catalog card arrives, decorative exit is inert and cleaned up");
 
   await page.emulateMedia({ reducedMotion: "reduce" });
@@ -170,8 +198,34 @@ try {
   assert.equal(await page.locator("#topSwipeFallback").isVisible(), true);
   assert.equal(await page.locator("#topSwipeImage").isVisible(), false);
   report.checks.push("late cover failure cannot replace current cover; Apple size fallback preserves identity; missing cover is truthful");
+
+  // Exercise the shared gesture functions under the actual native runtime guard.
+  // Full native packaging is covered separately by the index-transform test.
+  await page.evaluate(() => {
+    window.Capacitor = { isNativePlatform: () => true };
+    document.documentElement.classList.remove("sonic-web-refresh");
+  });
+  assert.equal(await page.evaluate(() => isWebVisualRefreshEnabled()), false);
+  const nativeIndex = await page.evaluate(() => CURATED_FRIENDLY_OPENING_TRACKS.filter(isTrackEligibleForRecommendation).findIndex(track =>
+    !likedTrackHistory.some(row => likedTrackKeyFromEntry(row) === recommendationTrackKey(track)) &&
+    !dislikedTrackHistory.some(row => likedTrackKeyFromEntry(row) === recommendationTrackKey(track))));
+  assert.ok(nativeIndex >= 0);
+  const nativeKey = await present(nativeIndex);
+  const nativeBefore = await history();
+  await pointer("pointerdown", 21, 80, 250);
+  await pointer("pointermove", 21, 185, 252);
+  await page.locator("#topSwipeCard").press("Escape");
+  await pointer("pointerup", 21, 240, 252);
+  assert.deepEqual(await history(), nativeBefore, "Native guarded gestures retain safe Escape cancellation");
+  await pointer("pointerdown", 22, 60, 250);
+  await pointer("pointermove", 22, 230, 252);
+  await pointer("pointerup", 22, 230, 252);
+  assert.equal(await page.locator(".web-swipe-exit-ghost, .web-swipe-reaction").count(), 0);
+  await page.waitForFunction(key => recommendationTrackKey(currentRecommendation) !== key && !swipeFeedbackBusy, nativeKey, { timeout: 30000 });
+  assert.equal((await history()).likes, nativeBefore.likes + 1);
+  report.checks.push("native runtime guard disables web decoration while actual shared swipe voting and Escape remain functional");
   assert.deepEqual(errors, []);
-  const out = new URL(`../.vercel/visual-refresh-20261209/swipe-${engine}.json`, import.meta.url);
+  const out = new URL(`../.vercel/visual-refresh-20261209/swipe-${engine}${requestedWidth ? `-${requestedWidth}` : ""}.json`, import.meta.url);
   await fs.mkdir(new URL(".", out), { recursive: true });
   await fs.writeFile(out, JSON.stringify(report, null, 2));
   console.log(JSON.stringify(report));
