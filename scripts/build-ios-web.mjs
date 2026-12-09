@@ -145,7 +145,7 @@ function buildIosIndexHtml(html) {
 
   // The graphite interface is a web release. Native shells retain their own UI.
   output = output
-    .replace(/\n[ \t]*<link rel="stylesheet" href="web-(?:visual-refresh|style-picker|swipe)\.css\?[^\"]+" \/>/g, "")
+    .replace(/\n[ \t]*<link rel="stylesheet" href="(?:web-(?:visual-refresh|style-picker|swipe)|(?:dj|news)-visual-refresh)\.css\?[^\"]+" \/>/g, "")
     .replace(/\n[ \t]*<script defer src="web-(?:visual-refresh|style-picker)\.js\?[^\"]+"><\/script>/g, "")
     .replace(/&family=Public\+Sans:[^&\"]+/g, "")
     .replace(/&family=Sora:[^&\"]+/g, "")

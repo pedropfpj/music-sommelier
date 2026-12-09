@@ -1,7 +1,10 @@
 import assert from "node:assert/strict";
+import { readFile, mkdir } from "node:fs/promises";
 import { startTestPreviewServer } from "./test-preview-server.mjs";
 
 const { chromium, webkit, devices } = await import(process.env.SONIC_PLAYWRIGHT_MODULE || "playwright");
+const appSource = await readFile(new URL("../app.js", import.meta.url), "utf8");
+const screenshotDirectory = new URL("../.vercel/news-visual-refresh-20261209/", import.meta.url);
 
 // Public news-editor snapshots. The body is shortened for these UI fixtures.
 const listeningLink = {
@@ -68,6 +71,9 @@ async function openNews(browser, baseUrl, { device, direct = true, articles, now
     await context.route("**/*", async (route) => {
       const request = route.request();
       const url = new URL(request.url());
+      if (url.origin === new URL(baseUrl).origin && url.pathname === "/app.min.js") {
+        return route.fulfill({ contentType: "application/javascript", body: appSource });
+      }
       if (url.pathname === "/api/news-editor" && request.method() === "GET") {
         return route.fulfill({ json: { ok: true, articles, pagination: { hasMore: false } } });
       }
@@ -86,7 +92,36 @@ async function openNews(browser, baseUrl, { device, direct = true, articles, now
     if (!direct) await tab.click();
     const cover = page.locator("#sonicEditorialLatest .sonic-editorial-card");
     await cover.waitFor();
+    // Source/CSS fixture: validates current edits without creating a build.
+    await page.addStyleTag({ path: new URL("../news-visual-refresh.css", import.meta.url).pathname });
     assert.equal(await tab.getAttribute("aria-pressed"), "true");
+    assert.equal(await page.locator(".sonic-editorial-heading").isVisible(), false);
+    assert.equal(await cover.getAttribute("data-editorial-visual"), "text");
+    assert.equal(await cover.locator(".sonic-editorial-fallback").count(), 0);
+    assert.equal(await cover.locator(".sonic-editorial-image-wrap").isVisible(), false);
+    assert.equal(await page.locator("#sonicEditorialLatestDate").isVisible(), false);
+    assert.equal(await cover.locator(".sonic-editorial-read-action").textContent(), "Ler matéria→");
+    const journalLayout = await page.evaluate(() => {
+      const refresh = document.getElementById("dailyNewsRefreshBtn").getBoundingClientRect();
+      const heading = document.getElementById("dailyNewsTitle").getBoundingClientRect();
+      return { width: innerWidth, scrollWidth: document.documentElement.scrollWidth,
+        refresh: { left: refresh.left, right: refresh.right, width: refresh.width, height: refresh.height },
+        titleRight: heading.right, panelDecoration: getComputedStyle(document.getElementById("dailyNewsPanel"), "::before").display };
+    });
+    assert.ok(journalLayout.scrollWidth <= journalLayout.width + 1, JSON.stringify(journalLayout));
+    assert.ok(journalLayout.refresh.right <= journalLayout.width && journalLayout.refresh.left >= journalLayout.titleRight, JSON.stringify(journalLayout));
+    assert.ok(journalLayout.refresh.width < 120 && journalLayout.refresh.height >= 44, JSON.stringify(journalLayout));
+    assert.equal(journalLayout.panelDecoration, "none");
+    const nativeFallback = await page.evaluate(article => {
+      const previous = window.SONIC_SEARCH_IOS_APP;
+      window.SONIC_SEARCH_IOS_APP = true;
+      try {
+        const nativeCard = createSonicEditorialCard(article);
+        return { fallback: nativeCard.querySelectorAll(".sonic-editorial-fallback").length,
+          webVisualState: nativeCard.dataset.editorialVisual || "" };
+      } finally { window.SONIC_SEARCH_IOS_APP = previous; }
+    }, articles[0]);
+    assert.deepEqual(nativeFallback, { fallback: 1, webVisualState: "" });
     return { context, page, cover };
   } catch (error) {
     await context.close();
@@ -131,8 +166,19 @@ async function verify(browser, baseUrl, { device, direct }) {
   try {
     const { page, cover } = entry;
     assert.equal(await cover.getAttribute("data-event-state"), "news");
+    assert.equal(await cover.locator("h5").innerText(), "Sonic Search Recomenda");
+    assert.equal(await cover.locator(".sonic-editorial-copy > p > span").textContent(), "Curadoria");
+    assert.equal(await page.locator("#sonicEditorialStatus").textContent(), "1 destaque · 1 no arquivo");
+    assert.equal(await page.evaluate(() => sonicEditorialState.rawArticles[0].title), editorial.title);
+    for (const [language, label, status] of [["en", "Curation", "1 featured · 1 archived"], ["es", "Curaduría", "1 destacada · 1 en el archivo"], ["pt", "Curadoria", "1 destaque · 1 no arquivo"]]) {
+      await page.evaluate(language => setLanguage(language), language);
+      assert.equal(await cover.locator(".sonic-editorial-copy > p > span").textContent(), label);
+      assert.equal(await page.locator("#sonicEditorialStatus").textContent(), status);
+    }
     assert.match(await cover.locator(".sonic-editorial-publication").innerText(), /12 de nov\. de 2026.*09:05/);
     assert.equal(await cover.locator(".sonic-editorial-event").count(), 0);
+    await mkdir(screenshotDirectory, { recursive: true });
+    await page.screenshot({ path: new URL(`news-${page.viewportSize().width}.png`, screenshotDirectory).pathname, fullPage: true });
     const reader = await openReader(page, cover, editorial);
     await assertEditorial(reader, /12 de novembro de 2026.*09:05/);
     assert.equal(await reader.locator("#sonicNewsReaderBody").innerText(), editorial.body);

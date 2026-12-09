@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "reviewDate": "2026-12-09",
+  "scope": "Four additions to the existing DJ set catalog; the existing Psycore filter remains strict and does not admit Hi-Tech sets.",
+  "method": "Read public artist, label and programme metadata. Direct links are preserved; no provider search API, audio playback or availability test was performed for this metadata review.",
+  "limits": [
+    "Metadata establishes the published artist, set source and explicit Psycore scope, not successful playback or a pure single-genre mix.",
+    "The five-option pool includes one existing Varazslo/Taltos source. This review does not newly certify that legacy source as a complete DJ set.",
+    "Darkpsy/Psycore and Psycore/Slambient scopes remain explicit in titles and descriptions. Hi-Tech/Psycore hybrids were not added.",
+    "Any later playback verification must be recorded separately with its actual source, engine and result."
+  ],
+  "records": [
+    {
+      "id": "psycore-reviewed-kalyeea-connect-with-your-roots",
+      "artist": "Kalyeea",
+      "style": "psycore",
+      "publishedScope": "Psycore / Darkpsy",
+      "roleKind": "dj",
+      "setTitle": "Psycore Music & Darkpsy Music \"Connect With Your Roots\" DJ set by Kalyeea (190-240BPM)",
+      "setUrl": "https://www.youtube.com/watch?v=17KU0wPzxF0",
+      "primarySources": ["https://www.youtube.com/watch?v=17KU0wPzxF0"],
+      "evidenceSummary": "Djane Kalyeea's own channel names the artist and DJ set, and describes this particular mix as Psycore. The title also names Darkpsy.",
+      "provider": "youtube",
+      "providerVideoId": "17KU0wPzxF0",
+      "playbackVerifiedByThisReview": false
+    },
+    {
+      "id": "psycore-reviewed-oroboro-motm-xibalba",
+      "artist": "Oroboro",
+      "style": "psycore",
+      "publishedScope": "Psycore Edition",
+      "roleKind": "live",
+      "setTitle": "MOTM x Xibalba x Psycore Edition (Full Set Recording)",
+      "setUrl": "https://soundcloud.com/ooroboroo/motm-x-xibalba-x-psycore-edition-full-set-recording",
+      "primarySources": [
+        "https://soundcloud.com/ooroboroo/motm-x-xibalba-x-psycore-edition-full-set-recording",
+        "https://psykorecords.com/music"
+      ],
+      "evidenceSummary": "The artist's SoundCloud page identifies their live set from the September 2020 Psycore event. Psyko Records links the same recording under Oroboro.",
+      "provider": "soundcloud",
+      "playbackVerifiedByThisReview": false
+    },
+    {
+      "id": "psycore-reviewed-antielf-family-mix-2025",
+      "artist": "Antielf",
+      "style": "psycore",
+      "publishedScope": "Darkpsy / Psycore",
+      "roleKind": "dj",
+      "setTitle": "Antielf presents: The Family Mix [Horrordelic Darkpsy and Psycore]",
+      "setUrl": "https://www.youtube.com/watch?v=DyaxoOrd82Q",
+      "primarySources": [
+        "https://www.youtube.com/watch?v=DyaxoOrd82Q",
+        "https://horrordelic.com/Artists/Antielf"
+      ],
+      "evidenceSummary": "Horrordelic's channel publishes this named mix with explicit Darkpsy/Psycore scope. The label's artist page identifies Antielf as a DJ duo; that fact does not imply a B2B performance.",
+      "provider": "youtube",
+      "providerVideoId": "DyaxoOrd82Q",
+      "playbackVerifiedByThisReview": false
+    },
+    {
+      "id": "psycore-reviewed-chak-mool-subterra",
+      "artist": "Chak Mo’ol",
+      "style": "psycore",
+      "publishedScope": "Psycore / Slambient",
+      "roleKind": "dj",
+      "setTitle": "SUBTERRA — Chak Mo’ol | Psycore / Slambient DJ Set",
+      "setUrl": "https://www.youtube.com/watch?v=lJunzKzMwZE",
+      "primarySources": ["https://subterra.fm/chakmool"],
+      "evidenceSummary": "The programme's own episode page names Chak Mo’ol, labels the performance a Psycore/Slambient DJ set and directly links YouTube video lJunzKzMwZE. The UI title combines those published fields.",
+      "provider": "youtube",
+      "providerVideoId": "lJunzKzMwZE",
+      "playbackVerifiedByThisReview": false
+    }
+  ]
+}

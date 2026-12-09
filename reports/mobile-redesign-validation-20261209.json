@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 2,
+  "kind": "mobile_redesign_and_music_swipe_validation",
+  "candidateBeforeMusicSwipeFix": {
+    "schemaVersion": 1,
+    "kind": "mobile_redesign_local_validation",
+    "build": "20261209mobile4",
+    "finishedAt": "2026-12-09T22:29:18.052650+00:00",
+    "frozenSourceHashes": {
+      "app.js": "046784d40001ca22a6249a29124382a53044b79958f792888590b16cbc2d8c04",
+      "app.min.js": "ee8b23c4bae464b5fc1c767e302b97731bd6010c770d3e926aa7bec9e91e07ac",
+      "index.html": "bf1f4e5e0e34a3179ef320dfeed6e6008500c157cb77deee7da5a72f6dac30a9",
+      "web-visual-refresh.js": "d2ce50824941fdf020286619adbc5f6b9bdf3f23b250651847b015e068fe5027",
+      "web-visual-refresh.css": "871e8eaa1fdc59366c176d39b39762ea174ba7392bfd5201fad5b876fb29bb62",
+      "dj-visual-refresh.css": "57b664805492979c28b7ce722c88fdd3617af4a6a6a39d1bc16507240e67ef03",
+      "news-visual-refresh.css": "c0e4f3ac5d2a5fe1e3e9705db2b1c5805324886fd2495874b9f68922a0b145f2",
+      "discovery-experience.js": "d7487e71a0110294466b64186397fe5b1b4a377be5d32be640b6a4f80a7072d7"
+    },
+    "ui": {
+      "chromium": {
+        "sha256": "1e05c60ad348d91878d97b2f6859a46c869a2e13716d36d56d5847555ad76894",
+        "layouts": 75,
+        "populatedLayouts": 15,
+        "genreChecks": 6,
+        "styles": 204,
+        "groups": 18,
+        "pageErrors": [],
+        "missingAssets": []
+      },
+      "webkit": {
+        "sha256": "269c89393253e15891f3813914001f60a69e1b37008ad6e393063a6df8c6d8a9",
+        "layouts": 75,
+        "populatedLayouts": 15,
+        "genreChecks": 6,
+        "styles": 204,
+        "groups": 18,
+        "pageErrors": [],
+        "missingAssets": []
+      }
+    },
+    "djPlayback": {
+      "receiptSha256": "01ac72593b429cd082d726391a39206514134661bea6dbdbc4a318be15da1a69",
+      "scope": "five Psycore options per engine; real UI actions; separate from catalog-wide checks",
+      "passed": true,
+      "engines": {
+        "chromium": {
+          "played": 5,
+          "distinctArtists": 5,
+          "minimumProgressSeconds": 3.075290828338623,
+          "cases": [
+            {
+              "artist": "Antielf",
+              "provider": "youtube",
+              "status": "played",
+              "progressedSeconds": 3.257598032424927,
+              "identityBound": true
+            },
+            {
+              "artist": "Varazslo",
+              "provider": "soundcloud",
+              "status": "played",
+              "progressedSeconds": 3.129038000008941,
+              "identityBound": true
+            },
+            {
+              "artist": "Chak Mo’ol",
+              "provider": "youtube",
+              "status": "played",
+              "progressedSeconds": 3.144242049591065,
+              "identityBound": true
+            },
+            {
+              "artist": "Kalyeea",
+              "provider": "youtube",
+              "status": "played",
+              "progressedSeconds": 3.075290828338623,
+              "identityBound": true
+            },
+            {
+              "artist": "Oroboro",
+              "provider": "soundcloud",
+              "status": "played",
+              "progressedSeconds": 3.1351630000089403,
+              "identityBound": true
+            }
+          ]
+        },
+        "webkit": {
+          "played": 5,
+          "distinctArtists": 5,
+          "minimumProgressSeconds": 3.075772069702881,
+          "cases": [
+            {
+              "artist": "Chak Mo’ol",
+              "provider": "youtube",
+              "status": "played",
+              "progressedSeconds": 3.075772069702881,
+              "identityBound": true
+            },
+            {
+              "artist": "Oroboro",
+              "provider": "soundcloud",
+              "status": "played",
+              "progressedSeconds": 3.213389584,
+              "identityBound": true
+            },
+            {
+              "artist": "Antielf",
+              "provider": "youtube",
+              "status": "played",
+              "progressedSeconds": 3.2329220916134034,
+              "identityBound": true
+            },
+            {
+              "artist": "Varazslo",
+              "provider": "soundcloud",
+              "status": "played",
+              "progressedSeconds": 7.855289834000001,
+              "identityBound": true
+            },
+            {
+              "artist": "Kalyeea",
+              "provider": "youtube",
+              "status": "played",
+              "progressedSeconds": 3.2417520074537354,
+              "identityBound": true
+            }
+          ]
+        }
+      },
+      "pageErrors": 0,
+      "assetErrors": 0,
+      "rateLimits": 0
+    },
+    "limitations": [
+      "Headless Chromium/WebKit, not physical phones.",
+      "UI layout fixtures block providers/APIs and do not count as audio.",
+      "The earlier whole-catalog audit is unchanged; no universal playback or no-repeat claim.",
+      "Cold home first-listen and public deployment checks have separate receipts."
+    ]
+  },
+  "finalSourceHashes": {
+    "app.js": "cca1d63d281dbbcb5075cdf3f96b9c3b3c3bbb4478ec6a79f7c60ddc9a9b7f86",
+    "app.min.js": "a95b87418dac2df200290f8d31d8576982d2555cae611c614a30a3612b24f0ac",
+    "index.html": "bf1f4e5e0e34a3179ef320dfeed6e6008500c157cb77deee7da5a72f6dac30a9",
+    "web-visual-refresh.js": "d2ce50824941fdf020286619adbc5f6b9bdf3f23b250651847b015e068fe5027",
+    "web-visual-refresh.css": "871e8eaa1fdc59366c176d39b39762ea174ba7392bfd5201fad5b876fb29bb62",
+    "web-swipe.css": "258428aceea15c2802cc13bedb3513ec4359189f666ffe1d149c68e7c555adea",
+    "dj-visual-refresh.css": "57b664805492979c28b7ce722c88fdd3617af4a6a6a39d1bc16507240e67ef03",
+    "news-visual-refresh.css": "c0e4f3ac5d2a5fe1e3e9705db2b1c5805324886fd2495874b9f68922a0b145f2",
+    "discovery-experience.js": "d7487e71a0110294466b64186397fe5b1b4a377be5d32be640b6a4f80a7072d7"
+  },
+  "musicSwipe": {
+    "scope": "UI and failure recovery, not audio or physical hardware",
+    "offlineLivenessCases": 23,
+    "motion": {
+      "chromium": {
+        "receiptSha256": "5e9b321bfe891d30151c2e42f6926ab72457a98bd6cc2c02e3f99c347da436fc",
+        "passed": true,
+        "pageErrors": [],
+        "appHash": "a95b87418dac2df200290f8d31d8576982d2555cae611c614a30a3612b24f0ac",
+        "geometryWidths": [
+          393,
+          1440
+        ],
+        "votes": [
+          {
+            "kind": "like",
+            "reduced": false,
+            "fault": false,
+            "exitFrames": 13,
+            "entryFrames": 6
+          },
+          {
+            "kind": "pass",
+            "reduced": false,
+            "fault": false,
+            "exitFrames": 11,
+            "entryFrames": 4
+          },
+          {
+            "kind": "drag",
+            "reduced": false,
+            "fault": false,
+            "exitFrames": 5,
+            "entryFrames": 9
+          },
+          {
+            "kind": "like",
+            "reduced": false,
+            "fault": false,
+            "exitFrames": 6,
+            "entryFrames": 4
+          },
+          {
+            "kind": "pass",
+            "reduced": true,
+            "fault": false,
+            "exitFrames": 0,
+            "entryFrames": 0
+          },
+          {
+            "kind": "like",
+            "reduced": false,
+            "fault": true,
+            "exitFrames": 0,
+            "entryFrames": 0
+          }
+        ]
+      },
+      "webkit": {
+        "receiptSha256": "879cfdbc05229297c2b0be53ca2cb56ca788ad1374420ac299bdeb8dc95de1b0",
+        "passed": true,
+        "pageErrors": [],
+        "appHash": "a95b87418dac2df200290f8d31d8576982d2555cae611c614a30a3612b24f0ac",
+        "geometryWidths": [
+          393,
+          1440
+        ],
+        "votes": [
+          {
+            "kind": "like",
+            "reduced": false,
+            "fault": false,
+            "exitFrames": 14,
+            "entryFrames": 8
+          },
+          {
+            "kind": "pass",
+            "reduced": false,
+            "fault": false,
+            "exitFrames": 2,
+            "entryFrames": 1
+          },
+          {
+            "kind": "drag",
+            "reduced": false,
+            "fault": false,
+            "exitFrames": 6,
+            "entryFrames": 12
+          },
+          {
+            "kind": "like",
+            "reduced": false,
+            "fault": false,
+            "exitFrames": 2,
+            "entryFrames": 2
+          },
+          {
+            "kind": "pass",
+            "reduced": true,
+            "fault": false,
+            "exitFrames": 0,
+            "entryFrames": 0
+          },
+          {
+            "kind": "like",
+            "reduced": false,
+            "fault": true,
+            "exitFrames": 0,
+            "entryFrames": 0
+          }
+        ]
+      }
+    },
+    "continuity": {
+      "chromium": {
+        "receiptSha256": "d6f891deb442d130b46e95982b88723ccae0d4f2867e0885b11ba42e386a44f3",
+        "passed": true,
+        "pageErrors": [],
+        "bundleHash": "a95b87418dac2df200290f8d31d8576982d2555cae611c614a30a3612b24f0ac",
+        "continuousDecisions": 12,
+        "maximumObservedTransitionMs": 948
+      },
+      "webkit": {
+        "receiptSha256": "5ae55887316fa6c68d71447d028c8888035718a3598cf38af468a1322125d1c3",
+        "passed": true,
+        "pageErrors": [],
+        "bundleHash": "a95b87418dac2df200290f8d31d8576982d2555cae611c614a30a3612b24f0ac",
+        "continuousDecisions": 12,
+        "maximumObservedTransitionMs": 672
+      }
+    },
+    "actualPlayback": {
+      "receiptSha256": "e16c6e0f7d6004023a220b9b673a11286155ef9d206cef7d31a27c199c84a890",
+      "sourceHashes": {
+        "app.js": "cca1d63d281dbbcb5075cdf3f96b9c3b3c3bbb4478ec6a79f7c60ddc9a9b7f86",
+        "app.min.js": "a95b87418dac2df200290f8d31d8576982d2555cae611c614a30a3612b24f0ac",
+        "index.html": "bf1f4e5e0e34a3179ef320dfeed6e6008500c157cb77deee7da5a72f6dac30a9",
+        "web-visual-refresh.js": "d2ce50824941fdf020286619adbc5f6b9bdf3f23b250651847b015e068fe5027",
+        "web-visual-refresh.css": "871e8eaa1fdc59366c176d39b39762ea174ba7392bfd5201fad5b876fb29bb62",
+        "web-swipe.css": "258428aceea15c2802cc13bedb3513ec4359189f666ffe1d149c68e7c555adea",
+        "dj-visual-refresh.css": "57b664805492979c28b7ce722c88fdd3617af4a6a6a39d1bc16507240e67ef03",
+        "news-visual-refresh.css": "c0e4f3ac5d2a5fe1e3e9705db2b1c5805324886fd2495874b9f68922a0b145f2",
+        "discovery-experience.js": "d7487e71a0110294466b64186397fe5b1b4a377be5d32be640b6a4f80a7072d7"
+      },
+      "firstCampaignPassed": true,
+      "scope": "Initial listening action, then Like button and Pass via trusted pointer drag, three distinct tracks per engine. No additional play action or metadata lookup. Mobile browser emulation, not physical devices.",
+      "engines": [
+        {
+          "engine": "chromium",
+          "complete": true,
+          "uniqueRecordings": 3,
+          "stages": [
+            "played",
+            "played",
+            "played"
+          ]
+        },
+        {
+          "engine": "webkit",
+          "complete": true,
+          "uniqueRecordings": 3,
+          "stages": [
+            "played",
+            "played",
+            "played"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "engine": "chromium",
+          "step": "first-primary",
+          "status": "played",
+          "playedRangeDeltaSeconds": 3.00455,
+          "currentTimeDeltaSeconds": 3.00455
+        },
+        {
+          "engine": "chromium",
+          "step": "like-button",
+          "status": "played",
+          "playedRangeDeltaSeconds": 3.094387,
+          "currentTimeDeltaSeconds": 3.094387
+        },
+        {
+          "engine": "chromium",
+          "step": "pass-trusted-drag",
+          "status": "played",
+          "playedRangeDeltaSeconds": 3.154571,
+          "currentTimeDeltaSeconds": 3.154571
+        },
+        {
+          "engine": "webkit",
+          "step": "first-primary",
+          "status": "played",
+          "playedRangeDeltaSeconds": 3.2048761923108184,
+          "currentTimeDeltaSeconds": 3.2070858173139793
+        },
+        {
+          "engine": "webkit",
+          "step": "like-button",
+          "status": "played",
+          "playedRangeDeltaSeconds": 3.0249183243409354,
+          "currentTimeDeltaSeconds": 3.0259101160022985
+        },
+        {
+          "engine": "webkit",
+          "step": "pass-trusted-drag",
+          "status": "played",
+          "playedRangeDeltaSeconds": 3.0134663813410936,
+          "currentTimeDeltaSeconds": 3.014205714677335
+        }
+      ],
+      "sourceChanges": [],
+      "pageErrors": [],
+      "assetErrors": [],
+      "rateLimits": []
+    }
+  },
+  "scopedChecksPassed": true,
+  "allCatalogPlaybackVerified": false
+}

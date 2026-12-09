@@ -163,7 +163,7 @@ console.log("✓ native curation reminders are opt-in, cancellable, and release-
 const recoveryStart = app.indexOf("async function recoverDjPreviewAfterYoutubeError(");
 const recoveryEnd = app.indexOf("function handleDjYoutubePlayerError(", recoveryStart);
 assert.ok(recoveryStart > 0 && recoveryEnd > recoveryStart);
-async function recover(source, code = 100, duringWait = null) {
+async function recover(source, code = 100, failedVideoId = "00000000000") {
   const replacement = { id: "replacement", name: "Another DJ" };
   const sandbox = vm.createContext({
     currentDjRecommendation: { id: "chosen", name: "Chosen DJ", setUrl: catalog[0].url },
@@ -171,28 +171,32 @@ async function recover(source, code = 100, duringWait = null) {
     djRecommendationKey: (seed) => seed.id, youtubeVideoIdFromUrl: () => "00000000000",
     unavailableDjPreviewKeys: new Set(), djPreviewMeta: {}, djSwipeStatus: {}, recovery: null,
     sonicTinyCopy: (pt) => pt, djPreviewBlockedCopy: () => "Video unavailable",
-    pickDjRecommendation: () => replacement, showToast: () => {}
+    pickDjRecommendation: () => replacement, showToast: () => {}, summaryUpdates: 0
   });
+  sandbox.renderDjRadarSummary = () => { sandbox.summaryUpdates += 1; };
   sandbox.setDjPreviewRecovery = (value) => { sandbox.recovery = value; };
-  sandbox.waitMs = async () => { if (duringWait) duringWait(sandbox); };
-  sandbox.selectDjRecommendation = (seed) => { sandbox.currentDjRecommendation = seed; };
+  sandbox.waitMs = async () => { throw new Error("No delayed DJ replacement is allowed"); };
+  sandbox.selectDjRecommendation = () => { throw new Error("A preview error must not select another artist"); };
   vm.runInContext(app.slice(recoveryStart, recoveryEnd), sandbox);
-  const replaced = await sandbox.recoverDjPreviewAfterYoutubeError(code, "00000000000");
+  const replaced = await sandbox.recoverDjPreviewAfterYoutubeError(code, failedVideoId);
   return { sandbox, replaced };
 }
-for (const code of [2, 5, 100, 101, 150, 153]) {
-  const { sandbox, replaced } = await recover("daily", code);
-  assert.equal(replaced, false);
-  assert.equal(sandbox.currentDjRecommendation.name, "Chosen DJ");
-  assert.equal(sandbox.recovery.tone, "blocked");
-  assert.match(sandbox.djSwipeStatus.textContent, /Mantivemos o DJ escolhido/);
+for (const source of ["daily", "manual"]) {
+  for (const code of [2, 5, 100, 101, 150, 153]) {
+    const { sandbox, replaced } = await recover(source, code);
+    assert.equal(replaced, false);
+    assert.equal(sandbox.currentDjRecommendation.name, "Chosen DJ");
+    assert.equal(sandbox.recovery.tone, "blocked");
+    assert.match(sandbox.djSwipeStatus.textContent, /Mantivemos o DJ escolhido/);
+    assert.equal(sandbox.unavailableDjPreviewKeys.has("chosen"), code === 100);
+    assert.equal(sandbox.summaryUpdates, code === 100 ? 1 : 0);
+  }
 }
-const manualRecovery = await recover("manual");
-assert.equal(manualRecovery.replaced, true);
-assert.equal(manualRecovery.sandbox.currentDjRecommendation.name, "Another DJ");
-const switchedToDaily = await recover("manual", 100, (sandbox) => { sandbox.currentDjRecommendationSource = "daily"; });
-assert.equal(switchedToDaily.replaced, false, "an old manual recovery must not replace a newly selected daily DJ");
-assert.equal(switchedToDaily.sandbox.currentDjRecommendation.name, "Chosen DJ");
+const staleError = await recover("manual", 100, "11111111111");
+assert.equal(staleError.replaced, false);
+assert.equal(staleError.sandbox.currentDjRecommendation.name, "Chosen DJ");
+assert.equal(staleError.sandbox.recovery, null, "an old video's error cannot mark the current selection as blocked");
+assert.equal(staleError.sandbox.unavailableDjPreviewKeys.size, 0);
 assert.match(app, /selectDjRecommendation\(seed, \{ source: "daily" \}\)/);
-console.log("✓ blocked daily videos keep the chosen DJ; manual recovery still works, including an in-flight switch");
+console.log("✓ daily and manual preview errors preserve the chosen DJ; stale errors cannot block a newer selection");
 console.log(`Daily DJ tests passed (${checks + 3} groups).`);

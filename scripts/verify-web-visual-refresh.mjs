@@ -10,7 +10,7 @@ const engine = process.argv[2] || "chromium";
 const origin = process.env.SONIC_VISUAL_ORIGIN || "";
 const local = origin ? null : await startTestPreviewServer();
 const base = origin || local.baseUrl;
-const out = path.resolve(".vercel/visual-refresh-20261209/ui", engine);
+const out = path.resolve(process.env.SONIC_VISUAL_OUTPUT || ".vercel/visual-refresh-20261209/ui", engine);
 await fs.mkdir(out, { recursive: true });
 const browser = await playwright[engine].launch();
 const checks = [], cardChecks = [], genreChecks = [], errors = [], missingAssets = [];
@@ -27,7 +27,7 @@ async function enter(page, lang) {
 
 try {
   for (const width of [320, 393, 768, 844, 1440]) {
-    const context = await browser.newContext({ viewport: { width, height: width === 844 ? 390 : 960 }, locale: "pt-BR", reducedMotion: "reduce", colorScheme: "light", serviceWorkers: "block" });
+    const context = await browser.newContext({ viewport: { width, height: width === 844 ? 390 : width === 320 ? 568 : width === 393 ? 740 : 960 }, locale: "pt-BR", reducedMotion: "reduce", colorScheme: "light", serviceWorkers: "block" });
     const page = await context.newPage();
     page.on("pageerror", e => errors.push({ width, message: e.message }));
     page.on("response", res => { if (res.url().startsWith(base) && /\.(?:css|js|png)(?:\?|$)/.test(res.url()) && res.status() >= 400) missingAssets.push({ url: res.url(), status: res.status() }); });
@@ -41,6 +41,14 @@ try {
     });
     await page.addInitScript(() => localStorage.setItem("sonic_search:privacy:analytics:v1", "no"));
     await enter(page, "pt");
+    await page.locator('#discoverQuickGenres').waitFor();
+    if (width <= 393) {
+      const entrance = await page.evaluate(() => {
+        const action = document.getElementById('topSwipeSurpriseBtn').getBoundingClientRect();
+        return { height: innerHeight, actionBottom: action.bottom, hintVisible: document.getElementById('swipeHeroHint').getClientRects().length > 0, cardVisible: document.getElementById('topSwipeCard').getClientRects().length > 0 };
+      });
+      assert.ok(entrance.hintVisible && !entrance.cardVisible && entrance.actionBottom <= entrance.height - 12, `First listening action must fit on a small phone: ${JSON.stringify(entrance)}`);
+    }
     for (const lang of ["pt", "en", "es"]) {
       if (lang !== "pt") await page.evaluate(value => setLanguage(value), lang);
       for (const tab of ["discover", "library", "djs", "news", "profile"]) {
@@ -72,6 +80,18 @@ try {
           const actual = await page.locator('#webStylePicker button[data-web-picker-style]:visible').evaluateAll(nodes => nodes.map(node => ({ id: node.dataset.webPickerStyle, text: node.textContent })));
           assert.deepEqual(actual.map(row => row.id).sort(), group.styles.map(style => style.id).sort(), `${width}/${lang}/${group.id}: category must contain exactly its own styles`);
           for (const style of group.styles) assert.equal(actual.find(row => row.id === style.id)?.text, style.labels[lang]);
+        }
+        await page.locator('#webStyleCategory').selectOption('');
+        const quickGroups = ['psytrance', 'techno', 'house', 'hip_hop_rap', 'reggae_dub', 'rock_wave'];
+        assert.deepEqual(await page.locator('[data-quick-genre]').evaluateAll(nodes => nodes.map(node => node.dataset.quickGenre)), quickGroups);
+        const styleBeforeBrowsing = await page.locator('#style').inputValue();
+        for (const id of quickGroups) {
+          await page.locator(`[data-quick-genre="${id}"]`).click();
+          assert.equal(await page.locator('#webStyleCategory').inputValue(), id);
+          assert.equal(await page.locator('#style').inputValue(), styleBeforeBrowsing, 'Browsing a genre must not silently play or select a subgenre');
+          assert.equal(await page.locator('[data-quick-genre][aria-pressed="true"]').count(), 1);
+          assert.deepEqual(await page.locator('.web-style-picker__group:not([hidden])').evaluateAll(nodes => nodes.map(node => node.dataset.styleGroup)), [id]);
+          if (id === 'psytrance') assert.equal(await page.locator('#webStylePicker [data-web-picker-style="psycore"]').isVisible(), true);
         }
         await page.locator('#webStyleCategory').selectOption('');
         for (const [query, id] of [['rap nacional', 'rap_brasileiro'], ['roots reggae', 'roots_reggae'], ['reggaetón', 'reggaeton'], ['Bossa Nova', 'bossa_nova']]) {

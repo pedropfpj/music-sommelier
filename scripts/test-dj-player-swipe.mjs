@@ -59,9 +59,12 @@ assert.equal(styleValues.get("--swipe-like-opacity"), "1");
 assert.equal(styleValues.get("--swipe-pass-opacity"), "0");
 
 const handledYoutubeErrors = [];
+const activePlayer = {};
 const playerSandbox = vm.createContext({
   Number,
+  djYoutubePlayer: activePlayer,
   djYoutubePendingVideoId: "pending12345",
+  currentDjYoutubeSelectionVideoId: () => "active12345",
   djYoutubePlayerVideoId: () => "active12345",
   recoverDjPreviewAfterYoutubeError: (code, videoId) => handledYoutubeErrors.push({ code, videoId })
 });
@@ -69,8 +72,9 @@ vm.runInContext(
   sourceBetween("function handleDjYoutubePlayerError", "async function renderDjYoutubePreview"),
   playerSandbox
 );
+playerSandbox.handleDjYoutubePlayerError({ data: 150, target: activePlayer });
+playerSandbox.handleDjYoutubePlayerError({ data: 42, target: activePlayer });
 playerSandbox.handleDjYoutubePlayerError({ data: 150, target: {} });
-playerSandbox.handleDjYoutubePlayerError({ data: 42, target: {} });
 assert.deepEqual(handledYoutubeErrors, [{ code: 150, videoId: "active12345" }]);
 
 assert.match(appSource, /https:\/\/www\.youtube\.com\/iframe_api/);

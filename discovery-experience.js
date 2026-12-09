@@ -114,6 +114,7 @@
     root.SonicWebRefresh?.mount();
     mountListeningRoom(doc);
     root.SonicWebStylePicker?.mount({ ...adapter.stylePicker, language: adapter.language });
+    root.SonicWebRefresh?.mountDiscoveryHome();
     const c = () => copy[adapter.language()] || copy.pt;
     function render() {
       doc.querySelectorAll("[data-experience-copy]").forEach(el => { el.textContent = c()[el.dataset.experienceCopy] || ""; });

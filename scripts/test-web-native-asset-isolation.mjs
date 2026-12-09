@@ -19,6 +19,8 @@ const native = context.result;
 assert.equal((html.match(/href="web-(?:visual-refresh|style-picker|swipe)\.css/g) || []).length, 3);
 assert.equal((html.match(/src="web-(?:visual-refresh|style-picker)\.js/g) || []).length, 2);
 assert.doesNotMatch(native, /(?:href|src)="web-(?:visual-refresh|style-picker|swipe)\./);
+assert.equal((html.match(/href="(?:dj|news)-visual-refresh\.css/g) || []).length, 2);
+assert.doesNotMatch(native, /href="(?:dj|news)-visual-refresh\.css/);
 assert.doesNotMatch(native, /family=(?:Public\+Sans|Sora):/);
 assert.match(native, /family=Chakra\+Petch:/);
 assert.match(native, /family=Syne:/);
@@ -29,4 +31,4 @@ assert.match(native, /src="web-genres\.js\?v=/, 'Passive genre IDs remain availa
 assert.match(script, /copyPath\("web-genres\.js"\)/, 'iOS and the Android-derived bundle both copy passive metadata');
 assert.ok(native.indexOf('src="web-genres.js') < native.indexOf('src="app.min.js'), 'Native denial metadata loads before application code');
 assert.match(native, /name="theme-color" content="#06111f"/);
-console.log("PASS: actual native index transform excludes all five web assets and web fonts; native runtime retained.");
+console.log("PASS: actual native index transform excludes web-only styles, scripts and fonts; native runtime retained.");

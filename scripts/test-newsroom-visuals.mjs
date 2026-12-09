@@ -69,6 +69,7 @@ const context = vm.createContext({
   normalizeNewsUrl: (value = "") => String(value || "").split("?")[0].replace(/\/$/, "").toLowerCase(),
   sonicArticleMedia: (article = {}) => Array.isArray(article.media) ? article.media : []
 });
+context.sonicNewsCopy = key => key;
 
 vm.runInContext(`
   ${extractFunction("sonicLocalizedText")}
@@ -79,7 +80,21 @@ vm.runInContext(`
   ${extractFunction("localDateTimeInputValue")}
   ${extractFunction("sonicArticleVisualCandidates")}
   ${extractFunction("pickSonicArticleVisual")}
+  ${extractFunction("sonicEditorialCardText")}
 `, context);
+
+for (const separator of ["·", "-"]) {
+  const original = Object.freeze({ title: `Sonic Search Recomenda ${separator} 2026-11-12`, category: "Sonic Search Recomenda" });
+  assert.equal(context.sonicEditorialCardText(original, true).title, "Sonic Search Recomenda");
+  assert.equal(context.sonicEditorialCardText(original, true).category, "curation");
+  assert.equal(context.sonicEditorialCardText(original, false).title, original.title, "Native presentation retains the original title");
+  assert.equal(context.sonicEditorialCardText(original, false).category, original.category);
+  assert.equal(original.title, `Sonic Search Recomenda ${separator} 2026-11-12`, "Display formatting never mutates the article");
+}
+for (const title of ["Sonic Search Recomenda", "Sonic Search Recomenda 2026-11-12", "Sonic Search Recomenda · 2026-11-12: lançamentos", "Outra série · 2026-11-12", "Sonic Search Recomenda · 2026-1-2"]) {
+  assert.equal(context.sonicEditorialCardText({ title, category: "Radar" }, true).title, title, "Other headlines remain verbatim");
+  assert.equal(context.sonicEditorialCardText({ title, category: "Radar" }, true).category, "Radar");
+}
 
 const localizedArticle = context.localizeSonicArticle({
   title: "Título em português",
