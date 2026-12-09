@@ -216,3 +216,27 @@ html.sonic-web-refresh .signature-bar { background: #11191ef5; color: #adc6d0; b
   html.sonic-web-refresh #appContent :is(.swipe-track-card,.swipe-hero-art,button) { scroll-behavior: auto; }
   html.sonic-web-refresh #appContent .swipe-preview-pulse span { animation: none !important; }
 }
+
+/* A populated card replaces the legacy three-area action grid completely. */
+html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  grid-template-rows: auto auto;
+  grid-template-areas: "pass like" "surprise surprise";
+  grid-auto-flow: row;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions #topSwipePassBtn {
+  grid-area: pass; order: 0; background: transparent; color: #efafb5;
+  border: 1px solid #efafb53b; border-radius: 99px; box-shadow: none;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions .swipe-like-count-wrap {
+  display: contents; grid-area: auto; order: 0;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions #topSwipeLikeBtn {
+  grid-area: like; order: 0; background: #46dcd2; color: #082b34;
+  border: 1px solid #46dcd2; border-radius: 99px; box-shadow: none;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions #topSwipeSurpriseBtn {
+  grid-area: surprise; order: 0; justify-self: center; width: auto; min-width: 0; max-width: 100%;
+  min-height: 44px; padding: 6px 14px; background: transparent; color: #adc6d0;
+  border: 0; border-radius: 99px; box-shadow: none; font-size: 12px;
+}

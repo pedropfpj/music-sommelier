@@ -11,7 +11,7 @@ const base = origin || local.baseUrl;
 const out = path.resolve(".vercel/visual-refresh-20261209/ui", engine);
 await fs.mkdir(out, { recursive: true });
 const browser = await playwright[engine].launch();
-const checks = [], errors = [], missingAssets = [];
+const checks = [], cardChecks = [], errors = [], missingAssets = [];
 
 async function enter(page, lang) {
   await page.goto(`${base}/?qa=1&lang=${lang}&recommendation=0`, { waitUntil: "domcontentloaded" });
@@ -92,11 +92,42 @@ try {
     await page.locator('#discoverGenreSearch').press('Enter');
     assert.equal(await page.locator('#style').inputValue(), selectedBeforeHiddenResult);
     if (width <= 393) assert.ok(await page.locator("#discoverGenreSearch").evaluate(e => parseFloat(getComputedStyle(e).fontSize) >= 16));
+    // Render an actual eligible catalog recording through the real renderer.
+    // Providers remain offline: this verifies populated layout, never playback.
+    await page.waitForFunction(() => !discoveryActionBusy());
+    await page.evaluate(() => {
+      const track = CURATED_FRIENDLY_OPENING_TRACKS.find(isTrackEligibleForRecommendation);
+      if (!track) throw new Error('No eligible catalog fixture');
+      stopPlaybackForFeedbackTransition('populated_layout_fixture');
+      setActiveAppTab('discover');
+      firstRecommendationCompleted = true;
+      restoreRecommendationSurfaceSnapshot({ track, prefs: normalizeRecommendationPrefs({ style: track.style }), discovery: null }, { restartPreview: false });
+    });
+    for (const lang of ['pt', 'en', 'es']) {
+      await page.evaluate(value => setLanguage(value), lang);
+      await page.locator('#topSwipeCard + .swipe-hero-actions').evaluate(node => node.scrollIntoView({ block: 'end', behavior: 'instant' }));
+      await page.waitForFunction(() => getComputedStyle(topSwipeSurpriseBtn).backgroundColor === 'rgba(0, 0, 0, 0)' && getComputedStyle(topSwipeLikeBtn).backgroundColor === 'rgb(70, 220, 210)', undefined, { timeout: 2500 });
+      const actions = await page.locator('#topSwipePassBtn,#topSwipeLikeBtn,#topSwipeSurpriseBtn').evaluateAll(nodes => Object.fromEntries(nodes.map(node => {
+        const r = node.getBoundingClientRect(), s = getComputedStyle(node);
+        return [node.id, { left: r.left, right: r.right, top: r.top, bottom: r.bottom, width: r.width, height: r.height, background: s.backgroundColor, display: s.display }];
+      })));
+      const pass = actions.topSwipePassBtn, like = actions.topSwipeLikeBtn, next = actions.topSwipeSurpriseBtn;
+      const detail = JSON.stringify({ width, lang, actions });
+      assert.ok(Object.values(actions).every(r => r.display !== 'none' && r.width >= 43.9 && r.height >= 43.9 && r.left >= -1 && r.right <= width + 1), detail);
+      assert.ok(Math.abs(pass.top - like.top) <= 1 && pass.right <= like.left + 1, `Votes must share a row without overlap: ${detail}`);
+      assert.ok(next.top >= Math.max(pass.bottom, like.bottom) + 5, `Next track must be on its own row: ${detail}`);
+      assert.ok(next.width < pass.width + like.width, `Next track is a compact secondary action: ${detail}`);
+      assert.equal(like.background, 'rgb(70, 220, 210)', detail);
+      assert.equal(pass.background, 'rgba(0, 0, 0, 0)', detail);
+      assert.equal(next.background, 'rgba(0, 0, 0, 0)', detail);
+      if (lang === 'pt' && [393, 1440].includes(width)) await page.screenshot({ path: path.join(out, `populated-${width}.png`) });
+      cardChecks.push({ width, lang, passed: true });
+    }
     await context.close();
   }
   assert.deepEqual(errors, []); assert.deepEqual(missingAssets, []);
-  await fs.writeFile(path.join(out, "checks.json"), JSON.stringify({ engine, checks, errors, missingAssets, note: "UI fixtures; not audio evidence" }, null, 2));
-  console.log(JSON.stringify({ engine, passed: true, layouts: checks.length, catalog: 180 }));
+  await fs.writeFile(path.join(out, "checks.json"), JSON.stringify({ engine, checks, cardChecks, errors, missingAssets, note: "UI fixtures; not audio evidence" }, null, 2));
+  console.log(JSON.stringify({ engine, passed: true, layouts: checks.length, populatedLayouts: cardChecks.length, catalog: 180 }));
 } finally {
   await browser.close();
   await local?.stop();
