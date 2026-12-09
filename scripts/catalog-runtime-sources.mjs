@@ -1,3 +1,10 @@
+import webGenres from "../web-genres.js";
+
+export const WEB_GENRE_CATALOG_SOURCE = webGenres.source;
+export const WEB_GENRE_CATALOG_TAGS = webGenres.requiredTags;
+export const WEB_GENRE_STYLES = new Map(webGenres.groups.flatMap(group => group.styles).map(style => [style.id, style]));
+export const WEB_GENRE_SOURCES = new Map(Array.from(WEB_GENRE_STYLES.values(), style => [style.catalogPath, style.id]));
+
 export const FULL_ON_NIGHT_OPENING_SOURCES = [
   "full_on_night_nightfusion_v70_20261111",
   "full_on_night_sectar_v73_20261111"
@@ -23,7 +30,7 @@ export const REVIEWED_PLAYBACK_RECOVERY_SOURCES = new Map([
   ["data/hardgroove-audio-reviewed-20261208.json", "hardgroove_techno"]
 ]);
 export const REVIEWED_RUNTIME_SOURCES = new Map([
-  ...WEB_ROCK_SUBGENRE_SOURCES, ...REVIEWED_DEPTH_SOURCES, ...REVIEWED_PLAYBACK_RECOVERY_SOURCES
+  ...WEB_ROCK_SUBGENRE_SOURCES, ...REVIEWED_DEPTH_SOURCES, ...REVIEWED_PLAYBACK_RECOVERY_SOURCES, ...WEB_GENRE_SOURCES
 ]);
 
 export const CATALOG_RUNTIME_SOURCE_FILES = Array.from(new Set([
@@ -31,6 +38,7 @@ export const CATALOG_RUNTIME_SOURCE_FILES = Array.from(new Set([
   ...WEB_ROCK_SUBGENRE_SOURCES.keys(),
   ...REVIEWED_DEPTH_SOURCES.keys(),
   ...REVIEWED_PLAYBACK_RECOVERY_SOURCES.keys(),
+  ...WEB_GENRE_SOURCES.keys(),
   "data/electronic_editorial_recordings_v26_20261110.csv",
   "data/full_on_night_recordings_v26_20261110.csv",
   ...FULL_ON_NIGHT_PUBLISHER_SOURCES.map(source => `data/${source}.csv`),

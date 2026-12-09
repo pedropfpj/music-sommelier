@@ -8,8 +8,11 @@ import {
   HOUSE_OPENING_SOURCE,
   TECHNO_OPENING_SOURCE,
   WEB_ROCK_SUBGENRE_SOURCES,
+  WEB_GENRE_SOURCES,
   REVIEWED_RUNTIME_SOURCES
 } from "./catalog-runtime-sources.mjs";
+import { isReviewedWebGenreRow, validateReviewedWebGenreCatalog } from "./web-genre-catalog-validation.mjs";
+import { assertStyleCatalogContract } from "./style-catalog-contract.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
@@ -126,6 +129,7 @@ async function readRows(relativePath) {
   const payload = JSON.parse(text);
   const reviewedStyle = REVIEWED_RUNTIME_SOURCES.get(relativePath);
   if (!reviewedStyle) return rowsFromJson(payload);
+  if (WEB_GENRE_SOURCES.has(relativePath)) return validateReviewedWebGenreCatalog(payload, reviewedStyle, relativePath);
   if (payload?.version !== 1 || payload.style !== reviewedStyle || !Array.isArray(payload.records) || !payload.records.length) {
     throw new Error(`Invalid reviewed catalog: ${relativePath}`);
   }
@@ -220,6 +224,7 @@ export function playbackScore(row) {
 }
 
 function reviewedRecordingRow(row) {
+  if (isReviewedWebGenreRow(row)) return true;
   const source = String(row?.source || "");
   const tags = String(row?.source_tags || "").split(/[;,|]/).map(value => value.trim());
   return ["style_depth_reviewed_20261208", "web_rock_wave_v1_20261201", "big_beat_editorial_v26_20261110", "full_on_night_recordings_v26_20261110", HOUSE_OPENING_SOURCE, TECHNO_OPENING_SOURCE, ...FULL_ON_NIGHT_PUBLISHER_SOURCES].includes(source) &&
@@ -339,6 +344,11 @@ export function selectCoreTracks(rows, limit = CORE_TRACKS_PER_STYLE) {
   return selected;
 }
 
+export function runtimeCoreTracksForStyle(style, rows) {
+  if (new Set([...WEB_ROCK_SUBGENRE_SOURCES.values(), ...WEB_GENRE_SOURCES.values()]).has(style)) return [];
+  return selectCoreTracks(rows.filter(row => row.source !== "style_depth_reviewed_20261208"));
+}
+
 export async function buildRuntimeCatalog() {
   const deduped = new Map();
   let sourceBytes = 0;
@@ -381,6 +391,7 @@ export async function buildRuntimeCatalog() {
   for (const rows of byStyle.values()) {
     rows.sort((a, b) => playbackScore(b) - playbackScore(a) || a.artist.localeCompare(b.artist) || a.song.localeCompare(b.song));
   }
+  assertStyleCatalogContract([...byStyle.keys()], "Builder must preserve the legacy catalog and ship every configured new style");
 
   const titleKeys = new Set(Array.from(deduped.values(), row => `${token(row.artist)}::${token(row.song)}`));
   const catalogSummary = {
@@ -393,7 +404,6 @@ export async function buildRuntimeCatalog() {
   await mkdir(path.join(outputDir, "styles"), { recursive: true });
   const manifest = { version: 1, core: "core.json", catalogSummary, styles: {}, counts: {} };
   const core = [];
-  const onDemandRockStyles = new Set(WEB_ROCK_SUBGENRE_SOURCES.values());
   let runtimeBytes = 0;
   for (const [style, rows] of Array.from(byStyle.entries()).sort(([a], [b]) => a.localeCompare(b))) {
     const fileName = `${token(style)}.json`;
@@ -403,11 +413,9 @@ export async function buildRuntimeCatalog() {
     manifest.styles[style] = `styles/${fileName}`;
     manifest.counts[style] = rows.length;
     // These tracks can only become eligible with their on-demand style proof.
-    if (!onDemandRockStyles.has(style)) {
-      // Additive recordings require their on-demand proof before importing;
-      // keep startup on the existing core rather than guessing their genre.
-      core.push(...selectCoreTracks(rows.filter(row => row.source !== "style_depth_reviewed_20261208")));
-    }
+    // Additive and web-only recordings require their on-demand proof before
+    // importing; preserve startup's legacy core without guessing new genres.
+    core.push(...runtimeCoreTracksForStyle(style, rows));
   }
   const corePayload = `${JSON.stringify(core)}\n`;
   await writeFile(path.join(outputDir, "core.json"), corePayload);

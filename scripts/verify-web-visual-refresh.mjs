@@ -1,4 +1,6 @@
 import assert from "node:assert/strict";
+import webGenres from "../web-genres.js";
+import {assertStyleCatalogContract,EXPECTED_WEB_STYLE_IDS,EXPECTED_WEB_GROUP_COUNT} from "./style-catalog-contract.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { startTestPreviewServer } from "./test-preview-server.mjs";
@@ -11,7 +13,7 @@ const base = origin || local.baseUrl;
 const out = path.resolve(".vercel/visual-refresh-20261209/ui", engine);
 await fs.mkdir(out, { recursive: true });
 const browser = await playwright[engine].launch();
-const checks = [], cardChecks = [], errors = [], missingAssets = [];
+const checks = [], cardChecks = [], genreChecks = [], errors = [], missingAssets = [];
 
 async function enter(page, lang) {
   await page.goto(`${base}/?qa=1&lang=${lang}&recommendation=0`, { waitUntil: "domcontentloaded" });
@@ -61,11 +63,32 @@ try {
         if (lang === "pt" && [393, 1440].includes(width)) await page.screenshot({ path: path.join(out, `${tab}-${width}.png`) });
         checks.push({ width, lang, tab, passed: true });
       }
+      if ([393, 1440].includes(width)) {
+        await page.locator('#appTabBar [data-app-tab-target="discover"]').click();
+        await page.locator('#discoverGenreSearch').fill('');
+        for (const group of webGenres.groups) {
+          await page.locator('#webStyleCategory').selectOption(group.id);
+          assert.equal(await page.locator(`#webStyleCategory option[value="${group.id}"]`).textContent(), group.labels[lang]);
+          const actual = await page.locator('#webStylePicker button[data-web-picker-style]:visible').evaluateAll(nodes => nodes.map(node => ({ id: node.dataset.webPickerStyle, text: node.textContent })));
+          assert.deepEqual(actual.map(row => row.id).sort(), group.styles.map(style => style.id).sort(), `${width}/${lang}/${group.id}: category must contain exactly its own styles`);
+          for (const style of group.styles) assert.equal(actual.find(row => row.id === style.id)?.text, style.labels[lang]);
+        }
+        await page.locator('#webStyleCategory').selectOption('');
+        for (const [query, id] of [['rap nacional', 'rap_brasileiro'], ['roots reggae', 'roots_reggae'], ['reggaetón', 'reggaeton'], ['Bossa Nova', 'bossa_nova']]) {
+          await page.locator('#discoverGenreSearch').fill(query);
+          await page.locator(`#discoverGenreResults button[data-discover-style="${id}"]`).waitFor({ state: 'visible' });
+          const found = await page.locator('#discoverGenreResults button[data-discover-style]:visible').evaluateAll(nodes => nodes.map(node => node.dataset.discoverStyle));
+          assert.equal(found[0], id, `${lang}: exact configured alias must rank first`);
+          assert.ok(!found.includes('trap') && !found.includes('dub_techno'), `${lang}: new genre alias must not collide with electronic Trap/Dub Techno`);
+        }
+        await page.locator('#discoverGenreSearch').fill('');
+        genreChecks.push({ width, lang, groups: webGenres.groups.length, styles: webGenres.groups.flatMap(group => group.styles).length, passed: true });
+      }
     }
     await page.locator('#appTabBar [data-app-tab-target="discover"]').click();
     const catalog = await page.locator("#webStylePicker button[data-web-picker-style]").evaluateAll(nodes => nodes.map(n => n.dataset.webPickerStyle));
-    assert.equal(catalog.length, 180); assert.equal(new Set(catalog).size, 180);
-    assert.equal(await page.locator("#webStylePicker details.web-style-picker__group[open]").count(), 8);
+    assertStyleCatalogContract(catalog);
+    assert.equal(await page.locator("#webStylePicker details.web-style-picker__group[open]").count(), EXPECTED_WEB_GROUP_COUNT);
     const pickerTargets = await page.locator('#discoverGenreSearch, #webStyleCategory, #webStylePicker button[data-web-picker-style]').evaluateAll(nodes => nodes.map(n => ({ id: n.id || n.dataset.webPickerStyle, height: n.getBoundingClientRect().height })));
     assert.ok(pickerTargets.every(t => t.height >= 43.9), JSON.stringify({ width, pickerTargets }));
     const volumeSummary = page.locator('.web-volume-menu > summary');
@@ -126,8 +149,8 @@ try {
     await context.close();
   }
   assert.deepEqual(errors, []); assert.deepEqual(missingAssets, []);
-  await fs.writeFile(path.join(out, "checks.json"), JSON.stringify({ engine, checks, cardChecks, errors, missingAssets, note: "UI fixtures; not audio evidence" }, null, 2));
-  console.log(JSON.stringify({ engine, passed: true, layouts: checks.length, populatedLayouts: cardChecks.length, catalog: 180 }));
+  await fs.writeFile(path.join(out, "checks.json"), JSON.stringify({ engine, checks, cardChecks, genreChecks, expectedStyles: EXPECTED_WEB_STYLE_IDS.length, expectedGroups: EXPECTED_WEB_GROUP_COUNT, errors, missingAssets, note: "UI fixtures; not audio evidence" }, null, 2));
+  console.log(JSON.stringify({ engine, passed: true, layouts: checks.length, populatedLayouts: cardChecks.length, catalog: EXPECTED_WEB_STYLE_IDS.length, groups: EXPECTED_WEB_GROUP_COUNT }));
 } finally {
   await browser.close();
   await local?.stop();

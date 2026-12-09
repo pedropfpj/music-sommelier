@@ -5,6 +5,8 @@ import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url);
 const acorn=require(require.resolve('acorn',{paths:[require.resolve('terser')]}));
 const source=await readFile(new URL('../app.js', import.meta.url),'utf8');
+const universalSource=await readFile(new URL('../universal-music.js', import.meta.url),'utf8');
+const webGenresSource=await readFile(new URL('../web-genres.js', import.meta.url),'utf8').catch(error=>{if(error.code==='ENOENT')return '';throw error;});
 export function createAppRuntimeTestContext(sourceText = source) {
 const tree=acorn.parse(sourceText,{ecmaVersion:'latest',sourceType:'script'});
 const ctx={console,URL,URLSearchParams,setTimeout,clearTimeout,performance,Map,Set,
@@ -12,6 +14,8 @@ const ctx={console,URL,URLSearchParams,setTimeout,clearTimeout,performance,Map,S
  window:{location:{origin:'http://localhost',hostname:'localhost',search:''},matchMedia:()=>({matches:false})},
  localStorage:{getItem:()=>null,setItem(){}}, navigator:{language:'pt-BR'}};
 vm.createContext(ctx);
+vm.runInContext(universalSource,ctx);
+if(webGenresSource)vm.runInContext(webGenresSource,ctx);
 for(const node of tree.body){
  if(node.type==='FunctionDeclaration')vm.runInContext(sourceText.slice(node.start,node.end),ctx);
  if(node.type!=='VariableDeclaration')continue;

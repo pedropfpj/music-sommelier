@@ -283,6 +283,25 @@ function isWebOnlyRockWaveStyle(style) {
   return style !== "darkwave" && Object.hasOwn(WEB_ROCK_WAVE_STYLES, style);
 }
 
+const SONIC_WEB_GENRES = typeof globalThis !== "undefined" ? globalThis.SonicWebGenres || null : null;
+const WEB_GENRE_GROUPS = Array.isArray(SONIC_WEB_GENRES?.groups) ? SONIC_WEB_GENRES.groups : [];
+const WEB_GENRE_STYLES = new Map(WEB_GENRE_GROUPS.flatMap(group =>
+  (Array.isArray(group.styles) ? group.styles : []).map(style => [style.id, { ...style, group }])
+));
+
+function webGenreStyle(style = "") {
+  return WEB_GENRE_STYLES.get(style) || null;
+}
+
+function isWebOnlyReviewedDiscoveryStyle(style = "") {
+  return isWebOnlyRockWaveStyle(style) || WEB_GENRE_STYLES.has(style);
+}
+
+function webReviewedStyleGroupLabel(style = "") {
+  const group = webGenreStyle(style)?.group;
+  return group ? group.labels[currentLanguage] || group.labels.pt : WEB_ROCK_WAVE_GROUP_LABEL;
+}
+
 const SONIC_UNIVERSAL_MUSIC = typeof globalThis !== "undefined"
   ? globalThis.SonicUniversalMusic || null
   : null;
@@ -292,6 +311,8 @@ const SONIC_UNIVERSAL_MUSIC = typeof globalThis !== "undefined"
 const SONIC_MULTI_UNIVERSE_UI_ENABLED = typeof window !== "undefined" && window.SONIC_MULTI_UNIVERSE_UI_ENABLED === true;
 
 function musicUniverseOfStyle(style = "", fallback = "electronic") {
+  const genre = webGenreStyle(String(style).trim().toLowerCase());
+  if (genre) return genre.universe;
   if (isWebOnlyRockWaveStyle(String(style).trim().toLowerCase())) return "rock_metal";
   const normalizedStyle = SONIC_UNIVERSAL_MUSIC?.normalizeKey
     ? SONIC_UNIVERSAL_MUSIC.normalizeKey(style)
@@ -4932,6 +4953,7 @@ const WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS = Object.fromEntries(
 const REVIEWED_CATALOG_SOURCE_PREFIX = "dynamic_dataset_local_reviewed_";
 const reviewedStyleCatalogs = new Map();
 const alternateCatalogRecordings = new Map();
+const reviewedCatalogMembershipsByStyle = new Map();
 const catalogRecordingPlayback = new WeakMap();
 const INDEXED_DATASET_ARTIST_COUNT = 5179;
 const MIN_SEARCHABLE_TRACKS_PER_INDEXED_ARTIST = 19;
@@ -4972,7 +4994,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261209graphite3";
+const SONIC_APP_BUILD_ID = "20261209genres2";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19250,9 +19272,16 @@ function reviewedCatalogRowMatches(row, proof) {
       row.genre_evidence_url !== proof.evidenceUrl ||
       (Number(row.bpm) || 0) !== (Number(proof.bpmExact) || 0)) return false;
   const tags = new Set(Array.isArray(row.source_tags) ? row.source_tags : String(row.source_tags || "").split(";"));
-  if (!tags.has("recording_identity_verified") || !tags.has("audio_browser_verified") ||
+  const genre = webGenreStyle(row.style);
+  if (genre && (row.source !== SONIC_WEB_GENRES.source || row.universe !== genre.universe ||
+      !Array.isArray(SONIC_WEB_GENRES.requiredTags) || !SONIC_WEB_GENRES.requiredTags.length ||
+      !SONIC_WEB_GENRES.requiredTags.every(tag => tags.has(tag) && proof.requiredTags?.includes(tag)))) return false;
+  // Provider and editorial proof is distinct from an observed browser playback.
+  // Existing catalogs continue to require their original browser-audio proof.
+  if (!tags.has("recording_identity_verified") || (!genre && !tags.has("audio_browser_verified")) ||
       !Array.isArray(proof.requiredTags) || !proof.requiredTags.length ||
       !proof.requiredTags.every(tag => tags.has(tag))) return false;
+  if (genre && tags.has("bpm_unknown") && (Number(row.bpm) > 0 || Number(row.bpm_exact) > 0)) return false;
   const recording = reviewedCatalogHttpsUrl(proof.recordingUrl);
   if (!recording || !reviewedCatalogHttpsUrl(proof.evidenceUrl)) return false;
   if (proof.provider === "soundcloud") {
@@ -19385,7 +19414,7 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
     const reviewed = reviewedProof && reviewedCatalogRowMatches(rawRow, reviewedProof);
     // New styles require their bound, reviewed recording metadata. Core loading
     // and native builds must not import an unverified generic substitute.
-    if (isWebOnlyRockWaveStyle(style) && !reviewed) return;
+    if (isWebOnlyReviewedDiscoveryStyle(style) && !reviewed) return;
     if (rawRow.source === "web_rock_wave_v1_20261201" && !reviewed) return;
     const label = pickDatasetValue(fields, ["label", "record_label", "release_label", "album", "imprint"]);
     const country = pickDatasetValue(fields, ["country", "origin_country", "artist_country", "pais", "nacionalidade"]);
@@ -19460,6 +19489,7 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
     const vocals = pickDatasetValue(fields, ["vocals", "vocal_profile"]);
     const context = pickDatasetValue(fields, ["context", "contexts", "listening_contexts"]);
     const catalogMetadata = Object.fromEntries(Object.entries({
+      ...(reviewed && webGenreStyle(style) ? { source: rawRow.source, universe: rawRow.universe } : {}),
       recording_id: pickDatasetValue(fields, ["recording_id"]),
       preview_url: reviewed ? rawRow.preview_url : normalizePreviewUrl(previewUrl),
       ...(reviewed ? { soundcloud_track_id: rawRow.soundcloud_track_id } : {}),
@@ -22997,7 +23027,19 @@ function catalogTracksForStyle(style = "") {
   const cleanStyle = String(style || "").trim();
   if (!cleanStyle) return catalog;
   if (catalogIndexLength !== catalog.length) rebuildCatalogStyleIndex();
-  return catalogTracksByStyle.get(cleanStyle) || [];
+  const indexed = catalogTracksByStyle.get(cleanStyle) || [];
+  const alternatives = reviewedCatalogMembershipsByStyle.get(cleanStyle);
+  if (!alternatives?.size) return indexed;
+  const memberships = [];
+  const seen = new Set(indexed.map(track => `${recommendationTrackKey(track)}:${catalogTrackRecordingIds(track)[0] || ""}`));
+  for (const track of alternatives.values()) {
+    if (track.style !== cleanStyle || !reviewedCatalogRecording(track)) continue;
+    const key = `${recommendationTrackKey(track)}:${catalogTrackRecordingIds(track)[0] || ""}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    memberships.push(track);
+  }
+  return memberships.length ? indexed.concat(memberships) : indexed;
 }
 
 function styleCoverageTarget(style) {
@@ -23264,7 +23306,8 @@ function resolveTrackDurationSeconds(track) {
 
 function isTrackEligibleForRecommendation(track) {
   if (!track) return false;
-  if (isWebOnlyRockWaveStyle(track.style) && (isNativeAppRuntime() || isAppStoreRuntimeMode() || !reviewedCatalogRecording(track))) return false;
+  if (isWebOnlyReviewedDiscoveryStyle(track.style) && (isNativeAppRuntime() || isAppStoreRuntimeMode() ||
+      (webGenreStyle(track.style) && !isWebVisualRefreshEnabled()) || !reviewedCatalogRecording(track))) return false;
   if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
     return Boolean(authorizedPreviewUrl(track)) && !trackBlockedForStyle(track.style, track);
   }
@@ -24883,7 +24926,11 @@ function addDynamicTrackToCatalog({
     const exactIndex = catalog.findIndex(track => recommendationTrackKey(track) === key && canonicalArtistIdentity(track.artist) === canonicalArtistIdentity(artistName) && normalize(track.song) === normalize(songName));
     const existing = catalog[exactIndex];
     const canReplacePreview = incomingPlaybackRepair && existing?.style === style;
-    if (exactIndex >= 0 && (reviewed || incomingProof || canReplacePreview) && !reviewedRecordingStyleProof(existing) && !reviewedCatalogRecording(existing)) {
+    if (reviewedCrossStyleCatalogMembership(recordingIdentity, existing)) {
+      // Keep each independently reviewed style membership without replacing
+      // the title already in the globally deduplicated discovery catalog.
+      preferredCatalogTrack = existing;
+    } else if (exactIndex >= 0 && (reviewed || incomingProof || canReplacePreview) && !reviewedRecordingStyleProof(existing) && !reviewedCatalogRecording(existing)) {
       reviewedReplacementIndex = exactIndex;
     } else if (existing?.style === style && (reviewed || source.startsWith("dynamic_dataset_local_runtime_"))) {
       const currentIds = catalogTrackRecordingIds(existing);
@@ -24996,7 +25043,8 @@ function addDynamicTrackToCatalog({
   };
 
   if (preferredCatalogTrack) {
-    // Keep exact replay of a second edition independent of discovery's deduped pool.
+    // Editions remain replay-only; proof-bound cross-style memberships also
+    // participate in their own style's pool without duplicating the global row.
     retainAlternateCatalogRecording(hydratedTrack, preferredCatalogTrack);
     return false;
   }
@@ -25366,6 +25414,11 @@ function getAllSelectableStyles() {
 }
 
 function familyLabelByValue(family = "") {
+  const group = WEB_GENRE_GROUPS.find(group => group.id === family);
+  if (group) return group.labels[currentLanguage] || group.labels.pt;
+  if (Array.from(WEB_GENRE_STYLES.values()).some(style => (style.family || style.universe) === family)) {
+    return SONIC_UNIVERSAL_MUSIC?.universeLabel?.(family, currentLanguage) || family;
+  }
   const labels = {
     psytrance: currentLanguage === "en" ? "psy" : currentLanguage === "es" ? "psy" : "psy",
     trance: currentLanguage === "en" ? "trance" : currentLanguage === "es" ? "trance" : "trance",
@@ -25380,6 +25433,8 @@ function familyLabelByValue(family = "") {
 }
 
 function webRockWaveSelectionLacksBpm(style) {
+  const genre = webGenreStyle(style);
+  if (genre) return REVIEWED_STYLE_CATALOG_PATHS[style] === genre.catalogPath;
   return Object.hasOwn(WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS, style) &&
     REVIEWED_STYLE_CATALOG_PATHS[style] === WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS[style];
 }
@@ -25479,7 +25534,7 @@ function renderSwipeStyleRail() {
     const label = document.createElement("span");
     label.textContent = styleLabelByValue(style);
     const familyLabel = webRockWaveSelectionLacksBpm(style)
-      ? (activeGroup?.dataset.webRockWave ? "" : WEB_ROCK_WAVE_GROUP_LABEL)
+      ? (activeGroup?.dataset.webRockWave || activeGroup?.dataset.webGenreGroup ? "" : webReviewedStyleGroupLabel(style))
       : familyLabelByValue(familyOf(style));
     const metadata = [styleBpmShortLabel(style), familyLabel].filter(Boolean).join(" • ");
     button.append(label);
@@ -25517,7 +25572,7 @@ function matchSwipeStyles(styles, query) {
   const alias = ["dnb", "db", "drumbass", "drumnbass"].includes(compact) ? "drum_and_bass"
     : DATASET_STYLE_ALIASES[compact] || DATASET_STYLE_ALIASES[query.replaceAll(" ", "_")];
   return styles.map(style => {
-    const rockLabels = WEB_ROCK_WAVE_STYLES[style]?.labels;
+    const rockLabels = webGenreStyle(style)?.labels || WEB_ROCK_WAVE_STYLES[style]?.labels;
     const labels = rockLabels ? Object.values(rockLabels) : [];
     const keys = [style, styleLabelByValue(style), ...labels].map(swipeStyleSearchKey);
     if (style === alias || keys.some(key => key.replaceAll(" ", "") === compact)) return { style, rank: 0 };
@@ -26001,7 +26056,7 @@ function mountDiscoverStyleShortcuts() {
       const options = Array.from(group.querySelectorAll("option")).filter(option => available.has(option.value));
       if (!options.length) continue;
       const details = document.createElement("details");
-      details.dataset.styleGroup = group.dataset.webRockWave ? "rock_wave" : group.querySelector("option").value;
+      details.dataset.styleGroup = group.dataset.webGenreGroup || (group.dataset.webRockWave ? "rock_wave" : group.querySelector("option").value);
       details.setAttribute("name", "discover-style-groups");
       const summary = document.createElement("summary");
       const choices = document.createElement("div");
@@ -29494,10 +29549,19 @@ const I18N = {
   }
 };
 
+const WEB_MUSIC_DISCOVERY_COPY = {
+  pt: { welcomeKicker: "Descoberta musical", welcomeDesc: "Encontre sua próxima faixa entre hip-hop, reggae, rock, eletrônica e mais, com contexto e menos repetição.", title: "Sonic Search - Descoberta musical com contexto", description: "Descubra hip-hop, reggae, rock, eletrônica e mais com swipe, prévias e recomendações para o momento." },
+  en: { welcomeKicker: "Music discovery", welcomeDesc: "Find your next track across hip-hop, reggae, rock, electronic music and more, with context and fewer repeats.", title: "Sonic Search - Music discovery with context", description: "Discover hip-hop, reggae, rock, electronic music and more with swipe, previews and recommendations for the moment." },
+  es: { welcomeKicker: "Descubrimiento musical", welcomeDesc: "Encuentra tu próxima pista entre hip-hop, reggae, rock, electrónica y más, con contexto y menos repetición.", title: "Sonic Search - Descubrimiento musical con contexto", description: "Descubre hip-hop, reggae, rock, electrónica y más con swipe, vistas previas y recomendaciones para el momento." }
+};
+
 function t(key, vars = {}) {
   const table = I18N[currentLanguage] || I18N[DEFAULT_LANGUAGE];
   const fallback = I18N[DEFAULT_LANGUAGE];
   let text = table?.[key] ?? fallback?.[key] ?? key;
+  if (WEB_GENRE_STYLES.size && isWebVisualRefreshEnabled() && ["welcomeKicker", "welcomeDesc"].includes(key)) {
+    text = (WEB_MUSIC_DISCOVERY_COPY[currentLanguage] || WEB_MUSIC_DISCOVERY_COPY[DEFAULT_LANGUAGE])[key];
+  }
   Object.entries(vars).forEach(([name, value]) => {
     text = text.replace(new RegExp(`\\{${name}\\}`, "g"), String(value));
   });
@@ -29536,8 +29600,16 @@ function setDocumentMeta(selector, value = "") {
   if (node && value) node.setAttribute("content", value);
 }
 
+function documentLanguageMetadataCopy() {
+  if (WEB_GENRE_STYLES.size && isWebVisualRefreshEnabled()) {
+    const copy = WEB_MUSIC_DISCOVERY_COPY[currentLanguage] || WEB_MUSIC_DISCOVERY_COPY[DEFAULT_LANGUAGE];
+    return { title: copy.title, description: copy.description, ogTitle: copy.title, ogDescription: copy.description, twitterTitle: copy.title, twitterDescription: copy.description };
+  }
+  return DOCUMENT_LANGUAGE_METADATA[currentLanguage] || DOCUMENT_LANGUAGE_METADATA[DEFAULT_LANGUAGE];
+}
+
 function syncDocumentLanguageMetadata() {
-  const copy = DOCUMENT_LANGUAGE_METADATA[currentLanguage] || DOCUMENT_LANGUAGE_METADATA[DEFAULT_LANGUAGE];
+  const copy = documentLanguageMetadataCopy();
   document.title = copy.title;
   setDocumentMeta("meta[name='description']", copy.description);
   setDocumentMeta("meta[property='og:title']", copy.ogTitle);
@@ -30127,7 +30199,15 @@ function localizeOptionLabels() {
     const labels = WEB_ROCK_WAVE_STYLES[option.value]?.labels;
     if (labels) option.textContent = labels[currentLanguage] || labels.pt;
   });
-  Array.from(styleEl.querySelectorAll("optgroup:not([data-web-rock-wave])")).forEach((group, index) => {
+  styleEl.querySelectorAll("optgroup[data-web-genre-group]").forEach(group => {
+    const definition = WEB_GENRE_GROUPS.find(item => item.id === group.dataset.webGenreGroup);
+    if (definition) group.label = definition.labels[currentLanguage] || definition.labels.pt;
+    Array.from(group.querySelectorAll("option")).forEach(option => {
+      const labels = webGenreStyle(option.value)?.labels;
+      if (labels) option.textContent = labels[currentLanguage] || labels.pt;
+    });
+  });
+  Array.from(styleEl.querySelectorAll("optgroup:not([data-web-rock-wave]):not([data-web-genre-group])")).forEach((group, index) => {
     if (labels.styleGroups?.[index]) group.label = labels.styleGroups[index];
   });
   updateBpmOptionsForSelectedStyle({ resetInvalid: false });
@@ -39573,6 +39653,10 @@ function recordingIdentityKeys(track = {}) {
   if (/^[a-z]{2}[a-z0-9]{3}\d{7}$/i.test(isrc)) keys.push(normalize(`__recording_isrc__${isrc}`));
   const mbid = String(track.recordingMusicBrainzId || "");
   if (/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(mbid)) keys.push(normalize(`__recording_mbid__${mbid}`));
+  if (webGenreStyle(track.style)) {
+    const id = reviewedCatalogRecording(track)?.recordingId || portableCatalogRecordingId(track.recordingId);
+    if (id) keys.push(normalize(`__recording_provider__${id}`));
+  }
   return keys;
 }
 
@@ -52431,6 +52515,8 @@ function familyOf(style) {
 }
 
 function styleFamilyLabel(style = "") {
+  const genre = webGenreStyle(normalize(style || ""));
+  if (genre) return familyLabelByValue(genre.family || genre.universe);
   const family = familyOf(normalize(style || ""));
   const labels = {
     psytrance: "Psytrance",
@@ -62365,13 +62451,25 @@ function catalogTrackRecordingIds(track = {}) {
   ].map(portableCatalogRecordingId).filter(Boolean))];
 }
 
+function reviewedCrossStyleCatalogMembership(track, preferred) {
+  return Boolean(track?.style && preferred?.style && track.style !== preferred.style &&
+    reviewedCatalogRecording(track) &&
+    (webGenreStyle(track.style) || (webGenreStyle(preferred.style) && reviewedCatalogRecording(preferred))));
+}
+
 function retainAlternateCatalogRecording(track, preferred) {
   const recordingId = catalogTrackRecordingIds(track)[0];
-  if (!recordingId || catalogTrackRecordingIds(preferred).includes(recordingId)) return;
+  const styleMembership = reviewedCrossStyleCatalogMembership(track, preferred);
+  if (!recordingId || (!styleMembership && catalogTrackRecordingIds(preferred).includes(recordingId))) return;
   const key = recommendationTrackKey(track);
   const alternatives = alternateCatalogRecordings.get(key) || new Map();
   alternatives.set(`${track.style}:${recordingId}`, track);
   alternateCatalogRecordings.set(key, alternatives);
+  if (styleMembership) {
+    const memberships = reviewedCatalogMembershipsByStyle.get(track.style) || new Map();
+    memberships.set(`${key}:${recordingId}`, track);
+    reviewedCatalogMembershipsByStyle.set(track.style, memberships);
+  }
 }
 
 function findCatalogReplayTrack(entry) {
@@ -70974,12 +71072,42 @@ function configureWebRockWaveDiscovery() {
   styleEl.insertBefore(group, styleEl.querySelector("optgroup"));
   SWIPE_DISCOVERY_STYLE_DECK.splice(2, 0, "rock", "alternative_rock", "indie_rock", "punk", "new_wave");
   if (discoverGenreBrowser) discoverGenreBrowser.hidden = false;
-  mountDiscoverStyleShortcuts();
+}
+
+function configureWebGenreDiscovery() {
+  if (!isWebVisualRefreshEnabled() || !styleEl || !WEB_GENRE_GROUPS.length ||
+      styleEl.querySelector("[data-web-genre-group]")) return;
+  for (const definition of WEB_GENRE_GROUPS) {
+    const group = document.createElement("optgroup");
+    group.dataset.webGenreGroup = definition.id;
+    group.label = definition.labels[currentLanguage] || definition.labels.pt;
+    for (const genre of definition.styles) {
+      const { id, labels, descriptions, aliases = [], catalogPath } = genre;
+      if (Object.hasOwn(STYLE_TO_FAMILY, id) || Object.hasOwn(STYLE_BPM_RULES, id)) continue;
+      STYLE_TO_FAMILY[id] = genre.family || genre.universe;
+      STYLE_BPM_RULES[id] = { min: 0, max: 300 };
+      STYLE_SEARCH_TERMS[id] = labels.en.toLowerCase();
+      REVIEWED_STYLE_CATALOG_PATHS[id] = catalogPath;
+      for (const alias of aliases) {
+        for (const key of [normalize(alias), normalize(alias).replaceAll(" ", ""), normalize(alias).replaceAll(" ", "_")]) {
+          if (!DATASET_STYLE_ALIASES[key] || DATASET_STYLE_ALIASES[key] === id) DATASET_STYLE_ALIASES[key] = id;
+        }
+      }
+      for (const [language, description] of Object.entries(descriptions)) STYLE_HUMAN_INFO[language][id] = description;
+      const option = document.createElement("option");
+      option.value = id;
+      option.textContent = labels[currentLanguage] || labels.pt;
+      group.append(option);
+    }
+    if (group.children.length) styleEl.append(group);
+  }
 }
 
 async function bootSonicSearch() {
   if (freshTestResetPending) return;
   configureWebRockWaveDiscovery();
+  configureWebGenreDiscovery();
+  if (!isNativeAppRuntime() && !isAppStoreRuntimeMode()) mountDiscoverStyleShortcuts();
   loadDynamicCatalogCache();
   void loadAuthorizedPreviewCatalog();
   void ensureOpeningRotationSlot();

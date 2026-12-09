@@ -1,9 +1,9 @@
 (function (root) {
   "use strict";
   const copy = {
-    pt: { title: "Estilos e subgêneros", hint: "Escolha uma direção para a próxima faixa.", search: "Buscar estilo ou subgênero", placeholder: "Ex.: House, Forest Psy", category: "Gênero", all: "Todos os gêneros", empty: "Nenhum estilo encontrado. Tente outra busca ou gênero.", clear: "Limpar", failed: "Não foi possível buscar a próxima faixa. Tente novamente.", count: (n, total) => `${n} de ${total} estilos`, selected: name => `Selecionado: ${name}` },
-    en: { title: "Styles and subgenres", hint: "Choose a direction for your next track.", search: "Search styles and subgenres", placeholder: "E.g. House, Forest Psy", category: "Genre", all: "All genres", empty: "No styles found. Try another search or genre.", clear: "Clear", failed: "Could not find the next track. Please try again.", count: (n, total) => `${n} of ${total} styles`, selected: name => `Selected: ${name}` },
-    es: { title: "Estilos y subgéneros", hint: "Elige una dirección para la próxima pista.", search: "Buscar estilo o subgénero", placeholder: "Ej.: House, Forest Psy", category: "Género", all: "Todos los géneros", empty: "No se encontraron estilos. Prueba otra búsqueda o género.", clear: "Borrar", failed: "No se pudo buscar la próxima pista. Inténtalo de nuevo.", count: (n, total) => `${n} de ${total} estilos`, selected: name => `Seleccionado: ${name}` }
+    pt: { title: "Estilos e subgêneros", hint: "Escolha uma direção para a próxima faixa.", search: "Buscar estilo ou subgênero", placeholder: "Ex.: Hip-Hop, Reggae, House", category: "Gênero", all: "Todos os gêneros", empty: "Nenhum estilo encontrado. Tente outra busca ou gênero.", clear: "Limpar", failed: "Não foi possível buscar a próxima faixa. Tente novamente.", count: (n, total) => `${n} de ${total} estilos`, selected: name => `Selecionado: ${name}` },
+    en: { title: "Styles and subgenres", hint: "Choose a direction for your next track.", search: "Search styles and subgenres", placeholder: "E.g. Hip-Hop, Reggae, House", category: "Genre", all: "All genres", empty: "No styles found. Try another search or genre.", clear: "Clear", failed: "Could not find the next track. Please try again.", count: (n, total) => `${n} of ${total} styles`, selected: name => `Selected: ${name}` },
+    es: { title: "Estilos y subgéneros", hint: "Elige una dirección para la próxima pista.", search: "Buscar estilo o subgénero", placeholder: "Ej.: Hip-Hop, Reggae, House", category: "Género", all: "Todos los géneros", empty: "No se encontraron estilos. Prueba otra búsqueda o género.", clear: "Borrar", failed: "No se pudo buscar la próxima pista. Inténtalo de nuevo.", count: (n, total) => `${n} de ${total} estilos`, selected: name => `Seleccionado: ${name}` }
   };
   function webEnabled(doc = root.document) {
     const html = doc?.documentElement;
@@ -20,7 +20,7 @@
   }
   function readCatalog(select) {
     return Array.from(select?.querySelectorAll?.("optgroup") || []).map(group => ({
-      id: group.dataset.webRockWave ? "rock_wave" : group.querySelector("option")?.value || "",
+      id: group.dataset.webGenreGroup || (group.dataset.webRockWave ? "rock_wave" : group.querySelector("option")?.value || ""),
       name: group.label,
       element: group,
       options: Array.from(group.querySelectorAll("option")).filter(option => option.value)

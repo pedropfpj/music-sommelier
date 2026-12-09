@@ -1,6 +1,7 @@
 // Companion derived from frozen all-style harness 445db802b3ac79f90cecb69ea80b3e985214cc4407794dbb2a7d10931e74d7fc.
 // First delivery uses the real style shortcut; the following two use the neutral Another track control in the same context.
 import assert from 'node:assert/strict';
+import {assertStyleCatalogContract,isCompleteStyleSelection} from './style-catalog-contract.mjs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { lstat, readFile, writeFile, rename, mkdir } from 'node:fs/promises';
@@ -96,7 +97,7 @@ async function verifyAssets({ final = false } = {}) {
     await anonymous.body?.cancel();
   }
   const html=expectedAsset('index.html').toString();
-  for (const file of ['index.html','app.min.js','styles.min.css','catalog-runtime.min.js','discovery-experience.js','discovery-experience.css','data/runtime-catalog-v1/manifest.json']) {
+  for (const file of ['index.html','app.min.js','styles.min.css','catalog-runtime.min.js','discovery-experience.js','discovery-experience.css','web-genres.js','web-style-picker.js','data/runtime-catalog-v1/manifest.json']) {
     const assetRef=[...html.matchAll(/(?:src|href)="([^"]+)"/g)].map(match=>match[1]).find(value=>value.split('?')[0]===file);
     const asset = new URL(file==='index.html' ? '/' : assetRef || '/'+file+'?v='+build,origin);
     const response = await fetch(asset, {
@@ -755,7 +756,7 @@ async function resumePassed(attempts) {
 
 try {
   await verifyAssets();
-  assert.equal(manifestStyles.length,180,'The committed manifest must expose all 180 styles.');
+  assertStyleCatalogContract(manifestStyles,'The committed manifest must preserve every legacy style and configured web genre');
   if(mode==='preview') assert.match(deployment||'',/^dpl_[A-Za-z0-9]+$/,'Identify the protected Vercel deployment from its receipt');
   const browser=await engine.launch(webkitRun?{headless:true}:chromiumOptions);
   try {

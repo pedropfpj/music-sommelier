@@ -1,0 +1,4592 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-09T13:16:20.880Z",
+  "source": "web_genres_reviewed_20261209",
+  "mode": "collect",
+  "minimumArtists": 6,
+  "targetArtists": 10,
+  "targetTracks": 24,
+  "maximumPlaylistCandidates": 60,
+  "maximumTracksPerArtistId": 2,
+  "previewConcurrency": 3,
+  "lookupsPerMinuteLimit": 18,
+  "browserPlaybackVerified": false,
+  "styles": {
+    "hip_hop": {
+      "universe": "hip_hop_rap",
+      "evidenceUrl": "https://music.apple.com/us/playlist/east-coast-hip-hop-essentials/pl.60f0ddb0b1ca423d9c30b5aa8f9d5f94",
+      "playlistName": "East Coast Hip-Hop Essentials",
+      "playlistAuthor": "Apple Music Hip-Hop",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:22.612Z",
+      "htmlSha256": "7f5feabb1d22925fec233c8398d25c0099aa290e7df0016a1868219bb01d7c44",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:204669559",
+          "artist": "The Notorious B.I.G.",
+          "song": "Juicy (2005 Remaster)",
+          "bytes": 1062366,
+          "decodedSeconds": 30.013991
+        },
+        {
+          "recordingId": "apple_music:1440935355",
+          "artist": "JAŸ-Z",
+          "song": "Izzo (H.O.V.A.)",
+          "bytes": 994076,
+          "decodedSeconds": 30.004989
+        },
+        {
+          "recordingId": "apple_music:1683183630",
+          "artist": "Cam'ron",
+          "song": "Hey Ma (feat. Juelz Santana, Freekey Zekey & Toya)",
+          "bytes": 982406,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:253531421",
+          "artist": "Big Punisher",
+          "song": "Still Not a Player (feat. Joe) [Radio Version]",
+          "bytes": 1014707,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1442880762",
+          "artist": "Beanie Sigel & Freeway",
+          "song": "Roc the Mic",
+          "bytes": 1029345,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1436069198",
+          "artist": "DMX",
+          "song": "Party Up",
+          "bytes": 1037596,
+          "decodedSeconds": 30.007982
+        },
+        {
+          "recordingId": "apple_music:1440841857",
+          "artist": "50 Cent",
+          "song": "In da Club",
+          "bytes": 1023294,
+          "decodedSeconds": 30.015692
+        },
+        {
+          "recordingId": "apple_music:268498533",
+          "artist": "Busta Rhymes",
+          "song": "Woo Hah!! Got You All in Check",
+          "bytes": 1014928,
+          "decodedSeconds": 30.010998
+        },
+        {
+          "recordingId": "apple_music:255345554",
+          "artist": "Mobb Deep",
+          "song": "Shook Ones, Pt. II",
+          "bytes": 984075,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:269843734",
+          "artist": "Wu-Tang Clan",
+          "song": "C.R.E.A.M. (Cash Rules Everything Around Me)",
+          "bytes": 1023931,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1440846436",
+          "artist": "Gang Starr",
+          "song": "Mass Appeal",
+          "bytes": 1004168,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:662324539",
+          "artist": "Nas",
+          "song": "N.Y. State of Mind",
+          "bytes": 973606,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:171028516",
+          "artist": "Big L",
+          "song": "Put It On",
+          "bytes": 993192,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:80981097",
+          "artist": "Shyne Featuring Barrington Levy",
+          "song": "Bad Boyz",
+          "bytes": 1017299,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1440912354",
+          "artist": "Beastie Boys",
+          "song": "No Sleep Till Brooklyn",
+          "bytes": 1027852,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:365215617",
+          "artist": "Lord Tariq & Peter Gunz",
+          "song": "Déjà Vu (Uptown Baby)",
+          "bytes": 1011064,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:57708473",
+          "artist": "Black Moon",
+          "song": "I Got Cha Opin' (Remix)",
+          "bytes": 1018709,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:298544174",
+          "artist": "Camp Lo",
+          "song": "Luchini - This Is It",
+          "bytes": 1025397,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1444061736",
+          "artist": "LL COOL J",
+          "song": "Loungin (Who Do Ya Luv) [Remix]",
+          "bytes": 1082267,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:481488008",
+          "artist": "A$AP Rocky",
+          "song": "Peso",
+          "bytes": 974344,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1604630329",
+          "artist": "Naughty By Nature",
+          "song": "O.P.P",
+          "bytes": 983100,
+          "decodedSeconds": 30.01542
+        },
+        {
+          "recordingId": "apple_music:1440800956",
+          "artist": "Black Star",
+          "song": "Respiration (feat. Common)",
+          "bytes": 1002348,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:59389711",
+          "artist": "Grandmaster Flash & The Furious Five",
+          "song": "The Message",
+          "bytes": 1063387,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:281701718",
+          "artist": "Fugees",
+          "song": "Ready or Not",
+          "bytes": 1008739,
+          "decodedSeconds": 30.01898
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/hip-hop-genre-reviewed-20261209.json"
+    },
+    "rap_brasileiro": {
+      "universe": "hip_hop_rap",
+      "evidenceUrl": "https://music.apple.com/br/playlist/hip-hop-nacional-essenciais/pl.7b0c6b5477194aaa9984b47497f8c03e",
+      "playlistName": "Hip-hop nacional: essenciais",
+      "playlistAuthor": "Apple Music: hip-hop/rap",
+      "playlistTracks": 95,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:23.382Z",
+      "htmlSha256": "f0f2d4bc8be3a13ff3515ca7dc482bfb3a6b45a39bf26c6c7f9fb13138428d9d",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:658363464",
+          "artist": "Edi Rock",
+          "song": "That's My Way (feat. Seu Jorge & Leon Mobley)",
+          "bytes": 1009018,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1690488568",
+          "artist": "Criolo",
+          "song": "Subirusdoistiozin",
+          "bytes": 987538,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:948954531",
+          "artist": "Haikaiss",
+          "song": "Sem Graça",
+          "bytes": 1030194,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1198315018",
+          "artist": "Racionais MC's",
+          "song": "Formula Mágica de Paz",
+          "bytes": 1029557,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1877100039",
+          "artist": "MV Bill",
+          "song": "Só Deus Pode Me Julgar",
+          "bytes": 1015556,
+          "decodedSeconds": 30.000544
+        },
+        {
+          "recordingId": "apple_music:1510761203",
+          "artist": "Sabotage",
+          "song": "No Brooklin (feat. Negra Li)",
+          "bytes": 1006032,
+          "decodedSeconds": 30.000544
+        },
+        {
+          "recordingId": "apple_music:1727459631",
+          "artist": "GOG",
+          "song": "Escrevo Demais (feat. DJ Caíque)",
+          "bytes": 1034887,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1478799578",
+          "artist": "BNegão & Seletores de Frequência",
+          "song": "Enxugando Gelo",
+          "bytes": 1082956,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1472141385",
+          "artist": "Emicida",
+          "song": "Eu Gosto Dela (feat. Cohen)",
+          "bytes": 1010483,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1715731253",
+          "artist": "Filipe Ret & Mãolee",
+          "song": "Neurótico de Guerra",
+          "bytes": 1001699,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1434496570",
+          "artist": "Rashid & Luccas Carlos",
+          "song": "Bilhete 2.0",
+          "bytes": 989606,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:977461040",
+          "artist": "Black Alien",
+          "song": "Como Eu Te Quero",
+          "bytes": 1069673,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1468456623",
+          "artist": "Z'África Brasil",
+          "song": "Mano Chega Aí",
+          "bytes": 1133477,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1105725320",
+          "artist": "RZO",
+          "song": "O Trem",
+          "bytes": 1037372,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1175121150",
+          "artist": "Rappin Hood",
+          "song": "Rap Du Bom",
+          "bytes": 1158725,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1488377879",
+          "artist": "FBC & Go Dassisti",
+          "song": "Se Eu Não Te Cantar",
+          "bytes": 990204,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1842386231",
+          "artist": "Matuê",
+          "song": "A Morte do Autotune",
+          "bytes": 993485,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1237370439",
+          "artist": "Rincon Sapiência",
+          "song": "A Volta pra Casa",
+          "bytes": 1017420,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1439659911",
+          "artist": "BK",
+          "song": "Planos (feat. Luccas Carlos)",
+          "bytes": 997057,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1819762675",
+          "artist": "Parteum",
+          "song": "A Bagunça Das Gavetas",
+          "bytes": 1038653,
+          "decodedSeconds": 30.010998
+        },
+        {
+          "recordingId": "apple_music:1520715185",
+          "artist": "Thaíde",
+          "song": "Corpo Fechado: #Livethaide35Anos",
+          "bytes": 1001997,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1840263086",
+          "artist": "Possemente Zulu",
+          "song": "Sou Negrão (feat. Rappin' Hood)",
+          "bytes": 1005689,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1838799199",
+          "artist": "Costa Gold & Teaga",
+          "song": "Doce Veneno",
+          "bytes": 1084134,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:533322819",
+          "artist": "Kamau",
+          "song": "Só",
+          "bytes": 1009170,
+          "decodedSeconds": 30.000454
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/rap-brasileiro-genre-reviewed-20261209.json"
+    },
+    "reggae": {
+      "universe": "reggae_dub",
+      "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+      "playlistName": "All Reggae",
+      "playlistAuthor": "Apple Music Reggae",
+      "playlistTracks": 130,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:24.753Z",
+      "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1763677616",
+          "artist": "Popcaan",
+          "song": "Comments",
+          "bytes": 1026693,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:6817878903",
+          "artist": "Chronic Law, Sheff G & CJTheChemist",
+          "song": "Whats Cooking",
+          "bytes": 992880,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:6765773912",
+          "artist": "Dre Island",
+          "song": "Never Had A Love",
+          "bytes": 1041864,
+          "decodedSeconds": 30.000544
+        },
+        {
+          "recordingId": "apple_music:1883150586",
+          "artist": "Feloni19 & Cash Code",
+          "song": "How Often",
+          "bytes": 1006612,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:6826362124",
+          "artist": "Valiant & DJ Mac",
+          "song": "Coverage",
+          "bytes": 990042,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1874409951",
+          "artist": "Jamal",
+          "song": "Money Fragrance",
+          "bytes": 1029046,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:6795205884",
+          "artist": "Drej & Stonebwoy",
+          "song": "Trouble (She Hate Men)",
+          "bytes": 981539,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:6820940299",
+          "artist": "DJ Mac, CrashDummy & Adofo",
+          "song": "Yes Sah",
+          "bytes": 970833,
+          "decodedSeconds": 30.02059
+        },
+        {
+          "recordingId": "apple_music:6809929067",
+          "artist": "Pablo YG",
+          "song": "Competition",
+          "bytes": 1020908,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1847992612",
+          "artist": "Dave & Tems",
+          "song": "Raindance",
+          "bytes": 1012789,
+          "decodedSeconds": 30.007982
+        },
+        {
+          "recordingId": "apple_music:6779760055",
+          "artist": "Teejay",
+          "song": "Force",
+          "bytes": 993113,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:6788430839",
+          "artist": "Malie Donn",
+          "song": "Opps Song",
+          "bytes": 1037030,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:6805114894",
+          "artist": "Armanii & Weekday",
+          "song": "PROPERTY TAX",
+          "bytes": 1002517,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:6825905994",
+          "artist": "Tano & Christo",
+          "song": "Panco Lane",
+          "bytes": 1062371,
+          "decodedSeconds": 30.000544
+        },
+        {
+          "recordingId": "apple_music:6807996735",
+          "artist": "Ragga Twins & Tippa Irie",
+          "song": "Fed Up",
+          "bytes": 981949,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:6764348375",
+          "artist": "Busy Signal, Kenny Haiti & Crawba Genius",
+          "song": "Wet Remix",
+          "bytes": 960237,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1889578888",
+          "artist": "Silk Boss & Quada",
+          "song": "Streets Love No Body",
+          "bytes": 988538,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1867894003",
+          "artist": "450 & CJTheChemist",
+          "song": "Self Worth",
+          "bytes": 1016727,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:6811965790",
+          "artist": "Kardinal Offishall & NESTA",
+          "song": "My Brother's Keeper (Part 2)",
+          "bytes": 977484,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1884413372",
+          "artist": "Buju Banton",
+          "song": "Dirty Games",
+          "bytes": 995092,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:6805259090",
+          "artist": "DRAGGA",
+          "song": "Screen Share",
+          "bytes": 992506,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:6781407040",
+          "artist": "SQUASH & Sky Bad",
+          "song": "Choppa Lessons",
+          "bytes": 970785,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:6816072321",
+          "artist": "Lila Iké",
+          "song": "What It Feels Like",
+          "bytes": 1006904,
+          "decodedSeconds": 30.000544
+        },
+        {
+          "recordingId": "apple_music:1845437598",
+          "artist": "Skippa",
+          "song": "Currency",
+          "bytes": 1020701,
+          "decodedSeconds": 30.000454
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/reggae-genre-reviewed-20261209.json"
+    },
+    "roots_reggae": {
+      "universe": "reggae_dub",
+      "evidenceUrl": "https://music.apple.com/us/playlist/roots-reggae-essentials/pl.1d0fca04f02349df8825a25d462db96a",
+      "playlistName": "Roots Reggae Essentials",
+      "playlistAuthor": "Apple Music Reggae",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:25.517Z",
+      "htmlSha256": "8648ca0d68f7c3f14ec11dd905b3505f22e7f5de461063713724e5c07c8643f1",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1535475639",
+          "artist": "Jimmy Cliff",
+          "song": "You Can Get It If You Really Want",
+          "bytes": 1122103,
+          "decodedSeconds": 30.021995
+        },
+        {
+          "recordingId": "apple_music:1436091624",
+          "artist": "Burning Spear",
+          "song": "Marcus Garvey",
+          "bytes": 1049586,
+          "decodedSeconds": 30.017687
+        },
+        {
+          "recordingId": "apple_music:1629115765",
+          "artist": "Bob Marley & The Wailers",
+          "song": "One Love / People Get Ready (Medley)",
+          "bytes": 1154582,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1328943341",
+          "artist": "Ini Kamoze",
+          "song": "Wings with Me (2017 Remastered Version)",
+          "bytes": 1060090,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:309141882",
+          "artist": "Dennis Brown",
+          "song": "Here I Come",
+          "bytes": 950763,
+          "decodedSeconds": 30.002993
+        },
+        {
+          "recordingId": "apple_music:1048475861",
+          "artist": "Steel Pulse",
+          "song": "Your House",
+          "bytes": 1141756,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:441234864",
+          "artist": "Peter Tosh",
+          "song": "Legalize It",
+          "bytes": 1054706,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1436132848",
+          "artist": "Third World",
+          "song": "1865 (96º In the Shade)",
+          "bytes": 1015578,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:540227105",
+          "artist": "Black Uhuru",
+          "song": "Guess Who's Coming to Dinner",
+          "bytes": 1001347,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1442853418",
+          "artist": "Toots & The Maytals",
+          "song": "Pressure Drop",
+          "bytes": 1091323,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1434879982",
+          "artist": "Bunny Wailer",
+          "song": "Dream Land",
+          "bytes": 994083,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1565907703",
+          "artist": "Culture",
+          "song": "Zion Gate",
+          "bytes": 1157692,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:1230095104",
+          "artist": "The Congos",
+          "song": "Fisherman",
+          "bytes": 1003658,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:724591545",
+          "artist": "Johnny Clarke",
+          "song": "Declaration of Rights",
+          "bytes": 1027964,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1469584945",
+          "artist": "Max Romeo & The Upsetters",
+          "song": "Chase The Devil",
+          "bytes": 1015706,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1799104635",
+          "artist": "Wailing Souls",
+          "song": "Jah Jah Give Us Life to Live",
+          "bytes": 1054367,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:355934764",
+          "artist": "Junior Byles",
+          "song": "Fade Away",
+          "bytes": 1108592,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1718314976",
+          "artist": "Jacob Miller",
+          "song": "Tenement Yard",
+          "bytes": 1051493,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:250998151",
+          "artist": "Aswad",
+          "song": "African Children",
+          "bytes": 1037067,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:302862334",
+          "artist": "Linval Thompson",
+          "song": "I Love Marijuana",
+          "bytes": 1010040,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1469576120",
+          "artist": "Gregory Isaacs",
+          "song": "Night Nurse",
+          "bytes": 1020045,
+          "decodedSeconds": 30.009705
+        },
+        {
+          "recordingId": "apple_music:1566297212",
+          "artist": "Rita Marley",
+          "song": "One Draw",
+          "bytes": 1132654,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1656325546",
+          "artist": "The Melodians",
+          "song": "Rivers Of Babylon",
+          "bytes": 1085187,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1799748752",
+          "artist": "Mighty Diamonds",
+          "song": "I Need a Roof",
+          "bytes": 1047320,
+          "decodedSeconds": 30.000181
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/roots-reggae-genre-reviewed-20261209.json"
+    },
+    "dub": {
+      "universe": "reggae_dub",
+      "evidenceUrl": "https://music.apple.com/us/playlist/dub-essentials/pl.670df4df61b24072a35d436b4babe34b",
+      "playlistName": "Dub Essentials",
+      "playlistAuthor": "Apple Music Reggae",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:25.976Z",
+      "htmlSha256": "463de758dfdb755e7c58b0b761c97946962830be09457e45b9353ed612ab8516",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1533707872",
+          "artist": "Augustus Pablo",
+          "song": "King Tubby's Meets Rockers Uptown",
+          "bytes": 1163006,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1444112803",
+          "artist": "Aswad",
+          "song": "Dub Fire",
+          "bytes": 1017797,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:787445838",
+          "artist": "King Tubby & The Aggrovators",
+          "song": "Move Out of Babylon Dub",
+          "bytes": 1065720,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:274769117",
+          "artist": "Lee \"Scratch\" Perry",
+          "song": "Return of the Super Ape",
+          "bytes": 1045200,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:327626074",
+          "artist": "Scientist",
+          "song": "Drum Song Dub",
+          "bytes": 1013147,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:76971731",
+          "artist": "Wailers",
+          "song": "Concrete Jungle Dub",
+          "bytes": 1109799,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:319432718",
+          "artist": "The Upsetters",
+          "song": "Blackboard Jungle Dub (Ver.1)",
+          "bytes": 1178648,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:478025870",
+          "artist": "Ras Michael",
+          "song": "None of Jah Jah Children No Cry",
+          "bytes": 1150406,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:293017321",
+          "artist": "Tappa Zukie",
+          "song": "Dub M.P.L.A.",
+          "bytes": 1049026,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1048475863",
+          "artist": "Steel Pulse",
+          "song": "Dub Marcus Say",
+          "bytes": 1139005,
+          "decodedSeconds": 30.01941
+        },
+        {
+          "recordingId": "apple_music:1172360276",
+          "artist": "Keith Hudson",
+          "song": "Depth Charge",
+          "bytes": 992822,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:318385021",
+          "artist": "Burning Spear",
+          "song": "Dub Him",
+          "bytes": 1005351,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1101802279",
+          "artist": "Roots Radics",
+          "song": "Your Teeth in My Neck",
+          "bytes": 1066502,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:894288915",
+          "artist": "Niney the Observer",
+          "song": "Fittest of the Dub Fittest",
+          "bytes": 1160061,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:44124280",
+          "artist": "Mad Professor",
+          "song": "Beyond the Realms of Dub",
+          "bytes": 1051272,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:44383352",
+          "artist": "Sly & Robbie",
+          "song": "Burial Dub",
+          "bytes": 1124484,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1165105359",
+          "artist": "Yabby You",
+          "song": "Beware",
+          "bytes": 984826,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1439727328",
+          "artist": "Black Uhuru",
+          "song": "Dub You Haffe Dub",
+          "bytes": 1168861,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:383520211",
+          "artist": "Prince Jammy",
+          "song": "War In the Asteroid Belt",
+          "bytes": 1017984,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:285308133",
+          "artist": "Joe Gibbs & The Professionals",
+          "song": "Chapter 3",
+          "bytes": 1083084,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:441916729",
+          "artist": "Peter Tosh",
+          "song": "Vampires (Dub Version)",
+          "bytes": 958783,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1713851659",
+          "artist": "The Aggrovators, King Tubby & Johnny Clarke",
+          "song": "A Ruffer Dub",
+          "bytes": 1017039,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1520131523",
+          "artist": "Herman Chin Loy",
+          "song": "Heavy Duty",
+          "bytes": 1005576,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1452860241",
+          "artist": "Bob Marley & The Wailers",
+          "song": "Roots, Rock, Dub (Single Dub Mix)",
+          "bytes": 1095488,
+          "decodedSeconds": 30.000454
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/dub-genre-reviewed-20261209.json"
+    },
+    "dancehall": {
+      "universe": "reggae_dub",
+      "evidenceUrl": "https://music.apple.com/us/playlist/dancehall-essentials/pl.6f6a3b3ea84140d2accad4e8cba793e4",
+      "playlistName": "Dancehall Essentials",
+      "playlistAuthor": "Apple Music Reggae",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:26.783Z",
+      "htmlSha256": "9ce5a8bfdb2cb57505d618cfd56cb57fc226b6893f9a519478063d8978eafdce",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1228295893",
+          "artist": "Sean Paul",
+          "song": "Get Busy",
+          "bytes": 1009505,
+          "decodedSeconds": 30.017778
+        },
+        {
+          "recordingId": "apple_music:1556314018",
+          "artist": "Vybz Kartel",
+          "song": "Clarks (feat. Popcaan & Gaza Slim) [2017 Remastered]",
+          "bytes": 1049713,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:309129197",
+          "artist": "Lady Saw",
+          "song": "Sycamore Tree",
+          "bytes": 989570,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:921538446",
+          "artist": "Wayne Wonder",
+          "song": "No Letting Go",
+          "bytes": 995856,
+          "decodedSeconds": 30.018866
+        },
+        {
+          "recordingId": "apple_music:1422654002",
+          "artist": "Buju Banton",
+          "song": "Champion",
+          "bytes": 1006515,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1440921938",
+          "artist": "Chaka Demus & Pliers",
+          "song": "Murder She Wrote",
+          "bytes": 990999,
+          "decodedSeconds": 30.013991
+        },
+        {
+          "recordingId": "apple_music:974824495",
+          "artist": "Elephant Man",
+          "song": "Pon De River Pon De Bank",
+          "bytes": 1030134,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1308913982",
+          "artist": "Shabba Ranks",
+          "song": "Trailor Load a Girls",
+          "bytes": 990238,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:779668902",
+          "artist": "Mr. Vegas",
+          "song": "Heads High",
+          "bytes": 1058297,
+          "decodedSeconds": 30.013991
+        },
+        {
+          "recordingId": "apple_music:306344702",
+          "artist": "Mavado",
+          "song": "So Special",
+          "bytes": 1012063,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1023407840",
+          "artist": "Serani",
+          "song": "No Games",
+          "bytes": 1059649,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1721037651",
+          "artist": "Konshens",
+          "song": "Bruk off Yuh Back",
+          "bytes": 1028752,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:309084060",
+          "artist": "Beenie Man",
+          "song": "Who Am I",
+          "bytes": 1008523,
+          "decodedSeconds": 30.013991
+        },
+        {
+          "recordingId": "apple_music:1799638137",
+          "artist": "Sister Nancy",
+          "song": "Bam Bam",
+          "bytes": 1169781,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:355225897",
+          "artist": "Super Cat",
+          "song": "Boops",
+          "bytes": 1001367,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:309103462",
+          "artist": "Ninjaman",
+          "song": "Murder Dem",
+          "bytes": 984051,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1712950232",
+          "artist": "Original Koffee",
+          "song": "Toast",
+          "bytes": 1008781,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:383364324",
+          "artist": "Wayne Smith",
+          "song": "Under Me Sleng Teng",
+          "bytes": 1160975,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:989558323",
+          "artist": "Dexta Daps",
+          "song": "Shabba Madda Pot",
+          "bytes": 1004948,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:601853595",
+          "artist": "Tanto Metro & Devonte",
+          "song": "Everyone Falls In Love",
+          "bytes": 1007066,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1175099392",
+          "artist": "Yellowman",
+          "song": "Zungguzungguguzungguzeng",
+          "bytes": 1007231,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1230570462",
+          "artist": "General Degree",
+          "song": "Traffic Blocking",
+          "bytes": 986642,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:942626418",
+          "artist": "Spice",
+          "song": "So Mi Like It",
+          "bytes": 1006720,
+          "decodedSeconds": 30.018957
+        },
+        {
+          "recordingId": "apple_music:512983919",
+          "artist": "Admiral Bailey",
+          "song": "Punnany",
+          "bytes": 1003681,
+          "decodedSeconds": 30.000454
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/dancehall-genre-reviewed-20261209.json"
+    },
+    "pop": {
+      "universe": "pop",
+      "evidenceUrl": "https://music.apple.com/us/playlist/pop-hits-2024/pl.f2ced88c99434a1785a2e343c7e116da",
+      "playlistName": "Pop Hits: 2024",
+      "playlistAuthor": "Apple Music Pop",
+      "playlistTracks": 50,
+      "candidates": 50,
+      "checkedAt": "2026-12-09T13:12:27.540Z",
+      "htmlSha256": "fd9d51eceeb4b54a30117816584aadc4a94aa01145b79f2cbdd2631a0935097b",
+      "metadataEligible": 50,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1691699836",
+          "artist": "Teddy Swims",
+          "song": "Lose Control",
+          "bytes": 1033859,
+          "decodedSeconds": 30.016984
+        },
+        {
+          "recordingId": "apple_music:1740212434",
+          "artist": "Sabrina Carpenter",
+          "song": "Espresso",
+          "bytes": 1088176,
+          "decodedSeconds": 30.001995
+        },
+        {
+          "recordingId": "apple_music:1739659142",
+          "artist": "Billie Eilish",
+          "song": "BIRDS OF A FEATHER",
+          "bytes": 998447,
+          "decodedSeconds": 30.02
+        },
+        {
+          "recordingId": "apple_music:1762656732",
+          "artist": "Lady Gaga & Bruno Mars",
+          "song": "Die With A Smile",
+          "bytes": 994463,
+          "decodedSeconds": 30.008617
+        },
+        {
+          "recordingId": "apple_music:1724488124",
+          "artist": "Benson Boone",
+          "song": "Beautiful Things",
+          "bytes": 1025465,
+          "decodedSeconds": 30.015692
+        },
+        {
+          "recordingId": "apple_music:6780708112",
+          "artist": "Tinashe",
+          "song": "Nasty",
+          "bytes": 1060460,
+          "decodedSeconds": 30.007982
+        },
+        {
+          "recordingId": "apple_music:1735414394",
+          "artist": "Hozier",
+          "song": "Too Sweet",
+          "bytes": 966890,
+          "decodedSeconds": 30.006621
+        },
+        {
+          "recordingId": "apple_music:1725878242",
+          "artist": "Ariana Grande",
+          "song": "we can't be friends (wait for your love)",
+          "bytes": 1026407,
+          "decodedSeconds": 30.021995
+        },
+        {
+          "recordingId": "apple_music:1760428041",
+          "artist": "Addison Rae",
+          "song": "Diet Pepsi",
+          "bytes": 1043508,
+          "decodedSeconds": 30.006531
+        },
+        {
+          "recordingId": "apple_music:1739080645",
+          "artist": "Charli xcx",
+          "song": "Apple",
+          "bytes": 1024747,
+          "decodedSeconds": 30.02068
+        },
+        {
+          "recordingId": "apple_music:1736268405",
+          "artist": "Taylor Swift",
+          "song": "I Can Do It With a Broken Heart",
+          "bytes": 972905,
+          "decodedSeconds": 30.015873
+        },
+        {
+          "recordingId": "apple_music:1773452221",
+          "artist": "ROSÉ & Bruno Mars",
+          "song": "APT.",
+          "bytes": 985830,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:1694860260",
+          "artist": "Troye Sivan",
+          "song": "One Of Your Girls",
+          "bytes": 1067162,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1737085899",
+          "artist": "Shaboozey",
+          "song": "A Bar Song (Tipsy)",
+          "bytes": 1036502,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1743054994",
+          "artist": "Gracie Abrams",
+          "song": "Close To You",
+          "bytes": 1073594,
+          "decodedSeconds": 30.010998
+        },
+        {
+          "recordingId": "apple_music:1766776983",
+          "artist": "Tate McRae",
+          "song": "It's ok I'm ok",
+          "bytes": 1019352,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1737497080",
+          "artist": "Chappell Roan",
+          "song": "Good Luck, Babe!",
+          "bytes": 1045936,
+          "decodedSeconds": 30.015873
+        },
+        {
+          "recordingId": "apple_music:1736025864",
+          "artist": "Remi Wolf",
+          "song": "Cinderella",
+          "bytes": 1029420,
+          "decodedSeconds": 30.021995
+        },
+        {
+          "recordingId": "apple_music:1734980428",
+          "artist": "Dua Lipa",
+          "song": "Training Season",
+          "bytes": 1011382,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1752536590",
+          "artist": "Post Malone",
+          "song": "I Had Some Help (feat. Morgan Wallen)",
+          "bytes": 992708,
+          "decodedSeconds": 30.001995
+        },
+        {
+          "recordingId": "apple_music:1732348414",
+          "artist": "SZA",
+          "song": "Saturn",
+          "bytes": 1150987,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1742301417",
+          "artist": "Clairo",
+          "song": "Sexy to Someone",
+          "bytes": 975893,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1733731157",
+          "artist": "The Marías",
+          "song": "No One Noticed",
+          "bytes": 1063450,
+          "decodedSeconds": 30.001995
+        },
+        {
+          "recordingId": "apple_music:1742275653",
+          "artist": "Myles Smith",
+          "song": "Stargazing",
+          "bytes": 1057470,
+          "decodedSeconds": 30.018957
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/pop-genre-reviewed-20261209.json"
+    },
+    "rnb": {
+      "universe": "rnb_soul_funk",
+      "evidenceUrl": "https://music.apple.com/us/playlist/90s-r-b-essentials/pl.5c7a6dfe62c647849e9679dae0b6b560",
+      "playlistName": "’90s R&B Essentials",
+      "playlistAuthor": "Apple Music ’90s",
+      "playlistTracks": 124,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:28.465Z",
+      "htmlSha256": "025f8521db45b9cd89cc4cb0e89e37d435043561baf1ceb70e31abe03700e6c1",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:81902612",
+          "artist": "Mark Morrison",
+          "song": "Return of the Mack",
+          "bytes": 1085338,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1816084644",
+          "artist": "Aaliyah",
+          "song": "One In A Million",
+          "bytes": 1047549,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:321975626",
+          "artist": "Tevin Campbell",
+          "song": "Can We Talk",
+          "bytes": 1081750,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1276760748",
+          "artist": "Lauryn Hill",
+          "song": "Doo Wop (That Thing)",
+          "bytes": 995469,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1440908981",
+          "artist": "Blackstreet",
+          "song": "No Diggity (feat. Dr. Dre & Queen Pen)",
+          "bytes": 986986,
+          "decodedSeconds": 30.006621
+        },
+        {
+          "recordingId": "apple_music:296334764",
+          "artist": "Destiny's Child",
+          "song": "Say My Name (#1's Edit)",
+          "bytes": 1007977,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1444078783",
+          "artist": "Mint Condition",
+          "song": "Breakin' My Heart (Pretty Brown Eyes)",
+          "bytes": 1060598,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:186215964",
+          "artist": "Mariah Carey",
+          "song": "Fantasy (feat. Ol' Dirty Bastard)",
+          "bytes": 1059468,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:278845473",
+          "artist": "USHER",
+          "song": "You Make Me Wanna...",
+          "bytes": 1069939,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:270246711",
+          "artist": "TLC",
+          "song": "Creep",
+          "bytes": 995478,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:283566866",
+          "artist": "Donell Jones",
+          "song": "U Know What's Up (feat. Lisa \"Left Eye\" Lopes)",
+          "bytes": 1023306,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:30372391",
+          "artist": "Keith Sweat",
+          "song": "Twisted",
+          "bytes": 988675,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:20913041",
+          "artist": "Brandy & Monica",
+          "song": "The Boy Is Mine",
+          "bytes": 1072979,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1442959466",
+          "artist": "Montell Jordan",
+          "song": "This Is How We Do It",
+          "bytes": 1177868,
+          "decodedSeconds": 30.00644
+        },
+        {
+          "recordingId": "apple_music:281701718",
+          "artist": "Fugees",
+          "song": "Ready or Not",
+          "bytes": 1008739,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:308873916",
+          "artist": "Maxwell",
+          "song": "Whenever Wherever Whatever (Remastered 2021)",
+          "bytes": 1089474,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1111653406",
+          "artist": "Ghost Town DJs",
+          "song": "My Boo (Hitman's Club Mix)",
+          "bytes": 1034219,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1440773598",
+          "artist": "Boyz II Men",
+          "song": "On Bended Knee",
+          "bytes": 1004341,
+          "decodedSeconds": 30.01288
+        },
+        {
+          "recordingId": "apple_music:251090698",
+          "artist": "Whitney Houston",
+          "song": "It's Not Right But It's Okay",
+          "bytes": 997738,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:266800348",
+          "artist": "SWV",
+          "song": "Right Here (Human Nature Radio Mix)",
+          "bytes": 1016058,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1440489006",
+          "artist": "K-Ci & JoJo",
+          "song": "All My Life",
+          "bytes": 1103593,
+          "decodedSeconds": 30.010998
+        },
+        {
+          "recordingId": "apple_music:157465470",
+          "artist": "Ginuwine",
+          "song": "Pony",
+          "bytes": 1102276,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:258595471",
+          "artist": "Next",
+          "song": "Too Close",
+          "bytes": 1007720,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:303183614",
+          "artist": "Joe",
+          "song": "I Wanna Know",
+          "bytes": 1047668,
+          "decodedSeconds": 30.01898
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/rnb-genre-reviewed-20261209.json"
+    },
+    "soul": {
+      "universe": "rnb_soul_funk",
+      "evidenceUrl": "https://music.apple.com/us/playlist/soul-singers-essentials/pl.07024a45d5714de0b8f4ca5bf9bad660",
+      "playlistName": "Soul Singers Essentials",
+      "playlistAuthor": "Apple Music Soul/Funk",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:29.445Z",
+      "htmlSha256": "21ddec5126cc39acec0d8e628cb4c1a4015ee1bcb670574bbd31e52920db27c2",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1067474759",
+          "artist": "Curtis Mayfield",
+          "song": "Move On Up (Single Edit)",
+          "bytes": 1054897,
+          "decodedSeconds": 30.012971
+        },
+        {
+          "recordingId": "apple_music:209416084",
+          "artist": "Nina Simone",
+          "song": "I Wish I Knew How It Would Feel to Be Free",
+          "bytes": 1124331,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:878000348",
+          "artist": "Aretha Franklin",
+          "song": "Respect",
+          "bytes": 1058210,
+          "decodedSeconds": 30.002993
+        },
+        {
+          "recordingId": "apple_music:995809798",
+          "artist": "Otis Redding",
+          "song": "(Sittin' On) The Dock of the Bay",
+          "bytes": 1174228,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:976362823",
+          "artist": "Al Green",
+          "song": "Let's Stay Together",
+          "bytes": 1017516,
+          "decodedSeconds": 30.009977
+        },
+        {
+          "recordingId": "apple_music:1426968395",
+          "artist": "James Brown",
+          "song": "Soul Power (Pt.1 / Single Version)",
+          "bytes": 1030407,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1437194915",
+          "artist": "Lyn Collins",
+          "song": "Think (About It)",
+          "bytes": 1036423,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:212580030",
+          "artist": "Sly & The Family Stone",
+          "song": "Thank You (Falettinme Be Mice Elf Agin) [Single Version]",
+          "bytes": 1010553,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1442944352",
+          "artist": "The Staple Singers",
+          "song": "I'll Take You There",
+          "bytes": 1018284,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1440808985",
+          "artist": "Stevie Wonder",
+          "song": "Superstition",
+          "bytes": 1169693,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1538081594",
+          "artist": "Marvin Gaye",
+          "song": "What's Going On",
+          "bytes": 1061329,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:731746792",
+          "artist": "Donny Hathaway",
+          "song": "Someday We'll All Be Free",
+          "bytes": 1047678,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:943204000",
+          "artist": "Gladys Knight & The Pips",
+          "song": "Midnight Train to Georgia",
+          "bytes": 1079482,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1074125636",
+          "artist": "Ann Peebles",
+          "song": "I Can't Stand the Rain",
+          "bytes": 1001232,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:293521573",
+          "artist": "Bill Withers",
+          "song": "Ain't No Sunshine",
+          "bytes": 1121231,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1444101111",
+          "artist": "Rufus",
+          "song": "Tell Me Something Good (feat. Chaka Khan)",
+          "bytes": 1100417,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:285172503",
+          "artist": "Bobby Womack & Peace",
+          "song": "Across 110th Street",
+          "bytes": 1149724,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:265640785",
+          "artist": "Sam & Dave",
+          "song": "Soul Man",
+          "bytes": 1128305,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1434921379",
+          "artist": "Etta James",
+          "song": "Tell Mama",
+          "bytes": 1156211,
+          "decodedSeconds": 30.017506
+        },
+        {
+          "recordingId": "apple_music:68210790",
+          "artist": "Ben E. King",
+          "song": "Stand By Me",
+          "bytes": 1076341,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:188249353",
+          "artist": "LaBelle",
+          "song": "Lady Marmalade",
+          "bytes": 1091371,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1456197570",
+          "artist": "Fontella Bass",
+          "song": "Rescue Me",
+          "bytes": 1138158,
+          "decodedSeconds": 30.02059
+        },
+        {
+          "recordingId": "apple_music:1485044242",
+          "artist": "Sharon Jones & The Dap-Kings",
+          "song": "100 Days, 100 Nights",
+          "bytes": 1036023,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1706859432",
+          "artist": "Freda Payne",
+          "song": "Band Of Gold (Single Mix)",
+          "bytes": 1103547,
+          "decodedSeconds": 30
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/soul-genre-reviewed-20261209.json"
+    },
+    "funk_soul": {
+      "universe": "rnb_soul_funk",
+      "evidenceUrl": "https://music.apple.com/us/playlist/funk-essentials/pl.d3a816dac5504f4fa364ccab8ba40061",
+      "playlistName": "Funk Essentials",
+      "playlistAuthor": "Apple Music Soul/Funk",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:30.181Z",
+      "htmlSha256": "ed646d90df7c5561fcf9da9e473d4751cbea3daffa8594335c823e7ced7ec0bf",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1434909266",
+          "artist": "Ohio Players",
+          "song": "Love Rollercoaster",
+          "bytes": 1040268,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1423294599",
+          "artist": "James Brown",
+          "song": "Get Up I Feel Like Being Like A Sex Machine, Pts. 1 & 2 (feat. The Original J.B.s)",
+          "bytes": 1132232,
+          "decodedSeconds": 30.02068
+        },
+        {
+          "recordingId": "apple_music:1048472613",
+          "artist": "Curtis Mayfield",
+          "song": "Superfly",
+          "bytes": 1097152,
+          "decodedSeconds": 30.006712
+        },
+        {
+          "recordingId": "apple_music:1434914315",
+          "artist": "Parliament",
+          "song": "Flash Light",
+          "bytes": 996015,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:260336471",
+          "artist": "Prince & The Revolution",
+          "song": "Kiss",
+          "bytes": 1058582,
+          "decodedSeconds": 30.015986
+        },
+        {
+          "recordingId": "apple_music:532975790",
+          "artist": "Earth, Wind & Fire",
+          "song": "Shining Star",
+          "bytes": 1166209,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:216555922",
+          "artist": "Sly & The Family Stone",
+          "song": "I Want to Take You Higher (Single Version)",
+          "bytes": 1063999,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1030447128",
+          "artist": "The Isley Brothers",
+          "song": "It's Your Thing",
+          "bytes": 1162812,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1440808985",
+          "artist": "Stevie Wonder",
+          "song": "Superstition",
+          "bytes": 1169693,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1442972077",
+          "artist": "The Commodores",
+          "song": "Brick House",
+          "bytes": 1119345,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:934216885",
+          "artist": "Aretha Franklin",
+          "song": "Rock Steady",
+          "bytes": 1071599,
+          "decodedSeconds": 30.004898
+        },
+        {
+          "recordingId": "apple_music:1202371162",
+          "artist": "War",
+          "song": "Low Rider",
+          "bytes": 1109112,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1442286486",
+          "artist": "Kool & The Gang",
+          "song": "Jungle Boogie",
+          "bytes": 1098773,
+          "decodedSeconds": 30.006712
+        },
+        {
+          "recordingId": "apple_music:1466279721",
+          "artist": "The J.B.'s",
+          "song": "Pass the Peas (Single Version)",
+          "bytes": 1062011,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1444101111",
+          "artist": "Rufus",
+          "song": "Tell Me Something Good (feat. Chaka Khan)",
+          "bytes": 1100417,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1443162305",
+          "artist": "George Clinton",
+          "song": "Atomic Dog",
+          "bytes": 1129484,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:332672898",
+          "artist": "Zapp & Roger",
+          "song": "More Bounce to the Ounce",
+          "bytes": 1056641,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1447440498",
+          "artist": "The Gap Band",
+          "song": "You Dropped a Bomb on Me",
+          "bytes": 1010929,
+          "decodedSeconds": 30.015873
+        },
+        {
+          "recordingId": "apple_music:1443854526",
+          "artist": "Cameo",
+          "song": "Word Up!",
+          "bytes": 1013915,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1440805217",
+          "artist": "Rick James",
+          "song": "Give It to Me Baby",
+          "bytes": 1011988,
+          "decodedSeconds": 30.006712
+        },
+        {
+          "recordingId": "apple_music:1444192365",
+          "artist": "Con Funk Shun",
+          "song": "Ffun",
+          "bytes": 1083312,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:300967827",
+          "artist": "Average White Band",
+          "song": "Pick Up the Pieces",
+          "bytes": 1146799,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:198226129",
+          "artist": "Wild Cherry",
+          "song": "Play That Funky Music",
+          "bytes": 976326,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1444088369",
+          "artist": "The Bar-Kays",
+          "song": "Too Hot to Stop, Pt. 1",
+          "bytes": 996247,
+          "decodedSeconds": 30.000454
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/funk-soul-genre-reviewed-20261209.json"
+    },
+    "mpb": {
+      "universe": "brazilian",
+      "evidenceUrl": "https://music.apple.com/br/playlist/mpb-essenciais/pl.cf1df0f00f9b4ad7be939d6b9552a160",
+      "playlistName": "MPB: essenciais",
+      "playlistAuthor": "Apple Music: MPB",
+      "playlistTracks": 99,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:30.731Z",
+      "htmlSha256": "ef58aa6ada2d45c25096c2b4148eb17170744336793b2b02343a3c7a931dbfa3",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1512221573",
+          "artist": "Marisa Monte",
+          "song": "Amor I Love You (2004 Digital Remaster)",
+          "bytes": 1004193,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:648699479",
+          "artist": "Roberto Carlos",
+          "song": "Detalhes (Versão Remasterizada)",
+          "bytes": 1046989,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1473446829",
+          "artist": "Lô Borges",
+          "song": "Um Girassol da Cor do Seu Cabelo",
+          "bytes": 1098457,
+          "decodedSeconds": 30.007982
+        },
+        {
+          "recordingId": "apple_music:458309550",
+          "artist": "Fagner",
+          "song": "Deslizes",
+          "bytes": 1111148,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1443927453",
+          "artist": "Luiz Melodia",
+          "song": "Pérola Negra",
+          "bytes": 1122849,
+          "decodedSeconds": 30.006621
+        },
+        {
+          "recordingId": "apple_music:1442841329",
+          "artist": "Gonzaguinha",
+          "song": "O Que É, O Que É",
+          "bytes": 1000913,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:1443845800",
+          "artist": "Jorge Ben Jor",
+          "song": "Balança Pema",
+          "bytes": 1007786,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1442845504",
+          "artist": "Chico Buarque",
+          "song": "Construção",
+          "bytes": 1019308,
+          "decodedSeconds": 30.017596
+        },
+        {
+          "recordingId": "apple_music:1442363120",
+          "artist": "Ivan Lins",
+          "song": "Bandeira Do Divino",
+          "bytes": 1060395,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1446675356",
+          "artist": "Vanusa",
+          "song": "Paralelas",
+          "bytes": 1156965,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1243671059",
+          "artist": "Odair José",
+          "song": "Nunca Mais",
+          "bytes": 1196400,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1424749007",
+          "artist": "Tim Maia",
+          "song": "Gostava Tanto De Você",
+          "bytes": 996348,
+          "decodedSeconds": 30.002993
+        },
+        {
+          "recordingId": "apple_music:477007805",
+          "artist": "Lenine",
+          "song": "Jack Soul Brasileiro",
+          "bytes": 1112028,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:677125862",
+          "artist": "Cazuza",
+          "song": "Codinome Beija-Flor",
+          "bytes": 987706,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:363736564",
+          "artist": "Ana Carolina",
+          "song": "Encostar na Tua",
+          "bytes": 993040,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:321823546",
+          "artist": "João Bosco",
+          "song": "Linha de Passe",
+          "bytes": 1161838,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1356313410",
+          "artist": "Belchior",
+          "song": "Medo de avião",
+          "bytes": 1008884,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:379541197",
+          "artist": "Moraes Moreira",
+          "song": "Lá Vem o Brasil Descendo a Ladeira",
+          "bytes": 1035757,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1442335320",
+          "artist": "Cássia Eller",
+          "song": "O Segundo Sol",
+          "bytes": 1121972,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:368008760",
+          "artist": "Elis Regina",
+          "song": "O Bêbado e a Equilibrista",
+          "bytes": 991811,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1443121992",
+          "artist": "Antônio Carlos Jobim & Nova Banda",
+          "song": "Luiza",
+          "bytes": 1014821,
+          "decodedSeconds": 30.00644
+        },
+        {
+          "recordingId": "apple_music:1442235055",
+          "artist": "Ney Matogrosso",
+          "song": "Homem Com H",
+          "bytes": 1111564,
+          "decodedSeconds": 30.009524
+        },
+        {
+          "recordingId": "apple_music:1513009662",
+          "artist": "Tribalistas",
+          "song": "Já Sei Namorar (2004 Digital Remaster)",
+          "bytes": 1142073,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:286636295",
+          "artist": "Zeca Baleiro",
+          "song": "Telegrama",
+          "bytes": 971964,
+          "decodedSeconds": 30
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/mpb-genre-reviewed-20261209.json"
+    },
+    "samba": {
+      "universe": "brazilian",
+      "evidenceUrl": "https://music.apple.com/br/playlist/samba-essenciais/pl.fe95bd8edf2843448a546baee73a2590",
+      "playlistName": "Samba: essenciais",
+      "playlistAuthor": "Apple Music: pagode e samba",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:31.386Z",
+      "htmlSha256": "47063353fcdd69f7fbaaf5cde45426952e3a58cacf8002ab3bb6b2992894952a",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:479472219",
+          "artist": "Beth Carvalho",
+          "song": "Da Melhor Qualidade",
+          "bytes": 1073308,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1442845751",
+          "artist": "Chico Buarque",
+          "song": "Samba de Orly",
+          "bytes": 994060,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1442268869",
+          "artist": "Clara Nunes",
+          "song": "Morena De Angola",
+          "bytes": 1040252,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1442685903",
+          "artist": "Alcione",
+          "song": "Não Deixe O Samba Morrer",
+          "bytes": 1064677,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:713581157",
+          "artist": "Dona Ivone Lara",
+          "song": "Cantei So Pra Distrair",
+          "bytes": 1132019,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1442294938",
+          "artist": "Xande de Pilares",
+          "song": "Clareou",
+          "bytes": 1152837,
+          "decodedSeconds": 30.008435
+        },
+        {
+          "recordingId": "apple_music:321805630",
+          "artist": "Paulinho da Viola",
+          "song": "Timoneiro",
+          "bytes": 1069603,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1454736120",
+          "artist": "João Nogueira",
+          "song": "Poder da Criação",
+          "bytes": 1140879,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:321826134",
+          "artist": "Os Originais do Samba",
+          "song": "Cadê Tereza (Mono)",
+          "bytes": 1031374,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1044290213",
+          "artist": "Fundo De Quintal",
+          "song": "O Show Tem Que Continuar",
+          "bytes": 1064859,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1062341484",
+          "artist": "Almir Guineto",
+          "song": "Conselho",
+          "bytes": 1146085,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1445041050",
+          "artist": "Diogo Nogueira",
+          "song": "Pé Na Areia",
+          "bytes": 1049922,
+          "decodedSeconds": 30.001995
+        },
+        {
+          "recordingId": "apple_music:1444042779",
+          "artist": "Cartola",
+          "song": "Preciso Me Encontrar",
+          "bytes": 1082846,
+          "decodedSeconds": 30.007982
+        },
+        {
+          "recordingId": "apple_music:1000436161",
+          "artist": "Candeia",
+          "song": "Pintura Sem Arte",
+          "bytes": 1172738,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:309824817",
+          "artist": "Elton Medeiros",
+          "song": "Chove e Não Molha",
+          "bytes": 1094716,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1062341567",
+          "artist": "Jorge Aragão",
+          "song": "Coisa de Pele",
+          "bytes": 1145245,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1731860105",
+          "artist": "Aroldo Santos",
+          "song": "Batida de Limão",
+          "bytes": 1050157,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:401873663",
+          "artist": "Luiz Carlos Da Vila",
+          "song": "O Sonho Não Acabou",
+          "bytes": 1081465,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:321825852",
+          "artist": "Ismael Silva",
+          "song": "Se Você Jurar/Para Me Livrar Do Mal",
+          "bytes": 1118340,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:402319791",
+          "artist": "Martinho da Vila",
+          "song": "Disritmia",
+          "bytes": 1070977,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1544752745",
+          "artist": "Janaína",
+          "song": "Sicrano E Beltrana",
+          "bytes": 991540,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:479475785",
+          "artist": "Simone",
+          "song": "O Amanhã",
+          "bytes": 1093332,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1619262363",
+          "artist": "Cristina Buarque",
+          "song": "Muito Embora Abandonado (feat. Velha Guarda da Portela)",
+          "bytes": 1066133,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:977415420",
+          "artist": "Moyseis Marques",
+          "song": "Nomes de Favela",
+          "bytes": 1071797,
+          "decodedSeconds": 30
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/samba-genre-reviewed-20261209.json"
+    },
+    "bossa_nova": {
+      "universe": "brazilian",
+      "evidenceUrl": "https://music.apple.com/us/playlist/bossa-nova-essentials/pl.0ba2b2f245a8436dba7b8120d8ade8c5",
+      "playlistName": "Bossa Nova Essentials",
+      "playlistAuthor": "Apple Music Jazz",
+      "playlistTracks": 91,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:32.175Z",
+      "htmlSha256": "32629a4cc58824c62a22f37a28823cd4e6a539f4d564a4149b4e3ef789d18278",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1639381802",
+          "artist": "João Gilberto",
+          "song": "Brigas, Nunca Mais",
+          "bytes": 1151841,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1693894735",
+          "artist": "Sérgio Mendes Trio",
+          "song": "So Nice",
+          "bytes": 1040249,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:272487248",
+          "artist": "Antônio Carlos Jobim",
+          "song": "A Felicidade",
+          "bytes": 1146705,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1617145408",
+          "artist": "Carlos Lyra",
+          "song": "Tem dó de Mim",
+          "bytes": 1070603,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1835731044",
+          "artist": "Chico Buarque & Quarteto Em Cy",
+          "song": "Carta Ao Tom 74",
+          "bytes": 1064516,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:1594500845",
+          "artist": "Marcos Valle",
+          "song": "Batucada Surgiu",
+          "bytes": 1068318,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1425192000",
+          "artist": "Roberto Menescal e Seu Conjunto",
+          "song": "Surfboard",
+          "bytes": 1177362,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1443541333",
+          "artist": "Baden Powell & Mauricio Einhorn",
+          "song": "Apelo",
+          "bytes": 1084795,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1469581300",
+          "artist": "Stan Getz & João Gilberto",
+          "song": "Desafinado (feat. Antônio Carlos Jobim) [Mono]",
+          "bytes": 1034715,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1598211420",
+          "artist": "Leny Andrade",
+          "song": "Se É Tarde Me Perdoa",
+          "bytes": 1058905,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1442276850",
+          "artist": "João Donato",
+          "song": "Muito à Vontade",
+          "bytes": 1115455,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:482347904",
+          "artist": "Os Ipanemas",
+          "song": "Se Chegou Assim",
+          "bytes": 1141613,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1443351193",
+          "artist": "Nara Leão",
+          "song": "Favela",
+          "bytes": 986495,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1521779423",
+          "artist": "Elizeth Cardoso",
+          "song": "Consolação",
+          "bytes": 997214,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:295052668",
+          "artist": "Nana Caymmi",
+          "song": "Rosa Morena",
+          "bytes": 988558,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1442562137",
+          "artist": "Os Cariocas",
+          "song": "Ela É Carioca",
+          "bytes": 998154,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1444036453",
+          "artist": "Sylvia Telles",
+          "song": "Você e Eu",
+          "bytes": 1003975,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1576786890",
+          "artist": "Sergio Mendes",
+          "song": "Sambinha Bossa Nova",
+          "bytes": 1128363,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1443395321",
+          "artist": "Doris Monteiro",
+          "song": "Palhaçada",
+          "bytes": 972940,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1441034269",
+          "artist": "Walter Wanderley",
+          "song": "Vivo Sonhando",
+          "bytes": 1051727,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1442257138",
+          "artist": "Edu Lobo",
+          "song": "Zambi (Live)",
+          "bytes": 996537,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1443195618",
+          "artist": "Astrud Gilberto",
+          "song": "Beach Samba (Bossa na praia)",
+          "bytes": 1185473,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1443873537",
+          "artist": "Wanda De Sah",
+          "song": "Ho Ba La La",
+          "bytes": 1170471,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1438040250",
+          "artist": "Tamba Trio",
+          "song": "Influência Do Jazz",
+          "bytes": 1009563,
+          "decodedSeconds": 30.000454
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/bossa-nova-genre-reviewed-20261209.json"
+    },
+    "forro": {
+      "universe": "brazilian",
+      "evidenceUrl": "https://music.apple.com/br/playlist/forr%C3%B3-essenciais/pl.dc75888ebd894839b8853b1a446ef188",
+      "playlistName": "Forró: essenciais",
+      "playlistAuthor": "Apple Music forró e piseiro",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:32.981Z",
+      "htmlSha256": "75415c96d6570610ea55c9609b2e27570d1d295d129abbbf6c69c607cd752395",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:321631504",
+          "artist": "Gonzagão",
+          "song": "Asa Branca",
+          "bytes": 1031832,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:321807415",
+          "artist": "Marinês e Sua Gente & Dominguinhos",
+          "song": "Forró Em Limoeiro",
+          "bytes": 1142769,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:358459594",
+          "artist": "Alceu Valença",
+          "song": "Forró Lunar",
+          "bytes": 1094556,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:479912417",
+          "artist": "Jackson do Pandeiro",
+          "song": "Chiclete Com Banana",
+          "bytes": 1070718,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:977460585",
+          "artist": "Falamansa",
+          "song": "Xote Da Alegria",
+          "bytes": 1114917,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:479490082",
+          "artist": "Fagner & Elba Ramalho",
+          "song": "Forró do Chic Tak",
+          "bytes": 1133295,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1496696024",
+          "artist": "Limão Com Mel",
+          "song": "De Janeiro a Janeiro",
+          "bytes": 1145679,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1442287665",
+          "artist": "Clara Nunes",
+          "song": "Feira De Mangaio",
+          "bytes": 1131386,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1357128107",
+          "artist": "Dorgival Dantas",
+          "song": "Tarde Demais",
+          "bytes": 1022304,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:433515925",
+          "artist": "Trio Nordestino",
+          "song": "Procurando Tu",
+          "bytes": 1118315,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:401629079",
+          "artist": "Os Tres do Nordeste",
+          "song": "É Proibido Cochilar",
+          "bytes": 1116510,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:156325130",
+          "artist": "Dominguinhos",
+          "song": "Meu Pajeú",
+          "bytes": 1092654,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:806221662",
+          "artist": "Mastruz Com Leite",
+          "song": "Sozinha",
+          "bytes": 1095974,
+          "decodedSeconds": 30.006531
+        },
+        {
+          "recordingId": "apple_music:1485608317",
+          "artist": "Calcinha Preta",
+          "song": "Dói, Dói (feat. Mano Walter)",
+          "bytes": 1004159,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1627778430",
+          "artist": "Mel Com Terra",
+          "song": "Vem Dançar Forró",
+          "bytes": 1030996,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:366798912",
+          "artist": "Banda Magnificos",
+          "song": "Frente a Frente",
+          "bytes": 1085331,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1497587984",
+          "artist": "Chico César",
+          "song": "Deus Me Proteja",
+          "bytes": 1014270,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:380227502",
+          "artist": "Zé Ramalho",
+          "song": "Banquete de Signos",
+          "bytes": 1124570,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:716255529",
+          "artist": "Frank Aguiar",
+          "song": "Morango do Nordeste",
+          "bytes": 1054740,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1063916382",
+          "artist": "Lucy Alves & Clã Brasil",
+          "song": "Sebastiana",
+          "bytes": 1032489,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:631916043",
+          "artist": "Quinteto Violado",
+          "song": "Que Nem Jiló",
+          "bytes": 1042611,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1436199166",
+          "artist": "Gabriel Diniz",
+          "song": "Jenifer",
+          "bytes": 1035659,
+          "decodedSeconds": 30.021995
+        },
+        {
+          "recordingId": "apple_music:1453240439",
+          "artist": "Cavaleiros do Forró",
+          "song": "Gelo na Balada (feat. Michel) [Ao Vivo]",
+          "bytes": 1086300,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1580977866",
+          "artist": "Elba Ramalho",
+          "song": "Jogo De Cintura",
+          "bytes": 1122932,
+          "decodedSeconds": 30.010998
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/forro-genre-reviewed-20261209.json"
+    },
+    "sertanejo": {
+      "universe": "brazilian",
+      "evidenceUrl": "https://music.apple.com/br/playlist/sertanejo-essenciais/pl.f9c9ad85804a4a82b1e4c6cd6eebd5f2",
+      "playlistName": "Sertanejo: essenciais",
+      "playlistAuthor": "Apple Music",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:33.477Z",
+      "htmlSha256": "be28b8b4d77da382b1d8e337e95cbaa085550aa85023564f15532be851da6642",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1528658722",
+          "artist": "Chitãozinho & Xororó",
+          "song": "Cowboy Do Asfalto",
+          "bytes": 1016770,
+          "decodedSeconds": 30.012789
+        },
+        {
+          "recordingId": "apple_music:416606248",
+          "artist": "Chrystian & Ralf",
+          "song": "Nova York",
+          "bytes": 1050180,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:307654338",
+          "artist": "Bruno & Marrone",
+          "song": "Por Um Minuto (Por un Minuto)",
+          "bytes": 1125854,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:325297018",
+          "artist": "Milionário & José Rico",
+          "song": "Estrada Da Vida",
+          "bytes": 1083469,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:74900860",
+          "artist": "Leandro and Leonardo",
+          "song": "Rumo a Goiânia",
+          "bytes": 1006924,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:719570250",
+          "artist": "Victor & Leo",
+          "song": "Na Linha do Tempo",
+          "bytes": 1003142,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:325159692",
+          "artist": "Daniel",
+          "song": "O Menino da Porteira",
+          "bytes": 996065,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1587388426",
+          "artist": "Fernando & Sorocaba",
+          "song": "Madri (Ao Vivo)",
+          "bytes": 1005846,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:321596989",
+          "artist": "Edson & Hudson",
+          "song": "Te Quero Pra Mim (It Matters to Me)",
+          "bytes": 1014532,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1442701800",
+          "artist": "Roberta Miranda",
+          "song": "Faz Amor Comigo",
+          "bytes": 1101368,
+          "decodedSeconds": 30.001995
+        },
+        {
+          "recordingId": "apple_music:879134148",
+          "artist": "Cristiano Araújo",
+          "song": "Cê Que Sabe",
+          "bytes": 1048140,
+          "decodedSeconds": 30.004989
+        },
+        {
+          "recordingId": "apple_music:1514716137",
+          "artist": "Trio Parada Dura",
+          "song": "Bobeou... A Gente Pimba",
+          "bytes": 1090439,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1087547337",
+          "artist": "Marília Mendonça",
+          "song": "Infiel (Ao Vivo)",
+          "bytes": 998852,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1299222473",
+          "artist": "Eduardo Costa",
+          "song": "Saudade",
+          "bytes": 1006581,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:315794029",
+          "artist": "João Bosco & Vinicius",
+          "song": "Chora, Me Liga (Ao vivo)",
+          "bytes": 1102709,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:713298885",
+          "artist": "João Mineiro & Marciano",
+          "song": "Tudo Passara",
+          "bytes": 1092385,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:368841428",
+          "artist": "Luan Santana",
+          "song": "Meteoro",
+          "bytes": 1057413,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1442357285",
+          "artist": "Maria Cecília & Rodolfo",
+          "song": "Você De Volta (Ao Vivo)",
+          "bytes": 1087650,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1579406445",
+          "artist": "Léo Magalhães",
+          "song": "Oi",
+          "bytes": 1064461,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1108446461",
+          "artist": "Naiara Azevedo",
+          "song": "50 Reais (feat. Maiara e Maraísa)",
+          "bytes": 1018995,
+          "decodedSeconds": 30.008435
+        },
+        {
+          "recordingId": "apple_music:592900179",
+          "artist": "César Menotti & Fabiano",
+          "song": "Não Era Eu (Ao Vivo)",
+          "bytes": 1095041,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:80838734",
+          "artist": "João Paulo & Daniel",
+          "song": "O Cheiro Dela",
+          "bytes": 989272,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:321699148",
+          "artist": "Gian & Giovani",
+          "song": "Vida Cigana (Ao Vivo)",
+          "bytes": 1034752,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1732339530",
+          "artist": "Chico Rey & Paraná",
+          "song": "Liguei Pra Dizer Que Te Amo (Acústico)",
+          "bytes": 999433,
+          "decodedSeconds": 30
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/sertanejo-genre-reviewed-20261209.json"
+    },
+    "reggaeton": {
+      "universe": "latin_caribbean",
+      "evidenceUrl": "https://music.apple.com/us/playlist/reggaet%C3%B3n-essentials/pl.6cfed0a93df843f9bb2b7c98a424bc52",
+      "playlistName": "Reggaetón Essentials",
+      "playlistAuthor": "Apple Music Urbano Latino",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:34.539Z",
+      "htmlSha256": "6b13e3f5c9eef2260c160d73b141e066b81a46bc638a32255ac89bcb75ba01ee",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:535880843",
+          "artist": "Tego Calderón",
+          "song": "Pa' Que Retozen",
+          "bytes": 1019406,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1467968831",
+          "artist": "Don Omar",
+          "song": "Dale Don Dale",
+          "bytes": 1153315,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1786000124",
+          "artist": "Daddy Yankee",
+          "song": "Gasolina",
+          "bytes": 1132384,
+          "decodedSeconds": 30.003447
+        },
+        {
+          "recordingId": "apple_music:1889327148",
+          "artist": "Héctor El Father",
+          "song": "Noche de Travesura",
+          "bytes": 1075456,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:1467933609",
+          "artist": "Wisin & Yandel",
+          "song": "Rakata",
+          "bytes": 1054792,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1368816792",
+          "artist": "J Balvin & Willy William",
+          "song": "Mi Gente",
+          "bytes": 1007464,
+          "decodedSeconds": 30.014422
+        },
+        {
+          "recordingId": "apple_music:1293625635",
+          "artist": "Ivy Queen",
+          "song": "Quiero Bailar",
+          "bytes": 1073791,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:6812173547",
+          "artist": "Angel y Khriz",
+          "song": "Ven Bailalo (Reggaeton Mix)",
+          "bytes": 1017559,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1269286851",
+          "artist": "Ozuna",
+          "song": "Dile Que Tú Me Quieres",
+          "bytes": 979524,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1572892722",
+          "artist": "Plan B",
+          "song": "Guatauba",
+          "bytes": 1058625,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:862710010",
+          "artist": "Zion & Lennox",
+          "song": "Yo Voy (feat. Daddy Yankee)",
+          "bytes": 994641,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1369095480",
+          "artist": "Nio García, Casper Mágico & Bad Bunny",
+          "song": "Te Boté (feat. Darell, Ozuna & Nicky Jam) [Remix]",
+          "bytes": 1001902,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:1377817652",
+          "artist": "Maluma",
+          "song": "Felices los 4",
+          "bytes": 1015590,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1622045634",
+          "artist": "Bad Bunny & Chencho Corleone",
+          "song": "Me Porto Bonito",
+          "bytes": 1023044,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1711483661",
+          "artist": "Wisin & Daddy Yankee",
+          "song": "Saoco",
+          "bytes": 972715,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1711485099",
+          "artist": "Yandel",
+          "song": "Te Suelto el Pelo",
+          "bytes": 1107491,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:6796406638",
+          "artist": "Tito El Bambino, Jowell & Randy & De La Ghetto",
+          "song": "Siente El Boom (Remix)",
+          "bytes": 997588,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1172991900",
+          "artist": "RKM & Ken-Y",
+          "song": "Down",
+          "bytes": 1037414,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1447401620",
+          "artist": "Luis Fonsi & Daddy Yankee",
+          "song": "Despacito",
+          "bytes": 1039074,
+          "decodedSeconds": 30.02068
+        },
+        {
+          "recordingId": "apple_music:1711485027",
+          "artist": "Alexis y Fido",
+          "song": "El Tiburón (feat. Baby Ranks)",
+          "bytes": 1139072,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1189391799",
+          "artist": "Nicky Jam",
+          "song": "El Amante",
+          "bytes": 1001270,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1565625570",
+          "artist": "La Factoría",
+          "song": "Perdóname (feat. Eddy Lover)",
+          "bytes": 1007643,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1704073530",
+          "artist": "R.K.M & Ken-Y",
+          "song": "Tú No Estás",
+          "bytes": 1012047,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1657305688",
+          "artist": "Feid",
+          "song": "CHORRITO PA LAS ANIMAS",
+          "bytes": 961580,
+          "decodedSeconds": 30.015782
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/reggaeton-genre-reviewed-20261209.json"
+    },
+    "salsa": {
+      "universe": "latin_caribbean",
+      "evidenceUrl": "https://music.apple.com/us/playlist/classic-salsa-essentials/pl.9e77a60789ce44e4bcd1ddfacb6df700",
+      "playlistName": "Classic Salsa Essentials",
+      "playlistAuthor": "Apple Music Música Tropical",
+      "playlistTracks": 94,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:35.277Z",
+      "htmlSha256": "2ed1650fbd5ac5433c29f5ab9ea1e6a1304ef31a446d3a09ffd720f24a9aae34",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:285743051",
+          "artist": "El Gran Combo de Puerto Rico",
+          "song": "Un Verano en Nueva York",
+          "bytes": 1095186,
+          "decodedSeconds": 30.000907
+        },
+        {
+          "recordingId": "apple_music:1495520388",
+          "artist": "Dimensión Latina",
+          "song": "Llorarás",
+          "bytes": 1178947,
+          "decodedSeconds": 30.007982
+        },
+        {
+          "recordingId": "apple_music:1701025846",
+          "artist": "Héctor Lavoe",
+          "song": "El Cantante",
+          "bytes": 1094582,
+          "decodedSeconds": 30.012971
+        },
+        {
+          "recordingId": "apple_music:1443821171",
+          "artist": "Frankie Ruiz",
+          "song": "La Rueda",
+          "bytes": 1088086,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:6562210",
+          "artist": "Fruko y Sus Tesos",
+          "song": "El Preso",
+          "bytes": 1016741,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1579606252",
+          "artist": "Willie Colón & Ruben Blades",
+          "song": "Pedro Navaja",
+          "bytes": 1092004,
+          "decodedSeconds": 30.017506
+        },
+        {
+          "recordingId": "apple_music:1769530331",
+          "artist": "Celia Cruz & Johnny Pacheco",
+          "song": "Quimbara (Remastered 2024)",
+          "bytes": 1027109,
+          "decodedSeconds": 30.015873
+        },
+        {
+          "recordingId": "apple_music:1464284879",
+          "artist": "Sonora Ponceña",
+          "song": "Yambeque",
+          "bytes": 1009622,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1847697427",
+          "artist": "Cheo Feliciano",
+          "song": "Anacaona (Remastered 2025)",
+          "bytes": 1175460,
+          "decodedSeconds": 30.015873
+        },
+        {
+          "recordingId": "apple_music:6562160",
+          "artist": "Joe Arroyo",
+          "song": "Rebelion",
+          "bytes": 988349,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1466115843",
+          "artist": "Justo Betancourt",
+          "song": "Pa' Bravo Yo",
+          "bytes": 1170734,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1760828681",
+          "artist": "Tommy Olivencia Y Su Orquesta",
+          "song": "Trucutu (feat. Chamaco Ramírez) [Remastered 2024]",
+          "bytes": 1146914,
+          "decodedSeconds": 30.007982
+        },
+        {
+          "recordingId": "apple_music:1756841604",
+          "artist": "Ismael Miranda & Willie Colón",
+          "song": "No Me Digan Que es Muy Tarde (Remastered 2024)",
+          "bytes": 1161112,
+          "decodedSeconds": 30.004989
+        },
+        {
+          "recordingId": "apple_music:1768182903",
+          "artist": "Ismael Rivera y Sus Cachimbos",
+          "song": "El Nazareno (Remastered 2024)",
+          "bytes": 1133747,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:6798819275",
+          "artist": "Oscar D'León",
+          "song": "Ven Morena",
+          "bytes": 1157351,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1464955339",
+          "artist": "Roberto Roena y Su Apollo Sound",
+          "song": "Mi Desengaño",
+          "bytes": 1122182,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1464284939",
+          "artist": "Johnny Pacheco & Celia Cruz",
+          "song": "Toro Mata",
+          "bytes": 1177804,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1718162370",
+          "artist": "Ray Barretto",
+          "song": "Indestructible",
+          "bytes": 1118106,
+          "decodedSeconds": 30.000544
+        },
+        {
+          "recordingId": "apple_music:1464284607",
+          "artist": "Orquesta Harlow & Larry Harlow",
+          "song": "La Cartera (feat. Junior Gonzalez)",
+          "bytes": 1074139,
+          "decodedSeconds": 30.001905
+        },
+        {
+          "recordingId": "apple_music:1444095440",
+          "artist": "Marvin Santiago",
+          "song": "Vasos de Colores",
+          "bytes": 1120865,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1776050065",
+          "artist": "Eddie Palmieri",
+          "song": "Vámonos pa'l Monte (Remastered 2024)",
+          "bytes": 1151344,
+          "decodedSeconds": 30.018866
+        },
+        {
+          "recordingId": "apple_music:1444008636",
+          "artist": "Tommy Olivencia",
+          "song": "Periquito Pin-Pin",
+          "bytes": 1126498,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1464257522",
+          "artist": "Bobby Valentín",
+          "song": "Soy Boricua",
+          "bytes": 1092828,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1464273298",
+          "artist": "Bobby Cruz & Ricardo Ray",
+          "song": "Sonido Bestial",
+          "bytes": 968371,
+          "decodedSeconds": 30.000454
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/salsa-genre-reviewed-20261209.json"
+    },
+    "jazz": {
+      "universe": "jazz_blues",
+      "evidenceUrl": "https://music.apple.com/us/playlist/cool-jazz-essentials/pl.59d68541a5a140c099f17ddf457345a6",
+      "playlistName": "Cool Jazz Essentials",
+      "playlistAuthor": "Apple Music Jazz",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:35.422Z",
+      "htmlSha256": "30aa5876eb778d20a8497db66a2793bc570e16a81489769e388b037c2a3c8e28",
+      "metadataEligible": 60,
+      "excluded": [
+        {
+          "id": "505049346",
+          "artist": "Shorty Rogers",
+          "song": "Coop De Graas",
+          "phase": "preview",
+          "reason": "non_official_preview_url"
+        }
+      ],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1617154919",
+          "artist": "Stan Getz & His Four Brothers",
+          "song": "Five Brothers",
+          "bytes": 1036088,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:315232690",
+          "artist": "Lars Gullin",
+          "song": "Fedja",
+          "bytes": 1053713,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:715934644",
+          "artist": "Bob Cooper",
+          "song": "It's De-Lovely",
+          "bytes": 1043607,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:839861172",
+          "artist": "Art Pepper & Ted Brown",
+          "song": "Broadway",
+          "bytes": 986210,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:716714072",
+          "artist": "Bob Brookmeyer",
+          "song": "Slow Freight",
+          "bytes": 1045593,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:639823462",
+          "artist": "Buddy Collette",
+          "song": "Zan",
+          "bytes": 1049702,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:284045035",
+          "artist": "Paul Desmond, Jim Hall & Connie Kay",
+          "song": "Polka Dots and Moonbeams",
+          "bytes": 956380,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:209401757",
+          "artist": "Art Farmer Quartet",
+          "song": "Days of Wine and Roses",
+          "bytes": 994531,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:466677993",
+          "artist": "Herb Geller",
+          "song": "An Air for the Heir (feat. Kenny Dorham, Harold Land, Lou Levy, Ray Brown & Lawrence Marable)",
+          "bytes": 975335,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:186288629",
+          "artist": "Gerry Mulligan",
+          "song": "What Is There to Say",
+          "bytes": 1140099,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1398455808",
+          "artist": "Jim Hall",
+          "song": "Deep in a Dream",
+          "bytes": 987317,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:598548359",
+          "artist": "Fred Katz",
+          "song": "Old Folks",
+          "bytes": 984260,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:543731031",
+          "artist": "Claude Thornhill and His Orchestra",
+          "song": "Snowfall (Remastered)",
+          "bytes": 1079209,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:724175110",
+          "artist": "Lennie Tristano & Warne Marsh",
+          "song": "Smog Eyes",
+          "bytes": 1144802,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:821547898",
+          "artist": "Bill Holman",
+          "song": "Song Without Words",
+          "bytes": 1047647,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:826526526",
+          "artist": "Serge Chaloff",
+          "song": "A Handful of Stars",
+          "bytes": 1015548,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:431665077",
+          "artist": "The Dave Brubeck Quartet",
+          "song": "Some Day My Prince Will Come (Mono Version)",
+          "bytes": 1062392,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1440952349",
+          "artist": "Miles Davis",
+          "song": "Godchild",
+          "bytes": 1012381,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:310533954",
+          "artist": "Jimmy Giuffre",
+          "song": "Blues In the Barn",
+          "bytes": 1158173,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:63830423",
+          "artist": "Marty Paich",
+          "song": "Dool's Blues",
+          "bytes": 1132862,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1443753890",
+          "artist": "Helen Merrill",
+          "song": "Blue Gardenia",
+          "bytes": 1159446,
+          "decodedSeconds": 30.01
+        },
+        {
+          "recordingId": "apple_music:1444050444",
+          "artist": "Jimmy Raney",
+          "song": "How Long Has This Been Going On (feat. Bob Brookmeyer)",
+          "bytes": 1045098,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:298686604",
+          "artist": "The Modern Jazz Quartet",
+          "song": "The Rose Truc",
+          "bytes": 1189183,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1440881220",
+          "artist": "June Christy",
+          "song": "Something Cool",
+          "bytes": 993141,
+          "decodedSeconds": 30.000454
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/jazz-genre-reviewed-20261209.json"
+    },
+    "blues": {
+      "universe": "jazz_blues",
+      "evidenceUrl": "https://music.apple.com/us/playlist/classic-blues-essentials/pl.d74e1e2a25bc4d8885599427ffdb1ed5",
+      "playlistName": "Classic Blues Essentials",
+      "playlistAuthor": "Apple Music Blues",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:35.928Z",
+      "htmlSha256": "f7e00201c0373b8c3f501188b8ad018dce8a11837e9e7c94961a93482e0a2305",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1445361886",
+          "artist": "Howlin' Wolf",
+          "song": "Smokestack Lightnin'",
+          "bytes": 1025047,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1445668367",
+          "artist": "Muddy Waters",
+          "song": "I Can't Be Satisfied",
+          "bytes": 969052,
+          "decodedSeconds": 30.004989
+        },
+        {
+          "recordingId": "apple_music:1444120215",
+          "artist": "Big Mama Thornton",
+          "song": "Hound Dog",
+          "bytes": 1018615,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1621355393",
+          "artist": "John Lee Hooker",
+          "song": "Boogie Chillen'",
+          "bytes": 997503,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:250106441",
+          "artist": "Elmore James",
+          "song": "Dust My Broom",
+          "bytes": 989493,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:255931809",
+          "artist": "Blind Willie McTell",
+          "song": "Statesboro Blues",
+          "bytes": 982210,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:299081322",
+          "artist": "T-Bone Walker",
+          "song": "Call It Stormy Monday",
+          "bytes": 1000587,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1444060794",
+          "artist": "Jimmy Reed",
+          "song": "Baby, What You Want Me To Do",
+          "bytes": 1103677,
+          "decodedSeconds": 30.014512
+        },
+        {
+          "recordingId": "apple_music:78373824",
+          "artist": "Sippie Wallace",
+          "song": "I'm a Mighty Tight Woman (48870)",
+          "bytes": 851520,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1881086252",
+          "artist": "Koko Taylor",
+          "song": "Wang Dang Doodle (2015 Mix)",
+          "bytes": 1012042,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1568085007",
+          "artist": "Charley Patton",
+          "song": "Pony Blues",
+          "bytes": 1055509,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1423338518",
+          "artist": "Bobby \"Blue\" Bland",
+          "song": "Turn On Your Love Light (Single Version / Stereo)",
+          "bytes": 1193272,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1434871766",
+          "artist": "Albert Collins",
+          "song": "Frosty (Single Version)",
+          "bytes": 998736,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1487894775",
+          "artist": "Sister Rosetta Tharpe",
+          "song": "Strange Things Happening Every Day",
+          "bytes": 1030129,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:78505093",
+          "artist": "Blind Lemon Jefferson",
+          "song": "Match Box Blues (4446)",
+          "bytes": 1021044,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:740002172",
+          "artist": "Bessie Smith, Clarence Williams & James Newton Howard",
+          "song": "Need a Little Sugar in My Bowl",
+          "bytes": 1029018,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:298409107",
+          "artist": "Arthur \"Big Boy\" Crudup",
+          "song": "That's All Right",
+          "bytes": 1006346,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1484897971",
+          "artist": "Jimmy Rogers",
+          "song": "Walking By Myself",
+          "bytes": 1067490,
+          "decodedSeconds": 30.015986
+        },
+        {
+          "recordingId": "apple_music:537582549",
+          "artist": "Little Junior Parker",
+          "song": "Driving Wheel (Remastered)",
+          "bytes": 1075086,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1878024412",
+          "artist": "Jimmy & Walter",
+          "song": "Easy",
+          "bytes": 1017721,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:951247139",
+          "artist": "Lead Belly",
+          "song": "Bring Me a Little Water, Silvy",
+          "bytes": 987324,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:282628709",
+          "artist": "Sleepy John Estes",
+          "song": "Milk Cow Blues",
+          "bytes": 782714,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1568076288",
+          "artist": "Skip James",
+          "song": "Cherry Ball Blues (1994 Remastered)",
+          "bytes": 1078117,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1880945194",
+          "artist": "Otis Spann",
+          "song": "It Must Have Been The Devil",
+          "bytes": 994023,
+          "decodedSeconds": 30.000454
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/blues-genre-reviewed-20261209.json"
+    },
+    "folk": {
+      "universe": "folk_country_traditional",
+      "evidenceUrl": "https://music.apple.com/us/playlist/folk-essentials/pl.ced4e8788cab46e7982ba4a26e5211a7",
+      "playlistName": "Folk Essentials",
+      "playlistAuthor": "Apple Music Blues",
+      "playlistTracks": 50,
+      "candidates": 50,
+      "checkedAt": "2026-12-09T13:12:36.398Z",
+      "htmlSha256": "7d6bc254e8867a4f65d695a1fb3c0e1f5e36b5cca37e9f3efe858cfd86208edd",
+      "metadataEligible": 50,
+      "excluded": [
+        {
+          "id": "78974408",
+          "artist": "Hamilton Camp",
+          "song": "People In a Hurry",
+          "phase": "preview",
+          "reason": "non_official_preview_url"
+        }
+      ],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:111189496",
+          "artist": "Phil Ochs",
+          "song": "I Ain't Marching Anymore",
+          "bytes": 1074274,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:393790310",
+          "artist": "Tim Buckley",
+          "song": "No Man Can Find the War",
+          "bytes": 1079317,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1112865276",
+          "artist": "The Carter Family",
+          "song": "Wildwood Flower",
+          "bytes": 995926,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1443544798",
+          "artist": "Ramblin' Jack Elliott",
+          "song": "1913 Massacre",
+          "bytes": 1173902,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:713712871",
+          "artist": "Eric Andersen",
+          "song": "Come to My Bedside",
+          "bytes": 1034267,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:711688016",
+          "artist": "The Weavers",
+          "song": "Kisses Sweeter Than Wine",
+          "bytes": 1004822,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1567147191",
+          "artist": "Nick Drake",
+          "song": "Road",
+          "bytes": 1105909,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1464639960",
+          "artist": "Odetta",
+          "song": "Gallows Tree",
+          "bytes": 1100677,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:217735429",
+          "artist": "Dave Van Ronk",
+          "song": "John Henry",
+          "bytes": 1141667,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:59916223",
+          "artist": "Eric von Schmidt",
+          "song": "Turtle Beach",
+          "bytes": 1120342,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:261231261",
+          "artist": "Woody Guthrie",
+          "song": "This Land Is Your Land",
+          "bytes": 777166,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:272486243",
+          "artist": "Au Go-Go Singers",
+          "song": "Pink Polemoniums",
+          "bytes": 1036783,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:190758932",
+          "artist": "Bob Dylan",
+          "song": "Blowin' In the Wind",
+          "bytes": 1120848,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:185985710",
+          "artist": "Leonard Cohen",
+          "song": "The Partisan",
+          "bytes": 1134972,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:604864137",
+          "artist": "Pete Seeger",
+          "song": "Turn! Turn! Turn! (To Everything There Is a Season)",
+          "bytes": 1031029,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:951247084",
+          "artist": "Lead Belly",
+          "song": "Irene (Goodnight Irene)",
+          "bytes": 1011822,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1444116554",
+          "artist": "Bob Gibson",
+          "song": "Joy, Joy",
+          "bytes": 1164056,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:256611072",
+          "artist": "Judy Collins",
+          "song": "Both Sides Now",
+          "bytes": 1029137,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:711641336",
+          "artist": "Ian & Sylvia",
+          "song": "Four Strong Winds",
+          "bytes": 1079137,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:302102908",
+          "artist": "Peter, Paul & Mary",
+          "song": "If I Had a Hammer",
+          "bytes": 1054395,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:121005479",
+          "artist": "Tom Paxton",
+          "song": "What Did You Learn In School Today?",
+          "bytes": 1113606,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1620641924",
+          "artist": "Martin Carthy",
+          "song": "The Wind That Shakes the Barley (feat. Dave Swarbrick)",
+          "bytes": 1073292,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:711753544",
+          "artist": "Mimi and Richard Fariña",
+          "song": "Pack Up Your Sorrows",
+          "bytes": 1102910,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:82150879",
+          "artist": "The Highwaymen",
+          "song": "I'll Fly Away",
+          "bytes": 1074624,
+          "decodedSeconds": 29.92907
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/folk-genre-reviewed-20261209.json"
+    },
+    "country": {
+      "universe": "folk_country_traditional",
+      "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+      "playlistName": "Country Jukebox Essentials",
+      "playlistAuthor": "Apple Music Country",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:36.587Z",
+      "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:824807545",
+          "artist": "Johnny Cash",
+          "song": "Ring of Fire",
+          "bytes": 1062545,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1062400330",
+          "artist": "Dolly Parton",
+          "song": "Jolene",
+          "bytes": 1071537,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:271389933",
+          "artist": "Charley Pride",
+          "song": "Is Anybody Goin' to San Antone",
+          "bytes": 1136884,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:71580161",
+          "artist": "Hank Williams, Jr.",
+          "song": "Family Tradition",
+          "bytes": 1137184,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1443812571",
+          "artist": "Reba McEntire",
+          "song": "Little Rock",
+          "bytes": 998993,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1445750929",
+          "artist": "Loretta Lynn & Conway Twitty",
+          "song": "Louisiana Woman, Mississippi Man",
+          "bytes": 1151994,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:379424742",
+          "artist": "Johnny Paycheck",
+          "song": "Take This Job and Shove It",
+          "bytes": 1061571,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1440507126",
+          "artist": "David Lee Murphy",
+          "song": "Dust on the Bottle",
+          "bytes": 1055692,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:68888814",
+          "artist": "The Judds",
+          "song": "Why Not Me",
+          "bytes": 987710,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:944998588",
+          "artist": "Gary Stewart",
+          "song": "She's Actin' Single (I'm Drinkin' Doubles)",
+          "bytes": 1116737,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:466581404",
+          "artist": "Miranda Lambert",
+          "song": "Mama's Broken Heart",
+          "bytes": 1082732,
+          "decodedSeconds": 30.004989
+        },
+        {
+          "recordingId": "apple_music:260156377",
+          "artist": "Diamond Rio",
+          "song": "Meet In the Middle",
+          "bytes": 1062258,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1440867120",
+          "artist": "Shania Twain",
+          "song": "Any Man of Mine",
+          "bytes": 1060918,
+          "decodedSeconds": 30.016871
+        },
+        {
+          "recordingId": "apple_music:1459280652",
+          "artist": "Waylon Jennings",
+          "song": "Luckenbach, Texas (Back to the Basics of Love) [feat. Willie Nelson]",
+          "bytes": 1057091,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1440849041",
+          "artist": "George Strait",
+          "song": "Fool Hearted Memory",
+          "bytes": 1060190,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:68870056",
+          "artist": "LeAnn Rimes",
+          "song": "One Way Ticket (Because I Can)",
+          "bytes": 1120719,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1005186049",
+          "artist": "Merle Haggard",
+          "song": "Big City",
+          "bytes": 1093798,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:358599883",
+          "artist": "Nitty Gritty Dirt Band",
+          "song": "Fishin' In the Dark",
+          "bytes": 1049724,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:331985117",
+          "artist": "Faith Hill",
+          "song": "Wild One",
+          "bytes": 1061760,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1440825669",
+          "artist": "Patsy Cline",
+          "song": "Walkin' After Midnight",
+          "bytes": 1152271,
+          "decodedSeconds": 30.009705
+        },
+        {
+          "recordingId": "apple_music:1434915078",
+          "artist": "Kitty Wells",
+          "song": "It Wasn't God Who Made Honky Tonk Angels",
+          "bytes": 1012048,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:721280659",
+          "artist": "Eric Church",
+          "song": "Springsteen",
+          "bytes": 1009569,
+          "decodedSeconds": 30.008617
+        },
+        {
+          "recordingId": "apple_music:155664352",
+          "artist": "George Jones",
+          "song": "The Grand Tour (Single Version)",
+          "bytes": 1079393,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:192488706",
+          "artist": "Larry Gatlin & The Gatlin Brothers",
+          "song": "Houston (Means I'm One Day Closer to You)",
+          "bytes": 1091658,
+          "decodedSeconds": 30.01898
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/country-genre-reviewed-20261209.json"
+    },
+    "afrobeats": {
+      "universe": "african_global",
+      "evidenceUrl": "https://music.apple.com/us/playlist/afrobeats-essentials/pl.5f435f55d253405abe15d0348831887d",
+      "playlistName": "Afrobeats Essentials",
+      "playlistAuthor": "Apple Music Afrobeats",
+      "playlistTracks": 100,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:37.282Z",
+      "htmlSha256": "27b7208d15b40e4069d5702d740849ce60f8345bd801ce0a6375f60da9c6777d",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1640501238",
+          "artist": "Rema & Selena Gomez",
+          "song": "Calm Down",
+          "bytes": 1038843,
+          "decodedSeconds": 30.022494
+        },
+        {
+          "recordingId": "apple_music:1497212542",
+          "artist": "CKay",
+          "song": "Love Nwantiti (ah ah ah) [feat. Joeboy & Kuami Eugene] [Remix]",
+          "bytes": 1013975,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1628125458",
+          "artist": "Oxlade",
+          "song": "KU LO SA - A COLORS SHOW",
+          "bytes": 999991,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1531532767",
+          "artist": "Wizkid",
+          "song": "Essence (feat. Tems)",
+          "bytes": 1012660,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1760853692",
+          "artist": "Asake & Wizkid",
+          "song": "MMS",
+          "bytes": 973999,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1600604159",
+          "artist": "Fireboy DML & Ed Sheeran",
+          "song": "Peru",
+          "bytes": 1025298,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1642898573",
+          "artist": "Ayra Starr",
+          "song": "Rush",
+          "bytes": 993927,
+          "decodedSeconds": 30.001995
+        },
+        {
+          "recordingId": "apple_music:1674043690",
+          "artist": "Libianca",
+          "song": "People (feat. Ayra Starr & Omah Lay)",
+          "bytes": 1003655,
+          "decodedSeconds": 30.009705
+        },
+        {
+          "recordingId": "apple_music:1532252919",
+          "artist": "Tems",
+          "song": "Damages",
+          "bytes": 1007268,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1675379749",
+          "artist": "Davido",
+          "song": "UNAVAILABLE (feat. Musa Keys)",
+          "bytes": 1076930,
+          "decodedSeconds": 30.020408
+        },
+        {
+          "recordingId": "apple_music:1703820453",
+          "artist": "BNXN",
+          "song": "Pidgin & English",
+          "bytes": 1000316,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1826616013",
+          "artist": "FOLA",
+          "song": "you",
+          "bytes": 996722,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1749166881",
+          "artist": "Burna Boy",
+          "song": "Last Last",
+          "bytes": 1013017,
+          "decodedSeconds": 30.015964
+        },
+        {
+          "recordingId": "apple_music:1824417365",
+          "artist": "DJ Tunez, Wizkid & FOLA",
+          "song": "One Condition",
+          "bytes": 1001739,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:1810428627",
+          "artist": "Shallipopi & Burna Boy",
+          "song": "Laho II",
+          "bytes": 1008338,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1521274972",
+          "artist": "Adekunle Gold",
+          "song": "Okay",
+          "bytes": 1007521,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1622923975",
+          "artist": "Lojay, Sarz & Chris Brown",
+          "song": "Monalisa",
+          "bytes": 1014122,
+          "decodedSeconds": 30.021995
+        },
+        {
+          "recordingId": "apple_music:1811180157",
+          "artist": "Olamide, Seyi Vibez, Asake & Young Jonn",
+          "song": "99 (feat. Daecolm)",
+          "bytes": 992641,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1350650805",
+          "artist": "StarBoy",
+          "song": "Soco (feat. Wizkid, Ceeza Milli, Spotless & Terri)",
+          "bytes": 992880,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1563795459",
+          "artist": "Runtown",
+          "song": "Mad over You",
+          "bytes": 995965,
+          "decodedSeconds": 30.004989
+        },
+        {
+          "recordingId": "apple_music:1400761381",
+          "artist": "Skepta & Wizkid",
+          "song": "Energy (Stay Far Away)",
+          "bytes": 1008171,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:1741057932",
+          "artist": "Darkoo & Dess Dior",
+          "song": "Favourite Girl",
+          "bytes": 1006223,
+          "decodedSeconds": 30.010998
+        },
+        {
+          "recordingId": "apple_music:1696606135",
+          "artist": "Crayon & Ayra Starr",
+          "song": "Ngozi",
+          "bytes": 1003170,
+          "decodedSeconds": 30.011519
+        },
+        {
+          "recordingId": "apple_music:1739878139",
+          "artist": "Ruger & BNXN",
+          "song": "POE",
+          "bytes": 991974,
+          "decodedSeconds": 30
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/afrobeats-genre-reviewed-20261209.json"
+    },
+    "metal": {
+      "universe": "rock_metal",
+      "evidenceUrl": "https://music.apple.com/us/playlist/classic-metal/pl.cd0d991ea9b74d6298e094799ea94ee7",
+      "playlistName": "Classic Metal",
+      "playlistAuthor": "Apple Music Metal",
+      "playlistTracks": 121,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:37.441Z",
+      "htmlSha256": "988b532fa51a81aa9cfd34f54ecc86617cd3dfe8388f18ee14dad60092177228",
+      "metadataEligible": 60,
+      "excluded": [],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1296456596",
+          "artist": "King Diamond",
+          "song": "Halloween",
+          "bytes": 979245,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1439443121",
+          "artist": "Motörhead",
+          "song": "Ace of Spades",
+          "bytes": 994123,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1433691656",
+          "artist": "Celtic Frost",
+          "song": "Circle of the Tyrants",
+          "bytes": 1196051,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1572046436",
+          "artist": "Metallica",
+          "song": "Enter Sandman",
+          "bytes": 1004611,
+          "decodedSeconds": 30.000181
+        },
+        {
+          "recordingId": "apple_music:1713861908",
+          "artist": "Iron Maiden",
+          "song": "The Trooper (2015 Remaster)",
+          "bytes": 1109534,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1862662882",
+          "artist": "Whitesnake",
+          "song": "Here I Go Again (1987 Version / 2017 Remaster)",
+          "bytes": 1072265,
+          "decodedSeconds": 30.006984
+        },
+        {
+          "recordingId": "apple_music:209695192",
+          "artist": "Ozzy Osbourne",
+          "song": "Mama, I'm Coming Home",
+          "bytes": 996341,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:785232524",
+          "artist": "Black Sabbath",
+          "song": "Iron Man",
+          "bytes": 1139958,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:207178166",
+          "artist": "Judas Priest",
+          "song": "Painkiller",
+          "bytes": 1068683,
+          "decodedSeconds": 30.003719
+        },
+        {
+          "recordingId": "apple_music:976835407",
+          "artist": "Van Halen",
+          "song": "Unchained",
+          "bytes": 1098483,
+          "decodedSeconds": 30.015986
+        },
+        {
+          "recordingId": "apple_music:574051407",
+          "artist": "AC/DC",
+          "song": "Thunderstruck",
+          "bytes": 1066700,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:1526590542",
+          "artist": "GWAR",
+          "song": "Sick of You",
+          "bytes": 1056275,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1134746185",
+          "artist": "Dio",
+          "song": "We Rock",
+          "bytes": 1008367,
+          "decodedSeconds": 30.014422
+        },
+        {
+          "recordingId": "apple_music:1440825058",
+          "artist": "Anthrax",
+          "song": "Indians",
+          "bytes": 1167938,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1733769810",
+          "artist": "Slayer",
+          "song": "Raining Blood",
+          "bytes": 1045044,
+          "decodedSeconds": 30.01161
+        },
+        {
+          "recordingId": "apple_music:1004702305",
+          "artist": "Exodus",
+          "song": "The Toxic Waltz",
+          "bytes": 1156924,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1451406170",
+          "artist": "Mayhem",
+          "song": "Freezing Moon",
+          "bytes": 1034839,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:299957860",
+          "artist": "Type O Negative",
+          "song": "Black No. 1 (Little Miss Scare-All)",
+          "bytes": 1050930,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1296861092",
+          "artist": "Mercyful Fate",
+          "song": "A Dangerous Meeting",
+          "bytes": 987169,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1606692939",
+          "artist": "Mötley Crüe",
+          "song": "Shout at the Devil",
+          "bytes": 1022161,
+          "decodedSeconds": 30.006531
+        },
+        {
+          "recordingId": "apple_music:1390562683",
+          "artist": "Rammstein",
+          "song": "Engel",
+          "bytes": 1083292,
+          "decodedSeconds": 30.015964
+        },
+        {
+          "recordingId": "apple_music:1299151618",
+          "artist": "Sepultura",
+          "song": "Roots Bloody Roots (Remastered)",
+          "bytes": 1110460,
+          "decodedSeconds": 30.01898
+        },
+        {
+          "recordingId": "apple_music:214477938",
+          "artist": "Obituary",
+          "song": "Slowly We Rot",
+          "bytes": 1045187,
+          "decodedSeconds": 30.003537
+        },
+        {
+          "recordingId": "apple_music:1440922031",
+          "artist": "Scorpions",
+          "song": "No One Like You",
+          "bytes": 1134527,
+          "decodedSeconds": 30.000454
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/metal-genre-reviewed-20261209.json"
+    },
+    "classical": {
+      "universe": "classical",
+      "evidenceUrl": "https://music.apple.com/us/playlist/contemporary-classical-essentials/pl.1c151020851142e4aabb6531e2a4f733",
+      "playlistName": "Contemporary Classical Essentials",
+      "playlistAuthor": "Apple Music 21st Century Classical",
+      "playlistTracks": 85,
+      "candidates": 60,
+      "checkedAt": "2026-12-09T13:12:38.045Z",
+      "htmlSha256": "b577f888a884908d9f04961a36f7361de5e668d8b83f0dc65d709411ce83f3d5",
+      "metadataEligible": 60,
+      "excluded": [
+        {
+          "id": "502235873",
+          "artist": "Convivium Singers, Christopher Cromar & Neil Ferris",
+          "song": "The Passing of the Year: V. Ah, Sun-Flower!",
+          "phase": "preview",
+          "reason": "non_official_preview_url"
+        },
+        {
+          "id": "883202746",
+          "artist": "Finnish Radio Symphony Orchestra & Esa-Pekka Salonen",
+          "song": "Foreign Bodies: III. Dance",
+          "phase": "preview",
+          "reason": "non_official_preview_url"
+        }
+      ],
+      "tracks": 24,
+      "artists": 24,
+      "previewChecks": [
+        {
+          "recordingId": "apple_music:1530887903",
+          "artist": "BBC Symphony Orchestra & Marin Alsop",
+          "song": "Masquerade",
+          "bytes": 1046233,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:928609834",
+          "artist": "Maki Namekawa",
+          "song": "Etude No. 11",
+          "bytes": 982072,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1504466835",
+          "artist": "Yuja Wang, Los Angeles Philharmonic & Gustavo Dudamel",
+          "song": "Must the Devil Have All the Good Tunes?: III. Piú mosso: Obsession / Swing",
+          "bytes": 1032072,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1624568333",
+          "artist": "Ralph van Raat",
+          "song": "8 Memories in Watercolor (2002 Version): No. 7, Floating Clouds",
+          "bytes": 870735,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1440775291",
+          "artist": "Jóhann Jóhannsson, Yuki Numata Resnick, Ben Russell, Clarice Jensen & Tarn Travers",
+          "song": "Flight from the City",
+          "bytes": 999183,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:390332560",
+          "artist": "Eighth Blackbird",
+          "song": "Double Sextet: III. Fast",
+          "bytes": 1103963,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1452272737",
+          "artist": "Estonian Philharmonic Chamber Choir, Estonian National Symphony Orchestra & Tõnu Kaljuste",
+          "song": "In Principio: III. Erat lux vera",
+          "bytes": 967905,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1199066207",
+          "artist": "Nashville Symphony & Giancarlo Guerrero",
+          "song": "All Things Majestic: I. Teton Range (Live)",
+          "bytes": 1045525,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1645448626",
+          "artist": "Hélène Grimaud",
+          "song": "The Messenger (For Piano Solo)",
+          "bytes": 1154170,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1556856829",
+          "artist": "Caroline Shaw & Sō Percussion",
+          "song": "To the Sky",
+          "bytes": 980767,
+          "decodedSeconds": 30.007438
+        },
+        {
+          "recordingId": "apple_music:1495042330",
+          "artist": "Kirill Gerstein, Boston Symphony Orchestra & Thomas Adès",
+          "song": "Concerto for Piano and Orchestra: I. - (Live at Symphony Hall, Boston / 2019)",
+          "bytes": 1066963,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1628721727",
+          "artist": "Yannick Nézet-Séguin & The Metropolitan Opera Orchestra",
+          "song": "Fire Shut Up in My Bones, Act II: Peculiar Grace Dance (Recorded Live at the Met - October 23, 2021)",
+          "bytes": 1092837,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1044858565",
+          "artist": "Catalyst Quartet",
+          "song": "Strum",
+          "bytes": 1045748,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1390704156",
+          "artist": "Ólafur Arnalds",
+          "song": "saman",
+          "bytes": 1034770,
+          "decodedSeconds": 30.000454
+        },
+        {
+          "recordingId": "apple_music:1035436856",
+          "artist": "Choir of Trinity Wall Street, Bang on a Can All-Stars & Julian Wachner",
+          "song": "Anthracite Fields: IV. Flowers",
+          "bytes": 1032055,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1452196465",
+          "artist": "Dawn Upshaw, Jessica Rivera, Atlanta Symphony Orchestra, Robert Spano, Atlanta Symphony Orchestra Chorus & Norman Mackenzie",
+          "song": "Ainadamar, First Image: II. Mariana, tus ojos",
+          "bytes": 1044180,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1632913086",
+          "artist": "Adam Kent",
+          "song": "Tumbao",
+          "bytes": 1012535,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1862160668",
+          "artist": "Nico Muhly",
+          "song": "Come Back Safe",
+          "bytes": 1079725,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:1181139587",
+          "artist": "Barbara Hannigan, Bavarian Radio Symphony Orchestra & Andris Nelsons",
+          "song": "Let Me Tell You, Pt. 1: I. Let Me Tell You How It Was",
+          "bytes": 1127453,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1633076231",
+          "artist": "Víkingur Ólafsson",
+          "song": "Játékok, Book 3: Harmonica (Hommage á Borsody László) [Grand Piano]",
+          "bytes": 974537,
+          "decodedSeconds": 30
+        },
+        {
+          "recordingId": "apple_music:694093304",
+          "artist": "Camilli String Quartet",
+          "song": "String Quartet No. 4: VII",
+          "bytes": 1115559,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:474552813",
+          "artist": "The Sixteen & Harry Christophers",
+          "song": "Miserere",
+          "bytes": 1091271,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:1452665720",
+          "artist": "André de Ridder, Copenhagen Philharmonic Orchestra, Bryce Dessner & Aaron Dessner",
+          "song": "St. Carolyn By The Sea",
+          "bytes": 1101699,
+          "decodedSeconds": 29.92907
+        },
+        {
+          "recordingId": "apple_music:80427945",
+          "artist": "Los Angeles Master Chorale & Grant Gershon",
+          "song": "Ehmor M'aht, V'ahsay Harbay (Say Little and Do Much)",
+          "bytes": 998212,
+          "decodedSeconds": 30.000181
+        }
+      ],
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/classical-genre-reviewed-20261209.json"
+    }
+  },
+  "issues": [],
+  "finishedAt": "2026-12-09T13:20:11.204Z",
+  "totalTracks": 576,
+  "approvedStyles": 24,
+  "uniqueAppleTrackIds": 573,
+  "uniqueAppleArtistIds": 556,
+  "uniqueProviderPreviewUrls": 573,
+  "collectorSha256AtCollection": "7bc4c300e2b6fca2a83f36d1aa7451edeb045b6493e906f15c7f0ef4d3f0956c",
+  "collectorSha256Final": "fc88f6a6ab9d714519f7ca03011cc094e155eacf7b702ab3a13d2c4d88e712d6",
+  "operationalGuardsAddedAfterCollection": [
+    "persistent global provider429 pause across restarts",
+    "unique atomic snapshot filenames for parallel workers",
+    "help performs no collection",
+    "sources/metadata reports cannot overwrite full collection report",
+    "duplicate IDs in playlist cannot become duplicate catalog rows"
+  ],
+  "lookupBatches": 10,
+  "additionalInitialLookupProbes": 1,
+  "productionApiRequests": 0,
+  "browserPlaybackTests": 0,
+  "audit": {
+    "passed": true,
+    "catalogRows": 576,
+    "minimumArtistIdsPerStyle": 24,
+    "allSourceHtmlHashesConfirmed": true,
+    "allProviderIdentitiesConfirmedFromRawLookup": true,
+    "allMembershipIdsAndPositionsConfirmed": true,
+    "allProviderPreviewsDecodedToPcm": true,
+    "mediaFilesRetained": false
+  },
+  "exclusionClarification": "Two candidates had official audio-ssl.itunes.apple.com URLs under the legacy /itunes-assets/Music/ path, outside this collector strict /itunes-assets/AudioPreview allowlist. They were conservatively skipped; not classified as unofficial media or app defects.",
+  "catalogHashes": {
+    "data/afrobeats-genre-reviewed-20261209.json": "12dfe22ccb0ac67c4b84f1541ec1defbbe9bb686641252966ffa817ec0d857d2",
+    "data/blues-genre-reviewed-20261209.json": "d140a7dd02524d85f0354299a6d48889d17a8f9cd3d65a25d12d53b061083862",
+    "data/bossa-nova-genre-reviewed-20261209.json": "562ce95e8861ee6668f3cf21b126849688d9ace70f91bcf33205003ff57ec0ba",
+    "data/classical-genre-reviewed-20261209.json": "fb288d276ad7956182db784139b60c72532ec58b72ad39c85e7894327da56a1f",
+    "data/country-genre-reviewed-20261209.json": "0bbf9c0710c12f3ef48d29f3e5bc868ac57068c097153c408d19f3d185ec00d6",
+    "data/dancehall-genre-reviewed-20261209.json": "9d2cf6c0a0376f1b321df12d17d348fb9cceca37a9b6c51531d6d4d98e0be561",
+    "data/dub-genre-reviewed-20261209.json": "82397ac84494c73aec8275e61eb897153cc0c8849a67a5dc619d93297181b86e",
+    "data/folk-genre-reviewed-20261209.json": "56d028755cdfa5f935718bbaa9bab888aeec0e252952f8c15085c3cc33775bc2",
+    "data/forro-genre-reviewed-20261209.json": "2e9e3857a970c64bee21132ca2f6952e02e15b177bab869c669c5876d0e3c5d4",
+    "data/funk-soul-genre-reviewed-20261209.json": "31c9a80d6d79d0501c74e9148dcb3f6eaebdf93cf04e1f79d8d2d44ae63d52e5",
+    "data/hip-hop-genre-reviewed-20261209.json": "0c2c8875b541cf4cf00c954d102dcc3a87fa194fa63f662f2310c2a50b47e669",
+    "data/jazz-genre-reviewed-20261209.json": "26d5665ec21d6f69f42bf08a6dbb968004927fc1548eb817752df4ecff9a1065",
+    "data/metal-genre-reviewed-20261209.json": "4b6d8928a03fcc6b80ee3c8e4471f6f90c9d096ff4db5c6b128b041fdb105550",
+    "data/mpb-genre-reviewed-20261209.json": "6b98f99c1cada32578d099a49c96bbb2f17e8835302c93cf31e286a6b853a54f",
+    "data/pop-genre-reviewed-20261209.json": "a6bcc310cfb5e863eec964adab12e0a1b705eb33bbbff8b80a4f76041da75c44",
+    "data/rap-brasileiro-genre-reviewed-20261209.json": "3228d70711fb10fd8e83b8a5ad83cec56f7852291c5824481c7864ba17a210da",
+    "data/reggae-genre-reviewed-20261209.json": "c09e1589484102fcb5869fc812f8a6c4adbdfb6fbbdc3eb14a1c8b257692ff72",
+    "data/reggaeton-genre-reviewed-20261209.json": "1e472e579bda6a529225acb11632916c19aa446712052393cde0d4f29ac81e06",
+    "data/rnb-genre-reviewed-20261209.json": "edf048ac1af4264249f7d06e929059e67577a668b7e30df3ab236b0f06339512",
+    "data/roots-reggae-genre-reviewed-20261209.json": "dcef3dc169a0b5f7e0f40db30c52b79bf884a301838a3ddcfe98197267875aa8",
+    "data/salsa-genre-reviewed-20261209.json": "764e80fe71092de01c9ec45e4155693608c209f8f6141258e9035e891b0b6bd3",
+    "data/samba-genre-reviewed-20261209.json": "8c5f73dc32780f95710db278403f8489f2b98c2cf015ec803fd5ee637a2ed20b",
+    "data/sertanejo-genre-reviewed-20261209.json": "536d3b161748b813dcea64726c26703c5dce04d95f9e33a9c2a7a5c3ee70838b",
+    "data/soul-genre-reviewed-20261209.json": "ea31843267c9027bc90d0d9e274c0df53806a92da00baf242f83d66937e567c7"
+  }
+}

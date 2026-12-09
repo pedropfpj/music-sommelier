@@ -68,6 +68,7 @@ function functionSource(name) {
 }
 
 const ctx = {
+  WEB_GENRE_STYLES: new Map(require("../web-genres.js").groups.flatMap(group => group.styles.map(style => [style.id, style]))),
   window: { SonicDiscoveryExperience: require("../discovery-experience.js") }, URL, catalogRecordingPlayback: new WeakMap(),
   seenTrackKeysMemory: new Set(), seenRecordingIdsMemory: new Set(), knownTrackTitlesMemory: new Set(), dislikedTrackHistory: [],
   catalog: [], CURATED_FRIENDLY_OPENING_TRACKS: [],
@@ -78,7 +79,7 @@ const ctx = {
   musicUniverseOfTrack: () => 'electronic', firstSafeExternalUrl: () => '',
   buildSpotifyTrackLink: () => '', buildYouTubeTrackLink: () => '', buildSoundCloudTrackLink: () => ''
 };
-const names = ['normalize', 'normalizeTitle', 'strictTitleMatch', 'recommendationTrackKey',
+const names = ['webGenreStyle', 'normalize', 'normalizeTitle', 'strictTitleMatch', 'recommendationTrackKey',
   'portableCatalogRecordingId', 'catalogTrackRecordingIds', 'catalogTrackMetadata', 'reviewedCatalogHttpsUrl', 'extractYouTubeVideoId',
   'recordingIdentityKeys', 'rememberRecordingIdentity', 'migrateExplicitKnownTrackTitles',
   'trackMatchesKnownTitle', 'trackBlockedByKnownSignals', 'markRecommendationPresented',

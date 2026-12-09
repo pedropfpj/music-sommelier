@@ -1,0 +1,46 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import vm from 'node:vm';
+import {createRequire} from 'node:module';
+import genres from '../web-genres.js';
+import {WEB_GENRE_STYLES,WEB_GENRE_SOURCES,WEB_GENRE_CATALOG_SOURCE,WEB_GENRE_CATALOG_TAGS,REVIEWED_RUNTIME_SOURCES,REVIEWED_DEPTH_SOURCES,CATALOG_RUNTIME_SOURCE_FILES} from './catalog-runtime-sources.mjs';
+import {LEGACY_STYLE_IDS,EXPECTED_WEB_STYLE_IDS,EXPECTED_WEB_GROUP_COUNT,assertStyleCatalogContract,isCompleteStyleSelection} from './style-catalog-contract.mjs';
+import {mergeRows,runtimeCoreTracksForStyle} from './build-runtime-catalog.mjs';
+import {isReviewedWebGenreRow} from './web-genre-catalog-validation.mjs';
+const require=createRequire(import.meta.url);
+const {readCatalog}=require('../web-style-picker.js');
+assert.equal(genres.groups.length,10);assert.equal(WEB_GENRE_STYLES.size,24);assert.equal(LEGACY_STYLE_IDS.length,180);
+assert.equal(EXPECTED_WEB_STYLE_IDS.length,204);assert.equal(EXPECTED_WEB_GROUP_COUNT,18);
+assert.equal(new Set(EXPECTED_WEB_STYLE_IDS).size,204);assert.equal(REVIEWED_DEPTH_SOURCES.size,13,'The legacy13-style depth gate is separate');
+assertStyleCatalogContract(EXPECTED_WEB_STYLE_IDS);
+assert.throws(()=>assertStyleCatalogContract(EXPECTED_WEB_STYLE_IDS.slice(1)),/complete|catalog/);
+assert.equal(isCompleteStyleSelection(EXPECTED_WEB_STYLE_IDS),true);
+assert.equal(isCompleteStyleSelection(LEGACY_STYLE_IDS),false,'A legacy-only audio run cannot claim the expanded catalog passed');
+assert.equal(isCompleteStyleSelection([...EXPECTED_WEB_STYLE_IDS.slice(1),EXPECTED_WEB_STYLE_IDS[1]]),false);
+for(const [id,style] of WEB_GENRE_STYLES){
+  assert.equal(style.webOnly,true);assert.ok(Object.isFrozen(style));
+  assert.equal(WEB_GENRE_SOURCES.get(style.catalogPath),id);assert.equal(REVIEWED_RUNTIME_SOURCES.get(style.catalogPath),id);
+  assert.equal(CATALOG_RUNTIME_SOURCE_FILES.filter(file=>file===style.catalogPath).length,1);
+  for(const lang of ['pt','en','es'])assert.ok(style.labels[lang]&&style.descriptions[lang]);
+  const row={style:id,universe:style.universe,artist:'Reviewed Artist',song:'Exact Version',recording_id:'apple_music:123',source:WEB_GENRE_CATALOG_SOURCE,source_tags:WEB_GENRE_CATALOG_TAGS.join(';'),preview_url:'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/sample.m4a'};
+  const legacy={...row,source:'legacy',source_tags:'',recording_id:'deezer:999',deezer_track_id:'999',preview_url:'https://old.example/other-master.mp3',bpm:'128'};
+  assert.equal(isReviewedWebGenreRow(row),true);
+  for(const result of [mergeRows(row,legacy),mergeRows(legacy,row)]){assert.deepEqual(result,row);assert.equal(result.bpm,undefined);assert.equal(result.deezer_track_id,undefined);}
+  assert.deepEqual(runtimeCoreTracksForStyle(id,[row,legacy]),[],'No row of a new style enters the startup/native core, including unreviewed substitutes');
+  for(const change of [{source:'unapproved'},{universe:'electronic'},{source_tags:''},{style:'techno'}])assert.equal(isReviewedWebGenreRow({...row,...change}),false);
+}
+const option=value=>({value});
+const makeGroup=(dataset,values)=>({dataset,label:'Group',querySelector:()=>option(values[0]),querySelectorAll:()=>values.map(option)});
+const groups=[makeGroup({webGenreGroup:'hip_hop_rap'},['hip_hop','rap_brasileiro']),makeGroup({webRockWave:'true'},['rock']),makeGroup({},['techno'])];
+assert.deepEqual(readCatalog({querySelectorAll:()=>groups}).map(group=>group.id),['hip_hop_rap','rock_wave','techno'],'Explicit web group identity survives a different first style and preserves legacy behavior');
+const config=await fs.readFile(new URL('../web-genres.js',import.meta.url),'utf8');
+for(const flags of [{SONIC_SEARCH_IOS_APP:true},{SONIC_SEARCH_APP_STORE_MODE:true},{SONIC_SEARCH_SIMULATION:true}]){
+  const context=vm.createContext({...flags,module:{exports:{}},document:new Proxy({},{get(){throw new Error('Passive configuration must not touch DOM');}}),fetch(){throw new Error('Passive configuration must not fetch');}});
+  vm.runInContext(config,context);assert.equal(context.SonicWebGenres.groups.length,10);assert.equal(context.module.exports,context.SonicWebGenres);assert.ok(Object.isFrozen(context.SonicWebGenres));
+}
+const requests=[];
+const runtime=vm.createContext({window:{},fetch:async url=>{requests.push(url);return{ok:true,json:async()=>url.includes('manifest')?{styles:{hip_hop:'styles/hip_hop.json'}}:[]};}});
+vm.runInContext(await fs.readFile(new URL('../catalog-runtime.js',import.meta.url),'utf8'),runtime);
+assert.equal(runtime.window.SonicCatalogRuntime.version,genres.version);await runtime.window.SonicCatalogRuntime.loadStyle('hip-hop');
+assert.ok(requests.every(url=>url.endsWith('?v='+genres.version)),'The new manifest/shards cannot reuse the previous force-cache key');
+console.log('Web genre contract passed: legacy180 retained, config24 exact,18groups, exclusive source, atomic snapshots, no new core rows, passive native config, stable group IDs and versioned runtime. No build or provider calls.');

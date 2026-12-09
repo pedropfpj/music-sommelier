@@ -25,5 +25,8 @@ assert.match(native, /family=Syne:/);
 assert.match(native, /src="sonic-ios-runtime\.js\?v=/);
 assert.match(native, /src="app\.min\.js\?v=/);
 assert.match(native, /src="discovery-experience\.js\?v=/);
+assert.match(native, /src="web-genres\.js\?v=/, 'Passive genre IDs remain available to deny web-only rows in native builds');
+assert.match(script, /copyPath\("web-genres\.js"\)/, 'iOS and the Android-derived bundle both copy passive metadata');
+assert.ok(native.indexOf('src="web-genres.js') < native.indexOf('src="app.min.js'), 'Native denial metadata loads before application code');
 assert.match(native, /name="theme-color" content="#06111f"/);
 console.log("PASS: actual native index transform excludes all five web assets and web fonts; native runtime retained.");

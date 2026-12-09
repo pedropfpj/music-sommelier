@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {assertStyleCatalogContract,isCompleteStyleSelection} from './style-catalog-contract.mjs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { lstat, readFile, writeFile, rename, mkdir } from 'node:fs/promises';
@@ -94,7 +95,7 @@ async function verifyAssets({ final = false } = {}) {
     await anonymous.body?.cancel();
   }
   const html=expectedAsset('index.html').toString();
-  for (const file of ['index.html','app.min.js','styles.min.css','catalog-runtime.min.js','discovery-experience.js','discovery-experience.css','data/runtime-catalog-v1/manifest.json']) {
+  for (const file of ['index.html','app.min.js','styles.min.css','catalog-runtime.min.js','discovery-experience.js','discovery-experience.css','web-genres.js','web-style-picker.js','data/runtime-catalog-v1/manifest.json']) {
     const assetRef=[...html.matchAll(/(?:src|href)="([^"]+)"/g)].map(match=>match[1]).find(value=>value.split('?')[0]===file);
     const asset = new URL(file==='index.html' ? '/' : assetRef || '/'+file+'?v='+build,origin);
     const response = await fetch(asset, {
@@ -421,11 +422,13 @@ async function snapshot(page) {
       return [provider,{frameUrl:elem?.getAttribute('src')||'',visible:Boolean(elem?.getBoundingClientRect().height)}];
     }));
     const eligible=track?isTrackEligibleForRecommendation(track):false;
+    const artwork=document.getElementById('topSwipeImage');
+    const cover={src:artwork?.getAttribute('src')||'',currentSrc:artwork?.currentSrc||'',naturalWidth:artwork?.naturalWidth||0,naturalHeight:artwork?.naturalHeight||0,complete:Boolean(artwork?.complete),hidden:!artwork||artwork.hidden||!artwork.getBoundingClientRect().height,artworkKind:topSwipeCard?.classList.contains('has-cover-image')?'cover':topSwipeCard?.classList.contains('has-artist-image')?'artist':'fallback',catalogCover:info?.cover_art_url||''};
     return {actualStyle:track?.style||'',selectedStyle:styleEl.value,artist:track?.artist||'',title:track?.song||'',
       recommendationKey:recommendationTrackKey(track),recordingId:info?.recording_id||review?.recordingId||apple?.appleTrackId||trackAppleRecordingId(track)||null,
       activeTab:currentActiveAppTabName(),filtersActivated:window.__qaEverOpenedFilters,busy:discoveryActionBusy(),
       recovery:Boolean(recommendationRecoveryState),feedback:feedbackMessage?.textContent||'',error:media.error?.message||null,
-      trackEligible:eligible,route:track?renderedPreviewHasPlaybackRoute(track):false,native,frames,expected,
+      cover,trackEligible:eligible,route:track?renderedPreviewHasPlaybackRoute(track):false,native,frames,expected,
       recordingUrl:review?.recordingUrl||apple?.recordingUrl||info?.source_url||'',catalogSource:track?.source||null};
   });
 }
@@ -544,7 +547,7 @@ function summarize(entry,state,playback=null) {
     artist:state?.artist||'',title:state?.title||'',recordingId:String(state?.recordingId||playback?.providerRecordingId||
       (playback?.source?`owned-preview-asset:${digest(playback.source)}`:''))||null,
     recordingUrl:state?.recordingUrl||'',catalogSource:state?.catalogSource||null,provider:playback?.provider||null,source:playback?.source||null,
-    playback,playedSeconds:playback?.playedSeconds??0,activeTab:state?.activeTab||'',filtersActivated:Boolean(state?.filtersActivated),trackEligible:Boolean(state?.trackEligible)};
+    cover:state?.cover||null,playback,playedSeconds:playback?.playedSeconds??0,activeTab:state?.activeTab||'',filtersActivated:Boolean(state?.filtersActivated),trackEligible:Boolean(state?.trackEligible)};
 }
 
 async function runStyle(page,entry) {
@@ -712,7 +715,7 @@ async function resumePassed(attempts) {
 
 try {
   await verifyAssets();
-  assert.equal(manifestStyles.length,180,'The committed manifest must expose all 180 styles.');
+  assertStyleCatalogContract(manifestStyles,'The committed manifest must preserve every legacy style and configured web genre');
   if(mode==='preview') assert.match(deployment||'',/^dpl_[A-Za-z0-9]+$/,'Identify the protected Vercel deployment from its receipt');
   const browser=await engine.launch(webkitRun?{headless:true}:chromiumOptions);
   try {
@@ -751,7 +754,9 @@ try {
     report.firstPass={observed:firstResults.length,played:firstResults.filter(result=>result.status==='played').length,failures:firstResults.filter(result=>result.status!=='played').map(result=>({style:result.style,reason:result.reason}))};
     report.complete=report.results.length===report.expectedStyles.length;
     report.allRequestedPassed=report.complete&&report.failures.length===0&&report.pageErrors.length===0&&report.assetErrors.length===0&&Object.keys(report.languages).length===3;
-    report.passed=report.allRequestedPassed&&report.expectedStyles.length===180;
+    report.passed=report.allRequestedPassed&&isCompleteStyleSelection(report.expectedStyles,manifestStyles);
+    const decodedImage=result=>result.cover?.complete&&!result.cover.hidden&&result.cover.naturalWidth>0&&result.cover.naturalHeight>0;
+    report.coverDiagnostics={decodedCovers:report.results.filter(result=>decodedImage(result)&&result.cover.artworkKind==='cover').length,decodedArtistImages:report.results.filter(result=>decodedImage(result)&&result.cover.artworkKind==='artist').length,observed:report.results.length,samples:report.results.map(result=>({style:result.style,recordingId:result.recordingId,cover:result.cover}))};
     console.log(`DONE | ${report.results.length-report.failures.length}/${report.expectedStyles.length} actual playback | ${report.failures.length} failures | ${report.pageErrors.length} page errors`);
     if(!report.allRequestedPassed) process.exitCode=1;
   } finally {await browser.close();}

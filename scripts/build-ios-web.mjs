@@ -13,6 +13,7 @@ const runtimeScriptName = "sonic-ios-runtime.js";
 const appStoreBuildId = "20261109journey1ios1";
 const iosRuntimeAssetNames = [
   "release-flags.js",
+  "web-genres.js",
   "discovery-experience.js",
   "discovery-experience.css",
   "styles.min.css",
@@ -431,6 +432,7 @@ await Promise.all([
   copyPath("universal-discovery-ui.js"),
   copyPath("universal-discovery.css"),
   copyPath("release-flags.js"),
+  copyPath("web-genres.js"),
   copyPath("discovery-experience.js"),
   copyPath("discovery-experience.css"),
   copyPath("user-profile.js"),

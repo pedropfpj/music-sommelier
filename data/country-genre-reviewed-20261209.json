@@ -1,0 +1,1666 @@
+{
+  "version": 1,
+  "style": "country",
+  "checkedAt": "2026-12-09T13:19:31.028Z",
+  "records": [
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Johnny Cash",
+        "song": "Ring of Fire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/f1/2e/2ff12e41-eefe-95dc-ae65-77b4c6ee0a2a/mzaf_15352654503254926578.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/38/b8/fb/38b8fb19-ba0f-1b24-cbd2-a5eac13aa81b/dj.mezdqqxi.jpg/100x100bb.jpg",
+        "release_date": "1963-04-19",
+        "duration_sec": "158",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/ring-of-fire/824807526?i=824807545",
+        "recording_id": "apple_music:824807545",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Johnny Cash",
+        "song": "Ring of Fire",
+        "recordingUrl": "https://music.apple.com/us/album/ring-of-fire/824807526?i=824807545",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:824807545",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/f1/2e/2ff12e41-eefe-95dc-ae65-77b4c6ee0a2a/mzaf_15352654503254926578.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "824807545",
+        "artistExternalId": "70936",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:20.245Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 1,
+          "recordingUrl": "https://music.apple.com/us/song/ring-of-fire/824807545",
+          "recordingId": "apple_music:824807545",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/38/b8/fb/38b8fb19-ba0f-1b24-cbd2-a5eac13aa81b/dj.mezdqqxi.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1062545,
+          "sha256": "526cbf50ce29def1c92472917b228983f53f07e0e224ee64c69e0267833af2d0",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.01898,
+            "decodedBytes": 5299444,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Dolly Parton",
+        "song": "Jolene",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/bf/b6/fcbfb6fa-5293-1bb8-f250-7feaf5183892/mzaf_10820724967096911306.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/f8/1e/0bf81e88-de6e-aba3-9fd4-e7407bfbcc31/886445438048.jpg/100x100bb.jpg",
+        "release_date": "1973-10-15",
+        "duration_sec": "163",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/jolene/1062400323?i=1062400330",
+        "recording_id": "apple_music:1062400330",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Dolly Parton",
+        "song": "Jolene",
+        "recordingUrl": "https://music.apple.com/us/album/jolene/1062400323?i=1062400330",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:1062400330",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/bf/b6/fcbfb6fa-5293-1bb8-f250-7feaf5183892/mzaf_10820724967096911306.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1062400330",
+        "artistExternalId": "535066",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:19.000Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 2,
+          "recordingUrl": "https://music.apple.com/us/song/jolene/1062400330",
+          "recordingId": "apple_music:1062400330",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/f8/1e/0bf81e88-de6e-aba3-9fd4-e7407bfbcc31/886445438048.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1071537,
+          "sha256": "bc2e29e02b73b84a4e65cf5692b4453526feca40e04dcd7caf5f61b7afe25671",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.01898,
+            "decodedBytes": 5299444,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Charley Pride",
+        "song": "Is Anybody Goin' to San Antone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/cc/d1/c1ccd14b-04d1-f847-0668-506f2debebd9/mzaf_14254702767929431079.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/77/aa/a3/77aaa364-0126-f83b-6cad-1357011ba450/828768142929.jpg/100x100bb.jpg",
+        "release_date": "1970-02-01",
+        "duration_sec": "133",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/is-anybody-goin-to-san-antone/271389624?i=271389933",
+        "recording_id": "apple_music:271389933",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Charley Pride",
+        "song": "Is Anybody Goin' to San Antone",
+        "recordingUrl": "https://music.apple.com/us/album/is-anybody-goin-to-san-antone/271389624?i=271389933",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:271389933",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/cc/d1/c1ccd14b-04d1-f847-0668-506f2debebd9/mzaf_14254702767929431079.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "271389933",
+        "artistExternalId": "180758",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:20.296Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 3,
+          "recordingUrl": "https://music.apple.com/us/song/is-anybody-goin-to-san-antone/271389933",
+          "recordingId": "apple_music:271389933",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/77/aa/a3/77aaa364-0126-f83b-6cad-1357011ba450/828768142929.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1136884,
+          "sha256": "c93620b8626ddd90294dc336055065726578e1b452a3b545b9e0771a520dbe7b",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.01898,
+            "decodedBytes": 5299444,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Hank Williams, Jr.",
+        "song": "Family Tradition",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/84/4e/da844e3b-e570-27a5-dcf4-2207ce861d7a/mzaf_10573455626646081784.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/18/2d/9b182db4-b54b-97cc-42df-b618e037d36d/715187763821.png/100x100bb.jpg",
+        "release_date": "1979-05-29",
+        "duration_sec": "243",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/family-tradition/71580665?i=71580161",
+        "recording_id": "apple_music:71580161",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Hank Williams, Jr.",
+        "song": "Family Tradition",
+        "recordingUrl": "https://music.apple.com/us/album/family-tradition/71580665?i=71580161",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:71580161",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/84/4e/da844e3b-e570-27a5-dcf4-2207ce861d7a/mzaf_10573455626646081784.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "71580161",
+        "artistExternalId": "19032",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:20.752Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 4,
+          "recordingUrl": "https://music.apple.com/us/song/family-tradition/71580161",
+          "recordingId": "apple_music:71580161",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/18/2d/9b182db4-b54b-97cc-42df-b618e037d36d/715187763821.png/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1137184,
+          "sha256": "6e27a114ded78d9eaeae2c4662233bd3661c7da5a8bab0703c2c005dca7b92a2",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30,
+            "decodedBytes": 5296096,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Reba McEntire",
+        "song": "Little Rock",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/4f/1a/7b4f1ad6-031e-80df-5cd5-49673227341c/mzaf_14830690123986125516.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/97/89/ab9789e5-cca6-88cf-c671-4541580549bd/06UMGIM20552.rgb.jpg/100x100bb.jpg",
+        "release_date": "1986-01-01",
+        "duration_sec": "187",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/little-rock/1443811810?i=1443812571",
+        "recording_id": "apple_music:1443812571",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Reba McEntire",
+        "song": "Little Rock",
+        "recordingUrl": "https://music.apple.com/us/album/little-rock/1443811810?i=1443812571",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:1443812571",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/4f/1a/7b4f1ad6-031e-80df-5cd5-49673227341c/mzaf_14830690123986125516.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1443812571",
+        "artistExternalId": "48529",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:21.789Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 5,
+          "recordingUrl": "https://music.apple.com/us/song/little-rock/1443812571",
+          "recordingId": "apple_music:1443812571",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Urban Cowboy",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/97/89/ab9789e5-cca6-88cf-c671-4541580549bd/06UMGIM20552.rgb.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 998993,
+          "sha256": "7cb68e4abe9c2429395cc6c4c37d21ccf29d978e5ac89ff7027dd3b7340e87e5",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Loretta Lynn & Conway Twitty",
+        "song": "Louisiana Woman, Mississippi Man",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/6f/97/d46f97d1-b583-7375-0699-5b39ffb64124/mzaf_17070106591375841082.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/ea/7c/fbea7c3f-4639-29b6-dd4e-43f5ffbc5d8b/00008817015224.rgb.jpg/100x100bb.jpg",
+        "release_date": "1973-05-28",
+        "duration_sec": "152",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/louisiana-woman-mississippi-man/1445750474?i=1445750929",
+        "recording_id": "apple_music:1445750929",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Loretta Lynn & Conway Twitty",
+        "song": "Louisiana Woman, Mississippi Man",
+        "recordingUrl": "https://music.apple.com/us/album/louisiana-woman-mississippi-man/1445750474?i=1445750929",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:1445750929",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/6f/97/d46f97d1-b583-7375-0699-5b39ffb64124/mzaf_17070106591375841082.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1445750929",
+        "artistExternalId": "59398",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:21.798Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 6,
+          "recordingUrl": "https://music.apple.com/us/song/louisiana-woman-mississippi-man/1445750929",
+          "recordingId": "apple_music:1445750929",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/ea/7c/fbea7c3f-4639-29b6-dd4e-43f5ffbc5d8b/00008817015224.rgb.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1151994,
+          "sha256": "3ee6311ad7c1ea47d024b87963c7c3bef79e651750bc2bc419d93d2f8d7b9c13",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Johnny Paycheck",
+        "song": "Take This Job and Shove It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/be/fd/0dbefdff-c1b6-a5f4-d504-d6f19f1e7ee5/mzaf_13602572212344338708.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/f6/01/66/mzi.igitzxtv.jpg/100x100bb.jpg",
+        "release_date": "1977-01-01",
+        "duration_sec": "158",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/take-this-job-and-shove-it/379424712?i=379424742",
+        "recording_id": "apple_music:379424742",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Johnny Paycheck",
+        "song": "Take This Job and Shove It",
+        "recordingUrl": "https://music.apple.com/us/album/take-this-job-and-shove-it/379424712?i=379424742",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:379424742",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/be/fd/0dbefdff-c1b6-a5f4-d504-d6f19f1e7ee5/mzaf_13602572212344338708.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "379424742",
+        "artistExternalId": "18993",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:23.328Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 7,
+          "recordingUrl": "https://music.apple.com/us/song/take-this-job-and-shove-it/379424742",
+          "recordingId": "apple_music:379424742",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/f6/01/66/mzi.igitzxtv.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1061571,
+          "sha256": "5d4f7147bc43e265db0df233af659da0ceb329436a9f8fad86cbe987da9286b4",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.01898,
+            "decodedBytes": 5299444,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "David Lee Murphy",
+        "song": "Dust on the Bottle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/f2/ce/03f2ce75-0189-db4a-0d90-f380a663a2f7/mzaf_3638200432512592988.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/99/bf/8799bf6d-b3cd-dbcc-3f04-efe6095a47f0/06UMGIM07135.rgb.jpg/100x100bb.jpg",
+        "release_date": "1994-08-30",
+        "duration_sec": "225",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/dust-on-the-bottle/1440507104?i=1440507126",
+        "recording_id": "apple_music:1440507126",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "David Lee Murphy",
+        "song": "Dust on the Bottle",
+        "recordingUrl": "https://music.apple.com/us/album/dust-on-the-bottle/1440507104?i=1440507126",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:1440507126",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/f2/ce/03f2ce75-0189-db4a-0d90-f380a663a2f7/mzaf_3638200432512592988.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440507126",
+        "artistExternalId": "181651",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:23.294Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 8,
+          "recordingUrl": "https://music.apple.com/us/song/dust-on-the-bottle/1440507126",
+          "recordingId": "apple_music:1440507126",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/99/bf/8799bf6d-b3cd-dbcc-3f04-efe6095a47f0/06UMGIM07135.rgb.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1055692,
+          "sha256": "be5a0aa78fe70a762240ea03804c850e4ac998569c6e0bfe754259c4b2bb9ee5",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "The Judds",
+        "song": "Why Not Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/8b/a33c8b91-4f42-1bed-09a0-6e7a66cae794/mzaf_9899517696996431860.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/28/51/0c285108-f574-e712-b913-cdcb637f73c7/715187878921.png/100x100bb.jpg",
+        "release_date": "1984-09-21",
+        "duration_sec": "209",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/why-not-me/68889539?i=68888814",
+        "recording_id": "apple_music:68888814",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "The Judds",
+        "song": "Why Not Me",
+        "recordingUrl": "https://music.apple.com/us/album/why-not-me/68889539?i=68888814",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:68888814",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/3c/8b/a33c8b91-4f42-1bed-09a0-6e7a66cae794/mzaf_9899517696996431860.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "68888814",
+        "artistExternalId": "38913",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:22.267Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 9,
+          "recordingUrl": "https://music.apple.com/us/song/why-not-me/68888814",
+          "recordingId": "apple_music:68888814",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/28/51/0c285108-f574-e712-b913-cdcb637f73c7/715187878921.png/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 987710,
+          "sha256": "ed5799fd2315eaf70a337e99f152bf60cd05bcbe820e09247f576ad3011106ef",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Gary Stewart",
+        "song": "She's Actin' Single (I'm Drinkin' Doubles)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/ca/7e/30ca7ea6-bffa-c717-85f2-2586ee49db0e/mzaf_7575169949124480895.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ac/d9/de/acd9de29-6561-49ff-f9fb-ff0e5ac7db1f/886444740036.jpg/100x100bb.jpg",
+        "release_date": "1975-03-01",
+        "duration_sec": "169",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/shes-actin-single-im-drinkin-doubles/944998577?i=944998588",
+        "recording_id": "apple_music:944998588",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Gary Stewart",
+        "song": "She's Actin' Single (I'm Drinkin' Doubles)",
+        "recordingUrl": "https://music.apple.com/us/album/shes-actin-single-im-drinkin-doubles/944998577?i=944998588",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:944998588",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/ca/7e/30ca7ea6-bffa-c717-85f2-2586ee49db0e/mzaf_7575169949124480895.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "944998588",
+        "artistExternalId": "18576",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:23.828Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 10,
+          "recordingUrl": "https://music.apple.com/us/song/shes-actin-single-im-drinkin-doubles/944998588",
+          "recordingId": "apple_music:944998588",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ac/d9/de/acd9de29-6561-49ff-f9fb-ff0e5ac7db1f/886444740036.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1116737,
+          "sha256": "8c205b90f21e83933436c980667c52d3c59fa531557298c7241e4cdabe6d8a12",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.01898,
+            "decodedBytes": 5299444,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Miranda Lambert",
+        "song": "Mama's Broken Heart",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/d2/d5/c4d2d580-074d-b9f3-1f19-4d63f7eda301/mzaf_10243399677134905294.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ec/23/a2/ec23a27b-c220-60f9-819a-ddf1f5cec07f/mzi.vribnyar.jpg/100x100bb.jpg",
+        "release_date": "2011-11-01",
+        "duration_sec": "179",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/mamas-broken-heart/466581398?i=466581404",
+        "recording_id": "apple_music:466581404",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Miranda Lambert",
+        "song": "Mama's Broken Heart",
+        "recordingUrl": "https://music.apple.com/us/album/mamas-broken-heart/466581398?i=466581404",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:466581404",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/d2/d5/c4d2d580-074d-b9f3-1f19-4d63f7eda301/mzaf_10243399677134905294.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "466581404",
+        "artistExternalId": "18732261",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:23.814Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 11,
+          "recordingUrl": "https://music.apple.com/us/song/mamas-broken-heart/466581404",
+          "recordingId": "apple_music:466581404",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ec/23/a2/ec23a27b-c220-60f9-819a-ddf1f5cec07f/mzi.vribnyar.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1082732,
+          "sha256": "bad330d673ac56e7ba36a65437b8417d1d823d59e1a41c74a2b370059a227b28",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.004989,
+            "decodedBytes": 5296976,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Diamond Rio",
+        "song": "Meet In the Middle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/db/49/efdb4979-c517-7f6e-d887-e00a94377cbc/mzaf_1347761819539978358.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/06/c5/d806c53c-9b6c-3d9d-f34f-87365b6bcf3a/mzi.lyhnpiym.jpg/100x100bb.jpg",
+        "release_date": "1991-05-28",
+        "duration_sec": "198",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/meet-in-the-middle/260156370?i=260156377",
+        "recording_id": "apple_music:260156377",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Diamond Rio",
+        "song": "Meet In the Middle",
+        "recordingUrl": "https://music.apple.com/us/album/meet-in-the-middle/260156370?i=260156377",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:260156377",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/db/49/efdb4979-c517-7f6e-d887-e00a94377cbc/mzaf_1347761819539978358.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "260156377",
+        "artistExternalId": "257301",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:24.787Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 12,
+          "recordingUrl": "https://music.apple.com/us/song/meet-in-the-middle/260156377",
+          "recordingId": "apple_music:260156377",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d8/06/c5/d806c53c-9b6c-3d9d-f34f-87365b6bcf3a/mzi.lyhnpiym.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1062258,
+          "sha256": "5948254389ed5933b8691c16e2296e53cd9d574a98dfd97ca5c482a0ed64cec8",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.01898,
+            "decodedBytes": 5299444,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Shania Twain",
+        "song": "Any Man of Mine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/6b/a4/aa6ba496-0c30-4d44-6945-f6cfe9304101/mzaf_865892326645598619.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/92/92/94/92929471-71e2-4ff7-131e-2ad7693c4aaf/06UMGIM15740.rgb.jpg/100x100bb.jpg",
+        "release_date": "1995-02-03",
+        "duration_sec": "247",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/any-man-of-mine/1440867115?i=1440867120",
+        "recording_id": "apple_music:1440867120",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Shania Twain",
+        "song": "Any Man of Mine",
+        "recordingUrl": "https://music.apple.com/us/album/any-man-of-mine/1440867115?i=1440867120",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:1440867120",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/6b/a4/aa6ba496-0c30-4d44-6945-f6cfe9304101/mzaf_865892326645598619.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440867120",
+        "artistExternalId": "129974",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:26.269Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 13,
+          "recordingUrl": "https://music.apple.com/us/song/any-man-of-mine/1440867120",
+          "recordingId": "apple_music:1440867120",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/92/92/94/92929471-71e2-4ff7-131e-2ad7693c4aaf/06UMGIM15740.rgb.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1060918,
+          "sha256": "3c9fec417c4e5e9ed66922476ad014e08094e99c8cd98fb25f89e965f3caac6e",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.016871,
+            "decodedBytes": 5299072,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Waylon Jennings",
+        "song": "Luckenbach, Texas (Back to the Basics of Love) [feat. Willie Nelson]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/d4/0c/add40ceb-3239-fe41-fce7-880026f1e13a/mzaf_14426653538103098027.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/a1/d4/caa1d494-e5b7-dd2c-f3d6-03684dadd292/886447676875.jpg/100x100bb.jpg",
+        "release_date": "1977-04-11",
+        "duration_sec": "200",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/luckenbach-texas-back-to-the-basics-of-love-feat/1459280270?i=1459280652",
+        "recording_id": "apple_music:1459280652",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Waylon Jennings",
+        "song": "Luckenbach, Texas (Back to the Basics of Love) [feat. Willie Nelson]",
+        "recordingUrl": "https://music.apple.com/us/album/luckenbach-texas-back-to-the-basics-of-love-feat/1459280270?i=1459280652",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:1459280652",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/d4/0c/add40ceb-3239-fe41-fce7-880026f1e13a/mzaf_14426653538103098027.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1459280652",
+        "artistExternalId": "70127",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:25.264Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 14,
+          "recordingUrl": "https://music.apple.com/us/song/luckenbach-texas-back-to-the-basics-of-love-feat/1459280652",
+          "recordingId": "apple_music:1459280652",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/a1/d4/caa1d494-e5b7-dd2c-f3d6-03684dadd292/886447676875.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1057091,
+          "sha256": "7310bd78e8e159e172c033e5147cbebac4103b86819e5f46852a2d8827b1c5f6",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.01898,
+            "decodedBytes": 5299444,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "George Strait",
+        "song": "Fool Hearted Memory",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/7e/3b/8b7e3b1a-0387-9093-8187-2fc9fd21d5d7/mzaf_1050781389930364675.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/14/2f/59/142f59f9-f2f9-3d36-f9a9-eae58277a369/00602547571540.rgb.jpg/100x100bb.jpg",
+        "release_date": "1982-05-27",
+        "duration_sec": "160",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/fool-hearted-memory/1440848728?i=1440849041",
+        "recording_id": "apple_music:1440849041",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "George Strait",
+        "song": "Fool Hearted Memory",
+        "recordingUrl": "https://music.apple.com/us/album/fool-hearted-memory/1440848728?i=1440849041",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:1440849041",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/7e/3b/8b7e3b1a-0387-9093-8187-2fc9fd21d5d7/mzaf_1050781389930364675.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440849041",
+        "artistExternalId": "96353",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:26.260Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 15,
+          "recordingUrl": "https://music.apple.com/us/song/fool-hearted-memory/1440849041",
+          "recordingId": "apple_music:1440849041",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/14/2f/59/142f59f9-f2f9-3d36-f9a9-eae58277a369/00602547571540.rgb.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1060190,
+          "sha256": "a84068b7af1696f331c78107eeb78c13fc0c67ff924c422adf133f81aa4db113",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "LeAnn Rimes",
+        "song": "One Way Ticket (Because I Can)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/99/3f/d6993f21-917d-074a-c149-89a541416ef9/mzaf_9908013376526745677.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/34/4b/03344b87-89aa-12e7-2f37-ae118c5703d4/715187782129.png/100x100bb.jpg",
+        "release_date": "1996-07-09",
+        "duration_sec": "224",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/one-way-ticket-because-i-can/68870764?i=68870056",
+        "recording_id": "apple_music:68870056",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "LeAnn Rimes",
+        "song": "One Way Ticket (Because I Can)",
+        "recordingUrl": "https://music.apple.com/us/album/one-way-ticket-because-i-can/68870764?i=68870056",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:68870056",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/99/3f/d6993f21-917d-074a-c149-89a541416ef9/mzaf_9908013376526745677.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "68870056",
+        "artistExternalId": "521500",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:27.830Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 16,
+          "recordingUrl": "https://music.apple.com/us/song/one-way-ticket-because-i-can/68870056",
+          "recordingId": "apple_music:68870056",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/34/4b/03344b87-89aa-12e7-2f37-ae118c5703d4/715187782129.png/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1120719,
+          "sha256": "bc026fe7059b264efe17b337130e066aabb8b4a7e594c2897c0ef4bbeb22f4d8",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.01898,
+            "decodedBytes": 5299444,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Merle Haggard",
+        "song": "Big City",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/0e/88/e70e889f-cf94-12ac-a7aa-435c6dcd26e3/mzaf_16787815823184698322.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/86/df/c6/86dfc6a1-14a0-c4a8-9c31-94790f43601b/dj.weexcbfc.jpg/100x100bb.jpg",
+        "release_date": "1981-10-01",
+        "duration_sec": "182",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/big-city/1005186046?i=1005186049",
+        "recording_id": "apple_music:1005186049",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Merle Haggard",
+        "song": "Big City",
+        "recordingUrl": "https://music.apple.com/us/album/big-city/1005186046?i=1005186049",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:1005186049",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/0e/88/e70e889f-cf94-12ac-a7aa-435c6dcd26e3/mzaf_16787815823184698322.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1005186049",
+        "artistExternalId": "170987",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:27.810Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 17,
+          "recordingUrl": "https://music.apple.com/us/song/big-city/1005186049",
+          "recordingId": "apple_music:1005186049",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/86/df/c6/86dfc6a1-14a0-c4a8-9c31-94790f43601b/dj.weexcbfc.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1093798,
+          "sha256": "8a515f973d35a4392218c09a2105438dd8b7948045830a8fb7d23def065ad2e5",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.01898,
+            "decodedBytes": 5299444,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Nitty Gritty Dirt Band",
+        "song": "Fishin' In the Dark",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/39/72/45397267-1eab-20fe-9e73-45bca2e76e2d/mzaf_3211636658606298065.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/93/38/44/9338444f-8003-2c1c-4f61-c72c62c9850c/dj.uprjxxxf.jpg/100x100bb.jpg",
+        "release_date": "1987-05-01",
+        "duration_sec": "203",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/fishin-in-the-dark/358599879?i=358599883",
+        "recording_id": "apple_music:358599883",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Nitty Gritty Dirt Band",
+        "song": "Fishin' In the Dark",
+        "recordingUrl": "https://music.apple.com/us/album/fishin-in-the-dark/358599879?i=358599883",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:358599883",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/39/72/45397267-1eab-20fe-9e73-45bca2e76e2d/mzaf_3211636658606298065.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "358599883",
+        "artistExternalId": "166718",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:27.735Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 18,
+          "recordingUrl": "https://music.apple.com/us/song/fishin-in-the-dark/358599883",
+          "recordingId": "apple_music:358599883",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/93/38/44/9338444f-8003-2c1c-4f61-c72c62c9850c/dj.uprjxxxf.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1049724,
+          "sha256": "57657a951510a5d860a2ae62dce04aa4914485227315eb5b78c18088689e52cb",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.003537,
+            "decodedBytes": 5296720,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Faith Hill",
+        "song": "Wild One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/42/36/7e423614-7981-06c6-2d7e-9bc494a29729/mzaf_2625009992604743661.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/1b/3e/1a1b3e80-3bfc-9512-8f8c-f90b33e2b44e/mzi.hfomfelr.jpg/100x100bb.jpg",
+        "release_date": "1993-09-23",
+        "duration_sec": "165",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/wild-one/331984592?i=331985117",
+        "recording_id": "apple_music:331985117",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Faith Hill",
+        "song": "Wild One",
+        "recordingUrl": "https://music.apple.com/us/album/wild-one/331984592?i=331985117",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:331985117",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/42/36/7e423614-7981-06c6-2d7e-9bc494a29729/mzaf_2625009992604743661.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "331985117",
+        "artistExternalId": "168620",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:29.371Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 19,
+          "recordingUrl": "https://music.apple.com/us/song/wild-one/331985117",
+          "recordingId": "apple_music:331985117",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/1b/3e/1a1b3e80-3bfc-9512-8f8c-f90b33e2b44e/mzi.hfomfelr.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1061760,
+          "sha256": "31345da7426b508c73ddff1ba2e58d8d47b40598887f41115f0beb27368dc392",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Patsy Cline",
+        "song": "Walkin' After Midnight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/df/af/d1dfafb3-2f80-75df-2f4f-b321d122b24f/mzaf_2699848131276448088.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/36/5f/6e/365f6e54-36ff-cb2b-4f85-8dae17a5535c/14UMGIM00863.rgb.jpg/100x100bb.jpg",
+        "release_date": "1957-02-11",
+        "duration_sec": "119",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/walkin-after-midnight/1440825668?i=1440825669",
+        "recording_id": "apple_music:1440825669",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Patsy Cline",
+        "song": "Walkin' After Midnight",
+        "recordingUrl": "https://music.apple.com/us/album/walkin-after-midnight/1440825668?i=1440825669",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:1440825669",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/df/af/d1dfafb3-2f80-75df-2f4f-b321d122b24f/mzaf_2699848131276448088.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1440825669",
+        "artistExternalId": "95778",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:28.280Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 20,
+          "recordingUrl": "https://music.apple.com/us/song/walkin-after-midnight/1440825669",
+          "recordingId": "apple_music:1440825669",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/36/5f/6e/365f6e54-36ff-cb2b-4f85-8dae17a5535c/14UMGIM00863.rgb.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1152271,
+          "sha256": "3a561e330493391dd9a144187540ff089bdb4e533315250068a45ef5ec0b5d74",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.009705,
+            "decodedBytes": 5297808,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Kitty Wells",
+        "song": "It Wasn't God Who Made Honky Tonk Angels",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/55/68/0c55680c-4901-504c-72dc-f73c9a886722/mzaf_2012176673543024674.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/9f/77/c69f7798-7fef-a175-25d5-e7888f92229a/00602567764144.rgb.jpg/100x100bb.jpg",
+        "release_date": "1952-01-01",
+        "duration_sec": "154",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/it-wasnt-god-who-made-honky-tonk-angels/1434915074?i=1434915078",
+        "recording_id": "apple_music:1434915078",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Kitty Wells",
+        "song": "It Wasn't God Who Made Honky Tonk Angels",
+        "recordingUrl": "https://music.apple.com/us/album/it-wasnt-god-who-made-honky-tonk-angels/1434915074?i=1434915078",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:1434915078",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/55/68/0c55680c-4901-504c-72dc-f73c9a886722/mzaf_2012176673543024674.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1434915078",
+        "artistExternalId": "71511",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:29.328Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 21,
+          "recordingUrl": "https://music.apple.com/us/song/it-wasnt-god-who-made-honky-tonk-angels/1434915078",
+          "recordingId": "apple_music:1434915078",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/9f/77/c69f7798-7fef-a175-25d5-e7888f92229a/00602567764144.rgb.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1012048,
+          "sha256": "0017f7ebbcf2a2885a0aeaba728d5a262e44e127fd040fdb61ae1cea330f36ba",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Eric Church",
+        "song": "Springsteen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/8f/27/608f2726-6ff7-672b-520b-46e089153381/mzaf_4724250643593689447.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/76/77/69767702-ea47-d219-a13c-0f51e19e6ccb/13UABIM59426.rgb.jpg/100x100bb.jpg",
+        "release_date": "2011-07-26",
+        "duration_sec": "263",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/springsteen/721280109?i=721280659",
+        "recording_id": "apple_music:721280659",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Eric Church",
+        "song": "Springsteen",
+        "recordingUrl": "https://music.apple.com/us/album/springsteen/721280109?i=721280659",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:721280659",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/8f/27/608f2726-6ff7-672b-520b-46e089153381/mzaf_4724250643593689447.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "721280659",
+        "artistExternalId": "123055194",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:29.813Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 22,
+          "recordingUrl": "https://music.apple.com/us/song/springsteen/721280659",
+          "recordingId": "apple_music:721280659",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/76/77/69767702-ea47-d219-a13c-0f51e19e6ccb/13UABIM59426.rgb.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1009569,
+          "sha256": "a1a6824a222b6641b60336cda0b4733de93352488c35e34dad63562db0bd223c",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.008617,
+            "decodedBytes": 5297616,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "George Jones",
+        "song": "The Grand Tour (Single Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/d2/c5/a7d2c5ee-1bd4-e99a-8855-5f99ee1f22f7/mzaf_16385580044981942530.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/06/3e/4a/063e4a20-b139-6762-3329-0a8ef2b83a7a/074646931929.jpg/100x100bb.jpg",
+        "release_date": "1974-05-03",
+        "duration_sec": "187",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/the-grand-tour-single-version/155664269?i=155664352",
+        "recording_id": "apple_music:155664352",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "George Jones",
+        "song": "The Grand Tour (Single Version)",
+        "recordingUrl": "https://music.apple.com/us/album/the-grand-tour-single-version/155664269?i=155664352",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:155664352",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/d2/c5/a7d2c5ee-1bd4-e99a-8855-5f99ee1f22f7/mzaf_16385580044981942530.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "155664352",
+        "artistExternalId": "17488",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:30.872Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 23,
+          "recordingUrl": "https://music.apple.com/us/song/the-grand-tour-single-version/155664352",
+          "recordingId": "apple_music:155664352",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/06/3e/4a/063e4a20-b139-6762-3329-0a8ef2b83a7a/074646931929.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1079393,
+          "sha256": "e4f2d91a7edad884893b0edc1e9b7574d6d7fcb6f69be84851d832a80a071b85",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.01898,
+            "decodedBytes": 5299444,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "folk_country_traditional",
+        "style": "country",
+        "artist": "Larry Gatlin & The Gatlin Brothers",
+        "song": "Houston (Means I'm One Day Closer to You)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/a4/4c/84a44c75-78b1-86e6-5207-1f4d4ed8f11d/mzaf_17307750712661600119.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/27/9f/6f/dj.ushikqhx.jpg/100x100bb.jpg",
+        "release_date": "1979-01-01",
+        "duration_sec": "175",
+        "artist_genre": "country",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "source_url": "https://music.apple.com/us/album/houston-means-im-one-day-closer-to-you/192488207?i=192488706",
+        "recording_id": "apple_music:192488706",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "country",
+        "artist": "Larry Gatlin & The Gatlin Brothers",
+        "song": "Houston (Means I'm One Day Closer to You)",
+        "recordingUrl": "https://music.apple.com/us/album/houston-means-im-one-day-closer-to-you/192488207?i=192488706",
+        "evidenceUrl": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+        "recordingId": "apple_music:192488706",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Country in Country Jukebox Essentials; broad country editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/a4/4c/84a44c75-78b1-86e6-5207-1f4d4ed8f11d/mzaf_17307750712661600119.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "192488706",
+        "artistExternalId": "467049",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:19:30.892Z",
+        "editorialMembership": {
+          "playlistId": "pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "playlistName": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "position": 24,
+          "recordingUrl": "https://music.apple.com/us/song/houston-means-im-one-day-closer-to-you/192488706",
+          "recordingId": "apple_music:192488706",
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:13:13.451Z",
+          "country": "us",
+          "primaryGenreName": "Country",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features/27/9f/6f/dj.ushikqhx.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1091658,
+          "sha256": "9362081424d693f31cabb7c7cfd60e56ec40ff5018ce3ec79575c7148465ac87",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.01898,
+            "decodedBytes": 5299444,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": []
+}

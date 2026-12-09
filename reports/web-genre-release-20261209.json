@@ -1,0 +1,533 @@
+{
+  "version": 1,
+  "baseCommit": "5283d23fb1d6f80bb4bf2e6c0d4cb4a6f495a547",
+  "build": "20261209genres2",
+  "checkedAt": "2026-12-09T14:05:41.652550+00:00",
+  "catalog": {
+    "styles": 204,
+    "legacyStylesPreserved": 180,
+    "newStyleIds": [
+      "afrobeats",
+      "blues",
+      "bossa_nova",
+      "classical",
+      "country",
+      "dancehall",
+      "dub",
+      "folk",
+      "forro",
+      "funk_soul",
+      "hip_hop",
+      "jazz",
+      "metal",
+      "mpb",
+      "pop",
+      "rap_brasileiro",
+      "reggae",
+      "reggaeton",
+      "rnb",
+      "roots_reggae",
+      "salsa",
+      "samba",
+      "sertanejo",
+      "soul"
+    ],
+    "newCatalogEntries": 576,
+    "uniqueRecordingsInNewSelections": 573,
+    "distinctProviderArtistsInNewSelections": 556,
+    "minimumArtistsPerNewStyle": 24,
+    "uniqueArtistTitlesBefore": 9699,
+    "uniqueArtistTitlesAfter": 10270,
+    "startupCoreUnchanged": true
+  },
+  "browserSamples": [
+    {
+      "engine": "chromium",
+      "profile": "desktop Chromium",
+      "stylesTested": 25,
+      "newStylesTested": 24,
+      "actualPlaybackPassed": 25,
+      "matchingCoversDecoded": 25,
+      "firstPassPassed": 25,
+      "lookupPosts": 0,
+      "sourceHashes": {
+        "index.html": "9bd39988cf968241bea0b3b249ae6e8fa1de004d235ef9292bd4ee227ede5363",
+        "app.min.js": "2a95fd4ae2d81fe146c49f36e959e4e1f4045255457a00b3cc8e9ed3a8b010dc",
+        "styles.min.css": "fac25b3713d964f19fb9d54933262980fb74a121999ec7a51abcf0c93cdbe2b9",
+        "catalog-runtime.min.js": "630fbcdb0314e9780d2cc3bcde9ca89c0a009206760aecc393a42f9dcf8a6943",
+        "discovery-experience.js": "6f8f34c89bdd904619709083fb1ef22b3a31f3b9182dc616948812c1bbf7a3de",
+        "discovery-experience.css": "c464d4dd459fa4801a88b96f29d10fd38b3c2903156096830964828acf033a43",
+        "web-genres.js": "fe07f5b1fec6d5beef7d1b541f1dc2c9719a59f5308dfac00afbd49eecb52a8b",
+        "web-style-picker.js": "1db872caa66857456ac7c98c3d6792af08448e7500d1d41f9e51b5534f2fc64a",
+        "data/runtime-catalog-v1/manifest.json": "50a0a09f020ca711338eec897309b417d5aadf177b45236d3c3362b4178e2af5"
+      },
+      "results": [
+        {
+          "style": "afrobeats",
+          "artist": "Ayra Starr",
+          "title": "Rush",
+          "recordingId": "apple_music:1642898573",
+          "playedSeconds": 1.265825,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "blues",
+          "artist": "John Lee Hooker",
+          "title": "Boogie Chillen'",
+          "recordingId": "apple_music:1621355393",
+          "playedSeconds": 1.206519,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "bossa_nova",
+          "artist": "Walter Wanderley",
+          "title": "Vivo Sonhando",
+          "recordingId": "apple_music:1441034269",
+          "playedSeconds": 1.206642,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "classical",
+          "artist": "Hélène Grimaud",
+          "title": "The Messenger (For Piano Solo)",
+          "recordingId": "apple_music:1645448626",
+          "playedSeconds": 1.031118,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "country",
+          "artist": "Kitty Wells",
+          "title": "It Wasn't God Who Made Honky Tonk Angels",
+          "recordingId": "apple_music:1434915078",
+          "playedSeconds": 1.040329,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "dancehall",
+          "artist": "Vybz Kartel",
+          "title": "Clarks (feat. Popcaan & Gaza Slim) [2017 Remastered]",
+          "recordingId": "apple_music:1556314018",
+          "playedSeconds": 1.005216,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "dub",
+          "artist": "Sly & Robbie",
+          "title": "Burial Dub",
+          "recordingId": "apple_music:44383352",
+          "playedSeconds": 1.013327,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "folk",
+          "artist": "Leonard Cohen",
+          "title": "The Partisan",
+          "recordingId": "apple_music:185985710",
+          "playedSeconds": 1.268752,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "forro",
+          "artist": "Quinteto Violado",
+          "title": "Que Nem Jiló",
+          "recordingId": "apple_music:631916043",
+          "playedSeconds": 1.270116,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "funk_soul",
+          "artist": "George Clinton",
+          "title": "Atomic Dog",
+          "recordingId": "apple_music:1443162305",
+          "playedSeconds": 1.216085,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "hard_rock",
+          "artist": "Joan Jett & The Blackhearts",
+          "title": "I Love Rock 'N Roll",
+          "recordingId": "apple_music:6823051502",
+          "playedSeconds": 1.031035,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "hip_hop",
+          "artist": "Shyne Featuring Barrington Levy",
+          "title": "Bad Boyz",
+          "recordingId": "apple_music:80981097",
+          "playedSeconds": 1.260812,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "jazz",
+          "artist": "Jim Hall",
+          "title": "Deep in a Dream",
+          "recordingId": "apple_music:1398455808",
+          "playedSeconds": 6.275704,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "metal",
+          "artist": "Black Sabbath",
+          "title": "Iron Man",
+          "recordingId": "apple_music:785232524",
+          "playedSeconds": 1.256207,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "mpb",
+          "artist": "João Bosco",
+          "title": "Linha de Passe",
+          "recordingId": "apple_music:321823546",
+          "playedSeconds": 1.201283,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "pop",
+          "artist": "Clairo",
+          "title": "Sexy to Someone",
+          "recordingId": "apple_music:1742301417",
+          "playedSeconds": 1.016327,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "rap_brasileiro",
+          "artist": "FBC & Go Dassisti",
+          "title": "Se Eu Não Te Cantar",
+          "recordingId": "apple_music:1488377879",
+          "playedSeconds": 1.264541,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "reggae",
+          "artist": "Busy Signal, Kenny Haiti & Crawba Genius",
+          "title": "Wet Remix",
+          "recordingId": "apple_music:6764348375",
+          "playedSeconds": 1.098359,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "reggaeton",
+          "artist": "RKM & Ken-Y",
+          "title": "Down",
+          "recordingId": "apple_music:1172991900",
+          "playedSeconds": 1.236954,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "rnb",
+          "artist": "Boyz II Men",
+          "title": "On Bended Knee",
+          "recordingId": "apple_music:1440773598",
+          "playedSeconds": 1.024864,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "roots_reggae",
+          "artist": "Junior Byles",
+          "title": "Fade Away",
+          "recordingId": "apple_music:355934764",
+          "playedSeconds": 1.021036,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "salsa",
+          "artist": "Willie Colón & Ruben Blades",
+          "title": "Pedro Navaja",
+          "recordingId": "apple_music:1579606252",
+          "playedSeconds": 1.213035,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "samba",
+          "artist": "Chico Buarque",
+          "title": "Samba de Orly",
+          "recordingId": "apple_music:1442845751",
+          "playedSeconds": 1.256797,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "sertanejo",
+          "artist": "Victor & Leo",
+          "title": "Na Linha do Tempo",
+          "recordingId": "apple_music:719570250",
+          "playedSeconds": 1.015813,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "soul",
+          "artist": "Nina Simone",
+          "title": "I Wish I Knew How It Would Feel to Be Free",
+          "recordingId": "apple_music:209416084",
+          "playedSeconds": 1.00435,
+          "matchingCoverDecoded": true
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "profile": "iPhone13 WebKit",
+      "stylesTested": 25,
+      "newStylesTested": 24,
+      "actualPlaybackPassed": 25,
+      "matchingCoversDecoded": 25,
+      "firstPassPassed": 25,
+      "lookupPosts": 0,
+      "sourceHashes": {
+        "index.html": "9bd39988cf968241bea0b3b249ae6e8fa1de004d235ef9292bd4ee227ede5363",
+        "app.min.js": "2a95fd4ae2d81fe146c49f36e959e4e1f4045255457a00b3cc8e9ed3a8b010dc",
+        "styles.min.css": "fac25b3713d964f19fb9d54933262980fb74a121999ec7a51abcf0c93cdbe2b9",
+        "catalog-runtime.min.js": "630fbcdb0314e9780d2cc3bcde9ca89c0a009206760aecc393a42f9dcf8a6943",
+        "discovery-experience.js": "6f8f34c89bdd904619709083fb1ef22b3a31f3b9182dc616948812c1bbf7a3de",
+        "discovery-experience.css": "c464d4dd459fa4801a88b96f29d10fd38b3c2903156096830964828acf033a43",
+        "web-genres.js": "fe07f5b1fec6d5beef7d1b541f1dc2c9719a59f5308dfac00afbd49eecb52a8b",
+        "web-style-picker.js": "1db872caa66857456ac7c98c3d6792af08448e7500d1d41f9e51b5534f2fc64a",
+        "data/runtime-catalog-v1/manifest.json": "50a0a09f020ca711338eec897309b417d5aadf177b45236d3c3362b4178e2af5"
+      },
+      "results": [
+        {
+          "style": "afrobeats",
+          "artist": "Burna Boy",
+          "title": "Last Last",
+          "recordingId": "apple_music:1749166881",
+          "playedSeconds": 1.164840626665785,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "blues",
+          "artist": "Big Mama Thornton",
+          "title": "Hound Dog",
+          "recordingId": "apple_music:1444120215",
+          "playedSeconds": 1.164093427337158,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "bossa_nova",
+          "artist": "Doris Monteiro",
+          "title": "Palhaçada",
+          "recordingId": "apple_music:1443395321",
+          "playedSeconds": 1.1436548769965391,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "classical",
+          "artist": "Ralph van Raat",
+          "title": "8 Memories in Watercolor (2002 Version): No. 7, Floating Clouds",
+          "recordingId": "apple_music:1624568333",
+          "playedSeconds": 1.1846721420034572,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "country",
+          "artist": "Faith Hill",
+          "title": "Wild One",
+          "recordingId": "apple_music:331985117",
+          "playedSeconds": 1.167499517331503,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "dancehall",
+          "artist": "Konshens",
+          "title": "Bruk off Yuh Back",
+          "recordingId": "apple_music:1721037651",
+          "playedSeconds": 1.167018180999159,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "dub",
+          "artist": "Scientist",
+          "title": "Drum Song Dub",
+          "recordingId": "apple_music:327626074",
+          "playedSeconds": 1.1590075446640389,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "folk",
+          "artist": "Ramblin' Jack Elliott",
+          "title": "1913 Massacre",
+          "recordingId": "apple_music:1443544798",
+          "playedSeconds": 1.1736352913306218,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "forro",
+          "artist": "Jackson do Pandeiro",
+          "title": "Chiclete Com Banana",
+          "recordingId": "apple_music:479912417",
+          "playedSeconds": 1.2533599819933792,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "funk_soul",
+          "artist": "The Isley Brothers",
+          "title": "It's Your Thing",
+          "recordingId": "apple_music:1030447128",
+          "playedSeconds": 1.0165269829949504,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "hard_rock",
+          "artist": "Def Leppard",
+          "title": "Pour Some Sugar On Me",
+          "recordingId": "apple_music:1440907869",
+          "playedSeconds": 1.1475566766627545,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "hip_hop",
+          "artist": "Beastie Boys",
+          "title": "No Sleep Till Brooklyn",
+          "recordingId": "apple_music:1440912354",
+          "playedSeconds": 1.1449770436720341,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "jazz",
+          "artist": "Jim Hall",
+          "title": "Deep in a Dream",
+          "recordingId": "apple_music:1398455808",
+          "playedSeconds": 1.1604094513360208,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "metal",
+          "artist": "Black Sabbath",
+          "title": "Iron Man",
+          "recordingId": "apple_music:785232524",
+          "playedSeconds": 1.1771585343384106,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "mpb",
+          "artist": "Moraes Moreira",
+          "title": "Lá Vem o Brasil Descendo a Ladeira",
+          "recordingId": "apple_music:379541197",
+          "playedSeconds": 5.227410918332354,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "pop",
+          "artist": "Post Malone",
+          "title": "I Had Some Help (feat. Morgan Wallen)",
+          "recordingId": "apple_music:1752536590",
+          "playedSeconds": 1.13925061732517,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "rap_brasileiro",
+          "artist": "RZO",
+          "title": "O Trem",
+          "recordingId": "apple_music:1105725320",
+          "playedSeconds": 1.3239595239975748,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "reggae",
+          "artist": "Armanii & Weekday",
+          "title": "PROPERTY TAX",
+          "recordingId": "apple_music:6805114894",
+          "playedSeconds": 1.1626334516670302,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "reggaeton",
+          "artist": "R.K.M & Ken-Y",
+          "title": "Tú No Estás",
+          "recordingId": "apple_music:1704073530",
+          "playedSeconds": 1.1828671776756878,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "rnb",
+          "artist": "Maxwell",
+          "title": "Whenever Wherever Whatever (Remastered 2021)",
+          "recordingId": "apple_music:308873916",
+          "playedSeconds": 1.1578509413310039,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "roots_reggae",
+          "artist": "Junior Byles",
+          "title": "Fade Away",
+          "recordingId": "apple_music:355934764",
+          "playedSeconds": 1.1545125656780086,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "salsa",
+          "artist": "Bobby Cruz & Ricardo Ray",
+          "title": "Sonido Bestial",
+          "recordingId": "apple_music:1464273298",
+          "playedSeconds": 1.1956402376569515,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "samba",
+          "artist": "Almir Guineto",
+          "title": "Conselho",
+          "recordingId": "apple_music:1062341484",
+          "playedSeconds": 1.0423942753259299,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "sertanejo",
+          "artist": "João Mineiro & Marciano",
+          "title": "Tudo Passara",
+          "recordingId": "apple_music:713298885",
+          "playedSeconds": 1.0282268746575243,
+          "matchingCoverDecoded": true
+        },
+        {
+          "style": "soul",
+          "artist": "Sly & The Family Stone",
+          "title": "Thank You (Falettinme Be Mice Elf Agin) [Single Version]",
+          "recordingId": "apple_music:212580030",
+          "playedSeconds": 1.1588736780044266,
+          "matchingCoverDecoded": true
+        }
+      ]
+    }
+  ],
+  "layoutChecks": [
+    {
+      "engine": "chromium",
+      "navigationLayouts": 75,
+      "populatedCardLayouts": 15,
+      "genreCases": 6,
+      "appBuildAtCheck": "20261209genres1",
+      "note": "The g2 correction only changed catalog memberships/replay; visual assets stayed identical."
+    },
+    {
+      "engine": "webkit",
+      "navigationLayouts": 75,
+      "populatedCardLayouts": 15,
+      "genreCases": 6,
+      "appBuildAtCheck": "20261209genres1",
+      "note": "The g2 correction only changed catalog memberships/replay; visual assets stayed identical."
+    }
+  ],
+  "algorithmChecks": {
+    "newStyleSelectionsWithoutRepeat": 288,
+    "distinctArtistsPer12Selections": 12,
+    "crossStyleReplayCases": 10,
+    "mixedCatalogsLoadedTogether": 25,
+    "historyAndRecordingIdentityRegression": "passed",
+    "queueAndRankingRegression": "passed",
+    "nativeAndSimulationGuards": "passed"
+  },
+  "scope": [
+    "Provider HTTP and PCM decode were checked for all576 catalog entries. Browser playback below is a recording sample per style, not all573 recordings.",
+    "The prior180-style audio audit was not repeated in this genre release.",
+    "Mobile browser checks use a WebKit iPhone profile, not a physical handset."
+  ],
+  "assetHashes": {
+    "app.js": "60f07652db7bf26c08b3ac2ae27a97c589abec15cc2c7ad774cd08376f52686c",
+    "app.min.js": "2a95fd4ae2d81fe146c49f36e959e4e1f4045255457a00b3cc8e9ed3a8b010dc",
+    "index.html": "9bd39988cf968241bea0b3b249ae6e8fa1de004d235ef9292bd4ee227ede5363",
+    "catalog-runtime.min.js": "630fbcdb0314e9780d2cc3bcde9ca89c0a009206760aecc393a42f9dcf8a6943",
+    "web-genres.js": "fe07f5b1fec6d5beef7d1b541f1dc2c9719a59f5308dfac00afbd49eecb52a8b",
+    "web-style-picker.js": "1db872caa66857456ac7c98c3d6792af08448e7500d1d41f9e51b5534f2fc64a",
+    "web-visual-refresh.css": "e9d760d96317374977573dddb0ea5ef4addd8931ada49706742282a0e69c1671",
+    "data/runtime-catalog-v1/manifest.json": "50a0a09f020ca711338eec897309b417d5aadf177b45236d3c3362b4178e2af5"
+  }
+}

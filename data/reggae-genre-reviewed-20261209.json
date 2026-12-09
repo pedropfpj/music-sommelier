@@ -1,0 +1,1666 @@
+{
+  "version": 1,
+  "style": "reggae",
+  "checkedAt": "2026-12-09T13:16:20.925Z",
+  "records": [
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Popcaan",
+        "song": "Comments",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f1/39/b1f13910-2a61-550e-53d4-7a6daf8c6297/mzaf_4378282313928338877.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/05/28/cc052818-b379-5ef8-ac17-8dfd14a17af3/0.jpg/100x100bb.jpg",
+        "release_date": "2026-08-09",
+        "duration_sec": "163",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/comments/1763677615?i=1763677616",
+        "recording_id": "apple_music:1763677616",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Popcaan",
+        "song": "Comments",
+        "recordingUrl": "https://music.apple.com/us/album/comments/1763677615?i=1763677616",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:1763677616",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f1/39/b1f13910-2a61-550e-53d4-7a6daf8c6297/mzaf_4378282313928338877.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1763677616",
+        "artistExternalId": "1098276161",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:33.074Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 1,
+          "recordingUrl": "https://music.apple.com/us/song/comments/1763677616",
+          "recordingId": "apple_music:1763677616",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/05/28/cc052818-b379-5ef8-ac17-8dfd14a17af3/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1026693,
+          "sha256": "65bd2d706bad504bc9b93ecb4b9dac09acce277cf2fa9c53c6461de962b3cffc",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Chronic Law, Sheff G & CJTheChemist",
+        "song": "Whats Cooking",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/31/f1/e731f115-873d-e14c-424b-3249aaf810a3/mzaf_2690166126299639540.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/68/f5/df68f5e8-c902-21af-aee7-85477940e156/1200220218684.jpg/100x100bb.jpg",
+        "release_date": "2026-10-16",
+        "duration_sec": "148",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/whats-cooking/6817878571?i=6817878903",
+        "recording_id": "apple_music:6817878903",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Chronic Law, Sheff G & CJTheChemist",
+        "song": "Whats Cooking",
+        "recordingUrl": "https://music.apple.com/us/album/whats-cooking/6817878571?i=6817878903",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6817878903",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/31/f1/e731f115-873d-e14c-424b-3249aaf810a3/mzaf_2690166126299639540.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6817878903",
+        "artistExternalId": "628181096",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:34.675Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 2,
+          "recordingUrl": "https://music.apple.com/us/song/whats-cooking/6817878903",
+          "recordingId": "apple_music:6817878903",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Reggae",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/68/f5/df68f5e8-c902-21af-aee7-85477940e156/1200220218684.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 992880,
+          "sha256": "633eec71ba89d907216e8f3043178b19fe0559b12c609e555474b7abe113da05",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.003537,
+            "decodedBytes": 5296720,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Dre Island",
+        "song": "Never Had A Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/c4/84/d9c48438-402f-8282-05f7-02bc806e619e/mzaf_182262825647311620.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/fe/a9/ddfea96f-33e5-e8b1-e8e8-8a820f898a18/824296503614_cover.jpg/100x100bb.jpg",
+        "release_date": "2026-07-24",
+        "duration_sec": "210",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/never-had-a-love/1896068325?i=6765773912",
+        "recording_id": "apple_music:6765773912",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Dre Island",
+        "song": "Never Had A Love",
+        "recordingUrl": "https://music.apple.com/us/album/never-had-a-love/1896068325?i=6765773912",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6765773912",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/c4/84/d9c48438-402f-8282-05f7-02bc806e619e/mzaf_182262825647311620.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6765773912",
+        "artistExternalId": "438034921",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:36.092Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 3,
+          "recordingUrl": "https://music.apple.com/us/song/never-had-a-love/6765773912",
+          "recordingId": "apple_music:6765773912",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Reggae",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/fe/a9/ddfea96f-33e5-e8b1-e8e8-8a820f898a18/824296503614_cover.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1041864,
+          "sha256": "705926d319857923ed6727993e725d9674ade9d12876fd39ceac464b6dc1b230",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000544,
+            "decodedBytes": 5296192,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Feloni19 & Cash Code",
+        "song": "How Often",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/b0/e2/f1b0e2cc-6d8a-4ec3-33cf-7b61371d3b6c/mzaf_885788537217220981.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/78/d3/d778d33b-909d-93bf-99aa-f74b8e8227a5/0.jpg/100x100bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "171",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/how-often/1883150576?i=1883150586",
+        "recording_id": "apple_music:1883150586",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Feloni19 & Cash Code",
+        "song": "How Often",
+        "recordingUrl": "https://music.apple.com/us/album/how-often/1883150576?i=1883150586",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:1883150586",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/b0/e2/f1b0e2cc-6d8a-4ec3-33cf-7b61371d3b6c/mzaf_885788537217220981.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1883150586",
+        "artistExternalId": "1792962169",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:37.569Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 4,
+          "recordingUrl": "https://music.apple.com/us/song/how-often/1883150586",
+          "recordingId": "apple_music:1883150586",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/78/d3/d778d33b-909d-93bf-99aa-f74b8e8227a5/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1006612,
+          "sha256": "70ada40157cbb93c9796b697445ab6a3fc78de2b1ab75ec0d5617ce04c345701",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Valiant & DJ Mac",
+        "song": "Coverage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/39/1a/0d391aed-8bb0-f8b1-66d0-12c6a4889b8a/mzaf_10239758942351588550.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/b1/11/f7b11153-564b-eeb6-4ba4-d9496f21a991/0.jpg/100x100bb.jpg",
+        "release_date": "2026-10-23",
+        "duration_sec": "145",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/coverage/6826362123?i=6826362124",
+        "recording_id": "apple_music:6826362124",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Valiant & DJ Mac",
+        "song": "Coverage",
+        "recordingUrl": "https://music.apple.com/us/album/coverage/6826362123?i=6826362124",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6826362124",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/39/1a/0d391aed-8bb0-f8b1-66d0-12c6a4889b8a/mzaf_10239758942351588550.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6826362124",
+        "artistExternalId": "1680941054",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:39.168Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 5,
+          "recordingUrl": "https://music.apple.com/us/song/coverage/6826362124",
+          "recordingId": "apple_music:6826362124",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Reggae",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/b1/11/f7b11153-564b-eeb6-4ba4-d9496f21a991/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 990042,
+          "sha256": "288f1537a11667528f0d3773d40001a4232a52cb525776e064e4050db3115b5d",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Jamal",
+        "song": "Money Fragrance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/95/c5/fb95c581-71cb-180f-f7b6-6c18fcce2879/mzaf_12357681299921666737.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/a8/c1/58a8c107-3ef0-ada9-8514-49dd5805eae5/0.jpg/100x100bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "158",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/money-fragrance/1874409949?i=1874409951",
+        "recording_id": "apple_music:1874409951",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Jamal",
+        "song": "Money Fragrance",
+        "recordingUrl": "https://music.apple.com/us/album/money-fragrance/1874409949?i=1874409951",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:1874409951",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/95/c5/fb95c581-71cb-180f-f7b6-6c18fcce2879/mzaf_12357681299921666737.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1874409951",
+        "artistExternalId": "1391515219",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:40.636Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 6,
+          "recordingUrl": "https://music.apple.com/us/song/money-fragrance/1874409951",
+          "recordingId": "apple_music:1874409951",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/a8/c1/58a8c107-3ef0-ada9-8514-49dd5805eae5/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1029046,
+          "sha256": "4bd5245aa0fb6c02febe75e93b69a0090fa2d74b37bb951779a02d04f1bb0afb",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Drej & Stonebwoy",
+        "song": "Trouble (She Hate Men)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/61/93/6a619393-9833-d9d7-5ad7-4da9c1292a37/mzaf_9174287462374878064.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/2b/86/3f2b863a-5373-8517-ff9a-8c214d07bd6c/17376.jpg/100x100bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "98",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/trouble-she-hate-men/6795205882?i=6795205884",
+        "recording_id": "apple_music:6795205884",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Drej & Stonebwoy",
+        "song": "Trouble (She Hate Men)",
+        "recordingUrl": "https://music.apple.com/us/album/trouble-she-hate-men/6795205882?i=6795205884",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6795205884",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/61/93/6a619393-9833-d9d7-5ad7-4da9c1292a37/mzaf_9174287462374878064.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6795205884",
+        "artistExternalId": "455681128",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:42.119Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 7,
+          "recordingUrl": "https://music.apple.com/us/song/trouble-she-hate-men/6795205884",
+          "recordingId": "apple_music:6795205884",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Worldwide",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/2b/86/3f2b863a-5373-8517-ff9a-8c214d07bd6c/17376.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 981539,
+          "sha256": "3974d06b553f40e61002b36fe9f9189d2710a6eb2764949a5bffa8424425a3b3",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "DJ Mac, CrashDummy & Adofo",
+        "song": "Yes Sah",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/a4/6d/60a46d5e-f885-a1db-6356-b8b78c56a573/mzaf_12152485069458608103.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/41/ef/0641ef25-09b2-8869-3cce-3116db13cfb0/888193914560-copy-c4568dee.png/100x100bb.jpg",
+        "release_date": "2026-10-09",
+        "duration_sec": "164",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/yes-sah/6820940298?i=6820940299",
+        "recording_id": "apple_music:6820940299",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "DJ Mac, CrashDummy & Adofo",
+        "song": "Yes Sah",
+        "recordingUrl": "https://music.apple.com/us/album/yes-sah/6820940298?i=6820940299",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6820940299",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/a4/6d/60a46d5e-f885-a1db-6356-b8b78c56a573/mzaf_12152485069458608103.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6820940299",
+        "artistExternalId": "1613726562",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:43.664Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 8,
+          "recordingUrl": "https://music.apple.com/us/song/yes-sah/6820940299",
+          "recordingId": "apple_music:6820940299",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/41/ef/0641ef25-09b2-8869-3cce-3116db13cfb0/888193914560-copy-c4568dee.png/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 970833,
+          "sha256": "deef6274e71db6afb30cf0a108b46d912bf41dc1251354cc5ff5e88922258761",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.02059,
+            "decodedBytes": 5299728,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Pablo YG",
+        "song": "Competition",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/15/dd/ea15ddd5-18d9-1d20-5813-9f7b7464f6ed/mzaf_5919568059137285555.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/82/8e/fb828e83-f5f1-1a0c-d12c-e2a793790c0f/0.jpg/100x100bb.jpg",
+        "release_date": "2026-09-08",
+        "duration_sec": "152",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/competition/6809929066?i=6809929067",
+        "recording_id": "apple_music:6809929067",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Pablo YG",
+        "song": "Competition",
+        "recordingUrl": "https://music.apple.com/us/album/competition/6809929066?i=6809929067",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6809929067",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/15/dd/ea15ddd5-18d9-1d20-5813-9f7b7464f6ed/mzaf_5919568059137285555.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6809929067",
+        "artistExternalId": "1524524000",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:45.163Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 9,
+          "recordingUrl": "https://music.apple.com/us/song/competition/6809929067",
+          "recordingId": "apple_music:6809929067",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/82/8e/fb828e83-f5f1-1a0c-d12c-e2a793790c0f/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1020908,
+          "sha256": "ea87b0fe613fd9256f0193fd3bc2e9e6e4685f05b9064fa0392c6d858fe925d1",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Dave & Tems",
+        "song": "Raindance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/f4/71/d6f47137-43b6-8dce-4b2c-0827045c68ae/mzaf_15227156188895023873.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/49/24/9949241c-e52c-3018-eae8-c686013a7474/25UM1IM68216.rgb.jpg/100x100bb.jpg",
+        "release_date": "2025-10-24",
+        "duration_sec": "220",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/raindance/1847992481?i=1847992612",
+        "recording_id": "apple_music:1847992612",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Dave & Tems",
+        "song": "Raindance",
+        "recordingUrl": "https://music.apple.com/us/album/raindance/1847992481?i=1847992612",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:1847992612",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/f4/71/d6f47137-43b6-8dce-4b2c-0827045c68ae/mzaf_15227156188895023873.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1847992612",
+        "artistExternalId": "1093500131",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:45.330Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 10,
+          "recordingUrl": "https://music.apple.com/us/song/raindance/1847992612",
+          "recordingId": "apple_music:1847992612",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Hip-Hop/Rap",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/49/24/9949241c-e52c-3018-eae8-c686013a7474/25UM1IM68216.rgb.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1012789,
+          "sha256": "fbe7810680bf6f582bf1e71cd089d8bff1376e024c31a35357f8701938a491d4",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.007982,
+            "decodedBytes": 5297504,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Teejay",
+        "song": "Force",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/f1/e0/17f1e018-4d0f-4bae-3540-3dd15de04318/mzaf_4603555394633718601.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/96/2f/ea962f72-da60-c204-e8e7-23255b954b84/0.jpg/100x100bb.jpg",
+        "release_date": "2026-07-10",
+        "duration_sec": "162",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/force/6779760054?i=6779760055",
+        "recording_id": "apple_music:6779760055",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Teejay",
+        "song": "Force",
+        "recordingUrl": "https://music.apple.com/us/album/force/6779760054?i=6779760055",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6779760055",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/f1/e0/17f1e018-4d0f-4bae-3540-3dd15de04318/mzaf_4603555394633718601.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6779760055",
+        "artistExternalId": "89877687",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:47.360Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 11,
+          "recordingUrl": "https://music.apple.com/us/song/force/6779760055",
+          "recordingId": "apple_music:6779760055",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/96/2f/ea962f72-da60-c204-e8e7-23255b954b84/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 993113,
+          "sha256": "ba0636690884adedb47e90d3a83ec61908ce1673ae81c1bc5f445a86bc5a7412",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Malie Donn",
+        "song": "Opps Song",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/6f/37/f26f3732-bb3a-61a9-156b-a80a457e4160/mzaf_15275403551550669305.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/85/93/60859336-ea4f-d5c9-08a4-1e16f5d7b589/0.jpg/100x100bb.jpg",
+        "release_date": "2026-07-07",
+        "duration_sec": "145",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/opps-song/6788430838?i=6788430839",
+        "recording_id": "apple_music:6788430839",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Malie Donn",
+        "song": "Opps Song",
+        "recordingUrl": "https://music.apple.com/us/album/opps-song/6788430838?i=6788430839",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6788430839",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/6f/37/f26f3732-bb3a-61a9-156b-a80a457e4160/mzaf_15275403551550669305.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6788430839",
+        "artistExternalId": "1608037893",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:48.931Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 12,
+          "recordingUrl": "https://music.apple.com/us/song/opps-song/6788430839",
+          "recordingId": "apple_music:6788430839",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/85/93/60859336-ea4f-d5c9-08a4-1e16f5d7b589/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1037030,
+          "sha256": "28abb1b128ad9668bf8eab7b50abc7d4b83330645df46fd8b2a650890ba553a5",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Armanii & Weekday",
+        "song": "PROPERTY TAX",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/30/bc/9a30bc0a-e428-759f-3679-29c51e7fd242/mzaf_18095517075091476294.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/96/e5/9896e57a-80c2-9478-9cc1-3de32379d001/PROPERTY_TAX_EXPLICIT-copy-7d124dfc.png/100x100bb.jpg",
+        "release_date": "2026-08-27",
+        "duration_sec": "136",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/property-tax/6805114893?i=6805114894",
+        "recording_id": "apple_music:6805114894",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Armanii & Weekday",
+        "song": "PROPERTY TAX",
+        "recordingUrl": "https://music.apple.com/us/album/property-tax/6805114893?i=6805114894",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6805114894",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/30/bc/9a30bc0a-e428-759f-3679-29c51e7fd242/mzaf_18095517075091476294.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6805114894",
+        "artistExternalId": "1519476498",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:50.386Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 13,
+          "recordingUrl": "https://music.apple.com/us/song/property-tax/6805114894",
+          "recordingId": "apple_music:6805114894",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/96/e5/9896e57a-80c2-9478-9cc1-3de32379d001/PROPERTY_TAX_EXPLICIT-copy-7d124dfc.png/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1002517,
+          "sha256": "ecda5162bdac29bbe08e706559aeb92b8edb2d4b76daae2b708472be43895efc",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000181,
+            "decodedBytes": 5296128,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Tano & Christo",
+        "song": "Panco Lane",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/cc/93/bdcc9387-6361-5b8a-0a93-996d8895255d/mzaf_15983921722390854127.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/a6/90/a5a6905b-b780-d38c-a729-acf831e5ab41/708208347605_cover.jpg/100x100bb.jpg",
+        "release_date": "2026-11-06",
+        "duration_sec": "223",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/panco-lane/6825905993?i=6825905994",
+        "recording_id": "apple_music:6825905994",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Tano & Christo",
+        "song": "Panco Lane",
+        "recordingUrl": "https://music.apple.com/us/album/panco-lane/6825905993?i=6825905994",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6825905994",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/cc/93/bdcc9387-6361-5b8a-0a93-996d8895255d/mzaf_15983921722390854127.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6825905994",
+        "artistExternalId": "1659519129",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:51.926Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 14,
+          "recordingUrl": "https://music.apple.com/us/song/panco-lane/6825905994",
+          "recordingId": "apple_music:6825905994",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/a6/90/a5a6905b-b780-d38c-a729-acf831e5ab41/708208347605_cover.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1062371,
+          "sha256": "9c824490932f7547a49bd6b471a5fc2a4af64d0d85b2639e36d55cb3e8254bf9",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000544,
+            "decodedBytes": 5296192,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Ragga Twins & Tippa Irie",
+        "song": "Fed Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/fe/45/41fe45a9-01e3-f568-76db-ced0c0afdcd5/mzaf_6890476954043325937.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/1f/10/f11f1076-301c-908d-ff96-3490c76789c8/5050580881303.png/100x100bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "178",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/fed-up/6807996731?i=6807996735",
+        "recording_id": "apple_music:6807996735",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Ragga Twins & Tippa Irie",
+        "song": "Fed Up",
+        "recordingUrl": "https://music.apple.com/us/album/fed-up/6807996731?i=6807996735",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6807996735",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/fe/45/41fe45a9-01e3-f568-76db-ced0c0afdcd5/mzaf_6890476954043325937.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6807996735",
+        "artistExternalId": "101269499",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:53.435Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 16,
+          "recordingUrl": "https://music.apple.com/us/song/fed-up/6807996735",
+          "recordingId": "apple_music:6807996735",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/1f/10/f11f1076-301c-908d-ff96-3490c76789c8/5050580881303.png/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 981949,
+          "sha256": "bcd3ec926b1cd0ea76f503fdeb799f75105306f2b63aeefddd3fb35533e8de13",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000181,
+            "decodedBytes": 5296128,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Busy Signal, Kenny Haiti & Crawba Genius",
+        "song": "Wet Remix",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/47/21/ad47215c-15fe-2256-1fb2-0a91979bf4fd/mzaf_994126067530180560.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/81/12/4c81125d-62bb-9f9e-cd18-5ed356c055b2/0.jpg/100x100bb.jpg",
+        "release_date": "2026-05-08",
+        "duration_sec": "195",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/wet-remix/1895743562?i=6764348375",
+        "recording_id": "apple_music:6764348375",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Busy Signal, Kenny Haiti & Crawba Genius",
+        "song": "Wet Remix",
+        "recordingUrl": "https://music.apple.com/us/album/wet-remix/1895743562?i=6764348375",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6764348375",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/47/21/ad47215c-15fe-2256-1fb2-0a91979bf4fd/mzaf_994126067530180560.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6764348375",
+        "artistExternalId": "28681640",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:54.975Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 17,
+          "recordingUrl": "https://music.apple.com/us/song/wet-remix/6764348375",
+          "recordingId": "apple_music:6764348375",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/81/12/4c81125d-62bb-9f9e-cd18-5ed356c055b2/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 960237,
+          "sha256": "2d84e4913d86cdbca488a8d23d95ef1594cb83639a7d0e74402dc9506222cb04",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Silk Boss & Quada",
+        "song": "Streets Love No Body",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/41/ec/ff41ec73-d943-d271-621f-0e120fd2783b/mzaf_10223673538891957247.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/3e/37/3b3e3743-f0b1-040a-6ddd-6dadc2a9bf2a/0.jpg/100x100bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "162",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/streets-love-no-body/1889578703?i=1889578888",
+        "recording_id": "apple_music:1889578888",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Silk Boss & Quada",
+        "song": "Streets Love No Body",
+        "recordingUrl": "https://music.apple.com/us/album/streets-love-no-body/1889578703?i=1889578888",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:1889578888",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/41/ec/ff41ec73-d943-d271-621f-0e120fd2783b/mzaf_10223673538891957247.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1889578888",
+        "artistExternalId": "1502456973",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:56.440Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 19,
+          "recordingUrl": "https://music.apple.com/us/song/streets-love-no-body/1889578888",
+          "recordingId": "apple_music:1889578888",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Reggae",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/3e/37/3b3e3743-f0b1-040a-6ddd-6dadc2a9bf2a/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 988538,
+          "sha256": "053fa66fc0eed2c064838652f90687521c4a28681437f61d3873a99732ead7a3",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "450 & CJTheChemist",
+        "song": "Self Worth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/59/b7/cc59b704-bda0-932d-ee25-bf7af8910ea9/mzaf_4231873852586162071.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/d3/e3/26d3e35c-d960-7310-a952-3ac17dceedbc/5026854501079.jpg/100x100bb.jpg",
+        "release_date": "2026-01-09",
+        "duration_sec": "191",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/self-worth/1867893999?i=1867894003",
+        "recording_id": "apple_music:1867894003",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "450 & CJTheChemist",
+        "song": "Self Worth",
+        "recordingUrl": "https://music.apple.com/us/album/self-worth/1867893999?i=1867894003",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:1867894003",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/59/b7/cc59b704-bda0-932d-ee25-bf7af8910ea9/mzaf_4231873852586162071.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1867894003",
+        "artistExternalId": "1458532764",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:56.908Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 22,
+          "recordingUrl": "https://music.apple.com/us/song/self-worth/1867894003",
+          "recordingId": "apple_music:1867894003",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/d3/e3/26d3e35c-d960-7310-a952-3ac17dceedbc/5026854501079.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1016727,
+          "sha256": "d8c825374cdc7559cc87c4254f56282728797a802b6d1eb95f1996589a1a1545",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.003537,
+            "decodedBytes": 5296720,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Kardinal Offishall & NESTA",
+        "song": "My Brother's Keeper (Part 2)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/53/1b/79531b67-5bea-1802-c272-0a1aaae0b0cf/mzaf_17195955475583866019.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/ec/e6/6bece60d-75cc-b1ef-fded-5d515eaefdb3/67370.jpg/100x100bb.jpg",
+        "release_date": "2026-09-25",
+        "duration_sec": "167",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/my-brothers-keeper-part-2/6811965482?i=6811965790",
+        "recording_id": "apple_music:6811965790",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Kardinal Offishall & NESTA",
+        "song": "My Brother's Keeper (Part 2)",
+        "recordingUrl": "https://music.apple.com/us/album/my-brothers-keeper-part-2/6811965482?i=6811965790",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6811965790",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/53/1b/79531b67-5bea-1802-c272-0a1aaae0b0cf/mzaf_17195955475583866019.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6811965790",
+        "artistExternalId": "66490",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:58.510Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 23,
+          "recordingUrl": "https://music.apple.com/us/song/my-brothers-keeper-part-2/6811965790",
+          "recordingId": "apple_music:6811965790",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Hip-Hop/Rap",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/ec/e6/6bece60d-75cc-b1ef-fded-5d515eaefdb3/67370.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 977484,
+          "sha256": "7a2385cb1c3ec82ce4b35335799c0b6e2153d36f450b4f8c4f79d194d65fa2af",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Buju Banton",
+        "song": "Dirty Games",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/da/76/9fda761a-0ecf-f17e-95a5-9daf32bbc8a5/mzaf_1649310913476863473.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/5c/f7/f25cf7e0-95e2-2a7f-f2d8-8d28dc2e4d02/823375053118_Cover.jpg/100x100bb.jpg",
+        "release_date": "2026-03-20",
+        "duration_sec": "154",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/dirty-games/1884413371?i=1884413372",
+        "recording_id": "apple_music:1884413372",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Buju Banton",
+        "song": "Dirty Games",
+        "recordingUrl": "https://music.apple.com/us/album/dirty-games/1884413371?i=1884413372",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:1884413372",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/da/76/9fda761a-0ecf-f17e-95a5-9daf32bbc8a5/mzaf_1649310913476863473.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1884413372",
+        "artistExternalId": "416192",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:14:59.942Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 24,
+          "recordingUrl": "https://music.apple.com/us/song/dirty-games/1884413372",
+          "recordingId": "apple_music:1884413372",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Reggae",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/5c/f7/f25cf7e0-95e2-2a7f-f2d8-8d28dc2e4d02/823375053118_Cover.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 995092,
+          "sha256": "6f32a5216e2baa9ff3d2460a868bf61f177ea7b0add5e3f7835bb33551ef5385",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "DRAGGA",
+        "song": "Screen Share",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/40/94/30409413-facf-73f9-ff48-ceac28e85bfe/mzaf_9671956692350316252.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/2f/18/122f18c5-d294-ed71-1a22-49960aae2e14/0.jpg/100x100bb.jpg",
+        "release_date": "2026-08-25",
+        "duration_sec": "181",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/screen-share/6805259087?i=6805259090",
+        "recording_id": "apple_music:6805259090",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "DRAGGA",
+        "song": "Screen Share",
+        "recordingUrl": "https://music.apple.com/us/album/screen-share/6805259087?i=6805259090",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6805259090",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/40/94/30409413-facf-73f9-ff48-ceac28e85bfe/mzaf_9671956692350316252.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6805259090",
+        "artistExternalId": "1681229768",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:15:01.515Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 25,
+          "recordingUrl": "https://music.apple.com/us/song/screen-share/6805259090",
+          "recordingId": "apple_music:6805259090",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/2f/18/122f18c5-d294-ed71-1a22-49960aae2e14/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 992506,
+          "sha256": "f785c6f7d7cae692f7dffd88856a097cf26d18c183d61fc60dd933e88ad907d6",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "SQUASH & Sky Bad",
+        "song": "Choppa Lessons",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/ee/8f/8cee8f7c-5ec6-1ce4-0c57-51adbd787824/mzaf_3365931828968855703.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/aa/90/bfaa90f6-a25b-e2fe-8d05-88cd06643b6a/0.jpg/100x100bb.jpg",
+        "release_date": "2026-06-17",
+        "duration_sec": "178",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/choppa-lessons/6781407039?i=6781407040",
+        "recording_id": "apple_music:6781407040",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "SQUASH & Sky Bad",
+        "song": "Choppa Lessons",
+        "recordingUrl": "https://music.apple.com/us/album/choppa-lessons/6781407039?i=6781407040",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6781407040",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/ee/8f/8cee8f7c-5ec6-1ce4-0c57-51adbd787824/mzaf_3365931828968855703.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6781407040",
+        "artistExternalId": "915443069",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:15:03.046Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 27,
+          "recordingUrl": "https://music.apple.com/us/song/choppa-lessons/6781407040",
+          "recordingId": "apple_music:6781407040",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/aa/90/bfaa90f6-a25b-e2fe-8d05-88cd06643b6a/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 970785,
+          "sha256": "5192bb40f1e39fb7acd1c48d09bba76122c9ecb20a929efdd601035c83daa9f3",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Lila Iké",
+        "song": "What It Feels Like",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/3e/56/d73e5609-7aed-09d9-946d-33eec313e3fc/mzaf_825660645746675414.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/74/f6/9a74f605-f8e2-1969-f052-b443b26ecc4d/708208917105_cover.jpg/100x100bb.jpg",
+        "release_date": "2026-07-17",
+        "duration_sec": "190",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/what-it-feels-like/6816072075?i=6816072321",
+        "recording_id": "apple_music:6816072321",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Lila Iké",
+        "song": "What It Feels Like",
+        "recordingUrl": "https://music.apple.com/us/album/what-it-feels-like/6816072075?i=6816072321",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:6816072321",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/3e/56/d73e5609-7aed-09d9-946d-33eec313e3fc/mzaf_825660645746675414.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "6816072321",
+        "artistExternalId": "1142193595",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:15:04.491Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 28,
+          "recordingUrl": "https://music.apple.com/us/song/what-it-feels-like/6816072321",
+          "recordingId": "apple_music:6816072321",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Reggae",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/74/f6/9a74f605-f8e2-1969-f052-b443b26ecc4d/708208917105_cover.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1006904,
+          "sha256": "89e3707636740d5cfd2c6dce36e60363f7483b8607528015ed4b3fd2b6532f71",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000544,
+            "decodedBytes": 5296192,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    },
+    {
+      "row": {
+        "universe": "reggae_dub",
+        "style": "reggae",
+        "artist": "Skippa",
+        "song": "Currency",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/03/64/da03649e-1b7a-dd1d-2f54-abd2e8d6fcf8/mzaf_7678666271930273276.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/76/35/46763555-ff9e-8ee9-adb1-6b79b3f308b8/0.jpg/100x100bb.jpg",
+        "release_date": "2025-10-10",
+        "duration_sec": "128",
+        "artist_genre": "reggae",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "source_url": "https://music.apple.com/us/album/currency/1845437597?i=1845437598",
+        "recording_id": "apple_music:1845437598",
+        "source_tags": "web_genres_v1;recording_identity_verified;editorial_membership_verified;provider_preview_verified;bpm_unknown;vocals_unknown",
+        "source": "web_genres_reviewed_20261209"
+      },
+      "proof": {
+        "style": "reggae",
+        "artist": "Skippa",
+        "song": "Currency",
+        "recordingUrl": "https://music.apple.com/us/album/currency/1845437597?i=1845437598",
+        "evidenceUrl": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+        "recordingId": "apple_music:1845437598",
+        "provider": "apple_music",
+        "evidenceLabel": "Exact recording selected by Apple Music Reggae in All Reggae; broad reggae editorial membership only",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/03/64/da03649e-1b7a-dd1d-2f54-abd2e8d6fcf8/mzaf_7678666271930273276.plus.aac.p.m4a",
+        "itunesCountry": "us",
+        "appleTrackId": "1845437598",
+        "artistExternalId": "1588552952",
+        "requiredTags": [
+          "web_genres_v1",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "provider_preview_verified"
+        ],
+        "checkedAt": "2026-12-09T13:15:04.958Z",
+        "editorialMembership": {
+          "playlistId": "pl.70e5370006504b09bff1119a281119f0",
+          "playlistName": "All Reggae",
+          "author": "Apple Music Reggae",
+          "position": 29,
+          "recordingUrl": "https://music.apple.com/us/song/currency/1845437598",
+          "recordingId": "apple_music:1845437598",
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        },
+        "providerMetadata": {
+          "checkedAt": "2026-12-09T13:12:56.748Z",
+          "country": "us",
+          "primaryGenreName": "Modern Dancehall",
+          "coverArtUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/76/35/46763555-ff9e-8ee9-adb1-6b79b3f308b8/0.jpg/100x100bb.jpg"
+        },
+        "previewCheck": {
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "bytes": 1020701,
+          "sha256": "fcf81257cb13bdb3053b51cb9729119435de14dbe374314c0b46ca43a06578d4",
+          "decode": {
+            "method": "macOS afinfo + afconvert to PCM (temporary files deleted)",
+            "durationSec": 30.000454,
+            "decodedBytes": 5296176,
+            "succeeded": true
+          },
+          "browserPlaybackVerified": false
+        }
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": []
+}

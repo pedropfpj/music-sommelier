@@ -1,0 +1,199 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { createRequire } from "node:module";
+import { createAppRuntimeTestContext } from "./app-runtime-test-harness.mjs";
+
+const partial = process.env.SONIC_GENRE_ENGINE_ALLOW_PARTIAL === "1";
+const discovery = createRequire(import.meta.url)("../discovery-experience.js");
+const clone = value => JSON.parse(JSON.stringify(value));
+class Node {
+  constructor(tag = "option") { this.tag = tag; this.children = []; this.dataset = {}; this.value = ""; }
+  append(...nodes) { for (const node of nodes) { if (node.parentElement) node.parentElement.children = node.parentElement.children.filter(item => item !== node); node.parentElement = this; this.children.push(node); } }
+  insertBefore(node, reference) { this.append(node); const index = this.children.indexOf(reference); if (index >= 0) { this.children.pop(); this.children.splice(index, 0, node); } }
+  get options() { return this.children.flatMap(node => node.tag === "option" ? [node] : node.options); }
+  querySelector(selector) { return this.children.find(node => selector === "[data-web-genre-group]" ? node.dataset.webGenreGroup : selector === "[data-web-rock-wave]" ? node.dataset.webRockWave : selector === "optgroup" && node.tag === "optgroup") || null; }
+}
+function context() {
+  const c = createAppRuntimeTestContext();
+  c.window.location.protocol = "http:";
+  c.window.SonicDiscoveryExperience = discovery;
+  c.document.documentElement.dataset.webAudience = "true";
+  c.document.createElement = tag => new Node(tag);
+  c.styleEl = new Node("select");
+  for (const id of Object.keys(c.STYLE_BPM_RULES)) { const option = new Node(); option.value = id; c.styleEl.append(option); }
+  c.configureWebRockWaveDiscovery();
+  const before = c.styleEl.options.length;
+  assert.equal([...c.WEB_GENRE_STYLES.keys()].some(id => c.STYLE_BPM_RULES[id]), false, "New canonical IDs must not collide with electronic styles");
+  c.configureWebGenreDiscovery();
+  assert.equal(c.styleEl.options.length, before + 24);
+  c.configureWebGenreDiscovery();
+  assert.equal(c.styleEl.options.length, before + 24, "Registration is idempotent");
+  c.saveProgress = () => {};
+  c.saveDynamicCatalogCache = () => {};
+  return c;
+}
+const initial = context();
+assert.equal(initial.WEB_GENRE_STYLES.size, 24);
+assert.equal(initial.WEB_GENRE_GROUPS.length, 10);
+for (const style of initial.WEB_GENRE_STYLES.values()) {
+  assert.equal(initial.musicUniverseOfStyle(style.id), style.universe);
+  assert.equal(initial.familyOf(style.id), style.family);
+  assert.equal(initial.REVIEWED_STYLE_CATALOG_PATHS[style.id], style.catalogPath);
+  assert.equal(initial.webRockWaveSelectionLacksBpm(style.id), true);
+  for (const alias of style.aliases) assert.equal(initial.normalizeDatasetStyle(alias), style.id, `Alias ${alias}`);
+}
+assert.equal(initial.normalizeDatasetStyle("trap"), "trap");
+assert.equal(initial.normalizeDatasetStyle("brazilian_funk"), "brazilian_funk");
+assert.equal(initial.normalizeDatasetStyle("dub_techno"), "dub_techno");
+for (const language of ["pt", "en", "es"]) {
+  initial.currentLanguage = language;
+  assert.match(initial.t("welcomeDesc"), /hip-hop/i);
+  assert.match(initial.documentLanguageMetadataCopy().description, /reggae/i);
+}
+
+const payloads = new Map(), skipped = [];
+for (const genre of initial.WEB_GENRE_STYLES.values()) {
+  try { payloads.set(genre.id, JSON.parse(await readFile(new URL(`../${genre.catalogPath}`, import.meta.url), "utf8"))); }
+  catch (error) { if (partial && error.code === "ENOENT") skipped.push(genre.id); else throw error; }
+}
+assert.ok(payloads.size, "The engine test needs real shipped recording proofs");
+const hardRockPayload = JSON.parse(await readFile(new URL("../data/hard-rock-web-reviewed-recordings.json", import.meta.url), "utf8"));
+function load(c, style) {
+  const payload = style === "hard_rock" ? hardRockPayload : payloads.get(style);
+  const rows = c.registerReviewedStyleCatalog(style, clone(payload));
+  c.mergeExternalDatasetRows(rows, `dataset_local_runtime_${style}`);
+  return c.catalogTracksForStyle(style).filter(track => c.reviewedCatalogRecording(track));
+}
+const sequences = [];
+for (const [style, payload] of payloads) {
+  const c = context();
+  const tracks = load(c, style);
+  assert.equal(tracks.length, payload.records.length, `${style}: every reviewed recording must hydrate`);
+  const { row, proof } = payload.records[0];
+  assert.equal(c.reviewedCatalogRowMatches(row, proof), true);
+  assert.equal(row.source_tags.includes("audio_browser_verified"), false, "Provider proof must not claim a browser playback test");
+  for (const [field, value] of [["artist", "Other Artist"], ["song", "Other Recording"], ["recording_id", "apple_music:1"], ["preview_url", "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview/other.m4a"], ["universe", "electronic"], ["source", "untrusted"]]) {
+    assert.equal(c.reviewedCatalogRowMatches({ ...row, [field]: value }, proof), false, `${style}: tampered ${field}`);
+  }
+  for (const tag of c.SONIC_WEB_GENRES.requiredTags) {
+    assert.equal(c.reviewedCatalogRowMatches({ ...row, source_tags: row.source_tags.split(";").filter(item => item !== tag).join(";") }, proof), false, `${style}: missing ${tag}`);
+  }
+  const track = tracks[0];
+  assert.equal(c.isTrackEligibleForRecommendation(track), true);
+  assert.equal(track.bpmExact, undefined);
+  assert.equal(track.bpm, "");
+  assert.equal(track.energy, "unknown");
+  assert.equal(c.trackMatchesBpmPreference(track, "90-110"), false);
+  assert.equal(c.reviewedStylePlaybackCandidates({ style, bpm: "90-110" }).length, 0);
+  const copy = clone(track);
+  assert.ok(c.reviewedCatalogRecording(copy), "Bound metadata survives serialization");
+  delete copy.catalogMetadata.source;
+  assert.equal(c.reviewedCatalogRecording(copy), null, "A cache entry cannot lose the reviewed source binding");
+  const liked = c.likedTrackHistoryEntry(track);
+  const fresh = context(); load(fresh, style);
+  const replay = fresh.findCatalogReplayTrack(clone(liked));
+  assert.ok(replay && fresh.reviewedCatalogRecording(replay), "A cold saved recording resolves through fresh proof");
+  assert.equal(fresh.catalogTrackRecordingIds(replay).includes(liked.recordingId), true, JSON.stringify({ style, liked, replayIds: fresh.catalogTrackRecordingIds(replay) }));
+  for (const apply of [
+    () => { c.window.Capacitor = { isNativePlatform: () => true }; },
+    () => { c.window.SONIC_SEARCH_APP_STORE_MODE = true; },
+    () => { c.window.SONIC_SEARCH_SIMULATION = true; },
+    () => { c.window.location.search = "?iosApp=1"; }
+  ]) {
+    apply(); assert.equal(c.isTrackEligibleForRecommendation(track), false);
+    c.window.Capacitor = undefined; c.window.SONIC_SEARCH_APP_STORE_MODE = false;
+    c.window.SONIC_SEARCH_SIMULATION = false; c.window.location.search = "";
+  }
+  const prefs = { style, context: "", energy: "", bpm: "", vocals: "" };
+  const ids = new Set(), titles = new Set(), artists = new Set();
+  const count = Math.min(12, tracks.length);
+  for (let index = 0; index < count; index += 1) {
+    const next = c.pickReviewedStyleRecommendation(prefs, { sourceTrack: c.currentRecommendation });
+    assert.ok(next, `${style}: exhausted after ${index} of ${count}`);
+    const id = c.reviewedCatalogRecording(next).recordingId, title = c.normalize(next.song);
+    assert.equal(ids.has(id), false, `${style}: repeated recording`);
+    assert.equal(titles.has(title), false, `${style}: repeated title`);
+    ids.add(id); titles.add(title); artists.add(c.artistMatchKey(next.artist));
+    c.currentRecommendation = next; c.markRecommendationPresented(next);
+  }
+  const availableArtists = new Set(tracks.map(track => c.artistMatchKey(track.artist))).size;
+  assert.ok(artists.size >= Math.min(8, availableArtists, count), `${style}: insufficient artist diversity`);
+  sequences.push({ style, recordings: ids.size, artists: artists.size, available: tracks.length });
+}
+
+// Real memberships must survive loading other genres first. The global pool
+// still owns one row per title; only independently bound memberships join a
+// style's selector and exact replay candidates.
+const sharedMemberships = [
+  { styles: ["hip_hop", "rnb"], id: "apple_music:281701718" },
+  { styles: ["soul", "funk_soul"], id: "apple_music:1440808985" },
+  { styles: ["soul", "funk_soul"], id: "apple_music:1444101111" },
+  { styles: ["hard_rock", "metal"], id: "apple_music:1862662882" },
+  { styles: ["hard_rock", "metal"], id: "apple_music:1440922031" }
+].filter(test => test.styles.every(style => style === "hard_rock" || payloads.has(style)));
+for (const test of sharedMemberships) {
+  for (const [savedStyle, preloadStyle] of [test.styles, [...test.styles].reverse()]) {
+    const original = context();
+    const savedTrack = load(original, savedStyle).find(track => original.catalogTrackRecordingIds(track).includes(test.id));
+    assert.ok(savedTrack, `${savedStyle}: real shared recording ${test.id}`);
+    const saved = clone(original.likedTrackHistoryEntry(savedTrack));
+    const fresh = context();
+    load(fresh, preloadStyle); load(fresh, savedStyle);
+    for (const style of test.styles) {
+      const expected = (style === "hard_rock" ? hardRockPayload : payloads.get(style)).records.length;
+      const tracks = fresh.catalogTracksForStyle(style).filter(track => fresh.isTrackEligibleForRecommendation(track));
+      assert.equal(tracks.length, expected, `${preloadStyle} → ${savedStyle}: retain all ${style} memberships`);
+      const member = tracks.find(track => fresh.catalogTrackRecordingIds(track).includes(test.id));
+      assert.ok(member && fresh.reviewedCatalogRecording(member), `${style}: independent proof`);
+    }
+    const replay = fresh.findCatalogReplayTrack(saved);
+    assert.ok(replay, `${preloadStyle} → ${savedStyle}: saved replay ${test.id}`);
+    assert.equal(replay.style, savedStyle);
+    assert.equal(replay.source, savedTrack.source);
+    assert.deepEqual(clone(replay.catalogMetadata), clone(savedTrack.catalogMetadata), "Retain the incoming style's original bound metadata");
+    const prepared = fresh.prepareCatalogReplayTrack(replay, saved.recordingId);
+    assert.equal(prepared.style, savedStyle);
+    assert.equal(prepared.previewUrl, savedTrack.previewUrl);
+    assert.equal(fresh.reviewedCatalogRecording(prepared).recordingId, test.id);
+    assert.equal(fresh.catalog.filter(track => fresh.recommendationTrackKey(track) === saved.key).length, 1, "Cross-style membership must not duplicate the global title pool");
+    const other = fresh.catalogTracksForStyle(preloadStyle).find(track => fresh.catalogTrackRecordingIds(track).includes(test.id));
+    assert.equal(fresh.reviewedCatalogRecording({ ...replay, catalogMetadata: other.catalogMetadata }), null, "Another membership cannot supply this style's proof");
+    fresh.markRecommendationPresented(other);
+    assert.equal(fresh.trackBlockedByKnownSignals(replay), true, "Switching membership cannot repeat the recording");
+  }
+}
+const combined = context();
+for (const style of [...payloads.keys(), "hard_rock"]) load(combined, style);
+for (const style of [...payloads.keys(), "hard_rock"]) {
+  const expected = (style === "hard_rock" ? hardRockPayload : payloads.get(style)).records.length;
+  const tracks = combined.catalogTracksForStyle(style);
+  assert.equal(tracks.length, expected, `${style}: complete pool after all 25 catalogs load`);
+  assert.equal(tracks.filter(track => combined.isTrackEligibleForRecommendation(track) && combined.reviewedCatalogRecording(track)).length, expected);
+}
+
+if (["reggae", "roots_reggae", "dub"].every(style => payloads.has(style))) {
+  const c = context();
+  for (const style of ["reggae", "roots_reggae", "dub"]) load(c, style);
+  const ids = new Set(), titles = new Set();
+  for (const style of ["reggae", "roots_reggae", "reggae", "dub", "roots_reggae", "reggae", "dub", "roots_reggae", "reggae", "dub", "roots_reggae", "reggae"]) {
+    const next = c.pickReviewedStyleRecommendation({ style }, { sourceTrack: c.currentRecommendation });
+    assert.ok(next, `Alternating styles exhausted ${style}`);
+    const id = c.reviewedCatalogRecording(next).recordingId, title = c.normalize(next.song);
+    assert.equal(ids.has(id), false, "Switching styles cannot repeat a recording");
+    assert.equal(titles.has(title), false, "Switching styles cannot repeat a title");
+    ids.add(id); titles.add(title); c.currentRecommendation = next; c.markRecommendationPresented(next);
+  }
+  // Structural history fixture: the same exact provider recording may be
+  // presented under a different credit in a second valid style membership.
+  const original = load(context(), "reggae")[0];
+  const history = context(); load(history, "reggae");
+  history.markRecommendationPresented(original);
+  const saved = history.likedTrackHistoryEntry(original);
+  const credited = { ...clone(saved), artist: `${saved.artist} feat. Fixture Guest`, song: `${saved.song} (alternate credit)`, style: "roots_reggae" };
+  assert.equal(history.trackBlockedByKnownSignals(credited), true, "A provider recording cannot become new by changing credit, title or style");
+  const reopened = context();
+  reopened.seenRecordingIdsMemory = new Set(clone([...history.seenRecordingIdsMemory]));
+  assert.equal(reopened.trackBlockedByKnownSignals(credited), true, "Provider recording history survives a serialized account restore");
+  assert.equal(reopened.trackBlockedByKnownSignals({ ...credited, recordingId: "apple_music:1" }), false, "A different provider recording remains independent");
+}
+console.log(JSON.stringify({ passed: true, complete: skipped.length === 0, sequences, sharedMembershipReplayCases: sharedMemberships.length * 2, combinedCatalogs: payloads.size + 1, skipped, evidence: "Real reviewed catalogs and actual selector/history/replay helpers; no network or audio playback" }));
