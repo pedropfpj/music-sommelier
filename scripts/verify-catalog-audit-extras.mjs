@@ -15,6 +15,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import { WEB_GENRE_STYLES } from './catalog-runtime-sources.mjs';
 import { allowedArtworkUrls, embeddedRecordingIdentity, canResumeEvidence, parseAuditJournal, providerPauseIsActive } from './verify-reviewed-genre-recordings.mjs';
 import { recordingAuditRequestPolicy } from './lib/recording-audit-request-policy.mjs';
+import { soundCloudSingleClickReadiness } from './lib/soundcloud-click-readiness.mjs';
 import { validateSupplementPlan, inlineTrackSnapshotMatches } from './catalog-audit-extras-plan.mjs';
 import { supplementEntry, supplementPreflight as disabledProviderPreflight, supplementBinding as assessRecordingBinding,
   supplementAllowedSources, assessSupplementNative, assessSupplementEmbedded, assessSupplementArtwork as assessArtwork } from './catalog-audit-extras-evidence.mjs';
@@ -113,7 +114,7 @@ async function main() {
   const attempts = Math.max(1, Math.min(4, Number(option(args, 'attempts', '1')) || 1));
   const caseMs = Math.max(10000, Math.min(90000, Number(option(args, 'case-ms', '18000')) || 18000));
   const batchSize = Math.max(1, Math.min(72, Number(option(args, 'batch', '50')) || 50));
-  const harnessDependencies = ['scripts/app-runtime-test-harness.mjs', 'scripts/build-runtime-catalog.mjs', 'scripts/catalog-runtime-sources.mjs', 'scripts/web-genre-catalog-validation.mjs', 'scripts/lib/recording-audit-request-policy.mjs', 'scripts/verify-reviewed-genre-recordings.mjs', 'scripts/catalog-audit-extras-evidence.mjs', 'scripts/catalog-audit-extras-plan.mjs'];
+  const harnessDependencies = ['scripts/app-runtime-test-harness.mjs', 'scripts/build-runtime-catalog.mjs', 'scripts/catalog-runtime-sources.mjs', 'scripts/web-genre-catalog-validation.mjs', 'scripts/lib/recording-audit-request-policy.mjs', 'scripts/lib/soundcloud-click-readiness.mjs', 'scripts/verify-reviewed-genre-recordings.mjs', 'scripts/catalog-audit-extras-evidence.mjs', 'scripts/catalog-audit-extras-plan.mjs'];
   const harnessHash = digest(Buffer.concat([await readFile(fileURLToPath(import.meta.url)), ...await Promise.all(harnessDependencies.map(file => readFile(path.join(root, file))))]));
   const allowLookups = args.includes('--read-only-lookups');
   const researchPolicy = {}, researchPolicyEvidence = [];
@@ -406,7 +407,7 @@ async function main() {
         events: window.__recordingAuditEvents || [] };
     });
   }
-  async function embeddedPlayback(entry, state, baselines, touched, interactions) {
+  async function embeddedPlayback(entry, state, baselines, touched, interactions, readinessObservations) {
     if (!assessRecordingBinding(entry, state).passed || (!state.media.paused && state.media.ready >= 2)) return null;
     for (const provider of ['bandcamp', 'soundcloud', 'youtube']) {
       const desired = embeddedRecordingIdentity(entry, provider, state.frames[provider]?.url) ? state.frames[provider].url : state.expectedEmbeds[provider];
@@ -439,6 +440,7 @@ async function main() {
           currentVideoId: sample.currentVideoId, advertisement: sample.advertisement };
         if (assessEmbeddedEvidence(entry, state, evidence, minimumSeconds).passed) return evidence;
       }
+      let soundCloudSample = null;
       if (provider === 'soundcloud') {
         const sample = await page.evaluate(async () => {
           const widget = getSoundCloudWidgetController(); if (!widget) return null;
@@ -446,14 +448,28 @@ async function main() {
           const [sound, paused, position, volume] = await Promise.all([ask('getCurrentSound'), ask('isPaused'), ask('getPosition'), ask('getVolume')]);
           const normalize = value => { try { const url = new URL(value); return `https://${url.hostname === 'm.soundcloud.com' ? 'soundcloud.com' : url.hostname}${url.pathname.replace(/\/$/, '')}`; } catch { return ''; } };
           if (!sound) return null;
-          return { currentSoundIds: [sound.permalink_url, sound.uri, `https://api.soundcloud.com/tracks/${sound.id}`].map(normalize), paused, time: Number(position) / 1000, volume: Number(volume), source: sound.permalink_url || sound.uri || '' };
+          return { currentSoundIds: [sound.permalink_url, sound.uri, `https://api.soundcloud.com/tracks/${sound.id}`].map(normalize), paused, time: Number(position) / 1000, rawPosition: position, volume: Number(volume), source: sound.permalink_url || sound.uri || '' };
         }).catch(() => null);
+        soundCloudSample = sample;
         if (sample && sample.currentSoundIds.includes(id) && Number.isFinite(sample.time)) {
           const key = `soundcloud-widget:${id}`; if (!baselines.has(key)) baselines.set(key, { time: sample.time });
           const seconds = sample.time - baselines.get(key).time;
           const evidence = { mode: 'official-widget-position', provider, providerRecordingId: id, frameUrl: frame.url(), ...sample, muted: sample.volume <= 0, playedSeconds: seconds, timeProgressed: seconds };
           if (assessEmbeddedEvidence(entry, state, evidence, minimumSeconds).passed) return evidence;
         }
+      }
+      if (provider === 'soundcloud') {
+        // A non-null existing sample means both the widget and getCurrentSound
+        // were available. Reuse that presence; do not query SDK readiness again.
+        const observed = soundCloudSample ? { widgetAvailable: true, sound: soundCloudSample,
+          paused: soundCloudSample.paused, position: soundCloudSample.rawPosition } : null;
+        const decision = soundCloudSingleClickReadiness({ sample: soundCloudSample, observed, expectedIdentity: id });
+        readinessObservations.push({ at: new Date().toISOString(), expectedIdentity: id,
+          sampleAvailable: Boolean(soundCloudSample), currentSoundIds: soundCloudSample?.currentSoundIds || [],
+          paused: soundCloudSample?.paused ?? null, rawPosition: soundCloudSample?.rawPosition ?? null,
+          time: soundCloudSample?.time ?? null, alreadyAttempted: touched.has(`play:${provider}`),
+          iframeHasReadyPlayingMedia: sample.media.some(media => !media.paused && media.ready >= 2), decision });
+        if (!decision.allowClick) continue;
       }
       // Trust actual provider controls; no synthetic media API invocation.
       if (!touched.has(`play:${provider}`) && !sample.media.some(media => !media.paused && media.ready >= 2)) {
@@ -471,7 +487,7 @@ async function main() {
   async function runCase(entry, engine, attemptNumber) {
     const started = Date.now();
     const record = { runId, engine, caseKey: entry.caseKey, style: entry.row.style, recordingId: entry.recordingIds[0] || null, recordingIds: entry.recordingIds, rowHash: entry.rowHash, artist: entry.row.artist, title: entry.row.song, identityEvidence: entry.identityEvidence, supplementKind: entry.supplement.kind, expectedBinding: entry.supplement.binding, expectedSource: entry.supplement.fixture.expectedSource, independentlyVerifiedIdentityHere: false, browserAttempted: false,
-      attemptNumber, phase: attemptNumber === 1 ? 'first-pass' : 'retry', startedAt: new Date().toISOString(), interactions: [], observations: [] };
+      attemptNumber, phase: attemptNumber === 1 ? 'first-pass' : 'retry', startedAt: new Date().toISOString(), interactions: [], observations: [], soundcloudClickReadiness: [] };
     active = { engine, caseKey: entry.caseKey, attemptNumber };
     await receipt({ type: 'case_started', ...active, rowHash: entry.rowHash }); await save();
     let state, baseline, lastReason = 'not_started', firstPlaybackAt = 0, confirmedPlayback = null;
@@ -549,7 +565,7 @@ async function main() {
           await delay(200); continue;
         }
         if (assessment.terminal) { confirmedPlayback = null; break; }
-        const embedded = await embeddedPlayback(entry, state, embedBaselines, embedTouched, record.interactions);
+        const embedded = await embeddedPlayback(entry, state, embedBaselines, embedTouched, record.interactions, record.soundcloudClickReadiness);
         if (embedded) {
           firstPlaybackAt ||= Date.now();
           confirmedPlayback = { status: 'played', reason: null, playedSeconds: embedded.playedSeconds, source: embedded.source, playback: embedded, artwork: assessArtwork(entry, state.cover), cover: state.cover, final: state, baseline };

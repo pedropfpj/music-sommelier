@@ -4931,7 +4931,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261208depth2";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261209genredepth3";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS = {
@@ -4994,7 +4994,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261209genredepth2";
+const SONIC_APP_BUILD_ID = "20261209genredepth3";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -39646,6 +39646,17 @@ function buildGlobalTrackExclusionSet(extraTrackKeys = [], extraTrackTitles = []
   return { titles: knownTitles, keys: keySet };
 }
 
+function providerRecordingIdentityKey(value) {
+  const id = portableCatalogRecordingId(value);
+  if (!id) return "";
+  // Opaque IDs are case-sensitive. Hex is stable under history normalization.
+  if (/^(?:spotify|youtube):/.test(id)) {
+    const hex = Array.from(id, char => char.charCodeAt(0).toString(16).padStart(2, "0")).join("");
+    return `__recording_provider_opaque__${hex}`;
+  }
+  return normalize(`__recording_provider__${id}`);
+}
+
 function recordingIdentityKeys(track = {}) {
   // Only recording identifiers, never album IDs or stripped remix titles.
   const keys = [];
@@ -39653,10 +39664,12 @@ function recordingIdentityKeys(track = {}) {
   if (/^[a-z]{2}[a-z0-9]{3}\d{7}$/i.test(isrc)) keys.push(normalize(`__recording_isrc__${isrc}`));
   const mbid = String(track.recordingMusicBrainzId || "");
   if (/^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(mbid)) keys.push(normalize(`__recording_mbid__${mbid}`));
-  if (webGenreStyle(track.style)) {
-    const id = reviewedCatalogRecording(track)?.recordingId || portableCatalogRecordingId(track.recordingId);
-    if (id) keys.push(normalize(`__recording_provider__${id}`));
-  }
+  const providerIds = new Set([
+    reviewedCatalogRecording(track)?.recordingId,
+    portableCatalogRecordingId(track.recordingId),
+    ...catalogTrackRecordingIds(track)
+  ].filter(Boolean));
+  providerIds.forEach(id => keys.push(providerRecordingIdentityKey(id)));
   return keys;
 }
 
@@ -53650,10 +53663,11 @@ function anonymousExposureRecordingKey(value) {
 
 function anonymousExposureRecordingKeys(track) {
   return Array.from(new Set([
+    track?.recordingId,
+    catalogTrackMetadataText(track, "recording_id"),
     ...recordingIdentityKeys(track),
-    anonymousExposureRecordingKey(track?.recordingId),
-    anonymousExposureRecordingKey(catalogTrackMetadataText(track, "recording_id"))
-  ].filter(Boolean)));
+    ...catalogTrackRecordingIds(track)
+  ].map(anonymousExposureRecordingKey).filter(Boolean)));
 }
 
 function invalidateAnonymousExposureFromStorage(event) {

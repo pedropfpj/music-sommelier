@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "kind": "genre_depth_release_source_delta_verification",
+  "passed": true,
+  "sourceDeltaOnly": true,
+  "verifiedAt": "2026-12-09T21:41:15.883Z",
+  "snapshot2": {
+    "snapshotBuild": "20261209genredepth2",
+    "matrixCases": 24924,
+    "auditComplete": true,
+    "allPlaybackVerified": false,
+    "snapshot2PageErrorsPreserved": {
+      "raw": [
+        {
+          "at": "2026-12-09T17:27:12.019Z",
+          "engine": "chromium",
+          "active": {
+            "engine": "chromium",
+            "caseKey": "slambient|metadata-only|3953f1c3bfe29ecf24cb|1",
+            "attemptNumber": 1
+          },
+          "message": "signal is aborted without reason"
+        }
+      ],
+      "supplement": [
+        {
+          "at": "2026-12-09T20:20:02.663Z",
+          "engine": "chromium",
+          "active": {
+            "engine": "chromium",
+            "caseKey": "supplement|reviewed-extra|batida|2a132a2b8e4346cdf3db6f84",
+            "attemptNumber": 1
+          },
+          "message": "signal is aborted without reason"
+        },
+        {
+          "at": "2026-12-09T20:26:22.802Z",
+          "engine": "chromium",
+          "active": {
+            "engine": "chromium",
+            "caseKey": "supplement|reviewed-extra|batida|4458b2691b6a9aa36dcd6e34",
+            "attemptNumber": 1
+          },
+          "message": "signal is aborted without reason"
+        },
+        {
+          "at": "2026-12-09T20:32:07.955Z",
+          "engine": "chromium",
+          "active": {
+            "engine": "chromium",
+            "caseKey": "supplement|reviewed-extra|batida|98082bb1dc3aaa3ab286f022",
+            "attemptNumber": 1
+          },
+          "message": "signal is aborted without reason"
+        }
+      ]
+    },
+    "snapshot2AcceptancePreserved": {
+      "passed": false,
+      "pageErrorCount": 1,
+      "pageErrorGate": {
+        "passed": false,
+        "scope": "entire raw campaign, including legacy styles; zero JavaScript errors required",
+        "reason": "raw_campaign_has_javascript_errors"
+      },
+      "styles": [
+        "afrobeats",
+        "blues",
+        "bossa_nova",
+        "classical",
+        "country",
+        "dancehall",
+        "dub",
+        "folk",
+        "forro",
+        "funk_soul",
+        "hip_hop",
+        "jazz",
+        "metal",
+        "mpb",
+        "pop",
+        "rap_brasileiro",
+        "reggae",
+        "reggaeton",
+        "rnb",
+        "roots_reggae",
+        "salsa",
+        "samba",
+        "sertanejo",
+        "soul"
+      ],
+      "membershipsPerEngine": 1725,
+      "requiredCaseEnginePairs": 3450,
+      "observed": 3450,
+      "played": 3448,
+      "boundCoverDecoded": 3448,
+      "independentProofBound": 3448,
+      "failures": [
+        {
+          "engine": "webkit",
+          "caseKey": "hip_hop|apple_music:1444061736|52737770ef9fb4437acc|1",
+          "style": "hip_hop",
+          "status": "failed",
+          "reason": "native_audio_paused",
+          "cover": "unobserved",
+          "proofBound": false
+        },
+        {
+          "engine": "webkit",
+          "caseKey": "metal|apple_music:1390562691|02b989d254e33f8b5c49|1",
+          "style": "metal",
+          "status": "failed",
+          "reason": "native_audio_paused",
+          "cover": "unobserved",
+          "proofBound": false
+        }
+      ]
+    },
+    "deltaBuild": "20261209genredepth3",
+    "snapshot2NotRelabeledAs3": true,
+    "build3BrowserAcceptanceClaimed": false
+  },
+  "priorDiagnostic2": {
+    "build": "20261209genredepth2",
+    "concluded": true,
+    "runId": "e6961959-69aa-4a5e-8b98-4ed26ba86121",
+    "harnessHash": "e13e3f297348bb074662a6939d9df48a7fbbbf57df87834ec77c231a38c77ff9",
+    "runnerHash": "337a458c0c746677689f63001a8ac5b666cd65788a2b7912f26265e54709e3ef",
+    "complete": true,
+    "assessedAllRows": true,
+    "terminalCases": 13,
+    "pageErrorsPreserved": [],
+    "originalPassed": false,
+    "originalAvailability": {
+      "played": 1,
+      "gated": 1,
+      "failed": 10,
+      "interrupted": 0,
+      "pending": 0,
+      "unavailable": 1,
+      "browserReplayInputs": 11
+    },
+    "audioPassRequiredByThisStageGate": false,
+    "errorAttributionAdded": false,
+    "relabeledAsBuild3": false
+  },
+  "deltaBuild": "20261209genredepth3",
+  "baseline": {
+    "path": ".vercel/genre-depth-audit-20261209/release-delta2-baseline/manifest.cache3.json",
+    "sha256": "892776bc27944faed4dffab720e05b4e6dbbf6d9bb91c7e689860013f33762b8"
+  },
+  "inputs": {
+    "raw": {
+      "path": ".vercel/genre-depth-audit-20261209/recording-full-final2.json",
+      "sha256": "a7d4420fb8382d20903f165bb5b6351ee887922574d4bc4ec19ae89ecfd80b32"
+    },
+    "supplement": {
+      "path": ".vercel/genre-depth-audit-20261209/recording-supplement-final1.json",
+      "sha256": "9c332a2bf8d02f8502e83b36ea6075ad22f63d72abadcef43b71cfa12ff582cf"
+    },
+    "summary": {
+      "path": "reports/catalog-playback-audit-20261209.json",
+      "sha256": "45bb8cc4f9bfbefd070d3ab1d875f90a03d5b808c7ef44f152e37cf7f953bea7"
+    },
+    "slambient-diagnostic": {
+      "path": ".vercel/genre-depth-audit-20261209/pageerror-diagnostic-slambient-chromium.json",
+      "sha256": "eca7ae6132d6ea49a9abaebf67757bb4dc33e2cc232963e3bd782788436f1637"
+    }
+  },
+  "sourceDelta": {
+    "changedExistingFunctions": [
+      "anonymousExposureRecordingKeys",
+      "recordingIdentityKeys"
+    ],
+    "newFunction": "providerRecordingIdentityKey",
+    "unchangedExistingFunctions": 2126,
+    "otherBytesIdenticalExceptBuildId": true,
+    "librarySourcePreviewRenderBytesIdentical": true,
+    "logicProofSourceHash": "917405358c536c3d5e64a08ca6650578175e1df7261c26e24ed377095d9cee78",
+    "cache3SourceHash": "fc92be1006b4e4cb13295327885461ecad4870f66c614fce064e4a1c6ec35215",
+    "cacheConstantOnlyFromLogicCandidate": true,
+    "allFunctionBodiesIdenticalToLogic917405": true,
+    "externalCacheEpoch": "20261209genredepth3"
+  },
+  "cacheLayerDelta": {
+    "runtimeVersion": "20261209genredepth3",
+    "registryVersion": "20261209genredepth3",
+    "onlyVersionLiteralsChanged": true,
+    "versionsAgree": true
+  },
+  "indexDelta": {
+    "exactlyThreeQueriesChanged": true,
+    "assets": [
+      "app.min.js",
+      "catalog-runtime.min.js",
+      "web-genres.js"
+    ],
+    "queryEpoch": "20261209genredepth3",
+    "allOtherBytesIdentical": true
+  },
+  "coverDelta": {
+    "sourceCsv": {
+      "path": "data/electronic_artist_diversity_v24_20261105.csv",
+      "line": 21,
+      "occurrencesReplaced": 1,
+      "allOtherBytesIdentical": true
+    },
+    "generated": [
+      {
+        "path": "data/runtime-catalog-v1/core.json",
+        "arrayIndex": 241,
+        "changedFields": [
+          "cover_art_url"
+        ],
+        "otherRowsFieldsAndOrderIdentical": true
+      },
+      {
+        "path": "data/runtime-catalog-v1/styles/breakbeat.json",
+        "arrayIndex": 1,
+        "changedFields": [
+          "cover_art_url"
+        ],
+        "otherRowsFieldsAndOrderIdentical": true
+      }
+    ],
+    "recordingIdsPreviewUrlsMetricsAndCreditsUnchanged": true,
+    "identityOrAudioProofAdded": false
+  },
+  "minApp": {
+    "canonical": true,
+    "asset": "app.js",
+    "sha256": "932be0f81f920fa87dfa94e7740e4a846851b5cacf8e015d5276fb5a46a82a5e",
+    "canonicalSha256": "932be0f81f920fa87dfa94e7740e4a846851b5cacf8e015d5276fb5a46a82a5e",
+    "comparedToSourceNotDeclaredIdenticalToSnapshot2": true
+  },
+  "minRuntime": {
+    "canonical": true,
+    "asset": "catalog-runtime.js",
+    "sha256": "bb09aca37febb33b539b6e5f412705a7b6f9cb813a5466de386c2a823dadd227",
+    "canonicalSha256": "bb09aca37febb33b539b6e5f412705a7b6f9cb813a5466de386c2a823dadd227",
+    "comparedToSourceNotDeclaredIdenticalToSnapshot2": true
+  },
+  "frozen": {
+    "checked": 294,
+    "allowedPaths": [
+      "app.js",
+      "app.min.js",
+      "index.html",
+      "catalog-runtime.js",
+      "catalog-runtime.min.js",
+      "web-genres.js",
+      "data/runtime-catalog-v1/core.json",
+      "data/runtime-catalog-v1/styles/breakbeat.json"
+    ],
+    "manifestIntegrityNotExempted": true
+  },
+  "endVerification": {
+    "checkedFiles": 302,
+    "sourceDataHashesIdenticalAtStartAndEnd": true
+  },
+  "apiCoverGuard": {
+    "path": "lib/api/_cover-art.js",
+    "sha256": "2dbe80ca26d623347705ef27b5d3da8e1d59dcb38ee4dae12d26f235331a7f19",
+    "unchanged": true
+  },
+  "currentAllowedDeltaHashes": {
+    "app.js": "fc92be1006b4e4cb13295327885461ecad4870f66c614fce064e4a1c6ec35215",
+    "app.min.js": "932be0f81f920fa87dfa94e7740e4a846851b5cacf8e015d5276fb5a46a82a5e",
+    "index.html": "50fd76fef938165c6b57dbefc53f0f8b3c6d38a8c5b3e7b7af112e3f5e218473",
+    "catalog-runtime.js": "8425cc25aed712f2f895acae5463180bd910c9f4dd99d811f7eef7ab226decd0",
+    "catalog-runtime.min.js": "bb09aca37febb33b539b6e5f412705a7b6f9cb813a5466de386c2a823dadd227",
+    "web-genres.js": "be1dee551489ac4023689144621484b380bd78f195ca4a250714890b2043b48e",
+    "data/runtime-catalog-v1/core.json": "b6438225d36191eaf7ba16122894d6b9cf38635926650d36f7ad869c21687bd8",
+    "data/runtime-catalog-v1/styles/breakbeat.json": "7adec4dfae731ebc027c55b5b8b5a73259e36a39a6e8a4c7e14ed51f379c1829",
+    "data/electronic_artist_diversity_v24_20261105.csv": "2e74063346c968598b59691744ce18ff2ff79ebdec935a1317d699203f1e9096"
+  },
+  "limits": [
+    "Snapshot2 playback matrix and its first failures remain snapshot2.",
+    "This validates an exact source/data delta; it performs no browser/audio/HTTP test for3.",
+    "Official cover metadata/HTTP/pixel-decode artifacts are pinned; future browser artwork acceptance is separate.",
+    "No provider equivalence, new audio proof or generic manifest-integrity exemption is introduced."
+  ]
+}

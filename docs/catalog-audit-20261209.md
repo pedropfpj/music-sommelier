@@ -1,6 +1,34 @@
-# Auditoria do catálogo — snapshot 2, 9 de dezembro de 2026
+# Auditoria do catálogo — snapshot 2 e delta 3, 9 de dezembro de 2026
 
-**Snapshot 2 local concluído.** O catálogo ampliado, a matriz original e os diagnósticos posteriores do build `20261209genredepth2` têm recibos finais. A matriz de 24.924 pares caso/engine está completa, mas não aprova a reprodução integral: `auditComplete=true`, `allPlaybackVerified=false`, `allDeclaredCoversVerified=false` e `newGenreReleaseAcceptance.passed=false`. O follow-up SoundCloud posterior aprovou seu escopo de 53 gravações nos dois engines sem alterar a matriz original. A promoção do build 3 e sua publicação permanecem separadas e pendentes.
+**Delta 3 verificado localmente; snapshot 2 preservado.** O commit A `3ee2163fa449bcdbbee5f967cb5b118cdd8e1f4b` guarda a matriz e as fontes originais. A matriz de 24.924 pares caso/engine continua com `auditComplete=true`, mas `allPlaybackVerified=false`, `allDeclaredCoversVerified=false` e `newGenreReleaseAcceptance.passed=false`. As 183 falhas e os quatro erros JavaScript originais não foram reclassificados pelos diagnósticos posteriores.
+
+O build `20261209genredepth3` tem delta próprio: memória de IDs declarados, versão do cache e uma capa oficial de Atrice; a guarda de prontidão foi versionada apenas nos verificadores de QA. O gate de diferenças, regressões offline e o reteste alvo abaixo têm recibos locais. O bulk 2 não é descrito como playback do build 3. Publicação e checks públicos são comprovados por recibos posteriores locais, fora destas medições.
+
+## Delta 3: escopo e verificações separadas
+
+A fonte aplicada é `fc92be1006b4e4cb13295327885461ecad4870f66c614fce064e4a1c6ec35215`, derivada da lógica do candidato `91740535…` com a versão do cache externo atualizada. O delta de memória registra IDs exatos declarados para impedir reapresentação sob créditos diferentes após histórico/reload; não declara equivalência musical upstream. Os testes e comparações do snapshot 2 continuam com seus próprios resultados e limites.
+
+`EXTERNAL_DATASET_CACHE_VERSION`, runtime/registro e suas três queries no HTML avançaram para `20261209genredepth3`. Os ensaios de cache são fixtures de páginas mínimas loopback, sem app, mídia ou provedor: a rodada efêmera do WebKit voltou a buscar a URL antiga; a rodada persistente preservou dados antigos na URL antiga e carregou novos nas URLs versionadas. Não se afirma cache stale universal no WebKit nem se usa essa fixture como prova de áudio/renderização do app.
+
+A única alteração de capa é Atrice — “Bath Tube”, `bandcamp:3046613237`, obtida explicitamente da página oficial da mesma gravação, com HTML retido, HTTP e decode reais. O gate confirmou uma célula do CSV e os derivados `core[241]`/`breakbeat[1]`; identidade, áudio e demais linhas não foram reescritos. O build gerou os mesmos 11.893 registros, 204 estilos e core de 2.064.
+
+| Evidência local do delta 3 | Resultado |
+| --- | --- |
+| Gate de diferenças da fonte/cache/registro/HTML/capa e minificações canônicas | **PASS**, estritamente source-only; não aprova a reprodução integral do build 3 |
+| Regressões offline aplicadas | **PASS**: contrato de 180 estilos legados + 24 novos, isolamento de assets nativos, binding dos 24 catálogos/runtime e memória de IDs guest/login/reload |
+| Breakbeat, 34 entradas × 2 engines, uma tentativa, ≥1 s | **68 classificados: 18 `played`, 50 `unavailable`, zero `failed`/pendentes/interrompidos e zero erros JS/assets/429** |
+| Atrice, alvo da troca de capa | Áudio **PASS nos dois engines**, nova imagem oficial HTTP 200 e decode **1163 × 1200** nos dois |
+| Guarda QA versionada | Aplicação exata da candidata revisada; três checks de sintaxe e **33 testes offline** aprovados (3 positivos, 30 negativos); assessores preservados |
+| Publicação/checks públicos | Escopo posterior, registrado em recibos locais próprios quando executado; não afirmado pelos testes acima |
+
+Breakbeat terminou em `2026-12-09T21:42:10.527Z`, com nove `played` e 25 indisponíveis por engine. O processo retornou 1 pelo contrato estrito que não considera os 50 indisponíveis como reproduzidos; não houve retry ou relaxamento para forçar aprovação. A alteração validada nesse reteste é **a capa de Atrice**: a imagem nova apareceu vinculada à gravação, enquanto o áudio já havia passado no snapshot anterior. Não se infere ganho de rotas ou aprovação dos 68 áudios. Seus arquivos consumidos foram verificados no início/fim; os antigos resultados de capa e os gates globais continuam preservados.
+
+Depois do reteste, a guarda compartilhada foi aplicada aos verificadores, fora do app. Ela mantém o código exato do experimento 30e: reaproveita os quatro getters e a posição bruta do mesmo `getPosition`, sem nova consulta, e adia o único clique SoundCloud até amostra com identidade esperada, pausa confirmada e posição finita. Não altera normalização, IDs, fontes, critérios de áudio/capa ou outros provedores. Os 294 hashes de produto/dados ficaram inalterados durante a mudança de QA. Os sucessos SoundCloud sem clique no provedor não estabelecem efeito causal da guarda.
+
+Os contratos de QA futuros têm hashes próprios: raw `80a5ed9c2cc699306476a9de8f24e33ab12c177c7f6e9d34361da1068ba13f39` e suplemento `257d06c90c7e6f8e77ccf5973badcf06f4dfbe83da209e638bdcd989f81fd57a`. Eles não são os raw447/suppd3 do commit A. O reteste Breakbeat usou raw447 antes da aplicação da guarda; nenhum áudio extra foi executado para versioná-la. Os assessores originais permanecem byte a byte iguais e os recibos antigos não foram editados para mudar seu harness.
+
+Fonte: [gate de delta source-only](../reports/genre-depth-release-delta-20261209.json). Os demais recibos locais estão identificados no final deste documento. O gate original da matriz 2 permanece falso; os checks de pós-publicação são posteriores e não são presumidos aqui.
+
 
 ## Catálogo e unidades
 
@@ -82,9 +110,9 @@ A fonte 2 já contém a retenção de três gravações antes descartadas por co
 
 A auditoria foi executada em working tree baseado em `f79c7cfd4f6c9f56bb2e3e04958ef72f3e363db1`, com fonte de app SHA-256 `15b93da581c2f95bd94677eaf6cbafe813ef37667c74842df5f49d0860537607`. O SHA-base registrado nos runs não será trocado pelo SHA de um commit posterior.
 
-O **snapshot 2 destinado ao commit A** preserva os bytes auditados, dados ampliados, relatórios compactos e ferramentas originais: raw harness `447155aa6ac8e33a2c247f65ed5225134f168a743dfc044d4156cf6d64778ec4` e suplemento `d3f4a9a8d82bcb5489013c9c60d97d5a7219a0635b071021d375f69304e5bebe`. Suas métricas e primeiras falhas permanecem históricas e reproduzíveis a partir das fontes/provas preservadas; os recibos brutos grandes continuam locais.
+O **commit A `3ee2163fa449bcdbbee5f967cb5b118cdd8e1f4b`** preserva os bytes auditados do snapshot 2, dados ampliados, relatórios compactos e ferramentas originais: raw harness `447155aa6ac8e33a2c247f65ed5225134f168a743dfc044d4156cf6d64778ec4` e suplemento `d3f4a9a8d82bcb5489013c9c60d97d5a7219a0635b071021d375f69304e5bebe`. Suas métricas e primeiras falhas permanecem históricas e reproduzíveis a partir das fontes/provas preservadas; os recibos brutos grandes continuam locais.
 
-O **commit B será posterior e separado**, para o derivado privado de fonte `fc92be10…` (lógica do candidato + cache 3), capa oficial de Atrice e eventual versionamento da guarda QA. Ele deve referenciar o commit A e registrar seus próprios gates/deltas e verificações públicas. Não haverá aplicação da guarda no app nem rebatismo da matriz 2 como playback do build 3. Nenhum commit/deploy desse delta é afirmado neste rascunho.
+O **delta 3 é separado e posterior ao commit A**. Ele parte de `3ee2163fa449bcdbbee5f967cb5b118cdd8e1f4b` para a fonte `fc92be10…`, cache 3, capa oficial e guarda QA versionada. Para reproduzir o contrato original raw447/suppd3, use as fontes preservadas em A. Os recibos originais mantêm seus hashes e não simulam execução sob o delta posterior. O SHA do commit que contém este documento é obtido do histórico Git, sem placeholder autorreferente; deploy e verificação pública têm recibos posteriores locais.
 
 | Artefato | SHA-256 |
 | --- | --- |
@@ -102,5 +130,10 @@ O **commit B será posterior e separado**, para o derivado privado de fonte `fc9
 | Manifesto de 53 SoundCloud | `fc047d2a0124d45e5e84362962f24809f4ba4bef8b99f14d2ebce3d0035e5a5d` |
 | Follow-up53 final | `49d0340b0caa013246ea00a83491baa44205b98363132263085cba88a7fc5060` |
 | `reports/catalog-audit-followups-20261209.json` | **57f3a32eea39a81442b580208a70de08d32ee7e3f7cc5e1b9d25a73ba4877def** |
+| `reports/genre-depth-release-delta-20261209.json` (source-only) | `8dbdcf47b47cdd88f8c4008d4aa900ac4b5e126e85bc24bec25b766b01b6e78d` |
+| Regressões offline do delta 3 | `158e8dbb1ec1f4669c961876f3a4b5fc8478c9860400121d0e3ae5e9e6135fbd` |
+| Breakbeat no build 3 | `336017db211a6749ab08db5527fbe3ac1bad66150de1522de8e76a904ea570d6` |
+| Recibo do reteste Breakbeat | `4b0840c4c7c85c9c92a44becc91a99779fe7a93eb71ecca752dc52bd5dce3a6b` |
+| Aplicação local da guarda QA | `8213da2d331f9f53ba276e7d5bb40863a8beb95153cf35f861111f2d36fd2b43` |
 
 Os recibos locais estão em `.vercel/genre-depth-audit-20261209/`. Hashes dos scripts privados e dos dados consumidos acompanham cada recibo; não versionar corpos brutos, credenciais ou mídia. Os rascunhos anteriores e a matriz original são preservados. **O gate global original continua falso**, independentemente dos diagnósticos posteriores.

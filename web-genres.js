@@ -65,5 +65,5 @@
     Object.values(value).forEach(child => { if (child && typeof child === "object") freeze(child); });
     return Object.freeze(value);
   };
-  return freeze({ version: "20261209genredepth2", source: "web_genres_reviewed_20261209", requiredTags, groups });
+  return freeze({ version: "20261209genredepth3", source: "web_genres_reviewed_20261209", requiredTags, groups });
 });
