@@ -38,9 +38,12 @@ node scripts/product-verify.mjs
 
 ## Decisoes atuais
 
+- Em 09/12/2026, o proprietário confirmou que não possui app/autorização oficial Deezer e pediu usar apenas as fontes já habilitadas. A auditoria do catálogo não autoriza reativar cliente, rota de preview ou um proxy alternativo da Deezer.
 - Deezer continua desligado porque a pagina `My Apps` informou que a Deezer nao esta aceitando novas aplicacoes neste momento.
 - MusicBrainz/Wikipedia continuam backend-only para respeitar User-Agent e rate limit.
 - Cover Art Archive entra backend-only para recuperar capas sem expor chamadas diretas do navegador.
+- O fallback de capas Deezer só executa com `SONIC_DEEZER_ENABLED=true`; flag ausente/falsa também invalida capas Deezer já em cache, preservando MusicBrainz/Cover Art Archive.
+- Regressão offline sem rede: `node scripts/test-cover-art-provider-policy.mjs` cobre flag padrão/desligada/ligada e transição do cache de ligada para desligada.
 - Radio Browser entra backend-only como fonte gratuita de descoberta por estilo, sem tocar streams automaticamente.
 - Last.fm, SoundCloud, Bandsintown e Discogs ficam prontos no backend; sem credencial propria aparecem como `needs_credentials` e nao fazem chamada externa.
 - iTunes Search pode ficar client-side por ser documentado para uso em websites, mas o backend tambem cobre previews/metadados com `sourceDetails` e atribuicao.

@@ -1,0 +1,2572 @@
+{
+  "version": 1,
+  "startedAt": "2026-12-09T14:35:11.440Z",
+  "targetTracks": 72,
+  "minimumTracks": 48,
+  "targetArtistIds": 48,
+  "minimumArtistIdsWhenSourcesNarrow": 36,
+  "targetArtistsWithTwoOrThree": 24,
+  "maximumPerArtist": 2,
+  "maximumPlaylistTracks": 150,
+  "previewConcurrency": 4,
+  "lookupCallsPerMinuteMaximum": 18,
+  "sharedLookupDispatchMinimumMs": 4100,
+  "browserPlaybackVerified": false,
+  "productionApiRequests": 0,
+  "styles": {
+    "hip_hop": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/east-coast-hip-hop-essentials/pl.60f0ddb0b1ca423d9c30b5aa8f9d5f94",
+          "title": "East Coast Hip-Hop Essentials",
+          "author": "Apple Music Hip-Hop",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:22.612Z",
+          "htmlSha256": "7f5feabb1d22925fec233c8398d25c0099aa290e7df0016a1868219bb01d7c44"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/west-coast-hip-hop-essentials/pl.b553cd52fbf249d1b9b0bfe3e0cff543",
+          "title": "West Coast Hip-Hop Essentials",
+          "author": "Apple Music Hip-Hop",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T14:16:16.722Z",
+          "htmlSha256": "c4a436a6c21195b4e7caa8bd0b0e9921380166f9b9bbb55c07938534fa24a966"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/alternative-hip-hop-essentials/pl.c50280b15852442ba25ca9949fa1a6a5",
+          "title": "Alternative Hip-Hop Essentials",
+          "author": "Apple Music Hip-Hop",
+          "tracks": 99,
+          "checkedAt": "2026-12-09T14:16:18.551Z",
+          "htmlSha256": "2499ab604cd9f3decafd7ce25cd986f280cc98c9abb6a2e6f473f2095abcd061"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/southern-hip-hop-essentials/pl.5e4f4271b9cd48f88af3fd0faf4dc13c",
+          "title": "Southern Hip-Hop Essentials",
+          "author": "Apple Music Hip-Hop",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T14:16:20.363Z",
+          "htmlSha256": "f6019344282de52bd3547a40063a9d7d5adf4b1aa3d3a669aed2b071c6d46412"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "219078030",
+          "song": "Hip-Hop",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1440771235",
+          "song": "Blue Flowers",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "6561973",
+          "song": "You Never Knew",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "716434410",
+          "song": "Work the Angles",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1516965892",
+          "song": "Scapegoat (20 Year Anniversary Remaster)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1352139622",
+          "song": "Int'l Players Anthem (I Choose You) [feat. Outkast]",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1440636694",
+          "song": "Hustlin'",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1440737322",
+          "song": "A Milli",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "56218500",
+          "song": "Still Tippin' (feat. Slim Thug and Paul Wall)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1133782372",
+          "song": "X (feat. Future)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1445283827",
+          "song": "Lifestyle (feat. Young Thug & Rich Homie Quan)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1150135924",
+          "song": "goosebumps",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1440887515",
+          "song": "Magnolia",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1443560183",
+          "song": "And Then What (feat. Mannie Fresh)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "159382003",
+          "song": "Stay Fly",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1260894786",
+          "song": "What You Know",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "393789588",
+          "song": "Hard in Da Paint",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "721279530",
+          "song": "Make Em' Say Uhh (feat. Silkk the Shocker, Mia X & Fiend)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1446318792",
+          "song": "Big Ole Freak",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1080829753",
+          "song": "Down In the DM",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "342397538",
+          "song": "Lemonade",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1440913002",
+          "song": "Southern Hospitality (feat. Pharrell Williams)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "19440837",
+          "song": "Knuck If You Buck",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1443619417",
+          "song": "Swag Surfin'",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1506297772",
+          "song": "March Madness",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1214562868",
+          "song": "100 Shots",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "804412999",
+          "song": "Walk Thru (feat. Problem)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1443538063",
+          "song": "Vica Versa",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "298575038",
+          "song": "Cell Therapy",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1440880631",
+          "song": "It's a Vibe (feat. Ty Dolla $ign, Trey Songz & Jhené Aiko)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "80430094",
+          "song": "Sittin' Sidewayz (Featuring Big Pokey)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "311288439",
+          "song": "Get Low (feat. Ying Yang Twins)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1440844145",
+          "song": "Black Beatles (feat. Gucci Mane)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "272879071",
+          "song": "Dunn, Dunn",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "258393731",
+          "song": "Nann Ni**A",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1596211510",
+          "song": "Whoomp! There It Is (Radio Edit)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "721263820",
+          "song": "Down For My N****z (feat. Snoop Dogg & Magic)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "252809054",
+          "song": "Freek-A-Leek",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1440644166",
+          "song": "Back That Azz Up (feat. Lil Wayne & Mannie Fresh)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1443764258",
+          "song": "Throw Some D's (feat. Polow Da Don)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1150135947",
+          "song": "pick up the phone (feat. Quavo)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1435977002",
+          "song": "I Am Who They Say I Am (feat. Kevin Gates and Quando Rondo)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1443311610",
+          "song": "Choppa Style (feat. Master P)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1722394721",
+          "song": "Wipe Me Down",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1443711624",
+          "song": "Turn My Swag On",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1615496282",
+          "song": "Bad and Boujee (feat. Lil Uzi Vert)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1056384020",
+          "song": "No Flockin",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1253106277",
+          "song": "Mask Off",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1442964131",
+          "song": "Wanna Be a Baller",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1443560197",
+          "song": "Soul Survivor (feat. Akon)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "255836745",
+          "song": "Ms. Jackson",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1645399410",
+          "song": "Cheese and Dope",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1445752835",
+          "song": "Hustle Hard",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1814306456",
+          "song": "Swang",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "84809986",
+          "song": "Scotty (Explicit)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "282860397",
+          "song": "Never Scared (feat. Killer Mike & T.I.) [Club Mix]",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1450651516",
+          "song": "On My Block",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "84810136",
+          "song": "I'm Da Man (Explicit)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "596233265",
+          "song": "25 Lighters (Bonus Track) [feat. Lil' Keke & Fat Pat]",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1812923554",
+          "song": "Knockin Doors Down",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "159082943",
+          "song": "It's Goin' Down (feat. Nitti)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "723347652",
+          "song": "Lean Wit It, Rock Wit It",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "190800183",
+          "song": "Welcome to Atlanta (feat. Ludacris)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1416330944",
+          "song": "Plug Walk",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "392987020",
+          "song": "Sippin On Some Syrup (feat. UGK & Project Pat)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "713440805",
+          "song": "How Ya Do Dat (feat. C-Loc & Master P)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1440929293",
+          "song": "Freestyle",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "467701942",
+          "song": "Aint No Way Around It (feat. Future)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "77730510",
+          "song": "Me So H",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "715906636",
+          "song": "Tennessee",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "524296727",
+          "song": "Reagan",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "962220669",
+          "song": "Comin' Out Hard",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "303177407",
+          "song": "Raise Up",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "713768867",
+          "song": "It Ain't My Fault",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "264277018",
+          "song": "Hood N****",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1807815958",
+          "song": "Go DJ",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "6814091918",
+          "song": "Tuesday (feat. Drake)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "412219703",
+          "song": "Where Dem Dollas At (feat. DJ Paul & Juicy J)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "160352372",
+          "song": "Ain't Gon Let Up (Explicit)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "418904429",
+          "song": "Say I Yi Yi",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "183020949",
+          "song": "Rubberband Banks",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "401454526",
+          "song": "A Bay Bay",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1194849225",
+          "song": "Play Wit Yo Bitch",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "198279653",
+          "song": "Game Over (Flip)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "824496780",
+          "song": "Wish I Had It",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "70239705",
+          "song": "Dem Boyz",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "412219715",
+          "song": "Nasty Trick",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "923167969",
+          "song": "U Guessed It",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "266365447",
+          "song": "Player's Ball",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1442908676",
+          "song": "Put On (feat. Kanye West)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1807816023",
+          "song": "Hustler Musik",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1812899630",
+          "song": "Damn It Feels Good to Be a Gangsta (Mixtape Version)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "6807234176",
+          "song": "Zoom (feat. Yung Joc)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "334079873",
+          "song": "Sho Nuff (feat. 8-Ball & MJG)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1237758743",
+          "song": "Address (feat. Stalley)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1440784558",
+          "song": "B.M.F. (Blowin' Money Fast) [feat. Styles P]",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "390334076",
+          "song": "Neva Eva (feat. Lil Scrappy & Lil Jon)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1440775769",
+          "song": "Ridin' (feat. Krayzie Bone)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1456177234",
+          "song": "Antidote",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1813168476",
+          "song": "Doubie Ashtray",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "298575046",
+          "song": "Soul Food",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1443593314",
+          "song": "Slow Motion (feat. Soulja Slim)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "432477671",
+          "song": "B R Right (feat. Ludacris)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "6825408028",
+          "song": "Independent (feat. Boosie Badazz & Lil Phat)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        }
+      ],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 280,
+        "artistIds": 189,
+        "artistsWithTwoOrMore": 60
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 189,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 27,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/hip-hop-genre-reviewed-20261209.json",
+      "catalogSha256": "cf1e8e5816bd86c14f9a133acbcfd23dbae7d4b5e811612ec1a6d1069f1dc344",
+      "sourceContributions": {
+        "East Coast Hip-Hop Essentials": 45,
+        "Alternative Hip-Hop Essentials": 10,
+        "West Coast Hip-Hop Essentials": 17
+      }
+    },
+    "rap_brasileiro": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/br/playlist/hip-hop-nacional-essenciais/pl.7b0c6b5477194aaa9984b47497f8c03e",
+          "title": "Hip-hop nacional: essenciais",
+          "author": "Apple Music: hip-hop/rap",
+          "tracks": 95,
+          "checkedAt": "2026-12-09T13:12:23.382Z",
+          "htmlSha256": "f0f2d4bc8be3a13ff3515ca7dc482bfb3a6b45a39bf26c6c7f9fb13138428d9d"
+        },
+        {
+          "url": "https://music.apple.com/br/playlist/rimas-brasileiras/pl.3033f9343e1d45bab399ddf30a36c5a9",
+          "title": "Rimas brasileiras",
+          "author": "Apple Music: hip-hop/rap",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T14:16:22.046Z",
+          "htmlSha256": "be7552a508fca87d843a6f6c1f1d148e1c82ca70162b714226780bef3bd25676"
+        },
+        {
+          "url": "https://music.apple.com/br/playlist/rimas-brasileiras-o-melhor-de-2026/pl.3a5c3d7265ec46878183055a0881dc80",
+          "title": "Rimas brasileiras: o melhor de 2026",
+          "author": "Apple Music: hip-hop/rap",
+          "tracks": 50,
+          "checkedAt": "2026-12-09T14:16:23.844Z",
+          "htmlSha256": "c566cb809566086eca829985ef8ea0bbff64c27bd3b3f0fb38641b0782b36cd7"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 202,
+        "artistIds": 135,
+        "artistsWithTwoOrMore": 39
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 135,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 22,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/rap-brasileiro-genre-reviewed-20261209.json",
+      "catalogSha256": "bfd525b80f7a7f910da448c924451889d20eada6bc3a25afe279696a61878cc0",
+      "sourceContributions": {
+        "Hip-hop nacional: essenciais": 50,
+        "Rimas brasileiras": 22
+      }
+    },
+    "reggae": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/all-reggae/pl.70e5370006504b09bff1119a281119f0",
+          "title": "All Reggae",
+          "author": "Apple Music Reggae",
+          "tracks": 130,
+          "checkedAt": "2026-12-09T13:12:24.753Z",
+          "htmlSha256": "23fc4cc68990927a63e04ef0cee50db6a0699e9acaaaca8581f3ae90fc63b13f"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 130,
+        "artistIds": 66,
+        "artistsWithTwoOrMore": 25
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 66,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 0,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/reggae-genre-reviewed-20261209.json",
+      "catalogSha256": "697b239b3cc61e1fdd733b943fb51667b191da81f1e07aa6a1795cb2bd35b8f3",
+      "sourceContributions": {
+        "All Reggae": 72
+      }
+    },
+    "roots_reggae": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/roots-reggae-essentials/pl.1d0fca04f02349df8825a25d462db96a",
+          "title": "Roots Reggae Essentials",
+          "author": "Apple Music Reggae",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:25.517Z",
+          "htmlSha256": "8648ca0d68f7c3f14ec11dd905b3505f22e7f5de461063713724e5c07c8643f1"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "150366059",
+          "artist": "Linval Thompson",
+          "song": "Don't Cut Off Your Dreadlocks",
+          "phase": "media",
+          "reason": "preview_url_outside_strict_allowlist"
+        }
+      ],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 100,
+        "artistIds": 61,
+        "artistsWithTwoOrMore": 27
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 61,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 0,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/roots-reggae-genre-reviewed-20261209.json",
+      "catalogSha256": "5d031ff029d84939686a1fbf4e49057bb8e122beb2372f1fcfdc3487c858f1af",
+      "sourceContributions": {
+        "Roots Reggae Essentials": 72
+      }
+    },
+    "dub": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/dub-essentials/pl.670df4df61b24072a35d436b4babe34b",
+          "title": "Dub Essentials",
+          "author": "Apple Music Reggae",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:25.976Z",
+          "htmlSha256": "463de758dfdb755e7c58b0b761c97946962830be09457e45b9353ed612ab8516"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/dubwise/pl.50887d71abf24efbaca3be0110cdbf30",
+          "title": "Dubwise",
+          "author": "Apple Music Reggae",
+          "tracks": 98,
+          "checkedAt": "2026-12-09T14:20:31.734Z",
+          "htmlSha256": "8cad82e767c5cecd13e8f5918bff513e519e61468bcb27558271632ea13c4b71"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 194,
+        "artistIds": 130,
+        "artistsWithTwoOrMore": 31
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 130,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 5,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/dub-genre-reviewed-20261209.json",
+      "catalogSha256": "a98b42b26092d609e04a671a10133584279f392b353b3e4133c28961040e85b2",
+      "sourceContributions": {
+        "Dub Essentials": 67,
+        "Dubwise": 5
+      }
+    },
+    "dancehall": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/dancehall-essentials/pl.6f6a3b3ea84140d2accad4e8cba793e4",
+          "title": "Dancehall Essentials",
+          "author": "Apple Music Reggae",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:26.783Z",
+          "htmlSha256": "9ce5a8bfdb2cb57505d618cfd56cb57fc226b6893f9a519478063d8978eafdce"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/80s-dancehall-essentials/pl.9fc8b039ccc04e09ae5a03bc09da7f3d",
+          "title": "’80s Dancehall Essentials",
+          "author": "Apple Music ’80s",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T14:16:24.979Z",
+          "htmlSha256": "7ee39c45969d9d779fa06e620aeb837309a3996c3793f16678733951a7439096"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "1023408038",
+          "song": "Buddy Bye",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309103332",
+          "song": "Protection (feat. Courtney Melody)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309416900",
+          "song": "Sorry",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1155620300",
+          "song": "Here I Come",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1601277227",
+          "song": "It A Fi Burn",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309082418",
+          "song": "Greetings",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "311501450",
+          "song": "Come We Love Up",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1163187623",
+          "song": "Twice My Age (feat. Krystal)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309124890",
+          "song": "Let Me Love You Down",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "286596190",
+          "song": "Talk Bout Friend",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "383532437",
+          "song": "Love In Mi Heart",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "383518030",
+          "song": "One Spliff a Day",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "383513531",
+          "song": "Sleng Teng Finish Already",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "347271240",
+          "song": "Lonesome Side",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "355379427",
+          "song": "I Want to Rock With You",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1435788957",
+          "song": "Girlie Girlie",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309129008",
+          "song": "Ruff Ole Life",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1006910443",
+          "song": "Magic Moment",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309510415",
+          "song": "Dibbi Dibbi Girl",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "311429990",
+          "song": "Boxing Around",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "383402484",
+          "song": "Joker Smoker",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "938430714",
+          "song": "Arleen",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309103356",
+          "song": "More Reality",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309304634",
+          "song": "Champion Bubbler",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "650902795",
+          "song": "Oversized Mampie",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1443089378",
+          "song": "Sponji Reggae",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "350514504",
+          "song": "No Ice Cream Sound",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309082433",
+          "song": "Substitute Lover",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "150407958",
+          "song": "Sunday Dish (Original)",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "267829894",
+          "song": "Roll Call",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309491213",
+          "song": "Wicked Inna Bed",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "355225953",
+          "song": "Telephone Love",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1799654450",
+          "song": "Wild Gilbert",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "584035495",
+          "song": "Money Move",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1798871167",
+          "song": "Clarks Booty",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "475549962",
+          "song": "Learn Fi Ride",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "420816663",
+          "song": "Leave People Business",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309416911",
+          "song": "Loneliness",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1799183702",
+          "song": "Butterfly",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309510412",
+          "song": "Duck Dance",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1592715270",
+          "song": "What the Hell",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "383365713",
+          "song": "Morning Ride",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "355934093",
+          "song": "Natty Burial",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "425414485",
+          "song": "Tune In",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "1444029365",
+          "song": "Hard Time Pressure",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        },
+        {
+          "id": "309123766",
+          "song": "Rumours",
+          "phase": "metadata",
+          "reason": "exact_identity_preview_or_artwork_missing_or_changed"
+        }
+      ],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 142,
+        "artistIds": 98,
+        "artistsWithTwoOrMore": 29
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 98,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 6,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/dancehall-genre-reviewed-20261209.json",
+      "catalogSha256": "621359035468cb2628d3bfae0742d7125a144faed9a6c747a44e225d9cc3b456",
+      "sourceContributions": {
+        "Dancehall Essentials": 66,
+        "’80s Dancehall Essentials": 6
+      }
+    },
+    "pop": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/pop-hits-2024/pl.f2ced88c99434a1785a2e343c7e116da",
+          "title": "Pop Hits: 2024",
+          "author": "Apple Music Pop",
+          "tracks": 50,
+          "checkedAt": "2026-12-09T13:12:27.540Z",
+          "htmlSha256": "fd9d51eceeb4b54a30117816584aadc4a94aa01145b79f2cbdd2631a0935097b"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/pop-hits-2000/pl.8842025aab5a4ae9ad13bb3f5ee7516b",
+          "title": "Pop Hits: 2000",
+          "author": "Apple Music Pop",
+          "tracks": 50,
+          "checkedAt": "2026-12-09T14:16:26.295Z",
+          "htmlSha256": "d20e37dc9d837107ad9d31cf877920eb76b3fd6aa033d88021907972cf36efa2"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/pop-hits-2010/pl.e5afef10eb2544d0a38880fd8e2c9a27",
+          "title": "Pop Hits: 2010",
+          "author": "Apple Music Pop",
+          "tracks": 50,
+          "checkedAt": "2026-12-09T14:16:27.957Z",
+          "htmlSha256": "504ed736ab782f8d62b40676466c349a30540653da7bac1d0390be4ae5edc1a6"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/pop-hits-2015/pl.0492d7a40c224b5285f5770c428f0ccb",
+          "title": "Pop Hits: 2015",
+          "author": "Apple Music Pop",
+          "tracks": 50,
+          "checkedAt": "2026-12-09T14:16:29.596Z",
+          "htmlSha256": "2c71126eb5fc270b66e6d317edaf6114cfe9abbf85b5dfd7df17e2245943e5fd"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 200,
+        "artistIds": 147,
+        "artistsWithTwoOrMore": 36
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 147,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 38,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/pop-genre-reviewed-20261209.json",
+      "catalogSha256": "c13bf846125f2f086f48dee50a12d77c05a3136629a004517bbd4c8babb9dd54",
+      "sourceContributions": {
+        "Pop Hits: 2024": 34,
+        "Pop Hits: 2010": 18,
+        "Pop Hits: 2015": 7,
+        "Pop Hits: 2000": 13
+      }
+    },
+    "rnb": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/90s-r-b-essentials/pl.5c7a6dfe62c647849e9679dae0b6b560",
+          "title": "’90s R&B Essentials",
+          "author": "Apple Music ’90s",
+          "tracks": 124,
+          "checkedAt": "2026-12-09T13:12:28.465Z",
+          "htmlSha256": "025f8521db45b9cd89cc4cb0e89e37d435043561baf1ceb70e31abe03700e6c1"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/r-b-hits/pl.ffa2178ab08f4080bcf4075e14a1c3fe",
+          "title": "R&B Hits",
+          "author": "Apple Music R&B",
+          "tracks": 116,
+          "checkedAt": "2026-12-09T14:16:30.986Z",
+          "htmlSha256": "7e21a4c1fbede6906e61fc8ff6286a615c0bdbf0418f7e25a583bcd270832edb"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/r-b-throwback/pl.605afbf60191408090398dd0cc153e3f",
+          "title": "R&B Throwback",
+          "author": "Apple Music R&B",
+          "tracks": 150,
+          "checkedAt": "2026-12-09T14:16:33.062Z",
+          "htmlSha256": "9348f22ac3e2f767947b7cca8f9dcec1da6a0dded1744d57d49f7c340d40009d"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 373,
+        "artistIds": 173,
+        "artistsWithTwoOrMore": 74
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 173,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 24,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/rnb-genre-reviewed-20261209.json",
+      "catalogSha256": "602865871a77828225f6c16a10d60029ea0c38746420f77dbb98db3f15329806",
+      "sourceContributions": {
+        "’90s R&B Essentials": 48,
+        "R&B Throwback": 14,
+        "R&B Hits": 10
+      }
+    },
+    "soul": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/soul-singers-essentials/pl.07024a45d5714de0b8f4ca5bf9bad660",
+          "title": "Soul Singers Essentials",
+          "author": "Apple Music Soul/Funk",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:29.445Z",
+          "htmlSha256": "21ddec5126cc39acec0d8e628cb4c1a4015ee1bcb670574bbd31e52920db27c2"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/philly-soul-essentials/pl.3c58cd0c6c104ba9a4b0bceaf6540e5e",
+          "title": "Philly Soul Essentials",
+          "author": "Apple Music Pop",
+          "tracks": 50,
+          "checkedAt": "2026-12-09T14:20:32.617Z",
+          "htmlSha256": "7134165292de14c870a896d2ca08082c0809f56531e2425c04403537dd486334"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/northern-soul-essentials/pl.dd4d9b5fe58749a5b3c169c59a209453",
+          "title": "Northern Soul Essentials",
+          "author": "Apple Music Pop",
+          "tracks": 50,
+          "checkedAt": "2026-12-09T14:20:33.536Z",
+          "htmlSha256": "5d838ca870cc4f465a530689d4bbb115b72c125bca5f246f88fc2593bd202983"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 193,
+        "artistIds": 148,
+        "artistsWithTwoOrMore": 34
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 148,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 16,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/soul-genre-reviewed-20261209.json",
+      "catalogSha256": "c16dcf6755b1d6bf6d8fb0ab6815b14183903bccf63bf9e377e1aa0418d14cb6",
+      "sourceContributions": {
+        "Soul Singers Essentials": 56,
+        "Philly Soul Essentials": 13,
+        "Northern Soul Essentials": 3
+      }
+    },
+    "funk_soul": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/funk-essentials/pl.d3a816dac5504f4fa364ccab8ba40061",
+          "title": "Funk Essentials",
+          "author": "Apple Music Soul/Funk",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:30.181Z",
+          "htmlSha256": "ed646d90df7c5561fcf9da9e473d4751cbea3daffa8594335c823e7ced7ec0bf"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/electro-funk-essentials/pl.b5f2adcaded249569a94e9b8a87da6aa",
+          "title": "Electro-Funk Essentials",
+          "author": "Apple Music R&B",
+          "tracks": 49,
+          "checkedAt": "2026-12-09T14:20:33.969Z",
+          "htmlSha256": "dff8bcf5ddbb69a9472fb82b029ce5ea9ab4a9fd3d92fb61b9ed84b34275eb8b"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 146,
+        "artistIds": 103,
+        "artistsWithTwoOrMore": 29
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 103,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 8,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/funk-soul-genre-reviewed-20261209.json",
+      "catalogSha256": "8cb9239e1bd11d64e328bf1e7304212b4d1bd45ef72f81da7bd7a98329260161",
+      "sourceContributions": {
+        "Funk Essentials": 64,
+        "Electro-Funk Essentials": 8
+      }
+    },
+    "mpb": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/br/playlist/mpb-essenciais/pl.cf1df0f00f9b4ad7be939d6b9552a160",
+          "title": "MPB: essenciais",
+          "author": "Apple Music: MPB",
+          "tracks": 99,
+          "checkedAt": "2026-12-09T13:12:30.731Z",
+          "htmlSha256": "ef58aa6ada2d45c25096c2b4148eb17170744336793b2b02343a3c7a931dbfa3"
+        },
+        {
+          "url": "https://music.apple.com/br/playlist/clube-mpb/pl.568624b7bd0648bcb339938b8a639f65",
+          "title": "Clube MPB",
+          "author": "Apple Music: MPB",
+          "tracks": 98,
+          "checkedAt": "2026-12-09T14:20:34.470Z",
+          "htmlSha256": "99ab3f26dfce1b603df634d3d7bf1af2ded27c98bda6c07ed588223e45f19898"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 197,
+        "artistIds": 135,
+        "artistsWithTwoOrMore": 39
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 135,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 13,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/mpb-genre-reviewed-20261209.json",
+      "catalogSha256": "6fbcb2851a61c50411255d2f6ebf867bd47deabc000408917c01055c37c7a2a1",
+      "sourceContributions": {
+        "MPB: essenciais": 59,
+        "Clube MPB": 13
+      }
+    },
+    "samba": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/br/playlist/samba-essenciais/pl.fe95bd8edf2843448a546baee73a2590",
+          "title": "Samba: essenciais",
+          "author": "Apple Music: pagode e samba",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:31.386Z",
+          "htmlSha256": "47063353fcdd69f7fbaaf5cde45426952e3a58cacf8002ab3bb6b2992894952a"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 100,
+        "artistIds": 60,
+        "artistsWithTwoOrMore": 25
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 60,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 0,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/samba-genre-reviewed-20261209.json",
+      "catalogSha256": "fa4aa8671803989f97b8a84e32db1340d6e8c9f5e264228d2e21567c7c9a967b",
+      "sourceContributions": {
+        "Samba: essenciais": 72
+      }
+    },
+    "bossa_nova": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/bossa-nova-essentials/pl.0ba2b2f245a8436dba7b8120d8ade8c5",
+          "title": "Bossa Nova Essentials",
+          "author": "Apple Music Jazz",
+          "tracks": 91,
+          "checkedAt": "2026-12-09T13:12:32.175Z",
+          "htmlSha256": "32629a4cc58824c62a22f37a28823cd4e6a539f4d564a4149b4e3ef789d18278"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/hosting-friends-with-bossa-nova/pl.c5d4df7b46ca4d8db7d169b1bc05da47",
+          "title": "Hosting Friends With Bossa Nova",
+          "author": "Apple Music",
+          "tracks": 15,
+          "checkedAt": "2026-12-09T14:20:35.473Z",
+          "htmlSha256": "c3e146f11581cc2314bfb3b7dba59622cc11512a86a0228decaf2c7de137a78e"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "1444000930",
+          "artist": "Edu Lobo, Quinteto Villa-Lobos & Tamba Trio",
+          "song": "Estatuinha / Zambi",
+          "phase": "final_composition_review",
+          "reason": "Medley overlaps Zambi already preserved for the same primary artistID10485; not counted as another composition."
+        }
+      ],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 104,
+        "artistIds": 46,
+        "artistsWithTwoOrMore": 23,
+        "artistsWithTwoOrMoreBeforeMedleyReview": 24,
+        "maximumTracksAtTwoPerArtist": 69
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 46,
+        "desiredArtistIds": 46,
+        "narrowSourceException": true
+      },
+      "after": {
+        "tracks": 69,
+        "artistIds": 46,
+        "artistsWithTwoOrThree": 23,
+        "artistsWithTwo": 23,
+        "artistsWithOne": 23,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2
+      },
+      "added": 45,
+      "coversDecoded": 69,
+      "broaderSourceTracks": 4,
+      "approved": true,
+      "targetMet": false,
+      "catalogPath": "data/bossa-nova-genre-reviewed-20261209.json",
+      "catalogSha256": "f1643e275de447bebb3c087b59c5c5b511c7935b6f21b8fb3d67bfbfa096cd64",
+      "sourceContributions": {
+        "Bossa Nova Essentials": 65,
+        "Hosting Friends With Bossa Nova": 4
+      }
+    },
+    "forro": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/br/playlist/forr%C3%B3-essenciais/pl.dc75888ebd894839b8853b1a446ef188",
+          "title": "Forró: essenciais",
+          "author": "Apple Music forró e piseiro",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:32.981Z",
+          "htmlSha256": "75415c96d6570610ea55c9609b2e27570d1d295d129abbbf6c69c607cd752395"
+        },
+        {
+          "url": "https://music.apple.com/br/playlist/forr%C3%B3-dos-anos-2000-essenciais/pl.95c2f996f8d54ff3ae0b507f7a221d3e",
+          "title": "Forró dos anos 2000: essenciais",
+          "author": "Apple Music",
+          "tracks": 49,
+          "checkedAt": "2026-12-09T14:20:36.239Z",
+          "htmlSha256": "02aa2cc045f1f67bde24bad2d1535cc021d635b93bc6a294cea4978e0e38f932"
+        },
+        {
+          "url": "https://music.apple.com/br/playlist/pelo-brasil-forr%C3%B3-e-piseiro/pl.4e16b64a23d14e09939ec0dbb48151f6",
+          "title": "Pelo Brasil: forró e piseiro",
+          "author": "Apple Music forró e piseiro",
+          "tracks": 50,
+          "checkedAt": "2026-12-09T14:23:48.200Z",
+          "htmlSha256": "531972b2429d046a6a8b6419af89b1e5663fe83f15dbb835b50191845bb56c44"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 195,
+        "artistIds": 94,
+        "artistsWithTwoOrMore": 32
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 94,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 18,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/forro-genre-reviewed-20261209.json",
+      "catalogSha256": "5a01b939c3568cb4f99474bf14fcc88b9ac5a6338df005038294b34c902ba4f2",
+      "sourceContributions": {
+        "Forró: essenciais": 54,
+        "Forró dos anos 2000: essenciais": 7,
+        "Pelo Brasil: forró e piseiro": 11
+      }
+    },
+    "sertanejo": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/br/playlist/sertanejo-essenciais/pl.f9c9ad85804a4a82b1e4c6cd6eebd5f2",
+          "title": "Sertanejo: essenciais",
+          "author": "Apple Music",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:33.477Z",
+          "htmlSha256": "be28b8b4d77da382b1d8e337e95cbaa085550aa85023564f15532be851da6642"
+        },
+        {
+          "url": "https://music.apple.com/br/playlist/sertanejo-sucessos-recentes/pl.b87edd8354884c78a9ccdd00dd7e4ad6",
+          "title": "Sertanejo: sucessos recentes",
+          "author": "Apple Music: sertanejo",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T14:33:33.181Z",
+          "htmlSha256": "04ef8592636f26e694dd020d86b2546cca5cc10e689ddb2b5192a6669ec6c368"
+        },
+        {
+          "url": "https://music.apple.com/br/playlist/sertanejo-dos-anos-1990-essenciais/pl.9f3b7ab6de2c4437829fcdf7833ce5bf",
+          "title": "Sertanejo dos anos 1990: essenciais",
+          "author": "Apple Music: sertanejo",
+          "tracks": 50,
+          "checkedAt": "2026-12-09T14:33:33.943Z",
+          "htmlSha256": "934c864d27c0532f7b350201eb40387cd768cb96f02ae35591f4530fdc95c339"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 239,
+        "artistIds": 77,
+        "artistsWithTwoOrMore": 48
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 77,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 13,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/sertanejo-genre-reviewed-20261209.json",
+      "catalogSha256": "633190e06a353c6883c594edd45dbf3aa77b9a3c701cf70d0fef1950e559f1cf",
+      "sourceContributions": {
+        "Sertanejo: essenciais": 59,
+        "Sertanejo: sucessos recentes": 13
+      }
+    },
+    "reggaeton": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/reggaet%C3%B3n-essentials/pl.6cfed0a93df843f9bb2b7c98a424bc52",
+          "title": "Reggaetón Essentials",
+          "author": "Apple Music Urbano Latino",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:34.539Z",
+          "htmlSha256": "6b13e3f5c9eef2260c160d73b141e066b81a46bc638a32255ac89bcb75ba01ee"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/dale-reggaet%C3%B3n/pl.aa8915d9821d4bb3bf3b07c8301955c6",
+          "title": "Dale Reggaetón",
+          "author": "Apple Music Urbano Latino",
+          "tracks": 106,
+          "checkedAt": "2026-12-09T14:33:35.867Z",
+          "htmlSha256": "2039d2ffedbbde712976325f58941411fcf02d1361e405eb6231b6a6b328b981"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 196,
+        "artistIds": 73,
+        "artistsWithTwoOrMore": 34
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 73,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 8,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/reggaeton-genre-reviewed-20261209.json",
+      "catalogSha256": "8cdbeb32008821600413e16740150123891c28614309e284abb37a7c492adba4",
+      "sourceContributions": {
+        "Reggaetón Essentials": 64,
+        "Dale Reggaetón": 8
+      }
+    },
+    "salsa": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/classic-salsa-essentials/pl.9e77a60789ce44e4bcd1ddfacb6df700",
+          "title": "Classic Salsa Essentials",
+          "author": "Apple Music Música Tropical",
+          "tracks": 94,
+          "checkedAt": "2026-12-09T13:12:35.277Z",
+          "htmlSha256": "2ed1650fbd5ac5433c29f5ab9ea1e6a1304ef31a446d3a09ffd720f24a9aae34"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/i-miss-salsa-romantica/pl.343b8e998a924d24985827b2db873c56",
+          "title": "I Miss Salsa Romantica",
+          "author": "Apple Music Música Tropical",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T14:33:34.866Z",
+          "htmlSha256": "207768f1b7a3adea9899e4a1e705d953f96b9a23a2db4f0f8fdb261473f77087"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 192,
+        "artistIds": 85,
+        "artistsWithTwoOrMore": 44
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 85,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 17,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/salsa-genre-reviewed-20261209.json",
+      "catalogSha256": "9b9f9b2d64d85f747d3efc67e8a28c31f54171074f439579e03a57a150c0c178",
+      "sourceContributions": {
+        "Classic Salsa Essentials": 55,
+        "I Miss Salsa Romantica": 17
+      }
+    },
+    "jazz": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/cool-jazz-essentials/pl.59d68541a5a140c099f17ddf457345a6",
+          "title": "Cool Jazz Essentials",
+          "author": "Apple Music Jazz",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:35.422Z",
+          "htmlSha256": "30aa5876eb778d20a8497db66a2793bc570e16a81489769e388b037c2a3c8e28"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/bebop-essentials/pl.b92faec22e4d46da848df9ec3a516c6c",
+          "title": "Bebop Essentials",
+          "author": "Apple Music Jazz",
+          "tracks": 93,
+          "checkedAt": "2026-12-09T14:16:34.638Z",
+          "htmlSha256": "96a28ffac2d68b4d189ee3c703b7244e88b04c3437601145a82e2ea47edadaf0"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/jazz-vocal-essentials/pl.3143b27695214335a331ab93afc361e7",
+          "title": "Jazz Vocal Essentials",
+          "author": "Apple Music Jazz",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T14:16:36.224Z",
+          "htmlSha256": "14bd364a39999874ebef500672125179c24540a6771466dfd3be27055a81f226"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/soul-jazz-essentials/pl.eef34de394f14df0a4c027ba3efefddf",
+          "title": "Soul Jazz Essentials",
+          "author": "Apple Music Jazz",
+          "tracks": 99,
+          "checkedAt": "2026-12-09T14:16:37.946Z",
+          "htmlSha256": "730e85cf0041e8f3cd1676d1e9f63429369d2be2c20077363a5f0586d3bb974e"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "505049346",
+          "artist": "Shorty Rogers",
+          "song": "Coop De Graas",
+          "phase": "media",
+          "reason": "preview_url_outside_strict_allowlist"
+        },
+        {
+          "id": "869566795",
+          "artist": "Shorty Rogers",
+          "song": "Breezin' Along in the Trades (feat. Jimmy Giuffre, Pete Jolly, Curtis Counce & Shelly Manne) [From Vol. 3, \"Hollywood, July 2, 1956\"]",
+          "phase": "media",
+          "reason": "preview_url_outside_strict_allowlist"
+        }
+      ],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 388,
+        "artistIds": 290,
+        "artistsWithTwoOrMore": 63
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 290,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 29,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/jazz-genre-reviewed-20261209.json",
+      "catalogSha256": "828522ff3019970a570815e56f1e5b549e40571bee03dc43f2214fa8c30a5b52",
+      "sourceContributions": {
+        "Cool Jazz Essentials": 43,
+        "Bebop Essentials": 25,
+        "Jazz Vocal Essentials": 4
+      }
+    },
+    "blues": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/classic-blues-essentials/pl.d74e1e2a25bc4d8885599427ffdb1ed5",
+          "title": "Classic Blues Essentials",
+          "author": "Apple Music Blues",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:35.928Z",
+          "htmlSha256": "f7e00201c0373b8c3f501188b8ad018dce8a11837e9e7c94961a93482e0a2305"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/electric-blues-essentials/pl.6f41aaf9730e48f29a71d7d4866659ae",
+          "title": "Electric Blues Essentials",
+          "author": "Apple Music Blues",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T14:16:39.220Z",
+          "htmlSha256": "8945625132a7ef7eefc583cf627509e9f7c9ce271919ec514d538e1bc456b71f"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/delta-blues-essentials/pl.e728b8d686f4476087a9dcec88cb46d6",
+          "title": "Delta Blues Essentials",
+          "author": "Apple Music Blues",
+          "tracks": 50,
+          "checkedAt": "2026-12-09T14:16:40.579Z",
+          "htmlSha256": "dca2c4d4002bcf5ffb32ef9a3f3ce85a5097e9fe4c003a78848fd423e46afdff"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 230,
+        "artistIds": 130,
+        "artistsWithTwoOrMore": 44
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 130,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 14,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/blues-genre-reviewed-20261209.json",
+      "catalogSha256": "97a2dfcefe1bbbff1003f6a6e982c9301bd795c8f485aa1830dde68cd90273f0",
+      "sourceContributions": {
+        "Classic Blues Essentials": 58,
+        "Electric Blues Essentials": 8,
+        "Delta Blues Essentials": 6
+      }
+    },
+    "folk": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/folk-essentials/pl.ced4e8788cab46e7982ba4a26e5211a7",
+          "title": "Folk Essentials",
+          "author": "Apple Music Blues",
+          "tracks": 50,
+          "checkedAt": "2026-12-09T13:12:36.398Z",
+          "htmlSha256": "7d6bc254e8867a4f65d695a1fb3c0e1f5e36b5cca37e9f3efe858cfd86208edd"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/folk-rock-essentials/pl.59e1f98bd0a04136b7177224aa043104",
+          "title": "Folk Rock Essentials",
+          "author": "Apple Music Classic Rock",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T14:16:41.852Z",
+          "htmlSha256": "53bf914dbf3491b63ba86877ffcd3223cd409c6f01f460db947200af0e71f72d"
+        }
+      ],
+      "excluded": [
+        {
+          "id": "78974408",
+          "artist": "Hamilton Camp",
+          "song": "People In a Hurry",
+          "phase": "media",
+          "reason": "preview_url_outside_strict_allowlist"
+        }
+      ],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 147,
+        "artistIds": 84,
+        "artistsWithTwoOrMore": 37
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 84,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 34,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/folk-genre-reviewed-20261209.json",
+      "catalogSha256": "485cf9e2e9991e27df712d5028f856accc1f8627e6d63c0520f75dcc17fbbcb1",
+      "sourceContributions": {
+        "Folk Essentials": 38,
+        "Folk Rock Essentials": 34
+      }
+    },
+    "country": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/country-jukebox-essentials/pl.7710a9f7931149e4a966dfb798ae5dc8",
+          "title": "Country Jukebox Essentials",
+          "author": "Apple Music Country",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:36.587Z",
+          "htmlSha256": "0d8b7a182ccef2c203a67a7f7ee47b17f688d645f66be02bd3c0faae4f42bfb0"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/90s-country-essentials/pl.49bd07a170f04fc4bde5a4f2cb5fb9c2",
+          "title": "’90s Country Essentials",
+          "author": "Apple Music ’90s",
+          "tracks": 102,
+          "checkedAt": "2026-12-09T14:16:43.155Z",
+          "htmlSha256": "4aa28d109e07d8a7aa3b322db204287703a5ed0cd302b0861187b5a16b67bc08"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 186,
+        "artistIds": 111,
+        "artistsWithTwoOrMore": 39
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 111,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 12,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/country-genre-reviewed-20261209.json",
+      "catalogSha256": "211da3083f4df02da265fcd9b9b1d35a475e836a1a0cbf3224994770151c3692",
+      "sourceContributions": {
+        "Country Jukebox Essentials": 60,
+        "’90s Country Essentials": 12
+      }
+    },
+    "afrobeats": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/afrobeats-essentials/pl.5f435f55d253405abe15d0348831887d",
+          "title": "Afrobeats Essentials",
+          "author": "Apple Music Afrobeats",
+          "tracks": 100,
+          "checkedAt": "2026-12-09T13:12:37.282Z",
+          "htmlSha256": "27b7208d15b40e4069d5702d740849ce60f8345bd801ce0a6375f60da9c6777d"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/afrobeats-hits/pl.dc349df19c6f410d874c197db63ecfed",
+          "title": "Afrobeats Hits",
+          "author": "Apple Music Afrobeats",
+          "tracks": 99,
+          "checkedAt": "2026-12-09T14:20:36.822Z",
+          "htmlSha256": "89975dd867f88bb416a731a3f783b1fef0c2048d5c3a1505707957b98929237b"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/afrobeats-rewind/pl.7a6f10bfd038405cbaaeb1d413fd4e41",
+          "title": "Afrobeats Rewind",
+          "author": "Apple Music Afrobeats",
+          "tracks": 150,
+          "checkedAt": "2026-12-09T14:20:37.767Z",
+          "htmlSha256": "77f603a68ef83b2a39c1267ac8efb1621ca3c14cd8c8464f049fd7452b80c8aa"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 330,
+        "artistIds": 114,
+        "artistsWithTwoOrMore": 56
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 114,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 21,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/afrobeats-genre-reviewed-20261209.json",
+      "catalogSha256": "f883a641eb5e27ceb31d6a663965a41a3039efe09355c493da92bdcb81df2886",
+      "sourceContributions": {
+        "Afrobeats Essentials": 51,
+        "Afrobeats Hits": 19,
+        "Afrobeats Rewind": 2
+      }
+    },
+    "metal": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/classic-metal/pl.cd0d991ea9b74d6298e094799ea94ee7",
+          "title": "Classic Metal",
+          "author": "Apple Music Metal",
+          "tracks": 121,
+          "checkedAt": "2026-12-09T13:12:37.441Z",
+          "htmlSha256": "988b532fa51a81aa9cfd34f54ecc86617cd3dfe8388f18ee14dad60092177228"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 121,
+        "artistIds": 59,
+        "artistsWithTwoOrMore": 27
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 59,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 0,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/metal-genre-reviewed-20261209.json",
+      "catalogSha256": "4f4887fbde6921d814e2d2a6ea7f4a7a197f27ba5df1ca0f26e9dabe289cb293",
+      "sourceContributions": {
+        "Classic Metal": 72
+      }
+    },
+    "classical": {
+      "before": {
+        "tracks": 24,
+        "artistIds": 24,
+        "artistsWithTwoOrThree": 0,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 1
+      },
+      "sources": [
+        {
+          "url": "https://music.apple.com/us/playlist/contemporary-classical-essentials/pl.1c151020851142e4aabb6531e2a4f733",
+          "title": "Contemporary Classical Essentials",
+          "author": "Apple Music 21st Century Classical",
+          "tracks": 85,
+          "checkedAt": "2026-12-09T13:12:38.045Z",
+          "htmlSha256": "b577f888a884908d9f04961a36f7361de5e668d8b83f0dc65d709411ce83f3d5"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/classical-hits/pl.9dc583e20e344cc4bf7dc823abde7a2c",
+          "title": "Classical Hits",
+          "author": "Apple Music Classical",
+          "tracks": 111,
+          "checkedAt": "2026-12-09T14:16:45.099Z",
+          "htmlSha256": "247948aaa31703f86bbe9d77c51de74974b54b73aa459662f334be68ee4ee038"
+        },
+        {
+          "url": "https://music.apple.com/us/playlist/baroque-essentials/pl.4f94ca7ffe7d48538bd0e2606f1d3bbb",
+          "title": "Baroque Essentials",
+          "author": "Apple Music Baroque",
+          "tracks": 99,
+          "checkedAt": "2026-12-09T14:16:46.583Z",
+          "htmlSha256": "50bbd91eaac0823ba8ea06df6e5115177bdc4d7270eeb3c4740d2d75b9b92207"
+        }
+      ],
+      "excluded": [],
+      "inventory": {
+        "eligibleDistinctRecordingIds": 293,
+        "artistIds": 213,
+        "artistsWithTwoOrMore": 43
+      },
+      "artistBreadthInventory": {
+        "availableArtistIds": 213,
+        "desiredArtistIds": 48,
+        "narrowSourceException": false
+      },
+      "after": {
+        "tracks": 72,
+        "artistIds": 48,
+        "artistsWithTwoOrThree": 24,
+        "artistsWithOne": 24,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2,
+        "artistsWithTwo": 24
+      },
+      "added": 48,
+      "coversDecoded": 72,
+      "broaderSourceTracks": 40,
+      "approved": true,
+      "targetMet": true,
+      "catalogPath": "data/classical-genre-reviewed-20261209.json",
+      "catalogSha256": "85c69229473c720d2bb4d329182b5ec94fcced50c97b0b8876ddbc299151b04d",
+      "sourceContributions": {
+        "Contemporary Classical Essentials": 32,
+        "Classical Hits": 35,
+        "Baroque Essentials": 5
+      }
+    }
+  },
+  "sourceIssues": [
+    {
+      "style": "mpb",
+      "url": "https://music.apple.com/br/playlist/tendências-mpb/pl.8c05022aa5974485910b91730682ea79",
+      "reason": "provider_http_404"
+    }
+  ],
+  "issues": [
+    {
+      "style": "bossa_nova",
+      "reason": "source_limited_breadth_and_depth_after_medley_overlap_exclusion",
+      "actual": {
+        "tracks": 69,
+        "artistIds": 46,
+        "artistsWithTwoOrThree": 23,
+        "artistsWithTwo": 23,
+        "artistsWithOne": 23,
+        "artistsWithThree": 0,
+        "maximumPerArtist": 2
+      },
+      "narrowSourceException": true
+    }
+  ],
+  "finishedAt": "2026-12-09T14:39:16.291Z",
+  "totalTracks": 1725,
+  "totalAdded": 1149,
+  "collectorSha256": "62b76cb3fa37e63c8363f0d91a5c2541ab9150556025245b1aaa6e7356c9270e",
+  "finalCompositionReviewAt": "2026-12-09T14:45:11.500889Z",
+  "collectorExecutionSha256": "62b76cb3fa37e63c8363f0d91a5c2541ab9150556025245b1aaa6e7356c9270e",
+  "collectorFinalSha256": "5f3f178cec5c25b396a8d05913e13caf6d9e30924a9d7bb0823eaa9efd511211",
+  "postCollectionReview": "One Bossa medley excluded; composition-overlap guard added. CLI/report names updated to max2 and48mainIDs. Final rows audited independently; original576row/proof values unchanged except factual coverCheck added.",
+  "finalizedAt": "2026-12-09T14:48:26.731650+00:00",
+  "uniqueAppleTrackIds": 1719,
+  "uniqueMainArtistIds": 1089,
+  "uniquePreviewUrls": 1719,
+  "uniqueCoverUrls": 1603,
+  "catalogHashes": {
+    "data/afrobeats-genre-reviewed-20261209.json": "f883a641eb5e27ceb31d6a663965a41a3039efe09355c493da92bdcb81df2886",
+    "data/blues-genre-reviewed-20261209.json": "97a2dfcefe1bbbff1003f6a6e982c9301bd795c8f485aa1830dde68cd90273f0",
+    "data/bossa-nova-genre-reviewed-20261209.json": "f1643e275de447bebb3c087b59c5c5b511c7935b6f21b8fb3d67bfbfa096cd64",
+    "data/classical-genre-reviewed-20261209.json": "85c69229473c720d2bb4d329182b5ec94fcced50c97b0b8876ddbc299151b04d",
+    "data/country-genre-reviewed-20261209.json": "211da3083f4df02da265fcd9b9b1d35a475e836a1a0cbf3224994770151c3692",
+    "data/dancehall-genre-reviewed-20261209.json": "621359035468cb2628d3bfae0742d7125a144faed9a6c747a44e225d9cc3b456",
+    "data/dub-genre-reviewed-20261209.json": "a98b42b26092d609e04a671a10133584279f392b353b3e4133c28961040e85b2",
+    "data/folk-genre-reviewed-20261209.json": "485cf9e2e9991e27df712d5028f856accc1f8627e6d63c0520f75dcc17fbbcb1",
+    "data/forro-genre-reviewed-20261209.json": "5a01b939c3568cb4f99474bf14fcc88b9ac5a6338df005038294b34c902ba4f2",
+    "data/funk-soul-genre-reviewed-20261209.json": "8cb9239e1bd11d64e328bf1e7304212b4d1bd45ef72f81da7bd7a98329260161",
+    "data/hip-hop-genre-reviewed-20261209.json": "cf1e8e5816bd86c14f9a133acbcfd23dbae7d4b5e811612ec1a6d1069f1dc344",
+    "data/jazz-genre-reviewed-20261209.json": "828522ff3019970a570815e56f1e5b549e40571bee03dc43f2214fa8c30a5b52",
+    "data/metal-genre-reviewed-20261209.json": "4f4887fbde6921d814e2d2a6ea7f4a7a197f27ba5df1ca0f26e9dabe289cb293",
+    "data/mpb-genre-reviewed-20261209.json": "6fbcb2851a61c50411255d2f6ebf867bd47deabc000408917c01055c37c7a2a1",
+    "data/pop-genre-reviewed-20261209.json": "c13bf846125f2f086f48dee50a12d77c05a3136629a004517bbd4c8babb9dd54",
+    "data/rap-brasileiro-genre-reviewed-20261209.json": "bfd525b80f7a7f910da448c924451889d20eada6bc3a25afe279696a61878cc0",
+    "data/reggae-genre-reviewed-20261209.json": "697b239b3cc61e1fdd733b943fb51667b191da81f1e07aa6a1795cb2bd35b8f3",
+    "data/reggaeton-genre-reviewed-20261209.json": "8cdbeb32008821600413e16740150123891c28614309e284abb37a7c492adba4",
+    "data/rnb-genre-reviewed-20261209.json": "602865871a77828225f6c16a10d60029ea0c38746420f77dbb98db3f15329806",
+    "data/roots-reggae-genre-reviewed-20261209.json": "5d031ff029d84939686a1fbf4e49057bb8e122beb2372f1fcfdc3487c858f1af",
+    "data/salsa-genre-reviewed-20261209.json": "9b9f9b2d64d85f747d3efc67e8a28c31f54171074f439579e03a57a150c0c178",
+    "data/samba-genre-reviewed-20261209.json": "fa4aa8671803989f97b8a84e32db1340d6e8c9f5e264228d2e21567c7c9a967b",
+    "data/sertanejo-genre-reviewed-20261209.json": "633190e06a353c6883c594edd45dbf3aa77b9a3c701cf70d0fef1950e559f1cf",
+    "data/soul-genre-reviewed-20261209.json": "c16dcf6755b1d6bf6d8fb0ab6815b14183903bccf63bf9e377e1aa0418d14cb6"
+  },
+  "catalogHashManifestSha256": "cd1f28ae9452aeb1ccd36ded9cc8af6b890be7ccb268abe95b21f980869f4786",
+  "sharedItunesPause": {
+    "paused": true,
+    "pausedAt": "2026-12-09T14:35:31.619Z",
+    "reason": "HTTP429 during catalog recovery",
+    "retryAfter": "Not captured in root research command; no claim about upstream header absence.",
+    "collectionBehavior": "Required metadata cached before pause; CDN-only checks continued. No API restart or identity rotation."
+  },
+  "audit": {
+    "checkedAt": "2026-12-09T14:48:26.731650+00:00",
+    "passed": true,
+    "catalogFiles": 24,
+    "catalogRows": 1725,
+    "addedRows": 1149,
+    "preservedOriginalRows": 576,
+    "uniqueAppleTrackIds": 1719,
+    "uniqueMainArtistIds": 1089,
+    "uniquePreviewUrls": 1719,
+    "uniqueCoverUrls": 1603,
+    "wideTargetStyles": 23,
+    "narrowException": {
+      "style": "bossa_nova",
+      "tracks": 69,
+      "mainArtistIds": 46,
+      "artistsWithTwo": 23,
+      "reason": "Two official editorial curations; medley overlapping original Zambi excluded. No third recordings used as filler."
+    },
+    "allRawProviderIdentitiesMatched": true,
+    "allEditorialIdsAndPositionsMatched": true,
+    "allPlaylistHtmlHashesMatched": true,
+    "allProviderPreviewsHttpAndPcmDecoded": true,
+    "allOfficialCoversHttpAndImageDecoded": true,
+    "originalRowsAndProofDatesUnchanged": true,
+    "normalizedEditionAndMedleyOverlapAuditPassed": true,
+    "fuzzyTitlePairsNeedingReview": [],
+    "browserPlaybackVerified": false,
+    "mediaFilesRetained": false,
+    "latestMetadataLookupCheckedAt": "2026-12-09T14:33:45.691Z",
+    "sharedItunesPause": {
+      "paused": true,
+      "pausedAt": "2026-12-09T14:35:31.619Z",
+      "reason": "HTTP429 during catalog recovery",
+      "retryAfter": "Not captured in root research command; no claim about upstream header absence.",
+      "collectionBehavior": "Required metadata cached before pause; CDN-only checks continued. No API restart or identity rotation."
+    },
+    "catalogHashManifestSha256": "cd1f28ae9452aeb1ccd36ded9cc8af6b890be7ccb268abe95b21f980869f4786"
+  }
+}

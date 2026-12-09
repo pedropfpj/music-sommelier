@@ -4994,7 +4994,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261209genres2";
+const SONIC_APP_BUILD_ID = "20261209genredepth2";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -24935,7 +24935,7 @@ function addDynamicTrackToCatalog({
     } else if (existing?.style === style && (reviewed || source.startsWith("dynamic_dataset_local_runtime_"))) {
       const currentIds = catalogTrackRecordingIds(existing);
       const incomingId = catalogTrackRecordingIds(recordingIdentity)[0];
-      if (currentIds.length && incomingId && !currentIds.includes(incomingId)) preferredCatalogTrack = existing;
+      if (incomingId && !currentIds.includes(incomingId)) preferredCatalogTrack = existing;
     }
     if (reviewedReplacementIndex < 0 && !preferredCatalogTrack) {
       const incoming = normalizeImportedListeningMetadata(vocals, context);

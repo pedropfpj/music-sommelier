@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {assertStyleCatalogContract,isCompleteStyleSelection} from './style-catalog-contract.mjs';
+import {recordingAuditRequestPolicy} from './lib/recording-audit-request-policy.mjs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { lstat, readFile, writeFile, rename, mkdir } from 'node:fs/promises';
@@ -9,10 +10,9 @@ import { parseEnv } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { setTimeout as delay } from 'node:timers/promises';
 if (process.argv.includes('--help')) {
-  console.log('Usage: node scripts/verify-all-style-audio.mjs ORIGIN [--public] [--read-only-lookups] [--working-tree]\nHosted: SONIC_AUDIO_SHA=commit is mandatory; protected previews also require SONIC_AUDIO_DEPLOYMENT and a private SONIC_VERCEL_BYPASS_FILE.\nLocal: --working-tree permits uncommitted loopback assets, verified by SHA-256.\nOptional: SONIC_PLAYWRIGHT_MODULE, SONIC_CHROMIUM_EXECUTABLE, SONIC_AUDIO_ENGINE=chromium|webkit, SONIC_AUDIO_ONLY=style,style, SONIC_AUDIO_REPORT, SONIC_AUDIO_WORKERS, SONIC_AUDIO_CASE_MS, SONIC_AUDIO_ATTEMPTS.\nEvidence requires at least one second of actual, audible playback. Every attempt and the first-pass result are preserved.');
+  console.log('Usage: node scripts/verify-all-style-audio.mjs ORIGIN [--public] [--no-lookups|--read-only-lookups] [--working-tree] [--plan-only]\nHosted: SONIC_AUDIO_SHA=commit is mandatory; protected previews also require SONIC_AUDIO_DEPLOYMENT and a private SONIC_VERCEL_BYPASS_FILE.\nLocal: --working-tree permits uncommitted loopback assets, verified by SHA-256. --plan-only validates the local source/style/traffic configuration without requests, browser or report writes.\nOptional: SONIC_PLAYWRIGHT_MODULE, SONIC_CHROMIUM_EXECUTABLE, SONIC_AUDIO_ENGINE=chromium|webkit, SONIC_AUDIO_ONLY=style,style, SONIC_AUDIO_REPORT, SONIC_AUDIO_WORKERS, SONIC_AUDIO_CASE_MS, SONIC_AUDIO_ATTEMPTS.\n--no-lookups overrides all opt-ins. SONIC_AUDIO_LOOKUP_LIMIT, SONIC_AUDIO_LOOKUP_POST_LIMIT and SONIC_AUDIO_CASE_LOOKUP_LIMIT accept zero; GET/JSONP metadata shares the finite total budget. Persistent research pauses and disabled Deezer apply before GET handling.\nEvidence requires at least one second of actual, audible playback. Every attempt and the first-pass result are preserved.');
   process.exit(0);
 }
-const { chromium, devices, webkit } = await import(process.env.SONIC_PLAYWRIGHT_MODULE || 'playwright');
 
 // Examples: node scripts/verify-all-style-audio.mjs https://sonicsearch.app --public --read-only-lookups
 // Hosted runs require SONIC_AUDIO_SHA; use --working-tree only on loopback.
@@ -20,7 +20,8 @@ const { chromium, devices, webkit } = await import(process.env.SONIC_PLAYWRIGHT_
 const checkout = new URL('../', import.meta.url);
 const output = new URL('../.vercel/all-style-audio-20261208/', import.meta.url);
 const reportPath = process.env.SONIC_AUDIO_REPORT || fileURLToPath(new URL('./audio-acceptance.json', output));
-await mkdir(path.dirname(reportPath), { recursive: true });
+const planOnly = process.argv.includes('--plan-only');
+if (!planOnly) await mkdir(path.dirname(reportPath), { recursive: true });
 const target = new URL(process.argv[2] || 'http://127.0.0.1:8804');
 const origin = target.origin;
 const publicSite = process.argv.includes('--public');
@@ -44,30 +45,56 @@ const build = source.match(/\bconst SONIC_APP_BUILD_ID\s*=\s*"([^"]+)";/)?.[1];
 assert.ok(build, 'Identify the expected build in app.js at that commit.');
 const deployment = process.env.SONIC_AUDIO_DEPLOYMENT || null;
 const mode=local?'local':publicSite?'production':'preview';
-const allowLookups = process.argv.includes('--read-only-lookups') || process.env.SONIC_AUDIO_MUSIC_LOOKUPS === 'true';
+function playbackLookupOptIn(args, env) {
+  return !args.includes('--no-lookups') && (args.includes('--read-only-lookups') || env.SONIC_AUDIO_MUSIC_LOOKUPS === 'true');
+}
+function auditLookupLimit(value, fallback, maximum) {
+  if (value === undefined || String(value).trim() === '') return fallback;
+  const parsed = Number(value);
+  assert.ok(Number.isSafeInteger(parsed) && parsed >= 0, 'Lookup budgets must be nonnegative integers');
+  return Math.min(maximum, parsed);
+}
+const allowLookups = playbackLookupOptIn(process.argv, process.env);
 const lookupPaths = new Set(['spotify-search','youtube-search','soundcloud-search','track-metadata']);
 const minimumPlayedSeconds = Math.min(10, Math.max(1, Number(process.env.SONIC_AUDIO_MIN_SECONDS) || 1));
-const lookupPostLimit = Math.min(5000, Math.max(1, Number(process.env.SONIC_AUDIO_LOOKUP_POST_LIMIT) || 2000));
-const perCaseLookupLimit = Math.min(100, Math.max(1, Number(process.env.SONIC_AUDIO_CASE_LOOKUP_LIMIT) || 24));
-let lookupPosts = 0, nextPageId = 0;
+const lookupPostLimit = allowLookups ? auditLookupLimit(process.env.SONIC_AUDIO_LOOKUP_POST_LIMIT, 2000, 5000) : 0;
+const lookupRequestLimit = allowLookups ? auditLookupLimit(process.env.SONIC_AUDIO_LOOKUP_LIMIT, lookupPostLimit, 5000) : 0;
+const perCaseLookupLimit = allowLookups ? auditLookupLimit(process.env.SONIC_AUDIO_CASE_LOOKUP_LIMIT, 24, 100) : 0;
+const disabledProviders = ['deezer']; // Explicit owner decision; never enable a provider for QA.
+const researchPolicy = {}, researchPolicyEvidence = [];
+for (const provider of ['itunes', 'apple_music']) {
+  const file = `.vercel/genre-depth-audit-20261209/provider-research/${provider}.json`;
+  const bytes = await readFile(new URL(file, checkout)).catch(error => { if (error.code === 'ENOENT') return null; throw error; });
+  if (bytes) {
+    researchPolicy[provider] = JSON.parse(bytes);
+    researchPolicyEvidence.push({provider,file,sha256:createHash('sha256').update(bytes).digest('hex'),paused:researchPolicy[provider].paused === true});
+  }
+}
+let lookupPosts = 0, lookupRequests = 0, nextPageId = 0;
 const lookupCaseCounts = new Map();
 const pausedLookupEndpoints = new Map();
 for(const endpoint of (process.env.SONIC_AUDIO_PAUSE_LOOKUPS||'').split(',').filter(Boolean)) {
   assert.ok(lookupPaths.has(endpoint),'Only declared public lookup routes may be paused.');
   pausedLookupEndpoints.set(endpoint,Infinity);
 }
+const harnessDependencies = ['scripts/style-catalog-contract.mjs','scripts/lib/recording-audit-request-policy.mjs'];
+const harnessDependencyHashes = Object.fromEntries(harnessDependencies.map(file => [file,createHash('sha256').update(readFileSync(new URL(file, checkout))).digest('hex')]));
+const requestPolicy = {version:3,scope:'Current run only; historical evidence retains its original traffic limitations.',disabledProviders,researchPolicyEvidence,
+  allowLookups,lookupRequestLimit,lookupPostLimit,perCaseLookupLimit,configuredLookupPauses:[...pausedLookupEndpoints.keys()],metadataGETAndPOSTControlled:true};
+requestPolicy.identityHash = createHash('sha256').update(JSON.stringify(requestPolicy)).digest('hex');
 const report = {schemaVersion:2,passed:false,complete:false,mode,origin,sha,deployment,build,startedAt:new Date().toISOString(),
   sourceMode:workingTree?'working-tree':'git-commit',minimumPlayedSeconds,
-  harnessHash:createHash('sha256').update(readFileSync(fileURLToPath(import.meta.url))).digest('hex'),
+  harnessHash:createHash('sha256').update(Buffer.concat([readFileSync(fileURLToPath(import.meta.url)),...harnessDependencies.map(file=>readFileSync(new URL(file,checkout)))])).digest('hex'),
+  harnessDependencyHashes,requestPolicy,
   sourceHashes:{},assetUrls:{},catalogSourceHashes:{},catalogReadsInterrupted:{},assetErrors:[],expectedStyles:[],results:[],failures:[],firstPass:null,languages:{},pageErrors:[],
   allowedPlaybackPosts:allowLookups?[...lookupPaths]:[],lookupResponses:{},lookupErrors:{},resumedProofs:0,
   lookupRateLimits:[],configuredLookupPauses:[...pausedLookupEndpoints.keys()],
-  readOnlyLookups:allowLookups,lookupPostLimit,perCaseLookupLimit,lookupPosts:0,blockedRequests:{},blockedRequestsByStyle:{},lookupByStyle:{},
+  readOnlyLookups:allowLookups,lookupRequestLimit,lookupPostLimit,perCaseLookupLimit,lookupRequests:0,lookupPosts:0,blockedRequests:{},blockedRequestsByStyle:{},lookupByStyle:{},
   externalPlayerTransport:'Anonymous third-party widget transport is preserved; app/account/Supabase writes are blocked.'};
 const pendingResponseDiagnostics=new Set();
 const lookupRequestContext = new WeakMap();
 const baselinePath=process.env.SONIC_AUDIO_BASELINE_REPORT || null;
-if (baselinePath) {
+if (baselinePath && !planOnly) {
   assert.notEqual(path.resolve(baselinePath),path.resolve(reportPath),'Never overwrite the source baseline report.');
   const bytes=await readFile(baselinePath), baseline=JSON.parse(bytes);
   assert.equal(baseline.sha,sha,'The diagnostic baseline must identify the same commit.');
@@ -76,7 +103,7 @@ if (baselinePath) {
 }
 
 let bypass = '';
-if (!local && !publicSite) {
+if (!planOnly && !local && !publicSite) {
   const credentials = process.env.SONIC_VERCEL_BYPASS_FILE ||
     fileURLToPath(new URL('.vercel/staging-qa-protection.env', checkout));
   const meta = await lstat(credentials);
@@ -129,8 +156,14 @@ async function verifyAssets({ final = false } = {}) {
   }
 }
 
+function appLookupEndpoint(url) {
+  if(url.origin!==origin) return '';
+  const direct=url.pathname.match(/^\/api\/([a-z-]+)$/)?.[1];
+  if(lookupPaths.has(direct)) return direct;
+  return url.pathname==='/api/music' && lookupPaths.has(url.searchParams.get('route')) ? url.searchParams.get('route') : '';
+}
 function previewLookup(url) {
-  if(!allowLookups||url.origin!==origin) return '';
+  if(!allowLookups||!appLookupEndpoint(url)) return '';
   const direct=url.pathname.match(/^\/api\/([a-z-]+)$/)?.[1];
   if(lookupPaths.has(direct)&&!url.search) return direct;
   if(url.pathname==='/api/music'&&Array.from(url.searchParams.keys()).length===1) {
@@ -155,7 +188,6 @@ async function prepareBrowser(context) {
   await context.route('**/*', route => {
     const request=route.request();
     const url=new URL(request.url());
-    if(['GET','HEAD','OPTIONS'].includes(request.method())) return route.continue();
     const blocked = reason => {
       const key=`${reason}:${url.origin}${url.pathname}`;
       report.blockedRequests[key]=(report.blockedRequests[key]||0)+1;
@@ -165,24 +197,34 @@ async function prepareBrowser(context) {
       perStyle[reason]=(perStyle[reason]||0)+1;
       return route.abort('blockedbyclient');
     };
-    if (request.method()==='POST' && previewLookup(url) && /^application\/json\b/i.test(request.headers()['content-type']||'')) {
-      const endpoint=previewLookup(url);
-      const pausedUntil=pausedLookupEndpoints.get(endpoint);
+    const policy=recordingAuditRequestPolicy({url:url.href,method:request.method(),resourceType:request.resourceType(),origin,allowLookups,disabledProviders,researchPaused:researchPolicy});
+    if(policy?.blocked) return blocked(policy.reason);
+    const endpoint=appLookupEndpoint(url);
+    const appleMetadata=['itunes.apple.com','api.music.apple.com'].includes(url.hostname);
+    if(endpoint||appleMetadata) {
+      if(!allowLookups) return blocked('dynamic_metadata_lookup_disabled');
+      const metadataKey=endpoint||`apple_metadata:${url.hostname}`;
+      const pausedUntil=pausedLookupEndpoints.get(metadataKey);
       if(pausedUntil && pausedUntil>Date.now()) return blocked('lookup_rate_limit_pause');
-      if(pausedUntil) pausedLookupEndpoints.delete(endpoint);
-      const body=request.postData()||'';
-      let payload; try { payload=JSON.parse(body); } catch { return blocked('invalid_lookup_json'); }
-      if (Buffer.byteLength(body)>32768 || !payload || typeof payload!=='object' || Array.isArray(payload)) return blocked('invalid_lookup_json');
+      if(pausedUntil) pausedLookupEndpoints.delete(metadataKey);
+      if(endpoint) {
+        if(request.method()!=='POST'||!previewLookup(url)) return blocked('lookup_method_not_allowed');
+        const body=request.postData()||'';
+        let payload; try { payload=JSON.parse(body); } catch { return blocked('invalid_lookup_json'); }
+        if(!/^application\/json\b/i.test(request.headers()['content-type']||'') || Buffer.byteLength(body)>32768 || !payload || typeof payload!=='object' || Array.isArray(payload)) return blocked('invalid_lookup_json');
+      }
       let page; try { page=request.frame().page(); } catch {}
       const caseKey=`${page?.__qaPageId||0}:${page?.__qaStyle||'guest-entry'}`;
       const used=lookupCaseCounts.get(caseKey)||0;
-      if(lookupPosts>=lookupPostLimit || used>=perCaseLookupLimit) return blocked('lookup_budget_exhausted');
-      lookupCaseCounts.set(caseKey,used+1); lookupPosts+=1; report.lookupPosts=lookupPosts;
-      lookupRequestContext.set(request,{style:page?.__qaStyle||'guest-entry',endpoint:previewLookup(url)});
+      if(lookupRequests>=lookupRequestLimit || used>=perCaseLookupLimit || (request.method()==='POST'&&lookupPosts>=lookupPostLimit)) return blocked('lookup_budget_exhausted');
+      lookupCaseCounts.set(caseKey,used+1); lookupRequests+=1; report.lookupRequests=lookupRequests;
+      if(request.method()==='POST') {lookupPosts+=1; report.lookupPosts=lookupPosts;}
+      lookupRequestContext.set(request,{style:page?.__qaStyle||'guest-entry',endpoint:metadataKey});
       return route.continue();
     }
-    if (url.origin===origin||/(^|\.)(?:sonicsearch\.app|cbklabs\.vercel\.app|supabase\.co)$/.test(url.hostname)) return blocked('app_or_account_write');
     if (/(^|\.)(?:google-analytics\.com|analytics\.google\.com)$/.test(url.hostname)) return blocked('analytics');
+    if(['GET','HEAD','OPTIONS'].includes(request.method())) return route.continue();
+    if (url.origin===origin||/(^|\.)(?:sonicsearch\.app|cbklabs\.vercel\.app|supabase\.co)$/.test(url.hostname)) return blocked('app_or_account_write');
     // Preserve anonymous provider transport (for example YouTube's player POST).
     // The browser context has no real user session and no account action is clicked.
     return route.continue();
@@ -227,8 +269,6 @@ async function enterAsGuest(page, language) {
 const chromiumOptions={headless:true,...(process.env.SONIC_CHROMIUM_EXECUTABLE?{executablePath:process.env.SONIC_CHROMIUM_EXECUTABLE}:{}),
   args:['--disable-background-timer-throttling','--disable-backgrounding-occluded-windows','--disable-renderer-backgrounding']};
 const webkitRun=process.env.SONIC_AUDIO_ENGINE==='webkit';
-const engine=webkitRun?webkit:chromium;
-const device=webkitRun?devices['iPhone 13']:{viewport:{width:1340,height:870}};
 const languageChecks={pt:['rock psicodelico','psychedelic_rock','Rock psicodélico'],en:['post punk','post_punk','Post-punk'],es:['rock clasico','classic_rock','Rock clásico']};
 const contextRate=Math.min(10,Math.max(1,Number(process.env.SONIC_AUDIO_WORKERS)||1));
 const batchSize=Math.min(16,Math.max(1,Number(process.env.SONIC_AUDIO_BATCH)||1));
@@ -239,6 +279,16 @@ const groupRoot='#discoverStyleBrowse';
 const buttonRoot=':is(#discoverStyleShortcuts,#discoverRockShortcuts)';
 const catalogManifest=JSON.parse(expectedAsset('data/runtime-catalog-v1/manifest.json'));
 const manifestStyles=Object.keys(catalogManifest.styles).sort();
+if(planOnly) {
+  assertStyleCatalogContract(manifestStyles);
+  const styles=styleSelection||manifestStyles;
+  assert.equal(new Set(styles).size,styles.length,'No duplicate style filters');
+  assert.ok(styles.every(style=>manifestStyles.includes(style)),'Selected styles must exist in the committed catalog');
+  console.log(JSON.stringify({planOnly:true,browserRun:false,requestsSent:false,origin,sha,build,sourceMode:report.sourceMode,engine:webkitRun?'webkit':'chromium',
+    expectedStyles:styles,plannedCases:styles.length,minimumPlayedSeconds,harnessHash:report.harnessHash,harnessDependencyHashes,requestPolicy,
+    localSourceHashes:Object.fromEntries([...expectedFiles].map(([file,bytes])=>[file,digest(bytes)])),servedBytesVerified:false},null,2));
+  process.exit(0);
+}
 let writes=Promise.resolve();
 
 function saveReport() {
@@ -295,13 +345,13 @@ async function newPage(browser, language='pt') {
       void observed.finally(()=>pendingResponseDiagnostics.delete(observed));
     });
     page.on('response',response=>{
-      if(response.request().method()!=='POST') return;
-      const endpoint=previewLookup(new URL(response.url()));
-      if(!endpoint) return;
+      const requestScope=lookupRequestContext.get(response.request());
+      if(!requestScope) return;
+      const endpoint=requestScope.endpoint;
       const code=String(response.status());
       const counts=report.lookupResponses[endpoint]??={};
       counts[code]=(counts[code]||0)+1;
-      const scope=lookupRequestContext.get(response.request())?.style||page.__qaStyle||'guest-entry';
+      const scope=requestScope.style||page.__qaStyle||'guest-entry';
       const perStyle=report.lookupByStyle[scope] ??= {};
       const key=endpoint+':'+code; perStyle[key]=(perStyle[key]||0)+1;
       if(response.status()===429) {
@@ -703,7 +753,7 @@ async function worker(browser,plan,workerId,indexRef,attempts) {
 async function resumePassed(attempts) {
   if(process.env.SONIC_AUDIO_RESUME!=='true') return;
   const previous=await readFile(reportPath,'utf8').then(JSON.parse).catch(()=>null);
-  if (!previous || previous.schemaVersion!==2 || previous.minimumPlayedSeconds!==minimumPlayedSeconds || previous.engine!==report.engine || previous.readOnlyLookups!==allowLookups || previous.origin!==origin || previous.sha!==sha || previous.build!==build || previous.deployment!==deployment ||
+  if (!previous || previous.schemaVersion!==2 || previous.harnessHash!==report.harnessHash || previous.requestPolicy?.identityHash!==report.requestPolicy.identityHash || previous.minimumPlayedSeconds!==minimumPlayedSeconds || previous.engine!==report.engine || previous.readOnlyLookups!==allowLookups || previous.origin!==origin || previous.sha!==sha || previous.build!==build || previous.deployment!==deployment ||
       Object.entries(report.sourceHashes).some(([file,value])=>previous.sourceHashes?.[file]!==value)) return;
   for(const item of previous.results||[]) if(report.expectedStyles.includes(item.style)) {
     if(item.status==='played'&&item.playedSeconds<minimumPlayedSeconds) continue;
@@ -713,6 +763,9 @@ async function resumePassed(attempts) {
   }
 }
 
+const { chromium, devices, webkit } = await import(process.env.SONIC_PLAYWRIGHT_MODULE || 'playwright');
+const engine=webkitRun?webkit:chromium;
+const device=webkitRun?devices['iPhone 13']:{viewport:{width:1340,height:870}};
 try {
   await verifyAssets();
   assertStyleCatalogContract(manifestStyles,'The committed manifest must preserve every legacy style and configured web genre');

@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "kind": "offline_snapshot2_followup_receipt_summary",
+  "generatedAt": "2026-12-09T21:39:59.096588+00:00",
+  "build": "20261209genredepth2",
+  "appSourceSha256": "15b93da581c2f95bd94677eaf6cbafe813ef37667c74842df5f49d0860537607",
+  "method": "Offline extraction of completed SHA-256-pinned receipts; no browser/provider/audio requests, no acceptance predicates rerun and no raw observations or media URLs included.",
+  "originalMatrix": {
+    "summaryPath": "reports/catalog-playback-audit-20261209.json",
+    "summarySha256": "45bb8cc4f9bfbefd070d3ab1d875f90a03d5b808c7ef44f152e37cf7f953bea7",
+    "caseEnginePairs": 24924,
+    "statuses": {
+      "played": 7398,
+      "gated": 203,
+      "unavailable": 17140,
+      "failed": 183,
+      "interrupted": 0,
+      "pending": 0
+    },
+    "auditComplete": true,
+    "allPlaybackVerified": false,
+    "newGenreReleaseAcceptancePassed": false,
+    "reclassifiedByFollowups": false
+  },
+  "aggregationRule": "These scopes overlap. Never add follow-up counts to the original matrix or treat prior passes as new case evidence. All original first failures and JavaScript errors remain in their original receipts.",
+  "followups": {
+    "owner144": {
+      "receipt": {
+        "path": ".vercel/genre-depth-audit-20261209/native-pause-owner-5s-raw2.json",
+        "sha256": "82189aa400191add794b048071025631ea34551ad1e6f4d53b9b3be5dcb9a5b7",
+        "bytes": 32133644
+      },
+      "runId": "35d3bf02-fccb-4ca5-9388-2255d6449d8b",
+      "build": "20261209genredepth2",
+      "sourceMode": "working-tree",
+      "sourceSHA": "f79c7cfd4f6c9f56bb2e3e04958ef72f3e363db1",
+      "harnessHash": "072bfd9f04f4646eda01d7ea93fa2b9352236a17f6ad22a52c1120b824e43baf",
+      "finishedAt": "2026-12-09T21:23:57.437Z",
+      "scope": {
+        "styles": [
+          "hip_hop",
+          "metal"
+        ],
+        "memberships": 144,
+        "engines": [
+          "webkit"
+        ],
+        "caseEnginePairs": 144,
+        "minimumSeconds": 5,
+        "caseMs": 18000,
+        "attempts": 1,
+        "fullSupplementScope": null
+      },
+      "complete": true,
+      "assessedAllRows": true,
+      "allRequestedPassed": true,
+      "originalReportPassedFlag": false,
+      "statuses": {
+        "played": 144,
+        "gated": 0,
+        "unavailable": 0,
+        "failed": 0,
+        "interrupted": 0,
+        "pending": 0
+      },
+      "recordedAudio": {
+        "playedCases": 144,
+        "minimumPlayedSeconds": 5.034595775335165
+      },
+      "recordedArtwork": {
+        "assessments": 144,
+        "passed": 144,
+        "boundDecoded": 144,
+        "truthfulFallbackOrNoBoundCover": 0,
+        "failed": 0,
+        "unobserved": 0
+      },
+      "reportedProofIdMatched": 144,
+      "interactionCounts": {
+        "trustedLibraryPlay": 144,
+        "trustedSoundCloudProviderPlay": 0
+      },
+      "diagnostics": {
+        "pageErrorCount": 0,
+        "assetErrorCount": 0,
+        "providerRateLimitCount": 0,
+        "fatalErrorPresent": false
+      },
+      "provenance": {
+        "sourceFileCount": 41,
+        "topStartEndHashesEqual": true,
+        "allSourceHashesMatchOriginalSnapshot2": true
+      },
+      "limits": "Later144-case WebKit5s pass does not erase the two original short pauses or establish their cause."
+    },
+    "slambient13": {
+      "receipt": {
+        "path": ".vercel/genre-depth-audit-20261209/pageerror-diagnostic-slambient-chromium.json",
+        "sha256": "eca7ae6132d6ea49a9abaebf67757bb4dc33e2cc232963e3bd782788436f1637",
+        "bytes": 1042562
+      },
+      "runId": "e6961959-69aa-4a5e-8b98-4ed26ba86121",
+      "build": "20261209genredepth2",
+      "sourceMode": "working-tree",
+      "sourceSHA": "f79c7cfd4f6c9f56bb2e3e04958ef72f3e363db1",
+      "harnessHash": "e13e3f297348bb074662a6939d9df48a7fbbbf57df87834ec77c231a38c77ff9",
+      "finishedAt": "2026-12-09T21:28:18.337Z",
+      "scope": {
+        "styles": [
+          "slambient"
+        ],
+        "memberships": 13,
+        "engines": [
+          "chromium"
+        ],
+        "caseEnginePairs": 13,
+        "minimumSeconds": 1,
+        "caseMs": 18000,
+        "attempts": 1,
+        "fullSupplementScope": null
+      },
+      "complete": true,
+      "assessedAllRows": true,
+      "allRequestedPassed": false,
+      "originalReportPassedFlag": false,
+      "statuses": {
+        "played": 1,
+        "gated": 1,
+        "unavailable": 1,
+        "failed": 10,
+        "interrupted": 0,
+        "pending": 0
+      },
+      "recordedAudio": {
+        "playedCases": 1,
+        "minimumPlayedSeconds": 1.131998
+      },
+      "recordedArtwork": {
+        "assessments": 11,
+        "passed": 11,
+        "boundDecoded": 0,
+        "truthfulFallbackOrNoBoundCover": 11,
+        "failed": 0,
+        "unobserved": 2
+      },
+      "reportedProofIdMatched": 0,
+      "interactionCounts": {
+        "trustedLibraryPlay": 11,
+        "trustedSoundCloudProviderPlay": 2
+      },
+      "diagnostics": {
+        "pageErrorCount": 0,
+        "assetErrorCount": 0,
+        "providerRateLimitCount": 0,
+        "fatalErrorPresent": false
+      },
+      "provenance": {
+        "sourceFileCount": 38,
+        "topStartEndHashesEqual": true,
+        "allSourceHashesMatchOriginalSnapshot2": true
+      },
+      "limits": "Original Abort did not recur, but ten playback cases remain failed; cause of the original error remains unknown."
+    },
+    "soundcloudOneOriginal": {
+      "receipt": {
+        "path": ".vercel/genre-depth-audit-20261209/soundcloud-one-case-supplement2.json",
+        "sha256": "16d98416684408ef15372bbcef7878df26744845259a4c407c0ae7e289fd0fb2",
+        "bytes": 550494
+      },
+      "runId": "0fd8376c-130d-402e-81bd-9ebe63280cc6",
+      "build": "20261209genredepth2",
+      "sourceMode": "working-tree",
+      "sourceSHA": "f79c7cfd4f6c9f56bb2e3e04958ef72f3e363db1",
+      "harnessHash": "8f9d8593102639657e99350da9ec25f6944b8e16aca5ce704eb41be0eae45465",
+      "finishedAt": "2026-12-09T21:10:08.520Z",
+      "scope": {
+        "styles": [
+          "batida"
+        ],
+        "memberships": 1,
+        "engines": [
+          "chromium"
+        ],
+        "caseEnginePairs": 1,
+        "minimumSeconds": 1,
+        "caseMs": 18000,
+        "attempts": 1,
+        "fullSupplementScope": false
+      },
+      "complete": true,
+      "assessedAllRows": true,
+      "allRequestedPassed": false,
+      "originalReportPassedFlag": false,
+      "statuses": {
+        "played": 0,
+        "gated": 0,
+        "unavailable": 0,
+        "failed": 1,
+        "interrupted": 0,
+        "pending": 0
+      },
+      "recordedAudio": {
+        "playedCases": 0,
+        "minimumPlayedSeconds": null
+      },
+      "recordedArtwork": {
+        "assessments": 1,
+        "passed": 1,
+        "boundDecoded": 1,
+        "truthfulFallbackOrNoBoundCover": 0,
+        "failed": 0,
+        "unobserved": 0
+      },
+      "reportedProofIdMatched": 1,
+      "interactionCounts": {
+        "trustedLibraryPlay": 1,
+        "trustedSoundCloudProviderPlay": 1
+      },
+      "diagnostics": {
+        "pageErrorCount": 0,
+        "assetErrorCount": 0,
+        "providerRateLimitCount": 0,
+        "fatalErrorPresent": false
+      },
+      "provenance": {
+        "sourceFileCount": 294,
+        "topStartEndHashesEqual": true,
+        "allSourceHashesMatchOriginalSnapshot2": true
+      },
+      "limits": "Original single-case failure is preserved; coherent observed metadata alone does not independently prove upstream identity or a cause."
+    },
+    "soundcloudReadyOne": {
+      "receipt": {
+        "path": ".vercel/genre-depth-audit-20261209/soundcloud-ready-click-supplement2.json",
+        "sha256": "02cff8f83cb975af42440b4e83a0edaa03687dc8bb6b198d791498a437a1a5dd",
+        "bytes": 214074
+      },
+      "runId": "c680ccec-1f08-48e4-b7bd-e22687815477",
+      "build": "20261209genredepth2",
+      "sourceMode": "working-tree",
+      "sourceSHA": "f79c7cfd4f6c9f56bb2e3e04958ef72f3e363db1",
+      "harnessHash": "85be3f52962fe0027874c9245fda73fc97bc608b6ca57db19cc40d3e06ae7827",
+      "finishedAt": "2026-12-09T21:24:50.403Z",
+      "scope": {
+        "styles": [
+          "batida"
+        ],
+        "memberships": 1,
+        "engines": [
+          "chromium"
+        ],
+        "caseEnginePairs": 1,
+        "minimumSeconds": 1,
+        "caseMs": 18000,
+        "attempts": 1,
+        "fullSupplementScope": false
+      },
+      "complete": true,
+      "assessedAllRows": true,
+      "allRequestedPassed": true,
+      "originalReportPassedFlag": false,
+      "statuses": {
+        "played": 1,
+        "gated": 0,
+        "unavailable": 0,
+        "failed": 0,
+        "interrupted": 0,
+        "pending": 0
+      },
+      "recordedAudio": {
+        "playedCases": 1,
+        "minimumPlayedSeconds": 1.23569
+      },
+      "recordedArtwork": {
+        "assessments": 1,
+        "passed": 1,
+        "boundDecoded": 1,
+        "truthfulFallbackOrNoBoundCover": 0,
+        "failed": 0,
+        "unobserved": 0
+      },
+      "reportedProofIdMatched": 1,
+      "interactionCounts": {
+        "trustedLibraryPlay": 1,
+        "trustedSoundCloudProviderPlay": 0
+      },
+      "diagnostics": {
+        "pageErrorCount": 0,
+        "assetErrorCount": 0,
+        "providerRateLimitCount": 0,
+        "fatalErrorPresent": false
+      },
+      "provenance": {
+        "sourceFileCount": 294,
+        "topStartEndHashesEqual": true,
+        "allSourceHashesMatchOriginalSnapshot2": true
+      },
+      "limits": "One later pass with zero provider UI clicks does not establish a causal effect of delayed clicking."
+    },
+    "soundcloudReviewed53": {
+      "receipt": {
+        "path": ".vercel/genre-depth-audit-20261209/soundcloud-reviewed53-ready-supplement2.json",
+        "sha256": "49d0340b0caa013246ea00a83491baa44205b98363132263085cba88a7fc5060",
+        "bytes": 8544468
+      },
+      "runId": "12aa874a-4091-4f06-89bf-b5f4b70c4989",
+      "build": "20261209genredepth2",
+      "sourceMode": "working-tree",
+      "sourceSHA": "f79c7cfd4f6c9f56bb2e3e04958ef72f3e363db1",
+      "harnessHash": "042217343816a60469368521308b35a0f1eec1e9b9ba0cd022c187c67b130fd0",
+      "finishedAt": "2026-12-09T21:36:47.577Z",
+      "scope": {
+        "styles": [
+          "batida"
+        ],
+        "memberships": 53,
+        "engines": [
+          "chromium",
+          "webkit"
+        ],
+        "caseEnginePairs": 106,
+        "minimumSeconds": 1,
+        "caseMs": 18000,
+        "attempts": 1,
+        "fullSupplementScope": false,
+        "supplementPlanHash": "35a1d71674425174e393cb881a35fd79b7ab6f502931afc08c47db33822aa1ad",
+        "rosterManifestSha256": "fc047d2a0124d45e5e84362962f24809f4ba4bef8b99f14d2ebce3d0035e5a5d",
+        "caseKeysHash": "4c5dfe49b7799f44fb88d65569d89e0c9625d3a075fffc803ed105d645615488",
+        "orderedRosterHash": "d7b5453727c8ec4a09b15c7535051ee2b52a9cf23fc0c5291d1b2dbd04489af5",
+        "allOriginalLocatorsValidated": 569,
+        "importedPlaybackEvidence": false
+      },
+      "complete": true,
+      "assessedAllRows": true,
+      "allRequestedPassed": true,
+      "originalReportPassedFlag": false,
+      "statuses": {
+        "played": 106,
+        "gated": 0,
+        "unavailable": 0,
+        "failed": 0,
+        "interrupted": 0,
+        "pending": 0
+      },
+      "recordedAudio": {
+        "playedCases": 106,
+        "minimumPlayedSeconds": 1.0009859999970196
+      },
+      "recordedArtwork": {
+        "assessments": 106,
+        "passed": 106,
+        "boundDecoded": 100,
+        "truthfulFallbackOrNoBoundCover": 6,
+        "failed": 0,
+        "unobserved": 0
+      },
+      "reportedProofIdMatched": 106,
+      "interactionCounts": {
+        "trustedLibraryPlay": 106,
+        "trustedSoundCloudProviderPlay": 0
+      },
+      "diagnostics": {
+        "pageErrorCount": 0,
+        "assetErrorCount": 0,
+        "providerRateLimitCount": 0,
+        "fatalErrorPresent": false
+      },
+      "provenance": {
+        "sourceFileCount": 294,
+        "topStartEndHashesEqual": true,
+        "allSourceHashesMatchOriginalSnapshot2": true
+      },
+      "limits": "Later scope-limited verification;100decoded official covers plus6truthful fallback states are not106decoded covers. No cause is established; original matrix remains unchanged."
+    }
+  },
+  "limits": [
+    "All evidence belongs to local app snapshot2; none is relabeled as source/build3 playback.",
+    "Partial scope allRequestedPassed does not imply originalReportPassedFlag or full-supplement/all-catalog acceptance.",
+    "Recorded artwork on failed attempts is separate from a played-only consolidated cover counter.",
+    "Source proof and provider progress are distinct; declared IDs do not establish cross-provider/master equivalence.",
+    "No physical device test; WebKit uses an emulated393px profile.",
+    "Public availability can change after the recorded observation."
+  ]
+}

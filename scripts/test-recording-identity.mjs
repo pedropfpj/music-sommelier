@@ -86,6 +86,9 @@ const names = ['webGenreStyle', 'normalize', 'normalizeTitle', 'strictTitleMatch
   'likedTrackKeyFromEntry', 'tempoAffinityExactBpm', 'likedTrackHistoryEntry', 'canonicalArtistIdentity', 'artistMatchKey',
   'artistCreditComponents', 'artistMatchingKeys', 'addArtistKeysToSet', 'artistSetHasMatch',
   'artistsShareIdentity', 'parseKnownArtists'];
+// Load the actual provider-key dependency when testing the newer history code;
+// keeping this conditional also permits comparisons with the frozen baseline.
+if (appSource.includes('function providerRecordingIdentityKey(')) names.push('providerRecordingIdentityKey');
 vm.createContext(ctx);
 vm.runInContext(names.map(functionSource).join('\n'), ctx);
 const heard = {artist: 'Apoptygma Berzerk', song: 'Eclipse', style: 'futurepop'};
