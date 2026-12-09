@@ -11,6 +11,9 @@ function between(start, end) {
 }
 const renderSource = between("async function renderPreview(", "function visiblePreviewFrameHasSource(");
 const recoverySource = between("async function recoverCurrentPreviewAfterPlaybackIssue(", "function renderDiscovery(");
+const authorizedPreviewSourceMatch = source.match(/const AUTHORIZED_PREVIEW_SOURCE = ("[^"]+");/);
+assert.ok(authorizedPreviewSourceMatch, "The fixture needs the runtime's authorized-preview source tag");
+const authorizedPreviewSource = JSON.parse(authorizedPreviewSourceMatch[1]);
 const browser = await chromium.launch({ headless: true, ...(process.env.SONIC_CHROMIUM_EXECUTABLE ? { executablePath: process.env.SONIC_CHROMIUM_EXECUTABLE } : {}) });
 
 async function fixture({ exact = false } = {}) {
@@ -18,7 +21,7 @@ async function fixture({ exact = false } = {}) {
   // Exercise the actual browser functions against an audio element and DOM.
   // Only provider/player boundaries are replaced; no network or audio is used.
   await page.setContent('<section id="previewPanel"><p id="previewStatus"></p><audio id="trackPreview"></audio><p id="listeningPrompt"></p><button id="previewPlayBtn"></button></section>');
-  await page.evaluate(({ exact }) => {
+  await page.evaluate(({ exact, authorizedPreviewSource }) => {
     const noop = () => {};
     const no = () => false;
     const none = async () => null;
@@ -35,6 +38,11 @@ async function fixture({ exact = false } = {}) {
       currentDiscovery: null,
       recommendationPreviewRenderToken: 0,
       playbackGeneration: 0,
+      // These ordinary/edition fixtures have no authorized or chart context.
+      // Keep the real renderer's context guards active with their empty state.
+      authorizedPreviewExpiryTimer: 0,
+      AUTHORIZED_PREVIEW_SOURCE: authorizedPreviewSource,
+      discoverTrendsTrackDetails: new WeakMap(),
       catalogRecordingPlayback: new WeakMap(),
       previewRecoveryBusy: false,
       previewRecoveryToken: 0,
@@ -115,7 +123,7 @@ async function fixture({ exact = false } = {}) {
       refreshSuggestionQueue: noop,
       clearFailedRecommendationSurface: noop
     });
-  }, { exact });
+  }, { exact, authorizedPreviewSource });
   await page.addScriptTag({ content: `${renderSource}\n${recoverySource}\nconst actualRenderPreview = renderPreview; renderPreview = async function(track, options = {}) { window.previewCalls.renders.push({ ...options }); try { return await actualRenderPreview(track, options); } finally { window.previewCalls.completed++; } };` });
   return page;
 }

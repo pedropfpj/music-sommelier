@@ -4972,7 +4972,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261208depth2";
+const SONIC_APP_BUILD_ID = "20261209graphite2";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10713,6 +10713,10 @@ let pendingLocalLibraryTransfer = null;
 const PENDING_LIBRARY_TRANSFER_STORAGE_KEY = "sonic_search:pendingLibraryTransfer:v1";
 let swipeFeedbackBusy = false;
 let swipeDragState = null;
+const swipeVisualMotions = new WeakMap();
+const swipeVisualGhosts = new Set();
+let topSwipeArtworkRequestToken = 0;
+let topSwipeArtworkRequest = null;
 let currentDjRecommendation = null;
 let currentDjRecommendationSource = "manual";
 let currentDjIntent = null;
@@ -25538,6 +25542,29 @@ function discoveryActionBusy() {
   return recommendationRunBusy || firstRecommendationBusy || swipeFeedbackBusy;
 }
 
+function isWebVisualRefreshEnabled() {
+  if (typeof window === "undefined" || typeof document === "undefined") return false;
+  const html = document.documentElement;
+  try {
+    return html?.dataset?.webAudience === "true" && /^https?:$/.test(window.location?.protocol || "") &&
+      !isNativeAppRuntime() && !isAppStoreRuntimeMode() && !window.SONIC_SEARCH_IOS_APP &&
+      !new URLSearchParams(window.location?.search || "").has("iosApp") &&
+      html.dataset.sonicNativeApp !== "true" &&
+      !html.classList?.contains("sonic-ios-app") && !html.classList?.contains("app-store-mode") &&
+      html.dataset.sonicSimulation !== "true" && html.dataset.simulation !== "true" &&
+      !window.SonicReleaseFlags?.simulation && !window.SONIC_SEARCH_SIMULATION;
+  } catch (_) { return false; }
+}
+
+async function chooseWebDiscoveryStyle(style = "") {
+  if (!isWebVisualRefreshEnabled() || discoveryActionBusy() || !styleEl) return false;
+  const selected = selectableSwipeStyle(style);
+  if (!selected || !Array.from(styleEl.options || []).some(option => option.value === selected)) return false;
+  styleEl.value = selected;
+  styleEl.dispatchEvent(new Event("change", { bubbles: true }));
+  return runPrimaryRecommendationAction({ source: "web_style_picker", preferReadyStylePreview: true });
+}
+
 const DISCOVER_TRENDS_COPY = {
   pt: {
     title: "Tendências do momento", periodsLabel: "Período do ranking",
@@ -37321,10 +37348,11 @@ function scrollActiveAppTabIntoView(button) {
 }
 
 function scrollActiveAppPanelIntoView(tabName = currentActiveAppTabName()) {
+  const refreshedWebNav = isWebVisualRefreshEnabled() && document.documentElement?.classList?.contains("sonic-web-refresh");
   const compactLayout =
     window.matchMedia?.("(max-width: 760px)")?.matches ||
     window.matchMedia?.("(hover: none)")?.matches;
-  if (!compactLayout) return;
+  if (!compactLayout && !refreshedWebNav) return;
   const preferredPanel = tabName === "profile" ? document.getElementById("summaryPanel") : null;
   const preferredPanelIsReady =
     preferredPanel &&
@@ -37339,7 +37367,7 @@ function scrollActiveAppPanelIntoView(tabName = currentActiveAppTabName()) {
       });
   if (!targetPanel) return;
   const compactNav = window.matchMedia?.("(max-width: 760px)")?.matches;
-  const navElement = compactNav ? appMenuBtn : appTabBar;
+  const navElement = refreshedWebNav ? appTabBar?.closest?.(".hero") : compactNav ? appMenuBtn : appTabBar;
   const navHeight = Math.max(0, Math.round(navElement?.getBoundingClientRect?.().height || 0));
   const offset = navHeight + 12;
   const panelTop = targetPanel.getBoundingClientRect().top;
@@ -57547,9 +57575,105 @@ function pickDiscovery(prefs, knownArtists, mainArtist, excludedDiscoveryNames =
   return pickWeightedDiscovery(scored) || finalPool[Math.floor(Math.random() * finalPool.length)];
 }
 
+function cancelSwipeVisualMotion(element) {
+  const motion = element && swipeVisualMotions.get(element);
+  if (!motion) return;
+  swipeVisualMotions.delete(element);
+  motion.cancel();
+}
+
+function clearSwipeVisualGhosts() {
+  for (const ghost of swipeVisualGhosts) {
+    ghost.animation.cancel();
+    ghost.node.remove();
+    swipeVisualGhosts.delete(ghost);
+  }
+}
+
+function releaseSwipePointerState() {
+  const state = swipeDragState;
+  swipeDragState = null;
+  if (!state?.element) return;
+  state.element.classList.remove("is-dragging");
+  try { state.element.releasePointerCapture?.(state.pointerId); } catch (_) {}
+}
+
+function animateTopSwipeEntry(track) {
+  if (!track || !topSwipeCard || !isWebVisualRefreshEnabled() ||
+      window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches ||
+      typeof topSwipeCard.animate !== "function") return;
+  cancelSwipeVisualMotion(topSwipeCard);
+  const motion = topSwipeCard.animate([
+    { transform: "translateY(12px) scale(.985)", opacity: 0.35 },
+    { transform: "translateY(0) scale(1)", opacity: 1 }
+  ], { duration: 190, easing: "cubic-bezier(.2,.8,.3,1)" });
+  swipeVisualMotions.set(topSwipeCard, motion);
+  motion.finished.catch(() => {}).finally(() => {
+    if (swipeVisualMotions.get(topSwipeCard) === motion) swipeVisualMotions.delete(topSwipeCard);
+  });
+}
+
+function animateTopSwipeExit(direction) {
+  const element = topSwipeCard;
+  if (!element || !isWebVisualRefreshEnabled()) return false;
+  if (window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches || typeof element.animate !== "function") return true;
+  clearSwipeVisualGhosts();
+  const host = element.offsetParent || element.parentElement;
+  if (!host) return true;
+  const ghost = element.cloneNode(true);
+  const originals = [element, ...element.querySelectorAll("*")];
+  const copies = [ghost, ...ghost.querySelectorAll("*")];
+  const properties = ["display", "position", "top", "right", "bottom", "left", "width", "height", "min-width", "max-width", "min-height", "max-height", "box-sizing", "grid-template-columns", "grid-template-rows", "grid-area", "align-items", "align-content", "align-self", "justify-content", "justify-self", "flex-direction", "flex-wrap", "flex-grow", "flex-shrink", "gap", "padding", "margin", "border", "border-radius", "background", "box-shadow", "color", "font-family", "font-size", "font-weight", "line-height", "letter-spacing", "text-align", "white-space", "overflow", "object-fit", "object-position", "opacity", "transform", "transform-origin", "fill", "stroke", "stroke-width"];
+  for (let index = 0; index < originals.length; index += 1) {
+    const computed = window.getComputedStyle(originals[index]);
+    for (const property of properties) copies[index].style.setProperty(property, computed.getPropertyValue(property));
+    copies[index].removeAttribute("id");
+    copies[index].removeAttribute("tabindex");
+  }
+  ghost.querySelectorAll("audio,video,iframe").forEach(node => node.remove());
+  ghost.classList.remove("is-dragging", "is-returning", "is-accepted", "is-rejected");
+  ghost.classList.add("web-swipe-exit-ghost");
+  ghost.setAttribute("aria-hidden", "true");
+  ghost.inert = true;
+  Object.assign(ghost.style, {
+    position: "absolute", left: `${element.offsetLeft}px`, top: `${element.offsetTop}px`,
+    width: `${element.offsetWidth}px`, height: `${element.offsetHeight}px`, margin: "0",
+    pointerEvents: "none", transition: "none", zIndex: "30"
+  });
+  host.appendChild(ghost);
+  const sign = direction === "like" ? 1 : -1;
+  const animation = ghost.animate([
+    { transform: ghost.style.transform || "none", opacity: 1 },
+    { transform: `translateX(${sign * Math.max(element.offsetWidth + 64, 320)}px) rotate(${sign * 7}deg) scale(.98)`, opacity: 0 }
+  ], { duration: 230, easing: "cubic-bezier(.3,.05,.5,.8)", fill: "forwards" });
+  const context = { node: ghost, animation };
+  swipeVisualGhosts.add(context);
+  animation.finished.catch(() => {}).finally(() => { ghost.remove(); swipeVisualGhosts.delete(context); });
+  const reaction = document.createElement("span");
+  reaction.className = `web-swipe-reaction ${direction === "like" ? "is-like" : "is-pass"}`;
+  reaction.setAttribute("aria-hidden", "true");
+  reaction.style.left = `${element.offsetLeft + element.offsetWidth / 2}px`;
+  reaction.style.top = `${element.offsetTop + element.offsetHeight / 2}px`;
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  path.setAttribute("d", direction === "like" ? "M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z" : "m6 6 12 12M18 6 6 18");
+  svg.appendChild(path); reaction.appendChild(svg); host.appendChild(reaction);
+  const reward = reaction.animate([
+    { opacity: 0, transform: "translate(-50%,-35%) scale(.7)" },
+    { opacity: 1, transform: "translate(-50%,-50%) scale(1)", offset: 0.35 },
+    { opacity: 0, transform: "translate(-50%,-70%) scale(.94)" }
+  ], { duration: 360, easing: "ease-out" });
+  const rewardContext = { node: reaction, animation: reward };
+  swipeVisualGhosts.add(rewardContext);
+  reward.finished.catch(() => {}).finally(() => { reaction.remove(); swipeVisualGhosts.delete(rewardContext); });
+  return true;
+}
+
 function resetSwipeElementPosition(element) {
   if (!element) return;
-  element.classList.remove("is-dragging", "is-like", "is-pass", "is-ready", "is-returning", "is-accepted", "is-rejected");
+  cancelSwipeVisualMotion(element);
+  element.classList.remove("is-dragging", "is-like", "is-pass", "is-ready", "is-returning", "is-accepted", "is-rejected", "is-swipe-awaiting");
   element.style.setProperty("--swipe-x", "0px");
   element.style.setProperty("--swipe-y", "0px");
   element.style.setProperty("--swipe-rotate", "0deg");
@@ -57579,6 +57703,8 @@ function returnSwipeElementToCenter(element) {
 }
 
 function resetSwipeCardPosition() {
+  releaseSwipePointerState();
+  if (!swipeFeedbackBusy) clearSwipeVisualGhosts();
   resetSwipeElementPosition(topSwipeCard);
   resetSwipeElementPosition(swipeTrackCard);
   resetSwipeElementPosition(primaryTrackCard);
@@ -57590,36 +57716,113 @@ function swipeAnimationElement(triggerEl) {
   return topSwipeCard || swipeTrackCard || primaryTrackCard;
 }
 
-function renderTopSwipeArtwork(track) {
-  if (!topSwipeCard) return;
-  const hasTrack = Boolean(track);
-  const artist = String(track?.artist || "").trim();
-  const suppressArtistImage = shouldSuppressUnverifiedArtistImage(track, track?.artistImageSource || "");
-  const artistImageUrl = suppressArtistImage ? "" : String(track?.artistImageUrl || "").trim();
-  const imageUrl = [
-    artistImageUrl,
-    track?.coverArtUrl,
-    track?.coverUrl,
-    track?.imageUrl
-  ].map((item) => String(item || "").trim()).find(Boolean) || "";
-  const usesArtistImage = Boolean(imageUrl && artistImageUrl && imageUrl === artistImageUrl);
-  topSwipeCard.classList.toggle("has-swipe-image", Boolean(hasTrack && imageUrl));
-  topSwipeCard.classList.toggle("has-artist-image", usesArtistImage);
-  topSwipeCard.classList.toggle("has-cover-image", Boolean(hasTrack && imageUrl && !usesArtistImage));
-  if (topSwipeFallback) {
-    topSwipeFallback.textContent = artist ? artistInitials(artist) : "SS";
-    topSwipeFallback.classList.toggle("hidden", Boolean(hasTrack && imageUrl));
-  }
-  if (!topSwipeImage) return;
-  if (!hasTrack || !imageUrl) {
-    topSwipeImage.classList.add("hidden");
-    topSwipeImage.removeAttribute("src");
-    topSwipeImage.alt = "";
+function topSwipeArtworkUrl(value = "") {
+  const original = String(value || "").trim();
+  try {
+    const url = new URL(original);
+    const size = url.pathname.match(/\/(\d{2,4})x(\d{2,4})(bb(?:-\d+)?\.(?:jpg|jpeg|png|webp))$/i);
+    if (url.protocol === "https:" && /^is\d+(?:-ssl)?\.mzstatic\.com$/i.test(url.hostname) &&
+        size && size[1] === size[2] && Number(size[1]) < 600) {
+      url.pathname = url.pathname.replace(/\/\d{2,4}x\d{2,4}(bb(?:-\d+)?\.(?:jpg|jpeg|png|webp))$/i, "/600x600$1");
+      return url.href;
+    }
+  } catch (_) {}
+  return original;
+}
+
+function showTopSwipeArtworkFallback() {
+  topSwipeImage?.classList.add("hidden");
+  topSwipeImage?.removeAttribute("src");
+  if (topSwipeImage) topSwipeImage.alt = "";
+  topSwipeFallback?.classList.remove("hidden");
+  topSwipeCard?.classList.remove("has-swipe-image", "has-artist-image", "has-cover-image");
+}
+
+function topSwipeArtworkRequestIsCurrent(request) {
+  return request === topSwipeArtworkRequest && request.token === topSwipeArtworkRequestToken &&
+    request.track === currentRecommendation;
+}
+
+function topSwipeArtworkDescription(track, artistImage) {
+  const artist = String(track?.artist || "");
+  const title = String(track?.song || track?.title || artist);
+  return artistImage ? sonicTinyCopy(`Foto de ${artist}`, `Photo of ${artist}`, `Foto de ${artist}`)
+    : sonicTinyCopy(`Capa de ${title} — ${artist}`, `Cover for ${title} — ${artist}`, `Portada de ${title} — ${artist}`);
+}
+
+function loadNextTopSwipeArtwork(request) {
+  if (!topSwipeArtworkRequestIsCurrent(request) || !topSwipeImage) return;
+  const candidate = request.candidates[request.index++];
+  if (!candidate) {
+    request.status = "unavailable";
+    request.failedAt = Date.now();
+    showTopSwipeArtworkFallback();
     return;
   }
-  topSwipeImage.src = imageUrl;
-  topSwipeImage.alt = artist || String(track?.song || "");
-  topSwipeImage.classList.remove("hidden");
+  const commit = () => {
+    if (!topSwipeArtworkRequestIsCurrent(request)) return;
+    request.status = "loaded";
+    request.url = candidate.url;
+    request.artistImage = candidate.artistImage;
+    topSwipeImage.dataset.artworkToken = String(request.token);
+    topSwipeImage.src = candidate.url;
+    topSwipeImage.alt = topSwipeArtworkDescription(request.track, candidate.artistImage);
+    topSwipeImage.classList.remove("hidden");
+    topSwipeFallback?.classList.add("hidden");
+    topSwipeCard.classList.add("has-swipe-image");
+    topSwipeCard.classList.toggle("has-artist-image", candidate.artistImage);
+    topSwipeCard.classList.toggle("has-cover-image", !candidate.artistImage);
+  };
+  if (typeof Image !== "function") { commit(); return; }
+  const image = new Image();
+  request.image = image;
+  image.decoding = "async";
+  image.onload = () => { image.onload = image.onerror = null; commit(); };
+  image.onerror = () => {
+    image.onload = image.onerror = null;
+    if (topSwipeArtworkRequestIsCurrent(request)) loadNextTopSwipeArtwork(request);
+  };
+  image.src = candidate.url;
+}
+
+function renderTopSwipeArtwork(track) {
+  if (!topSwipeCard) return;
+  if (track && track !== currentRecommendation) return;
+  const artist = String(track?.artist || "").trim();
+  if (topSwipeFallback) topSwipeFallback.textContent = artist ? artistInitials(artist) : "SS";
+  const artistImage = shouldSuppressUnverifiedArtistImage(track, track?.artistImageSource || "")
+    ? "" : String(track?.artistImageUrl || "").trim();
+  const covers = [track?.coverArtUrl, track?.coverUrl, track?.imageUrl].map(value => String(value || "").trim()).filter(Boolean);
+  const urls = isWebVisualRefreshEnabled() ? [...covers, artistImage] : [artistImage, ...covers];
+  const seen = new Set();
+  const candidates = [];
+  for (const value of urls.filter(Boolean)) {
+    const preferred = isWebVisualRefreshEnabled() ? topSwipeArtworkUrl(value) : value;
+    for (const url of [preferred, value]) {
+      if (seen.has(url)) continue;
+      seen.add(url);
+      candidates.push({ url, artistImage: value === artistImage });
+    }
+  }
+  const signature = JSON.stringify(candidates);
+  if (topSwipeArtworkRequest?.track === track && topSwipeArtworkRequest.signature === signature &&
+      (topSwipeArtworkRequest.status !== "unavailable" || Date.now() - topSwipeArtworkRequest.failedAt < 15000)) {
+    if (topSwipeArtworkRequest.status === "loaded" && topSwipeImage) {
+      topSwipeImage.alt = topSwipeArtworkDescription(track, topSwipeArtworkRequest.artistImage);
+    }
+    return;
+  }
+  if (topSwipeArtworkRequest?.image) {
+    topSwipeArtworkRequest.image.onload = topSwipeArtworkRequest.image.onerror = null;
+    topSwipeArtworkRequest.image.removeAttribute?.("src");
+  }
+  const request = { token: ++topSwipeArtworkRequestToken, track, signature, candidates, index: 0, status: "loading" };
+  topSwipeArtworkRequest = request;
+  showTopSwipeArtworkFallback();
+  if (!track || !topSwipeImage) return;
+  topSwipeImage.decoding = "async";
+  topSwipeImage.draggable = false;
+  loadNextTopSwipeArtwork(request);
 }
 
 function quickKnownDecisionForTrack(track) {
@@ -57763,9 +57966,11 @@ function updateDiscoverySequenceBadges(track) {
 
 function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   renderTrackDataReview(track);
+  const previousPresentation = topSwipeCard?.dataset.swipeTrackKey || "";
   resetSwipeCardPosition();
   renderSocialDiscussionEntry(track);
   const hasTrack = Boolean(track);
+  if (topSwipeCard) topSwipeCard.dataset.swipeTrackKey = hasTrack ? recommendationTrackKey(track) : "";
   const chartPreview = discoverTrendsTrackDetails.has(track);
   const shareButton = document.getElementById("shareTrackBtn");
   if (shareButton) shareButton.disabled = !hasTrack || chartPreview;
@@ -57843,6 +58048,7 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   if (swipePassBtn) swipePassBtn.disabled = chartPreview;
   renderTrackCardSignals(track, prefs);
   syncQuickKnownDecision(track);
+  if (recommendationTrackKey(track) !== previousPresentation) animateTopSwipeEntry(track);
 }
 
 function captureRecommendationSurfaceSnapshot() {
@@ -57938,11 +58144,12 @@ function setSwipeDragVisual(dx = 0, element = swipeDragState?.element || swipeTr
   const progress = Math.max(-1, Math.min(1, dx / (width * 0.36)));
   const decision = swipeGestureDecision(element, dx, dy);
   const intensity = Math.min(1, Math.abs(progress));
-  const verticalDrift = Math.max(-18, Math.min(18, dy * 0.14));
+  const reducedMotion = typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  const verticalDrift = reducedMotion ? 0 : Math.max(-18, Math.min(18, dy * 0.14));
   element.style.setProperty("--swipe-x", `${dx}px`);
   element.style.setProperty("--swipe-y", `${verticalDrift}px`);
-  element.style.setProperty("--swipe-rotate", `${progress * 10}deg`);
-  element.style.setProperty("--swipe-scale", String(1 - intensity * 0.024));
+  element.style.setProperty("--swipe-rotate", `${reducedMotion ? 0 : progress * 7}deg`);
+  element.style.setProperty("--swipe-scale", String(reducedMotion ? 1 : 1 - intensity * 0.018));
   element.style.setProperty("--swipe-progress", String(decision.readiness));
   element.style.setProperty("--swipe-like-opacity", String(Math.max(0, progress)));
   element.style.setProperty("--swipe-pass-opacity", String(Math.max(0, -progress)));
@@ -58690,9 +58897,10 @@ function runInitialRecommendation({ source = "manual", initialRunner = null } = 
   return attempt;
 }
 
-async function runPrimaryRecommendationAction({ source = "manual", initialRunner = null } = {}) {
+async function runPrimaryRecommendationAction({ source = "manual", initialRunner = null, preferReadyStylePreview = false } = {}) {
   if (firstRecommendationPromise) return firstRecommendationPromise;
   const manualPrefs = prefsFromManualControls();
+  if (preferReadyStylePreview && manualPrefs.style) return runManualFilterSurprise({ preferReadyStylePreview: true });
   if (manualPrefsAreActive(manualPrefs)) {
     const currentPrefs = normalizeRecommendationPrefs(lastPrefs || {});
     const manualContextChanged = recommendationContextKey(manualPrefs) !== recommendationContextKey(currentPrefs);
@@ -59520,7 +59728,8 @@ function animateSwipeCommit(element, direction = "like") {
 
 async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard) {
   const animatedEl = swipeAnimationElement(triggerEl);
-  if (swipeFeedbackBusy || !currentRecommendation || !animatedEl) return;
+  if (!["like", "pass"].includes(direction) || swipeFeedbackBusy || !currentRecommendation || !animatedEl ||
+      discoverTrendsTrackDetails.has(currentRecommendation)) return;
   if (direction === "like" && !consumeDailyLike()) return;
   const generation = recommendationSessionGeneration;
   const previousTrack = currentRecommendation;
@@ -59530,7 +59739,10 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard) {
   renderDiscoveryFilterSummary();
   animatedEl.classList.remove("is-dragging", "is-returning");
   animateSwipeCommit(animatedEl, direction);
-  animatedEl.classList.add(direction === "like" ? "is-accepted" : "is-rejected");
+  // The decorative clone exits while feedback and audio keep the original
+  // gesture call stack. Waiting for animation here breaks Safari activation.
+  const webMotion = animatedEl === topSwipeCard && animateTopSwipeExit(direction);
+  animatedEl.classList.add(webMotion ? "is-swipe-awaiting" : direction === "like" ? "is-accepted" : "is-rejected");
   const decisionMessage = direction === "like" ? t("toastSongLiked") : t("swipeStartBusy");
   if (feedbackMessage && decisionMessage) feedbackMessage.textContent = decisionMessage;
   if (swipeLikeBtn) swipeLikeBtn.disabled = true;
@@ -59549,13 +59761,14 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard) {
       renderDiscoveryFilterSummary();
       // The replacement already painted the card. Restore only the controls
       // and gesture state while this swipe still owns the active profile.
-      resetSwipeCardPosition();
+      const currentTrackKey = recommendationTrackKey(currentRecommendation);
+      if (currentTrackKey === previousTrackKey || animatedEl.classList.contains("is-swipe-awaiting")) resetSwipeCardPosition();
+      else releaseSwipePointerState();
       const hasCurrentTrack = Boolean(currentRecommendation);
       if (swipeLikeBtn) swipeLikeBtn.disabled = !hasCurrentTrack;
       if (swipePassBtn) swipePassBtn.disabled = !hasCurrentTrack;
       if (topSwipeLikeBtn) topSwipeLikeBtn.disabled = !hasCurrentTrack;
       if (topSwipePassBtn) topSwipePassBtn.disabled = !hasCurrentTrack;
-      const currentTrackKey = recommendationTrackKey(currentRecommendation);
       reportDiscoveryInteractionLatency(
         direction === "like" ? "like" : "dislike",
         interactionStartedAt,
@@ -59567,22 +59780,19 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard) {
 
 function finishSwipePointer(event, canceled = false) {
   if (!swipeDragState) return;
-  const { element, pointerId, startX, startY, startedAt } = swipeDragState;
+  const state = swipeDragState;
+  const { element, pointerId, startX, startY, startedAt } = state;
   if (!element) return;
   if (event && pointerId !== event.pointerId) return;
   const dx = event ? event.clientX - startX : Number(swipeDragState.dx || 0);
   const dy = event ? event.clientY - startY : Number(swipeDragState.dy || 0);
   const elapsedMs = Math.max(1, (typeof performance !== "undefined" ? performance.now() : Date.now()) - startedAt);
-  element.classList.remove("is-dragging");
-  try {
-    element.releasePointerCapture?.(pointerId);
-  } catch (_) {
-    // Pointer capture may already be released by the browser.
-  }
-  swipeDragState = null;
+  releaseSwipePointerState();
 
   const decision = swipeGestureDecision(element, dx, dy, elapsedMs);
-  if (!canceled && decision.shouldCommit) {
+  const stillCurrent = state.track === currentRecommendation && recommendationSessionIsCurrent(state.generation) &&
+    state.tab === currentActiveAppTabName();
+  if (!canceled && state.locked && stillCurrent && decision.shouldCommit) {
     void completeSwipeFeedback(decision.direction, element);
     return;
   }
@@ -59591,24 +59801,38 @@ function finishSwipePointer(event, canceled = false) {
 
 function handleSwipePointerMove(event) {
   if (!swipeDragState || swipeDragState.pointerId !== event.pointerId) return;
+  if (swipeDragState.track !== currentRecommendation || !recommendationSessionIsCurrent(swipeDragState.generation) ||
+      swipeDragState.tab !== currentActiveAppTabName() || (event.pointerType === "mouse" && event.buttons === 0)) {
+    finishSwipePointer(event, true);
+    return;
+  }
   const dx = event.clientX - swipeDragState.startX;
   const dy = event.clientY - swipeDragState.startY;
   swipeDragState.dx = dx;
   swipeDragState.dy = dy;
-  if (shouldCancelSwipeForVerticalGesture(dx, dy)) {
+  if (shouldCancelSwipeForVerticalGesture(dx, dy) || (!swipeDragState.locked && Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx) * 1.2)) {
     finishSwipePointer(event, true);
     return;
   }
+  if (!swipeDragState.locked) {
+    if (Math.hypot(dx, dy) < 10 || Math.abs(dx) <= Math.abs(dy) * 1.15) return;
+    swipeDragState.locked = true;
+    swipeDragState.element.classList.add("is-dragging");
+    try { swipeDragState.element.setPointerCapture?.(event.pointerId); } catch (_) {}
+  }
+  if (event.cancelable) event.preventDefault();
   setSwipeDragVisual(dx, swipeDragState.element, dy);
 }
 
 function handleSwipeKeyboard(event, element) {
-  if (!element || !currentRecommendation || swipeFeedbackBusy || discoverTrendsTrackDetails.has(currentRecommendation)) return;
+  if (!element) return;
   if (event.key === "Escape") {
-    event.preventDefault();
+    if (swipeDragState?.element === element) finishSwipePointer(null, true);
     resetSwipeElementPosition(element);
     return;
   }
+  if (!currentRecommendation || swipeFeedbackBusy || discoverTrendsTrackDetails.has(currentRecommendation) ||
+      event.repeat || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || shouldIgnoreSwipePointerStart(event)) return;
   if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
   event.preventDefault();
   const direction = event.key === "ArrowRight" ? "like" : "pass";
@@ -59627,20 +59851,25 @@ function shouldIgnoreSwipePointerStart(event) {
 
 function beginSwipePointer(event, element) {
   if (!element || !currentRecommendation || swipeFeedbackBusy || discoverTrendsTrackDetails.has(currentRecommendation)) return;
+  if (swipeDragState && swipeDragState.pointerId !== event.pointerId) { finishSwipePointer(null, true); return; }
+  if (event.isPrimary === false) return;
   if (typeof event.button === "number" && event.button > 0) return;
   if (shouldIgnoreSwipePointerStart(event)) return;
+  cancelSwipeVisualMotion(element);
   element.classList.remove("is-returning", "is-accepted", "is-rejected");
   swipeDragState = {
     element,
     pointerId: event.pointerId,
+    track: currentRecommendation,
+    generation: recommendationSessionGeneration,
+    tab: currentActiveAppTabName(),
+    locked: false,
     startX: event.clientX,
     startY: event.clientY,
     startedAt: typeof performance !== "undefined" ? performance.now() : Date.now(),
     dx: 0,
     dy: 0
   };
-  element.classList.add("is-dragging");
-  element.setPointerCapture?.(event.pointerId);
 }
 
 function scheduleRecommendationDetailRender(track, prefs) {
@@ -68022,11 +68251,12 @@ function hasCommittedRecommendationSince(previousTrackKey = "", sessionGeneratio
   );
 }
 
-async function runManualFilterSurprise() {
+async function runManualFilterSurprise({ preferReadyStylePreview = false } = {}) {
   const recoveryGeneration = recommendationSessionGeneration;
   const controls = prefsFromManualControls();
   if (!manualPrefsAreActive(controls) || recommendationRunBusy) return false;
   const prefs = { ...controls, style: controls.style || calibratedStyleForManualPrefs(controls) };
+  preferReadyStylePreview = Boolean(preferReadyStylePreview && prefs.style && !isNativeAppRuntime() && !isAppStoreRuntimeMode());
 
   const sessionGeneration = recommendationSessionGeneration;
   const requestContext = recommendationContextKey(controls);
@@ -68041,10 +68271,13 @@ async function runManualFilterSurprise() {
   const previousTrack = currentRecommendation;
   const previousTrackKey = recommendationTrackKey(previousTrack);
   const interactionStartedAt = discoveryInteractionNow();
-  if (tryPresentInteractionBudgetRecommendation({
+  // Explicit web style choices hydrate verified clips before considering a
+  // legacy provider ID. Keep every other selected filter in the same prefs.
+  if ((!preferReadyStylePreview || externalDatasetImportedStyles.has(prefs.style)) && tryPresentInteractionBudgetRecommendation({
     prefs,
     sourceTrack: previousTrack,
     avoidArtistName: previousTrack?.artist || "",
+    preferRepairedPreview: preferReadyStylePreview,
     message: prefs.style
       ? t("quickSurpriseGenerated", { style: styleLabelByValue(prefs.style) })
       : t("recommendationGenerated"),
@@ -68065,6 +68298,7 @@ async function runManualFilterSurprise() {
         resetRejected: false,
         avoidTrackKey: previousTrack ? `${previousTrack.artist}::${previousTrack.song}` : "",
         avoidArtistName: previousTrack?.artist || "",
+        preferReadyStylePreview,
         allowKnownFallback: false
       },
       "catalog"
@@ -68607,15 +68841,15 @@ bind(artistPhoto, "error", () => {
 });
 
 bind(topSwipeImage, "error", () => {
-  if (topSwipeImage) {
-    topSwipeImage.classList.add("hidden");
-    topSwipeImage.removeAttribute("src");
-    topSwipeImage.alt = "";
-  }
-  if (topSwipeFallback) topSwipeFallback.classList.remove("hidden");
-  if (topSwipeCard) {
-    topSwipeCard.classList.remove("has-swipe-image", "has-artist-image", "has-cover-image");
-  }
+  const request = topSwipeArtworkRequest;
+  // Ignore a queued error from a superseded image or a still-loading image.
+  if (!request || request.status !== "loaded" || !topSwipeArtworkRequestIsCurrent(request) ||
+      !topSwipeImage?.complete || topSwipeImage.naturalWidth > 0 ||
+      topSwipeImage.dataset.artworkToken !== String(request.token) ||
+      topSwipeImage.getAttribute("src") !== request.url) return;
+  showTopSwipeArtworkFallback();
+  request.status = "loading";
+  loadNextTopSwipeArtwork(request);
 });
 
 bind(introContinueBtn, "click", () => {
@@ -70216,6 +70450,28 @@ bind(window, "pointercancel", (event) => {
   finishSwipePointer(event, true);
 });
 
+for (const card of [topSwipeCard, swipeTrackCard, primaryTrackCard].filter(Boolean)) {
+  bind(card, "lostpointercapture", event => finishSwipePointer(event, true));
+}
+bind(window, "pointerdown", event => {
+  if (swipeDragState && swipeDragState.pointerId !== event.pointerId) finishSwipePointer(null, true);
+});
+bind(window, "keydown", event => {
+  if (event.key === "Escape" && swipeDragState) {
+    event.preventDefault();
+    finishSwipePointer(null, true);
+  }
+});
+bind(window, "blur", () => { finishSwipePointer(null, true); clearSwipeVisualGhosts(); });
+bind(document, "visibilitychange", () => {
+  if (document.hidden) { finishSwipePointer(null, true); clearSwipeVisualGhosts(); }
+});
+bind(window, "sonic:online-session-changed", () => {
+  finishSwipePointer(null, true);
+  clearSwipeVisualGhosts();
+  cancelSwipeVisualMotion(topSwipeCard);
+});
+
 bind(likeSongBtn, "click", async () => {
   if (!currentRecommendation) return;
   if (!consumeDailyLike()) return;
@@ -70875,6 +71131,11 @@ async function bootSonicSearch() {
     language: () => currentLanguage,
     online: () => authHasOnlineSession(),
     storageState: () => libraryStorageUiCopy(),
+    stylePicker: {
+      enabled: isWebVisualRefreshEnabled,
+      busy: discoveryActionBusy,
+      choose: chooseWebDiscoveryStyle
+    },
     renderLibrary: () => { renderLikedTrackHistory(); renderDislikedTrackHistory(); },
     openLibrary: () => { trackBetaEvent("saved_library_opened", { count: likedTrackHistory.length }, { source: "library" }); setActiveAppTab("library", { focusPanel: true }); }
   });

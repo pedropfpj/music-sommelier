@@ -1,0 +1,216 @@
+/* Approved graphite/turquoise web design. Native runtimes never mount this class. */
+html.sonic-web-refresh,
+html.sonic-web-refresh body {
+  --bg-0: #11191e !important;
+  --bg-1: #19272e !important;
+  --bg-2: #22353e !important;
+  --text: #f0f8fa !important;
+  --muted: #adc6d0 !important;
+  --line: #304650 !important;
+  --accent-a: #46dcd2 !important;
+  --accent-b: #79bcd7 !important;
+  --accent-c: #46dcd2 !important;
+  --danger: #efafb5 !important;
+  --room-bg: #11191e;
+  --room-paper: #f0f8fa;
+  --room-line: #304650;
+  --room-mint: #46dcd2;
+  --vibe-glow-a: transparent !important;
+  --vibe-glow-b: transparent !important;
+  --vibe-glow-c: transparent !important;
+  color-scheme: dark;
+  background: #11191e !important;
+  color: #f0f8fa;
+  font-family: "Public Sans", system-ui, sans-serif;
+}
+html.sonic-web-refresh body { background-image: none !important; min-width: 0; transition: none !important; animation: none !important; }
+html.sonic-web-refresh body::before,
+html.sonic-web-refresh body::after { display: none !important; }
+html.sonic-web-refresh .floating-sonic-layer { display: none !important; }
+html.sonic-web-refresh :is(button,input,select,textarea) { font-family: "Public Sans", system-ui, sans-serif; }
+html.sonic-web-refresh :is(h1,h2,h3,h4,h5,h6) { font-family: "Sora", system-ui, sans-serif; font-weight: 500; letter-spacing: -.035em; color: #f0f8fa; }
+html.sonic-web-refresh :is(input,select,textarea) { color: #f0f8fa; background: #16232a; border-color: #304650; border-radius: 10px; }
+html.sonic-web-refresh :is(input,textarea)::placeholder { color: #adc6d0; opacity: 1; }
+html.sonic-web-refresh :is(input[type="checkbox"],input[type="range"]) { accent-color: #46dcd2; }
+html.sonic-web-refresh #toast { max-width: calc(100vw - 36px); padding: 11px 18px; border: 1px solid #3b5c67; border-radius: 99px; background: #19272ef5; color: #d9e9ee; font: 400 13px/1.5 "Public Sans",sans-serif; box-shadow: 0 10px 30px #0003; text-transform: none; }
+html.sonic-web-refresh #appContent { display: block !important; grid-template-columns: none !important; width: min(100%,1260px); max-width: 1260px; margin: 0 auto; padding: 0 30px 40px; gap: 0; }
+html.sonic-web-refresh #appContent.hidden,
+html.sonic-web-refresh #appContent[hidden] { display: none !important; }
+html.sonic-web-refresh #appContent :is(.panel,.result-card,.profile-stat-card) { background: transparent; border-color: #304650; border-radius: 16px; box-shadow: none; }
+html.sonic-web-refresh #appContent > :is(.app-tab-panel,#swipeStartPanel,#resultPanel,#summaryPanel) { width: 100%; max-width: none; margin: 0 0 28px; grid-column: auto !important; }
+html.sonic-web-refresh #appContent :is([hidden],.hidden) { display: none !important; }
+html.sonic-web-refresh #appContent > .hero { position: sticky; top: 0; z-index: 180; display: grid; grid-template-columns: 165px minmax(0,1fr) auto; align-items: center; gap: 16px; padding: 22px 0; margin: 0 0 28px; border: 0; border-bottom: 1px solid #304650; border-radius: 0; background: #11191e !important; box-shadow: none; overflow: visible; transition: none !important; }
+html.sonic-web-refresh #appContent > .app-tab-panel { scroll-margin-top: 140px; }
+html.sonic-web-refresh #appContent > .hero::after,
+html.sonic-web-refresh #appContent .hero :is(#heroDesc,#heroKicker,#heroTitle) { display: none; }
+html.sonic-web-refresh #appContent .hero .hero-brand { display: block; grid-column: 1; grid-row: 1; grid-template-columns: none; min-width: 0; width: 165px; padding: 0; }
+html.sonic-web-refresh #appContent .hero .hero-logo-wrap { width: 165px; min-height: 48px; height: auto; margin: 0; padding: 0; border: 0; background: transparent; box-shadow: none; }
+html.sonic-web-refresh #appContent .hero .hero-logo-mark { width: 100%; max-height: 53px; transform: none; filter: none; }
+html.sonic-web-refresh #appContent .hero .hero-actions { display: flex !important; grid-column: 3; grid-row: 1; flex-direction: row !important; align-items: center; gap: 8px; width: auto !important; min-width: 0; padding: 0; margin: 0; }
+html.sonic-web-refresh #appContent .hero .hero-help-btn { min-height: 44px; min-width: 44px; width: 44px; font-size: 0; padding: 7px; border: 1px solid #304650; border-radius: 50%; background: transparent; box-shadow: none; }
+html.sonic-web-refresh #appContent .hero .hero-help-btn::before { content: "?"; font: 500 16px "Public Sans",sans-serif; color: #adc6d0; }
+html.sonic-web-refresh #appContent .hero .audio-control-group { display: flex; flex-direction: row; width: auto !important; padding: 0; gap: 7px; border: 0; box-shadow: none; background: transparent; }
+html.sonic-web-refresh #appContent .hero .audio-toggle { min-height: 44px; padding: 8px 11px; border: 1px solid #304650; background: transparent; border-radius: 99px; box-shadow: none; color: #adc6d0; font-size: 11px; }
+html.sonic-web-refresh #appContent .hero .audio-toggle[aria-pressed="true"] { color: #a5eee7; border-color: #3b6468; }
+html.sonic-web-refresh #appContent .hero .web-volume-menu { position: relative; margin: 0; padding: 0; border: 0; background: transparent; }
+html.sonic-web-refresh #appContent .hero .web-volume-menu > summary { display: grid; place-items: center; width: 44px; min-height: 44px; list-style: none; border: 1px solid #304650; border-radius: 50%; color: #adc6d0; background: transparent; }
+html.sonic-web-refresh #appContent .hero .web-volume-menu > summary::-webkit-details-marker { display: none; }
+html.sonic-web-refresh #appContent .hero .web-volume-menu > summary svg { width: 18px; height: 18px; }
+html.sonic-web-refresh #appContent .hero .web-volume-menu[open] .audio-volume-control { position: absolute; top: calc(100% + 8px); right: 0; z-index: 160; display: grid; grid-template-columns: minmax(0,1fr) 35px; gap: 10px; align-items: center; width: 230px; max-width: calc(100vw - 36px); padding: 16px; border: 1px solid #304650; border-radius: 12px; background: #19272e; box-shadow: 0 15px 35px #0004; opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
+html.sonic-web-refresh #appContent #audioVolumeLabel { grid-column: 1/-1; font-size: 12px; color: #adc6d0; }
+html.sonic-web-refresh #appContent #audioVolumeSlider { width: 100%; min-width: 0; height: 28px; }
+html.sonic-web-refresh #appContent #audioVolumeValue { font-size: 12px; }
+html.sonic-web-refresh #appContent #appTabBar { position: static !important; inset: auto !important; display: flex !important; grid-column: 2; grid-row: 1; align-items: center; justify-content: center; gap: 4px; width: 100% !important; height: auto !important; min-width: 0; max-width: none; padding: 0 !important; margin: 0 !important; overflow: visible !important; border: 0; border-radius: 0; background: transparent; box-shadow: none; backdrop-filter: none; transform: none; max-height: none; grid-auto-rows: auto; grid-auto-flow: row; }
+html.sonic-web-refresh #appContent #appTabBar::before,
+html.sonic-web-refresh #appContent #dailyLikeQuota,
+html.sonic-web-refresh #appContent #appMenuBtn,
+html.sonic-web-refresh #appContent #appMenuBackdrop { display: none !important; }
+html.sonic-web-refresh #appContent #appTabBar .app-tab-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; width: auto !important; min-width: 0; min-height: 44px; padding: 9px 13px !important; border: 0; border-radius: 99px !important; color: #adc6d0; background: transparent; font-family: "Public Sans",sans-serif; font-size: 12px; font-weight: 500; white-space: nowrap; box-shadow: none; }
+html.sonic-web-refresh #appContent #appTabBar .app-tab-btn[aria-pressed="true"] { color: #46dcd2; background: #46dcd212; border: 0; box-shadow: none; }
+html.sonic-web-refresh #appContent #appTabBar .web-nav-icon { width: 18px; height: 18px; flex: none; }
+html.sonic-web-refresh #appContent :is(button.primary,.primary,.swipe-action-btn.like,.library-play) { border-color: #46dcd2; border-radius: 99px; background: #46dcd2; background-image: none; color: #082b34; box-shadow: none; text-shadow: none; font-weight: 500; }
+html.sonic-web-refresh #appContent :is(button.secondary,.secondary,.discovery-library-shortcut) { border-color: #304650; border-radius: 99px; background: transparent; color: #d4e4e9; box-shadow: none; font-weight: 500; }
+html.sonic-web-refresh #appContent :is(button,a,input,select,textarea) { max-width: 100%; }
+html.sonic-web-refresh #appContent :is(button,a.listen-btn) { min-height: 44px; }
+html.sonic-web-refresh #appContent :is(button,a,input,select,textarea):focus-visible { outline: 2px solid #8af1e7; outline-offset: 4px; }
+html.sonic-web-refresh #appContent #swipeStartPanel { display: grid; grid-template-columns: minmax(0,1fr); gap: 28px; padding: 0; border: 0; border-radius: 0; background: transparent; }
+html.sonic-web-refresh #appContent #swipeStartPanel > .swipe-start-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 0; margin: 0; border: 0; grid-column: 1/-1; }
+html.sonic-web-refresh #appContent #swipeHeroTitle { font-family: "Sora",sans-serif; font-size: clamp(1.8rem,3.2vw,2.55rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.2; margin: 0; }
+html.sonic-web-refresh #appContent :is(#swipeHeroKicker,#swipeHeroHint,#topSwipeKicker,#topSwipeHint,#discoverySaveHint,#topSwipeBadges,#topRecommendationTrustPanel,#topSwipeReason) { display: none !important; }
+html.sonic-web-refresh #appContent #discoverFiltersBtn { min-height: 44px; padding: 9px 15px; border: 1px solid #304650; border-radius: 99px; background: transparent; color: #adc6d0; box-shadow: none; font-size: 12px; font-weight: 500; }
+html.sonic-web-refresh #appContent #swipeStartPanel .swipe-start-stage { min-width: 0; grid-column: 1; padding: 0; margin: 0; }
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card { position: relative; display: grid; grid-template: "art title" auto / minmax(170px,.9fr) minmax(0,1.1fr); align-items: center; gap: 30px; min-height: 270px; padding: 16px 0 25px; border: 0; border-radius: 0; outline: 0; background: transparent !important; box-shadow: none !important; isolation: isolate; touch-action: pan-y; }
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card::before,
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card::after { display: none; }
+html.sonic-web-refresh #appContent #topSwipeCard:focus-visible { outline: 2px solid #8af1e7; outline-offset: 7px; }
+html.sonic-web-refresh #appContent #topSwipeCard { scroll-margin-top: 145px; }
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card .swipe-hero-art { grid-area: art; position: relative; width: min(100%,280px); aspect-ratio: 1; height: auto; min-height: 0; margin: 0 auto; border: 0; border-radius: 16px; background: transparent; box-shadow: none; overflow: hidden; }
+html.sonic-web-refresh #appContent #topSwipeCard .swipe-hero-image { width: 100%; height: 100%; aspect-ratio: 1; object-fit: cover; border-radius: inherit; filter: none; }
+html.sonic-web-refresh #appContent #topSwipeCard .swipe-hero-fallback { display: grid; place-items: center; width: 100%; aspect-ratio: 1; background: radial-gradient(ellipse,#33758226,transparent 72%); color: #66c8c8; font: 500 2rem "Sora",sans-serif; }
+html.sonic-web-refresh #appContent #topSwipeCard .swipe-hero-copy { grid-area: title; min-width: 0; padding: 0; border: 0; background: transparent; box-shadow: none; }
+html.sonic-web-refresh #appContent #topSwipeCard .swipe-hero-copy::before,
+html.sonic-web-refresh #appContent #topSwipeCard .swipe-hero-copy::after { display: none; }
+html.sonic-web-refresh #appContent #topSwipeTitle { font-family: "Sora",sans-serif; font-size: clamp(1.6rem,2.7vw,2.3rem); font-weight: 500; line-height: 1.15; letter-spacing: -.045em; overflow-wrap: anywhere; }
+html.sonic-web-refresh #appContent #topSwipeMeta { font: 400 16px/1.5 "Public Sans",sans-serif; color: #adc6d0; margin-top: 10px; }
+html.sonic-web-refresh #appContent #topSwipeCard .swipe-track-signals { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
+html.sonic-web-refresh #appContent #topSwipeCard .swipe-track-signals > span { min-height: 0; padding: 3px 7px; border: 1px solid #304650; border-radius: 99px; background: transparent; color: #adc6d0; font-size: 11px; line-height: 1.5; font-weight: 400; text-transform: none; }
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-empty { grid-template: "title" auto / minmax(0,1fr); min-height: 180px; }
+html.sonic-web-refresh #appContent #topSwipeCard.is-empty .swipe-hero-art { display: none; }
+html.sonic-web-refresh #appContent #topSwipeCard.is-empty .swipe-hero-copy { grid-column: 1/-1; padding: 25px 0; }
+html.sonic-web-refresh #appContent #topSwipeCard.is-empty #topSwipeTitle { font-size: clamp(1.7rem,3vw,2.4rem); }
+html.sonic-web-refresh #appContent #swipeStartPanel .swipe-hero-actions { display: grid; grid-template-columns: 1fr 1fr 1fr; align-items: center; gap: 10px; margin: 12px 0 18px; }
+html.sonic-web-refresh #appContent .swipe-like-count-wrap { display: contents; }
+html.sonic-web-refresh #appContent .swipe-hero-actions :is(button,.swipe-action-btn) { min-height: 48px; border-radius: 99px; box-shadow: none; transform: none; font: 500 14px/1.4 "Public Sans",sans-serif; padding: 10px 15px; }
+html.sonic-web-refresh #appContent .swipe-hero-actions .swipe-action-btn.pass { color: #efafb5; border: 1px solid #efafb53b; background: transparent; }
+html.sonic-web-refresh #appContent .swipe-start-stage:has(#topSwipeCard.is-empty) #topSwipeSurpriseBtn { grid-column: 1/-1; justify-self: center; width: auto; min-width: 180px; max-width: 100%; }
+html.sonic-web-refresh #appContent .swipe-start-stage:has(#topSwipeCard:not(.is-empty)) .swipe-hero-actions { grid-template-columns: 1fr 1fr; }
+html.sonic-web-refresh #appContent .swipe-start-stage:has(#topSwipeCard:not(.is-empty)) #topSwipePassBtn { order: 1; }
+html.sonic-web-refresh #appContent .swipe-start-stage:has(#topSwipeCard:not(.is-empty)) .swipe-like-count-wrap { order: 2; }
+html.sonic-web-refresh #appContent .swipe-start-stage:has(#topSwipeCard:not(.is-empty)) #topSwipeLikeBtn { order: 2; }
+html.sonic-web-refresh #appContent .swipe-start-stage:has(#topSwipeCard:not(.is-empty)) #topSwipeSurpriseBtn { order: 3; grid-column: 1/-1; justify-self: center; min-height: 44px; border: 0; background: transparent; color: #adc6d0; font-size: 12px; padding: 6px 14px; }
+html.sonic-web-refresh #appContent #previewPanel { width: 100%; margin: 0; padding: 12px 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+html.sonic-web-refresh #appContent #previewStatus { color: #adc6d0; font: 400 12px/1.5 "Public Sans",sans-serif; }
+html.sonic-web-refresh #appContent #trackPreview { width: 100%; max-width: 100%; margin: 10px 0; }
+html.sonic-web-refresh #appContent #previewPlayBtn { min-height: 44px; border: 1px solid #46dcd244; background: transparent; color: #a9eee7; border-radius: 99px; box-shadow: none; }
+html.sonic-web-refresh #appContent #discoveryFilterSummary { margin-top: 18px; padding: 16px 0 0; border: 0; border-top: 1px solid #304650; border-radius: 0; background: transparent; }
+html.sonic-web-refresh #appContent .discovery-filter-heading h4 { font: 500 13px "Public Sans",sans-serif; }
+html.sonic-web-refresh #appContent #discoveryFilterHint { font-size: 12px; color: #adc6d0; }
+html.sonic-web-refresh #appContent #discoverExplore { min-width: 0; padding: 22px 0 0; border: 0; border-top: 1px solid #304650; background: transparent; box-shadow: none; }
+html.sonic-web-refresh #appContent :is(.discovery-utilities,.listening-platforms,.track-data-review) { border-color: #304650; background: transparent; box-shadow: none; font-size: 12px; }
+html.sonic-web-refresh #appContent #resultPanel { padding: 0; border: 0; }
+html.sonic-web-refresh #appContent #libraryPanel { padding: 0; border: 0; }
+html.sonic-web-refresh #appContent .profile-library-section { width: 100%; padding: 0; background: transparent; border: 0; border-radius: 0; }
+html.sonic-web-refresh #appContent .profile-library-head { margin-bottom: 22px; }
+html.sonic-web-refresh #appContent #profileLibraryTitle { font: 500 34px/1.2 "Sora",sans-serif; letter-spacing: -.045em; }
+html.sonic-web-refresh #appContent :is(#profileLibraryKicker,#dailyNewsKicker) { display: none; }
+html.sonic-web-refresh #appContent #profileLibraryHint { font-size: 13px; color: #adc6d0; margin-top: 8px; }
+html.sonic-web-refresh #appContent .library-tools { display: grid; grid-template-columns: minmax(0,1.6fr) minmax(130px,.7fr) minmax(160px,.9fr); gap: 15px; border: 0; background: transparent; padding: 0; }
+html.sonic-web-refresh #appContent .library-tools label { color: #adc6d0; font-size: 12px; }
+html.sonic-web-refresh #appContent .library-tools :is(input,select) { min-height: 46px; padding: 10px 13px; border: 1px solid #304650; border-radius: 10px; background: transparent; color: #f0f8fa; }
+html.sonic-web-refresh #appContent #librarySearch { border-radius: 99px; }
+html.sonic-web-refresh #appContent .library-views { gap: 7px; margin: 18px 0; }
+html.sonic-web-refresh #appContent .library-views button { min-height: 44px; padding: 9px 17px; border: 0; border-radius: 99px; color: #adc6d0; background: transparent; box-shadow: none; font-weight: 500; }
+html.sonic-web-refresh #appContent .library-views button[aria-pressed="true"] { color: #f0f8fa; background: #263b45; }
+html.sonic-web-refresh #appContent :is(.liked-track-history-card,.disliked-track-history-card) { padding: 18px 0; border: 0; border-top: 1px solid #304650; border-radius: 0; background: transparent; }
+html.sonic-web-refresh #appContent .liked-track-item { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 22px; align-items: center; padding: 18px 0; border: 0; border-bottom: 1px solid #304650; border-radius: 0; background: transparent; box-shadow: none; }
+html.sonic-web-refresh #appContent .liked-track-title { font: 500 17px/1.35 "Sora",sans-serif; }
+html.sonic-web-refresh #appContent .liked-track-meta { font: 400 12px/1.6 "Public Sans",sans-serif; color: #adc6d0; }
+html.sonic-web-refresh #appContent .liked-track-date { font-size: 11px; color: #91abb6; }
+html.sonic-web-refresh #appContent .liked-track-actions { flex-wrap: wrap; gap: 7px; }
+html.sonic-web-refresh #appContent .liked-track-actions :is(button,a) { min-height: 40px; padding: 8px 12px; border: 1px solid #304650; border-radius: 99px; background: transparent; color: #c8dce4; font: 400 12px/1.4 "Public Sans",sans-serif; }
+html.sonic-web-refresh #appContent .liked-track-actions .library-play { color: #082b34; background: #46dcd2; border-color: #46dcd2; }
+html.sonic-web-refresh #appContent .liked-track-remove { color: #efafb5; }
+html.sonic-web-refresh #appContent :is(.library-sync-status,.library-transfer-prompt,.library-undo) { background: #19272e; border-color: #304650; border-radius: 12px; box-shadow: none; }
+html.sonic-web-refresh #appContent #librarySyncStatus { background: #19272e; border-color: #304650; border-radius: 12px; box-shadow: none; }
+html.sonic-web-refresh #appContent :is(input,select,textarea) { font-weight: 400; }
+html.sonic-web-refresh #appContent :is(#djDiscoveryPanel,#dailyNewsPanel,#summaryPanel) { padding: 0; border: 0; border-radius: 0; background: transparent; }
+html.sonic-web-refresh #appContent :is(#djDiscoveryTitle,#dailyNewsTitle,#summaryPanelTitle) { font: 500 34px/1.2 "Sora",sans-serif; letter-spacing: -.045em; }
+html.sonic-web-refresh #appContent :is(.dj-discovery-head,.daily-news-head,.summary-panel-head) { border: 0; background: transparent; padding: 0 0 22px; }
+html.sonic-web-refresh #appContent :is(.dj-intent-step,.dj-intent-panel,.dj-discovery-results,.dj-player-shell,.dj-swipe-card,.daily-news-card,.user-profile-card,.social-profile-card,.taste-calibration-profile-card) { border-color: #304650; background: #19272e; border-radius: 16px; box-shadow: none; }
+html.sonic-web-refresh #appContent :is(.dj-intent-style-btn,.dj-intent-genre-btn,.daily-news-chip) { background: transparent; border: 1px solid #304650; color: #d1e3e9; border-radius: 99px; box-shadow: none; }
+html.sonic-web-refresh #appContent :is(.dj-intent-style-btn,.dj-intent-genre-btn,.daily-news-chip)[aria-pressed="true"] { border-color: #46dcd277; background: #46dcd20e; color: #90eee3; }
+html.sonic-web-refresh #appContent .daily-news-list { gap: 24px; }
+html.sonic-web-refresh #appContent .daily-news-card { padding: 23px; }
+html.sonic-web-refresh #appContent .daily-news-link { color: #f0f8fa; font-family: "Sora",sans-serif; font-size: 20px; line-height: 1.35; letter-spacing: -.035em; }
+html.sonic-web-refresh #appContent :is(.daily-news-meta,.daily-news-summary,.daily-news-source-link,.profile-intro) { color: #adc6d0; font-family: "Public Sans",sans-serif; line-height: 1.6; }
+html.sonic-web-refresh #appContent .user-profile-card { padding: 26px; }
+html.sonic-web-refresh #appContent .user-profile-card :is(fieldset,.user-profile-preview) { border-color: #304650; border-radius: 12px; background: transparent; }
+html.sonic-web-refresh #appContent .user-profile-avatar { color: #8eede3; background: #46dcd214; border: 1px solid #46dcd244; box-shadow: none; }
+html.sonic-web-refresh #appContent .profile-style-options label { border-color: #304650; border-radius: 99px; background: transparent; color: #d3e3e8; }
+html.sonic-web-refresh :is(dialog,.social-discussion-dialog,.sonic-news-reader) { background: #19272e; color: #f0f8fa; border-color: #304650; border-radius: 18px; }
+html.sonic-web-refresh .sonic-news-reader :is(h1,h2,h3,h4) { font-family: "Sora",sans-serif; }
+html.sonic-web-refresh .sonic-news-reader-body { font-family: "Public Sans",sans-serif; line-height: 1.8; }
+html.sonic-web-refresh .signature-bar { background: #11191ef5; color: #adc6d0; border-color: #304650; box-shadow: none; backdrop-filter: none; }
+@media (min-width:1100px) {
+  html.sonic-web-refresh #appContent #swipeStartPanel { grid-template-columns: minmax(0,1.65fr) minmax(290px,1fr); column-gap: 35px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel > #discoverExplore { grid-column: 2; grid-row: 2; border-top: 0; border-left: 1px solid #304650; padding: 0 0 0 28px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel > .swipe-start-stage { grid-column: 1; grid-row: 2; }
+}
+@media (max-width:1099px) {
+  html.sonic-web-refresh #appContent > .hero { grid-template-columns: 1fr auto; row-gap: 14px; }
+  html.sonic-web-refresh #appContent #appTabBar { grid-column: 1/-1; grid-row: 2; justify-content: space-between; }
+  html.sonic-web-refresh #appContent #appTabBar .app-tab-btn { flex: 1; }
+  html.sonic-web-refresh #appContent > .hero .hero-actions { grid-column: 2; grid-row: 1; }
+}
+@media (max-width:760px) {
+  html.sonic-web-refresh #appContent { width: 100%; padding: 0 18px 28px; }
+  html.sonic-web-refresh #appContent > .hero { gap: 12px; padding: 15px 0 10px; margin-bottom: 26px; }
+  html.sonic-web-refresh #appContent .hero .hero-brand,
+  html.sonic-web-refresh #appContent .hero .hero-logo-wrap { width: 128px; min-height: 42px; }
+  html.sonic-web-refresh #appContent .hero .hero-logo-mark { max-height: 44px; }
+  html.sonic-web-refresh #appContent .hero .hero-help-btn { min-width: 44px; width: 44px; min-height: 44px; }
+  html.sonic-web-refresh #appContent .hero .hero-actions { gap: 6px; }
+  html.sonic-web-refresh #appContent .hero .audio-toggle { width: 44px; min-width: 44px; padding: 8px; justify-content: center; }
+  html.sonic-web-refresh #appContent #audioToggleLabel { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  html.sonic-web-refresh #appContent #appTabBar { display: grid !important; grid-template-columns: repeat(5,minmax(0,1fr)) !important; gap: 1px; }
+  html.sonic-web-refresh #appContent #appTabBar .app-tab-btn { flex-direction: column; align-items: center; gap: 5px; width: 100% !important; min-height: 58px !important; padding: 7px 1px !important; border-radius: 12px !important; font-size: 11px; line-height: 1.25; }
+  html.sonic-web-refresh #appContent #appTabBar .app-tab-btn > span { max-width: 100%; }
+  html.sonic-web-refresh #appContent #appTabBar .web-nav-icon { width: 18px; height: 18px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel { padding: 0; gap: 23px; }
+  html.sonic-web-refresh #appContent #swipeHeroTitle { font-size: 29px; }
+  html.sonic-web-refresh #appContent #discoverFiltersBtn { font-size: 11px; padding: 8px 11px; }
+  html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card { grid-template: "art" auto "title" auto / minmax(0,1fr); gap: 22px; padding: 8px 0 20px; min-height: 0; }
+  html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card .swipe-hero-art { width: min(100%,230px); }
+  html.sonic-web-refresh #appContent #topSwipeCard .swipe-hero-copy { text-align: center; }
+  html.sonic-web-refresh #appContent #topSwipeTitle { font-size: 27px; }
+  html.sonic-web-refresh #appContent #topSwipeMeta { font-size: 15px; margin-top: 7px; }
+  html.sonic-web-refresh #appContent #topSwipeCard .swipe-track-signals { justify-content: center; margin-top: 12px; gap: 5px; }
+  html.sonic-web-refresh #appContent #topSwipeCard.is-empty { min-height: 200px; }
+  html.sonic-web-refresh #appContent > .app-tab-panel,
+  html.sonic-web-refresh #appContent #topSwipeCard { scroll-margin-top: 160px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel .swipe-hero-actions { gap: 8px; }
+  html.sonic-web-refresh #appContent .swipe-hero-actions :is(button,.swipe-action-btn) { min-height: 48px; font-size: 13px; padding: 10px 8px; }
+  html.sonic-web-refresh #appContent .library-tools { grid-template-columns: 1fr 1fr; gap: 12px; }
+  html.sonic-web-refresh #appContent .library-tools label:first-child { grid-column: 1/-1; }
+  html.sonic-web-refresh #appContent :is(input,select,textarea) { font-size: 16px; }
+  html.sonic-web-refresh #appContent :is(#profileLibraryTitle,#djDiscoveryTitle,#dailyNewsTitle,#summaryPanelTitle) { font-size: 29px; }
+  html.sonic-web-refresh #appContent .liked-track-item { grid-template-columns: 1fr; gap: 12px; padding: 18px 0; }
+  html.sonic-web-refresh #appContent .liked-track-actions { display: flex; gap: 7px; }
+  html.sonic-web-refresh #appContent .liked-track-actions :is(button,a) { min-height: 44px; font-size: 11px; padding: 8px 11px; }
+  html.sonic-web-refresh #appContent .daily-news-card { padding: 19px; }
+  html.sonic-web-refresh #appContent .user-profile-card { padding: 19px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  html.sonic-web-refresh #appContent :is(.swipe-track-card,.swipe-hero-art,button) { scroll-behavior: auto; }
+  html.sonic-web-refresh #appContent .swipe-preview-pulse span { animation: none !important; }
+}

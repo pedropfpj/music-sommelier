@@ -154,11 +154,43 @@ assert.match(
   "Recommendation events must expose the ranking model version and decision diagnostics"
 );
 
+const anonymousTrackLimitMatch = appSource.match(/const ANONYMOUS_EXPOSURE_TRACK_LIMIT = (\d+);/);
+assert.ok(anonymousTrackLimitMatch, "Anonymous discovery needs a bounded recording-history window");
+const anonymousTrackLimit = Number(anonymousTrackLimitMatch[1]);
+assert.equal(anonymousTrackLimit, 96, "The visitor ledger must span multiple 20-swipe visits");
 assert.match(
   functionSource("rememberAnonymousExposure"),
-  /ledger\.tracks[\s\S]*slice\(-50\)[\s\S]*ledger\.artists[\s\S]*slice\(-20\)[\s\S]*recordGlobalDiscoveryExposure/,
-  "Anonymous discovery must retain 50 tracks, 20 artists, and update global exposure"
+  /ledger\.tracks[\s\S]*slice\(-ANONYMOUS_EXPOSURE_TRACK_LIMIT\)[\s\S]*ledger\.artists[\s\S]*slice\(-20\)[\s\S]*recordGlobalDiscoveryExposure/,
+  "Anonymous discovery must retain the bounded recording window, 20 artists, and update global exposure"
 );
+const exposureLedger = { tracks: [], artists: [] };
+const globalExposures = [];
+let exposureWrites = 0;
+const exposureContext = {
+  ANONYMOUS_EXPOSURE_TRACK_LIMIT: anonymousTrackLimit,
+  anonymousDiscoverySession: () => true,
+  recommendationTrackKey: track => track.song,
+  artistMatchKey: artist => artist,
+  anonymousExposureRecordingKeys: () => [],
+  readAnonymousExposureLedger: () => exposureLedger,
+  persistAnonymousExposureLedger: () => { exposureWrites += 1; },
+  recordGlobalDiscoveryExposure: track => { globalExposures.push(track.song); }
+};
+vm.runInNewContext(`${functionSource("rememberAnonymousExposure")}; this.remember = rememberAnonymousExposure;`, exposureContext);
+for (let index = 0; index < anonymousTrackLimit + 8; index += 1) {
+  exposureContext.remember({ artist: `Artist ${index}`, song: `Track ${index}` });
+}
+assert.equal(exposureLedger.tracks.length, 96, "The ledger must retain 96 recordings after overflow");
+assert.equal(exposureLedger.tracks[0].trackKey, "Track 8", "Only the oldest recording exposures may expire");
+assert.equal(exposureLedger.artists.length, 20, "The separate artist window must remain bounded to 20");
+assert.equal(exposureLedger.artists[0].artistKey, "Artist 84");
+assert.equal(exposureWrites, 104, "Every display must persist its visitor exposure");
+assert.equal(globalExposures.length, 104, "Every display must update global exposure too");
+exposureContext.remember({ artist: "Artist 90", song: "Track 90" });
+assert.equal(exposureLedger.tracks.length, 96, "Revisiting a recording must refresh it without duplicating history");
+assert.equal(exposureLedger.tracks.at(-1).trackKey, "Track 90");
+assert.equal(exposureLedger.artists.length, 20);
+assert.equal(exposureLedger.artists.at(-1).artistKey, "Artist 90");
 assert.match(
   functionSource("anonymousExposurePenalty"),
   /globalExposurePenalty\(track\)/,

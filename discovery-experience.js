@@ -84,7 +84,15 @@
   function mountListeningRoom(doc) {
     const html = doc?.documentElement;
     if (html?.dataset?.webAudience !== "true" || html.dataset.sonicNativeApp === "true" ||
-        html.classList?.contains("sonic-ios-app") || html.classList?.contains("app-store-mode")) return;
+        html.classList?.contains("sonic-ios-app") || html.classList?.contains("app-store-mode") ||
+        root.SONIC_SEARCH_APP_STORE_MODE || root.SONIC_SEARCH_IOS_APP || html.dataset.sonicSimulation === "true" || html.dataset.simulation === "true" ||
+        root.SonicReleaseFlags?.simulation || root.SONIC_SEARCH_SIMULATION ||
+        !/^https?:$/.test(root.location?.protocol || "")) return;
+    try {
+      if (new URLSearchParams(root.location.search).has("iosApp")) return;
+      if (root.Capacitor?.isNativePlatform?.()) return;
+    } catch (_) { return; }
+    if (doc.getElementById("webStylePicker")) return;
     const panel = doc.getElementById("swipeStartPanel");
     const stage = panel?.querySelector(".swipe-start-stage");
     const controls = ["discoverGenreBrowser", "discoverRockShortcuts", "discoverStyleShortcuts"]
@@ -103,7 +111,9 @@
   }
   function mount(adapter) {
     const doc = root.document;
+    root.SonicWebRefresh?.mount();
     mountListeningRoom(doc);
+    root.SonicWebStylePicker?.mount({ ...adapter.stylePicker, language: adapter.language });
     const c = () => copy[adapter.language()] || copy.pt;
     function render() {
       doc.querySelectorAll("[data-experience-copy]").forEach(el => { el.textContent = c()[el.dataset.experienceCopy] || ""; });

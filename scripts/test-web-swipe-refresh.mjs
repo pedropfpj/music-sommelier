@@ -1,0 +1,181 @@
+import assert from "node:assert/strict";
+import fs from "node:fs/promises";
+import { startTestPreviewServer } from "./test-preview-server.mjs";
+
+const pw = await import(process.env.SONIC_PLAYWRIGHT_MODULE || "playwright");
+const [engine = "chromium"] = process.argv.slice(2);
+assert.ok(["chromium", "webkit"].includes(engine));
+const source = process.env.SONIC_SWIPE_APP_SOURCE;
+const app = source ? await fs.readFile(source, "utf8") : null;
+const preview = await startTestPreviewServer();
+const browser = await pw[engine].launch();
+const context = await browser.newContext({ ...pw.devices[engine === "webkit" ? "iPhone 13" : "Pixel 7"], locale: "pt-BR", reducedMotion: "no-preference", serviceWorkers: "block" });
+const page = await context.newPage();
+const errors = [];
+page.on("pageerror", error => errors.push(error.message));
+const pendingCovers = [];
+const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64"><rect width="64" height="64" fill="#319c91"/></svg>';
+await page.route("**/*", async route => {
+  const request = route.request(), url = new URL(request.url());
+  if (url.pathname === "/__swipe_cover/slow.svg") {
+    await new Promise(resolve => pendingCovers.push(resolve));
+    return route.abort().catch(() => {});
+  }
+  if (url.pathname.startsWith("/__swipe_cover/")) return route.fulfill(url.pathname.includes("missing")
+    ? { status: 404, body: "missing" } : { contentType: "image/svg+xml", body: svg });
+  if (url.hostname === "is1-ssl.mzstatic.com") return route.fulfill(url.pathname.includes("600x600")
+    ? { status: 404, body: "fixture high resolution unavailable" } : { contentType: "image/svg+xml", body: svg });
+  if (url.origin !== preview.baseUrl) return route.abort();
+  if (url.pathname.startsWith("/api/")) return route.fulfill({ json: { ok: true, enabled: false, items: [], tracks: [], count: 0 } });
+  if (app && url.pathname === "/app.min.js") return route.fulfill({ contentType: "text/javascript", body: app });
+  return route.continue();
+});
+const report = { engine, fixture: "real local catalog and feedback pipeline; generated cover fixtures; providers offline", checks: [] };
+
+async function pointer(type, pointerId, x, y, extra = {}) {
+  return page.evaluate(({ type, pointerId, x, y, extra }) => {
+    const event = new PointerEvent(type, { bubbles: true, cancelable: true, pointerId, pointerType: "touch", isPrimary: true, button: 0, buttons: type === "pointerup" ? 0 : 1, clientX: x, clientY: y, ...extra });
+    topSwipeCard.dispatchEvent(event);
+    return event.defaultPrevented;
+  }, { type, pointerId, x, y, extra });
+}
+async function history() {
+  return page.evaluate(() => ({ likes: likedTrackHistory.length, passes: dislikedTrackHistory.length, signals: userStats.swipeTrainingSignals }));
+}
+async function present(index = 0, cover = "") {
+  return page.evaluate(({ index, cover }) => {
+    stopPlaybackForFeedbackTransition("swipe_fixture_selection");
+    const eligible = CURATED_FRIENDLY_OPENING_TRACKS.filter(isTrackEligibleForRecommendation);
+    const selected = eligible[index % eligible.length];
+    const track = cover ? { ...selected, coverArtUrl: cover, coverUrl: cover, imageUrl: "", artistImageUrl: "", artistImageSource: "" } : selected;
+    if (!isTrackEligibleForRecommendation(track)) throw new Error(`Fixture track is no longer eligible: ${track?.artist}`);
+    setActiveAppTab("discover");
+    styleEl.value = ""; contextEl.value = ""; energyEl.value = ""; bpmEl.value = ""; vocalsEl.value = "";
+    restoreRecommendationSurfaceSnapshot({ track, prefs: prefsFromManualControls(), discovery: null }, { restartPreview: false });
+    firstRecommendationCompleted = true;
+    return recommendationTrackKey(track);
+  }, { index, cover });
+}
+
+try {
+  await page.goto(`${preview.baseUrl}/?qa=1&lang=pt&recommendation=0`, { waitUntil: "domcontentloaded" });
+  await page.waitForFunction(() => typeof completeSwipeFeedback === "function");
+  for (const selector of ["#privacyEssentialBtn", '#languageScreen [data-lang="pt"]', "#authGuestBtn", "#usageGuideContinueBtn", "#tasteCalibrationSkipBtn"]) {
+    if (await page.locator(selector).isVisible()) await page.locator(selector).click();
+  }
+  await page.locator("html.sonic-web-refresh").waitFor();
+  report.build = await page.evaluate(() => SONIC_APP_BUILD_ID);
+  await present();
+  await page.waitForTimeout(230);
+  const original = await history();
+  assert.match(await page.locator("#topSwipeCard").evaluate(el => getComputedStyle(el).touchAction), /pan-y/);
+
+  await pointer("pointerdown", 11, 90, 250);
+  assert.equal(await page.evaluate(() => swipeDragState.locked), false);
+  assert.equal(await pointer("pointermove", 11, 95, 340), false, "Vertical intent must retain native scrolling");
+  await pointer("pointerup", 11, 95, 340);
+  assert.equal(await page.evaluate(() => swipeDragState), null);
+  assert.deepEqual(await history(), original);
+
+  await pointer("pointerdown", 12, 70, 250);
+  await pointer("pointermove", 12, 175, 255);
+  assert.equal(await page.evaluate(() => swipeDragState.locked), true);
+  assert.notEqual(await page.locator("#topSwipeCard").evaluate(el => getComputedStyle(el).transform), "none");
+  await pointer("pointerup", 99, 190, 255);
+  assert.equal(await page.evaluate(() => swipeDragState.pointerId), 12, "Another pointer cannot finish the primary gesture");
+  await page.locator("#topSwipeCard").press("Escape");
+  await pointer("pointerup", 12, 220, 255);
+  assert.equal(await page.evaluate(() => swipeDragState), null);
+  assert.deepEqual(await history(), original, "Escape must cancel the vote, not only reset its appearance");
+
+  await pointer("pointerdown", 13, 80, 250);
+  await pointer("pointermove", 13, 185, 252);
+  await pointer("pointerdown", 14, 90, 255, { isPrimary: false });
+  await pointer("pointerup", 13, 240, 255);
+  assert.equal(await page.evaluate(() => swipeDragState), null);
+  assert.deepEqual(await history(), original, "Multitouch cancels instead of replacing the active gesture");
+
+  await pointer("pointerdown", 15, 80, 250);
+  await pointer("pointermove", 15, 185, 252);
+  await page.evaluate(() => topSwipeCard.dispatchEvent(new PointerEvent("lostpointercapture", { pointerId: 15, bubbles: true })));
+  await pointer("pointerup", 15, 240, 255);
+  assert.deepEqual(await history(), original);
+
+  await pointer("pointerdown", 16, 80, 250);
+  await pointer("pointermove", 16, 185, 252);
+  await present(1);
+  await pointer("pointerup", 16, 240, 255);
+  assert.deepEqual(await history(), original, "A stale gesture cannot vote on a newly selected recording");
+  report.checks.push("vertical scroll, wrong pointer, Escape, multitouch, lost capture and stale selection preserve feedback");
+
+  const votedKey = await present(0);
+  await page.waitForTimeout(230);
+  await pointer("pointerdown", 17, 60, 250);
+  await pointer("pointermove", 17, 230, 252);
+  const immediate = await page.evaluate(() => {
+    topSwipeCard.dispatchEvent(new PointerEvent("pointerup", { bubbles: true, pointerId: 17, isPrimary: true, pointerType: "touch", clientX: 230, clientY: 252 }));
+    void completeSwipeFeedback("like", topSwipeCard);
+    const ghost = document.querySelector(".web-swipe-exit-ghost");
+    return { busy: swipeFeedbackBusy, ghosts: document.querySelectorAll(".web-swipe-exit-ghost").length, duplicateIds: ghost?.querySelectorAll("[id]").length || 0, inert: ghost?.inert, ghostMedia: ghost?.querySelectorAll("audio,video,iframe").length || 0 };
+  });
+  assert.equal(immediate.ghosts, 1);
+  assert.equal(immediate.inert, true);
+  assert.equal(immediate.duplicateIds, 0);
+  assert.equal(immediate.ghostMedia, 0);
+  await page.waitForFunction(key => recommendationTrackKey(currentRecommendation) !== key && !swipeFeedbackBusy, votedKey, { timeout: 30000 });
+  assert.equal(await page.evaluate(key => likedTrackHistory.filter(row => likedTrackKeyFromEntry(row) === key).length, votedKey), 1);
+  await page.waitForTimeout(450);
+  assert.equal(await page.locator(".web-swipe-exit-ghost, .web-swipe-reaction").count(), 0);
+  report.checks.push("one actual like commits, next actual catalog card arrives, decorative exit is inert and cleaned up");
+
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await present(2);
+  const keyboardBefore = await history();
+  await page.locator("#topSwipeCard").press("Alt+ArrowRight");
+  assert.deepEqual(await history(), keyboardBefore);
+  await page.locator("#topSwipeCard").dispatchEvent("keydown", { key: "ArrowRight", repeat: true });
+  assert.deepEqual(await history(), keyboardBefore);
+  const passKey = await page.evaluate(() => recommendationTrackKey(currentRecommendation));
+  await page.locator("#topSwipeCard").press("ArrowLeft");
+  await page.waitForFunction(key => recommendationTrackKey(currentRecommendation) !== key && !swipeFeedbackBusy, passKey, { timeout: 30000 });
+  assert.equal((await history()).passes, keyboardBefore.passes + 1);
+  assert.equal(await page.locator(".web-swipe-exit-ghost, .web-swipe-reaction").count(), 0);
+  report.checks.push("keyboard vote works, modified/repeated arrows do not vote, reduced motion creates no animated ghost");
+
+  await present(0, `${preview.baseUrl}/__swipe_cover/slow.svg`);
+  await page.waitForFunction(() => topSwipeArtworkRequest?.status === "loading");
+  await page.evaluate(() => { window.oldCoverTrack = currentRecommendation; });
+  await present(1, `${preview.baseUrl}/__swipe_cover/current.svg`);
+  try {
+    await page.waitForFunction(() => topSwipeImage.complete && topSwipeImage.naturalWidth > 0 && !topSwipeImage.classList.contains("hidden"), undefined, { timeout: 8000 });
+  } catch {
+    throw new Error(`Current cover failed: ${JSON.stringify(await page.evaluate(() => ({
+      request: topSwipeArtworkRequest && { status: topSwipeArtworkRequest.status, candidates: topSwipeArtworkRequest.candidates, index: topSwipeArtworkRequest.index, url: topSwipeArtworkRequest.url, sameTrack: topSwipeArtworkRequest.track === currentRecommendation },
+      media: { src: topSwipeImage.getAttribute("src"), complete: topSwipeImage.complete, width: topSwipeImage.naturalWidth, hidden: topSwipeImage.classList.contains("hidden") }
+    })))}`);
+  }
+  const currentCover = await page.locator("#topSwipeImage").getAttribute("src");
+  for (const release of pendingCovers.splice(0)) release();
+  await page.evaluate(() => { renderTopSwipeArtwork(oldCoverTrack); topSwipeImage.dispatchEvent(new Event("error")); });
+  await page.waitForTimeout(100);
+  assert.equal(await page.locator("#topSwipeImage").getAttribute("src"), currentCover);
+  assert.equal(await page.locator("#topSwipeImage").isVisible(), true);
+  await present(2, "https://is1-ssl.mzstatic.com/image/thumb/fixture/100x100bb.jpg");
+  await page.waitForFunction(() => topSwipeArtworkRequest.status === "loaded");
+  assert.match(await page.locator("#topSwipeImage").getAttribute("src"), /100x100bb\.jpg$/, "A valid low-resolution cover remains a cover when the larger resource fails");
+  assert.equal(await page.evaluate(() => topSwipeCard.classList.contains("has-cover-image")), true);
+  assert.equal(await page.evaluate(() => topSwipeArtworkUrl("https://unknown.example/100x100bb.jpg")), "https://unknown.example/100x100bb.jpg");
+  await present(3, `${preview.baseUrl}/__swipe_cover/missing.svg`);
+  await page.waitForFunction(() => topSwipeArtworkRequest.status === "unavailable");
+  assert.equal(await page.locator("#topSwipeFallback").isVisible(), true);
+  assert.equal(await page.locator("#topSwipeImage").isVisible(), false);
+  report.checks.push("late cover failure cannot replace current cover; Apple size fallback preserves identity; missing cover is truthful");
+  assert.deepEqual(errors, []);
+  const out = new URL(`../.vercel/visual-refresh-20261209/swipe-${engine}.json`, import.meta.url);
+  await fs.mkdir(new URL(".", out), { recursive: true });
+  await fs.writeFile(out, JSON.stringify(report, null, 2));
+  console.log(JSON.stringify(report));
+} finally {
+  for (const release of pendingCovers.splice(0)) release();
+  await context.close(); await browser.close(); await preview.stop();
+}
