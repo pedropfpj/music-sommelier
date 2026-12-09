@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "releaseDate": "2026-12-09",
+  "appBuild": "20261209graphite3",
+  "stylesheetRevision": "20261209graphite3b",
+  "audioCampaignCommit": "9104441114fa95d4dcebbb529b82a96d52b9bf59",
+  "populatedActionFixCommit": "26606fc1f9da76ce0eb12378d1f7c14bc2058dfc",
+  "uiFixtures": {
+    "browsers": {
+      "chromium": {
+        "navigationLayouts": 75,
+        "populatedCardLayouts": 15,
+        "errors": 0,
+        "missingAssets": 0,
+        "reportSha256": "b0cab7d6c89e2afca1fc8c0815154acf9351e0765cff1c842ba04b967cfd9aef"
+      },
+      "webkit": {
+        "navigationLayouts": 75,
+        "populatedCardLayouts": 15,
+        "errors": 0,
+        "missingAssets": 0,
+        "reportSha256": "2e2e796d5d96088c160f0ef274e372fc31c147703b165693473d5a7795e33428"
+      }
+    },
+    "widths": [
+      320,
+      393,
+      768,
+      844,
+      1440
+    ],
+    "landscapeViewport": [
+      844,
+      390
+    ],
+    "languages": [
+      "pt",
+      "en",
+      "es"
+    ],
+    "minimumTouchTargetPx": 44,
+    "actualCatalogStyles": 180,
+    "groups": 8,
+    "note": "Provider APIs are offline fixtures; these checks prove layout and interaction, not music playback."
+  },
+  "fullAudioCampaign": {
+    "engine": "Playwright WebKit",
+    "device": "iPhone 13 emulation",
+    "physicalPhoneTested": false,
+    "exercised": 180,
+    "accepted": 117,
+    "unconfirmed": 63,
+    "audioAcceptancePassed": false,
+    "minimumPlayedSeconds": 1,
+    "firstAttemptsPreserved": true,
+    "classification": {
+      "native_ready_paused_before_1s_cause_undetermined": 52,
+      "iframe_total_ge_1s_but_strict_delta_or_live_criteria_failed": 8,
+      "other_unaccepted_progress": 2,
+      "no_iframe_media_observed": 1
+    },
+    "matchingCoversDecoded": 161,
+    "imagesNotDecodedWithinObservation": 19,
+    "artistPortraitsSelected": 0,
+    "javaScriptErrors": 0,
+    "integrityErrors": 0,
+    "webAssetsCheckedBeforeAndAfter": 32,
+    "catalogJsonCheckedBeforeAndAfter": 211,
+    "unconfirmedStyles": [
+      {
+        "style": "ambient",
+        "label": "Ambient",
+        "artist": "A Winged Victory For The Sullen",
+        "title": "Atomos VIII",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "balearic_trance",
+        "label": "Balearic Trance",
+        "artist": "Salt Tank",
+        "title": "Afterhours",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "ballroom_vogue_beats",
+        "label": "Ballroom / Vogue Beats",
+        "artist": "Byrell The Great",
+        "title": "Akasha's Tears",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "bassline",
+        "label": "Bassline",
+        "artist": "NOTION",
+        "title": "Real (feat. Cecelia) [VIP Mix]",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "batida",
+        "label": "Batida",
+        "artist": "WULFFLUW XCIV",
+        "title": "TBT Batida | 140BPM",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "breakcore",
+        "label": "Breakcore",
+        "artist": "Igorrr",
+        "title": "Nervous Waltz",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "chicago_house",
+        "label": "Chicago House",
+        "artist": "Farley Jackmaster Funk",
+        "title": "Jack the Bass (Gettoblaster Remix)",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "chillout",
+        "label": "Chillout",
+        "artist": "Igaxx",
+        "title": "Something Like Astral",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "classic_rock",
+        "label": "Rock clássico",
+        "artist": "Cheap Trick",
+        "title": "Taxman, Mr. Thief",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "complextro",
+        "label": "Complextro",
+        "artist": "Savant",
+        "title": "Splinter",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "dark_experimental",
+        "label": "Dark Experimental",
+        "artist": "Audiosyntax",
+        "title": "Bash Totem",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "dark_progressive",
+        "label": "PROG DARK / Dark Progressive",
+        "artist": "Sensient",
+        "title": "Something Not Nothing",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "darkstep",
+        "label": "Darkstep",
+        "artist": "Katharsys",
+        "title": "The Scraper",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "darkwave",
+        "label": "Dark Wave",
+        "artist": "Echo & The Bunnymen",
+        "title": "The Killing Moon",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "deconstructed_club",
+        "label": "Deconstructed Club",
+        "artist": "Eartheater",
+        "title": "Crown Jewel",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "downtempo",
+        "label": "Downtempo",
+        "artist": "Bonobo",
+        "title": "Kiara",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "drum_and_bass",
+        "label": "Drum and Bass",
+        "artist": "Nero's Day At Disneyland",
+        "title": "Perfect Branded Experiences",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "ebm",
+        "label": "EBM / Industrial Body Music",
+        "artist": "Parissior",
+        "title": "Human Control",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "edm",
+        "label": "EDM / Festival Electronic",
+        "artist": "Calvin Harris",
+        "title": "Summer",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "florida_breaks",
+        "label": "Florida Breaks",
+        "artist": "Dynamix II",
+        "title": "Ignition (Remix) [V2.0]",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "freeform",
+        "label": "Freeform Psy",
+        "artist": "Mubali",
+        "title": "180 WestPsy Fall 2021 V1",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "french_house",
+        "label": "French House / Filter House",
+        "artist": "interlectra",
+        "title": "Need Your Love (Extended Mix)",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "frenchcore",
+        "label": "Frenchcore",
+        "artist": "Dr. Peacock",
+        "title": "Trip to Holland",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "funky_house",
+        "label": "Funky House",
+        "artist": "Seamus Haji",
+        "title": "Boogie 2nite",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "futurepop",
+        "label": "Futurepop",
+        "artist": "Icon of Coil",
+        "title": "Floorkiller",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "gabber",
+        "label": "Gabber",
+        "artist": "DJ MAD DOG",
+        "title": "Not my tempo",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "garage_house",
+        "label": "Garage House",
+        "artist": "MK",
+        "title": "Burning (Vibe Mix Edit)",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "ghetto_house",
+        "label": "Ghetto House",
+        "artist": "DJ Slugo",
+        "title": "Godzilla (114799)",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "hard_dance",
+        "label": "Hard Dance",
+        "artist": "Rob Tissera",
+        "title": "Burning (feat. Guyver)",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "hard_rock",
+        "label": "Hard Rock",
+        "artist": "Twisted Sister",
+        "title": "We're Not Gonna Take It",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "hardstep",
+        "label": "Hardstep",
+        "artist": "Dom & Roland",
+        "title": "Outcast",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "hi_nrg",
+        "label": "Hi-NRG",
+        "artist": "Hazell Dean",
+        "title": "Searching (I Got to Find a Man)",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "hi_tech",
+        "label": "Hi-Tech",
+        "artist": "Crazy Astronaut",
+        "title": "Daydrmz",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "hypnotic_techno",
+        "label": "Hypnotic Techno",
+        "artist": "Feral",
+        "title": "Mind Garden",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "industrial_dance",
+        "label": "Industrial Dance",
+        "artist": "Front Line Assembly",
+        "title": "Millennium",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "italo_disco",
+        "label": "Italo Disco",
+        "artist": "P. Lion",
+        "title": "Under the Moon",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "jump_up",
+        "label": "Jump Up",
+        "artist": "Bou & MC Spyda",
+        "title": "Magic Carpet",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "jungle",
+        "label": "Jungle",
+        "artist": "Ray Keith",
+        "title": "The Dubplate (Final Plate)",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "kosmische_musik",
+        "label": "Kosmische Musik",
+        "artist": "NEU!",
+        "title": "Isi",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "kuduro_eletronico",
+        "label": "Kuduro Eletronico",
+        "artist": "Titica",
+        "title": "Waya",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "latin_house",
+        "label": "Latin House",
+        "artist": "Sllash & Doppe",
+        "title": "Cruel Summer",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "liquid_dnb",
+        "label": "Liquid DnB",
+        "artist": "Hybrid Minds",
+        "title": "Touch",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "makina",
+        "label": "Makina",
+        "artist": "Sistema 3",
+        "title": "Liste Jp",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "microhouse",
+        "label": "Microhouse",
+        "artist": "Jan Jelinek",
+        "title": "Them, Their",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "minimal_techno",
+        "label": "Minimal Techno",
+        "artist": "Plastikman",
+        "title": "Spastik",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "nu_skool_breaks",
+        "label": "Nu Skool Breaks",
+        "artist": "Freestylers",
+        "title": "Drop the Boom",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "progressive_edm",
+        "label": "Progressive EDM",
+        "artist": "Almero",
+        "title": "Almost Love",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "psychedelic_rock",
+        "label": "Rock psicodélico",
+        "artist": "The Rolling Stones",
+        "title": "2000 Light Years from Home (Mono)",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "psytrance",
+        "label": "Psytrance",
+        "artist": "Infected Mushroom",
+        "title": "Becoming Insane",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "rawstyle",
+        "label": "Rawstyle",
+        "artist": "Warface",
+        "title": "FTP",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "retrowave",
+        "label": "Retrowave",
+        "artist": "The Midnight",
+        "title": "Summer's Ending Soon",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "schranz",
+        "label": "Schranz",
+        "artist": "SOLYD",
+        "title": "Aftermath",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "shangaan_electro",
+        "label": "Shangaan Electro",
+        "artist": "Foster Manganyi",
+        "title": "Ndzi Teke Riendzo — I'm Taking a Journey",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "singeli",
+        "label": "Singeli",
+        "artist": "DJ Travella",
+        "title": "London Jomon Beat",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "speedcore",
+        "label": "Speedcore",
+        "artist": "M1dy",
+        "title": "Face Is",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "trance_uplifting",
+        "label": "Uplifting Trance",
+        "artist": "beansclub",
+        "title": "time of my life",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "tribal_house",
+        "label": "Tribal House",
+        "artist": "Tom Stephan",
+        "title": "Fire (feat. Celeda) [Pablo Ceballos Drumatika Remix]",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "tribal_techno",
+        "label": "Tribal Techno",
+        "artist": "Marco Lenzi",
+        "title": "Taboo",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "trip_hop",
+        "label": "Trip Hop",
+        "artist": "Portishead",
+        "title": "Sour Times",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "tropical_house",
+        "label": "Tropical House",
+        "artist": "Sam Feldt",
+        "title": "Stronger (feat. Kesha)",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "uk_bass",
+        "label": "UK Bass",
+        "artist": "Batu",
+        "title": "the fifth",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "uk_hardcore",
+        "label": "UK Hardcore",
+        "artist": "Dougal & Gammer",
+        "title": "Kryptonite (feat. Jenna)",
+        "reason": "exact_result_audio_did_not_advance"
+      },
+      {
+        "style": "wonky",
+        "label": "Wonky",
+        "artist": "Dabrye",
+        "title": "Air (feat. DOOM)",
+        "reason": "exact_result_audio_did_not_advance"
+      }
+    ],
+    "caveat": "Coverage exercised is not 180 audio approvals. Interruption causes remain undetermined; one identical Apple preview also paused in isolated minimal HTML without Sonic code."
+  },
+  "additionalRealMediaChecks": {
+    "preCssChrome": {
+      "exercised": 4,
+      "audioAccepted": 1,
+      "coversDecoded": 4
+    },
+    "preCssWebKit": {
+      "exercised": 4,
+      "audioAccepted": 2,
+      "coversDecoded": 4
+    },
+    "postCss": {
+      "visualCases": 2,
+      "realCoversDecoded": 2,
+      "actionLayoutsWithoutOverlap": 2,
+      "audioAccepted": 1,
+      "evidence": "css3b-focused-summary.json"
+    }
+  },
+  "postCampaignVisualFix": {
+    "publicFilesChanged": [
+      "index.html",
+      "web-visual-refresh.css"
+    ],
+    "javascriptAndPlaybackAssetsUnchanged": true,
+    "engineHashes": {
+      "app.js": "24a2bd10c56d3e7a36082d002c5d34c8e0e68970f44a7183bd064a4b5499635b",
+      "app.min.js": "7b6fc0dfddb6f0f3df0b2c0c16baf2b6c9dd1446000d9f20c95545b23c5482d9",
+      "catalog-runtime.min.js": "5a2b625e087d6b1a06523719997fa158940787de0fc1468d68e665dd3eb23b21",
+      "styles.min.css": "fac25b3713d964f19fb9d54933262980fb74a121999ec7a51abcf0c93cdbe2b9",
+      "discovery-experience.js": "6f8f34c89bdd904619709083fb1ef22b3a31f3b9182dc616948812c1bbf7a3de",
+      "discovery-experience.css": "c464d4dd459fa4801a88b96f29d10fd38b3c2903156096830964828acf033a43",
+      "web-style-picker.js": "7192ffbfc80c8644f90dc08c72c6b028e644d0bbda955b77fc385f6565cd65b9",
+      "web-style-picker.css": "e52afea424d7b59c53684719c5de9e78004530e5570aa34f26358a705626c75f",
+      "web-swipe.css": "258428aceea15c2802cc13bedb3513ec4359189f666ffe1d149c68e7c555adea",
+      "web-visual-refresh.js": "6f98c8b4d23f7cb44ef9a0a5af64f03116846de878711f5f0d304731acb52f30"
+    },
+    "note": "The 180-style campaign preceded this CSS-only action-grid correction. New populated-layout checks and focused real-cover/playback checks are recorded separately."
+  },
+  "productionUiSmoke": {
+    "commit": "26606fc1f9da76ce0eb12378d1f7c14bc2058dfc",
+    "cases": 4,
+    "navigationClicks": 20,
+    "javaScriptErrors": 0,
+    "localAssetErrors": 0,
+    "horizontalOverflow": false,
+    "realNewsFeedHttpStatus": 200,
+    "newsCardsPerCase": 8,
+    "browsers": [
+      "Chromium",
+      "WebKit"
+    ],
+    "widths": [
+      1440,
+      393
+    ],
+    "note": "Actual public Guest UI and backend news feed; no fake data, account writes or music-playback claim. Three rate-limited search endpoints stayed paused."
+  },
+  "evidenceSha256": {
+    "final3-180-webkit-first-pass.json": "e0b82d4d919a27b65531e69408287ce4ade524374b0a46484b57971489804f63",
+    "final3-audio-cover-summary.json": "5a8d69db7cf81366c7d69dce96b52331c47ca8422fa6f318e5dfe2b8fe8ffef8",
+    "final3-campaign-provenance.json": "3403f887bfa063e08057f74ae34e2f93e3989c4ccf055a501bbffb098f303623",
+    "direct-apple-webkit-isolation.json": "264f42faf03e0fc465f6c122332187f3f4c8edb275c18d6167bd87339d34f4c1",
+    "css3b-focused-summary.json": "38cb0e700ad0a9c64cc41eb6ae57dae943299b18771dcea3eb09e9d44f032326",
+    "production-assets-26606fc1.json": "51dc1b3e484f33d2726f54935a0231a802125a4310807a59ca4772c94d3139c0",
+    "production-smoke/26606fc1f9da-2026-12-09T07-22-39-457Z/summary.json": "462ffe33c4c0dad980d7ad209e62641bf84f3dcb6a3b04e7b80e107ef1763081"
+  },
+  "limits": [
+    "No claim of complete Chromium 180-style audio acceptance.",
+    "Cellphone coverage uses browser/device emulation; a physical phone result has not been supplied.",
+    "Lookup endpoints paused after rate limits were not reset and identities were not rotated.",
+    "Reports preserve unconfirmed playback; loaded media, total iframe progress or a cover alone do not substitute for accepted audio evidence."
+  ]
+}
