@@ -5070,7 +5070,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261209mobile4";
+const SONIC_APP_BUILD_ID = "20261209touch1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -60060,6 +60060,10 @@ function finishSwipePointer(event, canceled = false) {
   const { element, pointerId, startX, startY, startedAt } = state;
   if (!element) return;
   if (event && pointerId !== event.pointerId) return;
+  // Touch starts with implicit capture on the touched child (cover/title).
+  // Transferring capture to the card emits a bubbling loss from that child;
+  // the card still owns the pointer, so this is not a canceled swipe.
+  if (event?.type === "lostpointercapture" && event.target !== element && element.hasPointerCapture?.(pointerId)) return;
   const dx = event ? event.clientX - startX : Number(swipeDragState.dx || 0);
   const dy = event ? event.clientY - startY : Number(swipeDragState.dy || 0);
   const elapsedMs = Math.max(1, (typeof performance !== "undefined" ? performance.now() : Date.now()) - startedAt);
