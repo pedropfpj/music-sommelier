@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "kind": "prepublication-automatic-style-preview-validation",
+  "kind": "automatic-style-preview-release-validation",
   "recordedAt": "2026-12-10T21:04:21.252929+00:00",
   "build": "20261210all2042",
   "status": {
     "integratedWebKit": "passed",
-    "finalSafari": "pending",
-    "publication": "pending",
-    "publishedCommit": null
+    "finalSafari": "passed_on_iOS_Simulator",
+    "publication": "ready",
+    "publishedCommit": "1f472ea6d27b946e450ad7d142b0b2a212a54ddf"
   },
   "candidate": {
     "parentCommit": "36aa6da4e06c593e1a4e96858a77c6f2b41117b6",
@@ -18,7 +18,8 @@
     },
     "frozenInputs": 443,
     "appSourceSha256": "2ca2a845669742fc52e4c1e2f5a299c55e8fdde1d2e3f295a40ea85732a18ad1",
-    "bundleSha256": "2687872aaebed0e70521dd5098812810f7724bf9e833e2f8c411a8d3bb90059c"
+    "bundleSha256": "2687872aaebed0e70521dd5098812810f7724bf9e833e2f8c411a8d3bb90059c",
+    "scope": "Historical prepublication working-tree candidate used by the277WebKit campaign; parentCommit is not the later publication commit."
   },
   "catalogAddition": {
     "targetStyles": 37,
@@ -118,7 +119,8 @@
       "lockRemoved": true
     },
     "harnessSha256": "6189d154e32aae07f22fa1926a4b64b44c4d6e38ce61c1dd5c7ea8e10d9b4a69",
-    "planSha256": "a1f925639a90cf2c666baac925f53f1486c52bf9d12bcced049fb18a74ef2e76"
+    "planSha256": "a1f925639a90cf2c666baac925f53f1486c52bf9d12bcced049fb18a74ef2e76",
+    "executionPhase": "prepublication loopback candidate; preserved as the original campaign"
   },
   "offlineCapability": {
     "receipt": {
@@ -216,6 +218,96 @@
     "notUnlimitedArtistOrRecordingMemory": true,
     "noAcousticRecognitionOrCrossProviderIDEquivalence": true,
     "physicalIPhoneVerifiedByTheseReceipts": false,
-    "finalNativeSafariAndPublicationResultsRemainPending": true
+    "finalNativeSafariAndPublicationResultsRemainPending": false
+  },
+  "finalizedAt": "2026-12-10T21:14:46.917442+00:00",
+  "publication": {
+    "origin": "https://sonicsearch.app",
+    "codeCommit": "1f472ea6d27b946e450ad7d142b0b2a212a54ddf",
+    "deploymentId": "dpl_YHP8Km7Rc99fsmHRHvbyGRvkNXj2",
+    "target": "production",
+    "state": "READY",
+    "assets": {
+      "file": ".vercel/complete-204-20261210/published-all2042-assets.json",
+      "sha256": "5e3969d07440fd33e42734d160c75a0fc801e2a736b3b6c17eb35e9f3f2405f0"
+    },
+    "verifiedPublicFiles": {
+      "expected": 443,
+      "requested": 443,
+      "matched": 443,
+      "mismatched": 0,
+      "notRequested": 0,
+      "statusCounts": {
+        "200": 443
+      }
+    },
+    "candidateFilesUnchanged": true
+  },
+  "nativeSafari": {
+    "receipt": {
+      "file": ".vercel/complete-204-20261210/native-coverage204-final-parse.json",
+      "sha256": "d661021224c7d56c7dfe50d0e049a9a9e36a791d76e614175c5a481144a6ebac"
+    },
+    "process": {
+      "file": ".vercel/complete-204-20261210/xctest-coverage204/native-coverage204-process.json",
+      "sha256": "bf8b394ccf814bb6d28fd557c2e7132680a45972d428f9fc294f588df4878316"
+    },
+    "rawLog": {
+      "file": ".vercel/complete-204-20261210/xctest-coverage204/native-coverage204.log",
+      "sha256": "379cd44a667c69c0c5922b6c8411ae21006e26dbd1e082e75d30860ccf36ddd4"
+    },
+    "testedCodeCommit": "1f472ea6d27b946e450ad7d142b0b2a212a54ddf",
+    "build": "20261210all2042",
+    "targetSimulator": "18FF404A-738A-4751-95E7-45F7037248E0",
+    "physicalDevice": false,
+    "counts": {
+      "completedDecisions": 20,
+      "confirmedAudioUi": 21,
+      "currentCards": 21,
+      "uniqueArtistTitlePairs": 21,
+      "uniqueFullArtistCredits": 21,
+      "nativeDrags": 10,
+      "nativeTaps": 10,
+      "coverDrags": 5,
+      "titleDrags": 5,
+      "priorRoster": 64
+    },
+    "verdicts": {
+      "nativeEvidenceComplete": true,
+      "nativeAudioUiPassed": true,
+      "pairNoRepeatPassed": true,
+      "fullArtistCreditNoRepeatPassed": true,
+      "viewportPreserved": true
+    },
+    "viewport": {
+      "initialPanDistance": 130,
+      "betweenStepHelperPans": 0,
+      "maxAbsObservedDrift": 0,
+      "tolerance": 2
+    },
+    "duplicates": {
+      "withinRunPairs": [],
+      "withinRunFullArtistCredits": [],
+      "priorRosterPairs": [],
+      "priorRosterFullArtistCredits": []
+    },
+    "minimumElapsedUiAdvanceSeconds": 1,
+    "extraPlayAfterFeedback": false,
+    "historyReset": false,
+    "exitCode": 0,
+    "timeout": false,
+    "testDurationSeconds": 230.105,
+    "simulatorShutdown": {
+      "exitCode": 0,
+      "stderr": ""
+    },
+    "lockRemoved": true,
+    "limitations": [
+      "Native Safari accessibility elapsed counter advances>=1s with scoped Pausar and app Tocando; not PCM capture or sourceURL/providerID/volume ownership evidence.",
+      "No app JavaScript/state injection is inferred from this parser. Process/public-asset provenance and complementary source-bound browser receipts must be reviewed separately.",
+      "Native XCTest input log proves test commands and outcomes; no hardware claim without the actual target/process receipt. A Simulator is not a physical iPhone.",
+      "Artist comparisons use full nominal display credits, not participant/alias/natural-person resolution.",
+      "Card geometry drift is measured; this is not frame-rate, animation smoothness, dropped-frame or audible-gap measurement."
+    ]
   }
 }

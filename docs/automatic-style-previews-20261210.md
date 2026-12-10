@@ -1,10 +1,10 @@
 # Prévias automáticas por estilo — 10/12/2026
 
-**Status: validação integrada WebKit aprovada; Safari final e publicação pendentes.**
+**Status: publicado; validações WebKit e Safari no simulador aprovadas.**
 
 ## Escopo
 
-A atualização acrescenta **398 gravações identificadas na Apple em 37 estilos anteriormente sem candidato direto conhecido**. São IDs Apple, créditos, títulos integrais, versões, capas e URLs oficiais vinculados aos metadados capturados. As uniões preservam **168 registros e provas anteriores**, totalizando 566 entradas nesses 37 pacotes.
+A atualização acrescenta **398 gravações identificadas na Apple em 37 estilos anteriormente sem candidato direto conhecido**. Créditos e fontes permanecem vinculados aos metadados. As uniões preservam **168 registros e provas anteriores**, totalizando 566 entradas nesses 37 pacotes.
 
 A classificação usa provas distintas, explicitadas por gravação:
 
@@ -23,14 +23,16 @@ A colisão Wave/Hardwave preserva a edição Apple de Wave em sua própria parti
 
 A variedade é finita: Morning contém **nove gravações de três grupos de artistas**; Baile Funk permite 11 conjuntos de participantes frescos; Hi-Tech permite sete ou oito conforme a ordem das colaborações. O lote automático novo de Hardgroove tem dois artistas. No censo anterior, **73 outros estilos fora desses 37** tinham somente um ou dois artistas automáticos. Capacidade de reprodução em 204 estilos não estabelece múltiplos artistas em cada estilo nem memória ilimitada.
 
-## Evidência e pendências
+## Evidência e publicação
 
-**398/398 candidatos passaram** HTTP, decode integral AAC/PCM e WebKit móvel com pelo menos três segundos de avanço, com gesto por candidato.
+**398/398 passaram** HTTP/decode AAC/PCM e WebKit móvel, com três segundos de avanço e gesto por candidato.
 
-**Campanha integrada aprovada:** 204 estilos, 277 áudios e 73 decisões de curtir/passar, com fonte automática vinculada ao cartão e pelo menos três segundos de avanço nativo. Houve zero duplicações nos streams testados, erros JavaScript/assets, HTTP 429 ou alterações de fonte; navegador, servidor e lock encerraram corretamente. Cada estilo usou guest novo; foram três gravações em 36 estilos novos, duas em Hardgroove e uma nos outros 167.
+**Campanha WebKit integrada:** 204 estilos, 277 áudios e 73 decisões aprovados, com fonte vinculada ao cartão e avanço nativo mínimo de três segundos. Zero duplicações nos streams, erros JavaScript/assets, HTTP 429 ou alterações de fonte; cleanup concluído. Cada estilo usou guest novo: três gravações em 36 estilos novos, duas em Hardgroove e uma nos outros 167.
 
-O censo offline registra 9045 entradas elegíveis e 3215 com capacidade automática nos 204 estilos. A integração dos 37 pacotes preservou 398 registros novos e 168 anteriores, completando 390 entregas finitas por estilo com exclusão de artistas; esse total não representa pessoas globalmente distintas.
+O censo offline registra 9045 entradas elegíveis e 3215 com capacidade automática nos 204 estilos. A integração dos 37 pacotes preservou 398 registros novos e 168 anteriores, completando 390 entregas finitas por estilo; esse total não representa pessoas globalmente distintas.
 
-A auditoria dos 398 encontrou IDs únicos e nenhuma repetição de artista+título entre estilos. A correção dos participantes importou 278 relações declaradas e preservou 16 anteriores; 67 controles e 37 materializações offline comprovaram cinco remixadores no histórico e nas exclusões.
+A auditoria dos 398 encontrou IDs únicos e nenhuma repetição de artista+título entre estilos. A correção importou 278 relações de participantes, preservando 16 anteriores; 67 controles e 37 materializações offline comprovaram cinco remixadores no histórico e nas exclusões.
 
-Recibos, hashes e falhas anteriores preservadas estão no [resumo de validação](automatic-style-previews-20261210-validation.json). O Safari final e a publicação ainda estão pendentes.
+**Safari nativo após publicação (simulador/XCTest):** 20 decisões — dez arrastos e dez toques — e 21 cartões com avanço do relógio da prévia, sem Play extra. Os 21 créditos visíveis foram únicos, sem sobreposição com os 64 anteriores, rolagem auxiliar entre decisões ou deslocamento observado do cartão. O teste terminou em 230,105 segundos; simulador e lock encerrados. A evidência nativa verifica o fluxo e o avanço do contador, sem comprovar providerID, PCM, FPS ou iPhone físico.
+
+O build `20261210all2042`, commit `1f472ea6`, foi publicado: **443/443 arquivos** canônicos corresponderam aos hashes congelados. Recibos, escopos e falhas anteriores preservadas estão no [resumo de validação](automatic-style-previews-20261210-validation.json).
