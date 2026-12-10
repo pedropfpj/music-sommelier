@@ -1,0 +1,1918 @@
+{
+  "version": 1,
+  "style": "jackin_house",
+  "checkedAt": "2026-12-10T19:53:04.029Z",
+  "records": [
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Ivan Kay",
+        "song": "Smile....Musica",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/62/34/ac6234c7-201a-54f8-d3e8-0e0d1e8af03d/mzaf_3757103801699405955.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2013-03-31",
+        "duration_sec": "390",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/smile-musica/1531649348?i=1531649349&uo=4",
+        "recording_id": "apple_music:1531649349",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Ivan Kay",
+        "song": "Smile....Musica",
+        "recordingId": "apple_music:1531649349",
+        "provider": "apple_music",
+        "appleTrackId": "1531649349",
+        "artistExternalId": "365337512",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/62/34/ac6234c7-201a-54f8-d3e8-0e0d1e8af03d/mzaf_3757103801699405955.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/smile-musica/1531649348?i=1531649349&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[1]",
+          "trackNumber": 1,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[1]",
+          "fullArtist": "Ivan Kay",
+          "title": "Smile....Musica",
+          "durationSeconds": 390,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ivan Kay"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:10.499Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/62/34/ac6234c7-201a-54f8-d3e8-0e0d1e8af03d/mzaf_3757103801699405955.plus.aac.p.m4a",
+          "contentLength": "1046541",
+          "bytes": 1046541,
+          "sha256": "72c7d767c9b14474b5944bcec32aadb39b61a65e9f5e00493053f494661aaa69",
+          "checkedAt": "2026-12-10T19:52:12.797Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.016871,
+            "decodedBytes": 5299072
+          },
+          "elapsedMs": 2299
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1977678876746736,
+          "checkedAt": "2026-12-10T19:52:22.610Z",
+          "recordingId": "apple_music:1531649349",
+          "artist": "Ivan Kay",
+          "song": "Smile....Musica",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/62/34/ac6234c7-201a-54f8-d3e8-0e0d1e8af03d/mzaf_3757103801699405955.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "85f249c2ed4edb475d78183f6b368a054a38ed9eb7d3057339a8bcef39710a86"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:365337512",
+          "ivan kay"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Disco Ball'z",
+        "song": "Pumpin Back",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/94/ba/0b94ba5b-5fc7-cc15-4f54-4b82714b21be/mzaf_9285879883355042516.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2013-12-13",
+        "duration_sec": "409.913",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/pumpin-back/1531649348?i=1531649350&uo=4",
+        "recording_id": "apple_music:1531649350",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Disco Ball'z",
+        "song": "Pumpin Back",
+        "recordingId": "apple_music:1531649350",
+        "provider": "apple_music",
+        "appleTrackId": "1531649350",
+        "artistExternalId": "486444807",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/94/ba/0b94ba5b-5fc7-cc15-4f54-4b82714b21be/mzaf_9285879883355042516.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/pumpin-back/1531649348?i=1531649350&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[2]",
+          "trackNumber": 2,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[2]",
+          "fullArtist": "Disco Ball'z",
+          "title": "Pumpin Back",
+          "durationSeconds": 409.913,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Disco Ball'z"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:10.507Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/94/ba/0b94ba5b-5fc7-cc15-4f54-4b82714b21be/mzaf_9285879883355042516.plus.aac.p.m4a",
+          "contentLength": "980671",
+          "bytes": 980671,
+          "sha256": "ba2cc698c27bee169cc954ee61cc543c7c77938c0bd79778e40a3da371a53145",
+          "checkedAt": "2026-12-10T19:52:11.696Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.016871,
+            "decodedBytes": 5299072
+          },
+          "elapsedMs": 1190
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1181637603234544,
+          "checkedAt": "2026-12-10T19:52:26.364Z",
+          "recordingId": "apple_music:1531649350",
+          "artist": "Disco Ball'z",
+          "song": "Pumpin Back",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/94/ba/0b94ba5b-5fc7-cc15-4f54-4b82714b21be/mzaf_9285879883355042516.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "489d4c25c50e77b4ddf8bde44fcb81561cb9304129582da7cd39e4e613da7cf1"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:486444807",
+          "disco ballz"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Frog",
+        "song": "Saxo",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/58/17/0b581749-26f7-97af-28d8-2fe44d1adc13/mzaf_7354929603889705938.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2020-06-19",
+        "duration_sec": "286.452",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/saxo/1531649348?i=1531649351&uo=4",
+        "recording_id": "apple_music:1531649351",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Frog",
+        "song": "Saxo",
+        "recordingId": "apple_music:1531649351",
+        "provider": "apple_music",
+        "appleTrackId": "1531649351",
+        "artistExternalId": "1044372384",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/58/17/0b581749-26f7-97af-28d8-2fe44d1adc13/mzaf_7354929603889705938.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/saxo/1531649348?i=1531649351&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[3]",
+          "trackNumber": 3,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[3]",
+          "fullArtist": "Frog",
+          "title": "Saxo",
+          "durationSeconds": 286.452,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frog"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:10.507Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/58/17/0b581749-26f7-97af-28d8-2fe44d1adc13/mzaf_7354929603889705938.plus.aac.p.m4a",
+          "contentLength": "993561",
+          "bytes": 993561,
+          "sha256": "480218c2ab2bccefb046b1b67aaf924ec3177c0a240c5b5474b49e1fcd2fdbe6",
+          "checkedAt": "2026-12-10T19:52:12.774Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.016871,
+            "decodedBytes": 5299072
+          },
+          "elapsedMs": 2268
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.2013504683251757,
+          "checkedAt": "2026-12-10T19:52:30.117Z",
+          "recordingId": "apple_music:1531649351",
+          "artist": "Frog",
+          "song": "Saxo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/58/17/0b581749-26f7-97af-28d8-2fe44d1adc13/mzaf_7354929603889705938.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "a66de6aac7fea58eaca9b6793be92765768e8e3a06e2bbbca95224cc8f92946e"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1044372384",
+          "frog"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Franchino Dj",
+        "song": "Tribal Jamaica Beach",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/4b/8b/e34b8bac-bc76-7e3f-30c8-abb347955aad/mzaf_17453981095631699214.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2013-12-18",
+        "duration_sec": "286.875",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/tribal-jamaica-beach/1531649348?i=1531649352&uo=4",
+        "recording_id": "apple_music:1531649352",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Franchino Dj",
+        "song": "Tribal Jamaica Beach",
+        "recordingId": "apple_music:1531649352",
+        "provider": "apple_music",
+        "appleTrackId": "1531649352",
+        "artistExternalId": "756195690",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/4b/8b/e34b8bac-bc76-7e3f-30c8-abb347955aad/mzaf_17453981095631699214.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/tribal-jamaica-beach/1531649348?i=1531649352&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[4]",
+          "trackNumber": 4,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[4]",
+          "fullArtist": "Franchino Dj",
+          "title": "Tribal Jamaica Beach",
+          "durationSeconds": 286.875,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Franchino Dj"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:11.698Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/4b/8b/e34b8bac-bc76-7e3f-30c8-abb347955aad/mzaf_17453981095631699214.plus.aac.p.m4a",
+          "contentLength": "1077036",
+          "bytes": 1077036,
+          "sha256": "d82acaeaffd4e4ee83e6330d904a83e04f2f2470d43e469003106b627b78b011",
+          "checkedAt": "2026-12-10T19:52:12.801Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.000998,
+            "decodedBytes": 5296272
+          },
+          "elapsedMs": 1103
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.12167616566965,
+          "checkedAt": "2026-12-10T19:52:33.875Z",
+          "recordingId": "apple_music:1531649352",
+          "artist": "Franchino Dj",
+          "song": "Tribal Jamaica Beach",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/4b/8b/e34b8bac-bc76-7e3f-30c8-abb347955aad/mzaf_17453981095631699214.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "5a6b7e9b63e2fa01bd1cfa59e73036aa59f65c4668a747d5f7747a7e49029e14"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:756195690",
+          "franchino dj"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Funkatex",
+        "song": "Funky Universe",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5c/8e/435c8e0f-0201-408c-c27a-e2ff3fb8b3b0/mzaf_7800136961350673173.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2020-05-04",
+        "duration_sec": "344.516",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/funky-universe/1531649348?i=1531649353&uo=4",
+        "recording_id": "apple_music:1531649353",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Funkatex",
+        "song": "Funky Universe",
+        "recordingId": "apple_music:1531649353",
+        "provider": "apple_music",
+        "appleTrackId": "1531649353",
+        "artistExternalId": "1505251942",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5c/8e/435c8e0f-0201-408c-c27a-e2ff3fb8b3b0/mzaf_7800136961350673173.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/funky-universe/1531649348?i=1531649353&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[5]",
+          "trackNumber": 5,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[5]",
+          "fullArtist": "Funkatex",
+          "title": "Funky Universe",
+          "durationSeconds": 344.516,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Funkatex"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:12.776Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5c/8e/435c8e0f-0201-408c-c27a-e2ff3fb8b3b0/mzaf_7800136961350673173.plus.aac.p.m4a",
+          "contentLength": "1030880",
+          "bytes": 1030880,
+          "sha256": "02d3add21bcd855cd9c1de240f8d97abdf977f63f210b23a470c19670acb24d4",
+          "checkedAt": "2026-12-10T19:52:13.442Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.016871,
+            "decodedBytes": 5299072
+          },
+          "elapsedMs": 667
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.041839004004027,
+          "checkedAt": "2026-12-10T19:52:37.631Z",
+          "recordingId": "apple_music:1531649353",
+          "artist": "Funkatex",
+          "song": "Funky Universe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5c/8e/435c8e0f-0201-408c-c27a-e2ff3fb8b3b0/mzaf_7800136961350673173.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "973035e65a254387fb4e3540ece0b19d815938d3086613c5cad364315584a5f8"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1505251942",
+          "funkatex"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Andrew Dance",
+        "song": "Me Gusta Jaus",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/cf/ca/dfcfca2b-5308-0c78-ed13-f4cd0ab64feb/mzaf_4768574892151053447.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2018-02-19",
+        "duration_sec": "360.934",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/me-gusta-jaus/1531649348?i=1531649354&uo=4",
+        "recording_id": "apple_music:1531649354",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Andrew Dance",
+        "song": "Me Gusta Jaus",
+        "recordingId": "apple_music:1531649354",
+        "provider": "apple_music",
+        "appleTrackId": "1531649354",
+        "artistExternalId": "214345660",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/cf/ca/dfcfca2b-5308-0c78-ed13-f4cd0ab64feb/mzaf_4768574892151053447.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/me-gusta-jaus/1531649348?i=1531649354&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[6]",
+          "trackNumber": 6,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[6]",
+          "fullArtist": "Andrew Dance",
+          "title": "Me Gusta Jaus",
+          "durationSeconds": 360.934,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andrew Dance"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:12.799Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/cf/ca/dfcfca2b-5308-0c78-ed13-f4cd0ab64feb/mzaf_4768574892151053447.plus.aac.p.m4a",
+          "contentLength": "1033059",
+          "bytes": 1033059,
+          "sha256": "fdce0de046757feae0964cb30e0f6fe4bb69160397a6df608689b44c79891277",
+          "checkedAt": "2026-12-10T19:52:14.624Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.016871,
+            "decodedBytes": 5299072
+          },
+          "elapsedMs": 1826
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.124853148655585,
+          "checkedAt": "2026-12-10T19:52:41.391Z",
+          "recordingId": "apple_music:1531649354",
+          "artist": "Andrew Dance",
+          "song": "Me Gusta Jaus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/cf/ca/dfcfca2b-5308-0c78-ed13-f4cd0ab64feb/mzaf_4768574892151053447.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "158211e278254a6c54a0f982aee7a996c76caa1c1aad3d7e42d588dba9ff2589"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:214345660",
+          "andrew dance"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Marcel",
+        "song": "Let the Bass Kick",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/cd/eb/65cdeb15-9a07-c380-9ea5-9e03c1c4af2c/mzaf_10554463773997654839.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2018-10-22",
+        "duration_sec": "300",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/let-the-bass-kick/1531649348?i=1531649355&uo=4",
+        "recording_id": "apple_music:1531649355",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Marcel",
+        "song": "Let the Bass Kick",
+        "recordingId": "apple_music:1531649355",
+        "provider": "apple_music",
+        "appleTrackId": "1531649355",
+        "artistExternalId": "1588400879",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/cd/eb/65cdeb15-9a07-c380-9ea5-9e03c1c4af2c/mzaf_10554463773997654839.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/let-the-bass-kick/1531649348?i=1531649355&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[7]",
+          "trackNumber": 7,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[7]",
+          "fullArtist": "Marcel",
+          "title": "Let the Bass Kick",
+          "durationSeconds": 300,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marcel"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:12.802Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/cd/eb/65cdeb15-9a07-c380-9ea5-9e03c1c4af2c/mzaf_10554463773997654839.plus.aac.p.m4a",
+          "contentLength": "1007976",
+          "bytes": 1007976,
+          "sha256": "5dec450b54dc6ac72f783443fa661401ca58967d11682b2b4d68587d6ed768a3",
+          "checkedAt": "2026-12-10T19:52:13.863Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.016871,
+            "decodedBytes": 5299072
+          },
+          "elapsedMs": 1062
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.185350408662179,
+          "checkedAt": "2026-12-10T19:52:45.125Z",
+          "recordingId": "apple_music:1531649355",
+          "artist": "Marcel",
+          "song": "Let the Bass Kick",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/cd/eb/65cdeb15-9a07-c380-9ea5-9e03c1c4af2c/mzaf_10554463773997654839.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "80d80bc83b8b6773765dade776d4d2de608daeefa715f8a37d8b83fa7f9eb7d0"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1588400879",
+          "marcel"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Groovenerd",
+        "song": "Que Toma",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/85/ef/bc85ef75-4762-7eb5-746c-07134595b638/mzaf_11161240724868153133.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2019-08-05",
+        "duration_sec": "291.84",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/que-toma/1531649348?i=1531649356&uo=4",
+        "recording_id": "apple_music:1531649356",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Groovenerd",
+        "song": "Que Toma",
+        "recordingId": "apple_music:1531649356",
+        "provider": "apple_music",
+        "appleTrackId": "1531649356",
+        "artistExternalId": "805179594",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/85/ef/bc85ef75-4762-7eb5-746c-07134595b638/mzaf_11161240724868153133.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/que-toma/1531649348?i=1531649356&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[8]",
+          "trackNumber": 8,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[8]",
+          "fullArtist": "Groovenerd",
+          "title": "Que Toma",
+          "durationSeconds": 291.84,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Groovenerd"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:13.443Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/85/ef/bc85ef75-4762-7eb5-746c-07134595b638/mzaf_11161240724868153133.plus.aac.p.m4a",
+          "contentLength": "1006055",
+          "bytes": 1006055,
+          "sha256": "1abf7d75c1cbf3e87e265c80f0f739698bc677558fdb994585593a15e179f72c",
+          "checkedAt": "2026-12-10T19:52:15.751Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.016871,
+            "decodedBytes": 5299072
+          },
+          "elapsedMs": 2309
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1189907716751017,
+          "checkedAt": "2026-12-10T19:52:48.893Z",
+          "recordingId": "apple_music:1531649356",
+          "artist": "Groovenerd",
+          "song": "Que Toma",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/85/ef/bc85ef75-4762-7eb5-746c-07134595b638/mzaf_11161240724868153133.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "d56bc7d755a28fd909e8c6312e38a623263294a960e7891604a5f1fe6a96fba7"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:805179594",
+          "groovenerd"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Basstian Drums",
+        "song": "La Flute",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/77/9a/5d779a41-f566-774c-5e98-6da20a036356/mzaf_8845755503144490857.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2018-07-02",
+        "duration_sec": "271.895",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/la-flute/1531649348?i=1531649357&uo=4",
+        "recording_id": "apple_music:1531649357",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Basstian Drums",
+        "song": "La Flute",
+        "recordingId": "apple_music:1531649357",
+        "provider": "apple_music",
+        "appleTrackId": "1531649357",
+        "artistExternalId": "1258686707",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/77/9a/5d779a41-f566-774c-5e98-6da20a036356/mzaf_8845755503144490857.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/la-flute/1531649348?i=1531649357&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[9]",
+          "trackNumber": 9,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[9]",
+          "fullArtist": "Basstian Drums",
+          "title": "La Flute",
+          "durationSeconds": 271.895,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Basstian Drums"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:13.864Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/77/9a/5d779a41-f566-774c-5e98-6da20a036356/mzaf_8845755503144490857.plus.aac.p.m4a",
+          "contentLength": "1045791",
+          "bytes": 1045791,
+          "sha256": "2c20f256d0a158347c59589c670029c69c877a7807b05c9f899b7752a34a331f",
+          "checkedAt": "2026-12-10T19:52:15.936Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.016871,
+            "decodedBytes": 5299072
+          },
+          "elapsedMs": 2073
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1147360393277257,
+          "checkedAt": "2026-12-10T19:52:52.642Z",
+          "recordingId": "apple_music:1531649357",
+          "artist": "Basstian Drums",
+          "song": "La Flute",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/77/9a/5d779a41-f566-774c-5e98-6da20a036356/mzaf_8845755503144490857.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "3ac8a269e501908859911f763f74f144688bb2f9179a736f168edb88261a4bff"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1258686707",
+          "basstian drums"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Beatz Projekted",
+        "song": "Bamboo",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/b2/00/08b200f5-a590-6ba8-4266-9f046a2f88e8/mzaf_653890157657603634.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2012-08-16",
+        "duration_sec": "289.87",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/bamboo/1531649348?i=1531649358&uo=4",
+        "recording_id": "apple_music:1531649358",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Beatz Projekted",
+        "song": "Bamboo",
+        "recordingId": "apple_music:1531649358",
+        "provider": "apple_music",
+        "appleTrackId": "1531649358",
+        "artistExternalId": "533036959",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/b2/00/08b200f5-a590-6ba8-4266-9f046a2f88e8/mzaf_653890157657603634.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/bamboo/1531649348?i=1531649358&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[10]",
+          "trackNumber": 10,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[10]",
+          "fullArtist": "Beatz Projekted",
+          "title": "Bamboo",
+          "durationSeconds": 289.87,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Beatz Projekted"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:14.625Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/b2/00/08b200f5-a590-6ba8-4266-9f046a2f88e8/mzaf_653890157657603634.plus.aac.p.m4a",
+          "contentLength": "1041579",
+          "bytes": 1041579,
+          "sha256": "9ac80d8bec30a147590b6c9fdf738695356d727e0e4a187416ecc9883f5c8806",
+          "checkedAt": "2026-12-10T19:52:16.686Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.016871,
+            "decodedBytes": 5299072
+          },
+          "elapsedMs": 2062
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0938761903139738,
+          "checkedAt": "2026-12-10T19:52:56.462Z",
+          "recordingId": "apple_music:1531649358",
+          "artist": "Beatz Projekted",
+          "song": "Bamboo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/b2/00/08b200f5-a590-6ba8-4266-9f046a2f88e8/mzaf_653890157657603634.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "4af7ba1c460d3e67ea5685c724a38d21e3d027a37e05dbbf299e081f39ad25b2"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:533036959",
+          "beatz projekted"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Milano",
+        "song": "Jibali",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/20/d3/2b20d306-fd7e-b823-6f3c-4637340c03a6/mzaf_17390096016638515098.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2012-05-02",
+        "duration_sec": "415.781",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/jibali/1531649348?i=1531649359&uo=4",
+        "recording_id": "apple_music:1531649359",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Milano",
+        "song": "Jibali",
+        "recordingId": "apple_music:1531649359",
+        "provider": "apple_music",
+        "appleTrackId": "1531649359",
+        "artistExternalId": "1459116209",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/20/d3/2b20d306-fd7e-b823-6f3c-4637340c03a6/mzaf_17390096016638515098.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/jibali/1531649348?i=1531649359&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[11]",
+          "trackNumber": 11,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[11]",
+          "fullArtist": "Milano",
+          "title": "Jibali",
+          "durationSeconds": 415.781,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Milano"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:15.752Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/20/d3/2b20d306-fd7e-b823-6f3c-4637340c03a6/mzaf_17390096016638515098.plus.aac.p.m4a",
+          "contentLength": "998051",
+          "bytes": 998051,
+          "sha256": "ccbf3fc0c3ce41f32d1d4a306e79ca5c62f784546aab747f87c4f4ee9bda3b52",
+          "checkedAt": "2026-12-10T19:52:17.895Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.022993,
+            "decodedBytes": 5300152
+          },
+          "elapsedMs": 2145
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.184959296003321,
+          "checkedAt": "2026-12-10T19:53:00.226Z",
+          "recordingId": "apple_music:1531649359",
+          "artist": "Milano",
+          "song": "Jibali",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/20/d3/2b20d306-fd7e-b823-6f3c-4637340c03a6/mzaf_17390096016638515098.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "50e36cb67a7320f6ae5c2624550a9e9743ebf9a798793d81c1d14028a5bd8290"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1459116209",
+          "milano"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "DJ Csemak",
+        "song": "Give It Up",
+        "label": "Burnk Digital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/b5/bb/c8b5bb70-76b9-c10b-ff04-db115be5bcf5/mzaf_5067971184691688536.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/0d/8a/9a0d8a2d-4a90-2d12-0899-062a291106e9/cover.jpg/100x100bb.jpg",
+        "release_date": "2014-03-03",
+        "duration_sec": "422.4",
+        "artist_genre": "Jackin House",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "source_url": "https://music.apple.com/us/album/give-it-up/1531649348?i=1531649360&uo=4",
+        "recording_id": "apple_music:1531649360",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "DJ Csemak",
+        "song": "Give It Up",
+        "recordingId": "apple_music:1531649360",
+        "provider": "apple_music",
+        "appleTrackId": "1531649360",
+        "artistExternalId": "509733748",
+        "appleCollectionId": "1531649348",
+        "releaseTitle": "Jackin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/b5/bb/c8b5bb70-76b9-c10b-ff04-db115be5bcf5/mzaf_5067971184691688536.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/give-it-up/1531649348?i=1531649360&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:53:04.029Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Burnk Digital · Jackin House",
+        "publisherGenreCollection": {
+          "collectionId": "1531649348",
+          "collectionName": "Jackin House",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2020 Burnk Digital",
+          "primaryGenreName": "House",
+          "collectionViewUrl": "https://music.apple.com/us/album/jackin-house/1531649348?uo=4",
+          "collectionMetadataLocator": "body.results[0]",
+          "trackMetadataLocator": "body.results[12]",
+          "trackNumber": 12,
+          "trackCount": 35,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "rootApprovedGenreContext": {
+            "style": "jackin_house",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1531649348"
+            ],
+            "publisherKeywords": [
+              "Burnk"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "House"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1531649348%2C1053234675%2C366879616%2C365381578%2C1653815031%2C1694305077%2C1527732093%2C1741549597%2C1601850497&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:17:09.016Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/9daa4d5c2ec26222699d04c93afb69dab789635f6573f93cd9f17a6f3f12ae4b.json",
+          "sourceFileSha256": "6c54672d570dfb6524e540bef1010e815bddc36f3bfd9b83156a8980bfb7da74",
+          "responseBodySha256": "86d602f1c6e8de7226c8fa8deb76a4fc350375a0c371bb76e8cc81c09192b925",
+          "recordLocator": "body.results[12]",
+          "fullArtist": "DJ Csemak",
+          "title": "Give It Up",
+          "durationSeconds": 422.4,
+          "collectionId": "1531649348",
+          "collectionTitle": "Jackin House",
+          "primaryGenreName": "House",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Csemak"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:52:15.937Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/b5/bb/c8b5bb70-76b9-c10b-ff04-db115be5bcf5/mzaf_5067971184691688536.plus.aac.p.m4a",
+          "contentLength": "1121951",
+          "bytes": 1121951,
+          "sha256": "7b2864f7a388bdc4c479b47db4db330b6e116ce52486368e71186d4e38865d70",
+          "checkedAt": "2026-12-10T19:52:18.096Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.013878,
+            "decodedBytes": 5298544
+          },
+          "elapsedMs": 2161
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1776530606656825,
+          "checkedAt": "2026-12-10T19:53:03.969Z",
+          "recordingId": "apple_music:1531649360",
+          "artist": "DJ Csemak",
+          "song": "Give It Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/b5/bb/c8b5bb70-76b9-c10b-ff04-db115be5bcf5/mzaf_5067971184691688536.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+          "approvedInputRecordSha256": "d2b7f6a1cec64cfd4284fad87137c7906e30cf3316c5397f548092fec50a3612"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:509733748",
+          "dj csemak"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": [
+    {
+      "artist": "Ivan Kay",
+      "song": "Smile....Musica",
+      "recordingId": "apple_music:1531649349",
+      "participants": [
+        "Ivan Kay"
+      ]
+    },
+    {
+      "artist": "Disco Ball'z",
+      "song": "Pumpin Back",
+      "recordingId": "apple_music:1531649350",
+      "participants": [
+        "Disco Ball'z"
+      ]
+    },
+    {
+      "artist": "Frog",
+      "song": "Saxo",
+      "recordingId": "apple_music:1531649351",
+      "participants": [
+        "Frog"
+      ]
+    },
+    {
+      "artist": "Franchino Dj",
+      "song": "Tribal Jamaica Beach",
+      "recordingId": "apple_music:1531649352",
+      "participants": [
+        "Franchino Dj"
+      ]
+    },
+    {
+      "artist": "Funkatex",
+      "song": "Funky Universe",
+      "recordingId": "apple_music:1531649353",
+      "participants": [
+        "Funkatex"
+      ]
+    },
+    {
+      "artist": "Andrew Dance",
+      "song": "Me Gusta Jaus",
+      "recordingId": "apple_music:1531649354",
+      "participants": [
+        "Andrew Dance"
+      ]
+    },
+    {
+      "artist": "Marcel",
+      "song": "Let the Bass Kick",
+      "recordingId": "apple_music:1531649355",
+      "participants": [
+        "Marcel"
+      ]
+    },
+    {
+      "artist": "Groovenerd",
+      "song": "Que Toma",
+      "recordingId": "apple_music:1531649356",
+      "participants": [
+        "Groovenerd"
+      ]
+    },
+    {
+      "artist": "Basstian Drums",
+      "song": "La Flute",
+      "recordingId": "apple_music:1531649357",
+      "participants": [
+        "Basstian Drums"
+      ]
+    },
+    {
+      "artist": "Beatz Projekted",
+      "song": "Bamboo",
+      "recordingId": "apple_music:1531649358",
+      "participants": [
+        "Beatz Projekted"
+      ]
+    },
+    {
+      "artist": "Milano",
+      "song": "Jibali",
+      "recordingId": "apple_music:1531649359",
+      "participants": [
+        "Milano"
+      ]
+    },
+    {
+      "artist": "DJ Csemak",
+      "song": "Give It Up",
+      "recordingId": "apple_music:1531649360",
+      "participants": [
+        "DJ Csemak"
+      ]
+    }
+  ],
+  "provenance": {
+    "newSource": "style_depth_reviewed_20261210",
+    "newRecordingIds": [
+      "apple_music:1531649349",
+      "apple_music:1531649350",
+      "apple_music:1531649351",
+      "apple_music:1531649352",
+      "apple_music:1531649353",
+      "apple_music:1531649354",
+      "apple_music:1531649355",
+      "apple_music:1531649356",
+      "apple_music:1531649357",
+      "apple_music:1531649358",
+      "apple_music:1531649359",
+      "apple_music:1531649360"
+    ],
+    "proposalSha256": "328bae81e43e1fb34cb5ab47d2b2c8db18a1931262b51a78c969314d583da396",
+    "audioReceiptSha256": "90a5e919aba89e02420421a1d52b0a3c61b2dee552ea30d25a26958757979a96",
+    "priorCatalogs": [],
+    "noProviderEquivalenceInferred": true,
+    "tempoUnknown": true,
+    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability."
+  }
+}

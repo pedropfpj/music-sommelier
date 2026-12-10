@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "kind": "prepublication-automatic-style-preview-validation",
+  "recordedAt": "2026-12-10T21:04:21.252929+00:00",
+  "build": "20261210all2042",
+  "status": {
+    "integratedWebKit": "passed",
+    "finalSafari": "pending",
+    "publication": "pending",
+    "publishedCommit": null
+  },
+  "candidate": {
+    "parentCommit": "36aa6da4e06c593e1a4e96858a77c6f2b41117b6",
+    "workingTreeCandidate": true,
+    "freeze": {
+      "file": ".vercel/complete-204-20261210/frozen-all2042-assets.json",
+      "sha256": "b19e4776588ed468d2cbd8d0a1f0c9a55ad713e35c395b714f55dc2eed9f092b"
+    },
+    "frozenInputs": 443,
+    "appSourceSha256": "2ca2a845669742fc52e4c1e2f5a299c55e8fdde1d2e3f295a40ea85732a18ad1",
+    "bundleSha256": "2687872aaebed0e70521dd5098812810f7724bf9e833e2f8c411a8d3bb90059c"
+  },
+  "catalogAddition": {
+    "targetStyles": 37,
+    "newOwnAppleRecordings": 398,
+    "distinctOwnAppleIDs": 398,
+    "priorLiteralRecordsAndProofsPreserved": 168,
+    "combinedAuthorityEntries": 566,
+    "sameArtistTitleAcrossTargetStyles": 0
+  },
+  "isolatedAvailability": {
+    "passed": 398,
+    "minimumPlaybackSeconds": 3,
+    "transport": "official own-Apple preview; complete HTTP AAC/PCM decode",
+    "browser": "Playwright WebKit mobile emulation, one gesture per candidate",
+    "integratedAutoplayClaim": false,
+    "receipts": [
+      {
+        "file": ".vercel/complete-204-20261210/psycore8-candidate-audio-firstpass.json",
+        "sha256": "72b99ced5e2f36a95865160777bd00bf13b6f70a64ca5b98bdb6637c07307915",
+        "records": 8
+      },
+      {
+        "file": ".vercel/complete-204-20261210/brazilian-funk12-candidate-audio-firstpass.json",
+        "sha256": "6ba615f50d3bf00f41bab559adf792376f2b1b52e5b3abb26f36456755d33540",
+        "records": 12
+      },
+      {
+        "file": ".vercel/complete-204-20261210/breakbeat12-candidate-audio-firstpass.json",
+        "sha256": "b7106e08bd30bd3c7a3c613e2aec3539651bf4780aa7a10a58bc8553a1d055a1",
+        "records": 12
+      },
+      {
+        "file": ".vercel/complete-204-20261210/dark-progressive13-candidate-audio-firstpass.json",
+        "sha256": "c03467b5e9d88a50748ef979d6f32f4d2060dff8760ba3d804d42c1446bb38e1",
+        "records": 13
+      },
+      {
+        "file": ".vercel/complete-204-20261210/peak-time4-candidate-audio-firstpass.json",
+        "sha256": "603aa7f0bca130418ca0c012eebc78937d7c4d0b81de6c7edf709418eb63a922",
+        "records": 4
+      },
+      {
+        "file": ".vercel/complete-204-20261210/hardgroove2-candidate-audio-firstpass.json",
+        "sha256": "7568ad1c9a093db441b9c24caf512f55099c7ff398911be4f667ac0d1e68581f",
+        "records": 2
+      },
+      {
+        "file": ".vercel/complete-204-20261210/candidate-availability69-queue-firstpass.json",
+        "sha256": "5b4b5c6c340b84377c4cec92a3c269399aa2ea91d1d3701b294812d4a719534e",
+        "records": 69
+      },
+      {
+        "file": ".vercel/complete-204-20261210/candidate-availability86-queue-firstpass.json",
+        "sha256": "f53a2a545a97e7d6aca7e596a90103e537b76b035b7882f1acadc7a6f931f116",
+        "records": 86
+      },
+      {
+        "file": ".vercel/complete-204-20261210/candidate-availability117-queue-firstpass.json",
+        "sha256": "f5c619e2b6bc3e16f6053fbab3357f6fcffa1dca2f732510777296eca895b33f",
+        "records": 117
+      },
+      {
+        "file": ".vercel/complete-204-20261210/candidate-availability75-queue-firstpass.json",
+        "sha256": "1ce31cb9a87d389b256a3ae6ae25b343132da9c297d37dde0e5b8710313c712a",
+        "records": 75
+      }
+    ]
+  },
+  "integratedWebKit": {
+    "receipt": {
+      "file": ".vercel/complete-204-20261210/all2042-automatic-coverage-firstpass.json",
+      "sha256": "2fd55c13db32cc7039f7b2784dcddbc49f8ecea324f0a6b9ca66e3550156dd5b"
+    },
+    "finishedAt": "2026-12-10T21:02:24.170Z",
+    "styles": 204,
+    "audioDeliveries": 277,
+    "feedbackDecisions": 73,
+    "minimumNativeProgressSeconds": 3,
+    "engine": {
+      "name": "Playwright WebKit",
+      "version": "26.5",
+      "physicalDevice": false
+    },
+    "freshOrdinaryGuestPerStyle": true,
+    "extraPlayInputs": 0,
+    "selectionInjection": false,
+    "streamPlan": "36 target styles x3 recordings, Hardgroove x2, other167 styles x1",
+    "noRepeatScope": "Within each tested style stream, recording IDs/full artist-title/participant keys/actual URL; not one continuous stream across204 styles",
+    "duplicates": 0,
+    "pageErrors": 0,
+    "assetErrors": 0,
+    "rateLimits": 0,
+    "sourceChanges": 0,
+    "cleanup": {
+      "browserClosed": true,
+      "serverStopped": true,
+      "lockRemoved": true
+    },
+    "harnessSha256": "6189d154e32aae07f22fa1926a4b64b44c4d6e38ce61c1dd5c7ea8e10d9b4a69",
+    "planSha256": "a1f925639a90cf2c666baac925f53f1486c52bf9d12bcced049fb18a74ef2e76"
+  },
+  "offlineCapability": {
+    "receipt": {
+      "file": ".vercel/complete-204-20261210/all2042-offline-gates-receipt.json",
+      "sha256": "e4f053dce49fa09ee1ec0834a28385e811a285b89eeed43c595c79a4ba56bcfe"
+    },
+    "stylesWithAutomaticRoute": 204,
+    "automaticLocalRouteEntries": 3215,
+    "eligibleRecommendationEntries": 9045,
+    "notLivePlaybackCounts": true,
+    "integration": {
+      "file": ".vercel/complete-204-20261210/integration398-all2042-runtime.log",
+      "sha256": "18e3dc48a76ec85c1695f93e57addec8e74472076f2096439bec0f94d38be87e"
+    },
+    "perStyleFiniteSequentialDeliveries": 390,
+    "notGloballyDistinctPeople": true
+  },
+  "participantsRepair": {
+    "receipt": {
+      "file": ".vercel/complete-204-20261210/materializer-participants-repair-receipt.json",
+      "sha256": "89cbf2750df2be4fe06a18f82dc35032f560b4e1e9064d34da0508458da569d8"
+    },
+    "regeneration": {
+      "file": ".vercel/complete-204-20261210/regenerated398-participants-receipt.json",
+      "sha256": "68e11ae04d721d5ae358a9907b00224953fcb2dd7386101ca6ddf6dd8b559938"
+    },
+    "serializationControls": 67,
+    "temporaryMaterializations": 37,
+    "newDeclaredRelations": 278,
+    "oldRelationsPreserved": 16,
+    "oldAliasesPreserved": 3,
+    "oldMembersPreserved": 5,
+    "realNamedRemixerHistoryCases": 5,
+    "names": [
+      "BeatNik",
+      "Pablo Dread",
+      "Sinistarr",
+      "Dominik Musiolik",
+      "C4N"
+    ],
+    "newAudioRequestedForRepair": false
+  },
+  "identityReview": {
+    "receipt": {
+      "file": ".vercel/complete-204-20261210/planned398-cross-style-identity-review.json",
+      "sha256": "23558a32ce83066b02a25202fd76a5f9a340d9ab4452e233eb83be59bc6f05a7"
+    },
+    "historicalSnapshot": "323 eligible helper deliveries plus75 metadata exposures; preserved as its original stage, not relabeled as a final browser run"
+  },
+  "preservedPriorEvidence": {
+    "interruptedAll2041Raw": {
+      "file": ".vercel/complete-204-20261210/all204-automatic-coverage-firstpass.json",
+      "sha256": "f1b727d6d5f277474ff23e2f0178829154053920fb09af14536cbaf7c23a17f5",
+      "totals": {
+        "plannedStyles": 204,
+        "plannedDeliveries": 277,
+        "plannedDecisions": 73,
+        "assessedStyles": 63,
+        "assessedDeliveries": 85,
+        "played": 84,
+        "notConfirmed": 0,
+        "failed": 1,
+        "notRun": 192,
+        "auditComplete": false
+      }
+    },
+    "operatorInterruption": {
+      "file": ".vercel/complete-204-20261210/all2041-operator-interruption-receipt.json",
+      "sha256": "8360fd7ed9f6c94dca9ad62cc232f350116a35b62577c98352523b878c1874fc"
+    },
+    "participantOmissionBaseline": {
+      "file": ".vercel/complete-204-20261210/materializer-participant-omission-baseline.json",
+      "sha256": "00e2d59f2ecdbe6530659ca0bde48050a77de298f8de3ae3ba45481c137d205c"
+    },
+    "fiveRemixerCounterexamples": {
+      "file": ".vercel/complete-204-20261210/five-remixer-history-frozen-all2041-counterexamples-v2.json",
+      "sha256": "04b1518316254b50c2732557316eb686eab9c6e5e23e00a857e6b335832de79d"
+    },
+    "noFailureOrSuccessRelabel": true
+  },
+  "limits": {
+    "morning": {
+      "recordings": 9,
+      "principalArtistGroups": 3
+    },
+    "baileFunkFreshParticipantSets": 11,
+    "hiTechFreshParticipantSetsDependingOnOrder": [
+      7,
+      8
+    ],
+    "newAutomaticHardgrooveArtists": 2,
+    "otherBaselineStylesWithOneOrTwoAutomaticArtists": 73,
+    "notEveryCatalogRecordingAudited": true,
+    "notEveryStyleMultiArtist": true,
+    "notUnlimitedArtistOrRecordingMemory": true,
+    "noAcousticRecognitionOrCrossProviderIDEquivalence": true,
+    "physicalIPhoneVerifiedByTheseReceipts": false,
+    "finalNativeSafariAndPublicationResultsRemainPending": true
+  }
+}

@@ -9,6 +9,7 @@ import {
   TECHNO_OPENING_SOURCE,
   WEB_ROCK_SUBGENRE_SOURCES,
   WEB_GENRE_SOURCES,
+  AUTOMATIC_REVIEWED_CATALOG_SOURCE,
   REVIEWED_RUNTIME_SOURCES
 } from "./catalog-runtime-sources.mjs";
 import { isReviewedWebGenreRow, validateReviewedWebGenreCatalog } from "./web-genre-catalog-validation.mjs";
@@ -227,7 +228,7 @@ function reviewedRecordingRow(row) {
   if (isReviewedWebGenreRow(row)) return true;
   const source = String(row?.source || "");
   const tags = String(row?.source_tags || "").split(/[;,|]/).map(value => value.trim());
-  return ["style_depth_reviewed_20261208", "web_rock_wave_v1_20261201", "big_beat_editorial_v26_20261110", "full_on_night_recordings_v26_20261110", HOUSE_OPENING_SOURCE, TECHNO_OPENING_SOURCE, ...FULL_ON_NIGHT_PUBLISHER_SOURCES].includes(source) &&
+  return [AUTOMATIC_REVIEWED_CATALOG_SOURCE, "style_depth_reviewed_20261208", "web_rock_wave_v1_20261201", "big_beat_editorial_v26_20261110", "full_on_night_recordings_v26_20261110", HOUSE_OPENING_SOURCE, TECHNO_OPENING_SOURCE, ...FULL_ON_NIGHT_PUBLISHER_SOURCES].includes(source) &&
     tags.includes("recording_identity_verified") && /^(?:apple_music|bandcamp):\d+$/.test(row.recording_id || "");
 }
 
@@ -346,7 +347,7 @@ export function selectCoreTracks(rows, limit = CORE_TRACKS_PER_STYLE) {
 
 export function runtimeCoreTracksForStyle(style, rows) {
   if (new Set([...WEB_ROCK_SUBGENRE_SOURCES.values(), ...WEB_GENRE_SOURCES.values()]).has(style)) return [];
-  return selectCoreTracks(rows.filter(row => row.source !== "style_depth_reviewed_20261208"));
+  return selectCoreTracks(rows.filter(row => row.source !== "style_depth_reviewed_20261208" && row.source !== AUTOMATIC_REVIEWED_CATALOG_SOURCE));
 }
 
 export async function buildRuntimeCatalog() {

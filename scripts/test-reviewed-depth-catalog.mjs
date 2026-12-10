@@ -1,8 +1,19 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { createAppRuntimeTestContext } from './app-runtime-test-harness.mjs';
-import { REVIEWED_DEPTH_SOURCES } from './catalog-runtime-sources.mjs';
+import { createHash } from 'node:crypto';
+import { createRequire } from 'node:module';
+import { createAppRuntimeTestContext as createRuntimeContext } from './app-runtime-test-harness.mjs';
+import { REVIEWED_DEPTH_SOURCES, AUTOMATIC_REVIEWED_STYLE_SOURCES, AUTOMATIC_REVIEWED_CATALOG_SOURCE } from './catalog-runtime-sources.mjs';
 import { compactRow, mergeRows } from './build-runtime-catalog.mjs';
+
+// The real page loads the portable recording-ID module before app.js. Without
+// it, unrelated reviewed IDs normalize to one empty fixture identity.
+const discoveryModule = createRequire(import.meta.url)('../discovery-experience.js');
+function createAppRuntimeTestContext() {
+  const app = createRuntimeContext();
+  app.window.SonicDiscoveryExperience = discoveryModule;
+  return app;
+}
 
 // Default is the complete 13-style release gate. --available is explicitly a
 // partial development audit; --runtime additionally verifies regenerated shards.
@@ -38,6 +49,20 @@ for (const style of styles) {
   catch (error) { if (error.code === 'ENOENT') { missing.push(style); continue; } throw error; }
   assert.equal(REVIEWED_DEPTH_SOURCES.get(file), style);
   const app = createAppRuntimeTestContext();
+  const activePath = app.ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS[style];
+  if (activePath !== file) {
+    // The production authority can add an observed Apple edition without
+    // changing any immutable 20261208 receipt. Verify that union first, then
+    // isolate this legacy loader/storage fixture from the newer cohort.
+    const union = JSON.parse(await read(activePath));
+    assert.equal(union.style, style);
+    const unionRecords = new Map(union.records.map(record => [record.row.recording_id, record]));
+    for (const record of payload.records) assert.deepEqual(unionRecords.get(record.row.recording_id), record);
+    for (const field of ['identityAliases', 'performerMemberships', 'recordingParticipants']) {
+      for (const entry of payload[field]) assert.ok(union[field].some(value => JSON.stringify(value) === JSON.stringify(entry)));
+    }
+    app.ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS[style] = file;
+  }
   assert.equal(app.ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS[style], file);
   assert.equal(app.REVIEWED_STYLE_CATALOG_PATHS[style], undefined, 'Additive packs must not activate strict reviewed-style flow gates');
   assert.equal(app.hasReviewedStyleCatalog(style), false);
@@ -262,10 +287,30 @@ for (const style of styles) {
   assert.ok(!app.pickInstantPrimaryNextTrack(previous, style), `${style}: another-track path must stop at real exhaustion`);
   if (checkRuntime) {
     const runtimeRows = JSON.parse(await read(`data/runtime-catalog-v1/styles/${style}.json`));
-    for (const { row } of payload.records) {
+    for (const { row, proof } of payload.records) {
       const compact = compactRow(row, file);
       const candidate = runtimeRows.find(candidate => candidate.source === source && candidate.recording_id === row.recording_id);
-      assert.deepEqual(candidate, compact, `${style}: regenerated shard must preserve the exact reviewed row`);
+      if (candidate) {
+        assert.deepEqual(candidate, compact, `${style}: regenerated shard must preserve the exact reviewed row`);
+      } else {
+        // A compact title entry can prefer a separate observed Apple edition.
+        // Its original manual edition must still be published verbatim in the
+        // authority the real style loader fetches; identifiers never substitute.
+        assert.equal(AUTOMATIC_REVIEWED_STYLE_SOURCES.get(activePath), style);
+        const authority = JSON.parse(await read(activePath));
+        const original = authority.records.find(record => record.row.recording_id === row.recording_id);
+        assert.deepEqual(original, {row, proof}, `${style}: original edition/proof must survive exactly`);
+        const oldHash = createHash('sha256').update(await read(file)).digest('hex');
+        assert.ok(authority.provenance.priorCatalogs.some(entry => entry.file === file && entry.sha256 === oldHash));
+        const replacement = runtimeRows.find(value => value.source === AUTOMATIC_REVIEWED_CATALOG_SOURCE &&
+          app.reviewedCatalogIdentity(value.artist) === app.reviewedCatalogIdentity(row.artist) &&
+          app.reviewedCatalogIdentity(value.song) === app.reviewedCatalogIdentity(row.song));
+        assert.ok(replacement, `${style}: missing shard entry needs an independently bound new edition`);
+        assert.notEqual(replacement.recording_id, row.recording_id);
+        const own = authority.records.find(record => record.row.recording_id === replacement.recording_id);
+        assert.ok(own);
+        assert.deepEqual(replacement, compactRow(own.row, activePath));
+      }
     }
   }
   results.push({ style, reviewedRecordings: newTracks.length, legacyEligibleBefore: before.length,

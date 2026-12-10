@@ -1,0 +1,1673 @@
+{
+  "version": 1,
+  "style": "breakcore",
+  "checkedAt": "2026-12-10T20:10:26.542Z",
+  "records": [
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Venetian Snares",
+        "song": "F**k Toronto Jungle",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/39/cb/9d/39cb9d12-0a09-39af-0998-38178f0ecacb/mzaf_18188540560096817299.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/ab/30/11ab305c-c44a-41ea-611a-82573f72c9a7/17510.jpg/100x100bb.jpg",
+        "duration_sec": "311.36",
+        "release_date": "2002-07-29",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/f-k-toronto-jungle/724180496?i=724180809&uo=4",
+        "recording_id": "apple_music:724180809",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Venetian Snares",
+        "song": "F**k Toronto Jungle",
+        "recordingId": "apple_music:724180809",
+        "provider": "apple_music",
+        "appleTrackId": "724180809",
+        "artistExternalId": "27156818",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/39/cb/9d/39cb9d12-0a09-39af-0998-38178f0ecacb/mzaf_18188540560096817299.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/f-k-toronto-jungle/724180496?i=724180809&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "Vsnares 2370894",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:724180809",
+          "recordingUrl": "https://music.apple.com/us/song/f-k-toronto-jungle/724180809",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 1,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[0]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/0",
+          "fullArtist": "Venetian Snares",
+          "fullTitle": "F**k Toronto Jungle",
+          "durationSeconds": 311.36,
+          "artistIds": [
+            "27156818"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/0",
+          "recordingId": "apple_music:724180809",
+          "fullArtist": "Venetian Snares",
+          "fullTitle": "F**k Toronto Jungle",
+          "durationSeconds": 311.36
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:34.390Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/39/cb/9d/39cb9d12-0a09-39af-0998-38178f0ecacb/mzaf_18188540560096817299.plus.aac.p.m4a",
+          "contentLength": "1087277",
+          "bytes": 1087277,
+          "sha256": "58e3b8fd112aac2f6283f2a254900e6d1bff36da6d0ef803265bf354f53712d0",
+          "checkedAt": "2026-12-10T20:09:35.889Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1501
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.019755324679492,
+          "checkedAt": "2026-12-10T20:09:45.113Z",
+          "recordingId": "apple_music:724180809",
+          "artist": "Venetian Snares",
+          "song": "F**k Toronto Jungle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/39/cb/9d/39cb9d12-0a09-39af-0998-38178f0ecacb/mzaf_18188540560096817299.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "8d9c90ee803aa3d2955fbfc061b8614cb0a101062f0ee340d7a8535b4d1f9c12"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:27156818",
+          "venetian snares"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Hrvatski",
+        "song": "Vatstep Dsp",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/c1/02/2ec102b7-2d02-b6b7-33d8-01a4ddcb21e8/mzaf_7730464992301405903.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b6/2e/a3/b62ea3a5-3b8b-282a-96be-4f52490d9704/17474.jpg/100x100bb.jpg",
+        "duration_sec": "359.067",
+        "release_date": "2000-06-20",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/vatstep-dsp/724137625?i=724137681&uo=4",
+        "recording_id": "apple_music:724137681",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Hrvatski",
+        "song": "Vatstep Dsp",
+        "recordingId": "apple_music:724137681",
+        "provider": "apple_music",
+        "appleTrackId": "724137681",
+        "artistExternalId": "13828104",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/c1/02/2ec102b7-2d02-b6b7-33d8-01a4ddcb21e8/mzaf_7730464992301405903.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/vatstep-dsp/724137625?i=724137681&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "Swarm & Dither",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:724137681",
+          "recordingUrl": "https://music.apple.com/us/song/vatstep-dsp/724137681",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 2,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[1]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/1",
+          "fullArtist": "Hrvatski",
+          "fullTitle": "Vatstep Dsp",
+          "durationSeconds": 359.067,
+          "artistIds": [
+            "13828104"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/1",
+          "recordingId": "apple_music:724137681",
+          "fullArtist": "Hrvatski",
+          "fullTitle": "Vatstep Dsp",
+          "durationSeconds": 359.067
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:34.398Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/c1/02/2ec102b7-2d02-b6b7-33d8-01a4ddcb21e8/mzaf_7730464992301405903.plus.aac.p.m4a",
+          "contentLength": "989445",
+          "bytes": 989445,
+          "sha256": "e46787755b7f976fa202b3929a35798575cb16296719d4fc952ad63308d02f9f",
+          "checkedAt": "2026-12-10T20:09:35.873Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1476
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.137050952647924,
+          "checkedAt": "2026-12-10T20:09:48.906Z",
+          "recordingId": "apple_music:724137681",
+          "artist": "Hrvatski",
+          "song": "Vatstep Dsp",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/c1/02/2ec102b7-2d02-b6b7-33d8-01a4ddcb21e8/mzaf_7730464992301405903.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "c6767d2e8e449143c1bebd790868275b393e95b7ae1785eb0f0836241ec7d7ad"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:13828104",
+          "hrvatski"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Enduser",
+        "song": "My Shit Eats Tapes",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/82/2e/d0/822ed0bd-fe98-efec-9a5b-4edaf41bcd8c/mzaf_10154961261488648581.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a5/92/9b/a5929bec-44af-c815-79c7-08a6ecdc5f6b/193872146034_cover.jpg/100x100bb.jpg",
+        "duration_sec": "270.916",
+        "release_date": "2019-02-09",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/my-shit-eats-tapes/1479119920?i=1479119924&uo=4",
+        "recording_id": "apple_music:1479119924",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Enduser",
+        "song": "My Shit Eats Tapes",
+        "recordingId": "apple_music:1479119924",
+        "provider": "apple_music",
+        "appleTrackId": "1479119924",
+        "artistExternalId": "79612214",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/82/2e/d0/822ed0bd-fe98-efec-9a5b-4edaf41bcd8c/mzaf_10154961261488648581.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/my-shit-eats-tapes/1479119920?i=1479119924&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "Comparing Paths",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:1479119924",
+          "recordingUrl": "https://music.apple.com/us/song/my-shit-eats-tapes/1479119924",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 3,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[2]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/2",
+          "fullArtist": "Enduser",
+          "fullTitle": "My Shit Eats Tapes",
+          "durationSeconds": 270.916,
+          "artistIds": [
+            "79612214"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/2",
+          "recordingId": "apple_music:1479119924",
+          "fullArtist": "Enduser",
+          "fullTitle": "My Shit Eats Tapes",
+          "durationSeconds": 270.916
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:34.399Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/82/2e/d0/822ed0bd-fe98-efec-9a5b-4edaf41bcd8c/mzaf_10154961261488648581.plus.aac.p.m4a",
+          "contentLength": "1049017",
+          "bytes": 1049017,
+          "sha256": "822460b87fe5ecc716c595361daba08bac0454b196cd4fc6b5d0a63b2ae1ec02",
+          "checkedAt": "2026-12-10T20:09:35.964Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1566
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1386183796468234,
+          "checkedAt": "2026-12-10T20:09:52.646Z",
+          "recordingId": "apple_music:1479119924",
+          "artist": "Enduser",
+          "song": "My Shit Eats Tapes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/82/2e/d0/822ed0bd-fe98-efec-9a5b-4edaf41bcd8c/mzaf_10154961261488648581.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "64abf92dbca150a1eafc31ea2530df6c5774e4d53a8c7ae9c8cd4977c5711f67"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:79612214",
+          "enduser"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Jason Forrest",
+        "song": "Respect the C**k",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/82/ad/b382ad87-c6bc-26b9-adc5-804882a58750/mzaf_965083516225091964.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/3a/65/05/mzi.vfspfnse.jpg/100x100bb.jpg",
+        "duration_sec": "197.84",
+        "release_date": "2007-06-05",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/respect-the-c-k/253819790?i=253821260&uo=4",
+        "recording_id": "apple_music:253821260",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Jason Forrest",
+        "song": "Respect the C**k",
+        "recordingId": "apple_music:253821260",
+        "provider": "apple_music",
+        "appleTrackId": "253821260",
+        "artistExternalId": "20540785",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/82/ad/b382ad87-c6bc-26b9-adc5-804882a58750/mzaf_965083516225091964.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/respect-the-c-k/253819790?i=253821260&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "White Cock CD Compilation 1-4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:253821260",
+          "recordingUrl": "https://music.apple.com/us/song/respect-the-c-k/253821260",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 4,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[3]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/3",
+          "fullArtist": "Jason Forrest",
+          "fullTitle": "Respect the C**k",
+          "durationSeconds": 197.84,
+          "artistIds": [
+            "20540785"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/3",
+          "recordingId": "apple_music:253821260",
+          "fullArtist": "Jason Forrest",
+          "fullTitle": "Respect the C**k",
+          "durationSeconds": 197.84
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:35.875Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/82/ad/b382ad87-c6bc-26b9-adc5-804882a58750/mzaf_965083516225091964.plus.aac.p.m4a",
+          "contentLength": "1111342",
+          "bytes": 1111342,
+          "sha256": "3b62a457e0f412977c5ec6a1cd0f0d8710bf48fc6c24dd8da1e873d5bd9e031a",
+          "checkedAt": "2026-12-10T20:09:37.420Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1546
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1697457059922143,
+          "checkedAt": "2026-12-10T20:09:56.439Z",
+          "recordingId": "apple_music:253821260",
+          "artist": "Jason Forrest",
+          "song": "Respect the C**k",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/82/ad/b382ad87-c6bc-26b9-adc5-804882a58750/mzaf_965083516225091964.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "2dd928a932baeae3414864f0dc5859434cd60f45531325cce37100ef244e2fb1"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:20540785",
+          "jason forrest"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Kid606",
+        "song": "Don't Sweat the Technics-DubplateStyle",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/42/66/fa/4266fa13-3014-6c50-95cd-ee49f88ccfd0/mzaf_11349009771203827067.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ad/65/ee/mzi.pdmdypba.jpg/100x100bb.jpg",
+        "duration_sec": "514.267",
+        "release_date": "1998-05-26",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/dont-sweat-the-technics-dubplatestyle/448830316?i=448830390&uo=4",
+        "recording_id": "apple_music:448830390",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Kid606",
+        "song": "Don't Sweat the Technics-DubplateStyle",
+        "recordingId": "apple_music:448830390",
+        "provider": "apple_music",
+        "appleTrackId": "448830390",
+        "artistExternalId": "35216575",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/42/66/fa/4266fa13-3014-6c50-95cd-ee49f88ccfd0/mzaf_11349009771203827067.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/dont-sweat-the-technics-dubplatestyle/448830316?i=448830390&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "Don't Sweat the Technics++ (1997-1998)",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:448830390",
+          "recordingUrl": "https://music.apple.com/us/song/dont-sweat-the-technics-dubplatestyle/448830390",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 5,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[4]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/4",
+          "fullArtist": "Kid606",
+          "fullTitle": "Don't Sweat the Technics-DubplateStyle",
+          "durationSeconds": 514.267,
+          "artistIds": [
+            "35216575"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/4",
+          "recordingId": "apple_music:448830390",
+          "fullArtist": "Kid606",
+          "fullTitle": "Don't Sweat the Technics-DubplateStyle",
+          "durationSeconds": 514.267
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:35.891Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/42/66/fa/4266fa13-3014-6c50-95cd-ee49f88ccfd0/mzaf_11349009771203827067.plus.aac.p.m4a",
+          "contentLength": "1179450",
+          "bytes": 1179450,
+          "sha256": "255ac21a802fa2b9c0e0c84356295bad1f08da5555f8281087de95b6196b2a65",
+          "checkedAt": "2026-12-10T20:09:37.346Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1456
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.163235829682115,
+          "checkedAt": "2026-12-10T20:10:00.189Z",
+          "recordingId": "apple_music:448830390",
+          "artist": "Kid606",
+          "song": "Don't Sweat the Technics-DubplateStyle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/42/66/fa/4266fa13-3014-6c50-95cd-ee49f88ccfd0/mzaf_11349009771203827067.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "eb66c0225432b22dca5e43d2d0a02e9a784f55426b92665c3ea22b72e8898eb8"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:35216575",
+          "kid606"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Shitmat",
+        "song": "Haile Selassie Rules O.K.",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/0d/98/310d98de-8057-1f52-9855-9cb2894708bf/mzaf_13482960434123884693.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/0d/b0/590db050-c790-b019-0664-29bc5449d70f/17588.jpg/100x100bb.jpg",
+        "duration_sec": "334.72",
+        "release_date": "2004-07-27",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/haile-selassie-rules-o-k/724085490?i=724085788&uo=4",
+        "recording_id": "apple_music:724085788",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Shitmat",
+        "song": "Haile Selassie Rules O.K.",
+        "recordingId": "apple_music:724085788",
+        "provider": "apple_music",
+        "appleTrackId": "724085788",
+        "artistExternalId": "73699392",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/0d/98/310d98de-8057-1f52-9855-9cb2894708bf/mzaf_13482960434123884693.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/haile-selassie-rules-o-k/724085490?i=724085788&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "Full English Breakfest",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:724085788",
+          "recordingUrl": "https://music.apple.com/us/song/haile-selassie-rules-o-k/724085788",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 6,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[5]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/5",
+          "fullArtist": "Shitmat",
+          "fullTitle": "Haile Selassie Rules O.K.",
+          "durationSeconds": 334.72,
+          "artistIds": [
+            "73699392"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/5",
+          "recordingId": "apple_music:724085788",
+          "fullArtist": "Shitmat",
+          "fullTitle": "Haile Selassie Rules O.K.",
+          "durationSeconds": 334.72
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:35.965Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/0d/98/310d98de-8057-1f52-9855-9cb2894708bf/mzaf_13482960434123884693.plus.aac.p.m4a",
+          "contentLength": "1024887",
+          "bytes": 1024887,
+          "sha256": "a778dbede35dfcc6377864e75826684c6978d8e9bafb2238f5ef8e9bd66aa587",
+          "checkedAt": "2026-12-10T20:09:37.829Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1865
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1668555663169484,
+          "checkedAt": "2026-12-10T20:10:03.947Z",
+          "recordingId": "apple_music:724085788",
+          "artist": "Shitmat",
+          "song": "Haile Selassie Rules O.K.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/0d/98/310d98de-8057-1f52-9855-9cb2894708bf/mzaf_13482960434123884693.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "95b6f79e8f4407335f88044ab3342fa71bfb9203618b8df62a7f046f83d6f32c"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:73699392",
+          "shitmat"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Knifehandchop",
+        "song": "Bounty Killer Killer (Meccaknifehandchop)",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/b2/bc/feb2bcc2-1a06-f474-e0b0-25a54fea13c4/mzaf_14149942595411461882.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/94/d2/0794d287-5a82-61be-e992-938823e6536f/751937507925_cover.jpg/100x100bb.jpg",
+        "duration_sec": "171.213",
+        "release_date": "2003-03-17",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/bounty-killer-killer-meccaknifehandchop/1750111883?i=1750111897&uo=4",
+        "recording_id": "apple_music:1750111897",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Knifehandchop",
+        "song": "Bounty Killer Killer (Meccaknifehandchop)",
+        "recordingId": "apple_music:1750111897",
+        "provider": "apple_music",
+        "appleTrackId": "1750111897",
+        "artistExternalId": "20025733",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/b2/bc/feb2bcc2-1a06-f474-e0b0-25a54fea13c4/mzaf_14149942595411461882.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/bounty-killer-killer-meccaknifehandchop/1750111883?i=1750111897&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "Rockstopper",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:1750111897",
+          "recordingUrl": "https://music.apple.com/us/song/bounty-killer-killer-meccaknifehandchop/1750111897",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 7,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[6]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/6",
+          "fullArtist": "Knifehandchop",
+          "fullTitle": "Bounty Killer Killer (Meccaknifehandchop)",
+          "durationSeconds": 171.213,
+          "artistIds": [
+            "20025733"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/6",
+          "recordingId": "apple_music:1750111897",
+          "fullArtist": "Knifehandchop",
+          "fullTitle": "Bounty Killer Killer (Meccaknifehandchop)",
+          "durationSeconds": 171.213
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:37.348Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/b2/bc/feb2bcc2-1a06-f474-e0b0-25a54fea13c4/mzaf_14149942595411461882.plus.aac.p.m4a",
+          "contentLength": "989305",
+          "bytes": 989305,
+          "sha256": "6c454108da21664220646f2308a919ea6f422458eb87acd444f056dfffc10323",
+          "checkedAt": "2026-12-10T20:09:38.897Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.000544,
+            "decodedBytes": 5296192
+          },
+          "elapsedMs": 1550
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1660309509887328,
+          "checkedAt": "2026-12-10T20:10:07.696Z",
+          "recordingId": "apple_music:1750111897",
+          "artist": "Knifehandchop",
+          "song": "Bounty Killer Killer (Meccaknifehandchop)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/b2/bc/feb2bcc2-1a06-f474-e0b0-25a54fea13c4/mzaf_14149942595411461882.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "c9ab377af3bb10868c3cd5eaa41b0f71fa1c1d5d340c030f23c90806a3093f6d"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:20025733",
+          "knifehandchop"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Exile",
+        "song": "Silicon Chop (feat. Sub Focus)",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/98/f9/7498f9be-7e99-1797-d15b-b23c5ad672f1/mzaf_8338943712499555761.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/54/17/ea/5417ea31-5215-5f42-526e-2bcf5a4192cb/48290.jpg/100x100bb.jpg",
+        "duration_sec": "338.227",
+        "release_date": "2001-07-25",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/silicon-chop-feat-sub-focus/992537634?i=992537636&uo=4",
+        "recording_id": "apple_music:992537636",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Exile",
+        "song": "Silicon Chop (feat. Sub Focus)",
+        "recordingId": "apple_music:992537636",
+        "provider": "apple_music",
+        "appleTrackId": "992537636",
+        "artistExternalId": "724032800",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/98/f9/7498f9be-7e99-1797-d15b-b23c5ad672f1/mzaf_8338943712499555761.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/silicon-chop-feat-sub-focus/992537634?i=992537636&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "Pro Agonist",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:992537636",
+          "recordingUrl": "https://music.apple.com/us/song/silicon-chop-feat-sub-focus/992537636",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 8,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[7]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/7",
+          "fullArtist": "Exile",
+          "fullTitle": "Silicon Chop (feat. Sub Focus)",
+          "durationSeconds": 338.227,
+          "artistIds": [
+            "724032800"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/7",
+          "recordingId": "apple_music:992537636",
+          "fullArtist": "Exile",
+          "fullTitle": "Silicon Chop (feat. Sub Focus)",
+          "durationSeconds": 338.227
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:37.422Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/98/f9/7498f9be-7e99-1797-d15b-b23c5ad672f1/mzaf_8338943712499555761.plus.aac.p.m4a",
+          "contentLength": "1069802",
+          "bytes": 1069802,
+          "sha256": "d3dcae688f92f48c6a28372899be6625ef343958a3f75bf5a4112d07250c2ce4",
+          "checkedAt": "2026-12-10T20:09:37.905Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 484
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0812529956758934,
+          "checkedAt": "2026-12-10T20:10:11.456Z",
+          "recordingId": "apple_music:992537636",
+          "artist": "Exile",
+          "song": "Silicon Chop (feat. Sub Focus)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/98/f9/7498f9be-7e99-1797-d15b-b23c5ad672f1/mzaf_8338943712499555761.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "401bff00a750045f729774f6d9b90cc70c0862c1880245e11c66ba0ddca49340"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:724032800",
+          "exile",
+          "sub focus"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Bong-Ra",
+        "song": "Murder You",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/6a/e1/176ae12e-448b-b01b-c195-4bf790318903/mzaf_1766149520682374302.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/59/5e/bc/mzi.bzdltjku.jpg/100x100bb.jpg",
+        "duration_sec": "281.147",
+        "release_date": "2005-01-01",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/murder-you/265502559?i=265502567&uo=4",
+        "recording_id": "apple_music:265502567",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Bong-Ra",
+        "song": "Murder You",
+        "recordingId": "apple_music:265502567",
+        "provider": "apple_music",
+        "appleTrackId": "265502567",
+        "artistExternalId": "128507895",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/6a/e1/176ae12e-448b-b01b-c195-4bf790318903/mzaf_1766149520682374302.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/murder-you/265502559?i=265502567&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "Warrior Sound",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:265502567",
+          "recordingUrl": "https://music.apple.com/us/song/murder-you/265502567",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 9,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[8]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/8",
+          "fullArtist": "Bong-Ra",
+          "fullTitle": "Murder You",
+          "durationSeconds": 281.147,
+          "artistIds": [
+            "128507895"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/8",
+          "recordingId": "apple_music:265502567",
+          "fullArtist": "Bong-Ra",
+          "fullTitle": "Murder You",
+          "durationSeconds": 281.147
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:37.830Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/6a/e1/176ae12e-448b-b01b-c195-4bf790318903/mzaf_1766149520682374302.plus.aac.p.m4a",
+          "contentLength": "1065256",
+          "bytes": 1065256,
+          "sha256": "3380269e252ee4c647016c1e304aa2ed11614b732c348ba2907fed01c5730cfb",
+          "checkedAt": "2026-12-10T20:09:38.283Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 454
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.157781183670106,
+          "checkedAt": "2026-12-10T20:10:15.199Z",
+          "recordingId": "apple_music:265502567",
+          "artist": "Bong-Ra",
+          "song": "Murder You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/6a/e1/176ae12e-448b-b01b-c195-4bf790318903/mzaf_1766149520682374302.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "936a718c0a07eb07ff580c0bb2bbecfa84beb952aba09f69aa8579f1fb8bffee"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:128507895",
+          "bongra"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Drumcorps",
+        "song": "Forgive and Forget",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/d9/55/04d9555c-88b2-c3bb-caf8-3c2f6ae08b8e/mzaf_8370316249231592366.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/43/08/244308a4-2ec1-1601-bcf5-5ac41984b269/711209126728-copy-33eab814.png/100x100bb.jpg",
+        "duration_sec": "276.6",
+        "release_date": "2006-07-17",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/forgive-and-forget/6823879856?i=6823879861&uo=4",
+        "recording_id": "apple_music:6823879861",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Drumcorps",
+        "song": "Forgive and Forget",
+        "recordingId": "apple_music:6823879861",
+        "provider": "apple_music",
+        "appleTrackId": "6823879861",
+        "artistExternalId": "253774824",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/d9/55/04d9555c-88b2-c3bb-caf8-3c2f6ae08b8e/mzaf_8370316249231592366.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/forgive-and-forget/6823879856?i=6823879861&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "Grist",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:6823879861",
+          "recordingUrl": "https://music.apple.com/us/song/forgive-and-forget/6823879861",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 11,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[10]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/10",
+          "fullArtist": "Drumcorps",
+          "fullTitle": "Forgive and Forget",
+          "durationSeconds": 276.6,
+          "artistIds": [
+            "253774824"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/10",
+          "recordingId": "apple_music:6823879861",
+          "fullArtist": "Drumcorps",
+          "fullTitle": "Forgive and Forget",
+          "durationSeconds": 276.6
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:37.906Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/d9/55/04d9555c-88b2-c3bb-caf8-3c2f6ae08b8e/mzaf_8370316249231592366.plus.aac.p.m4a",
+          "contentLength": "1027510",
+          "bytes": 1027510,
+          "sha256": "aa909c96c30d667d825cedf5fcae5c9eb62748cd2fa806d5195166e02776769d",
+          "checkedAt": "2026-12-10T20:09:39.333Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 30.014989,
+            "decodedBytes": 5298740
+          },
+          "elapsedMs": 1428
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1593947536646096,
+          "checkedAt": "2026-12-10T20:10:18.954Z",
+          "recordingId": "apple_music:6823879861",
+          "artist": "Drumcorps",
+          "song": "Forgive and Forget",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/d9/55/04d9555c-88b2-c3bb-caf8-3c2f6ae08b8e/mzaf_8370316249231592366.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "8d454ccc3b145026c54ebc5f63c6dcf8b08a9acdb0f96d0460fd8601ce4a0b5b"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:253774824",
+          "drumcorps"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Duran Duran Duran",
+        "song": "Bass Face",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/56/e4/5156e403-318a-1abf-7cf2-cb873d1677d1/mzaf_10969740461997423099.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/65/c3/ab/mzi.aofcztkx.jpg/100x100bb.jpg",
+        "duration_sec": "286.427",
+        "release_date": "2010-09-14",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/bass-face/388935400?i=388935751&uo=4",
+        "recording_id": "apple_music:388935751",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Duran Duran Duran",
+        "song": "Bass Face",
+        "recordingId": "apple_music:388935751",
+        "provider": "apple_music",
+        "appleTrackId": "388935751",
+        "artistExternalId": "160898985",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/56/e4/5156e403-318a-1abf-7cf2-cb873d1677d1/mzaf_10969740461997423099.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/bass-face/388935400?i=388935751&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "Over Hard",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:388935751",
+          "recordingUrl": "https://music.apple.com/us/song/bass-face/388935751",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 12,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[11]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/11",
+          "fullArtist": "Duran Duran Duran",
+          "fullTitle": "Bass Face",
+          "durationSeconds": 286.427,
+          "artistIds": [
+            "160898985"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/11",
+          "recordingId": "apple_music:388935751",
+          "fullArtist": "Duran Duran Duran",
+          "fullTitle": "Bass Face",
+          "durationSeconds": 286.427
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:38.284Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/56/e4/5156e403-318a-1abf-7cf2-cb873d1677d1/mzaf_10969740461997423099.plus.aac.p.m4a",
+          "contentLength": "989751",
+          "bytes": 989751,
+          "sha256": "75c3b7d22376ff2a4a7c57443c6cf39772cb3167278cfcbd418d15eff15eb54c",
+          "checkedAt": "2026-12-10T20:09:39.433Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1150
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.081247973332876,
+          "checkedAt": "2026-12-10T20:10:22.715Z",
+          "recordingId": "apple_music:388935751",
+          "artist": "Duran Duran Duran",
+          "song": "Bass Face",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/56/e4/5156e403-318a-1abf-7cf2-cb873d1677d1/mzaf_10969740461997423099.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "3c78f9a2ba748c8f6dcb68c2bfdcdbde2a34a3f8b0b75826c365e3c1c8e6f7d2"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:160898985",
+          "duran duran duran"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakcore",
+        "artist": "Dev Null & Xanopticon",
+        "song": "Agoraphobic Nosebleed Remix",
+        "label": "",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/5c/c1/205cc166-bb96-8636-9a15-77d8ade11d0e/mzaf_3067704073840125005.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a7/b4/a7/mzi.kmxqtrcm.jpg/100x100bb.jpg",
+        "duration_sec": "259.707",
+        "release_date": "2005-06-21",
+        "artist_genre": "Best of Breakcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "source_url": "https://music.apple.com/us/album/agoraphobic-nosebleed-remix/292187594?i=292187700&uo=4",
+        "recording_id": "apple_music:292187700",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;editorial_membership_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakcore",
+        "artist": "Dev Null & Xanopticon",
+        "song": "Agoraphobic Nosebleed Remix",
+        "recordingId": "apple_music:292187700",
+        "provider": "apple_music",
+        "appleTrackId": "292187700",
+        "artistExternalId": "266319239",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/5c/c1/205cc166-bb96-8636-9a15-77d8ade11d0e/mzaf_3067704073840125005.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/agoraphobic-nosebleed-remix/292187594?i=292187700&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+        "releaseTitle": "Planet of the Fight Club - EP",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "editorial_membership_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:10:26.542Z",
+        "evidenceKind": "official_Apple_Music_editorial_playlist_membership",
+        "evidenceLabel": "Apple Music · Best of Breakcore",
+        "editorialMembership": {
+          "recordingId": "apple_music:292187700",
+          "recordingUrl": "https://music.apple.com/us/song/agoraphobic-nosebleed-remix/292187700",
+          "playlistId": "pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "position": 13,
+          "name": "Best of Breakcore",
+          "author": "Apple Music",
+          "url": "https://music.apple.com/us/playlist/best-of-breakcore/pl.8b2863f5974b45c1aa7317fbbe0e625e",
+          "htmlSha256": "8f12fb27691a624de51b7f0fe974a5a600ba474b0706c9e2a346a5b5453db675",
+          "checkedAt": "2026-12-10T19:52:01.610Z",
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/8864e03f54e38548297df92b3b2ef023ddd28049d2c8ff2671ffaed857a1e670.html",
+          "JSONLDLocator": "track[12]",
+          "serializedLockupPointer": "$/data/0/data/sections/1/items/12",
+          "fullArtist": "Dev Null & Xanopticon",
+          "fullTitle": "Agoraphobic Nosebleed Remix",
+          "durationSeconds": 259.707,
+          "artistIds": [
+            "266319239",
+            "251564138"
+          ]
+        },
+        "providerMetadata": {
+          "file": ".vercel/complete-204-20261210/apple-metadata/6f7389b719658f2f02e0d43beb51db3cd0869e8507c7c2749cafaf87865237b1.json",
+          "fileHash": "37887d332be1290560bac8e7583b43f66e76a13c891a5e2e679b42c7addd1c8f",
+          "url": "https://itunes.apple.com/lookup?id=724180809%2C724137681%2C1479119924%2C253821260%2C448830390%2C724085788%2C1750111897%2C992537636%2C265502567%2C724087529%2C6823879861%2C388935751%2C292187700%2C289307139&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:54:48.771Z",
+          "kind": "new_official_API",
+          "responseBodySha256": "230363d2ac920092f08772024ed2191fa2e65f5ebeb866d2e760dbd92eb6dbdc",
+          "pointer": "$/results/12",
+          "recordingId": "apple_music:292187700",
+          "fullArtist": "Dev Null & Xanopticon",
+          "fullTitle": "Agoraphobic Nosebleed Remix",
+          "durationSeconds": 259.707
+        },
+        "bpmExact": 0,
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:09:38.899Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/5c/c1/205cc166-bb96-8636-9a15-77d8ade11d0e/mzaf_3067704073840125005.plus.aac.p.m4a",
+          "contentLength": "1092465",
+          "bytes": 1092465,
+          "sha256": "8508c6e76027b54b16e8bd1401e034ce4538d6a56e0590a380fda22551e8d439",
+          "checkedAt": "2026-12-10T20:09:40.803Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1905
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0900507043270737,
+          "checkedAt": "2026-12-10T20:10:26.481Z",
+          "recordingId": "apple_music:292187700",
+          "artist": "Dev Null & Xanopticon",
+          "song": "Agoraphobic Nosebleed Remix",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/5c/c1/205cc166-bb96-8636-9a15-77d8ade11d0e/mzaf_3067704073840125005.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+          "approvedInputRecordSha256": "9dee3c69e225ad4bf2f2a346fed232483a0b4647e8d4757afff4ba2c931d6a21"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "exactEditorialMembership": true,
+        "fullArtistTitleDurationBoundByID": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:266319239",
+          "provider_artist_id:251564138",
+          "dev null xanopticon",
+          "dev null and xanopticon",
+          "dev null",
+          "xanopticon"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": [
+    {
+      "artist": "Venetian Snares",
+      "song": "F**k Toronto Jungle",
+      "recordingId": "apple_music:724180809",
+      "participants": [
+        "Venetian Snares"
+      ]
+    },
+    {
+      "artist": "Hrvatski",
+      "song": "Vatstep Dsp",
+      "recordingId": "apple_music:724137681",
+      "participants": [
+        "Hrvatski"
+      ]
+    },
+    {
+      "artist": "Enduser",
+      "song": "My Shit Eats Tapes",
+      "recordingId": "apple_music:1479119924",
+      "participants": [
+        "Enduser"
+      ]
+    },
+    {
+      "artist": "Jason Forrest",
+      "song": "Respect the C**k",
+      "recordingId": "apple_music:253821260",
+      "participants": [
+        "Jason Forrest"
+      ]
+    },
+    {
+      "artist": "Kid606",
+      "song": "Don't Sweat the Technics-DubplateStyle",
+      "recordingId": "apple_music:448830390",
+      "participants": [
+        "Kid606"
+      ]
+    },
+    {
+      "artist": "Shitmat",
+      "song": "Haile Selassie Rules O.K.",
+      "recordingId": "apple_music:724085788",
+      "participants": [
+        "Shitmat"
+      ]
+    },
+    {
+      "artist": "Knifehandchop",
+      "song": "Bounty Killer Killer (Meccaknifehandchop)",
+      "recordingId": "apple_music:1750111897",
+      "participants": [
+        "Knifehandchop"
+      ]
+    },
+    {
+      "artist": "Exile",
+      "song": "Silicon Chop (feat. Sub Focus)",
+      "recordingId": "apple_music:992537636",
+      "participants": [
+        "Exile",
+        "Sub Focus"
+      ]
+    },
+    {
+      "artist": "Bong-Ra",
+      "song": "Murder You",
+      "recordingId": "apple_music:265502567",
+      "participants": [
+        "Bong-Ra"
+      ]
+    },
+    {
+      "artist": "Drumcorps",
+      "song": "Forgive and Forget",
+      "recordingId": "apple_music:6823879861",
+      "participants": [
+        "Drumcorps"
+      ]
+    },
+    {
+      "artist": "Duran Duran Duran",
+      "song": "Bass Face",
+      "recordingId": "apple_music:388935751",
+      "participants": [
+        "Duran Duran Duran"
+      ]
+    },
+    {
+      "artist": "Dev Null & Xanopticon",
+      "song": "Agoraphobic Nosebleed Remix",
+      "recordingId": "apple_music:292187700",
+      "participants": [
+        "Dev Null & Xanopticon"
+      ]
+    }
+  ],
+  "provenance": {
+    "newSource": "style_depth_reviewed_20261210",
+    "newRecordingIds": [
+      "apple_music:724180809",
+      "apple_music:724137681",
+      "apple_music:1479119924",
+      "apple_music:253821260",
+      "apple_music:448830390",
+      "apple_music:724085788",
+      "apple_music:1750111897",
+      "apple_music:992537636",
+      "apple_music:265502567",
+      "apple_music:6823879861",
+      "apple_music:388935751",
+      "apple_music:292187700"
+    ],
+    "proposalSha256": "fdf57800df5b3d60f4c6783420b4f87a330ab93c899a58db01a74c673902c614",
+    "audioReceiptSha256": "4e34c846a32a59cae0e7a359a65335c24b1792c7d91abb67e8c0eff6f642fb39",
+    "priorCatalogs": [],
+    "noProviderEquivalenceInferred": true,
+    "tempoUnknown": true,
+    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability."
+  }
+}

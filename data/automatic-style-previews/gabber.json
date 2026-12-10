@@ -1,0 +1,1921 @@
+{
+  "version": 1,
+  "style": "gabber",
+  "checkedAt": "2026-12-10T20:02:02.264Z",
+  "records": [
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Lsdave",
+        "song": "Hardcore Gabber",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/8b/92/28/8b9228cf-9c57-59ca-a899-4b2503e02399/mzaf_5637835972452289650.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2017-09-05",
+        "duration_sec": "211.373",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/hardcore-gabber/1373481037?i=1373481509&uo=4",
+        "recording_id": "apple_music:1373481509",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Lsdave",
+        "song": "Hardcore Gabber",
+        "recordingId": "apple_music:1373481509",
+        "provider": "apple_music",
+        "appleTrackId": "1373481509",
+        "artistExternalId": "833583010",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/8b/92/28/8b9228cf-9c57-59ca-a899-4b2503e02399/mzaf_5637835972452289650.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/hardcore-gabber/1373481037?i=1373481509&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[22]",
+          "trackNumber": 1,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[22]",
+          "fullArtist": "Lsdave",
+          "title": "Hardcore Gabber",
+          "durationSeconds": 211.373,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lsdave"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:09.565Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/8b/92/28/8b9228cf-9c57-59ca-a899-4b2503e02399/mzaf_5637835972452289650.plus.aac.p.m4a",
+          "contentLength": "1047737",
+          "bytes": 1047737,
+          "sha256": "fc342fb6541cb2b8b121becca81728e9005390debd16596e49b278d64ddbc2a7",
+          "checkedAt": "2026-12-10T20:01:11.252Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1688
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0652491746787005,
+          "checkedAt": "2026-12-10T20:01:20.836Z",
+          "recordingId": "apple_music:1373481509",
+          "artist": "Lsdave",
+          "song": "Hardcore Gabber",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/8b/92/28/8b9228cf-9c57-59ca-a899-4b2503e02399/mzaf_5637835972452289650.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "a237ce5f8d9422572a6c608a6018827361d9bf3581bd5c36ebbacb825f21b0c8"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:833583010",
+          "lsdave"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Dustrializer",
+        "song": "Destined for Darkness",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ce/d8/3e/ced83e51-f3ee-0576-38b4-66dea0dcf03b/mzaf_1675734669457640982.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2018-03-09",
+        "duration_sec": "362.55",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/destined-for-darkness/1373481037?i=1373481512&uo=4",
+        "recording_id": "apple_music:1373481512",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Dustrializer",
+        "song": "Destined for Darkness",
+        "recordingId": "apple_music:1373481512",
+        "provider": "apple_music",
+        "appleTrackId": "1373481512",
+        "artistExternalId": "1351745200",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ce/d8/3e/ced83e51-f3ee-0576-38b4-66dea0dcf03b/mzaf_1675734669457640982.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/destined-for-darkness/1373481037?i=1373481512&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[25]",
+          "trackNumber": 4,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[25]",
+          "fullArtist": "Dustrializer",
+          "title": "Destined for Darkness",
+          "durationSeconds": 362.55,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dustrializer"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:09.573Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ce/d8/3e/ced83e51-f3ee-0576-38b4-66dea0dcf03b/mzaf_1675734669457640982.plus.aac.p.m4a",
+          "contentLength": "1075444",
+          "bytes": 1075444,
+          "sha256": "6829021b7f5c9684fc35453c61ff9ff481601d04c9b1579aaefd95ceca6ba753",
+          "checkedAt": "2026-12-10T20:01:10.508Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 936
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1213362976833365,
+          "checkedAt": "2026-12-10T20:01:24.812Z",
+          "recordingId": "apple_music:1373481512",
+          "artist": "Dustrializer",
+          "song": "Destined for Darkness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ce/d8/3e/ced83e51-f3ee-0576-38b4-66dea0dcf03b/mzaf_1675734669457640982.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "eda5f818c087eb01070887302688623f40a7fa17aa180141b5c7d45901a45f70"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1351745200",
+          "dustrializer"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Kasparov",
+        "song": "People!",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/5d/d6/64/5dd66410-5a6f-bd2e-8ab2-ffc31a2c77b7/mzaf_1994152001177970085.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2018-03-12",
+        "duration_sec": "223.114",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/people/1373481037?i=1373481513&uo=4",
+        "recording_id": "apple_music:1373481513",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Kasparov",
+        "song": "People!",
+        "recordingId": "apple_music:1373481513",
+        "provider": "apple_music",
+        "appleTrackId": "1373481513",
+        "artistExternalId": "1485252750",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/5d/d6/64/5dd66410-5a6f-bd2e-8ab2-ffc31a2c77b7/mzaf_1994152001177970085.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/people/1373481037?i=1373481513&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[26]",
+          "trackNumber": 5,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[26]",
+          "fullArtist": "Kasparov",
+          "title": "People!",
+          "durationSeconds": 223.114,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kasparov"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:09.574Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/5d/d6/64/5dd66410-5a6f-bd2e-8ab2-ffc31a2c77b7/mzaf_1994152001177970085.plus.aac.p.m4a",
+          "contentLength": "1023796",
+          "bytes": 1023796,
+          "sha256": "3edd1e2cb1970b2649d7437005246f543f9f5484df0ad3fa1b21a8f486c98f57",
+          "checkedAt": "2026-12-10T20:01:10.593Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1020
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1389507193230393,
+          "checkedAt": "2026-12-10T20:01:28.582Z",
+          "recordingId": "apple_music:1373481513",
+          "artist": "Kasparov",
+          "song": "People!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/5d/d6/64/5dd66410-5a6f-bd2e-8ab2-ffc31a2c77b7/mzaf_1994152001177970085.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "647803f3227b2f2850446c2a6b3b09f008cc0944fc7ab6b5860c840a4eb72252"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1485252750",
+          "kasparov"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "X-Teknokore",
+        "song": "Damage System",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5b/26/b5/5b26b58e-7cda-3775-570d-30e8625c74bd/mzaf_7002876115727621108.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2018-05-05",
+        "duration_sec": "354.949",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/damage-system/1373481037?i=1373481514&uo=4",
+        "recording_id": "apple_music:1373481514",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "X-Teknokore",
+        "song": "Damage System",
+        "recordingId": "apple_music:1373481514",
+        "provider": "apple_music",
+        "appleTrackId": "1373481514",
+        "artistExternalId": "709546696",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5b/26/b5/5b26b58e-7cda-3775-570d-30e8625c74bd/mzaf_7002876115727621108.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/damage-system/1373481037?i=1373481514&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[27]",
+          "trackNumber": 6,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[27]",
+          "fullArtist": "X-Teknokore",
+          "title": "Damage System",
+          "durationSeconds": 354.949,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "X-Teknokore"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:10.510Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5b/26/b5/5b26b58e-7cda-3775-570d-30e8625c74bd/mzaf_7002876115727621108.plus.aac.p.m4a",
+          "contentLength": "1084513",
+          "bytes": 1084513,
+          "sha256": "1b5a19aa814df6f0a0a5ce255800fbf3421c96f8cb1bdd243ab325eb3048a301",
+          "checkedAt": "2026-12-10T20:01:11.660Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1151
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1269758370049026,
+          "checkedAt": "2026-12-10T20:01:32.325Z",
+          "recordingId": "apple_music:1373481514",
+          "artist": "X-Teknokore",
+          "song": "Damage System",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5b/26/b5/5b26b58e-7cda-3775-570d-30e8625c74bd/mzaf_7002876115727621108.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "1643d7bfca398f4d8532e045d0e76a6554c9d471a2417f72ca0fa58ec1158404"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:709546696",
+          "xteknokore"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Dj Seak",
+        "song": "Stay Hardcore",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/52/df/18/52df18d4-3b66-9c93-2863-3f173de0a79c/mzaf_8095387920898473351.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2018-01-11",
+        "duration_sec": "329.333",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/stay-hardcore/1373481037?i=1373481515&uo=4",
+        "recording_id": "apple_music:1373481515",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Dj Seak",
+        "song": "Stay Hardcore",
+        "recordingId": "apple_music:1373481515",
+        "provider": "apple_music",
+        "appleTrackId": "1373481515",
+        "artistExternalId": "435480401",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/52/df/18/52df18d4-3b66-9c93-2863-3f173de0a79c/mzaf_8095387920898473351.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/stay-hardcore/1373481037?i=1373481515&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[28]",
+          "trackNumber": 7,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[28]",
+          "fullArtist": "Dj Seak",
+          "title": "Stay Hardcore",
+          "durationSeconds": 329.333,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Seak"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:10.595Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/52/df/18/52df18d4-3b66-9c93-2863-3f173de0a79c/mzaf_8095387920898473351.plus.aac.p.m4a",
+          "contentLength": "1036777",
+          "bytes": 1036777,
+          "sha256": "410ce504319300eae67e9f9574632b62e3fbb31fa156c63fb45613e501e7fc65",
+          "checkedAt": "2026-12-10T20:01:12.710Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 2116
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.002477009658072,
+          "checkedAt": "2026-12-10T20:01:35.867Z",
+          "recordingId": "apple_music:1373481515",
+          "artist": "Dj Seak",
+          "song": "Stay Hardcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/52/df/18/52df18d4-3b66-9c93-2863-3f173de0a79c/mzaf_8095387920898473351.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "4b8099937a1f1864eecc83452b65328f81b9100415a337057a09fd28955736df"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:435480401",
+          "dj seak"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Barotek",
+        "song": "Hardbase Creator",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4a/25/87/4a258701-c52a-6940-50e6-736856579287/mzaf_4645446513963777239.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2017-08-14",
+        "duration_sec": "320",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/hardbase-creator/1373481037?i=1373481520&uo=4",
+        "recording_id": "apple_music:1373481520",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Barotek",
+        "song": "Hardbase Creator",
+        "recordingId": "apple_music:1373481520",
+        "provider": "apple_music",
+        "appleTrackId": "1373481520",
+        "artistExternalId": "1074460828",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4a/25/87/4a258701-c52a-6940-50e6-736856579287/mzaf_4645446513963777239.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/hardbase-creator/1373481037?i=1373481520&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[33]",
+          "trackNumber": 12,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[33]",
+          "fullArtist": "Barotek",
+          "title": "Hardbase Creator",
+          "durationSeconds": 320,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Barotek"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:11.254Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4a/25/87/4a258701-c52a-6940-50e6-736856579287/mzaf_4645446513963777239.plus.aac.p.m4a",
+          "contentLength": "1050376",
+          "bytes": 1050376,
+          "sha256": "fff813226cac9f85297ea0a01ab34f66674f057fbb70c4b09fcec449fb75ef60",
+          "checkedAt": "2026-12-10T20:01:13.344Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 2091
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1172172759766146,
+          "checkedAt": "2026-12-10T20:01:39.652Z",
+          "recordingId": "apple_music:1373481520",
+          "artist": "Barotek",
+          "song": "Hardbase Creator",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/4a/25/87/4a258701-c52a-6940-50e6-736856579287/mzaf_4645446513963777239.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "00b7c5db8d79f60da9390afbf341854e0c4478c64a130a3d38b555aa597ffe25"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1074460828",
+          "barotek"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "NAFRI DUO",
+        "song": "Rest in Peace",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2c/1d/22/2c1d2278-4629-73a5-9d0b-68ee463f536b/mzaf_1813655624357690062.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2017-06-28",
+        "duration_sec": "456.49",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/rest-in-peace/1373481037?i=1373481701&uo=4",
+        "recording_id": "apple_music:1373481701",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "NAFRI DUO",
+        "song": "Rest in Peace",
+        "recordingId": "apple_music:1373481701",
+        "provider": "apple_music",
+        "appleTrackId": "1373481701",
+        "artistExternalId": "1245560841",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2c/1d/22/2c1d2278-4629-73a5-9d0b-68ee463f536b/mzaf_1813655624357690062.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/rest-in-peace/1373481037?i=1373481701&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[34]",
+          "trackNumber": 13,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[34]",
+          "fullArtist": "NAFRI DUO",
+          "title": "Rest in Peace",
+          "durationSeconds": 456.49,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NAFRI DUO"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:11.662Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2c/1d/22/2c1d2278-4629-73a5-9d0b-68ee463f536b/mzaf_1813655624357690062.plus.aac.p.m4a",
+          "contentLength": "1103881",
+          "bytes": 1103881,
+          "sha256": "4a4cb9e500bac2d404ce3a45ec045446e9157ea6158b1c7f02185cd2683a98c7",
+          "checkedAt": "2026-12-10T20:01:13.505Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1844
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1124320536728223,
+          "checkedAt": "2026-12-10T20:01:43.404Z",
+          "recordingId": "apple_music:1373481701",
+          "artist": "NAFRI DUO",
+          "song": "Rest in Peace",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/2c/1d/22/2c1d2278-4629-73a5-9d0b-68ee463f536b/mzaf_1813655624357690062.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "6e6a3b468d43a7f3b4a9094cf936d9709d5e934c0179ae149f6e80398e5d5c47"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1245560841",
+          "nafri duo"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Koney",
+        "song": "Magic & Technology",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/d4/91/9f/d4919f45-8303-171d-1beb-7c7750c59b3a/mzaf_6111252294093821434.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2017-07-14",
+        "duration_sec": "302.231",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/magic-technology/1373481037?i=1373481703&uo=4",
+        "recording_id": "apple_music:1373481703",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Koney",
+        "song": "Magic & Technology",
+        "recordingId": "apple_music:1373481703",
+        "provider": "apple_music",
+        "appleTrackId": "1373481703",
+        "artistExternalId": "287415877",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/d4/91/9f/d4919f45-8303-171d-1beb-7c7750c59b3a/mzaf_6111252294093821434.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/magic-technology/1373481037?i=1373481703&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[36]",
+          "trackNumber": 15,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[36]",
+          "fullArtist": "Koney",
+          "title": "Magic & Technology",
+          "durationSeconds": 302.231,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Koney"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:12.712Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/d4/91/9f/d4919f45-8303-171d-1beb-7c7750c59b3a/mzaf_6111252294093821434.plus.aac.p.m4a",
+          "contentLength": "1091194",
+          "bytes": 1091194,
+          "sha256": "76fa45d5b7104b59036c4ac4058c7a994b73a7b5a6d4c3d1e0d84e83116a3fac",
+          "checkedAt": "2026-12-10T20:01:14.839Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 2128
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.130377186002507,
+          "checkedAt": "2026-12-10T20:01:47.179Z",
+          "recordingId": "apple_music:1373481703",
+          "artist": "Koney",
+          "song": "Magic & Technology",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/d4/91/9f/d4919f45-8303-171d-1beb-7c7750c59b3a/mzaf_6111252294093821434.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "d437d482c7894b20c8fe083803e92046840715c21088ce560274d1c73c48cdc4"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:287415877",
+          "koney"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "S.o.t.u.i. & Kortarow",
+        "song": "You Complete Me",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/83/95/6f/83956f1e-b2fc-388a-cd79-748d222d1904/mzaf_3539964635932694639.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2017-03-09",
+        "duration_sec": "294",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/you-complete-me/1373481037?i=1373481706&uo=4",
+        "recording_id": "apple_music:1373481706",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "S.o.t.u.i. & Kortarow",
+        "song": "You Complete Me",
+        "recordingId": "apple_music:1373481706",
+        "provider": "apple_music",
+        "appleTrackId": "1373481706",
+        "artistExternalId": "1043778840",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/83/95/6f/83956f1e-b2fc-388a-cd79-748d222d1904/mzaf_3539964635932694639.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/you-complete-me/1373481037?i=1373481706&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[39]",
+          "trackNumber": 18,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[39]",
+          "fullArtist": "S.o.t.u.i. & Kortarow",
+          "title": "You Complete Me",
+          "durationSeconds": 294,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "S.o.t.u.i. & Kortarow"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:13.345Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/83/95/6f/83956f1e-b2fc-388a-cd79-748d222d1904/mzaf_3539964635932694639.plus.aac.p.m4a",
+          "contentLength": "1059472",
+          "bytes": 1059472,
+          "sha256": "75a274c0525747a460a84219b2c6ffb382b5afaf15006fcf42a64ef654789f14",
+          "checkedAt": "2026-12-10T20:01:14.237Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 893
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1184750453416488,
+          "checkedAt": "2026-12-10T20:01:50.915Z",
+          "recordingId": "apple_music:1373481706",
+          "artist": "S.o.t.u.i. & Kortarow",
+          "song": "You Complete Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/83/95/6f/83956f1e-b2fc-388a-cd79-748d222d1904/mzaf_3539964635932694639.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "9ad4f8083038bf2409128ca0bd136eb2b040f1e21cb15fe2a2d5674355ed9453"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1043778840",
+          "sotui kortarow",
+          "sotui and kortarow",
+          "sotui",
+          "kortarow"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Amp Attack",
+        "song": "Supernatural",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/42/9f/f5/429ff55e-c1f6-b653-092c-39c76441ac50/mzaf_2064356151790287060.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2017-02-16",
+        "duration_sec": "421.695",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/supernatural/1373481037?i=1373481709&uo=4",
+        "recording_id": "apple_music:1373481709",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Amp Attack",
+        "song": "Supernatural",
+        "recordingId": "apple_music:1373481709",
+        "provider": "apple_music",
+        "appleTrackId": "1373481709",
+        "artistExternalId": "259802630",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/42/9f/f5/429ff55e-c1f6-b653-092c-39c76441ac50/mzaf_2064356151790287060.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/supernatural/1373481037?i=1373481709&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[42]",
+          "trackNumber": 21,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[42]",
+          "fullArtist": "Amp Attack",
+          "title": "Supernatural",
+          "durationSeconds": 421.695,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Amp Attack"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:13.506Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/42/9f/f5/429ff55e-c1f6-b653-092c-39c76441ac50/mzaf_2064356151790287060.plus.aac.p.m4a",
+          "contentLength": "1052983",
+          "bytes": 1052983,
+          "sha256": "3c8cb187278134bbd81db1c7dbbc39454b9eaa5fbcad6cefc2a460780a072ee0",
+          "checkedAt": "2026-12-10T20:01:14.456Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 950
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0404949773406114,
+          "checkedAt": "2026-12-10T20:01:54.682Z",
+          "recordingId": "apple_music:1373481709",
+          "artist": "Amp Attack",
+          "song": "Supernatural",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/42/9f/f5/429ff55e-c1f6-b653-092c-39c76441ac50/mzaf_2064356151790287060.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "d589afdae908206417ab76a780ffeda3933d2ae3391fab5706701ed37fa499f0"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:259802630",
+          "amp attack"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Scorpion Hoplite",
+        "song": "La Posta di Falcone",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/b6/d3/bf/b6d3bf4f-0753-8812-7864-19c6cbd1f759/mzaf_7855782912048741315.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2016-12-30",
+        "duration_sec": "307.765",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/la-posta-di-falcone/1373481037?i=1373481710&uo=4",
+        "recording_id": "apple_music:1373481710",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Scorpion Hoplite",
+        "song": "La Posta di Falcone",
+        "recordingId": "apple_music:1373481710",
+        "provider": "apple_music",
+        "appleTrackId": "1373481710",
+        "artistExternalId": "1065463954",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/b6/d3/bf/b6d3bf4f-0753-8812-7864-19c6cbd1f759/mzaf_7855782912048741315.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/la-posta-di-falcone/1373481037?i=1373481710&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[43]",
+          "trackNumber": 22,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[43]",
+          "fullArtist": "Scorpion Hoplite",
+          "title": "La Posta di Falcone",
+          "durationSeconds": 307.765,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scorpion Hoplite"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:14.238Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/b6/d3/bf/b6d3bf4f-0753-8812-7864-19c6cbd1f759/mzaf_7855782912048741315.plus.aac.p.m4a",
+          "contentLength": "1181671",
+          "bytes": 1181671,
+          "sha256": "42c0aac2c57c5aa2f9e28254c9630940bf9fc8db48e333fc45d1995500997445",
+          "checkedAt": "2026-12-10T20:01:15.292Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1055
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.130339761667113,
+          "checkedAt": "2026-12-10T20:01:58.436Z",
+          "recordingId": "apple_music:1373481710",
+          "artist": "Scorpion Hoplite",
+          "song": "La Posta di Falcone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/b6/d3/bf/b6d3bf4f-0753-8812-7864-19c6cbd1f759/mzaf_7855782912048741315.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "a70a09738100b64516b27d86888d669df1923d7e06a2373a94db56f30ce4a08b"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1065463954",
+          "scorpion hoplite"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "gabber",
+        "artist": "Political Baddie",
+        "song": "Jesus Shaped Rock Ponse",
+        "label": "Commercial Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7b/82/27/7b8227d7-3252-b489-53e3-2093b1fc7e93/mzaf_1600060664121525600.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c3/d7/83/c3d78306-85c7-a5f0-0d90-222a0c034c32/cover_10134241.jpg/100x100bb.jpg",
+        "release_date": "2008-01-01",
+        "duration_sec": "184.088",
+        "artist_genre": "Gabber Is Family, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "source_url": "https://music.apple.com/us/album/jesus-shaped-rock-ponse/1373481037?i=1373481711&uo=4",
+        "recording_id": "apple_music:1373481711",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "gabber",
+        "artist": "Political Baddie",
+        "song": "Jesus Shaped Rock Ponse",
+        "recordingId": "apple_music:1373481711",
+        "provider": "apple_music",
+        "appleTrackId": "1373481711",
+        "artistExternalId": "379314274",
+        "appleCollectionId": "1373481037",
+        "releaseTitle": "Gabber Is Family, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7b/82/27/7b8227d7-3252-b489-53e3-2093b1fc7e93/mzaf_1600060664121525600.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/jesus-shaped-rock-ponse/1373481037?i=1373481711&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T20:02:02.264Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Commercial Underground · Gabber Is Family, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1373481037",
+          "collectionName": "Gabber Is Family, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2018 Commercial Underground",
+          "primaryGenreName": "Hardcore",
+          "collectionViewUrl": "https://music.apple.com/us/album/gabber-is-family-vol-1/1373481037?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[44]",
+          "trackNumber": 23,
+          "trackCount": 27,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "rootApprovedGenreContext": {
+            "style": "gabber",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "1373481037"
+            ],
+            "publisherKeywords": [
+              "Commercial Underground"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Hardcore"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1543091745%2C1373481037%2C614336586&entity=song&limit=200&country=us",
+          "checkedAt": "2026-12-10T19:36:40.785Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/3499fe0e6bbcb02dd35ff9b1391ae39fd08054ad50b47234931ba98de1a116fa.json",
+          "sourceFileSha256": "3cfe7af6e688e3be8bdf1bb1537cab1ce6fcc81a638145ee46b38149cd586a2e",
+          "responseBodySha256": "4269cce55e524fd4432f58e45dd7746ad04276cc544c5ecccaa5bd0b1a6a5a65",
+          "recordLocator": "body.results[44]",
+          "fullArtist": "Political Baddie",
+          "title": "Jesus Shaped Rock Ponse",
+          "durationSeconds": 184.088,
+          "collectionId": "1373481037",
+          "collectionTitle": "Gabber Is Family, Vol. 1",
+          "primaryGenreName": "Hardcore",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Political Baddie"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T20:01:14.457Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7b/82/27/7b8227d7-3252-b489-53e3-2093b1fc7e93/mzaf_1600060664121525600.plus.aac.p.m4a",
+          "contentLength": "1045638",
+          "bytes": 1045638,
+          "sha256": "35d880b3d2b909c71e09468f7b8b283f4c389d3a530f8ee54aeb5eceb5f64a42",
+          "checkedAt": "2026-12-10T20:01:16.547Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 2091
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.127557451346257,
+          "checkedAt": "2026-12-10T20:02:02.191Z",
+          "recordingId": "apple_music:1373481711",
+          "artist": "Political Baddie",
+          "song": "Jesus Shaped Rock Ponse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/7b/82/27/7b8227d7-3252-b489-53e3-2093b1fc7e93/mzaf_1600060664121525600.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+          "approvedInputRecordSha256": "2a6e360caf9ebba3bc93632f72ff0c0137fd73baf4487b84d0e5a3b17480d248"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:379314274",
+          "political baddie"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": [
+    {
+      "artist": "Lsdave",
+      "song": "Hardcore Gabber",
+      "recordingId": "apple_music:1373481509",
+      "participants": [
+        "Lsdave"
+      ]
+    },
+    {
+      "artist": "Dustrializer",
+      "song": "Destined for Darkness",
+      "recordingId": "apple_music:1373481512",
+      "participants": [
+        "Dustrializer"
+      ]
+    },
+    {
+      "artist": "Kasparov",
+      "song": "People!",
+      "recordingId": "apple_music:1373481513",
+      "participants": [
+        "Kasparov"
+      ]
+    },
+    {
+      "artist": "X-Teknokore",
+      "song": "Damage System",
+      "recordingId": "apple_music:1373481514",
+      "participants": [
+        "X-Teknokore"
+      ]
+    },
+    {
+      "artist": "Dj Seak",
+      "song": "Stay Hardcore",
+      "recordingId": "apple_music:1373481515",
+      "participants": [
+        "Dj Seak"
+      ]
+    },
+    {
+      "artist": "Barotek",
+      "song": "Hardbase Creator",
+      "recordingId": "apple_music:1373481520",
+      "participants": [
+        "Barotek"
+      ]
+    },
+    {
+      "artist": "NAFRI DUO",
+      "song": "Rest in Peace",
+      "recordingId": "apple_music:1373481701",
+      "participants": [
+        "NAFRI DUO"
+      ]
+    },
+    {
+      "artist": "Koney",
+      "song": "Magic & Technology",
+      "recordingId": "apple_music:1373481703",
+      "participants": [
+        "Koney"
+      ]
+    },
+    {
+      "artist": "S.o.t.u.i. & Kortarow",
+      "song": "You Complete Me",
+      "recordingId": "apple_music:1373481706",
+      "participants": [
+        "S.o.t.u.i. & Kortarow"
+      ]
+    },
+    {
+      "artist": "Amp Attack",
+      "song": "Supernatural",
+      "recordingId": "apple_music:1373481709",
+      "participants": [
+        "Amp Attack"
+      ]
+    },
+    {
+      "artist": "Scorpion Hoplite",
+      "song": "La Posta di Falcone",
+      "recordingId": "apple_music:1373481710",
+      "participants": [
+        "Scorpion Hoplite"
+      ]
+    },
+    {
+      "artist": "Political Baddie",
+      "song": "Jesus Shaped Rock Ponse",
+      "recordingId": "apple_music:1373481711",
+      "participants": [
+        "Political Baddie"
+      ]
+    }
+  ],
+  "provenance": {
+    "newSource": "style_depth_reviewed_20261210",
+    "newRecordingIds": [
+      "apple_music:1373481509",
+      "apple_music:1373481512",
+      "apple_music:1373481513",
+      "apple_music:1373481514",
+      "apple_music:1373481515",
+      "apple_music:1373481520",
+      "apple_music:1373481701",
+      "apple_music:1373481703",
+      "apple_music:1373481706",
+      "apple_music:1373481709",
+      "apple_music:1373481710",
+      "apple_music:1373481711"
+    ],
+    "proposalSha256": "5a9e1eaa550b9ea5aae98e10322133a3b560d0e5a40a4ff7040e6b0138788098",
+    "audioReceiptSha256": "7b06f1ea0451da0f078d174c500c620a87b2a128b530f4f8b47530eed6c103c9",
+    "priorCatalogs": [],
+    "noProviderEquivalenceInferred": true,
+    "tempoUnknown": true,
+    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability."
+  }
+}

@@ -1,0 +1,1966 @@
+{
+  "version": 1,
+  "style": "hard_trance",
+  "checkedAt": "2026-12-10T19:51:19.229Z",
+  "records": [
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "David Forbes",
+        "song": "Xylem",
+        "label": "Cloud 9 Dance BV",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/87/63/4987632c-5a9f-50b6-6889-40d2a08a1360/mzaf_10185841058056594007.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/51/d5/mzi.wmuramkh.jpg/100x100bb.jpg",
+        "release_date": "2007-05-13",
+        "duration_sec": "469.478",
+        "artist_genre": "Hard Trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+        "source_url": "https://music.apple.com/us/album/xylem/260058376?i=260058660&uo=4",
+        "recording_id": "apple_music:260058660",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "David Forbes",
+        "song": "Xylem",
+        "recordingId": "apple_music:260058660",
+        "provider": "apple_music",
+        "appleTrackId": "260058660",
+        "artistExternalId": "128691553",
+        "appleCollectionId": "260058376",
+        "releaseTitle": "Hard Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/87/63/4987632c-5a9f-50b6-6889-40d2a08a1360/mzaf_10185841058056594007.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/xylem/260058376?i=260058660&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Cloud 9 Dance BV · Hard Trance",
+        "publisherGenreCollection": {
+          "collectionId": "260058376",
+          "collectionName": "Hard Trance",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2007 Cloud 9 Dance BV",
+          "primaryGenreName": "Dance",
+          "collectionViewUrl": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[24]",
+          "trackNumber": 3,
+          "trackCount": 15,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[24]",
+          "fullArtist": "David Forbes",
+          "title": "Xylem",
+          "durationSeconds": 469.478,
+          "collectionId": "260058376",
+          "collectionTitle": "Hard Trance",
+          "primaryGenreName": "Dance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "David Forbes"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:25.221Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/87/63/4987632c-5a9f-50b6-6889-40d2a08a1360/mzaf_10185841058056594007.plus.aac.p.m4a",
+          "contentLength": "1110724",
+          "bytes": 1110724,
+          "sha256": "b02089f7f1c566e388084150d3288394b85883003aef550c933aa84738867094",
+          "checkedAt": "2026-12-10T19:50:26.777Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1558
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1349701859902157,
+          "checkedAt": "2026-12-10T19:50:37.903Z",
+          "recordingId": "apple_music:260058660",
+          "artist": "David Forbes",
+          "song": "Xylem",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/87/63/4987632c-5a9f-50b6-6889-40d2a08a1360/mzaf_10185841058056594007.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "28c1004d77613eb4ae5c65f21937db7fb41879cc0bd49a721a4056f59dd03f86"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:128691553",
+          "david forbes"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Shangel",
+        "song": "Say It's Forever",
+        "label": "Psy-Attack Records",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/7f/d2/17/7fd217f1-9a9e-428e-d18d-7c6d9c8f87b5/mzaf_6686806423450292093.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/e5/47/d5/e547d51e-7be3-7f46-b462-b53149eee272/cover_10110721.jpg/100x100bb.jpg",
+        "release_date": "2012-02-24",
+        "duration_sec": "331.478",
+        "artist_genre": "Avantgarde Hardtrance, Vol. 2",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-2/1155451241?uo=4",
+        "source_url": "https://music.apple.com/us/album/say-its-forever/1155451241?i=1155453520&uo=4",
+        "recording_id": "apple_music:1155453520",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Shangel",
+        "song": "Say It's Forever",
+        "recordingId": "apple_music:1155453520",
+        "provider": "apple_music",
+        "appleTrackId": "1155453520",
+        "artistExternalId": "501848399",
+        "appleCollectionId": "1155451241",
+        "releaseTitle": "Avantgarde Hardtrance, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/7f/d2/17/7fd217f1-9a9e-428e-d18d-7c6d9c8f87b5/mzaf_6686806423450292093.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/say-its-forever/1155451241?i=1155453520&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-2/1155451241?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Psy-Attack Records · Avantgarde Hardtrance, Vol. 2",
+        "publisherGenreCollection": {
+          "collectionId": "1155451241",
+          "collectionName": "Avantgarde Hardtrance, Vol. 2",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2016 Psy-Attack Records",
+          "primaryGenreName": "Trance",
+          "collectionViewUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-2/1155451241?uo=4",
+          "collectionMetadataLocator": "body.results[37]",
+          "trackMetadataLocator": "body.results[38]",
+          "trackNumber": 1,
+          "trackCount": 45,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[38]",
+          "fullArtist": "Shangel",
+          "title": "Say It's Forever",
+          "durationSeconds": 331.478,
+          "collectionId": "1155451241",
+          "collectionTitle": "Avantgarde Hardtrance, Vol. 2",
+          "primaryGenreName": "Trance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shangel"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:25.230Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/7f/d2/17/7fd217f1-9a9e-428e-d18d-7c6d9c8f87b5/mzaf_6686806423450292093.plus.aac.p.m4a",
+          "contentLength": "1087105",
+          "bytes": 1087105,
+          "sha256": "72300552a788efcd2b481ed4c91157353692dfb0d0d14044127b76bd530eb291",
+          "checkedAt": "2026-12-10T19:50:26.777Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1549
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0571021093396054,
+          "checkedAt": "2026-12-10T19:50:41.660Z",
+          "recordingId": "apple_music:1155453520",
+          "artist": "Shangel",
+          "song": "Say It's Forever",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/7f/d2/17/7fd217f1-9a9e-428e-d18d-7c6d9c8f87b5/mzaf_6686806423450292093.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "b923ebbe9bc20bbb4a4e37e54aa58bba5c9e424b05cb6ab49560f1aef3d2915f"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:501848399",
+          "shangel"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Wemms Project",
+        "song": "Long Without",
+        "label": "Psy-Attack Records",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/05/af/dd/05afdd9f-6f9f-ec24-7df8-d6792708068a/mzaf_11235206096231918960.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/33/93/b5/3393b52f-87c5-e2cd-0571-8ce1a9f8ab13/cover_10110719.jpg/100x100bb.jpg",
+        "release_date": "2011-12-12",
+        "duration_sec": "377.143",
+        "artist_genre": "Avantgarde Hardtrance, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+        "source_url": "https://music.apple.com/us/album/long-without/1655088310?i=1655088311&uo=4",
+        "recording_id": "apple_music:1655088311",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Wemms Project",
+        "song": "Long Without",
+        "recordingId": "apple_music:1655088311",
+        "provider": "apple_music",
+        "appleTrackId": "1655088311",
+        "artistExternalId": "334241085",
+        "appleCollectionId": "1655088310",
+        "releaseTitle": "Avantgarde Hardtrance, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/05/af/dd/05afdd9f-6f9f-ec24-7df8-d6792708068a/mzaf_11235206096231918960.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/long-without/1655088310?i=1655088311&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Psy-Attack Records · Avantgarde Hardtrance, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1655088310",
+          "collectionName": "Avantgarde Hardtrance, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2022 Psy-Attack Records",
+          "primaryGenreName": "Trance",
+          "collectionViewUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+          "collectionMetadataLocator": "body.results[83]",
+          "trackMetadataLocator": "body.results[84]",
+          "trackNumber": 1,
+          "trackCount": 40,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[84]",
+          "fullArtist": "Wemms Project",
+          "title": "Long Without",
+          "durationSeconds": 377.143,
+          "collectionId": "1655088310",
+          "collectionTitle": "Avantgarde Hardtrance, Vol. 1",
+          "primaryGenreName": "Trance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wemms Project"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:25.230Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/05/af/dd/05afdd9f-6f9f-ec24-7df8-d6792708068a/mzaf_11235206096231918960.plus.aac.p.m4a",
+          "contentLength": "1217988",
+          "bytes": 1217988,
+          "sha256": "00261b209f48fefb4dae71bace4ad60c572cb341b29705b5afac8a124e573f22",
+          "checkedAt": "2026-12-10T19:50:27.527Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 2298
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.159856270003371,
+          "checkedAt": "2026-12-10T19:50:45.431Z",
+          "recordingId": "apple_music:1655088311",
+          "artist": "Wemms Project",
+          "song": "Long Without",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/05/af/dd/05afdd9f-6f9f-ec24-7df8-d6792708068a/mzaf_11235206096231918960.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "43785c54e5fc242decd5bebfb0124bd523480c18180c1b07ef09838cc10df60e"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:334241085",
+          "wemms project"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Nick Robertson",
+        "song": "Identity Crisis",
+        "label": "Cloud 9 Dance BV",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/94/3c/37/943c376c-6a77-c97c-7709-8a0e19b715ce/mzaf_10743515647088951032.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/51/d5/mzi.wmuramkh.jpg/100x100bb.jpg",
+        "release_date": "2006-12-19",
+        "duration_sec": "480.493",
+        "artist_genre": "Hard Trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+        "source_url": "https://music.apple.com/us/album/identity-crisis/260058376?i=260058843&uo=4",
+        "recording_id": "apple_music:260058843",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Nick Robertson",
+        "song": "Identity Crisis",
+        "recordingId": "apple_music:260058843",
+        "provider": "apple_music",
+        "appleTrackId": "260058843",
+        "artistExternalId": "1308361201",
+        "appleCollectionId": "260058376",
+        "releaseTitle": "Hard Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/94/3c/37/943c376c-6a77-c97c-7709-8a0e19b715ce/mzaf_10743515647088951032.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/identity-crisis/260058376?i=260058843&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Cloud 9 Dance BV · Hard Trance",
+        "publisherGenreCollection": {
+          "collectionId": "260058376",
+          "collectionName": "Hard Trance",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2007 Cloud 9 Dance BV",
+          "primaryGenreName": "Dance",
+          "collectionViewUrl": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[25]",
+          "trackNumber": 4,
+          "trackCount": 15,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[25]",
+          "fullArtist": "Nick Robertson",
+          "title": "Identity Crisis",
+          "durationSeconds": 480.493,
+          "collectionId": "260058376",
+          "collectionTitle": "Hard Trance",
+          "primaryGenreName": "Dance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nick Robertson"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:26.779Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/94/3c/37/943c376c-6a77-c97c-7709-8a0e19b715ce/mzaf_10743515647088951032.plus.aac.p.m4a",
+          "contentLength": "1095213",
+          "bytes": 1095213,
+          "sha256": "d3bd093e8c75408acde1492204df656cda0f0dc40da886d35447933a1f7ac79e",
+          "checkedAt": "2026-12-10T19:50:28.773Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1995
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.145002954661162,
+          "checkedAt": "2026-12-10T19:50:49.175Z",
+          "recordingId": "apple_music:260058843",
+          "artist": "Nick Robertson",
+          "song": "Identity Crisis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/94/3c/37/943c376c-6a77-c97c-7709-8a0e19b715ce/mzaf_10743515647088951032.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "39062d8529cbde8707b1e415a98f25a5894f1409765067fa7e6e78c496208b53"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:1308361201",
+          "nick robertson"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Mantra Mindware",
+        "song": "Dorian Gray",
+        "label": "Psy-Attack Records",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/df/fd/c4/dffdc49c-4471-85d2-fe9c-011e643b79de/mzaf_8036268639019099590.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/e5/47/d5/e547d51e-7be3-7f46-b462-b53149eee272/cover_10110721.jpg/100x100bb.jpg",
+        "release_date": "2011-10-28",
+        "duration_sec": "495.429",
+        "artist_genre": "Avantgarde Hardtrance, Vol. 2",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-2/1155451241?uo=4",
+        "source_url": "https://music.apple.com/us/album/dorian-gray/1155451241?i=1155453641&uo=4",
+        "recording_id": "apple_music:1155453641",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Mantra Mindware",
+        "song": "Dorian Gray",
+        "recordingId": "apple_music:1155453641",
+        "provider": "apple_music",
+        "appleTrackId": "1155453641",
+        "artistExternalId": "301681902",
+        "appleCollectionId": "1155451241",
+        "releaseTitle": "Avantgarde Hardtrance, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/df/fd/c4/dffdc49c-4471-85d2-fe9c-011e643b79de/mzaf_8036268639019099590.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/dorian-gray/1155451241?i=1155453641&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-2/1155451241?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Psy-Attack Records · Avantgarde Hardtrance, Vol. 2",
+        "publisherGenreCollection": {
+          "collectionId": "1155451241",
+          "collectionName": "Avantgarde Hardtrance, Vol. 2",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2016 Psy-Attack Records",
+          "primaryGenreName": "Trance",
+          "collectionViewUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-2/1155451241?uo=4",
+          "collectionMetadataLocator": "body.results[37]",
+          "trackMetadataLocator": "body.results[39]",
+          "trackNumber": 2,
+          "trackCount": 45,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[39]",
+          "fullArtist": "Mantra Mindware",
+          "title": "Dorian Gray",
+          "durationSeconds": 495.429,
+          "collectionId": "1155451241",
+          "collectionTitle": "Avantgarde Hardtrance, Vol. 2",
+          "primaryGenreName": "Trance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mantra Mindware"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:26.780Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/df/fd/c4/dffdc49c-4471-85d2-fe9c-011e643b79de/mzaf_8036268639019099590.plus.aac.p.m4a",
+          "contentLength": "1065435",
+          "bytes": 1065435,
+          "sha256": "c1ad6798c180d2aae225b5f4dd0fcf72885d5d4de62df92d2e79fc6344efbd22",
+          "checkedAt": "2026-12-10T19:50:28.245Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1466
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.131827517325466,
+          "checkedAt": "2026-12-10T19:50:52.911Z",
+          "recordingId": "apple_music:1155453641",
+          "artist": "Mantra Mindware",
+          "song": "Dorian Gray",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/df/fd/c4/dffdc49c-4471-85d2-fe9c-011e643b79de/mzaf_8036268639019099590.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "7dd52aa6943e518b53eff15f8c43a5787f7acdf62bfa0d28ee1ea549216ec07b"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:301681902",
+          "mantra mindware"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Cryostasis",
+        "song": "Enter the Stasis (Melodic Nrg Trance)",
+        "label": "Psy-Attack Records",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ba/70/37/ba703731-4b2f-f844-7256-15ce837dd28f/mzaf_5438503777835219518.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/33/93/b5/3393b52f-87c5-e2cd-0571-8ce1a9f8ab13/cover_10110719.jpg/100x100bb.jpg",
+        "release_date": "2012-10-02",
+        "duration_sec": "283.039",
+        "artist_genre": "Avantgarde Hardtrance, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+        "source_url": "https://music.apple.com/us/album/enter-the-stasis-melodic-nrg-trance/1655088310?i=1655088313&uo=4",
+        "recording_id": "apple_music:1655088313",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Cryostasis",
+        "song": "Enter the Stasis (Melodic Nrg Trance)",
+        "recordingId": "apple_music:1655088313",
+        "provider": "apple_music",
+        "appleTrackId": "1655088313",
+        "artistExternalId": "560066416",
+        "appleCollectionId": "1655088310",
+        "releaseTitle": "Avantgarde Hardtrance, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ba/70/37/ba703731-4b2f-f844-7256-15ce837dd28f/mzaf_5438503777835219518.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/enter-the-stasis-melodic-nrg-trance/1655088310?i=1655088313&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Psy-Attack Records · Avantgarde Hardtrance, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1655088310",
+          "collectionName": "Avantgarde Hardtrance, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2022 Psy-Attack Records",
+          "primaryGenreName": "Trance",
+          "collectionViewUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+          "collectionMetadataLocator": "body.results[83]",
+          "trackMetadataLocator": "body.results[86]",
+          "trackNumber": 3,
+          "trackCount": 40,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[86]",
+          "fullArtist": "Cryostasis",
+          "title": "Enter the Stasis (Melodic Nrg Trance)",
+          "durationSeconds": 283.039,
+          "collectionId": "1655088310",
+          "collectionTitle": "Avantgarde Hardtrance, Vol. 1",
+          "primaryGenreName": "Trance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cryostasis"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:27.529Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ba/70/37/ba703731-4b2f-f844-7256-15ce837dd28f/mzaf_5438503777835219518.plus.aac.p.m4a",
+          "contentLength": "1034680",
+          "bytes": 1034680,
+          "sha256": "a6579d91e37064a1e6ca72511c199019dd2592e029a4705b5c7399925d49714f",
+          "checkedAt": "2026-12-10T19:50:29.703Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 2175
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1223853883298247,
+          "checkedAt": "2026-12-10T19:50:56.655Z",
+          "recordingId": "apple_music:1655088313",
+          "artist": "Cryostasis",
+          "song": "Enter the Stasis (Melodic Nrg Trance)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ba/70/37/ba703731-4b2f-f844-7256-15ce837dd28f/mzaf_5438503777835219518.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "003d80e93e1143fb9d9e3cc36a8fea7d250f330b1fba01ae1233d7b1ea2e7b56"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:560066416",
+          "cryostasis"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "P.I.K.",
+        "song": "Wooferfunk",
+        "label": "Cloud 9 Dance BV",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/46/1c/17461cb6-19bf-f7c1-1d58-6237d9300444/mzaf_13112335802148625408.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/51/d5/mzi.wmuramkh.jpg/100x100bb.jpg",
+        "release_date": "2000-11-27",
+        "duration_sec": "265.693",
+        "artist_genre": "Hard Trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+        "source_url": "https://music.apple.com/us/album/wooferfunk/260058376?i=260059054&uo=4",
+        "recording_id": "apple_music:260059054",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "P.I.K.",
+        "song": "Wooferfunk",
+        "recordingId": "apple_music:260059054",
+        "provider": "apple_music",
+        "appleTrackId": "260059054",
+        "artistExternalId": "212149271",
+        "appleCollectionId": "260058376",
+        "releaseTitle": "Hard Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/46/1c/17461cb6-19bf-f7c1-1d58-6237d9300444/mzaf_13112335802148625408.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/wooferfunk/260058376?i=260059054&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Cloud 9 Dance BV · Hard Trance",
+        "publisherGenreCollection": {
+          "collectionId": "260058376",
+          "collectionName": "Hard Trance",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2007 Cloud 9 Dance BV",
+          "primaryGenreName": "Dance",
+          "collectionViewUrl": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[27]",
+          "trackNumber": 6,
+          "trackCount": 15,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[27]",
+          "fullArtist": "P.I.K.",
+          "title": "Wooferfunk",
+          "durationSeconds": 265.693,
+          "collectionId": "260058376",
+          "collectionTitle": "Hard Trance",
+          "primaryGenreName": "Dance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "P.I.K."
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:28.247Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/46/1c/17461cb6-19bf-f7c1-1d58-6237d9300444/mzaf_13112335802148625408.plus.aac.p.m4a",
+          "contentLength": "1054379",
+          "bytes": 1054379,
+          "sha256": "1438d1d9472c665d96e085b5a82fb73581508b8c4c64835b15dd38538593b2bd",
+          "checkedAt": "2026-12-10T19:50:30.627Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 2381
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1015411753244604,
+          "checkedAt": "2026-12-10T19:51:00.392Z",
+          "recordingId": "apple_music:260059054",
+          "artist": "P.I.K.",
+          "song": "Wooferfunk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/46/1c/17461cb6-19bf-f7c1-1d58-6237d9300444/mzaf_13112335802148625408.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "5d32894ef9d47b64473d9e0b5356dacf17893d911ee0cd77b01fce0e0a42b026"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:212149271",
+          "pik"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Dan van Eijk",
+        "song": "Sensation",
+        "label": "Psy-Attack Records",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/46/73/45/4673451d-79ef-045f-4c9d-3790f6c6e947/mzaf_2788013707981943590.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/33/93/b5/3393b52f-87c5-e2cd-0571-8ce1a9f8ab13/cover_10110719.jpg/100x100bb.jpg",
+        "release_date": "2012-04-03",
+        "duration_sec": "372",
+        "artist_genre": "Avantgarde Hardtrance, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+        "source_url": "https://music.apple.com/us/album/sensation/1655088310?i=1655088314&uo=4",
+        "recording_id": "apple_music:1655088314",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Dan van Eijk",
+        "song": "Sensation",
+        "recordingId": "apple_music:1655088314",
+        "provider": "apple_music",
+        "appleTrackId": "1655088314",
+        "artistExternalId": "376830415",
+        "appleCollectionId": "1655088310",
+        "releaseTitle": "Avantgarde Hardtrance, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/46/73/45/4673451d-79ef-045f-4c9d-3790f6c6e947/mzaf_2788013707981943590.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/sensation/1655088310?i=1655088314&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Psy-Attack Records · Avantgarde Hardtrance, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1655088310",
+          "collectionName": "Avantgarde Hardtrance, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2022 Psy-Attack Records",
+          "primaryGenreName": "Trance",
+          "collectionViewUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+          "collectionMetadataLocator": "body.results[83]",
+          "trackMetadataLocator": "body.results[87]",
+          "trackNumber": 4,
+          "trackCount": 40,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[87]",
+          "fullArtist": "Dan van Eijk",
+          "title": "Sensation",
+          "durationSeconds": 372,
+          "collectionId": "1655088310",
+          "collectionTitle": "Avantgarde Hardtrance, Vol. 1",
+          "primaryGenreName": "Trance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dan van Eijk"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:28.776Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/46/73/45/4673451d-79ef-045f-4c9d-3790f6c6e947/mzaf_2788013707981943590.plus.aac.p.m4a",
+          "contentLength": "1064474",
+          "bytes": 1064474,
+          "sha256": "cb193e1840b56ae5420a20c41c15bfb6cf02885c02358e92b6ea3bce294e0267",
+          "checkedAt": "2026-12-10T19:50:30.785Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 2009
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1096439903372475,
+          "checkedAt": "2026-12-10T19:51:04.159Z",
+          "recordingId": "apple_music:1655088314",
+          "artist": "Dan van Eijk",
+          "song": "Sensation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/46/73/45/4673451d-79ef-045f-4c9d-3790f6c6e947/mzaf_2788013707981943590.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "32939d542cf1c1a19a5211d904a798a5b2cad5804000394116969f6702fb2d99"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:376830415",
+          "dan van eijk"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Awesome",
+        "song": "Nitro",
+        "label": "Cloud 9 Dance BV",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/de/ce/4edeced1-15aa-b148-22f8-29b871658c07/mzaf_9772470215244141317.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/51/d5/mzi.wmuramkh.jpg/100x100bb.jpg",
+        "release_date": "1998-02-15",
+        "duration_sec": "400.52",
+        "artist_genre": "Hard Trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+        "source_url": "https://music.apple.com/us/album/nitro/260058376?i=260059086&uo=4",
+        "recording_id": "apple_music:260059086",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Awesome",
+        "song": "Nitro",
+        "recordingId": "apple_music:260059086",
+        "provider": "apple_music",
+        "appleTrackId": "260059086",
+        "artistExternalId": "79170113",
+        "appleCollectionId": "260058376",
+        "releaseTitle": "Hard Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/de/ce/4edeced1-15aa-b148-22f8-29b871658c07/mzaf_9772470215244141317.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/nitro/260058376?i=260059086&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Cloud 9 Dance BV · Hard Trance",
+        "publisherGenreCollection": {
+          "collectionId": "260058376",
+          "collectionName": "Hard Trance",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2007 Cloud 9 Dance BV",
+          "primaryGenreName": "Dance",
+          "collectionViewUrl": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[28]",
+          "trackNumber": 7,
+          "trackCount": 15,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[28]",
+          "fullArtist": "Awesome",
+          "title": "Nitro",
+          "durationSeconds": 400.52,
+          "collectionId": "260058376",
+          "collectionTitle": "Hard Trance",
+          "primaryGenreName": "Dance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Awesome"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:29.704Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/de/ce/4edeced1-15aa-b148-22f8-29b871658c07/mzaf_9772470215244141317.plus.aac.p.m4a",
+          "contentLength": "1054183",
+          "bytes": 1054183,
+          "sha256": "5085ab94ae6e3b4dc2e79f4bfdc029416da0b0b4706810aff0bf1d505737dc17",
+          "checkedAt": "2026-12-10T19:50:31.591Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1888
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.107921092347296,
+          "checkedAt": "2026-12-10T19:51:07.910Z",
+          "recordingId": "apple_music:260059086",
+          "artist": "Awesome",
+          "song": "Nitro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/de/ce/4edeced1-15aa-b148-22f8-29b871658c07/mzaf_9772470215244141317.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "043f38e2ac5bccbacb28559d9ecf4c8c036cdf4247c5aab80ef842d97cf07358"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:79170113",
+          "awesome"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Joe Largo",
+        "song": "Lights Above Us",
+        "label": "Psy-Attack Records",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/2e/2a/bc/2e2abc19-2121-d0c9-cec4-4203d9261634/mzaf_4338996352219489639.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/e5/47/d5/e547d51e-7be3-7f46-b462-b53149eee272/cover_10110721.jpg/100x100bb.jpg",
+        "release_date": "2012-01-05",
+        "duration_sec": "204.004",
+        "artist_genre": "Avantgarde Hardtrance, Vol. 2",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-2/1155451241?uo=4",
+        "source_url": "https://music.apple.com/us/album/lights-above-us/1155451241?i=1155453644&uo=4",
+        "recording_id": "apple_music:1155453644",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Joe Largo",
+        "song": "Lights Above Us",
+        "recordingId": "apple_music:1155453644",
+        "provider": "apple_music",
+        "appleTrackId": "1155453644",
+        "artistExternalId": "458635816",
+        "appleCollectionId": "1155451241",
+        "releaseTitle": "Avantgarde Hardtrance, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/2e/2a/bc/2e2abc19-2121-d0c9-cec4-4203d9261634/mzaf_4338996352219489639.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/lights-above-us/1155451241?i=1155453644&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-2/1155451241?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Psy-Attack Records · Avantgarde Hardtrance, Vol. 2",
+        "publisherGenreCollection": {
+          "collectionId": "1155451241",
+          "collectionName": "Avantgarde Hardtrance, Vol. 2",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2016 Psy-Attack Records",
+          "primaryGenreName": "Trance",
+          "collectionViewUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-2/1155451241?uo=4",
+          "collectionMetadataLocator": "body.results[37]",
+          "trackMetadataLocator": "body.results[42]",
+          "trackNumber": 5,
+          "trackCount": 45,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[42]",
+          "fullArtist": "Joe Largo",
+          "title": "Lights Above Us",
+          "durationSeconds": 204.004,
+          "collectionId": "1155451241",
+          "collectionTitle": "Avantgarde Hardtrance, Vol. 2",
+          "primaryGenreName": "Trance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Joe Largo"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:30.629Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4a",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/2e/2a/bc/2e2abc19-2121-d0c9-cec4-4203d9261634/mzaf_4338996352219489639.plus.aac.p.m4a",
+          "contentLength": "1089205",
+          "bytes": 1089205,
+          "sha256": "98e9171189d75d4e14d12ce4bb17bbab77ad5ad5365ed7b9b88b6383d231e4ba",
+          "checkedAt": "2026-12-10T19:50:32.088Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1460
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0989738553278445,
+          "checkedAt": "2026-12-10T19:51:11.650Z",
+          "recordingId": "apple_music:1155453644",
+          "artist": "Joe Largo",
+          "song": "Lights Above Us",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/2e/2a/bc/2e2abc19-2121-d0c9-cec4-4203d9261634/mzaf_4338996352219489639.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "a06749ca4029e7f396712d62fd384cc4f19df97cf348a4a58e8b574fe94cd9a5"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:458635816",
+          "joe largo"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "Chicagoboy",
+        "song": "Turnover",
+        "label": "Psy-Attack Records",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/38/dc/7f/38dc7f9d-ced3-d6d7-a35e-2e7506cd1072/mzaf_8220455117180982342.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/33/93/b5/3393b52f-87c5-e2cd-0571-8ce1a9f8ab13/cover_10110719.jpg/100x100bb.jpg",
+        "release_date": "2016-02-10",
+        "duration_sec": "134.792",
+        "artist_genre": "Avantgarde Hardtrance, Vol. 1",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+        "source_url": "https://music.apple.com/us/album/turnover/1655088310?i=1655088315&uo=4",
+        "recording_id": "apple_music:1655088315",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "Chicagoboy",
+        "song": "Turnover",
+        "recordingId": "apple_music:1655088315",
+        "provider": "apple_music",
+        "appleTrackId": "1655088315",
+        "artistExternalId": "728453655",
+        "appleCollectionId": "1655088310",
+        "releaseTitle": "Avantgarde Hardtrance, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/38/dc/7f/38dc7f9d-ced3-d6d7-a35e-2e7506cd1072/mzaf_8220455117180982342.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/turnover/1655088310?i=1655088315&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Psy-Attack Records · Avantgarde Hardtrance, Vol. 1",
+        "publisherGenreCollection": {
+          "collectionId": "1655088310",
+          "collectionName": "Avantgarde Hardtrance, Vol. 1",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2022 Psy-Attack Records",
+          "primaryGenreName": "Trance",
+          "collectionViewUrl": "https://music.apple.com/us/album/avantgarde-hardtrance-vol-1/1655088310?uo=4",
+          "collectionMetadataLocator": "body.results[83]",
+          "trackMetadataLocator": "body.results[88]",
+          "trackNumber": 5,
+          "trackCount": 40,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[88]",
+          "fullArtist": "Chicagoboy",
+          "title": "Turnover",
+          "durationSeconds": 134.792,
+          "collectionId": "1655088310",
+          "collectionTitle": "Avantgarde Hardtrance, Vol. 1",
+          "primaryGenreName": "Trance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chicagoboy"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:30.786Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/38/dc/7f/38dc7f9d-ced3-d6d7-a35e-2e7506cd1072/mzaf_8220455117180982342.plus.aac.p.m4a",
+          "contentLength": "1023669",
+          "bytes": 1023669,
+          "sha256": "83102813d5e9b02733baeb3c1420c72be426859e1d924a9259997199f4eafe08",
+          "checkedAt": "2026-12-10T19:50:33.398Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 2613
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1156691139841226,
+          "checkedAt": "2026-12-10T19:51:15.426Z",
+          "recordingId": "apple_music:1655088315",
+          "artist": "Chicagoboy",
+          "song": "Turnover",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/38/dc/7f/38dc7f9d-ced3-d6d7-a35e-2e7506cd1072/mzaf_8220455117180982342.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "2f263715fb5230d21ce8d867178804c10216f17427cb265bc7de0a255ce62372"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:728453655",
+          "chicagoboy"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "D-Factor",
+        "song": "Mystique",
+        "label": "Cloud 9 Dance BV",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/cb/15/98cb157c-e6ef-ce68-eb2c-4c6bdd7f3e6f/mzaf_1738148931946358229.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/51/d5/mzi.wmuramkh.jpg/100x100bb.jpg",
+        "release_date": "2007-05-07",
+        "duration_sec": "428.24",
+        "artist_genre": "Hard Trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+        "source_url": "https://music.apple.com/us/album/mystique/260058376?i=260059237&uo=4",
+        "recording_id": "apple_music:260059237",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;publisher_collection_genre_verified;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "D-Factor",
+        "song": "Mystique",
+        "recordingId": "apple_music:260059237",
+        "provider": "apple_music",
+        "appleTrackId": "260059237",
+        "artistExternalId": "122479195",
+        "appleCollectionId": "260058376",
+        "releaseTitle": "Hard Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/cb/15/98cb157c-e6ef-ce68-eb2c-4c6bdd7f3e6f/mzaf_1738148931946358229.plus.aac.p.m4a",
+        "recordingUrl": "https://music.apple.com/us/album/mystique/260058376?i=260059237&uo=4",
+        "evidenceUrl": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "publisher_collection_genre_verified",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "checkedAt": "2026-12-10T19:51:19.229Z",
+        "evidenceKind": "official_publisher_genre_collection_owned_apple",
+        "evidenceLabel": "Cloud 9 Dance BV · Hard Trance",
+        "publisherGenreCollection": {
+          "collectionId": "260058376",
+          "collectionName": "Hard Trance",
+          "collectionArtist": "Various Artists",
+          "publisherCopyright": "℗ 2007 Cloud 9 Dance BV",
+          "primaryGenreName": "Dance",
+          "collectionViewUrl": "https://music.apple.com/us/album/hard-trance/260058376?uo=4",
+          "collectionMetadataLocator": "body.results[21]",
+          "trackMetadataLocator": "body.results[30]",
+          "trackNumber": 9,
+          "trackCount": 15,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "rootApprovedGenreContext": {
+            "style": "hard_trance",
+            "authority": "Root approved this exact dedicated single-genre Various Artists publisher compilation and compatible broad primary genre family; not an Apple Music editorial playlist or exact record-level primaryGenreName claim.",
+            "allowedCollectionIDs": [
+              "260058376",
+              "1155451241",
+              "1655088310"
+            ],
+            "publisherKeywords": [
+              "Cloud 9",
+              "Psy-Attack"
+            ],
+            "compatiblePrimaryGenreFamilies": [
+              "Dance",
+              "Trance"
+            ]
+          },
+          "newOwnAppleCollectionMembership": true,
+          "crossProviderIDEquivalenceClaimed": false
+        },
+        "providerMetadata": {
+          "url": "https://itunes.apple.com/lookup?id=1297455854%2C260058376%2C1155451241%2C1655088310%2C1465822213&entity=song&country=us&limit=200",
+          "checkedAt": "2026-12-10T19:16:54.005Z",
+          "httpStatus": 200,
+          "sourceFile": ".vercel/complete-204-20261210/apple-metadata/4297ec17d5b38d954fd2c73696e784cdc02c77c5d90d53a65649cc84f96d29fd.json",
+          "sourceFileSha256": "b270084756b1f42b2bc707fb9d083d58beac878e31771183894f673eb417e407",
+          "responseBodySha256": "a0468422f417fda87f5120855745a5895145b0ca6d2583a6f69d0da8fa0d8127",
+          "recordLocator": "body.results[30]",
+          "fullArtist": "D-Factor",
+          "title": "Mystique",
+          "durationSeconds": 428.24,
+          "collectionId": "260058376",
+          "collectionTitle": "Hard Trance",
+          "primaryGenreName": "Dance",
+          "explicitness": "notExplicit"
+        },
+        "bpmExact": 0,
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "D-Factor"
+          }
+        ],
+        "previewCheck": {
+          "startedAt": "2026-12-10T19:50:31.593Z",
+          "status": "available_http_decoded",
+          "browserPlaybackVerified": true,
+          "recordingIdentityVerifiedByThisCheck": false,
+          "httpStatus": 200,
+          "contentType": "audio/x-m4p",
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/cb/15/98cb157c-e6ef-ce68-eb2c-4c6bdd7f3e6f/mzaf_1738148931946358229.plus.aac.p.m4a",
+          "contentLength": "1036054",
+          "bytes": 1036054,
+          "sha256": "9a7791071a0f4061a017408745e0abc86774cc0d3757de2df3f6b087e1a98f71",
+          "checkedAt": "2026-12-10T19:50:33.514Z",
+          "decode": {
+            "succeeded": true,
+            "method": "afinfo + complete afconvert PCM; temporary encoded/decoded files deleted",
+            "durationSec": 29.92907,
+            "decodedBytes": 5283584
+          },
+          "elapsedMs": 1922
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0935092699934024,
+          "checkedAt": "2026-12-10T19:51:19.158Z",
+          "recordingId": "apple_music:260059237",
+          "artist": "D-Factor",
+          "song": "Mystique",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/cb/15/98cb157c-e6ef-ce68-eb2c-4c6bdd7f3e6f/mzaf_1738148931946358229.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+          "approvedInputRecordSha256": "8f834954c5ca808f42d68871b64dba5949f6d15e3dde916716213400664685d3"
+        }
+      },
+      "review": {
+        "status": "identity_genre_review_pass_pending_audio_and_root_cohort_confirmation",
+        "dedicatedPublisherGenreCollection": true,
+        "originalFullCreditAndVersionPreserved": true,
+        "nonOverlappingParticipantSelection": true,
+        "participantSelectionKeys": [
+          "provider_artist_id:122479195",
+          "dfactor"
+        ],
+        "browserPlaybackVerified": false,
+        "previewHTTPVerified": false,
+        "BPMVerified": false,
+        "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": [
+    {
+      "artist": "David Forbes",
+      "song": "Xylem",
+      "recordingId": "apple_music:260058660",
+      "participants": [
+        "David Forbes"
+      ]
+    },
+    {
+      "artist": "Shangel",
+      "song": "Say It's Forever",
+      "recordingId": "apple_music:1155453520",
+      "participants": [
+        "Shangel"
+      ]
+    },
+    {
+      "artist": "Wemms Project",
+      "song": "Long Without",
+      "recordingId": "apple_music:1655088311",
+      "participants": [
+        "Wemms Project"
+      ]
+    },
+    {
+      "artist": "Nick Robertson",
+      "song": "Identity Crisis",
+      "recordingId": "apple_music:260058843",
+      "participants": [
+        "Nick Robertson"
+      ]
+    },
+    {
+      "artist": "Mantra Mindware",
+      "song": "Dorian Gray",
+      "recordingId": "apple_music:1155453641",
+      "participants": [
+        "Mantra Mindware"
+      ]
+    },
+    {
+      "artist": "Cryostasis",
+      "song": "Enter the Stasis (Melodic Nrg Trance)",
+      "recordingId": "apple_music:1655088313",
+      "participants": [
+        "Cryostasis"
+      ]
+    },
+    {
+      "artist": "P.I.K.",
+      "song": "Wooferfunk",
+      "recordingId": "apple_music:260059054",
+      "participants": [
+        "P.I.K."
+      ]
+    },
+    {
+      "artist": "Dan van Eijk",
+      "song": "Sensation",
+      "recordingId": "apple_music:1655088314",
+      "participants": [
+        "Dan van Eijk"
+      ]
+    },
+    {
+      "artist": "Awesome",
+      "song": "Nitro",
+      "recordingId": "apple_music:260059086",
+      "participants": [
+        "Awesome"
+      ]
+    },
+    {
+      "artist": "Joe Largo",
+      "song": "Lights Above Us",
+      "recordingId": "apple_music:1155453644",
+      "participants": [
+        "Joe Largo"
+      ]
+    },
+    {
+      "artist": "Chicagoboy",
+      "song": "Turnover",
+      "recordingId": "apple_music:1655088315",
+      "participants": [
+        "Chicagoboy"
+      ]
+    },
+    {
+      "artist": "D-Factor",
+      "song": "Mystique",
+      "recordingId": "apple_music:260059237",
+      "participants": [
+        "D-Factor"
+      ]
+    }
+  ],
+  "provenance": {
+    "newSource": "style_depth_reviewed_20261210",
+    "newRecordingIds": [
+      "apple_music:260058660",
+      "apple_music:1155453520",
+      "apple_music:1655088311",
+      "apple_music:260058843",
+      "apple_music:1155453641",
+      "apple_music:1655088313",
+      "apple_music:260059054",
+      "apple_music:1655088314",
+      "apple_music:260059086",
+      "apple_music:1155453644",
+      "apple_music:1655088315",
+      "apple_music:260059237"
+    ],
+    "proposalSha256": "b72d701955e5e7d5ee122f4f64b935a03d5121bf51e8f6f0021023a4b8ad20a0",
+    "audioReceiptSha256": "14be582f1957ff16a7b89866651098ec8301e888de6113bb5dcfefa6282a754a",
+    "priorCatalogs": [],
+    "noProviderEquivalenceInferred": true,
+    "tempoUnknown": true,
+    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability."
+  }
+}

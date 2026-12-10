@@ -29,8 +29,14 @@ export const REVIEWED_DEPTH_SOURCES = new Map([
 export const REVIEWED_PLAYBACK_RECOVERY_SOURCES = new Map([
   ["data/hardgroove-audio-reviewed-20261208.json", "hardgroove_techno"]
 ]);
+export const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
+export const AUTOMATIC_REVIEWED_STYLE_SOURCES = new Map(
+  ["brazilian_funk", "breakbeat", "breakcore", "dark_experimental", "dark_progressive", "deep_house", "detroit_techno", "drum_and_bass", "dubstep", "ebm", "electro", "experimental_bass", "forest_psy", "frenchcore", "full_on", "full_on_morning", "gabber", "halftime_bass", "hard_techno", "hard_trance", "hardgroove_techno", "hi_tech", "hypnotic_techno", "industrial_techno", "jackin_house", "jungle", "neurofunk", "peak_time_techno", "progressive_psy", "psycore", "raw_techno", "riddim", "schranz", "synthwave", "trance_uplifting", "tribal_techno", "wave"]
+    .map(style => [`data/automatic-style-previews/${style}.json`, style])
+);
 export const REVIEWED_RUNTIME_SOURCES = new Map([
-  ...WEB_ROCK_SUBGENRE_SOURCES, ...REVIEWED_DEPTH_SOURCES, ...REVIEWED_PLAYBACK_RECOVERY_SOURCES, ...WEB_GENRE_SOURCES
+  ...WEB_ROCK_SUBGENRE_SOURCES, ...REVIEWED_DEPTH_SOURCES, ...REVIEWED_PLAYBACK_RECOVERY_SOURCES, ...WEB_GENRE_SOURCES,
+  ...AUTOMATIC_REVIEWED_STYLE_SOURCES
 ]);
 
 export const CATALOG_RUNTIME_SOURCE_FILES = Array.from(new Set([
@@ -39,6 +45,7 @@ export const CATALOG_RUNTIME_SOURCE_FILES = Array.from(new Set([
   ...REVIEWED_DEPTH_SOURCES.keys(),
   ...REVIEWED_PLAYBACK_RECOVERY_SOURCES.keys(),
   ...WEB_GENRE_SOURCES.keys(),
+  ...AUTOMATIC_REVIEWED_STYLE_SOURCES.keys(),
   "data/electronic_editorial_recordings_v26_20261110.csv",
   "data/full_on_night_recordings_v26_20261110.csv",
   ...FULL_ON_NIGHT_PUBLISHER_SOURCES.map(source => `data/${source}.csv`),

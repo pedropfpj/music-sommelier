@@ -5007,16 +5007,22 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261209genredepth3";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261210all2042";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
+const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
+const AUTOMATIC_REVIEWED_STYLE_CATALOG_PATHS = Object.fromEntries(
+  ["brazilian_funk", "breakbeat", "breakcore", "dark_experimental", "dark_progressive", "deep_house", "detroit_techno", "drum_and_bass", "dubstep", "ebm", "electro", "experimental_bass", "forest_psy", "frenchcore", "full_on", "full_on_morning", "gabber", "halftime_bass", "hard_techno", "hard_trance", "hardgroove_techno", "hi_tech", "hypnotic_techno", "industrial_techno", "jackin_house", "jungle", "neurofunk", "peak_time_techno", "progressive_psy", "psycore", "raw_techno", "riddim", "schranz", "synthwave", "trance_uplifting", "tribal_techno", "wave"]
+    .map(style => [style, `data/automatic-style-previews/${style}.json`])
+);
 const ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS = {
   ...Object.fromEntries([
     "dark_experimental", "dark_progressive", "forest_psy", "full_on", "full_on_morning",
     "hypnotic_techno", "industrial_techno", "peak_time_techno", "progressive_trance",
     "psybreaks", "speedcore", "twilight_psy", "witch_house"
   ].map(style => [style, `data/${style}-depth-reviewed-20261208.json`])),
-  hardgroove_techno: "data/hardgroove-audio-reviewed-20261208.json"
+  hardgroove_techno: "data/hardgroove-audio-reviewed-20261208.json",
+  ...AUTOMATIC_REVIEWED_STYLE_CATALOG_PATHS
 };
 const REVIEWED_STYLE_CATALOG_PATHS = {
   batida: "data/batida-reviewed-recordings.json",
@@ -5070,7 +5076,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261210autoplay1";
+const SONIC_APP_BUILD_ID = "20261210all2042";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19339,6 +19345,21 @@ function reviewedCatalogHttpsUrl(value) {
   return null;
 }
 
+function reviewedLegacyApplePreviewMatches(proof, value) {
+  const url = reviewedCatalogHttpsUrl(value);
+  return Boolean(url?.origin === "https://audio-ssl.itunes.apple.com" && !url.search && !url.hash &&
+    /^\/itunes-assets\/Music[135]\/v4\/.+\.m4a$/.test(url.pathname) &&
+    proof?.provider === "apple_music" && proof.recordingId === `apple_music:${proof.appleTrackId}` &&
+    [AUTOMATIC_REVIEWED_CATALOG_SOURCE, "provider_preview_verified", "audio_browser_verified"]
+      .every(tag => proof.requiredTags?.includes(tag)) && proof.previewUrl === value &&
+    proof.previewCheck?.status === "available_http_decoded" && proof.previewCheck.httpStatus === 200 &&
+    proof.previewCheck.decode?.succeeded === true && proof.previewCheck.finalUrl === value &&
+    proof.browserPlayback?.sourceBound === true && proof.browserPlayback.recordingId === proof.recordingId &&
+    proof.browserPlayback.artist === proof.artist && proof.browserPlayback.song === proof.song &&
+    proof.browserPlayback.previewUrl === value && Number.isFinite(proof.browserPlayback.minimumObservedSeconds) &&
+    proof.browserPlayback.minimumObservedSeconds >= 3);
+}
+
 function reviewedCatalogRowMatches(row, proof) {
   if (!row?.style || row.style !== proof?.style ||
       !reviewedCatalogIdentity(row.artist) || !reviewedCatalogIdentity(row.song) ||
@@ -19379,7 +19400,7 @@ function reviewedCatalogRowMatches(row, proof) {
       recording.origin === "https://music.apple.com" &&
       (recording.pathname.split("/").at(-1) === id || recording.searchParams.get("i") === id) &&
       row.preview_url === proof.previewUrl && preview?.origin === "https://audio-ssl.itunes.apple.com" &&
-      preview.pathname.startsWith("/itunes-assets/AudioPreview");
+      (preview.pathname.startsWith("/itunes-assets/AudioPreview") || reviewedLegacyApplePreviewMatches(proof, row.preview_url));
   }
   return false;
 }
@@ -19488,6 +19509,8 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
     const reviewedProof = sourceTag === `dataset_local_runtime_${style}`
       ? reviewedStyleCatalogs.get(style)?.records.get(rawRow.recording_id) : null;
     const reviewed = reviewedProof && reviewedCatalogRowMatches(rawRow, reviewedProof);
+    if (rawRow.source === AUTOMATIC_REVIEWED_CATALOG_SOURCE &&
+        (!reviewed || isNativeAppRuntime() || isAppStoreRuntimeMode() || !isWebVisualRefreshEnabled())) return;
     // New styles require their bound, reviewed recording metadata. Core loading
     // and native builds must not import an unverified generic substitute.
     if (isWebOnlyReviewedDiscoveryStyle(style) && !reviewed) return;
@@ -22552,6 +22575,10 @@ function automaticDiscoveryPreviewCandidates(track) {
       // an expiring disabled-provider redirect, or a signed embed stream.
       if (url.protocol === "https:" && url.hostname === "audio-ssl.itunes.apple.com" &&
           url.pathname.startsWith("/itunes-assets/AudioPreview")) return true;
+      // Older Apple directories remain valid only for a separately reviewed
+      // own-recording edition with real decode and source-bound playback proof.
+      if (isWebVisualRefreshEnabled() && !isNativeAppRuntime() && !isAppStoreRuntimeMode() &&
+          reviewedLegacyApplePreviewMatches(reviewedCatalogRecording(track), value)) return true;
       return ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname) &&
         url.origin === window.location.origin;
     } catch (_) { return false; }
@@ -23180,7 +23207,7 @@ function catalogTracksForStyle(style = "") {
   const memberships = [];
   const seen = new Set(indexed.map(track => `${recommendationTrackKey(track)}:${catalogTrackRecordingIds(track)[0] || ""}`));
   for (const track of alternatives.values()) {
-    if (track.style !== cleanStyle || !reviewedCatalogRecording(track)) continue;
+    if (track.style !== cleanStyle || (!reviewedCatalogRecording(track) && !localRuntimeCatalogStyleMembership(track))) continue;
     const key = `${recommendationTrackKey(track)}:${catalogTrackRecordingIds(track)[0] || ""}`;
     if (seen.has(key)) continue;
     seen.add(key);
@@ -23453,6 +23480,8 @@ function resolveTrackDurationSeconds(track) {
 
 function isTrackEligibleForRecommendation(track) {
   if (!track) return false;
+  if (catalogTrackMetadataList(track, "source_tags").includes(AUTOMATIC_REVIEWED_CATALOG_SOURCE) &&
+      (isNativeAppRuntime() || isAppStoreRuntimeMode() || !isWebVisualRefreshEnabled())) return false;
   if (isWebOnlyReviewedDiscoveryStyle(track.style) && (isNativeAppRuntime() || isAppStoreRuntimeMode() ||
       (webGenreStyle(track.style) && !isWebVisualRefreshEnabled()) || !reviewedCatalogRecording(track))) return false;
   if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
@@ -25073,9 +25102,12 @@ function addDynamicTrackToCatalog({
     const exactIndex = catalog.findIndex(track => recommendationTrackKey(track) === key && canonicalArtistIdentity(track.artist) === canonicalArtistIdentity(artistName) && normalize(track.song) === normalize(songName));
     const existing = catalog[exactIndex];
     const canReplacePreview = incomingPlaybackRepair && existing?.style === style;
-    if (reviewedCrossStyleCatalogMembership(recordingIdentity, existing)) {
-      // Keep each independently reviewed style membership without replacing
-      // the title already in the globally deduplicated discovery catalog.
+    if (reviewedCrossStyleCatalogMembership(recordingIdentity, existing) ||
+        localRuntimeCrossStyleRecording(recordingIdentity, existing) ||
+        (reviewed?.requiredTags.includes(AUTOMATIC_REVIEWED_CATALOG_SOURCE) && isWebVisualRefreshEnabled() &&
+          (existing?.style !== style || !catalogTrackRecordingIds(existing).includes(catalogMetadata?.recording_id)))) {
+      // Validate a separate style membership without replacing the title
+      // already in the globally deduplicated discovery catalog.
       preferredCatalogTrack = existing;
     } else if (exactIndex >= 0 && (reviewed || incomingProof || canReplacePreview) && !reviewedRecordingStyleProof(existing) && !reviewedCatalogRecording(existing)) {
       reviewedReplacementIndex = exactIndex;
@@ -25192,6 +25224,9 @@ function addDynamicTrackToCatalog({
   if (preferredCatalogTrack) {
     // Editions remain replay-only; proof-bound cross-style memberships also
     // participate in their own style's pool without duplicating the global row.
+    if (localRuntimeCrossStyleRecording(hydratedTrack, preferredCatalogTrack) &&
+        !reviewedCrossStyleCatalogMembership(hydratedTrack, preferredCatalogTrack) &&
+        !localRuntimeCatalogStyleMembership(hydratedTrack)) return false;
     retainAlternateCatalogRecording(hydratedTrack, preferredCatalogTrack);
     return false;
   }
@@ -29974,6 +30009,17 @@ function presentRecommendationFailure({ message = recommendationFailureMessage()
     showToast(message);
   }
   if (isNativeAppRuntime() || isAppStoreRuntimeMode()) return false;
+  if (automaticDiscoveryPreviewRequired(currentRecommendation) && activePlayback?.type === "none" &&
+      !ownedTrackPreviewSource(currentRecommendation, trackPreview)) {
+    setPreviewPrimaryPlaybackState("ready");
+    setTrackPreviewVisualState("idle");
+    if (previewPlayBtn) {
+      previewPlayBtn.disabled = true;
+      previewPlayBtn.classList.add("hidden");
+    }
+    trackPreview?.classList.add("hidden");
+    if (previewStatus) previewStatus.textContent = recommendationRecoveryCopy().empty;
+  }
   recommendationRecoveryState = { generation, profileKey: sessionProfileKey(), style: styleEl?.value || "", exhausted: Boolean(recommendationBlockedByKnown && firstRecommendationCompleted) };
   renderRecommendationRecovery();
   setActiveAppTab("discover");
@@ -58646,7 +58692,8 @@ function pickInstantSwipeTrack({ sourceTrack = null, positive = true, avoidArtis
     if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
     if (artistSetHasTrackMatch(blockedArtists, track)) return false;
     if (trackBlockedByKnownSignals(track, exclusions.keys, exclusions.titles)) return false;
-    if (!hasReliableBpmForTrack(track)) return false;
+    if (!hasReliableBpmForTrack(track) &&
+        (prefs.bpm || !automaticReviewedCatalogStyleMembership(track))) return false;
     return trackHasReadyPlaybackRoute(track);
   };
 
@@ -60989,7 +61036,8 @@ function renderDiscovery(discovery) {
     discoveryCard.classList.add("hidden");
     return;
   }
-  registerSeenArtist(discovery.name);
+  // A related-artist suggestion is not another automatic music delivery.
+  if (!automaticDiscoveryPreviewRequired(currentRecommendation)) registerSeenArtist(discovery.name);
 
   discoveryCard.classList.remove("hidden");
   if (discoveryArtistName) discoveryArtistName.textContent = discovery.name;
@@ -62860,9 +62908,37 @@ function reviewedCrossStyleCatalogMembership(track, preferred) {
     (webGenreStyle(track.style) || (webGenreStyle(preferred.style) && reviewedCatalogRecording(preferred))));
 }
 
+function localRuntimeCrossStyleRecording(track, preferred) {
+  return Boolean(isWebVisualRefreshEnabled() && track?.style && preferred?.style && track.style !== preferred.style &&
+    track.source === `dynamic_dataset_local_runtime_${track.style}` &&
+    portableCatalogRecordingId(catalogTrackMetadata(track).recording_id));
+}
+
+function localRuntimeCatalogStyleMembership(track) {
+  // Keep a declared edition in its independently validated style. A title
+  // collision never transfers its source, recording ID or genre to another row.
+  return Boolean(isWebVisualRefreshEnabled() && track?.style &&
+    track.source === `dynamic_dataset_local_runtime_${track.style}` &&
+    portableCatalogRecordingId(catalogTrackMetadata(track).recording_id) &&
+    isTrackEligibleForRecommendation(track) &&
+    trackMatchesRequestedSubgenreEvidence(track, { style: track.style }) &&
+    trackHasAutomaticDiscoveryPreview(track));
+}
+
+function automaticReviewedCatalogStyleMembership(track) {
+  const proof = reviewedCatalogRecording(track);
+  return Boolean(isWebVisualRefreshEnabled() && proof?.provider === "apple_music" &&
+    proof.requiredTags.includes(AUTOMATIC_REVIEWED_CATALOG_SOURCE) &&
+    isTrackEligibleForRecommendation(track) &&
+    trackMatchesRequestedSubgenreEvidence(track, { style: track.style }) &&
+    trackHasAutomaticDiscoveryPreview(track));
+}
+
 function retainAlternateCatalogRecording(track, preferred) {
   const recordingId = catalogTrackRecordingIds(track)[0];
-  const styleMembership = reviewedCrossStyleCatalogMembership(track, preferred);
+  const styleMembership = reviewedCrossStyleCatalogMembership(track, preferred) ||
+    (localRuntimeCrossStyleRecording(track, preferred) && localRuntimeCatalogStyleMembership(track)) ||
+    automaticReviewedCatalogStyleMembership(track);
   if (!recordingId || (!styleMembership && catalogTrackRecordingIds(preferred).includes(recordingId))) return;
   const key = recommendationTrackKey(track);
   const alternatives = alternateCatalogRecordings.get(key) || new Map();
