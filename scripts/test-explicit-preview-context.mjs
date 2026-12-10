@@ -37,6 +37,9 @@ async function fixture({ exact = false } = {}) {
       lastPrefs: { style: "house" },
       currentDiscovery: null,
       recommendationPreviewRenderToken: 0,
+      recommendationSessionGeneration: 1,
+      recommendationSessionIsCurrent: generation => generation === window.recommendationSessionGeneration,
+      currentActiveAppTabName: () => 'discover',
       playbackGeneration: 0,
       // These ordinary/edition fixtures have no authorized or chart context.
       // Keep the real renderer's context guards active with their empty state.
@@ -62,6 +65,9 @@ async function fixture({ exact = false } = {}) {
       },
       friendsPlaybackMatches: () => false,
       friendsRequiresExactRecording: () => false,
+      // These legacy fixtures model ordinary/manual playback, outside the continuous auto-feed contract.
+      automaticDiscoveryPreviewRequired: () => false,
+      automaticDiscoveryPreviewTracks: new WeakSet(),
       reviewedExactAppleProof: () => null,
       recommendationTrackKey: item => `${item.artist}::${item.song}`,
       setPreviewPrimaryPlaybackState: noop,

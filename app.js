@@ -5070,7 +5070,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261210swipe1";
+const SONIC_APP_BUILD_ID = "20261210autoplay1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19300,7 +19300,7 @@ function pickAuthorizedPreviewTrack(prefs, sourceTrack = currentRecommendation, 
   const blocked = buildGlobalArtistExclusionSet([sourceTrack?.artist || "", avoidArtistName]);
   const seenSource = recordingIdentityKeys(sourceTrack || {});
   const pool = authorizedPreviewTracks.filter(track =>
-    isTrackEligibleForRecommendation(track) &&
+    isTrackEligibleForRecommendation(track) && automaticDiscoveryCandidateAllowed(track) &&
     (!prefs.style || track.style === prefs.style) && trackMatchesBpmPreference(track, prefs.bpm) &&
     (!prefs.vocals || track.vocals === prefs.vocals) &&
     recommendationTrackKey(track) !== recommendationTrackKey(sourceTrack) &&
@@ -22526,12 +22526,83 @@ function trackHasVerifiedImmediateAudioPreview(track) {
 }
 
 function trackHasInstantPlaybackRoute(track) {
+  if (isWebVisualRefreshEnabled()) return trackHasAutomaticDiscoveryPreview(track);
   const trackKey = recommendationTrackKey(track);
   return Boolean(
     (trackKey && prewarmedSwipeTrackKeys.has(trackKey)) ||
     trackHasVerifiedImmediateAudioPreview(track) ||
     trackHasExternalPlayableFallback(track)
   );
+}
+
+const automaticDiscoveryPreviewTracks = new WeakSet();
+const automaticDiscoveryPreviewAttempts = new WeakMap();
+
+function automaticDiscoveryPreviewCandidates(track) {
+  if (!track || track.artistPreviewFallback) return [];
+  if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
+    const authorized = authorizedPreviewUrl(track);
+    return authorized ? [authorized] : [];
+  }
+  return previewCandidatesForTrack(track).filter((value) => {
+    try {
+      const url = new URL(value);
+      if (url.pathname.startsWith("/api/")) return false;
+      // These are original recording previews, never a provider search,
+      // an expiring disabled-provider redirect, or a signed embed stream.
+      if (url.protocol === "https:" && url.hostname === "audio-ssl.itunes.apple.com" &&
+          url.pathname.startsWith("/itunes-assets/AudioPreview")) return true;
+      return ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname) &&
+        url.origin === window.location.origin;
+    } catch (_) { return false; }
+  });
+}
+
+function trackHasAutomaticDiscoveryPreview(track) {
+  const candidates = automaticDiscoveryPreviewCandidates(track);
+  if (!candidates.length) return false;
+  if (track.source === AUTHORIZED_PREVIEW_SOURCE) return true;
+  if (trackHasVerifiedImmediateAudioPreview(track) && candidates.includes(normalizePreviewUrl(track.previewUrl))) return true;
+  const key = recommendationTrackKey(track);
+  const prepared = prewarmedSwipeAudioByTrack.get(key);
+  const source = normalizePreviewUrl(prepared?.currentSrc || prepared?.src || "");
+  return Boolean(prepared && prepared.readyState >= 2 && !prepared.error && candidates.includes(source));
+}
+
+function automaticDiscoveryCandidateAllowed(track) {
+  return !isWebVisualRefreshEnabled() || trackHasAutomaticDiscoveryPreview(track);
+}
+
+function automaticDiscoveryPreviewRequired(track, options = {}) {
+  if (!isWebVisualRefreshEnabled() || !track) return false;
+  if (options.requireAutomaticPlayback === true) return true;
+  if (options.requireAutomaticPlayback === false) return false;
+  return automaticDiscoveryPreviewTracks.has(track);
+}
+
+function markAutomaticDiscoveryPreview(track) {
+  if (isWebVisualRefreshEnabled() && track) automaticDiscoveryPreviewTracks.add(track);
+  return track;
+}
+
+function showAutomaticDiscoveryPreviewFailure(track) {
+  if (track !== currentRecommendation) return;
+  if (!activePlayback || activePlayback.type === "none" ||
+      (activePlayback.type === "preview" && activePlayback.trackKey === recommendationTrackKey(track))) {
+    stopAllActivePlayback({ reason: "automatic_preview_unavailable" });
+  } else {
+    // A tab change may already have started another player; stop only this audio.
+    resetTrackPreviewElement(trackPreview);
+  }
+  if (trackPreview) trackPreview.classList.add("hidden");
+  if (previewPlayBtn) {
+    previewPlayBtn.disabled = true;
+    previewPlayBtn.classList.add("hidden");
+  }
+  setPreviewPrimaryPlaybackState("ready");
+  setTrackPreviewVisualState("external");
+  if (previewStatus) previewStatus.textContent = t("automaticPreviewUnavailable");
+  listeningPrompt?.classList.remove("hidden");
 }
 
 function trackHasFastListenRoute(track) {
@@ -27494,6 +27565,7 @@ const I18N = {
     previewFixedSources: "Abra um player para ouvir ({sources}).",
     previewSoundcloudInlineHint: "SoundCloud disponível no player abaixo. Toque no play do widget se o navegador bloquear autoplay.",
     previewSoundcloudSearchHint: "Não achei link embutível desta faixa no SoundCloud. A busca abre a fonte para você conferir.",
+    automaticPreviewUnavailable: "Esta prévia não iniciou. Tente outra faixa ou abra a fonte para ouvir manualmente.",
     previewArtistFallbackLoaded: "Prévia tocável do artista: {song} ({artist}). A recomendação continua sendo {original}.",
     previewYoutubeFallback: "Player do YouTube aberto. Se precisar, dê play no vídeo.",
     previewSoundcloudFallback: "Player do SoundCloud aberto. Se precisar, dê play no player.",
@@ -28436,6 +28508,7 @@ const I18N = {
     previewFixedSources: "Open a player to listen ({sources}).",
     previewSoundcloudInlineHint: "SoundCloud is available in the player below. Tap the widget play button if the browser blocks autoplay.",
     previewSoundcloudSearchHint: "I did not find an embeddable SoundCloud link for this track. Search opens the source so you can check it.",
+    automaticPreviewUnavailable: "This preview did not start. Try another track or open its source to listen manually.",
     previewArtistFallbackLoaded: "Playable artist preview: {song} ({artist}). The recommendation is still {original}.",
     previewYoutubeFallback: "YouTube player open. Press play on the video if needed.",
     previewSoundcloudFallback: "SoundCloud player open. Press play on the player if needed.",
@@ -29378,6 +29451,7 @@ const I18N = {
     previewFixedSources: "Abre un reproductor para escuchar ({sources}).",
     previewSoundcloudInlineHint: "SoundCloud está disponible en el player abajo. Toca play en el widget si el navegador bloquea autoplay.",
     previewSoundcloudSearchHint: "No encontré un enlace embebible de SoundCloud para esta pista. La búsqueda abre la fuente para verificar.",
+    automaticPreviewUnavailable: "Esta previa no se inició. Prueba otra pista o abre su fuente para escuchar manualmente.",
     previewArtistFallbackLoaded: "Preview reproducible del artista: {song} ({artist}). La recomendación sigue siendo {original}.",
     previewYoutubeFallback: "Reproductor de YouTube abierto. Pulsa reproducir en el vídeo si hace falta.",
     previewSoundcloudFallback: "Reproductor de SoundCloud abierto. Pulsa reproducir en el reproductor si hace falta.",
@@ -29849,7 +29923,15 @@ function recommendationRecoveryCopy() {
     en: { title: "No new track right now", exhausted: "No other unheard track right now", empty: "I could not find an available track for this search right now. You can retry or adjust the filters.", kept: "Your current track is still here. You can retry or adjust the filters to try another direction.", exhaustedHint: "I could not find another unheard track for this search. You can retry or choose different filters.", style: "Style for this search", retry: "Try again", trying: "Trying again…", filters: "Adjust filters" },
     es: { title: "Ninguna pista nueva por ahora", exhausted: "Ninguna otra pista inédita ahora", empty: "No encontré una pista disponible para esta búsqueda ahora. Puedes reintentar o ajustar los filtros.", kept: "La pista actual sigue aquí. Puedes reintentar o ajustar los filtros para buscar otro camino.", exhaustedHint: "No encontré otra pista inédita para esta búsqueda. Puedes reintentar o elegir otros filtros.", style: "Estilo de esta búsqueda", retry: "Intentar de nuevo", trying: "Intentando de nuevo…", filters: "Ajustar filtros" }
   };
-  return copy[currentLanguage] || copy.pt;
+  const localized = copy[currentLanguage] || copy.pt;
+  if (!isWebVisualRefreshEnabled()) return localized;
+  const automatic = {
+    pt: "Não há novas prévias automáticas para estes filtros. Escolha outro estilo ou ajuste os filtros para continuar ouvindo.",
+    en: "No new automatic previews match these filters. Choose another style or adjust the filters to keep listening.",
+    es: "No hay nuevas previas automáticas para estos filtros. Elige otro estilo o ajusta los filtros para seguir escuchando."
+  };
+  return { ...localized, empty: automatic[currentLanguage] || automatic.pt,
+    kept: automatic[currentLanguage] || automatic.pt, exhaustedHint: automatic[currentLanguage] || automatic.pt };
 }
 
 function clearRecommendationRecovery() {
@@ -39205,7 +39287,7 @@ function pickOpeningSurpriseTrack({ blockedArtists = new Set(), blockedTrackKeys
       const available = catalogTracksForStyle(style).filter((track) => {
         if (!track) return false;
         if (!trackAllowedForFriendlyFirstImpression(track)) return false;
-        if (!isTrackEligibleForRecommendation(track)) return false;
+        if (!isTrackEligibleForRecommendation(track) || !automaticDiscoveryCandidateAllowed(track)) return false;
         if (artistSetHasTrackMatch(blockedArtists, track)) return false;
         if (trackBlockedByKnownSignals(track, blockedTrackKeys, blockedTrackTitles)) return false;
         if (requireInstantPlayback && !trackHasInstantPlaybackRoute(track)) return false;
@@ -42024,7 +42106,7 @@ function preferredEmbeddedAutoplaySource(track) {
 }
 
 function startPreferredEmbeddedPreviewAutoplay(track) {
-  if (track?.source === AUTHORIZED_PREVIEW_SOURCE) return { opened: false, source: "" };
+  if (track?.source === AUTHORIZED_PREVIEW_SOURCE || automaticDiscoveryPreviewRequired(track)) return { opened: false, source: "" };
   const source = preferredEmbeddedAutoplaySource(track);
   if (!source) return { opened: false, source: "" };
   return {
@@ -42165,7 +42247,7 @@ function startEmbeddedPreviewPlaybackFromUserGesture(track, preferredSource = ""
   return true;
 }
 
-async function attemptRenderedPreviewAutoplay(track, { hasDirectPreview = false } = {}) {
+async function attemptRenderedPreviewAutoplay(track, { hasDirectPreview = false, requireAutomaticPlayback = automaticDiscoveryPreviewRequired(track) } = {}) {
   if (!track || !previewAutoplayRequested()) return false;
   const trackKey = recommendationTrackKey(track);
   const renderToken = recommendationPreviewRenderToken;
@@ -42173,9 +42255,11 @@ async function attemptRenderedPreviewAutoplay(track, { hasDirectPreview = false 
     Boolean(trackKey) && recommendationTrackKey(currentRecommendation) === trackKey &&
     renderToken === recommendationPreviewRenderToken;
   if (!isStillCurrentTrack()) return false;
+  if (requireAutomaticPlayback && (!hasDirectPreview ||
+      !automaticDiscoveryPreviewCandidates(track).includes(normalizePreviewUrl(ownedTrackPreviewSource(track, trackPreview))))) return false;
 
   if (!hasDirectPreview) {
-    return startPreferredEmbeddedPreviewAutoplay(track).opened;
+    return requireAutomaticPlayback ? false : startPreferredEmbeddedPreviewAutoplay(track).opened;
   }
 
   setPreviewPrimaryPlaybackState("loading");
@@ -42195,7 +42279,7 @@ async function attemptRenderedPreviewAutoplay(track, { hasDirectPreview = false 
     if (!isStillCurrentAttempt()) return false;
     if (!playback?.ok) {
       if (["stale_playback", "preview_start_timeout"].includes(playback?.reason)) return false;
-      return startPreferredEmbeddedPreviewAutoplay(track).opened;
+      return requireAutomaticPlayback ? false : startPreferredEmbeddedPreviewAutoplay(track).opened;
     }
     return true;
   } catch (error) {
@@ -42205,7 +42289,7 @@ async function attemptRenderedPreviewAutoplay(track, { hasDirectPreview = false 
       automatic: true,
       reason: String(error?.name || error?.message || "autoplay_blocked").slice(0, 80)
     });
-    const embeddedFallback = startPreferredEmbeddedPreviewAutoplay(track);
+    const embeddedFallback = requireAutomaticPlayback ? { opened: false } : startPreferredEmbeddedPreviewAutoplay(track);
     if (embeddedFallback.opened) return true;
     restorePreviewSourceActions(track);
     setTrackPreviewVisualState("ready");
@@ -54377,6 +54461,7 @@ function findPrecisionReplacement(
   const basePool = prefs.style ? catalogTracksForStyle(prefs.style) : catalog;
   const pool = basePool.filter((track) => {
     if (!isTrackEligibleForRecommendation(track)) return false;
+    if (!automaticDiscoveryCandidateAllowed(track)) return false;
     if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
     if (!prefs.style && !trackAllowedByTasteMaturity(track, prefs)) return false;
     if (prefs.bpm) {
@@ -54643,7 +54728,7 @@ function buildSuggestionQueueFromPrefs(prefs = {}, anchorTrack = null) {
     const bpmMatches = !prefs.bpm || trackMatchesBpmPreference(track, prefs.bpm);
     if (!bpmMatches) return false;
     if (!isTrackEligibleForRecommendation(track)) return false;
-    if (!trackHasPlayablePreviewExperience(track)) return false;
+    if (!trackHasPlayablePreviewExperience(track) || !automaticDiscoveryCandidateAllowed(track)) return false;
     const artistKey = artistMatchKey(track.artist);
     const trackKey = recommendationTrackKey(track);
     if (!artistKey || !trackKey) return false;
@@ -57111,16 +57196,27 @@ function prewarmPlaybackCandidates(candidates = []) {
       image.decoding = "async";
       image.src = imageUrl;
     }
-    const warmResolvedPreview = () => {
+    const warmResolvedPreview = (knownPreview = "") => {
       const trackKey = recommendationTrackKey(track);
-      const previewUrl = previewCandidatesForTrack(track)[0] || "";
-      if (!trackKey || !previewUrl || typeof Audio !== "function" || prewarmedSwipeAudioByTrack.has(trackKey)) return;
+      const previewUrl = knownPreview || previewCandidatesForTrack(track)[0] || "";
+      if (!trackKey || !previewUrl || typeof Audio !== "function") return;
+      const previous = prewarmedSwipeAudioByTrack.get(trackKey);
+      if (previous && !previous.error && normalizePreviewUrl(previous.currentSrc || previous.src || "") === previewUrl) return;
+      if (previous) {
+        resetTrackPreviewElement(previous);
+        prewarmedSwipeAudioByTrack.delete(trackKey);
+        prewarmedSwipeTrackKeys.delete(trackKey);
+      }
       const audio = new Audio();
       audio.preload = "auto";
-      const markReady = () => prewarmedSwipeTrackKeys.add(trackKey);
+      const markReady = () => {
+        if (prewarmedSwipeAudioByTrack.get(trackKey) === audio) prewarmedSwipeTrackKeys.add(trackKey);
+      };
       const release = () => {
-        if (prewarmedSwipeAudioByTrack.get(trackKey) === audio) prewarmedSwipeAudioByTrack.delete(trackKey);
-        prewarmedSwipeTrackKeys.delete(trackKey);
+        if (prewarmedSwipeAudioByTrack.get(trackKey) === audio) {
+          prewarmedSwipeAudioByTrack.delete(trackKey);
+          prewarmedSwipeTrackKeys.delete(trackKey);
+        }
       };
       audio.addEventListener("canplay", markReady, { once: true });
       audio.addEventListener("loadeddata", markReady, { once: true });
@@ -57139,12 +57235,17 @@ function prewarmPlaybackCandidates(candidates = []) {
         prewarmedSwipeTrackKeys.delete(oldestKey);
       }
     };
+    if (isWebVisualRefreshEnabled()) {
+      const knownPreview = automaticDiscoveryPreviewCandidates(track)[0] || "";
+      if (knownPreview) warmResolvedPreview(knownPreview);
+      return;
+    }
     if (trackHasReliableAudioPreview(track) && track.previewChecked && !track.previewMissing) {
       warmResolvedPreview();
       return;
     }
     void resolvePreviewForTrack(track)
-      .then(warmResolvedPreview)
+      .then(() => warmResolvedPreview())
       .catch(() => {});
   });
 }
@@ -57481,7 +57582,7 @@ function renderTrackInsightPanel(track = currentRecommendation, prefs = lastPref
 
 function reviewedStylePlaybackCandidates(prefs) {
   return styleScopedEligibleTracks(prefs).filter(track =>
-    reviewedCatalogRecording(track) && trackHasReadyPlaybackRoute(track)
+    reviewedCatalogRecording(track) && trackHasReadyPlaybackRoute(track) && automaticDiscoveryCandidateAllowed(track)
   );
 }
 
@@ -57538,6 +57639,7 @@ function pickRecommendation(
   const baseCatalog = prefs.style ? catalogTracksForStyle(prefs.style) : catalog;
   let eligibleCatalog = baseCatalog.filter((track) => {
     if (!isTrackEligibleForRecommendation(track)) return false;
+    if (!automaticDiscoveryCandidateAllowed(track)) return false;
     if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
     if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
     return true;
@@ -58289,6 +58391,11 @@ function captureRecommendationSurfaceSnapshot() {
 
 function restoreRecommendationSurfaceSnapshot(snapshot, { restartPreview = true, exactEdition = false, autoplay = true } = {}) {
   if (!snapshot?.track) return false;
+  if (isWebVisualRefreshEnabled() && swipeFeedbackBusy) {
+    restartPreview = false;
+    autoplay = false;
+  }
+  if (exactEdition) automaticDiscoveryPreviewTracks.delete(snapshot.track);
   const restoredPrefs = normalizeRecommendationPrefs(snapshot.prefs || {
     style: selectableSwipeStyle(snapshot.track.style || ""),
     context: "",
@@ -58528,6 +58635,7 @@ function pickInstantSwipeTrack({ sourceTrack = null, positive = true, avoidArtis
   const candidateAllowed = (track, prefs) => {
     if (!track || track === sourceTrack) return false;
     if (!isTrackEligibleForRecommendation(track)) return false;
+    if (!automaticDiscoveryCandidateAllowed(track)) return false;
     if (plan.explicitAnchor && track.style !== plan.focusStyle) return false;
     if (prefs.style && track.style !== prefs.style) return false;
     if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
@@ -58600,7 +58708,7 @@ function presentInstantSwipeRecommendation({
   interactionAction = "",
   interactionStartedAt = 0
 } = {}) {
-  if (!track || !prefs || !isTrackEligibleForRecommendation(track)) return false;
+  if (!track || !prefs || !isTrackEligibleForRecommendation(track) || !automaticDiscoveryCandidateAllowed(track)) return false;
   const requestedPrefs = normalizeRecommendationPrefs(prefs);
   const strictBpm = hasReviewedStyleCatalog(requestedPrefs.style) || (!isNativeAppRuntime() && !isAppStoreRuntimeMode());
   if (strictBpm && !trackMatchesBpmPreference(track, requestedPrefs.bpm)) return false;
@@ -58630,12 +58738,15 @@ function presentInstantSwipeRecommendation({
   renderSwipeStyleRail();
 
   lastPrefs = finalPrefs;
+  markAutomaticDiscoveryPreview(track);
   currentRecommendation = track;
   currentDiscovery = null;
   renderRecommendation(track, finalPrefs);
   // Start the player in the same interaction task as the card paint. History,
   // analytics, discovery copy, and queue preparation must not delay autoplay.
-  void renderPreview(track, { fast: true })
+  const previewAttempt = renderPreview(track, { fast: true, requireAutomaticPlayback: isWebVisualRefreshEnabled() });
+  automaticDiscoveryPreviewAttempts.set(track, previewAttempt);
+  void previewAttempt
     .then((playbackReady) => {
       if (!interactionStartedAt || recommendationTrackKey(currentRecommendation) !== recommendationTrackKey(track)) return;
       reportDiscoveryInteractionLatency(
@@ -58687,6 +58798,15 @@ function presentInstantSwipeRecommendation({
   if (feedbackMessage && deckMessage) feedbackMessage.textContent = deckMessage;
   savePreferences();
   return true;
+}
+
+async function presentDiscoveryRecommendationWithPlayback(options = {}) {
+  const generation = recommendationSessionGeneration;
+  if (!presentInstantSwipeRecommendation(options)) return false;
+  if (!isWebVisualRefreshEnabled()) return true;
+  const attempt = automaticDiscoveryPreviewAttempts.get(options.track);
+  const ready = attempt ? await attempt.catch(() => false) : false;
+  return Boolean(ready && recommendationSessionIsCurrent(generation) && currentRecommendation === options.track);
 }
 
 function pickInstantOpeningTrack() {
@@ -58800,6 +58920,7 @@ function pickInstantPrimaryNextTrack(
     if (artistSetHasTrackMatch(blockedArtists, track)) return false;
     if (lockedStyle && selectableSwipeStyle(track.style || "") !== lockedStyle) return false;
     if (!isTrackEligibleForRecommendation(track)) return false;
+    if (!automaticDiscoveryCandidateAllowed(track)) return false;
     if (lockedStyle && !trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
     if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
     if (!trackHasInstantPlaybackRoute(track)) return false;
@@ -58913,7 +59034,7 @@ function catalogHasMinimumRecommendationState() {
       isTrackEligibleForRecommendation(track) &&
       artistAllowedForStyle(style, track.artist, track) &&
       labelAllowedForStyle(style, track.label) &&
-      trackHasReadyPlaybackRoute(track) &&
+      trackHasReadyPlaybackRoute(track) && automaticDiscoveryCandidateAllowed(track) &&
       anonymousExposurePenalty(track) < 70
     )));
 }
@@ -59316,6 +59437,7 @@ function pickFastNegativeFeedbackTrack({ rejectedTrack = currentRecommendation, 
       const seenCandidateKeys = new Set();
       for (const pool of fastNegativeFeedbackCandidatePools(basePrefs, rejectedTrack, avoidArtistName, { allowNoPreview })) {
         const candidates = pool.filter((track) => {
+          if (!automaticDiscoveryCandidateAllowed(track)) return false;
           const key = recommendationTrackKey(track);
           if (!key || seenCandidateKeys.has(key)) return false;
           seenCandidateKeys.add(key);
@@ -59341,7 +59463,7 @@ function pickFastNegativeFeedbackTrack({ rejectedTrack = currentRecommendation, 
 }
 
 function presentFastNegativeFeedbackRecommendation({ track, prefs, message = "" } = {}) {
-  if (!track || !prefs) return false;
+  if (!track || !prefs || !automaticDiscoveryCandidateAllowed(track)) return false;
   if (recommendationArtistBlockedForPresentation(track, currentRecommendation, {
     allowPreviouslyPresented: reviewedStyleAllowsTrackDepth(prefs.style)
   })) return false;
@@ -59365,6 +59487,7 @@ function presentFastNegativeFeedbackRecommendation({ track, prefs, message = "" 
   applyGenreVibeTheme(finalPrefs.style || track.style || "", { force: true });
   renderSwipeStyleRail();
 
+  markAutomaticDiscoveryPreview(track);
   currentRecommendation = track;
   const shouldRefreshDiscovery = Boolean(discoveryModeEl.checked);
   currentDiscovery = null;
@@ -59404,6 +59527,7 @@ function presentFastNegativeFeedbackRecommendation({ track, prefs, message = "" 
   const previewTrackKey = recommendationTrackKey(track);
   void renderPreview(track, {
     fast: true,
+    requireAutomaticPlayback: isWebVisualRefreshEnabled(),
     probeTimeoutMs: 420,
     resolveTimeoutMs: 900,
     maxProbeCandidates: 1
@@ -59517,7 +59641,7 @@ function interactionFallbackTrackAllowed(
   prefs,
   sourceTrack,
   avoidArtistName = "",
-  { allowSeen = false, allowMatureStyle = false, blockedArtists = new Set() } = {}
+  { allowSeen = false, allowMatureStyle = false, blockedArtists = new Set(), excludedTrackKeys = new Set(), excludedTrackTitles = new Set() } = {}
 ) {
   if (!track || !prefs || track === sourceTrack) return false;
   const trackKey = recommendationTrackKey(track);
@@ -59527,7 +59651,7 @@ function interactionFallbackTrackAllowed(
   // Fast interaction cards must already have a real playback route. A track
   // ID that might resolve later is not enough: Opera exposed that gap as a
   // disabled player after an otherwise fast recommendation.
-  if (!trackHasInstantPlaybackRoute(track)) return false;
+  if (!trackHasInstantPlaybackRoute(track) || !automaticDiscoveryCandidateAllowed(track)) return false;
   if (prefs.style && track.style !== prefs.style) return false;
   if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
   if (!prefs.style && !allowMatureStyle && !trackAllowedByTasteMaturity(track, prefs)) return false;
@@ -59538,14 +59662,14 @@ function interactionFallbackTrackAllowed(
   if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
   if (artistSetHasTrackMatch(blockedArtists, track)) return false;
   if (recommendationArtistBlockedForPresentation(track, sourceTrack)) return false;
-  if (!allowSeen && trackBlockedByKnownSignals(track)) return false;
+  if (!allowSeen && trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles)) return false;
   return true;
 }
 
-function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRecommendation, avoidArtistName = "", preferRepairedPreview = false } = {}) {
+function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRecommendation, avoidArtistName = "", preferRepairedPreview = false, excludedTrackKeys = new Set(), excludedTrackTitles = new Set() } = {}) {
   const normalizedPrefs = normalizeRecommendationPrefs(prefs || {});
   if (hasReviewedStyleCatalog(normalizedPrefs.style)) {
-    return pickReviewedStyleRecommendation(normalizedPrefs, { sourceTrack, avoidArtistName });
+    return pickReviewedStyleRecommendation(normalizedPrefs, { sourceTrack, avoidArtistName, excludedTrackKeys, excludedTrackTitles });
   }
   const blockedArtists = buildGlobalArtistExclusionSet(
     [sourceTrack?.artist || "", avoidArtistName].filter(Boolean)
@@ -59553,13 +59677,13 @@ function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRe
   if (preferRepairedPreview && normalizedPrefs.style) {
     const repaired = catalogTracksForStyle(normalizedPrefs.style).filter(track =>
       track.sourceTags?.includes("discovery_preview_repair_v1") && trackHasVerifiedImmediateAudioPreview(track) &&
-      interactionFallbackTrackAllowed(track, normalizedPrefs, sourceTrack, avoidArtistName, { blockedArtists })
+      interactionFallbackTrackAllowed(track, normalizedPrefs, sourceTrack, avoidArtistName, { blockedArtists, excludedTrackKeys, excludedTrackTitles })
     );
     if (repaired.length) return pickBestRecommendationCandidate(repaired, normalizedPrefs, { maxWindow: 12, scoreBand: 7 });
   }
   if (selectedPreferenceCount(normalizedPrefs)) {
     const earlyTrack = pickWebOpeningSequenceTrack(normalizedPrefs, sourceTrack, { avoidArtistName });
-    if (earlyTrack) return earlyTrack;
+    if (earlyTrack && !trackBlockedByKnownSignals(earlyTrack, excludedTrackKeys, excludedTrackTitles)) return earlyTrack;
   }
   const pools = [];
   if (Array.isArray(suggestionQueueTracks) && suggestionQueueTracks.length) {
@@ -59584,7 +59708,7 @@ function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRe
           seenKeys.add(key);
           if (!interactionFallbackTrackAllowed(track, normalizedPrefs, sourceTrack, avoidArtistName, {
             allowSeen,
-            blockedArtists
+            blockedArtists, excludedTrackKeys, excludedTrackTitles
           })) continue;
           if (requireDirectAudio && !trackHasReliableAudioPreview(track)) continue;
           candidates.push(track);
@@ -59610,7 +59734,7 @@ function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRe
           if (!interactionFallbackTrackAllowed(track, normalizedPrefs, sourceTrack, avoidArtistName, {
             allowSeen,
             allowMatureStyle: true,
-            blockedArtists
+            blockedArtists, excludedTrackKeys, excludedTrackTitles
           })) continue;
           if (requireDirectAudio && !trackHasReliableAudioPreview(track)) continue;
           candidates.push(track);
@@ -60300,12 +60424,16 @@ function renderRecommendation(track, prefs, { exactEdition = false } = {}) {
 
 async function renderPreview(track, options = {}) {
   if (!previewPanel || !previewStatus || !trackPreview || !listeningPrompt) return false;
+  if (options.requireAutomaticPlayback === false && track) automaticDiscoveryPreviewTracks.delete(track);
+  if (options.requireAutomaticPlayback === true) markAutomaticDiscoveryPreview(track);
+  const requireAutomaticPlayback = automaticDiscoveryPreviewRequired(track, options);
+  const automaticInteractionToken = previewRecoveryToken;
   const renderToken = ++recommendationPreviewRenderToken;
   window.clearTimeout(authorizedPreviewExpiryTimer);
   const fastMode = Boolean(options.fast);
   const exactPublisherRecording = Boolean(reviewedExactAppleProof(track));
   const exactCatalogReplay = catalogRecordingPlayback.has(track);
-  const exactRecordingOnly = exactPublisherRecording || exactCatalogReplay || options.exactRecordingOnly === true ||
+  const exactRecordingOnly = requireAutomaticPlayback || exactPublisherRecording || exactCatalogReplay || options.exactRecordingOnly === true ||
     weeklyRecommendsController?.requiresExactRecording?.(track) === true || friendsRequiresExactRecording(track);
   const probeTimeoutMs = Math.max(
     120,
@@ -60333,7 +60461,7 @@ async function renderPreview(track, options = {}) {
   const autoplayStillRequested = () => options.autoplay !== false &&
     playbackGeneration === renderPlaybackGeneration && previewAutoplayRequested();
   const chartPreview = discoverTrendsTrackDetails.get(track);
-  if (chartPreview) {
+  if (chartPreview && !requireAutomaticPlayback) {
     setSoundCloudPreviewActionState();
     setBandcampPreviewActionState();
     setYouTubePreviewActionState({ visible: false, canToggle: false, canRetry: false, expanded: false });
@@ -60347,6 +60475,10 @@ async function renderPreview(track, options = {}) {
     return true;
   }
   if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
+    if (requireAutomaticPlayback && !trackHasAutomaticDiscoveryPreview(track)) {
+      showAutomaticDiscoveryPreviewFailure(track);
+      return false;
+    }
     const url = authorizedPreviewUrl(track);
     setSoundCloudPreviewActionState();
     setBandcampPreviewActionState();
@@ -60365,8 +60497,49 @@ async function renderPreview(track, options = {}) {
     setTrackPreviewVisualState("ready");
     previewStatus.textContent = t("previewReady");
     watchAuthorizedPreviewExpiry(track, renderToken);
-    if (autoplayStillRequested()) await attemptRenderedPreviewAutoplay(track, { hasDirectPreview: true });
-    return Boolean(authorizedPreviewUrl(track) && currentRecommendation === track && renderToken === recommendationPreviewRenderToken);
+    const shouldAutoplay = autoplayStillRequested();
+    const started = shouldAutoplay
+      ? await attemptRenderedPreviewAutoplay(track, { hasDirectPreview: true, requireAutomaticPlayback })
+      : false;
+    return Boolean(authorizedPreviewUrl(track) && currentRecommendation === track && renderToken === recommendationPreviewRenderToken &&
+      (!requireAutomaticPlayback || !shouldAutoplay || started));
+  }
+  if (requireAutomaticPlayback) {
+    // Discovery continues only with the selected recording's prepared direct
+    // source. Commit and start it before any async metadata, probe or embed work.
+    const candidates = automaticDiscoveryPreviewCandidates(track);
+    const prepared = prewarmedSwipeAudioByTrack.get(recommendationTrackKey(track));
+    const preparedSource = normalizePreviewUrl(prepared?.currentSrc || prepared?.src || "");
+    const preview = trackHasVerifiedImmediateAudioPreview(track) && candidates.includes(normalizePreviewUrl(track.previewUrl))
+      ? normalizePreviewUrl(track.previewUrl)
+      : candidates.includes(preparedSource) ? preparedSource : "";
+    if (!trackHasAutomaticDiscoveryPreview(track) || !preview || currentRecommendation !== track ||
+        !commitTrackPreviewSource(track, preview, renderToken)) {
+      showAutomaticDiscoveryPreviewFailure(track);
+      return false;
+    }
+    trackPreview.classList.remove("hidden");
+    previewPlayBtn?.classList.remove("hidden");
+    if (previewPlayBtn) previewPlayBtn.disabled = false;
+    listeningPrompt.classList.remove("hidden");
+    setPreviewPrimaryPlaybackState("ready");
+    setTrackPreviewVisualState("ready");
+    previewStatus.textContent = t("previewReady");
+    const shouldAutoplay = autoplayStillRequested();
+    const started = shouldAutoplay
+      ? await attemptRenderedPreviewAutoplay(track, { hasDirectPreview: true, requireAutomaticPlayback: true })
+      : false;
+    const stillCurrent = currentRecommendation === track && renderToken === recommendationPreviewRenderToken &&
+      automaticInteractionToken === previewRecoveryToken;
+    const exactSource = candidates.includes(normalizePreviewUrl(ownedTrackPreviewSource(track, trackPreview)));
+    if (!stillCurrent) return false;
+    if (!exactSource || (shouldAutoplay && !started)) {
+      showAutomaticDiscoveryPreviewFailure(track);
+      return false;
+    }
+    renderTrackCardSignals(track, lastPrefs || {});
+    renderRecommendationTrust(track, lastPrefs || {});
+    return true;
   }
   track.artistPreviewFallback = null;
   syncYouTubePreviewAttemptForTrack(track);
@@ -60647,6 +60820,9 @@ function renderedPreviewHasPlaybackRoute(track = currentRecommendation) {
     trackPreviewElementMatchesTrack(track) &&
     !trackPreview.classList.contains("hidden")
   );
+  if (automaticDiscoveryPreviewRequired(track)) {
+    return audioReady && automaticDiscoveryPreviewCandidates(track).includes(audioSource);
+  }
   return Boolean(
     audioReady ||
     trackHasDirectSoundCloudTrack(track) ||
@@ -60673,6 +60849,8 @@ async function recoverCurrentPreviewAfterPlaybackIssue(reason = "error") {
   if (!currentRecommendation || !trackPreview) return;
   if (trackPreview.dataset.previewProbing === "true") return;
   const track = currentRecommendation;
+  const recoverySessionGeneration = recommendationSessionGeneration;
+  const recoveryTab = currentActiveAppTabName();
   if (discoverTrendsTrackDetails.has(track)) {
     stopAllActivePlayback({ reason: "trend_preview_error", preserve: "preview" });
     setPreviewPrimaryPlaybackState("retry");
@@ -60687,6 +60865,7 @@ async function recoverCurrentPreviewAfterPlaybackIssue(reason = "error") {
   const surfaceSnapshot = captureRecommendationSurfaceSnapshot();
   const archivedRecording = weeklyRecommendsController?.requiresExactRecording?.(track) === true || friendsRequiresExactRecording(track);
   const exactCatalogReplay = catalogRecordingPlayback.has(track);
+  const requireAutomaticPlayback = automaticDiscoveryPreviewRequired(track);
   const trackKey = recommendationTrackKey(track);
   if (archivedRecording) {
     // An error after preparation invalidates that evidence. An explicit retry
@@ -60728,6 +60907,9 @@ async function recoverCurrentPreviewAfterPlaybackIssue(reason = "error") {
   previewRecoveryBusy = true;
   previewRecoveryToken += 1;
   const token = previewRecoveryToken;
+  const recoveryContextIsCurrent = () => token === previewRecoveryToken &&
+    recommendationSessionIsCurrent(recoverySessionGeneration) && currentActiveAppTabName() === recoveryTab &&
+    (typeof document === "undefined" || document.visibilityState !== "hidden");
   try {
     if (!trackStillActive(track)) return;
     if (failedPreview) removePreviewCandidate(track, failedPreview);
@@ -60739,8 +60921,32 @@ async function recoverCurrentPreviewAfterPlaybackIssue(reason = "error") {
     adjustPreviewReliabilitySignal(track.style, -0.28);
     if (previewStatus) previewStatus.textContent = t("previewSearching");
     setTrackPreviewVisualState("searching");
-    const recovered = await renderPreview(track, { exactRecordingOnly: exactCatalogReplay });
-    if (token !== previewRecoveryToken || !trackStillActive(track)) return;
+    const recovered = await renderPreview(track, { exactRecordingOnly: exactCatalogReplay || requireAutomaticPlayback, requireAutomaticPlayback });
+    if (requireAutomaticPlayback && !recovered) {
+      if (!recoveryContextIsCurrent() || !trackStillActive(track)) return;
+      const replacement = lastPrefs ? pickInteractionBudgetTrack({
+        prefs: lastPrefs, sourceTrack: track,
+        excludedTrackKeys: new Set(trackKey ? [trackKey] : [])
+      }) : null;
+      if (!replacement || !automaticDiscoveryCandidateAllowed(replacement)) {
+        showAutomaticDiscoveryPreviewFailure(track);
+        return;
+      }
+      markAutomaticDiscoveryPreview(replacement);
+      currentRecommendation = replacement;
+      currentDiscovery = discoveryModeEl?.checked
+        ? pickDiscovery(lastPrefs, buildGlobalArtistExclusionSet(), replacement.artist)
+        : null;
+      renderRecommendation(replacement, lastPrefs);
+      renderDiscovery(currentDiscovery);
+      registerRecommendationDelivery(replacement, lastPrefs);
+      const ready = await renderPreview(replacement, { fast: true, requireAutomaticPlayback: true });
+      if (!recoveryContextIsCurrent() || currentRecommendation !== replacement) return;
+      if (ready) refreshSuggestionQueue(lastPrefs, replacement);
+      else showAutomaticDiscoveryPreviewFailure(replacement);
+      return;
+    }
+    if (!recoveryContextIsCurrent() || !trackStillActive(track)) return;
     if (!recovered && lastPrefs && !exactCatalogReplay) {
       const replacement = await pickPlayableReplacementForPrefs(lastPrefs, {
         currentTrack: track,
@@ -62717,6 +62923,8 @@ async function resolveCatalogReplayTrack(entry, timeoutMs = 8000) {
 }
 
 function prepareCatalogReplayTrack(track, recordingId = "") {
+  // An explicit Library/shared recording open starts a manual playback context.
+  automaticDiscoveryPreviewTracks.delete(track);
   if (authorizedPreviewDetails.has(track)) return track;
   const id = portableCatalogRecordingId(recordingId) || catalogTrackRecordingIds(track)[0];
   if (!id) return track;
@@ -62818,7 +63026,7 @@ async function openSharedCatalogTrack() {
     markRecommendationPresented(track);
     updateStats();
     // Receiving a link is not a play gesture, even when autoplay is enabled.
-    void renderPreview(track, { fast: true, autoplay: false }).catch(() => null);
+    void renderPreview(track, { fast: true, autoplay: false, requireAutomaticPlayback: false }).catch(() => null);
     showStatus("opened");
     document.getElementById("swipeStartPanel")?.scrollIntoView({ block: "start", behavior: "auto" });
     trackRecommendationEvent("shared_track_opened", track, {}, { source: "share" });
@@ -63015,7 +63223,7 @@ async function openFriendsDiscovery(_track, post = {}) {
     setActiveAppTab("discover");
     restoreRecommendationSurfaceSnapshot({ track, prefs: { style: track.style }, discovery: null }, { restartPreview: false, exactEdition: true });
     const playerIsCurrent = () => friendsPlaybackMatches(track) && currentRecommendation === track && currentActiveAppTabName() === "discover";
-    const rendered = await renderPreview(track, { fast: true, exactRecordingOnly: true, deferRetry: false });
+    const rendered = await renderPreview(track, { fast: true, exactRecordingOnly: true, deferRetry: false, requireAutomaticPlayback: false });
     const ready = rendered && await waitForWeeklyPreviewMedia(track, playerIsCurrent);
     if (!playerIsCurrent()) return { ok: false, reason: "canceled" };
     if (!ready) {
@@ -63305,7 +63513,7 @@ async function openWeeklyEditionTrack(item = {}, context = {}) {
     stopAllActivePlayback({ reason: "weekly_edition_track" });
     restoreRecommendationSurfaceSnapshot({ track, prefs: { style: track.style }, discovery: null }, { restartPreview: false, exactEdition: true });
     const playerIsCurrent = () => recommendationSessionIsCurrent(generation) && profileKey === sessionProfileKey() && currentRecommendation === track && context.isCurrent?.() !== false;
-    const rendered = await renderPreview(track, { fast: true, exactRecordingOnly: true, deferRetry: false });
+    const rendered = await renderPreview(track, { fast: true, exactRecordingOnly: true, deferRetry: false, requireAutomaticPlayback: false });
     const playable = rendered && await waitForWeeklyPreviewMedia(track, playerIsCurrent);
     if (!playerIsCurrent()) return { ok: false, reason: "canceled" };
     if (!playable) {
@@ -65616,7 +65824,7 @@ async function resumeSocialDiscussionAfterLogin() {
     stopAllActivePlayback({ reason: "discussion_login_return" });
     restoreRecommendationSurfaceSnapshot({ track, prefs: { style: track.style }, discovery: null }, { restartPreview: false });
     socialCommentsState.videoSource = "track";
-    void renderPreview(track, { fast: true, autoplay: false }).catch(() => null);
+    void renderPreview(track, { fast: true, autoplay: false, requireAutomaticPlayback: false }).catch(() => null);
   }
   setActiveAppTab("discover", { focusPanel: true });
   pendingSocialDiscussionReturn = null;
@@ -67046,6 +67254,7 @@ async function pickPlayableReplacementForPrefs(
   const pool = basePool.filter((track) => {
     if (!track || track === currentTrack) return false;
     if (!isTrackEligibleForRecommendation(track)) return false;
+    if (!automaticDiscoveryCandidateAllowed(track)) return false;
     if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
     if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
     if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
@@ -67069,7 +67278,8 @@ async function pickPlayableReplacementForPrefs(
     }))
     .sort((a, b) => b.score - a.score);
 
-  const hasPlayableRoute = requireReadyRoute ? trackHasReadyPlaybackRoute : trackHasPlayablePreviewExperience;
+  const hasPlayableRoute = isWebVisualRefreshEnabled() ? trackHasAutomaticDiscoveryPreview
+    : requireReadyRoute ? trackHasReadyPlaybackRoute : trackHasPlayablePreviewExperience;
   const knownPlayable = scored.filter((entry) => hasPlayableRoute(entry.track));
   const queue = [
     ...knownPlayable,
@@ -67116,7 +67326,8 @@ async function ensureCurrentRecommendationPlayable(
   await searchBudget.wait(() => resolvePreviewForTrack(previewCandidate));
   assertRecommendationSessionCurrent(sessionGeneration);
   if (isCatalogExtraTrack(currentRecommendation)) currentRecommendation.existenceVerified = true;
-  if ((requireReadyRoute ? trackHasReadyPlaybackRoute : trackHasPlayablePreviewExperience)(currentRecommendation)) return true;
+  if (automaticDiscoveryCandidateAllowed(currentRecommendation) &&
+      (requireReadyRoute ? trackHasReadyPlaybackRoute : trackHasPlayablePreviewExperience)(currentRecommendation)) return true;
 
   const rejected = currentRecommendation;
   const rejectedKey = recommendationTrackKey(rejected);
@@ -67175,7 +67386,7 @@ async function generateRecommendationFromPrefs(
         knownTracksText || quickSurpriseKnownTracksEl?.value || "", ...(Array.isArray(avoidTrackTitles) ? avoidTrackTitles : [])
       ].join(",")));
       const track = pickAuthorizedPreviewTrack(prefs, currentRecommendation, { avoidArtistName, excludedTrackKeys, excludedTrackTitles });
-      if (track && presentInstantSwipeRecommendation({ track, prefs })) {
+      if (track && await presentDiscoveryRecommendationWithPlayback({ track, prefs })) {
         recommendationCommitted = true;
         return true;
       }
@@ -67201,7 +67412,7 @@ async function generateRecommendationFromPrefs(
         recommendationBlockedByKnown = reviewedStylePlaybackCandidates(prefs).length > 0;
         return false;
       }
-      recommendationCommitted = presentInstantSwipeRecommendation({ track, prefs });
+      recommendationCommitted = await presentDiscoveryRecommendationWithPlayback({ track, prefs });
       return recommendationCommitted;
     }
     if (preferReadyStylePreview && prefs.style) {
@@ -67211,10 +67422,36 @@ async function generateRecommendationFromPrefs(
       const track = pickInteractionBudgetTrack({
         prefs, sourceTrack: previousSurfaceSnapshot?.track, avoidArtistName, preferRepairedPreview: true
       });
-      if (trackHasInstantPlaybackRoute(track) && presentInstantSwipeRecommendation({ track, prefs })) {
+      if (trackHasInstantPlaybackRoute(track) && await presentDiscoveryRecommendationWithPlayback({ track, prefs })) {
         recommendationCommitted = true;
         return true;
       }
+    }
+    if (isWebVisualRefreshEnabled()) {
+      const sourceTrack = previousSurfaceSnapshot?.track || currentRecommendation;
+      const excludedTrackKeys = new Set([avoidTrackKey, ...(Array.isArray(avoidTrackKeys) ? avoidTrackKeys : [])].map(key => normalize(key || "")).filter(Boolean));
+      const excludedTrackTitles = new Set(parseKnownTrackTitles([knownTracksText, ...(Array.isArray(avoidTrackTitles) ? avoidTrackTitles : [])].join(",")));
+      const candidate = pickInteractionBudgetTrack({ prefs, sourceTrack, avoidArtistName, excludedTrackKeys, excludedTrackTitles });
+      if (!candidate) {
+        const eligible = styleScopedEligibleTracks(prefs);
+        const automatic = eligible.filter(trackHasAutomaticDiscoveryPreview);
+        recommendationBlockedByKnown = automatic.length > 0 && automatic.every(track => trackBlockedByKnownSignals(track));
+        prewarmPlaybackCandidates(eligible.filter(track => automaticDiscoveryPreviewCandidates(track).length > 0).slice(0, 4));
+        return false;
+      }
+      const ready = await presentDiscoveryRecommendationWithPlayback({ track: candidate, prefs });
+      assertRecommendationSessionCurrent(sessionGeneration);
+      if (currentRecommendation !== candidate) return false;
+      if (!ready) {
+        if (previousSurfaceSnapshot?.track) {
+          restoreRecommendationSurfaceSnapshot(previousSurfaceSnapshot, { restartPreview: false, autoplay: false });
+        } else {
+          clearFailedRecommendationSurface({ restartFallbackPreview: false });
+        }
+        return false;
+      }
+      recommendationCommitted = true;
+      return true;
     }
   const hardRecentArtistExclusions = buildRecentArtistExclusionSet(
     currentRecommendation?.artist || ""
@@ -67889,11 +68126,13 @@ async function generateRecommendationFromPrefs(
     return false;
   }
 
+  if (!automaticDiscoveryCandidateAllowed(recommendationSnapshot)) return false;
+  markAutomaticDiscoveryPreview(recommendationSnapshot);
   currentRecommendation = recommendationSnapshot;
   currentDiscovery = discoverySnapshot;
   renderRecommendation(recommendationSnapshot, prefs);
   renderDiscovery(discoverySnapshot);
-  let previewReady = await renderPreview(recommendationSnapshot, { exactRecordingOnly: preferReadyStylePreview });
+  let previewReady = await renderPreview(recommendationSnapshot, { exactRecordingOnly: preferReadyStylePreview, requireAutomaticPlayback: isWebVisualRefreshEnabled() });
   assertRecommendationSessionCurrent(sessionGeneration);
   const replacementLimit = preferReadyStylePreview ? 3 : 1;
   for (let attempt = 0; !previewReady && attempt < replacementLimit; attempt += 1) {
@@ -67916,6 +68155,8 @@ async function generateRecommendationFromPrefs(
     });
     assertRecommendationSessionCurrent(sessionGeneration);
     if (!playableReplacement) break;
+    if (!automaticDiscoveryCandidateAllowed(playableReplacement)) break;
+    markAutomaticDiscoveryPreview(playableReplacement);
     recommendationSnapshot = playableReplacement;
     currentRecommendation = playableReplacement;
     discoverySnapshot = discoveryModeEl.checked
@@ -67923,17 +68164,18 @@ async function generateRecommendationFromPrefs(
       : null;
     renderRecommendation(recommendationSnapshot, prefs);
     renderDiscovery(discoverySnapshot);
-    previewReady = await renderPreview(recommendationSnapshot, { exactRecordingOnly: preferReadyStylePreview });
+    previewReady = await renderPreview(recommendationSnapshot, { exactRecordingOnly: preferReadyStylePreview, requireAutomaticPlayback: isWebVisualRefreshEnabled() });
     assertRecommendationSessionCurrent(sessionGeneration);
   }
   if (!previewReady) {
     markRecommendationBlockedByKnown();
     if (preferReadyStylePreview && previousSurfaceSnapshot?.track) {
       restoreRecommendationSurfaceSnapshot(previousSurfaceSnapshot, {
-        autoplay: previousSurfaceSnapshot.track.style === prefs.style
+        autoplay: !isWebVisualRefreshEnabled() && previousSurfaceSnapshot.track.style === prefs.style,
+        restartPreview: !isWebVisualRefreshEnabled()
       });
     } else {
-      clearFailedRecommendationSurface({ fallbackSnapshot: previousSurfaceSnapshot });
+      clearFailedRecommendationSurface({ fallbackSnapshot: previousSurfaceSnapshot, restartFallbackPreview: !isWebVisualRefreshEnabled() });
     }
     return false;
   }
@@ -67976,8 +68218,8 @@ async function generateRecommendationFromPrefs(
       previousSurfaceSnapshot?.track &&
       (!currentTrackKey || currentTrackKey !== previousTrackKey)
     ) {
-      if (preferReadyStylePreview && previousSurfaceSnapshot.track.style !== prefs.style) {
-        restoreRecommendationSurfaceSnapshot(previousSurfaceSnapshot, { autoplay: false });
+      if (isWebVisualRefreshEnabled() || (preferReadyStylePreview && previousSurfaceSnapshot.track.style !== prefs.style)) {
+        restoreRecommendationSurfaceSnapshot(previousSurfaceSnapshot, { autoplay: false, restartPreview: !isWebVisualRefreshEnabled() });
       } else {
         restoreRecommendationSurfaceSnapshot(previousSurfaceSnapshot);
       }
@@ -68041,7 +68283,7 @@ async function activateSuggestionQueueIndex(index) {
   const safeIndex = Number(index);
   if (!Number.isFinite(safeIndex) || safeIndex < 0 || safeIndex > 2) return false;
   const selectedTrack = suggestionQueueTracks[safeIndex];
-  if (!selectedTrack) return false;
+  if (!selectedTrack || !automaticDiscoveryCandidateAllowed(selectedTrack)) return false;
   const knownTrackSignals = buildGlobalTrackExclusionSet();
   if (
     recommendationArtistBlockedForPresentation(selectedTrack) ||
@@ -68072,6 +68314,7 @@ async function activateSuggestionQueueIndex(index) {
   setRecommendationRunBusy(true);
   try {
     let activatedTrack = selectedTrack;
+    markAutomaticDiscoveryPreview(selectedTrack);
     currentRecommendation = selectedTrack;
     currentDiscovery = discoveryModeEl.checked
       ? pickDiscovery(lastPrefs, buildGlobalArtistExclusionSet(), selectedTrack.artist)
@@ -68079,7 +68322,7 @@ async function activateSuggestionQueueIndex(index) {
 
     renderRecommendation(selectedTrack, lastPrefs);
     renderDiscovery(currentDiscovery);
-    let previewReady = await renderPreview(selectedTrack);
+    let previewReady = await renderPreview(selectedTrack, { requireAutomaticPlayback: isWebVisualRefreshEnabled() });
     if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
     if (!previewReady) {
       const rejectedKey = recommendationTrackKey(selectedTrack);
@@ -68090,10 +68333,12 @@ async function activateSuggestionQueueIndex(index) {
       });
       if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
       if (!playableReplacement) {
-        clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot });
+        clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot, restartFallbackPreview: !isWebVisualRefreshEnabled() });
         presentRecommendationFailure({ generation: recoveryGeneration });
         return false;
       }
+      if (!automaticDiscoveryCandidateAllowed(playableReplacement)) return false;
+      markAutomaticDiscoveryPreview(playableReplacement);
       activatedTrack = playableReplacement;
       currentRecommendation = playableReplacement;
       currentDiscovery = discoveryModeEl.checked
@@ -68101,10 +68346,10 @@ async function activateSuggestionQueueIndex(index) {
         : null;
       renderRecommendation(playableReplacement, lastPrefs);
       renderDiscovery(currentDiscovery);
-      previewReady = await renderPreview(playableReplacement);
+      previewReady = await renderPreview(playableReplacement, { requireAutomaticPlayback: isWebVisualRefreshEnabled() });
       if (!recommendationSessionIsCurrent(recoveryGeneration)) return false;
       if (!previewReady) {
-        clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot });
+        clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot, restartFallbackPreview: !isWebVisualRefreshEnabled() });
         presentRecommendationFailure({ generation: recoveryGeneration });
         return false;
       }
@@ -68129,7 +68374,7 @@ async function activateSuggestionQueueIndex(index) {
       if (!activationCommitted && surfaceSnapshot?.track) {
         const snapshotKey = recommendationTrackKey(surfaceSnapshot.track);
         if (recommendationTrackKey(currentRecommendation) !== snapshotKey) {
-          restoreRecommendationSurfaceSnapshot(surfaceSnapshot);
+          restoreRecommendationSurfaceSnapshot(surfaceSnapshot, { autoplay: !isWebVisualRefreshEnabled(), restartPreview: !isWebVisualRefreshEnabled() });
         }
       }
       recommendationRunBusy = false;
@@ -68443,7 +68688,7 @@ async function runRecommendation() {
     if (blockedByCoverage) {
       playUiSfx("notice");
       if (surfaceSnapshot?.track) {
-        restoreRecommendationSurfaceSnapshot(surfaceSnapshot);
+        restoreRecommendationSurfaceSnapshot(surfaceSnapshot, { autoplay: !isWebVisualRefreshEnabled(), restartPreview: !isWebVisualRefreshEnabled() });
       } else {
         if (resultPanel) resultPanel.classList.add("hidden");
         suggestionQueueTracks = [];
@@ -68458,7 +68703,7 @@ async function runRecommendation() {
       playUiSfx("notice");
       presentRecommendationFailure({ generation: recoveryGeneration });
       if (surfaceSnapshot?.track) {
-        restoreRecommendationSurfaceSnapshot(surfaceSnapshot);
+        restoreRecommendationSurfaceSnapshot(surfaceSnapshot, { autoplay: !isWebVisualRefreshEnabled(), restartPreview: !isWebVisualRefreshEnabled() });
       } else {
         if (resultPanel) resultPanel.classList.add("hidden");
         suggestionQueueTracks = [];
@@ -68648,6 +68893,15 @@ async function runSurpriseRecommendation({
   }
   if (recommendationRunBusy) return false;
   if (tryRunInstantPrimaryRecommendation()) return true;
+  if (isWebVisualRefreshEnabled()) {
+    const generation = recommendationSessionGeneration;
+    const generated = await generateRecommendationWithOverlay(prefsFromManualControls(), {
+      resetRejected: false, allowKnownFallback: false,
+      avoidTrackKey: currentRecommendation ? `${currentRecommendation.artist}::${currentRecommendation.song}` : ""
+    }, "catalog");
+    if (recommendationSessionIsCurrent(generation) && !generated) presentRecommendationFailure({ generation });
+    return generated;
+  }
   if (!canUseMusicDiscovery()) {
     playUiSfx("error");
     showPremiumDiscoveryLimit();
@@ -68700,16 +68954,21 @@ async function runSurpriseRecommendation({
     if (!surpriseTrack) {
       playUiSfx("notice");
       presentRecommendationFailure({ generation: recoveryGeneration });
-      if (surfaceSnapshot?.track) restoreRecommendationSurfaceSnapshot(surfaceSnapshot);
+      if (surfaceSnapshot?.track) restoreRecommendationSurfaceSnapshot(surfaceSnapshot, { autoplay: !isWebVisualRefreshEnabled(), restartPreview: !isWebVisualRefreshEnabled() });
       return false;
     }
     if (recommendationArtistBlockedForPresentation(surpriseTrack, previousTrack)) {
       playUiSfx("notice");
       presentRecommendationFailure({ generation: recoveryGeneration });
-      if (surfaceSnapshot?.track) restoreRecommendationSurfaceSnapshot(surfaceSnapshot);
+      if (surfaceSnapshot?.track) restoreRecommendationSurfaceSnapshot(surfaceSnapshot, { autoplay: !isWebVisualRefreshEnabled(), restartPreview: !isWebVisualRefreshEnabled() });
       return false;
     }
 
+    if (!automaticDiscoveryCandidateAllowed(surpriseTrack)) {
+      presentRecommendationFailure({ generation: recoveryGeneration });
+      if (surfaceSnapshot?.track) restoreRecommendationSurfaceSnapshot(surfaceSnapshot, { autoplay: !isWebVisualRefreshEnabled(), restartPreview: !isWebVisualRefreshEnabled() });
+      return false;
+    }
     const surprisePrefs = {
       style: surpriseTrack.style,
       context: "",
@@ -68728,6 +68987,7 @@ async function runSurpriseRecommendation({
     renderStyleInfoBubble(styleEl?.value || "", { reveal: Boolean(styleEl?.value) });
     renderSwipeStyleRail();
 
+    markAutomaticDiscoveryPreview(surpriseTrack);
     currentRecommendation = surpriseTrack;
     currentDiscovery = discoveryModeEl.checked
       ? pickDiscovery(surprisePrefs, buildGlobalArtistExclusionSet(), surpriseTrack.artist)
@@ -68737,7 +68997,7 @@ async function runSurpriseRecommendation({
     renderRecommendation(surpriseTrack, surprisePrefs);
     sonicPerfMark("render-recommendation");
     renderDiscovery(currentDiscovery);
-    let previewReady = await renderPreview(surpriseTrack, { fast: true });
+    let previewReady = await renderPreview(surpriseTrack, { fast: true, requireAutomaticPlayback: isWebVisualRefreshEnabled() });
     assertRecommendationSessionCurrent(sessionGeneration);
     sonicPerfMark("render-preview", { previewReady });
     // A catalog route is only a hint. In-app browsers (notably Instagram's)
@@ -68760,11 +69020,13 @@ async function runSurpriseRecommendation({
       assertRecommendationSessionCurrent(sessionGeneration);
       sonicPerfMark("replacement-picked", { found: Boolean(playableReplacement) });
       if (!playableReplacement) {
-        clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot });
+        clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot, restartFallbackPreview: !isWebVisualRefreshEnabled() });
         playUiSfx("notice");
         presentRecommendationFailure({ generation: recoveryGeneration });
         return false;
       }
+      if (!automaticDiscoveryCandidateAllowed(playableReplacement)) return false;
+      markAutomaticDiscoveryPreview(playableReplacement);
       surpriseTrack = playableReplacement;
       currentRecommendation = playableReplacement;
       currentDiscovery = discoveryModeEl.checked
@@ -68772,11 +69034,11 @@ async function runSurpriseRecommendation({
         : null;
       renderRecommendation(playableReplacement, surprisePrefs);
       renderDiscovery(currentDiscovery);
-      previewReady = await renderPreview(playableReplacement, { fast: true });
+      previewReady = await renderPreview(playableReplacement, { fast: true, requireAutomaticPlayback: isWebVisualRefreshEnabled() });
       assertRecommendationSessionCurrent(sessionGeneration);
       sonicPerfMark("replacement-preview", { previewReady });
       if (!previewReady) {
-        clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot });
+        clearFailedRecommendationSurface({ fallbackSnapshot: surfaceSnapshot, restartFallbackPreview: !isWebVisualRefreshEnabled() });
         playUiSfx("notice");
         presentRecommendationFailure({ generation: recoveryGeneration });
         return false;
@@ -68816,7 +69078,7 @@ async function runSurpriseRecommendation({
     if (recommendationSessionIsCurrent(sessionGeneration) && !surpriseCommitted && surfaceSnapshot?.track) {
       const snapshotKey = recommendationTrackKey(surfaceSnapshot.track);
       if (recommendationTrackKey(currentRecommendation) !== snapshotKey) {
-        restoreRecommendationSurfaceSnapshot(surfaceSnapshot);
+        restoreRecommendationSurfaceSnapshot(surfaceSnapshot, { autoplay: !isWebVisualRefreshEnabled(), restartPreview: !isWebVisualRefreshEnabled() });
       }
     }
     if (recommendationSessionIsCurrent(sessionGeneration)) {
@@ -69672,6 +69934,10 @@ bind(previewPlayBtn, "click", async () => {
   }
   if (previewPlayBtn.dataset.playbackState === "playing" && activePlayback?.trackKey === recommendationTrackKey(currentRecommendation)) {
     if (activePlayback.type === "preview") {
+      if (automaticDiscoveryPreviewRequired(currentRecommendation)) {
+        previewRecoveryToken += 1;
+        previewRecoveryBusy = false;
+      }
       trackPreview.pause();
     } else {
       stopAllActivePlayback({ reason: "preview_primary_stop" });

@@ -1,0 +1,221 @@
+import assert from 'node:assert/strict';
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+import {createRequire} from 'node:module';
+const discoveryModule=createRequire(import.meta.url)('../discovery-experience.js');
+import {createAppRuntimeTestContext} from './app-runtime-test-harness.mjs';
+
+// Full production functions execute offline. DOM/audio/provider boundaries are
+// deterministic fixtures; no URL is fetched and no playback availability is claimed.
+const sourcePath=process.env.SONIC_AUTO_FEED_APP_PATH;
+const source=sourcePath?await readFile(sourcePath,'utf8'):await readFile(new URL('../app.js',import.meta.url),'utf8');
+const rows=JSON.parse(await readFile(new URL('../data/runtime-catalog-v1/styles/disco_house.json',import.meta.url),'utf8'));
+const manualRows=rows.filter(r=>['3903927132','1123673158'].includes(String(r.bandcamp_track_id)));
+const directRow=rows.find(r=>r.artist==='Art of Tones'&&r.song==='Unstopped');
+assert.equal(manualRows.length,2);assert.ok(directRow?.preview_url);
+const plain=value=>JSON.parse(JSON.stringify(value)),noop=()=>{};
+const results=[],startedAt=new Date().toISOString();
+async function check(name,run){try{await run();results.push({name,passed:true});}catch(error){results.push({name,passed:false,error:error.stack||error.message});}}
+function runtime(importRows=[]){
+ const c=createAppRuntimeTestContext(source),timers=[],boundaries={events:[],fetches:[],embeds:[],direct:[],artistFallbacks:0,commits:[]};
+ c.window.SonicDiscoveryExperience=discoveryModule;c.window.location.protocol='http:';c.window.location.search='';c.document.documentElement.dataset.webAudience='true';
+ c.window.setTimeout=(callback,ms)=>{timers.push({callback,ms});return timers.length;};c.window.clearTimeout=noop;
+ c.fetch=async(...args)=>{boundaries.fetches.push(args);throw Error('Network forbidden in automatic preview regression');};
+ c.catalog.length=0;if(importRows.length)c.mergeExternalDatasetRows(importRows,'dataset_local_runtime_automatic_preview_fixture');
+ c.currentAuthUser={mode:'guest',username:'Offline automatic preview regression'};
+ c.styleEl={value:'disco_house',options:[{value:'disco_house'},{value:'techno'}]};
+ for(const name of ['context','energy','bpm','vocals'])c[name+'El']={value:''};
+ c.lastPrefs={style:'disco_house',context:'',energy:'',bpm:'',vocals:''};c.swipeUserAnchoredStyle='disco_house';
+ c.currentActiveAppTabName=()=> 'discover';
+ return{c,timers,boundaries};
+}
+function node(){const classes=new Set(),attrs=new Map();let src='';return{dataset:{},disabled:false,textContent:'',style:{setProperty:noop},
+ classList:{add:(...s)=>s.forEach(x=>classes.add(x)),remove:(...s)=>s.forEach(x=>classes.delete(x)),toggle:(s,force)=>force?classes.add(s):classes.delete(s),contains:s=>classes.has(s)},
+ get src(){return src;},set src(v){src=String(v);attrs.set('src',src);},get currentSrc(){return src;},
+ setAttribute:(k,v)=>attrs.set(k,String(v)),getAttribute:k=>attrs.get(k)||null,removeAttribute(k){attrs.delete(k);if(k==='src')src='';},
+ load:noop,pause:noop,addEventListener:noop,removeEventListener:noop,querySelectorAll:()=>[],readyState:4,error:null,paused:true,currentTime:0,volume:.8,muted:false};}
+function renderer(importRows=[]){
+ const f=runtime(importRows),{c,boundaries}=f;boundaries.painted=[];
+ c.renderRecommendation=(track,prefs)=>{boundaries.events.push({kind:'paint',track});boundaries.painted.push({track,prefs});};c.renderDiscovery=noop;
+ for(const name of ['renderStyleInfoBubble','applyGenreVibeTheme','renderSwipeStyleRail','renderDiscoveryFilterSummary','renderRecommendationRecovery','scrollResultPanelIntoView','playUiSfx','savePreferences','saveProgress','scheduleSuggestionQueueRefresh','trackRecommendationEvent','trackBetaEventOnce','recordDailyMusicAction'])c[name]=noop;
+ for(const name of ['previewPanel','previewStatus','trackPreview','listeningPrompt','previewPlayBtn'])c[name]=node();
+ for(const name of ['bpmInfo','energyInfo','releaseInfo','durationInfo','catalogInfo','youtubeLink'])c[name]=null;
+ for(const name of ['setPreviewPrimaryPlaybackState','setTrackPreviewVisualState','syncYouTubePreviewAttemptForTrack','renderNowPlayingGenre','renderTrackCardSignals','renderRecommendationTrust'])c[name]=noop;
+ c.previewAutoplayRequested=()=>true;c.t=key=>key;c.getTrackMetadata=()=>({});
+ c.stopAllActivePlayback=()=>{c.playbackGeneration+=1;c.activePlayback={type:'none',trackKey:'',generation:c.playbackGeneration,state:'idle',player:null};return c.playbackGeneration;};
+ c.resolveYouTubeVideoFromApi=async()=>false;c.resolveSoundCloudEmbedForTrack=async()=>false;c.resolvePreviewForTrack=async()=>null;
+ c.startEmbeddedPreviewPlaybackFromUserGesture=(track,source)=>{boundaries.embeds.push({track,source});return true;};
+ c.startTrackPreviewPlayback=async(audio,options)=>{boundaries.events.push({kind:'audio-start',track:c.currentRecommendation,source:audio.src});boundaries.direct.push({source:audio.src,track:c.currentRecommendation,options});const generation=++c.playbackGeneration;c.activePlayback={type:'preview',trackKey:c.recommendationTrackKey(c.currentRecommendation),generation,state:'playing',player:audio};return{ok:true,generation};};
+ c.pickPlayableArtistPreviewFallback=async()=>{boundaries.artistFallbacks+=1;return{artist:'Different fixture recording',song:'Must never replace the requested recording',previewUrl:directRow.preview_url};};
+ const commit=c.commitTrackPreviewSource;c.commitTrackPreviewSource=(...args)=>{boundaries.commits.push(args);return commit(...args);};
+ return f;
+}
+await check('real Bandcamp-only recording cannot satisfy automatic render by opening an iframe',async()=>{
+ for(const row of manualRows){const {c,boundaries}=renderer([row]),track=c.catalog.find(t=>t.artist===row.artist&&t.song===row.song);assert.ok(track);
+  c.currentRecommendation=track;assert.equal(c.trackHasEmbeddableBandcampTrack(track),true);
+  assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true}),false,'Opening the actual Bandcamp source is not automatic playback');
+  assert.equal(boundaries.embeds.length,0,'Automatic mode cannot succeed through an embed-open boundary');assert.equal(boundaries.artistFallbacks,0);assert.equal(boundaries.direct.length,0);
+ }
+});
+await check('actual automatic selector excludes both real Bandcamp-only rows before presentation',()=>{
+ const {c}=runtime(manualRows);const selected=c.pickInstantPrimaryNextTrack(null,'disco_house');
+ assert.equal(selected,null,'The real picker must return exhaustion instead of a manual-only embed');
+});
+await check('manual exact Bandcamp playback remains available independently of the automatic feed',async()=>{
+ const {c,boundaries}=renderer(manualRows),track=c.catalog.find(t=>t.artist==='Oliver Dollar');c.currentRecommendation=track;
+ c.catalogRecordingPlayback.set(track,{recordingId:'bandcamp:1123673158'});
+ assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:false}),true);
+ assert.equal(boundaries.embeds.length,1);assert.equal(boundaries.embeds[0].source,'bandcamp');
+ assert.equal(boundaries.artistFallbacks,0);
+});
+await check('exact verified direct capability is per recording, never an artist/title blacklist',()=>{
+ const {c}=runtime(manualRows);assert.equal(typeof c.trackHasAutomaticDiscoveryPreview,'function');
+ for(const track of c.catalog){assert.equal(c.trackHasAutomaticDiscoveryPreview(track),false);const fixture={...track,previewUrl:directRow.preview_url,previewCandidates:[directRow.preview_url],previewChecked:true,previewMissing:false};
+  // Synthetic capability fixture only: this does NOT assert that Apple hosts either Bandcamp recording.
+  assert.equal(c.trackHasAutomaticDiscoveryPreview(fixture),true,'An exact direct-capability fixture with the same displayed artist/title is not blacklisted');}
+});
+await check('real verified direct recording with a manual embed retains its direct source',async()=>{
+ const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>t.artist==='Art of Tones');assert.ok(track);
+ track.bandcampTrackId='1123673158';track.bandcampTrackUrl='https://defected.bandcamp.com/track/doin-ya-thang';
+ // The extra embed is a provider-boundary fixture; only the original Apple row is the exact recording proof.
+ c.currentRecommendation=track;assert.equal(c.trackHasAutomaticDiscoveryPreview(track),true);
+ assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true}),true);
+ assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.artistFallbacks,0);assert.equal(boundaries.direct.length,1);
+ assert.equal(boundaries.direct[0].source,directRow.preview_url);assert.equal(c.ownedTrackPreviewSource(track),directRow.preview_url);
+});
+await check('prewarmed key, stale source and failed prepared media never manufacture ready audio',()=>{
+ const {c}=runtime(manualRows),track=c.catalog[0],key=c.recommendationTrackKey(track);c.prewarmedSwipeTrackKeys.add(key);
+ assert.equal(c.trackHasAutomaticDiscoveryPreview(track),false);
+ const direct={...track,previewUrl:directRow.preview_url,previewCandidates:[directRow.preview_url],previewChecked:false,previewMissing:false};
+ c.prewarmedSwipeAudioByTrack.set(key,{currentSrc:'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview/old-source.m4a',readyState:4,error:null});
+ assert.equal(c.trackHasAutomaticDiscoveryPreview(direct),false,'Prepared audio for another exact URL cannot bless this source');
+ c.prewarmedSwipeAudioByTrack.set(key,{currentSrc:directRow.preview_url,readyState:1,error:null});assert.equal(c.trackHasAutomaticDiscoveryPreview(direct),false);
+ c.prewarmedSwipeAudioByTrack.set(key,{currentSrc:directRow.preview_url,readyState:4,error:{code:2}});assert.equal(c.trackHasAutomaticDiscoveryPreview(direct),false);
+ c.prewarmedSwipeAudioByTrack.set(key,{currentSrc:directRow.preview_url,readyState:2,error:null});assert.equal(c.trackHasAutomaticDiscoveryPreview(direct),true);
+});
+await check('artist fallback cannot be laundered by renderer clearing its marker',async()=>{
+ const {c,boundaries}=renderer(manualRows),track=c.catalog[0];track.previewUrl=directRow.preview_url;track.previewCandidates=[directRow.preview_url];track.previewChecked=true;track.previewMissing=false;
+ track.artistPreviewFallback={artist:'Different fixture recording',song:'Different song',previewUrl:directRow.preview_url};c.currentRecommendation=track;
+ assert.equal(c.trackHasReliableAudioPreview(track),true,'Exercise the permissive pre-existing helper, not an unrelated invalid object');
+ assert.equal(c.trackHasAutomaticDiscoveryPreview(track),false);
+ assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true}),false);
+ assert.equal(boundaries.commits.length,0);assert.equal(boundaries.direct.length,0);assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.artistFallbacks,0);
+});
+await check('strict style/BPM and known exact recording exclusion survive automatic capability filtering',()=>{
+ const {c}=runtime([...manualRows,directRow]);c.lastPrefs.style='disco_house';
+ const chosen=c.pickInstantPrimaryNextTrack(null,'disco_house');assert.ok(chosen);assert.equal(chosen.artist,'Art of Tones');assert.equal(chosen.song,'Unstopped');
+ assert.equal(c.pickInstantPrimaryNextTrack(null,'techno'),null,'An explicit style cannot widen to obtain automatic audio');
+ c.lastPrefs.bpm='180-200';assert.equal(c.pickInstantPrimaryNextTrack(null,'disco_house'),null,'Strict BPM remains strict');c.lastPrefs.bpm='';
+ const id=c.catalogTrackRecordingIds(chosen)[0];assert.ok(id,'Actual direct row needs its recording identifier');c.rememberRecordingIdentity(chosen);assert.equal(c.trackBlockedByKnownSignals({...chosen,recordingId:id,song:chosen.song+' (alternate display spelling)'}),true);
+ assert.equal(c.pickInstantPrimaryNextTrack(null,'disco_house'),null,'Known direct recording exhaustion cannot reopen a manual embed or repeat a recording');
+});
+await check('an unavailable automatic source is rejected immediately without a deferred manual or artist retry',async()=>{
+ const {c,timers,boundaries}=renderer(),track={artist:'Offline retry fixture',song:'Exact requested recording',style:'disco_house',previewUrl:'',previewCandidates:[],previewChecked:false,previewMissing:false};
+ c.currentRecommendation=track;const actual=c.renderPreview,seen=[];c.renderPreview=async(t,o={})=>{seen.push(plain(o));return actual(t,o);};
+ assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true,autoplay:false}),false);
+ assert.equal(timers.filter(x=>x.ms===520).length,0,'An automatic source failure must not schedule the legacy deferred manual/fuzzy retry');
+ assert.equal(seen.length,1);assert.equal(seen[0].requireAutomaticPlayback,true);
+ assert.equal(boundaries.artistFallbacks,0);assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.direct.length,0);
+});
+await check('explicit automatic contract overrides an exact Library-map exemption; ordinary Library stays manual',async()=>{
+ const {c,boundaries}=renderer(manualRows),track=c.catalog[0];c.currentRecommendation=track;c.catalogRecordingPlayback.set(track,{recordingId:'bandcamp:'+track.bandcampTrackId});
+ assert.equal(c.automaticDiscoveryPreviewRequired(track,{requireAutomaticPlayback:true}),true);
+ assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true}),false);assert.equal(boundaries.embeds.length,0);
+ assert.equal(c.automaticDiscoveryPreviewRequired(track,{requireAutomaticPlayback:false}),false);
+ assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:false}),true);assert.equal(boundaries.embeds.length,1);
+});
+await check('authorized owned direct source is eligible only during its authorization interval',()=>{
+ const {c}=runtime(),track={artist:'Owned source fixture',song:'Explicitly authorized fixture',style:'disco_house',source:c.AUTHORIZED_PREVIEW_SOURCE};
+ c.authorizedPreviewDetails.set(track,{url:'https://licensed.example.invalid/preview.mp3',availableFrom:Date.now()-1000,expiresAt:Date.now()+60000});
+ assert.equal(c.trackHasAutomaticDiscoveryPreview(track),true);
+ c.authorizedPreviewDetails.set(track,{url:'https://licensed.example.invalid/preview.mp3',availableFrom:Date.now()-1000,expiresAt:Date.now()-1});assert.equal(c.trackHasAutomaticDiscoveryPreview(track),false);
+});
+await check('disabled-provider URLs cannot qualify as automatic audio despite checked flags',()=>{
+ const {c}=runtime(),track={artist:'Disabled source fixture',song:'No disabled provider bypass',style:'disco_house',previewChecked:true,previewMissing:false};
+ for(const previewUrl of ['https://cdnt-preview.dzcdn.net/fixture.mp3','http://localhost/api/deezer-preview?id=123','https://bandcamp.com/EmbeddedPlayer/track=3903927132/']){
+  track.previewUrl=previewUrl;track.previewCandidates=[previewUrl];assert.equal(c.trackHasAutomaticDiscoveryPreview(track),false,previewUrl);
+ }
+});
+await check('source invalidated after real selection cannot replace the current visible card',()=>{
+ const second=rows.find(r=>r.artist==='Cody Currie & Kapote');const {c,boundaries}=renderer([directRow,second]);
+ const previous=c.catalog.find(t=>t.artist==='Art of Tones');c.currentRecommendation=previous;c.rememberRecordingIdentity(previous);
+ const selected=c.pickInstantPrimaryNextTrack(previous,'disco_house');assert.ok(selected);assert.equal(selected.artist,'Cody Currie & Kapote');
+ selected.previewUrl='';selected.previewCandidates=[];selected.previewChecked=false;selected.previewMissing=true;
+ assert.equal(c.presentInstantSwipeRecommendation({track:selected,prefs:c.lastPrefs}),false);
+ assert.equal(c.currentRecommendation,previous,'A rejected stale candidate cannot leave a partially committed replacement');
+ assert.equal(boundaries.direct.length,0);assert.equal(boundaries.embeds.length,0);
+});
+await check('strict automatic exhaustion never silently restarts the previous heard recording',async()=>{
+ const {c,boundaries}=renderer([...manualRows,directRow]);const previous=c.catalog.find(t=>t.artist==='Art of Tones');
+ c.currentRecommendation=previous;c.rememberRecordingIdentity(previous);c.firstRecommendationCompleted=true;c.discoveryModeEl={checked:false};
+ const visual=[],restores=[];c.renderRecommendation=(track,prefs)=>visual.push({track,prefs:plain(prefs)});c.renderDiscovery=noop;
+ c.loadAuthorizedPreviewCatalog=()=>null;c.hydrateExternalDatasetPackInBackground=async()=>null;c.prepareCatalogForFastRecommendation=async()=>null;c.expandCatalogForArtistDepth=async()=>null;
+ c.playUiSfx=noop;c.savePreferences=noop;c.scrollResultPanelIntoView=noop;c.applyBpmFallbackMessage=c.applyStyleFallbackMessage=()=>'';
+ const restore=c.restoreRecommendationSurfaceSnapshot;c.restoreRecommendationSurfaceSnapshot=(snapshot,options)=>{restores.push(plain(options||{}));return restore(snapshot,options);};
+ const result=await c.generateRecommendationFromPrefs({...c.lastPrefs},{preferReadyStylePreview:true,searchBudget:{wait:async run=>typeof run==='function'?run():run,remainingMs:()=>0}});
+ assert.equal(result,false,'A strict pool with only known direct audio plus manual-only newcomers is exhausted');
+ assert.ok(c.currentRecommendation===null||c.currentRecommendation===previous,'Exhaustion cannot leave a manual incoming card');
+ assert.equal(c.styleEl.value,'disco_house');assert.equal(c.lastPrefs.style,'disco_house');
+ assert.equal(visual.some(v=>manualRows.some(r=>r.artist===v.track.artist&&r.song===v.track.song)),false,'Manual-only incoming records must never be painted as automatic next cards');
+ assert.equal(boundaries.direct.length,0,'Previously accepted/passed preview must not restart on failed selection');assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.artistFallbacks,0);
+ assert.ok(restores.every(o=>o.restartPreview===false||o.autoplay===false),'Any restored surface must be silent');
+});
+await check('mapped explicit automatic render retains its active contract through later default recovery',async()=>{
+ const {c,boundaries}=renderer([directRow]),track=c.catalog[0];c.currentRecommendation=track;c.catalogRecordingPlayback.set(track,{recordingId:c.catalogTrackRecordingIds(track)[0]});
+ assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true}),true);
+ assert.equal(c.automaticDiscoveryPreviewRequired(track),true,'Default recovery must retain the actual active render contract despite a Library map entry');
+ const before=boundaries.direct.length;await c.recoverCurrentPreviewAfterPlaybackIssue('error');
+ assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.artistFallbacks,0);assert.equal(boundaries.direct.length,before,'Recovery cannot fabricate another exact source or restart the failed one');
+ assert.equal(c.automaticDiscoveryPreviewRequired(track),true);
+});
+await check('explicit automatic chart preview starts owned audio while manual chart preparation stays silent',async()=>{
+ const {c,boundaries}=renderer([directRow]),track=c.catalog[0];c.currentRecommendation=track;c.discoverTrendsTrackDetails.set(track,{url:directRow.preview_url});
+ assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true}),true);
+ assert.equal(boundaries.direct.length,1,'A ready chart URL without a play attempt is not an automatic preview');
+ assert.equal(boundaries.direct[0].source,directRow.preview_url);assert.equal(c.ownedTrackPreviewSource(track),directRow.preview_url);
+ const before=boundaries.direct.length;assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:false,autoplay:false}),true);assert.equal(boundaries.direct.length,before);
+});
+await check('a failed automatic render rolls back silently instead of replaying an accepted previous recording',async()=>{
+ const second=rows.find(r=>r.artist==='Cody Currie & Kapote'),{c,boundaries}=renderer([directRow,second]);
+ const previous=c.catalog.find(t=>t.artist==='Art of Tones'),pending=c.catalog.find(t=>t.artist==='Cody Currie & Kapote');
+ c.currentRecommendation=previous;c.rememberRecordingIdentity(previous);c.firstRecommendationCompleted=true;c.discoveryModeEl={checked:false};
+ pending.previewChecked=true;pending.previewMissing=false;const restores=[],renders=[];
+ c.loadAuthorizedPreviewCatalog=()=>null;c.hydrateExternalDatasetPackInBackground=async()=>null;c.prepareCatalogForFastRecommendation=async()=>null;c.expandCatalogForArtistDepth=async()=>null;
+ c.renderDiscovery=noop;c.applyBpmFallbackMessage=c.applyStyleFallbackMessage=()=>'';
+ // The local source is ready before actual selection. A simulated media failure
+ // revokes it at the DOM presentation boundary; selection and the promise awaited
+ // by generateRecommendationFromPrefs remain real, including the failure rollback.
+ c.renderRecommendation=track=>{renders.push(track);if(track===pending){pending.previewUrl='';pending.previewCandidates=[];pending.previewChecked=false;pending.previewMissing=true;}};
+ c.pickPlayableArtistPreviewFallback=async()=>{boundaries.artistFallbacks+=1;return null;};
+ const restore=c.restoreRecommendationSurfaceSnapshot;c.restoreRecommendationSurfaceSnapshot=(snapshot,options)=>{restores.push(plain(options||{}));return restore(snapshot,options);};
+ const result=await c.generateRecommendationFromPrefs({...c.lastPrefs},{preferReadyStylePreview:true,searchBudget:{wait:async run=>typeof run==='function'?run():run,remainingMs:()=>0}});await Promise.resolve();
+ assert.equal(result,false);assert.ok(renders.includes(pending),'The test must reach the failed-render rollback path');
+ assert.ok(restores.length>0,'The previous surface must exercise the real restore path');
+ assert.ok(restores.every(o=>o.restartPreview===false||o.autoplay===false),'Failed automatic preparation cannot request playback of the previously heard recording');
+ assert.equal(boundaries.direct.length,0,'No previous-song replay may hide a failed next preview');assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.artistFallbacks,0);
+ assert.ok(c.currentRecommendation===previous||c.currentRecommendation===null);assert.equal(c.lastPrefs.style,'disco_house');
+});
+await check('automatic error recovery presents one prepared new exact card before its matching native audio',async()=>{
+ const second=rows.find(r=>r.artist==='Cody Currie & Kapote'),{c,boundaries}=renderer([directRow,second]);
+ const previous=c.catalog.find(t=>t.artist==='Art of Tones');c.currentRecommendation=previous;c.discoveryModeEl={checked:false};
+ assert.equal(await c.renderPreview(previous,{fast:true,requireAutomaticPlayback:true}),true);const before=boundaries.direct.length;
+ await c.recoverCurrentPreviewAfterPlaybackIssue('error');
+ const next=c.currentRecommendation;assert.notEqual(next,previous,'A prepared replacement requires a new visible recording, not another song under the old card');
+ assert.equal(next.artist,second.artist);assert.equal(next.song,second.song);assert.equal(next.style,'disco_house');
+ assert.equal(c.ownedTrackPreviewSource(next,c.trackPreview),second.preview_url);assert.equal(c.trackPreviewElementMatchesTrack(next),true);
+ assert.equal(c.automaticDiscoveryPreviewRequired(next),true);assert.equal(boundaries.direct.length,before+1);
+ assert.equal(boundaries.direct.at(-1).track,next);assert.equal(boundaries.direct.at(-1).source,second.preview_url);
+ assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.artistFallbacks,0);
+ const paintIndex=boundaries.events.findIndex(e=>e.kind==='paint'&&e.track===next),playIndex=boundaries.events.findIndex(e=>e.kind==='audio-start'&&e.track===next);
+ assert.ok(paintIndex>=0&&playIndex>paintIndex,'The chronological boundary log must paint the exact new recording before starting its matching audio');
+});
+const failed=results.filter(r=>!r.passed),digest=bytes=>createHash('sha256').update(bytes).digest('hex');
+const report={kind:'offline-full-app-automatic-feed-contract',startedAt,finishedAt:new Date().toISOString(),sourcePath:sourcePath||'app.js',sourceHash:digest(source),testHash:digest(await readFile(new URL(import.meta.url))),
+ dependencyHashes:{runtimeHarness:digest(await readFile(new URL('./app-runtime-test-harness.mjs',import.meta.url))),discoveryModule:digest(await readFile(new URL('../discovery-experience.js',import.meta.url))),discoHouseRows:digest(await readFile(new URL('../data/runtime-catalog-v1/styles/disco_house.json',import.meta.url)))},
+ checks:results.length,passed:results.length-failed.length,failed:failed.length,results};
+const requestedReport=process.argv.find(a=>a.startsWith('--report='))?.slice('--report='.length)||process.env.SONIC_AUTO_FEED_TEST_REPORT||'';
+const reportPath=requestedReport?path.resolve(requestedReport):null;
+if(reportPath){await mkdir(path.dirname(reportPath),{recursive:true});await writeFile(reportPath,JSON.stringify(report,null,2)+'\n',{flag:'wx'});}
+console.log(JSON.stringify({passed:failed.length===0,checks:results.length,failed:failed.length,sourceHash:report.sourceHash,testHash:report.testHash,reportPath,failureNames:failed.map(x=>x.name)}));
+assert.equal(failed.length,0,failed.map(r=>r.name).join('\n'));
