@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "style": "uk_garage",
+  "checkedAt": "2026-12-13T22:20:20.690Z",
+  "records": [
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Craig David",
+        "song": "Rewind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/83/9c/bb839c65-3fd6-9ba9-9f19-2247a2ff79aa/mzaf_16802986279982670872.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/13/f0/e0/13f0e07e-2879-3e00-8284-bb9d81a57400/886446379388.jpg/100x100bb.jpg",
+        "release_date": "2000-08-14",
+        "duration_sec": "333",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/rewind/1207938108?i=1207938375",
+        "recording_id": "apple_music:1207938375",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Craig David",
+        "song": "Rewind",
+        "recordingUrl": "https://music.apple.com/us/album/rewind/1207938108?i=1207938375",
+        "recordingId": "apple_music:1207938375",
+        "provider": "apple_music",
+        "appleTrackId": "1207938375",
+        "releaseTitle": "Born to Do It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/83/9c/bb839c65-3fd6-9ba9-9f19-2247a2ff79aa/mzaf_16802986279982670872.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Craig David",
+            "id": "772093"
+          }
+        ],
+        "artistExternalId": "772093",
+        "appleCollectionId": "1207938108",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "eec75ab9043f7007ec30a93ce4372397db173acd06121e48569ff11519ac0a84",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Craig David"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:20:20.690Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/83/9c/bb839c65-3fd6-9ba9-9f19-2247a2ff79aa/mzaf_16802986279982670872.plus.aac.p.m4a",
+          "sha256": "5937e38a46062ac9a92e991a7957338e36c6081e2f5791b1517d642ef9e94c07",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0135785956600425,
+          "checkedAt": "2026-12-13T22:20:10.292Z",
+          "recordingId": "apple_music:1207938375",
+          "artist": "Craig David",
+          "song": "Rewind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/83/9c/bb839c65-3fd6-9ba9-9f19-2247a2ff79aa/mzaf_16802986279982670872.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0caff6fb500b1d7b1934ea2ecc2942369e4c7c3b33fdfe7b6396b0fc5f42b83",
+          "approvedInputRecordSha256": "d02d0341c52c78c2b90d32ee994a1d9ff0c7c90e74c1b130f53c56d8535390a1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Daniel Bedingfield",
+        "song": "Gotta Get Thru This (D'n'D Radio Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/cc/cf/50cccff6-5d8a-b110-96f2-a935444fd0ac/mzaf_8579905715743801022.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1e/ca/58/1eca5812-2ff3-df6e-a049-f74c1931f7a3/00044006511320.rgb.jpg/100x100bb.jpg",
+        "release_date": "2001-11-26",
+        "duration_sec": "161.2",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/gotta-get-thru-this-dnd-radio-edit/1444133988?i=1444134333",
+        "recording_id": "apple_music:1444134333",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Daniel Bedingfield",
+        "song": "Gotta Get Thru This (D'n'D Radio Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/gotta-get-thru-this-dnd-radio-edit/1444133988?i=1444134333",
+        "recordingId": "apple_music:1444134333",
+        "provider": "apple_music",
+        "appleTrackId": "1444134333",
+        "releaseTitle": "Gotta Get Thru This",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/cc/cf/50cccff6-5d8a-b110-96f2-a935444fd0ac/mzaf_8579905715743801022.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Daniel Bedingfield",
+            "id": "1966272"
+          }
+        ],
+        "artistExternalId": "1966272",
+        "appleCollectionId": "1444133988",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "eec75ab9043f7007ec30a93ce4372397db173acd06121e48569ff11519ac0a84",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Daniel Bedingfield"
+          },
+          {
+            "field": "trackName",
+            "kind": "explicit_named_version_credit",
+            "substring": "(D'n'D Radio Edit)",
+            "value": "D'n'D"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:20:20.690Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/cc/cf/50cccff6-5d8a-b110-96f2-a935444fd0ac/mzaf_8579905715743801022.plus.aac.p.m4a",
+          "sha256": "79a7147958af0cc0ddbdcdf145fd31b7f700eb128069b7b501a6799b9157b856",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0086360669930468,
+          "checkedAt": "2026-12-13T22:20:15.493Z",
+          "recordingId": "apple_music:1444134333",
+          "artist": "Daniel Bedingfield",
+          "song": "Gotta Get Thru This (D'n'D Radio Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/cc/cf/50cccff6-5d8a-b110-96f2-a935444fd0ac/mzaf_8579905715743801022.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0caff6fb500b1d7b1934ea2ecc2942369e4c7c3b33fdfe7b6396b0fc5f42b83",
+          "approvedInputRecordSha256": "74c54c0162700e68be0c5acfd9e2d2b24d61df59e2342327d205197a96d41034"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "So Solid Crew",
+        "song": "21 Seconds",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/5e/d0/0b5ed07c-d796-d561-d2ca-171ad5aa0e9d/mzaf_13075342040231943307.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/cd/a3/cecda3c7-1642-6003-72ff-178710323c70/00888072093195.rgb.jpg/100x100bb.jpg",
+        "release_date": "2001-01-01",
+        "duration_sec": "302.827",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/21-seconds/1458137896?i=1458138063",
+        "recording_id": "apple_music:1458138063",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "So Solid Crew",
+        "song": "21 Seconds",
+        "recordingUrl": "https://music.apple.com/us/album/21-seconds/1458137896?i=1458138063",
+        "recordingId": "apple_music:1458138063",
+        "provider": "apple_music",
+        "appleTrackId": "1458138063",
+        "releaseTitle": "They Don't Know",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/5e/d0/0b5ed07c-d796-d561-d2ca-171ad5aa0e9d/mzaf_13075342040231943307.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "So Solid Crew",
+            "id": "628379"
+          }
+        ],
+        "artistExternalId": "628379",
+        "appleCollectionId": "1458137896",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "eec75ab9043f7007ec30a93ce4372397db173acd06121e48569ff11519ac0a84",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "So Solid Crew"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:20:20.690Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/5e/d0/0b5ed07c-d796-d561-d2ca-171ad5aa0e9d/mzaf_13075342040231943307.plus.aac.p.m4a",
+          "sha256": "b3353b53353d80d43edafd1b85516b75e179044aa383786ccd0545b0761bca93",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0056386546673424,
+          "checkedAt": "2026-12-13T22:20:15.574Z",
+          "recordingId": "apple_music:1458138063",
+          "artist": "So Solid Crew",
+          "song": "21 Seconds",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/5e/d0/0b5ed07c-d796-d561-d2ca-171ad5aa0e9d/mzaf_13075342040231943307.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0caff6fb500b1d7b1934ea2ecc2942369e4c7c3b33fdfe7b6396b0fc5f42b83",
+          "approvedInputRecordSha256": "3bd7256862eaf5581dbdd2308783ed83e4b768957e08a1f858d5fbd9bd7fd40f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Sweet Female Attitude",
+        "song": "Flowers (Sunship Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/4e/a0/894ea0af-6cc2-07c7-0565-bc4608f8308b/mzaf_11282141261461601725.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ad/36/f1/ad36f186-e0cf-9573-4243-912cf42843ae/mzm.gingixgt.jpg/100x100bb.jpg",
+        "release_date": "2001-01-01",
+        "duration_sec": "229.867",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/flowers-sunship-edit/1036141510?i=1036141817",
+        "recording_id": "apple_music:1036141817",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Sweet Female Attitude",
+        "song": "Flowers (Sunship Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/flowers-sunship-edit/1036141510?i=1036141817",
+        "recordingId": "apple_music:1036141817",
+        "provider": "apple_music",
+        "appleTrackId": "1036141817",
+        "releaseTitle": "In Person",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/4e/a0/894ea0af-6cc2-07c7-0565-bc4608f8308b/mzaf_11282141261461601725.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Sweet Female Attitude",
+            "id": "16977966"
+          }
+        ],
+        "artistExternalId": "16977966",
+        "appleCollectionId": "1036141510",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "eec75ab9043f7007ec30a93ce4372397db173acd06121e48569ff11519ac0a84",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sweet Female Attitude"
+          },
+          {
+            "field": "trackName",
+            "kind": "explicit_named_version_credit",
+            "substring": "(Sunship Edit)",
+            "value": "Sunship"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:20:20.690Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/4e/a0/894ea0af-6cc2-07c7-0565-bc4608f8308b/mzaf_11282141261461601725.plus.aac.p.m4a",
+          "sha256": "7b75193c10d21041a2b38ab3460a921c635794e998ce9f3f41e95de2d870c56b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0187999673447314,
+          "checkedAt": "2026-12-13T22:20:15.844Z",
+          "recordingId": "apple_music:1036141817",
+          "artist": "Sweet Female Attitude",
+          "song": "Flowers (Sunship Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/4e/a0/894ea0af-6cc2-07c7-0565-bc4608f8308b/mzaf_11282141261461601725.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0caff6fb500b1d7b1934ea2ecc2942369e4c7c3b33fdfe7b6396b0fc5f42b83",
+          "approvedInputRecordSha256": "77b77d19928a2d3f79cf900dde0ef73d75acec80c7b7493f572e596aa010b330"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Sia",
+        "song": "Little Man (Exemen Works)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/f9/fb/22f9fba5-f366-847d-14e2-b5593d559657/mzaf_1257532528708777945.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7a/8d/72/7a8d724c-ab98-50db-7e65-41903283c5dc/888608924832.jpg/100x100bb.jpg",
+        "release_date": "2000-09-01",
+        "duration_sec": "303.8",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "source_url": "https://music.apple.com/us/album/little-man-exemen-works/851277422?i=851278963",
+        "recording_id": "apple_music:851278963",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Sia",
+        "song": "Little Man (Exemen Works)",
+        "recordingUrl": "https://music.apple.com/us/album/little-man-exemen-works/851277422?i=851278963",
+        "recordingId": "apple_music:851278963",
+        "provider": "apple_music",
+        "appleTrackId": "851278963",
+        "releaseTitle": "Healing Is Difficult (10th Anniversary Edition) [Deluxe Version]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/f9/fb/22f9fba5-f366-847d-14e2-b5593d559657/mzaf_1257532528708777945.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-garage-essentials/pl.eaa2cc7af31d4531aa8c0e690c250b05",
+        "evidenceLabel": "Apple Music Dance · UK Garage Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Sia",
+            "id": "28721078"
+          }
+        ],
+        "artistExternalId": "28721078",
+        "appleCollectionId": "851277422",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "eec75ab9043f7007ec30a93ce4372397db173acd06121e48569ff11519ac0a84",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sia"
+          },
+          {
+            "field": "trackName",
+            "kind": "explicit_named_version_credit",
+            "substring": "(Exemen Works)",
+            "value": "Exemen"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:20:20.690Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/f9/fb/22f9fba5-f366-847d-14e2-b5593d559657/mzaf_1257532528708777945.plus.aac.p.m4a",
+          "sha256": "0ffae51b24328d38d5d4832778e59b0381897e01376792275b515a0797ecf6f7",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.001788132649699,
+          "checkedAt": "2026-12-13T22:20:20.690Z",
+          "recordingId": "apple_music:851278963",
+          "artist": "Sia",
+          "song": "Little Man (Exemen Works)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/f9/fb/22f9fba5-f366-847d-14e2-b5593d559657/mzaf_1257532528708777945.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a0caff6fb500b1d7b1934ea2ecc2942369e4c7c3b33fdfe7b6396b0fc5f42b83",
+          "approvedInputRecordSha256": "a42a8698b0ddd2d95c3a21b459013c32ffda1df2215b8505b44bb519b5a98463"
+        }
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": [
+    {
+      "artist": "Craig David",
+      "song": "Rewind",
+      "recordingId": "apple_music:1207938375",
+      "participants": [
+        "Craig David"
+      ]
+    },
+    {
+      "artist": "Daniel Bedingfield",
+      "song": "Gotta Get Thru This (D'n'D Radio Edit)",
+      "recordingId": "apple_music:1444134333",
+      "participants": [
+        "Daniel Bedingfield",
+        "D'n'D"
+      ]
+    },
+    {
+      "artist": "So Solid Crew",
+      "song": "21 Seconds",
+      "recordingId": "apple_music:1458138063",
+      "participants": [
+        "So Solid Crew"
+      ]
+    },
+    {
+      "artist": "Sweet Female Attitude",
+      "song": "Flowers (Sunship Edit)",
+      "recordingId": "apple_music:1036141817",
+      "participants": [
+        "Sweet Female Attitude",
+        "Sunship"
+      ]
+    },
+    {
+      "artist": "Sia",
+      "song": "Little Man (Exemen Works)",
+      "recordingId": "apple_music:851278963",
+      "participants": [
+        "Sia",
+        "Exemen"
+      ]
+    }
+  ],
+  "provenance": {
+    "newSource": "style_depth_reviewed_20261210",
+    "newRecordingIds": [
+      "apple_music:1207938375",
+      "apple_music:1444134333",
+      "apple_music:1458138063",
+      "apple_music:1036141817",
+      "apple_music:851278963"
+    ],
+    "proposalSha256": "e284f860880777771f9588392dcaf45cd40092a097eb38097f8702f579baa82b",
+    "audioReceiptSha256": "a0caff6fb500b1d7b1934ea2ecc2942369e4c7c3b33fdfe7b6396b0fc5f42b83",
+    "priorCatalogs": [],
+    "noProviderEquivalenceInferred": true,
+    "tempoUnknown": true,
+    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability.",
+    "edition": "automatic_variety_20261213",
+    "audioHarnesses": [
+      "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
+    ]
+  }
+}

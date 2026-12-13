@@ -41,6 +41,10 @@ for(const flags of [{SONIC_SEARCH_IOS_APP:true},{SONIC_SEARCH_APP_STORE_MODE:tru
 const requests=[];
 const runtime=vm.createContext({window:{},fetch:async url=>{requests.push(url);return{ok:true,json:async()=>url.includes('manifest')?{styles:{hip_hop:'styles/hip_hop.json'}}:[]};}});
 vm.runInContext(await fs.readFile(new URL('../catalog-runtime.js',import.meta.url),'utf8'),runtime);
-assert.equal(runtime.window.SonicCatalogRuntime.version,genres.version);await runtime.window.SonicCatalogRuntime.loadStyle('hip-hop');
-assert.ok(requests.every(url=>url.endsWith('?v='+genres.version)),'The new manifest/shards cannot reuse the previous force-cache key');
+const app=await fs.readFile(new URL('../app.js',import.meta.url),'utf8');
+const cacheVersion=app.match(/const EXTERNAL_DATASET_CACHE_VERSION = "([^"]+)";/)?.[1];
+assert.ok(cacheVersion, 'The app must declare its external dataset cache version');
+assert.equal(runtime.window.SonicCatalogRuntime.version,cacheVersion);
+await runtime.window.SonicCatalogRuntime.loadStyle('hip-hop');
+assert.ok(requests.length >= 2 && requests.every(url=>url.endsWith('?v='+cacheVersion)), 'The app and its manifest/shards must use the same cache version');
 console.log('Web genre contract passed: legacy180 retained, config24 exact,18groups, exclusive source, atomic snapshots, no new core rows, passive native config, stable group IDs and versioned runtime. No build or provider calls.');

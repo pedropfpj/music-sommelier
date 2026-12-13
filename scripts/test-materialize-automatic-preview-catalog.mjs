@@ -84,6 +84,18 @@ try{
   ['feature-group-cannot-be-split',p=>{literalFeature(p,'feat.','First & Second');p.recordingParticipants[0].participants=['Synthetic Artist','First','Second'];}],
   ['feature-not-identity-bound',p=>p.records[0].proof.recordingId='apple_music:999']
  ])await run(name,p=>{literalFeature(p);alter(p);},false);
+ function titleCredit(proposal, substring, kind, name) {
+  const record=proposal.records[0];
+  record.row.song=record.proof.song='Fixture track '+substring;
+  record.proof.participantCreditSources=[{field:'trackName',value:name,kind,substring}];
+  proposal.recordingParticipants=[{artist:record.row.artist,song:record.row.song,recordingId:record.row.recording_id,participants:[record.row.artist,name]}];
+ }
+ for(const [substring,name] of [['(Named Artist Radio Edit)','Named Artist'],['[Named Artist Classic Club Remix]','Named Artist'],['(First & Second Mix)','First & Second']]){
+  await run('named-version-'+substring,proposal=>titleCredit(proposal,substring,'explicit_named_version_credit',name),true);
+ }
+ await run('wrong-version-name',p=>titleCredit(p,'(Named Artist Radio Edit)','explicit_named_version_credit','Named Artist Radio'),false);
+ await run('inline-with-collaborator',p=>titleCredit(p,'w/Tay','inline_with_credit','Tay'),true);
+ await run('inline-partial-collaborator',p=>titleCredit(p,'w/Taylor','inline_with_credit','Tay'),false);
  const participantNegatives=[
   ['proof-artist-not-row',p=>p.records[0].proof.artist='Another credit'],
   ['proof-title-not-row',p=>p.records[0].proof.song='Another remix'],

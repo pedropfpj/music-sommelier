@@ -9,6 +9,12 @@ const source = await readFile(sourcePath || new URL('../app.js', import.meta.url
 const payload = JSON.parse(await readFile(new URL('../data/automatic-style-previews/hardgroove_techno.json', import.meta.url), 'utf8'));
 const coreRows = JSON.parse(await readFile(new URL('../data/runtime-catalog-v1/core.json', import.meta.url), 'utf8'));
 const styleRows = JSON.parse(await readFile(new URL('../data/runtime-catalog-v1/styles/hardgroove_techno.json', import.meta.url), 'utf8'));
+// Recreate the two-artist sequence that originally exposed the side-card bug.
+const originalArtists = new Set(['Ben Sims', 'Mark Broom']);
+const fixtureRecords = payload.records.filter(record => originalArtists.has(record.row.artist));
+const fixtureIds = new Set(fixtureRecords.map(record => record.row.recording_id));
+const fixturePayload = {...payload, records: fixtureRecords,
+  recordingParticipants: payload.recordingParticipants.filter(credit => fixtureIds.has(credit.recordingId))};
 const style = 'hardgroove_techno', prefs = {style, bpm: '', context: '', energy: '', vocals: ''};
 function element() {
   const classes = new Set();
@@ -26,10 +32,10 @@ function fixture() {
   c.currentAuthUser = {mode: 'guest', username: 'Offline real side-artist regression'};
   c.saveDynamicCatalogCache = () => {};
   c.mergeExternalDatasetRows(coreRows, 'dataset_local_runtime_core');
-  c.registerReviewedStyleCatalog(style, payload);
-  const merged = c.mergeExternalDatasetRows([...payload.records.map(record => record.row), ...styleRows], `dataset_local_runtime_${style}`);
+  c.registerReviewedStyleCatalog(style, fixturePayload);
+  const merged = c.mergeExternalDatasetRows([...fixtureRecords.map(record => record.row), ...styleRows.filter(row => row.source !== 'style_depth_reviewed_20261210' || fixtureIds.has(row.recording_id))], `dataset_local_runtime_${style}`);
   c.finalizeExternalDatasetRuntimeMerge(merged);
-  c.discoveryCatalog = c.discoveryCatalog.filter(artist => artist.style === style && ['Ben Sims', 'Mark Broom'].includes(artist.name));
+  c.discoveryCatalog = c.discoveryCatalog.filter(artist => artist.style === style && originalArtists.has(artist.name));
   assert.equal(c.discoveryCatalog.length, 2, 'Use the actual published Hardgroove secondary artists');
   c.styleEl = {value: style, options: [{value: style}]};
   for (const name of ['context', 'energy', 'bpm', 'vocals']) c[name + 'El'] = {value: ''};

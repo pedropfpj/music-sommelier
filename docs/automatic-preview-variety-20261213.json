@@ -1,0 +1,2299 @@
+{
+  "build": "20261213variety2",
+  "baselineCommit": "f0f25b4c697595e7338ff1283dce863b9967a130",
+  "catalogStyles": 204,
+  "expandedStyles": 74,
+  "newPreviews": 343,
+  "newPreviewScope": "Additional automatic recording entries across styles",
+  "uniqueAppleRecordingIdsInAdditions": 343,
+  "appleRecordingIdsNewToRuntimeStyleShards": 340,
+  "existingRecordingsAddedToSecondStyle": {
+    "previousStyle": "gabber",
+    "additionalStyle": "hardcore",
+    "appleTrackIds": [
+      "1373481509",
+      "1373481512",
+      "1373481513"
+    ]
+  },
+  "minimumAvailableArtistCredits": 3,
+  "previousAutomaticRecordings": 3215,
+  "automaticRecordings": 3558,
+  "candidateAudio": {
+    "recordings": 343,
+    "checks": [
+      "HTTP 200 from the official recording preview",
+      "AAC decoded to PCM",
+      "At least 3 seconds of unmuted native playback in mobile WebKit with the exact recording URL"
+    ]
+  },
+  "discovery": {
+    "engine": "Playwright WebKit, iPhone 13 emulation",
+    "environment": "Local production web bundle",
+    "stylesVerified": 74,
+    "previewsPlayed": 222,
+    "feedbackActions": 148,
+    "minimumSecondsPerPreview": 2,
+    "extraPlayerTaps": 0,
+    "scope": "One fresh guest per style. Each style delivered three recordings with disjoint participant histories. Artist credit counts are normalized display credits."
+  },
+  "validation": {
+    "appBundleSha256": "11d9ae5fc266b5babda86b35eb533b43b9b3382a62aa751d53e3aec5a1ce6d52",
+    "catalogRuntimeSha256": "bd37e6922f31553f309b93d6b0a30f12edd1c53aa72e8ae977f1e8aa8e3aa164",
+    "catalogManifestSha256": "e107d9ba7bbe6b8dabfcf661229e2e2d58261ac5157592ec5cecc91e9dce80fb",
+    "browserReceiptSha256": "ecbcf30ac7f4937fdd3cabc6a69774e0e54ae98f00ebf33c305c477906dba7cf"
+  },
+  "styles": [
+    {
+      "style": "afro_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Monique Bingham & Black Coffee",
+          "title": "Deep In The Bottom (of Africa)",
+          "recordingIds": [
+            "apple_music:1853611826"
+          ]
+        },
+        {
+          "artist": "Prince Kaybee, Shimza, Black Motion & Ami Faku",
+          "title": "Uwrongo",
+          "recordingIds": [
+            "apple_music:1497139615"
+          ]
+        },
+        {
+          "artist": "MoBlack & Salif Keïta",
+          "title": "Yamore (feat. Cesária Evora, Benja (NL) & Franc Fala)",
+          "recordingIds": [
+            "apple_music:1746911915"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "ambient",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "A Winged Victory For The Sullen",
+          "title": "Atomos VIII",
+          "recordingIds": [
+            "apple_music:894694162"
+          ]
+        },
+        {
+          "artist": "William Basinski",
+          "title": "Dlp 2.1",
+          "recordingIds": [
+            "apple_music:908005355"
+          ]
+        },
+        {
+          "artist": "Gas",
+          "title": "Königsforst 6",
+          "recordingIds": [
+            "apple_music:1208655403"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "ambient_techno",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Nicky Kruger",
+          "title": "Deep Midnight",
+          "recordingIds": [
+            "apple_music:1714842044"
+          ]
+        },
+        {
+          "artist": "A M G",
+          "title": "Amg Bonus 3 (Deep Chill FX HD Version)",
+          "recordingIds": [
+            "apple_music:1714842043"
+          ]
+        },
+        {
+          "artist": "Al Ge",
+          "title": "Alge 1 (HiRes Rough Cut)",
+          "recordingIds": [
+            "apple_music:1714842045"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "ballroom_vogue_beats",
+      "newPreviews": 3,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 4,
+      "played": [
+        {
+          "artist": "Masters At Work",
+          "title": "The Ha Dance (the official Chip Chop Boriqua Version)",
+          "recordingIds": [
+            "apple_music:202157284"
+          ]
+        },
+        {
+          "artist": "MikeQ",
+          "title": "The Master Blaster (Vjuan Allure Remix)",
+          "recordingIds": [
+            "apple_music:1847834751"
+          ]
+        },
+        {
+          "artist": "Byrell The Great",
+          "title": "Akasha's Tears",
+          "recordingIds": [
+            "apple_music:1387100318",
+            "deezer:502498882"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "bassline",
+      "newPreviews": 3,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 4,
+      "played": [
+        {
+          "artist": "NOTION",
+          "title": "Real (feat. Cecelia) [VIP Mix]",
+          "recordingIds": [
+            "apple_music:1501865329"
+          ]
+        },
+        {
+          "artist": "Venjent",
+          "title": "Relieve the Pressure",
+          "recordingIds": [
+            "apple_music:6793076676"
+          ]
+        },
+        {
+          "artist": "Silva Bumpa",
+          "title": "Feel Aight",
+          "recordingIds": [
+            "apple_music:1869326112"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "berlin_school",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Steve Roach",
+          "title": "Arrival",
+          "recordingIds": [
+            "apple_music:616155529"
+          ]
+        },
+        {
+          "artist": "Tangerine Dream",
+          "title": "Mysterious Semblance at the Strand of Nightmares",
+          "recordingIds": [
+            "apple_music:723871897"
+          ]
+        },
+        {
+          "artist": "Michael Hoenig",
+          "title": "Bones On the Beach",
+          "recordingIds": [
+            "apple_music:1487544126",
+            "deezer:810590242"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "big_room_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "W&W",
+          "title": "OIIA OIIA (Spinning Cat)",
+          "recordingIds": [
+            "apple_music:1788946003"
+          ]
+        },
+        {
+          "artist": "R3HAB",
+          "title": "Icarus (Waysons Remix)",
+          "recordingIds": [
+            "apple_music:1652945980"
+          ]
+        },
+        {
+          "artist": "Ami Suzuki",
+          "title": "can't stop the DISCO",
+          "recordingIds": [
+            "apple_music:290950860"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "big_room_techno",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Cascada & Steve Aoki",
+          "title": "Everytime We Touch - Single",
+          "recordingIds": [
+            "apple_music:1836432106"
+          ]
+        },
+        {
+          "artist": "David Guetta & Benny Benassi",
+          "title": "Satisfaction (Hardwell & Maddix Remix)",
+          "recordingIds": [
+            "apple_music:1660167651"
+          ]
+        },
+        {
+          "artist": "Armin van Buuren & KI/KI",
+          "title": "Put Your Bassline",
+          "recordingIds": [
+            "apple_music:1843876568"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "broken_techno",
+      "newPreviews": 4,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 5,
+      "played": [
+        {
+          "artist": "Objekt",
+          "title": "Theme from Q",
+          "recordingIds": [
+            "apple_music:1228195726",
+            "deezer:367808971"
+          ]
+        },
+        {
+          "artist": "Indent",
+          "title": "Mind Warp",
+          "recordingIds": [
+            "apple_music:1760549984"
+          ]
+        },
+        {
+          "artist": "Brianna Paon",
+          "title": "Nerve Ending",
+          "recordingIds": [
+            "apple_music:6768766726"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "brostep",
+      "newPreviews": 4,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 5,
+      "played": [
+        {
+          "artist": "Flux Pavilion",
+          "title": "I Still Can't Stop",
+          "recordingIds": [
+            "apple_music:593333042",
+            "deezer:63456305"
+          ]
+        },
+        {
+          "artist": "ANGEL CANNON",
+          "title": "Outta My Head",
+          "recordingIds": [
+            "apple_music:1770728577"
+          ]
+        },
+        {
+          "artist": "Biohazard",
+          "title": "Pray For Brostep",
+          "recordingIds": [
+            "apple_music:1725953066"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "chicago_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Green Velvet",
+          "title": "Flash",
+          "recordingIds": [
+            "apple_music:944242949"
+          ]
+        },
+        {
+          "artist": "Mr. Fingers",
+          "title": "Washing Machine",
+          "recordingIds": [
+            "apple_music:1272313499"
+          ]
+        },
+        {
+          "artist": "Ron Trent",
+          "title": "Altered States",
+          "recordingIds": [
+            "apple_music:290667776"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "chillout",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Elton Ames",
+          "title": "Beach House",
+          "recordingIds": [
+            "apple_music:1083903905"
+          ]
+        },
+        {
+          "artist": "Zero 7",
+          "title": "In the Waiting Line",
+          "recordingIds": [
+            "apple_music:2582215",
+            "deezer:3366891391"
+          ]
+        },
+        {
+          "artist": "Libra Cuba",
+          "title": "Morgans New York Lounge",
+          "recordingIds": [
+            "apple_music:1083903909"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "chillstep",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Synkro",
+          "title": "Observatory",
+          "recordingIds": [
+            "apple_music:1569523742",
+            "deezer:1384637642"
+          ]
+        },
+        {
+          "artist": "Effluent",
+          "title": "Ketchup Is One of Ur Five a Day.",
+          "recordingIds": [
+            "apple_music:1413766628"
+          ]
+        },
+        {
+          "artist": "That Sky & Noise Beats",
+          "title": "Remember",
+          "recordingIds": [
+            "apple_music:1413766629"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "coldwave",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Keluar",
+          "title": "Panguna (The Hacker Remix)",
+          "recordingIds": [
+            "apple_music:999287866",
+            "deezer:101268788"
+          ]
+        },
+        {
+          "artist": "Job Sifre",
+          "title": "At Least We Try",
+          "recordingIds": [
+            "apple_music:1568378260"
+          ]
+        },
+        {
+          "artist": "Beta Evers",
+          "title": "Hiding",
+          "recordingIds": [
+            "apple_music:1568378258"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "complextro",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Savant",
+          "title": "Splinter",
+          "recordingIds": [
+            "apple_music:1420813784",
+            "deezer:535777692"
+          ]
+        },
+        {
+          "artist": "B-N!NE",
+          "title": "Reload",
+          "recordingIds": [
+            "apple_music:1206430418"
+          ]
+        },
+        {
+          "artist": "Chris Pryde",
+          "title": "Shake It",
+          "recordingIds": [
+            "apple_music:1206430419"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "dark_psy",
+      "newPreviews": 3,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 4,
+      "played": [
+        {
+          "artist": "Umber Sonus",
+          "title": "The Web of Meaning",
+          "recordingIds": [
+            "apple_music:1716360383",
+            "deezer:2542189261"
+          ]
+        },
+        {
+          "artist": "stitchcore",
+          "title": "Berranteiro's Forest",
+          "recordingIds": [
+            "apple_music:6809099446"
+          ]
+        },
+        {
+          "artist": "Tribew00d",
+          "title": "Darkpsy",
+          "recordingIds": [
+            "apple_music:1867346942"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "darkstep",
+      "newPreviews": 3,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 5,
+      "played": [
+        {
+          "artist": "Current Value",
+          "title": "Warship (Original)",
+          "recordingIds": [
+            "apple_music:1469720094"
+          ]
+        },
+        {
+          "artist": "Nanotek",
+          "title": "Zombie Rave (Original)",
+          "recordingIds": [
+            "apple_music:1469720492"
+          ]
+        },
+        {
+          "artist": "Katharsys",
+          "title": "Psychosis Vip",
+          "recordingIds": [
+            "apple_music:1198979487",
+            "deezer:1060563512"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "darksynth",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Hexenkraft",
+          "title": "Hellfire Assault Battalion",
+          "recordingIds": [
+            "apple_music:1224791436"
+          ]
+        },
+        {
+          "artist": "GosT",
+          "title": "Master",
+          "recordingIds": [
+            "apple_music:968868552"
+          ]
+        },
+        {
+          "artist": "DEADLIFE",
+          "title": "Deviant",
+          "recordingIds": [
+            "apple_music:1346088389"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "deconstructed_club",
+      "newPreviews": 3,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 4,
+      "played": [
+        {
+          "artist": "Amnesia Scanner",
+          "title": "AS Tearless (feat. Daniela Lalita)",
+          "recordingIds": [
+            "apple_music:1497364598",
+            "deezer:872090662"
+          ]
+        },
+        {
+          "artist": "Lotic",
+          "title": "Love and Light",
+          "recordingIds": [
+            "apple_music:1371012667"
+          ]
+        },
+        {
+          "artist": "Eartheater",
+          "title": "Scripture",
+          "recordingIds": [
+            "apple_music:1586014923",
+            "deezer:1495290572"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "deep_techno",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Étienne (DE)",
+          "title": "Acid Smith (Alex Key Dub Rework)",
+          "recordingIds": [
+            "apple_music:1482998803"
+          ]
+        },
+        {
+          "artist": "Luigi Tozzi",
+          "title": "Tender Is The Night",
+          "recordingIds": [
+            "deezer:621474212"
+          ]
+        },
+        {
+          "artist": "Submeditation",
+          "title": "Wake Up",
+          "recordingIds": [
+            "apple_music:1482998805"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "downtempo",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Thievery Corporation",
+          "title": "2001 Spliff Odyssey (Remastered 2022)",
+          "recordingIds": [
+            "apple_music:1875146852"
+          ]
+        },
+        {
+          "artist": "Air",
+          "title": "La Femme d'argent",
+          "recordingIds": [
+            "apple_music:693063876"
+          ]
+        },
+        {
+          "artist": "Boards of Canada",
+          "title": "In a Beautiful Place Out In the Country",
+          "recordingIds": [
+            "apple_music:282484673"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "drumfunk",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Fracture & Neptune",
+          "title": "Sky Song",
+          "recordingIds": [
+            "apple_music:280637455"
+          ]
+        },
+        {
+          "artist": "Diablo",
+          "title": "Don't Fret",
+          "recordingIds": [
+            "apple_music:81485728"
+          ]
+        },
+        {
+          "artist": "JMJ & Richie",
+          "title": "The Score",
+          "recordingIds": [
+            "apple_music:81485769"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "dub_techno",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Porter Ricks",
+          "title": "Nautical Dub",
+          "recordingIds": [
+            "apple_music:496491081"
+          ]
+        },
+        {
+          "artist": "Dachstuhl",
+          "title": "Molotov",
+          "recordingIds": [
+            "apple_music:1095354528"
+          ]
+        },
+        {
+          "artist": "Tom Jonson",
+          "title": "Slaying (Ermatik Remix)",
+          "recordingIds": [
+            "apple_music:1095354533"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "edm_trap",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "NGHTMRE",
+          "title": "Street",
+          "recordingIds": [
+            "apple_music:1018119106"
+          ]
+        },
+        {
+          "artist": "Baauer",
+          "title": "Dum Dum",
+          "recordingIds": [
+            "apple_music:1466051692"
+          ]
+        },
+        {
+          "artist": "What So Not",
+          "title": "Jaguar",
+          "recordingIds": [
+            "apple_music:763229140"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "electronic_dance_pop",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Krewella",
+          "title": "Alive",
+          "recordingIds": [
+            "apple_music:535279482"
+          ]
+        },
+        {
+          "artist": "Cascada",
+          "title": "Everytime We Touch",
+          "recordingIds": [
+            "apple_music:355161005"
+          ]
+        },
+        {
+          "artist": "Technotronic",
+          "title": "Pump Up the Jam",
+          "recordingIds": [
+            "apple_music:1440800296"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "euphoric_hardstyle",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Audiotricz",
+          "title": "Party All the Time",
+          "recordingIds": [
+            "apple_music:1762842295",
+            "deezer:2946057221"
+          ]
+        },
+        {
+          "artist": "Donkey Tae",
+          "title": "Broken Hearted",
+          "recordingIds": [
+            "apple_music:1870363102"
+          ]
+        },
+        {
+          "artist": "SteelniX",
+          "title": "Never Fall Back",
+          "recordingIds": [
+            "apple_music:1870363106"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "eurodance",
+      "newPreviews": 4,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 5,
+      "played": [
+        {
+          "artist": "Dr. Alban",
+          "title": "It's My Life",
+          "recordingIds": [
+            "apple_music:1614485758"
+          ]
+        },
+        {
+          "artist": "Culture Beat",
+          "title": "Got to Get It",
+          "recordingIds": [
+            "apple_music:505455658",
+            "deezer:17347885"
+          ]
+        },
+        {
+          "artist": "Corona",
+          "title": "Rhythm of the Night",
+          "recordingIds": [
+            "apple_music:880365276"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "footwork_juke",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Dj Rashad",
+          "title": "She A Go (feat. DJ Spinn & Taso)",
+          "recordingIds": [
+            "apple_music:1783197309"
+          ]
+        },
+        {
+          "artist": "DJ Chad95",
+          "title": "Killshot",
+          "recordingIds": [
+            "apple_music:6805064960"
+          ]
+        },
+        {
+          "artist": "CRAIC DAVID",
+          "title": "Werkz All Day",
+          "recordingIds": [
+            "apple_music:6763612428"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "freeform",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Kiwa",
+          "title": "Phat Cat",
+          "recordingIds": [
+            "apple_music:1072060063",
+            "deezer:62199654"
+          ]
+        },
+        {
+          "artist": "MokomalakA",
+          "title": "Panspermia 2050",
+          "recordingIds": [
+            "apple_music:1496922452"
+          ]
+        },
+        {
+          "artist": "Gallop & 1 Lost Amigo",
+          "title": "Huurteinen Seikkailu",
+          "recordingIds": [
+            "apple_music:1496922446"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "funky_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Seamus Haji",
+          "title": "Boogie 2nite",
+          "recordingIds": [
+            "apple_music:1783947189",
+            "deezer:3156033831"
+          ]
+        },
+        {
+          "artist": "Dr Packer",
+          "title": "Hit and Run (Dr. Packer Rework)",
+          "recordingIds": [
+            "apple_music:1479064368"
+          ]
+        },
+        {
+          "artist": "Nopasanada",
+          "title": "I Wanna Look Good",
+          "recordingIds": [
+            "apple_music:6763300163"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "future_garage",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Burial",
+          "title": "Near Dark",
+          "recordingIds": [
+            "apple_music:893175789"
+          ]
+        },
+        {
+          "artist": "Mark Krupp",
+          "title": "Want Love 2010",
+          "recordingIds": [
+            "apple_music:467976145"
+          ]
+        },
+        {
+          "artist": "Serg O.",
+          "title": "Poomp",
+          "recordingIds": [
+            "apple_music:467976147"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "future_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Lucas & Steve",
+          "title": "Get Together",
+          "recordingIds": [
+            "apple_music:1574486524"
+          ]
+        },
+        {
+          "artist": "Yves V & Bjorn Verbex",
+          "title": "Reflect",
+          "recordingIds": [
+            "apple_music:1569392170"
+          ]
+        },
+        {
+          "artist": "Don Diablo",
+          "title": "On My Mind",
+          "recordingIds": [
+            "apple_music:1336550428"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "futurepop",
+      "newPreviews": 4,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 5,
+      "played": [
+        {
+          "artist": "Covenant",
+          "title": "No Man's Land",
+          "recordingIds": [
+            "apple_music:413111234"
+          ]
+        },
+        {
+          "artist": "Apoptygma Berzerk",
+          "title": "Help Me!",
+          "recordingIds": [
+            "apple_music:1470952657"
+          ]
+        },
+        {
+          "artist": "Assemblage 23",
+          "title": "Naked",
+          "recordingIds": [
+            "apple_music:413171618"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "garage_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Cassio Ware",
+          "title": "Making Love (Smack Club Vocal)",
+          "recordingIds": [
+            "apple_music:1244040349"
+          ]
+        },
+        {
+          "artist": "Donald O",
+          "title": "Lonely (Club Vocal)",
+          "recordingIds": [
+            "apple_music:1244040644"
+          ]
+        },
+        {
+          "artist": "MK",
+          "title": "Burning (Vibe Mix Edit)",
+          "recordingIds": [
+            "deezer:3155622451"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "glitch_hop",
+      "newPreviews": 4,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Robosteel",
+          "title": "Scared",
+          "recordingIds": [
+            "apple_music:1119679678"
+          ]
+        },
+        {
+          "artist": "Gramatik",
+          "title": "Muy Tranquilo",
+          "recordingIds": [
+            "apple_music:1722651947",
+            "deezer:74454457"
+          ]
+        },
+        {
+          "artist": "Relative Fraction",
+          "title": "Day Break",
+          "recordingIds": [
+            "apple_music:1119679669"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "goa_trance",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Juno Reactor",
+          "title": "Return of the Pistolero (Vegas Remix)",
+          "recordingIds": [
+            "apple_music:1812919954",
+            "deezer:3356385421"
+          ]
+        },
+        {
+          "artist": "Dr. M.",
+          "title": "16T",
+          "recordingIds": [
+            "apple_music:273724683"
+          ]
+        },
+        {
+          "artist": "Hallucinogen",
+          "title": "L.S.D.",
+          "recordingIds": [
+            "apple_music:5352378"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "hard_dance",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Thoramin",
+          "title": "Story Worth Telling",
+          "recordingIds": [
+            "apple_music:1635243340"
+          ]
+        },
+        {
+          "artist": "Lab4",
+          "title": "The Nrg (2020 Retro Futurism Remix)",
+          "recordingIds": [
+            "apple_music:1542361252"
+          ]
+        },
+        {
+          "artist": "Ray Lou",
+          "title": "My Heart Is a Psycho",
+          "recordingIds": [
+            "apple_music:1635243388"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "hardcore",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Tha Playah & Never Surrender",
+          "title": "Hardcore Door Je Donder",
+          "recordingIds": [
+            "apple_music:1509508108",
+            "deezer:937053592"
+          ]
+        },
+        {
+          "artist": "Hypix",
+          "title": "Masterpiece",
+          "recordingIds": [
+            "apple_music:1373481510"
+          ]
+        },
+        {
+          "artist": "Lsdave",
+          "title": "Hardcore Gabber",
+          "recordingIds": [
+            "apple_music:1373481509"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "hardgroove_techno",
+      "newPreviews": 4,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Alarico",
+          "title": "Hubris",
+          "recordingIds": [
+            "apple_music:1766462847"
+          ]
+        },
+        {
+          "artist": "Fatima Hajji & Héctor Oaks",
+          "title": "Knees",
+          "recordingIds": [
+            "apple_music:1804311754"
+          ]
+        },
+        {
+          "artist": "Mark Broom",
+          "title": "W.W.W.W.W.W.W.WORK",
+          "recordingIds": [
+            "apple_music:1779368189"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "hardstyle",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Phuture Noize",
+          "title": "Fire",
+          "recordingIds": [
+            "apple_music:1202806276"
+          ]
+        },
+        {
+          "artist": "JTS",
+          "title": "Nog Een Keer",
+          "recordingIds": [
+            "apple_music:466713863"
+          ]
+        },
+        {
+          "artist": "Automatic DJZ",
+          "title": "Mad Lay",
+          "recordingIds": [
+            "apple_music:466713858"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "hardwave",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Juche",
+          "title": "High Time",
+          "recordingIds": [
+            "apple_music:1636568809",
+            "deezer:1840289677"
+          ]
+        },
+        {
+          "artist": "almogfx",
+          "title": "Neon Night",
+          "recordingIds": [
+            "apple_music:1713754452"
+          ]
+        },
+        {
+          "artist": "Barnacle Boi",
+          "title": "Anything for You.",
+          "recordingIds": [
+            "apple_music:1321718728",
+            "deezer:438464542"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "hi_nrg",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "The Flirts",
+          "title": "Passion",
+          "recordingIds": [
+            "apple_music:925645048"
+          ]
+        },
+        {
+          "artist": "Bananarama",
+          "title": "Venus",
+          "recordingIds": [
+            "apple_music:1299157681"
+          ]
+        },
+        {
+          "artist": "Erasure",
+          "title": "Sometimes",
+          "recordingIds": [
+            "apple_music:311071029"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "jersey_club",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "DJ Tameil",
+          "title": "Rude Boy Giddy Up",
+          "recordingIds": [
+            "apple_music:1745587729"
+          ]
+        },
+        {
+          "artist": "DJ Jayhood",
+          "title": "Can't Be Friends",
+          "recordingIds": [
+            "apple_music:1208714774",
+            "deezer:142716488"
+          ]
+        },
+        {
+          "artist": "Nadus",
+          "title": "Nxwxrk",
+          "recordingIds": [
+            "apple_music:874933250"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "kosmische_musik",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Populäre Mechanik",
+          "title": "Scharfer Schnitt No. 1",
+          "recordingIds": [
+            "apple_music:1615878802"
+          ]
+        },
+        {
+          "artist": "Rolf Trostel",
+          "title": "Two Faces (bureau b Edit)",
+          "recordingIds": [
+            "apple_music:1615878082"
+          ]
+        },
+        {
+          "artist": "Popol Vuh",
+          "title": "Brüder des Schattens",
+          "recordingIds": [
+            "apple_music:1805005546",
+            "deezer:3297770781"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "kuduro_eletronico",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Deejay Telio",
+          "title": "Rata",
+          "recordingIds": [
+            "apple_music:1494402329"
+          ]
+        },
+        {
+          "artist": "Os Negrinhos",
+          "title": "Ta Andar Tipo Pato",
+          "recordingIds": [
+            "apple_music:1367620823"
+          ]
+        },
+        {
+          "artist": "Pé do Galo",
+          "title": "Tou Cair Com Cadeira",
+          "recordingIds": [
+            "apple_music:1380319869"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "liquid_dnb",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Logistics",
+          "title": "Together",
+          "recordingIds": [
+            "apple_music:397750237"
+          ]
+        },
+        {
+          "artist": "Hybrid Minds",
+          "title": "Touch",
+          "recordingIds": [
+            "deezer:499984752"
+          ]
+        },
+        {
+          "artist": "London Elektricity",
+          "title": "Life Is Beautiful",
+          "recordingIds": [
+            "apple_music:1803077366"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "melodic_dubstep",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Axel Boy",
+          "title": "Noughts & Crosses",
+          "recordingIds": [
+            "apple_music:1537148811"
+          ]
+        },
+        {
+          "artist": "PsoGnar",
+          "title": "Keep the Lights On",
+          "recordingIds": [
+            "apple_music:1537148813"
+          ]
+        },
+        {
+          "artist": "Dabin",
+          "title": "Hold (feat. Daniela Andrade)",
+          "recordingIds": [
+            "apple_music:1204936934",
+            "deezer:124882804"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "melodic_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Lost Prince",
+          "title": "Believe",
+          "recordingIds": [
+            "apple_music:1799803490"
+          ]
+        },
+        {
+          "artist": "James Miller",
+          "title": "I Know Your Mind",
+          "recordingIds": [
+            "apple_music:1764335242"
+          ]
+        },
+        {
+          "artist": "Syence, Nihil Young & Digital Youth",
+          "title": "turn back time",
+          "recordingIds": [
+            "apple_music:1796239206"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "melodic_techno",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Aurelien Stireg",
+          "title": "Higher Than the Stars",
+          "recordingIds": [
+            "apple_music:1826571361"
+          ]
+        },
+        {
+          "artist": "Roby B.",
+          "title": "My Groove (Extended Mix)",
+          "recordingIds": [
+            "apple_music:1826571360"
+          ]
+        },
+        {
+          "artist": "Dr. Alex",
+          "title": "Elevation",
+          "recordingIds": [
+            "apple_music:1826571362"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "microsound",
+      "newPreviews": 3,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 5,
+      "played": [
+        {
+          "artist": "Pan Sonic",
+          "title": "The Whore of Babylon",
+          "recordingIds": [
+            "apple_music:1835030017",
+            "deezer:2825359692"
+          ]
+        },
+        {
+          "artist": "Richard Chartier",
+          "title": "series 01",
+          "recordingIds": [
+            "apple_music:1608635144"
+          ]
+        },
+        {
+          "artist": "Oval",
+          "title": "Do While",
+          "recordingIds": [
+            "apple_music:5506842"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "minimal_techno",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Danja Uosh",
+          "title": "Unripe",
+          "recordingIds": [
+            "apple_music:1470000515"
+          ]
+        },
+        {
+          "artist": "Aantigen",
+          "title": "Shiver",
+          "recordingIds": [
+            "apple_music:1470000514"
+          ]
+        },
+        {
+          "artist": "Plastikman",
+          "title": "Spastik",
+          "recordingIds": [
+            "deezer:932289392"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "nu_skool_breaks",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Breakbeat Money",
+          "title": "Nu Skool Breaks",
+          "recordingIds": [
+            "apple_music:1487401671"
+          ]
+        },
+        {
+          "artist": "Gresby Race Nash",
+          "title": "Sharpen Up",
+          "recordingIds": [
+            "apple_music:1162132625"
+          ]
+        },
+        {
+          "artist": "Freestylers",
+          "title": "Drop the Boom",
+          "recordingIds": [
+            "apple_music:1145415240",
+            "deezer:131132950"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "organic_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Tagavaka",
+          "title": "Sanctuary",
+          "recordingIds": [
+            "apple_music:1766714175"
+          ]
+        },
+        {
+          "artist": "Dominik Friz",
+          "title": "Lifelines (feat. Martin Herzberg)",
+          "recordingIds": [
+            "apple_music:6817885797"
+          ]
+        },
+        {
+          "artist": "Jody Wisternoff, James Grant, PROFF & Takeshi Furukawa",
+          "title": "Mui (feat. Siobhan Wilson)",
+          "recordingIds": [
+            "apple_music:1766799726"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "outrun",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Timecop1983",
+          "title": "Lovers (feat. Seawaves)",
+          "recordingIds": [
+            "apple_music:1132632050"
+          ]
+        },
+        {
+          "artist": "Miami Nights 1984",
+          "title": "Mn84 Theme",
+          "recordingIds": [
+            "apple_music:1278142385"
+          ]
+        },
+        {
+          "artist": "Lazerhawk",
+          "title": "So Far Away",
+          "recordingIds": [
+            "apple_music:1278120679",
+            "deezer:399783612"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "piano_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Sam Swift",
+          "title": "Pure Water",
+          "recordingIds": [
+            "apple_music:1533977874"
+          ]
+        },
+        {
+          "artist": "Ibiza Groove Squad",
+          "title": "Bandits (feat. Dana Kelson) [Extended Mix]",
+          "recordingIds": [
+            "apple_music:1533977875"
+          ]
+        },
+        {
+          "artist": "MK",
+          "title": "Lies (feat. Raphaella)",
+          "recordingIds": [
+            "apple_music:1545615986"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "post_dubstep",
+      "newPreviews": 3,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 5,
+      "played": [
+        {
+          "artist": "James Blake",
+          "title": "Air & Lack Thereof",
+          "recordingIds": [
+            "apple_music:908996507"
+          ]
+        },
+        {
+          "artist": "Mount Kimbie",
+          "title": "Carbonated",
+          "recordingIds": [
+            "apple_music:763146142"
+          ]
+        },
+        {
+          "artist": "Pangaea",
+          "title": "Router",
+          "recordingIds": [
+            "apple_music:907357848"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "progressive_trance",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Perry O'Neil",
+          "title": "Cold Fusion",
+          "recordingIds": [
+            "apple_music:6802562069"
+          ]
+        },
+        {
+          "artist": "Fu Man Choo",
+          "title": "Outlaw (Praha Remix)",
+          "recordingIds": [
+            "apple_music:6802562071"
+          ]
+        },
+        {
+          "artist": "BT",
+          "title": "Never Gonna Come Back Down",
+          "recordingIds": [
+            "apple_music:1872636657"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "psy_comercial",
+      "newPreviews": 4,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 5,
+      "played": [
+        {
+          "artist": "Mandragora & Devochka",
+          "title": "Aladin",
+          "recordingIds": [
+            "apple_music:1066346161",
+            "deezer:114916890"
+          ]
+        },
+        {
+          "artist": "Paranormal Attack",
+          "title": "The Pill",
+          "recordingIds": [
+            "apple_music:1238316345"
+          ]
+        },
+        {
+          "artist": "W&W & Vini Vici",
+          "title": "Chakra",
+          "recordingIds": [
+            "apple_music:1279312490"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "psybient",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 5,
+      "played": [
+        {
+          "artist": "Carbon Based Lifeforms",
+          "title": "Abiogenesis",
+          "recordingIds": [
+            "apple_music:1490806018"
+          ]
+        },
+        {
+          "artist": "Shpongle",
+          "title": "Shpongle Falls",
+          "recordingIds": [
+            "apple_music:5324354"
+          ]
+        },
+        {
+          "artist": "Jupe7us",
+          "title": "Svara (Sarasvati's Breath)",
+          "recordingIds": [
+            "apple_music:6805588589"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "psytrance",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Infected Mushroom",
+          "title": "Becoming Insane",
+          "recordingIds": [
+            "apple_music:1486187045",
+            "deezer:1643321"
+          ]
+        },
+        {
+          "artist": "Neelix",
+          "title": "Sunshine",
+          "recordingIds": [
+            "apple_music:552659026"
+          ]
+        },
+        {
+          "artist": "Moontales",
+          "title": "Change",
+          "recordingIds": [
+            "apple_music:552659129"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "rawstyle",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Warface",
+          "title": "FTP",
+          "recordingIds": [
+            "apple_music:1102452622"
+          ]
+        },
+        {
+          "artist": "Nightcraft & Udex",
+          "title": "Running from You",
+          "recordingIds": [
+            "apple_music:1811703736"
+          ]
+        },
+        {
+          "artist": "Disarray",
+          "title": "Narcotic Syndrome",
+          "recordingIds": [
+            "apple_music:1798213805"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "retrowave",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Futurecop!",
+          "title": "Mermaids",
+          "recordingIds": [
+            "apple_music:1255878951"
+          ]
+        },
+        {
+          "artist": "Iversen",
+          "title": "D R I V E / / R I D E",
+          "recordingIds": [
+            "apple_music:1255878947"
+          ]
+        },
+        {
+          "artist": "Timecop1983",
+          "title": "Memories",
+          "recordingIds": [
+            "apple_music:1262122676"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "reverse_bass",
+      "newPreviews": 3,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 5,
+      "played": [
+        {
+          "artist": "Technoboy",
+          "title": "Catfight",
+          "recordingIds": [
+            "apple_music:1218785610",
+            "deezer:144962240"
+          ]
+        },
+        {
+          "artist": "Roentgen Limiter",
+          "title": "Ready (Reverse Bass Mix)",
+          "recordingIds": [
+            "apple_music:1630788034"
+          ]
+        },
+        {
+          "artist": "Azteck",
+          "title": "Demon (Reverse Bass Mix)",
+          "recordingIds": [
+            "apple_music:1651652416"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "slambient",
+      "newPreviews": 4,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 5,
+      "played": [
+        {
+          "artist": "Groovality",
+          "title": "Slambient Its A Feeling",
+          "recordingIds": [
+            "apple_music:1559666608"
+          ]
+        },
+        {
+          "artist": "BRAIO, Cindervomit & [The Endless Knot]",
+          "title": "Return to Infinity - 001 - Tribute to Goa Gil",
+          "recordingIds": [
+            "apple_music:1705702554"
+          ]
+        },
+        {
+          "artist": "Phyllorum & Malzone",
+          "title": "Kadaverdienst",
+          "recordingIds": [
+            "apple_music:6830104084"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "slap_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Gabry Ponte, LUM!X & Prezioso",
+          "title": "Thunder",
+          "recordingIds": [
+            "apple_music:1562698822"
+          ]
+        },
+        {
+          "artist": "Vinai",
+          "title": "Rise Up (feat. Vamero)",
+          "recordingIds": [
+            "apple_music:1506962741"
+          ]
+        },
+        {
+          "artist": "Dance Fruits Music, DMNDS & Fallen Roses",
+          "title": "Calabria (feat. Lujavo & Nito-Onna)",
+          "recordingIds": [
+            "apple_music:1567601978"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "soulful_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Kerri Chandler & Nae",
+          "title": "Caged Bird (Full Vocal Media Mix)",
+          "recordingIds": [
+            "apple_music:1772767443",
+            "deezer:3552361061"
+          ]
+        },
+        {
+          "artist": "House of Glass",
+          "title": "Disco Down (Original Disco Mix)",
+          "recordingIds": [
+            "apple_music:1529583678"
+          ]
+        },
+        {
+          "artist": "Feela",
+          "title": "Sweet Temptation (Frankie Knuckles Classic Club Remix)",
+          "recordingIds": [
+            "apple_music:1529583681"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "tech_house",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Parrket",
+          "title": "Frenzy Nightime",
+          "recordingIds": [
+            "apple_music:1234571656"
+          ]
+        },
+        {
+          "artist": "FISHER",
+          "title": "Losing It",
+          "recordingIds": [
+            "deezer:525334532"
+          ]
+        },
+        {
+          "artist": "Anthony Adams",
+          "title": "Slow",
+          "recordingIds": [
+            "apple_music:1234571654"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "terrorcore",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Paranoizer",
+          "title": "F*****g Retard",
+          "recordingIds": [
+            "apple_music:1269707347"
+          ]
+        },
+        {
+          "artist": "Extreme Team",
+          "title": "Bring Terror",
+          "recordingIds": [
+            "apple_music:1269707345"
+          ]
+        },
+        {
+          "artist": "Groaner",
+          "title": "I'm Terror",
+          "recordingIds": [
+            "apple_music:1269707349"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "trip_hop",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Massive Attack",
+          "title": "Protection",
+          "recordingIds": [
+            "apple_music:724410734"
+          ]
+        },
+        {
+          "artist": "Sneaker Pimps",
+          "title": "6 Underground",
+          "recordingIds": [
+            "apple_music:1726639440"
+          ]
+        },
+        {
+          "artist": "DJ Food",
+          "title": "Dark Lady",
+          "recordingIds": [
+            "apple_music:1408807234"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "twilight_psy",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Aphid Moon & Contineum",
+          "title": "Feel This Way",
+          "recordingIds": [
+            "apple_music:1462171214"
+          ]
+        },
+        {
+          "artist": "Zabot",
+          "title": "Golden Age",
+          "recordingIds": [
+            "apple_music:1054446156"
+          ]
+        },
+        {
+          "artist": "Psycho System",
+          "title": "Revival of Energy",
+          "recordingIds": [
+            "apple_music:1054446155"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "uk_bass",
+      "newPreviews": 5,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 7,
+      "played": [
+        {
+          "artist": "Actress",
+          "title": "Lost",
+          "recordingIds": [
+            "apple_music:369316738"
+          ]
+        },
+        {
+          "artist": "Mount Kimbie",
+          "title": "Maybes",
+          "recordingIds": [
+            "apple_music:763087917"
+          ]
+        },
+        {
+          "artist": "Pearson Sound",
+          "title": "Blanked",
+          "recordingIds": [
+            "apple_music:906990585"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "uk_garage",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Daniel Bedingfield",
+          "title": "Gotta Get Thru This (D'n'D Radio Edit)",
+          "recordingIds": [
+            "apple_music:1444134333"
+          ]
+        },
+        {
+          "artist": "Sia",
+          "title": "Little Man (Exemen Works)",
+          "recordingIds": [
+            "apple_music:851278963"
+          ]
+        },
+        {
+          "artist": "So Solid Crew",
+          "title": "21 Seconds",
+          "recordingIds": [
+            "apple_music:1458138063"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "uk_hardcore",
+      "newPreviews": 2,
+      "previousArtistCredits": 2,
+      "availableArtistCredits": 4,
+      "played": [
+        {
+          "artist": "Nick Unique & Coke Montilla",
+          "title": "You Are the Change (UK Hardcore Extended Mix)",
+          "recordingIds": [
+            "apple_music:1635243332"
+          ]
+        },
+        {
+          "artist": "Dougal & Gammer",
+          "title": "Kryptonite (feat. Jenna)",
+          "recordingIds": [
+            "apple_music:1635781191"
+          ]
+        },
+        {
+          "artist": "Ben Passion & Jendrik de Ruvo",
+          "title": "The Bitch Shifter (Tiny Terror Team UK Hardcore Remix)",
+          "recordingIds": [
+            "apple_music:331432253"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    },
+    {
+      "style": "vocal_trance",
+      "newPreviews": 5,
+      "previousArtistCredits": 1,
+      "availableArtistCredits": 6,
+      "played": [
+        {
+          "artist": "Seroya",
+          "title": "Beautiful (Noel Sanger Edit)",
+          "recordingIds": [
+            "apple_music:205638362"
+          ]
+        },
+        {
+          "artist": "EnMass",
+          "title": "So Please",
+          "recordingIds": [
+            "apple_music:205636541"
+          ]
+        },
+        {
+          "artist": "Goldenscan",
+          "title": "Halcyon",
+          "recordingIds": [
+            "apple_music:205635463"
+          ]
+        }
+      ],
+      "feedbackActions": 2
+    }
+  ]
+}

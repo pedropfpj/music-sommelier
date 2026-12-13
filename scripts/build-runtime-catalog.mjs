@@ -350,6 +350,17 @@ export function runtimeCoreTracksForStyle(style, rows) {
   return selectCoreTracks(rows.filter(row => row.source !== "style_depth_reviewed_20261208" && row.source !== AUTOMATIC_REVIEWED_CATALOG_SOURCE));
 }
 
+export function runtimeRowKey(row) {
+  const titleKey = [row.style, row.artist, row.song].map(token).join("::");
+  // Keep this edition alongside earlier sources for the same artist and title.
+  // Native clients can still use the earlier recording after filtering web-only previews.
+  if (row.source === AUTOMATIC_REVIEWED_CATALOG_SOURCE &&
+      row.source_tags?.split(";").includes("independent_preview_edition") && row.recording_id) {
+    return titleKey + "::" + row.recording_id;
+  }
+  return titleKey;
+}
+
 export async function buildRuntimeCatalog() {
   const deduped = new Map();
   let sourceBytes = 0;
@@ -362,7 +373,7 @@ export async function buildRuntimeCatalog() {
       for (const row of rows) {
         const compact = compactRow(row, sourceFile);
         if (!compact) continue;
-        const key = `${token(compact.style)}::${token(compact.artist)}::${token(compact.song)}`;
+        const key = runtimeRowKey(compact);
         deduped.set(key, deduped.has(key) ? mergeRows(deduped.get(key), compact) : compact);
       }
     } catch (error) {

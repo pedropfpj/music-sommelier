@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "style": "footwork_juke",
+  "checkedAt": "2026-12-13T22:19:07.140Z",
+  "records": [
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Clent",
+        "song": "We Got it on Lock",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/2e/d7/742ed734-38cd-2d13-2ff0-2b05975f679f/mzaf_14204209798333353493.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/af/36/3daf3662-1bd9-2dae-123f-7c6a2a6f8d59/8718723332811.jpg/100x100bb.jpg",
+        "release_date": "2026-11-26",
+        "duration_sec": "329.609",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/we-got-it-on-lock/6830316990?i=6830316992",
+        "recording_id": "apple_music:6830316992",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Clent",
+        "song": "We Got it on Lock",
+        "recordingUrl": "https://music.apple.com/us/album/we-got-it-on-lock/6830316990?i=6830316992",
+        "recordingId": "apple_music:6830316992",
+        "provider": "apple_music",
+        "appleTrackId": "6830316992",
+        "releaseTitle": "Last Bus To Lake Park Vol 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/2e/d7/742ed734-38cd-2d13-2ff0-2b05975f679f/mzaf_14204209798333353493.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "DJ Clent",
+            "id": "77801645"
+          }
+        ],
+        "artistExternalId": "77801645",
+        "appleCollectionId": "6830316990",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "562d7d06aa4ba9eff3d1449f2afad0183fac69b3695d753c95febb9264ff7206",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Clent"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:19:07.140Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/2e/d7/742ed734-38cd-2d13-2ff0-2b05975f679f/mzaf_14204209798333353493.plus.aac.p.m4a",
+          "sha256": "a177971ad6c3c08aa70e01f7ed5d03c88901becad3b8de3a7b7a688b2cf184fa",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0150973426627674,
+          "checkedAt": "2026-12-13T22:19:01.940Z",
+          "recordingId": "apple_music:6830316992",
+          "artist": "DJ Clent",
+          "song": "We Got it on Lock",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/2e/d7/742ed734-38cd-2d13-2ff0-2b05975f679f/mzaf_14204209798333353493.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "642a97a0ed5c376779d089e53ee37cd4c2cbd86e5552ada32c11fce1346c9d43",
+          "approvedInputRecordSha256": "392d0e110bea9115597854f2a391412c923c7d921e85333a4bf3de36f434b42f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Chad95",
+        "song": "Killshot",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/e3/99/ede3991f-a2d5-955f-144b-efe42f36b0b9/mzaf_9509621694087728493.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/d7/62/96d76284-9c96-adbb-35e5-ee3abfbea18d/8721554387417.png/100x100bb.jpg",
+        "release_date": "2026-10-02",
+        "duration_sec": "157.65",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/killshot/6805064959?i=6805064960",
+        "recording_id": "apple_music:6805064960",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Chad95",
+        "song": "Killshot",
+        "recordingUrl": "https://music.apple.com/us/album/killshot/6805064959?i=6805064960",
+        "recordingId": "apple_music:6805064960",
+        "provider": "apple_music",
+        "appleTrackId": "6805064960",
+        "releaseTitle": "Over - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/e3/99/ede3991f-a2d5-955f-144b-efe42f36b0b9/mzaf_9509621694087728493.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "DJ Chad95",
+            "id": "6801022546"
+          }
+        ],
+        "artistExternalId": "6801022546",
+        "appleCollectionId": "6805064959",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "562d7d06aa4ba9eff3d1449f2afad0183fac69b3695d753c95febb9264ff7206",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Chad95"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:19:07.140Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/e3/99/ede3991f-a2d5-955f-144b-efe42f36b0b9/mzaf_9509621694087728493.plus.aac.p.m4a",
+          "sha256": "ca7258aee630ffa038047e169d77ac9bc58462821053970e9657c825c8f0abb3",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.003241768994246,
+          "checkedAt": "2026-12-13T22:19:00.990Z",
+          "recordingId": "apple_music:6805064960",
+          "artist": "DJ Chad95",
+          "song": "Killshot",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/e3/99/ede3991f-a2d5-955f-144b-efe42f36b0b9/mzaf_9509621694087728493.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "642a97a0ed5c376779d089e53ee37cd4c2cbd86e5552ada32c11fce1346c9d43",
+          "approvedInputRecordSha256": "9f3c84d5f55a00b9d44cf36cd2c4b729a084eadb1822590bda3d79275267cbc3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Manny & DJ Phil",
+        "song": "Know How To Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/ff/17/5fff17a9-2071-d380-4939-cecadfeedcbc/mzaf_8336250127113617066.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/8c/3b/2f8c3bb6-edd9-1b21-182b-6585cff0834d/128003.jpg/100x100bb.jpg",
+        "release_date": "2026-07-17",
+        "duration_sec": "243.1",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/know-how-to-love/6781537368?i=6781537382",
+        "recording_id": "apple_music:6781537382",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Manny & DJ Phil",
+        "song": "Know How To Love",
+        "recordingUrl": "https://music.apple.com/us/album/know-how-to-love/6781537368?i=6781537382",
+        "recordingId": "apple_music:6781537382",
+        "provider": "apple_music",
+        "appleTrackId": "6781537382",
+        "releaseTitle": "Feature Presentation EP - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/ff/17/5fff17a9-2071-d380-4939-cecadfeedcbc/mzaf_8336250127113617066.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "DJ Manny",
+            "id": "41369341"
+          },
+          {
+            "name": "DJ Phil",
+            "id": "1636517871"
+          }
+        ],
+        "artistExternalId": "41369341",
+        "appleCollectionId": "6781537368",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "562d7d06aa4ba9eff3d1449f2afad0183fac69b3695d753c95febb9264ff7206",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Manny & DJ Phil"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:19:07.140Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/ff/17/5fff17a9-2071-d380-4939-cecadfeedcbc/mzaf_8336250127113617066.plus.aac.p.m4a",
+          "sha256": "be04015eade09acb9d2175f2a86122de9c69d4660e2b1bba2a3fccc5e7c78a2f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0066045560026433,
+          "checkedAt": "2026-12-13T22:19:05.089Z",
+          "recordingId": "apple_music:6781537382",
+          "artist": "DJ Manny & DJ Phil",
+          "song": "Know How To Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/ff/17/5fff17a9-2071-d380-4939-cecadfeedcbc/mzaf_8336250127113617066.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "642a97a0ed5c376779d089e53ee37cd4c2cbd86e5552ada32c11fce1346c9d43",
+          "approvedInputRecordSha256": "d3a3ae9d19d2a0ab99f2069319b55cb3a25e2824ee190965fd854e513641cf4e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "CRAIC DAVID",
+        "song": "Werkz All Day",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/fa/f1/befaf16d-3209-bd9b-9c06-631a9b598363/mzaf_9161659238592798994.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/38/e8/b938e8ca-807f-053f-61f7-9a2562f72353/8721466751719.png/100x100bb.jpg",
+        "release_date": "2026-06-12",
+        "duration_sec": "204.302",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/werkz-all-day/1895397851?i=6763612428",
+        "recording_id": "apple_music:6763612428",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "CRAIC DAVID",
+        "song": "Werkz All Day",
+        "recordingUrl": "https://music.apple.com/us/album/werkz-all-day/1895397851?i=6763612428",
+        "recordingId": "apple_music:6763612428",
+        "provider": "apple_music",
+        "appleTrackId": "6763612428",
+        "releaseTitle": "Werkz All Day - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/fa/f1/befaf16d-3209-bd9b-9c06-631a9b598363/mzaf_9161659238592798994.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "CRAIC DAVID",
+            "id": "1602490729"
+          }
+        ],
+        "artistExternalId": "1602490729",
+        "appleCollectionId": "1895397851",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "562d7d06aa4ba9eff3d1449f2afad0183fac69b3695d753c95febb9264ff7206",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CRAIC DAVID"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:19:07.140Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/fa/f1/befaf16d-3209-bd9b-9c06-631a9b598363/mzaf_9161659238592798994.plus.aac.p.m4a",
+          "sha256": "6856c65795f387761856e90e0dcbf2131b71e064275480a346ec8e790f136127",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0149860069818337,
+          "checkedAt": "2026-12-13T22:19:06.207Z",
+          "recordingId": "apple_music:6763612428",
+          "artist": "CRAIC DAVID",
+          "song": "Werkz All Day",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/fa/f1/befaf16d-3209-bd9b-9c06-631a9b598363/mzaf_9161659238592798994.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "642a97a0ed5c376779d089e53ee37cd4c2cbd86e5552ada32c11fce1346c9d43",
+          "approvedInputRecordSha256": "a3e2bce3cf5fe97c01b34ece7294d6498eddc0cf4bbf4d120d5b0eeb1bd4c0df"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Heavee",
+        "song": "Work It Out",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/dd/09/e3dd0913-4539-45d5-7800-9adf98df1ff6/mzaf_17802000644623418247.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/11/91/911191ff-6d92-3cee-838a-28a0a321253e/126527.jpg/100x100bb.jpg",
+        "release_date": "2026-05-29",
+        "duration_sec": "239.854",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/work-it-out/1895320974?i=6763448585",
+        "recording_id": "apple_music:6763448585",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Heavee",
+        "song": "Work It Out",
+        "recordingUrl": "https://music.apple.com/us/album/work-it-out/1895320974?i=6763448585",
+        "recordingId": "apple_music:6763448585",
+        "provider": "apple_music",
+        "appleTrackId": "6763448585",
+        "releaseTitle": "Mainframe EP - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/dd/09/e3dd0913-4539-45d5-7800-9adf98df1ff6/mzaf_17802000644623418247.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Apple Music Electronic · Footwork",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Heavee",
+            "id": "859005544"
+          }
+        ],
+        "artistExternalId": "859005544",
+        "appleCollectionId": "1895320974",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "562d7d06aa4ba9eff3d1449f2afad0183fac69b3695d753c95febb9264ff7206",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Heavee"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:19:07.140Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/dd/09/e3dd0913-4539-45d5-7800-9adf98df1ff6/mzaf_17802000644623418247.plus.aac.p.m4a",
+          "sha256": "391dda49accd1bb16c729b4c33c6531b5f7475f8235865b64217b46ae9e91605",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.009205998654859,
+          "checkedAt": "2026-12-13T22:19:07.140Z",
+          "recordingId": "apple_music:6763448585",
+          "artist": "Heavee",
+          "song": "Work It Out",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/dd/09/e3dd0913-4539-45d5-7800-9adf98df1ff6/mzaf_17802000644623418247.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "642a97a0ed5c376779d089e53ee37cd4c2cbd86e5552ada32c11fce1346c9d43",
+          "approvedInputRecordSha256": "1861dec23d2272019e262d544b5286e8bda99252a014015dd9d98d0dc3abe962"
+        }
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": [
+    {
+      "artist": "DJ Clent",
+      "song": "We Got it on Lock",
+      "recordingId": "apple_music:6830316992",
+      "participants": [
+        "DJ Clent"
+      ]
+    },
+    {
+      "artist": "DJ Chad95",
+      "song": "Killshot",
+      "recordingId": "apple_music:6805064960",
+      "participants": [
+        "DJ Chad95"
+      ]
+    },
+    {
+      "artist": "DJ Manny & DJ Phil",
+      "song": "Know How To Love",
+      "recordingId": "apple_music:6781537382",
+      "participants": [
+        "DJ Manny & DJ Phil"
+      ]
+    },
+    {
+      "artist": "CRAIC DAVID",
+      "song": "Werkz All Day",
+      "recordingId": "apple_music:6763612428",
+      "participants": [
+        "CRAIC DAVID"
+      ]
+    },
+    {
+      "artist": "Heavee",
+      "song": "Work It Out",
+      "recordingId": "apple_music:6763448585",
+      "participants": [
+        "Heavee"
+      ]
+    }
+  ],
+  "provenance": {
+    "newSource": "style_depth_reviewed_20261210",
+    "newRecordingIds": [
+      "apple_music:6830316992",
+      "apple_music:6805064960",
+      "apple_music:6781537382",
+      "apple_music:6763612428",
+      "apple_music:6763448585"
+    ],
+    "proposalSha256": "2172fcff887191f4cad3d3ff8def569288c5fabb78e4b6c0e7255d46408a881f",
+    "audioReceiptSha256": "642a97a0ed5c376779d089e53ee37cd4c2cbd86e5552ada32c11fce1346c9d43",
+    "priorCatalogs": [],
+    "noProviderEquivalenceInferred": true,
+    "tempoUnknown": true,
+    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability.",
+    "edition": "automatic_variety_20261213",
+    "audioHarnesses": [
+      "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
+    ]
+  }
+}

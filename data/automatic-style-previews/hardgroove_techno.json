@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardgroove_techno",
-  "checkedAt": "2026-12-10T18:58:47.206Z",
+  "checkedAt": "2026-12-13T22:18:30.363Z",
   "records": [
     {
       "row": {
@@ -541,27 +541,423 @@
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
       }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Luciid",
+        "song": "Saw Ritual",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/8c/aa/a48caa5d-d6c7-8f12-18ab-8f52abdb9c19/mzaf_7069788476188110589.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/5f/82/fc5f8254-050f-0f3f-eb5e-defb5e8308ff/8715576224263_cover.jpg/100x100bb.jpg",
+        "release_date": "2026-05-22",
+        "duration_sec": "313.125",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/hard-groove-2026-groove-techno-funky-techno-hardgroove/pl.16d8632e65b0442c89083f9da80918fb",
+        "source_url": "https://music.apple.com/us/album/saw-ritual/1893167653?i=1893168137&uo=4",
+        "recording_id": "apple_music:1893168137",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Luciid",
+        "song": "Saw Ritual",
+        "recordingUrl": "https://music.apple.com/us/album/saw-ritual/1893167653?i=1893168137&uo=4",
+        "recordingId": "apple_music:1893168137",
+        "provider": "apple_music",
+        "appleTrackId": "1893168137",
+        "releaseTitle": "REELUV",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/8c/aa/a48caa5d-d6c7-8f12-18ab-8f52abdb9c19/mzaf_7069788476188110589.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/hard-groove-2026-groove-techno-funky-techno-hardgroove/pl.16d8632e65b0442c89083f9da80918fb",
+        "evidenceLabel": "Hard Groove 2026 | Groove Techno, Funky Techno, Hardgroove",
+        "evidenceKind": "publisher_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Luciid",
+            "id": "1297107083"
+          }
+        ],
+        "artistExternalId": "1297107083",
+        "appleCollectionId": "1893167653",
+        "curator": "Be Yourself Music",
+        "applePrimaryGenre": "Techno",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luciid"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:18:30.363Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/8c/aa/a48caa5d-d6c7-8f12-18ab-8f52abdb9c19/mzaf_7069788476188110589.plus.aac.p.m4a",
+          "sha256": "a3b1e775705d36424f16f46195acde81cdc27dbfc90565330e3f1a9955d501fb",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.001995,
+            "pcmBytes": 5296448
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0164148746581425,
+          "checkedAt": "2026-12-13T22:18:25.406Z",
+          "recordingId": "apple_music:1893168137",
+          "artist": "Luciid",
+          "song": "Saw Ritual",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/8c/aa/a48caa5d-d6c7-8f12-18ab-8f52abdb9c19/mzaf_7069788476188110589.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "221e94370a27f2edf2e1047e263149068d1a7dcfc83038dc1612318ca25bb2cb",
+          "approvedInputRecordSha256": "66aee5c5c30dbe73ad9a3c06679e9d0da3da21a3f238b4de46bb6b376dd14199"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "BAUGRUPPE90",
+        "song": "Torque Motion",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/8a/b2/698ab26f-cba4-a2b2-bc9f-9adfc0fc7f6e/mzaf_10830764037834062453.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/7b/35/c17b35fe-8090-0217-9e05-cf243e5ebca5/cover_4062851174459.jpg/100x100bb.jpg",
+        "release_date": "2025-09-12",
+        "duration_sec": "298.25",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/hard-groove-2026-groove-techno-funky-techno-hardgroove/pl.16d8632e65b0442c89083f9da80918fb",
+        "source_url": "https://music.apple.com/us/album/torque-motion/1826961379?i=1826961381&uo=4",
+        "recording_id": "apple_music:1826961381",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "BAUGRUPPE90",
+        "song": "Torque Motion",
+        "recordingUrl": "https://music.apple.com/us/album/torque-motion/1826961379?i=1826961381&uo=4",
+        "recordingId": "apple_music:1826961381",
+        "provider": "apple_music",
+        "appleTrackId": "1826961381",
+        "releaseTitle": "Laser Cut - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/8a/b2/698ab26f-cba4-a2b2-bc9f-9adfc0fc7f6e/mzaf_10830764037834062453.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/hard-groove-2026-groove-techno-funky-techno-hardgroove/pl.16d8632e65b0442c89083f9da80918fb",
+        "evidenceLabel": "Hard Groove 2026 | Groove Techno, Funky Techno, Hardgroove",
+        "evidenceKind": "publisher_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "BAUGRUPPE90",
+            "id": "1538013086"
+          }
+        ],
+        "artistExternalId": "1538013086",
+        "appleCollectionId": "1826961379",
+        "curator": "Be Yourself Music",
+        "applePrimaryGenre": "Techno",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BAUGRUPPE90"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:18:30.363Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/8a/b2/698ab26f-cba4-a2b2-bc9f-9adfc0fc7f6e/mzaf_10830764037834062453.plus.aac.p.m4a",
+          "sha256": "e0cec21455a7b8d76a896fa07b4a43312390308e8ed3fa774731a47881024516",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0079939693492985,
+          "checkedAt": "2026-12-13T22:18:25.056Z",
+          "recordingId": "apple_music:1826961381",
+          "artist": "BAUGRUPPE90",
+          "song": "Torque Motion",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/8a/b2/698ab26f-cba4-a2b2-bc9f-9adfc0fc7f6e/mzaf_10830764037834062453.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "221e94370a27f2edf2e1047e263149068d1a7dcfc83038dc1612318ca25bb2cb",
+          "approvedInputRecordSha256": "bdca069a6a2a4b3e40e713aa51121e3cfae4f74cfa20f75ed29672d254a684df"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Fatima Hajji & Héctor Oaks",
+        "song": "Knees",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/48/c4/3248c4d8-90cb-1eda-adc0-fdfee9a716e3/mzaf_15335740343569495706.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/a2/ca/f7a2ca50-bca2-86ad-6a4b-1550052e5a4a/8715576217388_cover.jpg/100x100bb.jpg",
+        "release_date": "2025-04-18",
+        "duration_sec": "320.559",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/hard-groove-2026-groove-techno-funky-techno-hardgroove/pl.16d8632e65b0442c89083f9da80918fb",
+        "source_url": "https://music.apple.com/us/album/knees/1804311749?i=1804311754&uo=4",
+        "recording_id": "apple_music:1804311754",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Fatima Hajji & Héctor Oaks",
+        "song": "Knees",
+        "recordingUrl": "https://music.apple.com/us/album/knees/1804311749?i=1804311754&uo=4",
+        "recordingId": "apple_music:1804311754",
+        "provider": "apple_music",
+        "appleTrackId": "1804311754",
+        "releaseTitle": "Knees - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/48/c4/3248c4d8-90cb-1eda-adc0-fdfee9a716e3/mzaf_15335740343569495706.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/hard-groove-2026-groove-techno-funky-techno-hardgroove/pl.16d8632e65b0442c89083f9da80918fb",
+        "evidenceLabel": "Hard Groove 2026 | Groove Techno, Funky Techno, Hardgroove",
+        "evidenceKind": "publisher_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Fatima Hajji",
+            "id": "301303719"
+          },
+          {
+            "name": "Héctor Oaks",
+            "id": "436743437"
+          }
+        ],
+        "artistExternalId": "301303719",
+        "appleCollectionId": "1804311749",
+        "curator": "Be Yourself Music",
+        "applePrimaryGenre": "Techno",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fatima Hajji & Héctor Oaks"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:18:30.363Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/48/c4/3248c4d8-90cb-1eda-adc0-fdfee9a716e3/mzaf_15335740343569495706.plus.aac.p.m4a",
+          "sha256": "38b175dbb909892aa5117c74de55ea0ec3535cdaf9208ae4edafcc6f00ab1e24",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000635,
+            "pcmBytes": 5296208
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.016310491997422,
+          "checkedAt": "2026-12-13T22:18:29.844Z",
+          "recordingId": "apple_music:1804311754",
+          "artist": "Fatima Hajji & Héctor Oaks",
+          "song": "Knees",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/48/c4/3248c4d8-90cb-1eda-adc0-fdfee9a716e3/mzaf_15335740343569495706.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "221e94370a27f2edf2e1047e263149068d1a7dcfc83038dc1612318ca25bb2cb",
+          "approvedInputRecordSha256": "6c1df2644b5fba6b7340e74548064ef3fe709a338ee50c3ffb654b395008c056"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Alarico",
+        "song": "Hubris",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/06/f4/4b06f4a9-6f91-2c11-dd8a-6f1f0e3cb26f/mzaf_15360706096174531199.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/fd/bb/23fdbbb6-c4eb-026b-91e6-f27c443689fc/cover.jpg/100x100bb.jpg",
+        "release_date": "2024-09-27",
+        "duration_sec": "342.131",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/hard-groove-2026-groove-techno-funky-techno-hardgroove/pl.16d8632e65b0442c89083f9da80918fb",
+        "source_url": "https://music.apple.com/us/album/hubris/1766462841?i=1766462847&uo=4",
+        "recording_id": "apple_music:1766462847",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Alarico",
+        "song": "Hubris",
+        "recordingUrl": "https://music.apple.com/us/album/hubris/1766462841?i=1766462847&uo=4",
+        "recordingId": "apple_music:1766462847",
+        "provider": "apple_music",
+        "appleTrackId": "1766462847",
+        "releaseTitle": "Hubris - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/06/f4/4b06f4a9-6f91-2c11-dd8a-6f1f0e3cb26f/mzaf_15360706096174531199.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/hard-groove-2026-groove-techno-funky-techno-hardgroove/pl.16d8632e65b0442c89083f9da80918fb",
+        "evidenceLabel": "Hard Groove 2026 | Groove Techno, Funky Techno, Hardgroove",
+        "evidenceKind": "publisher_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Alarico",
+            "id": "1551723479"
+          }
+        ],
+        "artistExternalId": "1551723479",
+        "appleCollectionId": "1766462841",
+        "curator": "Be Yourself Music",
+        "applePrimaryGenre": "Techno",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alarico"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:18:30.363Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/06/f4/4b06f4a9-6f91-2c11-dd8a-6f1f0e3cb26f/mzaf_15360706096174531199.plus.aac.p.m4a",
+          "sha256": "e4784a0d952052450b1104fd7b71464ff39ad0ce33e275d5c7bfc95a0c9de3f8",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0231038156554195,
+          "checkedAt": "2026-12-13T22:18:30.363Z",
+          "recordingId": "apple_music:1766462847",
+          "artist": "Alarico",
+          "song": "Hubris",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/06/f4/4b06f4a9-6f91-2c11-dd8a-6f1f0e3cb26f/mzaf_15360706096174531199.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "221e94370a27f2edf2e1047e263149068d1a7dcfc83038dc1612318ca25bb2cb",
+          "approvedInputRecordSha256": "c846ce71fb26897283dcda7011d0ca3e883ceceac5d44b2bddf5a96afa29d8a0"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
-  "recordingParticipants": [],
+  "recordingParticipants": [
+    {
+      "artist": "Luciid",
+      "song": "Saw Ritual",
+      "recordingId": "apple_music:1893168137",
+      "participants": [
+        "Luciid"
+      ]
+    },
+    {
+      "artist": "BAUGRUPPE90",
+      "song": "Torque Motion",
+      "recordingId": "apple_music:1826961381",
+      "participants": [
+        "BAUGRUPPE90"
+      ]
+    },
+    {
+      "artist": "Fatima Hajji & Héctor Oaks",
+      "song": "Knees",
+      "recordingId": "apple_music:1804311754",
+      "participants": [
+        "Fatima Hajji & Héctor Oaks"
+      ]
+    },
+    {
+      "artist": "Alarico",
+      "song": "Hubris",
+      "recordingId": "apple_music:1766462847",
+      "participants": [
+        "Alarico"
+      ]
+    }
+  ],
   "provenance": {
     "newSource": "style_depth_reviewed_20261210",
     "newRecordingIds": [
-      "apple_music:1779368188",
-      "apple_music:1779368189"
+      "apple_music:1893168137",
+      "apple_music:1826961381",
+      "apple_music:1804311754",
+      "apple_music:1766462847"
     ],
-    "proposalSha256": "f7e9346ea7d2dd1bf7706e5496d57abcb01415d9c5647c38f9b02e9d63c62a24",
-    "audioReceiptSha256": "7568ad1c9a093db441b9c24caf512f55099c7ff398911be4f667ac0d1e68581f",
+    "proposalSha256": "bae1fd7fee2fe6186db787cb066a26dff09733e62b88fc73cb1a5f94f5accf32",
+    "audioReceiptSha256": "221e94370a27f2edf2e1047e263149068d1a7dcfc83038dc1612318ca25bb2cb",
     "priorCatalogs": [
       {
-        "file": "data/hardgroove-audio-reviewed-20261208.json",
-        "sha256": "65e9099cf24c5a53b713522bd2eafa234efd665ab8e1ccbfca2f30cc7d516e03"
+        "file": "data/automatic-style-previews/hardgroove_techno.json",
+        "sha256": "970d09745f61e88c1fdc6675b6b191a7ac1773bc778a62fd9fa7ad6c8fd62fdd",
+        "commit": "f0f25b4c697595e7338ff1283dce863b9967a130"
       }
     ],
     "noProviderEquivalenceInferred": true,
     "tempoUnknown": true,
-    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability."
+    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability.",
+    "edition": "automatic_variety_20261213",
+    "audioHarnesses": [
+      "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
+    ]
   }
 }

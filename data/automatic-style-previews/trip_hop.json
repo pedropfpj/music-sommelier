@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "style": "trip_hop",
+  "checkedAt": "2026-12-13T22:20:10.817Z",
+  "records": [
+    {
+      "row": {
+        "style": "trip_hop",
+        "artist": "Sneaker Pimps",
+        "song": "6 Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/fd/3e/70fd3e5f-e60e-cf93-a307-174e20d5ffe0/mzaf_6674796276425930512.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/6f/10/736f1074-17b1-4c90-a317-e6ee85f2f774/5016958091101.png/100x100bb.jpg",
+        "release_date": "1996-01-01",
+        "duration_sec": "228.84",
+        "artist_genre": "trip hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trip-hop-essentials/pl.ecd4ce1343df4717a4e7f114baa4cfd3",
+        "source_url": "https://music.apple.com/us/album/6-underground/1726639434?i=1726639440",
+        "recording_id": "apple_music:1726639440",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trip_hop",
+        "artist": "Sneaker Pimps",
+        "song": "6 Underground",
+        "recordingUrl": "https://music.apple.com/us/album/6-underground/1726639434?i=1726639440",
+        "recordingId": "apple_music:1726639440",
+        "provider": "apple_music",
+        "appleTrackId": "1726639440",
+        "releaseTitle": "Becoming X",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/fd/3e/70fd3e5f-e60e-cf93-a307-174e20d5ffe0/mzaf_6674796276425930512.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trip-hop-essentials/pl.ecd4ce1343df4717a4e7f114baa4cfd3",
+        "evidenceLabel": "Apple Music Electronic · Trip-Hop Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Sneaker Pimps",
+            "id": "2737549"
+          }
+        ],
+        "artistExternalId": "2737549",
+        "appleCollectionId": "1726639434",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "2050a7070daeb636edd3dac87408c57319bc45b137478000b6be95fb92119ead",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sneaker Pimps"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:20:10.817Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/fd/3e/70fd3e5f-e60e-cf93-a307-174e20d5ffe0/mzaf_6674796276425930512.plus.aac.p.m4a",
+          "sha256": "248ac8811c1277ff1eee6273376e60d27983bbfa64de3e44a85fef4e03ba58a1",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.008500887351666,
+          "checkedAt": "2026-12-13T22:20:05.594Z",
+          "recordingId": "apple_music:1726639440",
+          "artist": "Sneaker Pimps",
+          "song": "6 Underground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/fd/3e/70fd3e5f-e60e-cf93-a307-174e20d5ffe0/mzaf_6674796276425930512.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "874e379ae0b725ca7a9af8fe1c08dfde08cece95655a0d5353a0a9f772180621",
+          "approvedInputRecordSha256": "cb8e6a7e25c2eab6865edc0a0ca9a83049f0f80623174e7b9cb9beaf9a428484"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "trip_hop",
+        "artist": "DJ KRUSH",
+        "song": "Kemuri",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/48/e9/6348e908-6099-7785-3a1a-072663faddff/mzaf_8910568114116148939.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bd/6e/0a/bd6e0a09-894a-d4f7-23a0-a5446612fe91/00602567967583.rgb.jpg/100x100bb.jpg",
+        "release_date": "2018-08-31",
+        "duration_sec": "289.013",
+        "artist_genre": "trip hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trip-hop-essentials/pl.ecd4ce1343df4717a4e7f114baa4cfd3",
+        "source_url": "https://music.apple.com/us/album/kemuri/1434777005?i=1434777213",
+        "recording_id": "apple_music:1434777213",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trip_hop",
+        "artist": "DJ KRUSH",
+        "song": "Kemuri",
+        "recordingUrl": "https://music.apple.com/us/album/kemuri/1434777005?i=1434777213",
+        "recordingId": "apple_music:1434777213",
+        "provider": "apple_music",
+        "appleTrackId": "1434777213",
+        "releaseTitle": "The Man from Mo’ Wax (Original Motion Picture Soundtrack)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/48/e9/6348e908-6099-7785-3a1a-072663faddff/mzaf_8910568114116148939.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trip-hop-essentials/pl.ecd4ce1343df4717a4e7f114baa4cfd3",
+        "evidenceLabel": "Apple Music Electronic · Trip-Hop Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "DJ KRUSH",
+            "id": "18241930"
+          }
+        ],
+        "artistExternalId": "18241930",
+        "appleCollectionId": "1434777005",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "2050a7070daeb636edd3dac87408c57319bc45b137478000b6be95fb92119ead",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ KRUSH"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:20:10.817Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/48/e9/6348e908-6099-7785-3a1a-072663faddff/mzaf_8910568114116148939.plus.aac.p.m4a",
+          "sha256": "1fe5323cf4cbe1589bd905bf8a6eb2db9dfea387b56db263c7d85b5c597b104c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0196959520185054,
+          "checkedAt": "2026-12-13T22:20:05.093Z",
+          "recordingId": "apple_music:1434777213",
+          "artist": "DJ KRUSH",
+          "song": "Kemuri",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/48/e9/6348e908-6099-7785-3a1a-072663faddff/mzaf_8910568114116148939.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "874e379ae0b725ca7a9af8fe1c08dfde08cece95655a0d5353a0a9f772180621",
+          "approvedInputRecordSha256": "3f10a455683ab8053509607c7fa61101cef0aabdfaa1e3334c3b9f01aa2f87c2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "trip_hop",
+        "artist": "Portishead",
+        "song": "Glory Box",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/b2/a4/40b2a45b-eacf-818f-7af6-f7f8b3885230/mzaf_16256497095178600689.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/71/93/c1719342-df7d-e9c5-c87c-53dae5afb289/00042282855329.rgb.jpg/100x100bb.jpg",
+        "release_date": "1994-01-01",
+        "duration_sec": "308.627",
+        "artist_genre": "trip hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trip-hop-essentials/pl.ecd4ce1343df4717a4e7f114baa4cfd3",
+        "source_url": "https://music.apple.com/us/album/glory-box/1440653096?i=1440653206",
+        "recording_id": "apple_music:1440653206",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trip_hop",
+        "artist": "Portishead",
+        "song": "Glory Box",
+        "recordingUrl": "https://music.apple.com/us/album/glory-box/1440653096?i=1440653206",
+        "recordingId": "apple_music:1440653206",
+        "provider": "apple_music",
+        "appleTrackId": "1440653206",
+        "releaseTitle": "Dummy",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/b2/a4/40b2a45b-eacf-818f-7af6-f7f8b3885230/mzaf_16256497095178600689.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trip-hop-essentials/pl.ecd4ce1343df4717a4e7f114baa4cfd3",
+        "evidenceLabel": "Apple Music Electronic · Trip-Hop Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Portishead",
+            "id": "853090"
+          }
+        ],
+        "artistExternalId": "853090",
+        "appleCollectionId": "1440653096",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "2050a7070daeb636edd3dac87408c57319bc45b137478000b6be95fb92119ead",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Portishead"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:20:10.817Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/b2/a4/40b2a45b-eacf-818f-7af6-f7f8b3885230/mzaf_16256497095178600689.plus.aac.p.m4a",
+          "sha256": "a1df8711b11c7ced5e323af2ee84c4a0db94ac0b7463921ef6ba98482c1cc499",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.007919463998862,
+          "checkedAt": "2026-12-13T22:20:06.276Z",
+          "recordingId": "apple_music:1440653206",
+          "artist": "Portishead",
+          "song": "Glory Box",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/b2/a4/40b2a45b-eacf-818f-7af6-f7f8b3885230/mzaf_16256497095178600689.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "874e379ae0b725ca7a9af8fe1c08dfde08cece95655a0d5353a0a9f772180621",
+          "approvedInputRecordSha256": "68ec23d70501cc8e5119a2d32d95886b0414529bc4045eadea44e58b20718a7f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "trip_hop",
+        "artist": "Cibo Matto",
+        "song": "Sugar Water",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/0a/b2/0b0ab214-25bc-1967-734e-1424eb2fd08e/mzaf_10484497882887679268.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/d9/10/e0d910f1-fbc6-ea1b-f59f-83a4746c9f9c/mzi.ukmnzmcz.jpg/100x100bb.jpg",
+        "release_date": "1996-01-16",
+        "duration_sec": "269.76",
+        "artist_genre": "trip hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trip-hop-essentials/pl.ecd4ce1343df4717a4e7f114baa4cfd3",
+        "source_url": "https://music.apple.com/us/album/sugar-water/207955592?i=207955925",
+        "recording_id": "apple_music:207955925",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trip_hop",
+        "artist": "Cibo Matto",
+        "song": "Sugar Water",
+        "recordingUrl": "https://music.apple.com/us/album/sugar-water/207955592?i=207955925",
+        "recordingId": "apple_music:207955925",
+        "provider": "apple_music",
+        "appleTrackId": "207955925",
+        "releaseTitle": "Viva! La Woman",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/0a/b2/0b0ab214-25bc-1967-734e-1424eb2fd08e/mzaf_10484497882887679268.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trip-hop-essentials/pl.ecd4ce1343df4717a4e7f114baa4cfd3",
+        "evidenceLabel": "Apple Music Electronic · Trip-Hop Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Cibo Matto",
+            "id": "160032"
+          }
+        ],
+        "artistExternalId": "160032",
+        "appleCollectionId": "207955592",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "2050a7070daeb636edd3dac87408c57319bc45b137478000b6be95fb92119ead",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cibo Matto"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:20:10.817Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/0a/b2/0b0ab214-25bc-1967-734e-1424eb2fd08e/mzaf_10484497882887679268.plus.aac.p.m4a",
+          "sha256": "26612dfa517186fc0b7cab8dbc37a191fdbd501bab8d259da97daca71bed3e39",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.010687904663688,
+          "checkedAt": "2026-12-13T22:20:10.374Z",
+          "recordingId": "apple_music:207955925",
+          "artist": "Cibo Matto",
+          "song": "Sugar Water",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/0a/b2/0b0ab214-25bc-1967-734e-1424eb2fd08e/mzaf_10484497882887679268.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "874e379ae0b725ca7a9af8fe1c08dfde08cece95655a0d5353a0a9f772180621",
+          "approvedInputRecordSha256": "ac3469cc58645c36f8880c4954b7df4167ff0a4602768926c8539e7cfadbd7cd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "trip_hop",
+        "artist": "DJ Food",
+        "song": "Dark Lady",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/ce/04/e2ce0484-8c63-0a60-0a95-ca209f83fb79/mzaf_4404971473491271901.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/20/6b/bd206b9d-2837-658f-9612-72667b2fbb79/5054429134773.png/100x100bb.jpg",
+        "release_date": "1993-06-01",
+        "duration_sec": "245.947",
+        "artist_genre": "trip hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/trip-hop-essentials/pl.ecd4ce1343df4717a4e7f114baa4cfd3",
+        "source_url": "https://music.apple.com/us/album/dark-lady/1408807224?i=1408807234",
+        "recording_id": "apple_music:1408807234",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "trip_hop",
+        "artist": "DJ Food",
+        "song": "Dark Lady",
+        "recordingUrl": "https://music.apple.com/us/album/dark-lady/1408807224?i=1408807234",
+        "recordingId": "apple_music:1408807234",
+        "provider": "apple_music",
+        "appleTrackId": "1408807234",
+        "releaseTitle": "Ninja Cuts - Funkjazztical Tricknology",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/ce/04/e2ce0484-8c63-0a60-0a95-ca209f83fb79/mzaf_4404971473491271901.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/trip-hop-essentials/pl.ecd4ce1343df4717a4e7f114baa4cfd3",
+        "evidenceLabel": "Apple Music Electronic · Trip-Hop Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "DJ Food",
+            "id": "3626296"
+          }
+        ],
+        "artistExternalId": "3626296",
+        "appleCollectionId": "1408807224",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "2050a7070daeb636edd3dac87408c57319bc45b137478000b6be95fb92119ead",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Food"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:20:10.817Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/ce/04/e2ce0484-8c63-0a60-0a95-ca209f83fb79/mzaf_4404971473491271901.plus.aac.p.m4a",
+          "sha256": "8df013a1c71ece1980af289ae766e4e7aef3653701bb3a1241688416df86f501",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0234367436587553,
+          "checkedAt": "2026-12-13T22:20:10.817Z",
+          "recordingId": "apple_music:1408807234",
+          "artist": "DJ Food",
+          "song": "Dark Lady",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/ce/04/e2ce0484-8c63-0a60-0a95-ca209f83fb79/mzaf_4404971473491271901.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "874e379ae0b725ca7a9af8fe1c08dfde08cece95655a0d5353a0a9f772180621",
+          "approvedInputRecordSha256": "d42e8e831208c8f29d7428201a2ae49c93566cade10f522be8cad9bc26fa5060"
+        }
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": [
+    {
+      "artist": "Sneaker Pimps",
+      "song": "6 Underground",
+      "recordingId": "apple_music:1726639440",
+      "participants": [
+        "Sneaker Pimps"
+      ]
+    },
+    {
+      "artist": "DJ KRUSH",
+      "song": "Kemuri",
+      "recordingId": "apple_music:1434777213",
+      "participants": [
+        "DJ KRUSH"
+      ]
+    },
+    {
+      "artist": "Portishead",
+      "song": "Glory Box",
+      "recordingId": "apple_music:1440653206",
+      "participants": [
+        "Portishead"
+      ]
+    },
+    {
+      "artist": "Cibo Matto",
+      "song": "Sugar Water",
+      "recordingId": "apple_music:207955925",
+      "participants": [
+        "Cibo Matto"
+      ]
+    },
+    {
+      "artist": "DJ Food",
+      "song": "Dark Lady",
+      "recordingId": "apple_music:1408807234",
+      "participants": [
+        "DJ Food"
+      ]
+    }
+  ],
+  "provenance": {
+    "newSource": "style_depth_reviewed_20261210",
+    "newRecordingIds": [
+      "apple_music:1726639440",
+      "apple_music:1434777213",
+      "apple_music:1440653206",
+      "apple_music:207955925",
+      "apple_music:1408807234"
+    ],
+    "proposalSha256": "eaa503e0689b1b16e81bfa4a00081cc60d01ffdfd54768bdb1a775280b221ae5",
+    "audioReceiptSha256": "874e379ae0b725ca7a9af8fe1c08dfde08cece95655a0d5353a0a9f772180621",
+    "priorCatalogs": [],
+    "noProviderEquivalenceInferred": true,
+    "tempoUnknown": true,
+    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability.",
+    "edition": "automatic_variety_20261213",
+    "audioHarnesses": [
+      "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
+    ]
+  }
+}

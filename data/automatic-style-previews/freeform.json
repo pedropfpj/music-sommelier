@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "style": "freeform",
+  "checkedAt": "2026-12-13T22:26:55.982Z",
+  "records": [
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Endless Swamps",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/1f/7b/d51f7bc2-aed3-6ab7-26d5-f6d37749e063/mzaf_11246504100390483929.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/f8/cd/85f8cd3e-7305-f2bb-02e5-fcd82c285ccc/9008798317097_cover.jpg/100x100bb.jpg",
+        "release_date": "2020-02-02",
+        "duration_sec": "442.401",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/suomisaundi-7-0/1496922444",
+        "source_url": "https://music.apple.com/us/album/endless-swamps/1496922444?i=1496922445&uo=4",
+        "recording_id": "apple_music:1496922445",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Igor Swamp",
+        "song": "Endless Swamps",
+        "recordingUrl": "https://music.apple.com/us/album/endless-swamps/1496922444?i=1496922445&uo=4",
+        "recordingId": "apple_music:1496922445",
+        "provider": "apple_music",
+        "appleTrackId": "1496922445",
+        "releaseTitle": "Suomisaundi 7.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/1f/7b/d51f7bc2-aed3-6ab7-26d5-f6d37749e063/mzaf_11246504100390483929.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/suomisaundi-7-0/1496922444",
+        "evidenceLabel": "NULLZONE · coletânea de suomisaundi · Suomisaundi 7.0",
+        "evidenceKind": "album_genre_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "272944694",
+        "appleCollectionId": "1496922444",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://itunes.apple.com/lookup?id=1496922444&entity=song&country=us&limit=200",
+        "metadataSha256": "60a9b44786dfce8912779e7ca8185a8744595911e86fef596e67593a95f5a356",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Igor Swamp"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:26:55.982Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/1f/7b/d51f7bc2-aed3-6ab7-26d5-f6d37749e063/mzaf_11246504100390483929.plus.aac.p.m4a",
+          "sha256": "480ea7d2178ddc007e46f873590e29c850bdb75c47b25b23f83fd74be39db534",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0059486269999702,
+          "checkedAt": "2026-12-13T22:26:49.579Z",
+          "recordingId": "apple_music:1496922445",
+          "artist": "Igor Swamp",
+          "song": "Endless Swamps",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/1f/7b/d51f7bc2-aed3-6ab7-26d5-f6d37749e063/mzaf_11246504100390483929.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa1e715600e5382e4b0a86cbd9563a156a672e7ce44e845c186703598e3c756b",
+          "approvedInputRecordSha256": "dddbaefb781e87e399df5c11609804c6c83fa11baf888414816abe834367b568"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Gallop & 1 Lost Amigo",
+        "song": "Huurteinen Seikkailu",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/6a/d6/cf6ad6b0-7040-8b88-13d4-e372594a4d59/mzaf_10246406191112158397.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/f8/cd/85f8cd3e-7305-f2bb-02e5-fcd82c285ccc/9008798317097_cover.jpg/100x100bb.jpg",
+        "release_date": "2020-02-02",
+        "duration_sec": "339.027",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/suomisaundi-7-0/1496922444",
+        "source_url": "https://music.apple.com/us/album/huurteinen-seikkailu/1496922444?i=1496922446&uo=4",
+        "recording_id": "apple_music:1496922446",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Gallop & 1 Lost Amigo",
+        "song": "Huurteinen Seikkailu",
+        "recordingUrl": "https://music.apple.com/us/album/huurteinen-seikkailu/1496922444?i=1496922446&uo=4",
+        "recordingId": "apple_music:1496922446",
+        "provider": "apple_music",
+        "appleTrackId": "1496922446",
+        "releaseTitle": "Suomisaundi 7.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/6a/d6/cf6ad6b0-7040-8b88-13d4-e372594a4d59/mzaf_10246406191112158397.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/suomisaundi-7-0/1496922444",
+        "evidenceLabel": "NULLZONE · coletânea de suomisaundi · Suomisaundi 7.0",
+        "evidenceKind": "album_genre_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "1496922447",
+        "appleCollectionId": "1496922444",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://itunes.apple.com/lookup?id=1496922444&entity=song&country=us&limit=200",
+        "metadataSha256": "60a9b44786dfce8912779e7ca8185a8744595911e86fef596e67593a95f5a356",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gallop & 1 Lost Amigo"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:26:55.982Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/6a/d6/cf6ad6b0-7040-8b88-13d4-e372594a4d59/mzaf_10246406191112158397.plus.aac.p.m4a",
+          "sha256": "59f8f3a3d9dfe1a147be69d458851c85cd6dca6780c7c12e71b4cbc3ee2a0260",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0081588683344815,
+          "checkedAt": "2026-12-13T22:26:50.264Z",
+          "recordingId": "apple_music:1496922446",
+          "artist": "Gallop & 1 Lost Amigo",
+          "song": "Huurteinen Seikkailu",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/6a/d6/cf6ad6b0-7040-8b88-13d4-e372594a4d59/mzaf_10246406191112158397.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa1e715600e5382e4b0a86cbd9563a156a672e7ce44e845c186703598e3c756b",
+          "approvedInputRecordSha256": "dece827ecb3e26e5b3b12b67880633c0d5739d8deb543ca2434f4c7d9bea97d6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Discolin",
+        "song": "Origamimoon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/cc/1d/e7cc1db5-d0e6-a995-9694-2febf6acf371/mzaf_9790116511897065604.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/f8/cd/85f8cd3e-7305-f2bb-02e5-fcd82c285ccc/9008798317097_cover.jpg/100x100bb.jpg",
+        "release_date": "2020-02-02",
+        "duration_sec": "370.547",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/suomisaundi-7-0/1496922444",
+        "source_url": "https://music.apple.com/us/album/origamimoon/1496922444?i=1496922450&uo=4",
+        "recording_id": "apple_music:1496922450",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Discolin",
+        "song": "Origamimoon",
+        "recordingUrl": "https://music.apple.com/us/album/origamimoon/1496922444?i=1496922450&uo=4",
+        "recordingId": "apple_music:1496922450",
+        "provider": "apple_music",
+        "appleTrackId": "1496922450",
+        "releaseTitle": "Suomisaundi 7.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/cc/1d/e7cc1db5-d0e6-a995-9694-2febf6acf371/mzaf_9790116511897065604.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/suomisaundi-7-0/1496922444",
+        "evidenceLabel": "NULLZONE · coletânea de suomisaundi · Suomisaundi 7.0",
+        "evidenceKind": "album_genre_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "824302778",
+        "appleCollectionId": "1496922444",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://itunes.apple.com/lookup?id=1496922444&entity=song&country=us&limit=200",
+        "metadataSha256": "60a9b44786dfce8912779e7ca8185a8744595911e86fef596e67593a95f5a356",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Discolin"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:26:55.982Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/cc/1d/e7cc1db5-d0e6-a995-9694-2febf6acf371/mzaf_9790116511897065604.plus.aac.p.m4a",
+          "sha256": "964e4e46caf49583b9071b5807422740b09668ee841ef9742149d5d615be89da",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0134271376824633,
+          "checkedAt": "2026-12-13T22:26:54.280Z",
+          "recordingId": "apple_music:1496922450",
+          "artist": "Discolin",
+          "song": "Origamimoon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/cc/1d/e7cc1db5-d0e6-a995-9694-2febf6acf371/mzaf_9790116511897065604.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa1e715600e5382e4b0a86cbd9563a156a672e7ce44e845c186703598e3c756b",
+          "approvedInputRecordSha256": "4e37bea0a68f6b2c8bf2f7aa86210bf69a43a59114afcd2650ca6afa96686438"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Ultrasaurus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/95/48/14954821-a10e-2212-992b-9697a933e0c1/mzaf_12366950983163503096.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/f8/cd/85f8cd3e-7305-f2bb-02e5-fcd82c285ccc/9008798317097_cover.jpg/100x100bb.jpg",
+        "release_date": "2020-02-02",
+        "duration_sec": "308.4",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/suomisaundi-7-0/1496922444",
+        "source_url": "https://music.apple.com/us/album/ultrasaurus/1496922444?i=1496922451&uo=4",
+        "recording_id": "apple_music:1496922451",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Salakavala",
+        "song": "Ultrasaurus",
+        "recordingUrl": "https://music.apple.com/us/album/ultrasaurus/1496922444?i=1496922451&uo=4",
+        "recordingId": "apple_music:1496922451",
+        "provider": "apple_music",
+        "appleTrackId": "1496922451",
+        "releaseTitle": "Suomisaundi 7.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/95/48/14954821-a10e-2212-992b-9697a933e0c1/mzaf_12366950983163503096.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/suomisaundi-7-0/1496922444",
+        "evidenceLabel": "NULLZONE · coletânea de suomisaundi · Suomisaundi 7.0",
+        "evidenceKind": "album_genre_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "214876980",
+        "appleCollectionId": "1496922444",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://itunes.apple.com/lookup?id=1496922444&entity=song&country=us&limit=200",
+        "metadataSha256": "60a9b44786dfce8912779e7ca8185a8744595911e86fef596e67593a95f5a356",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salakavala"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:26:55.982Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/95/48/14954821-a10e-2212-992b-9697a933e0c1/mzaf_12366950983163503096.plus.aac.p.m4a",
+          "sha256": "a46938c9ff7aa7ec99a9f4c8e001dcc1a1af15125b5aab7c7320dd8f9bda96ec",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0047799686755305,
+          "checkedAt": "2026-12-13T22:26:54.613Z",
+          "recordingId": "apple_music:1496922451",
+          "artist": "Salakavala",
+          "song": "Ultrasaurus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/95/48/14954821-a10e-2212-992b-9697a933e0c1/mzaf_12366950983163503096.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa1e715600e5382e4b0a86cbd9563a156a672e7ce44e845c186703598e3c756b",
+          "approvedInputRecordSha256": "21532eeb16b9650f59a10ec88571cf68929e7a57ddbe2271edf34ead672a8c25"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "MokomalakA",
+        "song": "Panspermia 2050",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/ae/db/23aedbc1-71d9-8dc1-1c44-fbddd3c54ff7/mzaf_17254325037601463958.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/f8/cd/85f8cd3e-7305-f2bb-02e5-fcd82c285ccc/9008798317097_cover.jpg/100x100bb.jpg",
+        "release_date": "2020-02-02",
+        "duration_sec": "290.526",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/suomisaundi-7-0/1496922444",
+        "source_url": "https://music.apple.com/us/album/panspermia-2050/1496922444?i=1496922452&uo=4",
+        "recording_id": "apple_music:1496922452",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "MokomalakA",
+        "song": "Panspermia 2050",
+        "recordingUrl": "https://music.apple.com/us/album/panspermia-2050/1496922444?i=1496922452&uo=4",
+        "recordingId": "apple_music:1496922452",
+        "provider": "apple_music",
+        "appleTrackId": "1496922452",
+        "releaseTitle": "Suomisaundi 7.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/ae/db/23aedbc1-71d9-8dc1-1c44-fbddd3c54ff7/mzaf_17254325037601463958.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/suomisaundi-7-0/1496922444",
+        "evidenceLabel": "NULLZONE · coletânea de suomisaundi · Suomisaundi 7.0",
+        "evidenceKind": "album_genre_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "1496922453",
+        "appleCollectionId": "1496922444",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://itunes.apple.com/lookup?id=1496922444&entity=song&country=us&limit=200",
+        "metadataSha256": "60a9b44786dfce8912779e7ca8185a8744595911e86fef596e67593a95f5a356",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MokomalakA"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:26:55.982Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/ae/db/23aedbc1-71d9-8dc1-1c44-fbddd3c54ff7/mzaf_17254325037601463958.plus.aac.p.m4a",
+          "sha256": "22b8fb8238ece645812a184099ed9b35cf2de6372a8fc70acb39e523712c7d65",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.008599223022337,
+          "checkedAt": "2026-12-13T22:26:55.982Z",
+          "recordingId": "apple_music:1496922452",
+          "artist": "MokomalakA",
+          "song": "Panspermia 2050",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/ae/db/23aedbc1-71d9-8dc1-1c44-fbddd3c54ff7/mzaf_17254325037601463958.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa1e715600e5382e4b0a86cbd9563a156a672e7ce44e845c186703598e3c756b",
+          "approvedInputRecordSha256": "3da5e39c774b75089a438fcaa109b2449318ea279d2742323658b8acc730d72a"
+        }
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": [
+    {
+      "artist": "Igor Swamp",
+      "song": "Endless Swamps",
+      "recordingId": "apple_music:1496922445",
+      "participants": [
+        "Igor Swamp"
+      ]
+    },
+    {
+      "artist": "Gallop & 1 Lost Amigo",
+      "song": "Huurteinen Seikkailu",
+      "recordingId": "apple_music:1496922446",
+      "participants": [
+        "Gallop & 1 Lost Amigo"
+      ]
+    },
+    {
+      "artist": "Discolin",
+      "song": "Origamimoon",
+      "recordingId": "apple_music:1496922450",
+      "participants": [
+        "Discolin"
+      ]
+    },
+    {
+      "artist": "Salakavala",
+      "song": "Ultrasaurus",
+      "recordingId": "apple_music:1496922451",
+      "participants": [
+        "Salakavala"
+      ]
+    },
+    {
+      "artist": "MokomalakA",
+      "song": "Panspermia 2050",
+      "recordingId": "apple_music:1496922452",
+      "participants": [
+        "MokomalakA"
+      ]
+    }
+  ],
+  "provenance": {
+    "newSource": "style_depth_reviewed_20261210",
+    "newRecordingIds": [
+      "apple_music:1496922445",
+      "apple_music:1496922446",
+      "apple_music:1496922450",
+      "apple_music:1496922451",
+      "apple_music:1496922452"
+    ],
+    "proposalSha256": "b420733f485c982bb7778ca3ccbf775ba22353f7fdaa645b215509e4e3f2b284",
+    "audioReceiptSha256": "aa1e715600e5382e4b0a86cbd9563a156a672e7ce44e845c186703598e3c756b",
+    "priorCatalogs": [],
+    "noProviderEquivalenceInferred": true,
+    "tempoUnknown": true,
+    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability.",
+    "edition": "automatic_variety_20261213",
+    "audioHarnesses": [
+      "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "use strict";
 
   const BASE_PATH = "data/runtime-catalog-v1";
-  const VERSION = "20261210all2042";
+  const VERSION = "20261213variety2";
   let manifestPromise = null;
   let corePromise = null;
   const stylePromises = new Map();

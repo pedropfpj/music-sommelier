@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "style": "kuduro_eletronico",
+  "checkedAt": "2026-12-13T22:24:35.927Z",
+  "records": [
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Noite E Dia",
+        "song": "Lhe Avança",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/25/53/17255380-a0c6-c4a1-a6ff-96eb3abbc784/mzaf_8449923535440793593.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1d/8b/c7/1d8bc7d1-5501-a47e-e33d-f9a397a57941/0.jpg/100x100bb.jpg",
+        "release_date": "2018-03-23",
+        "duration_sec": "211.696",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/lhe-avan%C3%A7a/1458542382?i=1458542385&uo=4",
+        "recording_id": "apple_music:1458542385",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Noite E Dia",
+        "song": "Lhe Avança",
+        "recordingUrl": "https://music.apple.com/us/album/lhe-avan%C3%A7a/1458542382?i=1458542385&uo=4",
+        "recordingId": "apple_music:1458542385",
+        "provider": "apple_music",
+        "appleTrackId": "1458542385",
+        "releaseTitle": "O Melhor de Noite e Dia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/25/53/17255380-a0c6-c4a1-a6ff-96eb3abbc784/mzaf_8449923535440793593.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials",
+        "evidenceKind": "playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "1458542383",
+        "appleCollectionId": "1458542382",
+        "applePrimaryGenre": "Worldbeat",
+        "metadataUrl": "https://itunes.apple.com/lookup?id=1458542385,1494402329,1455060108,1367620823,1380319869,1159745409,896044739,1278997777,1243646507,1221479815,1447655683,1679788230,1354538755,1478563094,1699479332,1774241239,1882708005,1036130029,1373178632,1464286151,1206792623,1820231061,1498227193,1560478362,998126955,1467187547,1354549934,1233325287,1575274925,1343633321,1796330946,1317302862,1400362614,706022421,1887858575,320876436,6831115829,296394296,1003269026,1061336545,1136723537,816396582,1354918541,1420709140,1011210852&country=us",
+        "metadataSha256": "5a3d8b5351c74cfcf8ebef03690bb9fa44b4f8c4df1e9351165347973a31a724",
+        "playlistSha256": "d35b4d88516ca8118c1dc0fbe3c25e1aad4a702a4b82c017260f32eb3b295d45",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Noite E Dia"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:24:35.927Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/25/53/17255380-a0c6-c4a1-a6ff-96eb3abbc784/mzaf_8449923535440793593.plus.aac.p.m4a",
+          "sha256": "b2660fe68af3043cadf9207c657cd4fe678690b5bbff6917efb490697ab47cfc",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.004258659001179,
+          "checkedAt": "2026-12-13T22:24:29.612Z",
+          "recordingId": "apple_music:1458542385",
+          "artist": "Noite E Dia",
+          "song": "Lhe Avança",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/25/53/17255380-a0c6-c4a1-a6ff-96eb3abbc784/mzaf_8449923535440793593.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "09c81be9f3f9c1eb738da9b0a3b461f94d52f5e04ce3ade67c77735a85004f1b",
+          "approvedInputRecordSha256": "9d08ae7fa2b94b1a00db7245eb61bb51acec67469edec8c25bbda1b283bd4d50"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Deejay Telio",
+        "song": "Rata",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/51/a5/9151a5d5-1ccb-5e8b-302f-b4c09b057298/mzaf_1881659307614269025.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a9/a9/73/a9a973e3-e40e-b59b-b1c1-fd97d5456434/8429006695010.jpg/100x100bb.jpg",
+        "release_date": "2020-01-17",
+        "duration_sec": "195.601",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/rata/1494402320?i=1494402329&uo=4",
+        "recording_id": "apple_music:1494402329",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Deejay Telio",
+        "song": "Rata",
+        "recordingUrl": "https://music.apple.com/us/album/rata/1494402320?i=1494402329&uo=4",
+        "recordingId": "apple_music:1494402329",
+        "provider": "apple_music",
+        "appleTrackId": "1494402329",
+        "releaseTitle": "Rata - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/51/a5/9151a5d5-1ccb-5e8b-302f-b4c09b057298/mzaf_1881659307614269025.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials",
+        "evidenceKind": "playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "1022640301",
+        "appleCollectionId": "1494402320",
+        "applePrimaryGenre": "Afro-Pop",
+        "metadataUrl": "https://itunes.apple.com/lookup?id=1458542385,1494402329,1455060108,1367620823,1380319869,1159745409,896044739,1278997777,1243646507,1221479815,1447655683,1679788230,1354538755,1478563094,1699479332,1774241239,1882708005,1036130029,1373178632,1464286151,1206792623,1820231061,1498227193,1560478362,998126955,1467187547,1354549934,1233325287,1575274925,1343633321,1796330946,1317302862,1400362614,706022421,1887858575,320876436,6831115829,296394296,1003269026,1061336545,1136723537,816396582,1354918541,1420709140,1011210852&country=us",
+        "metadataSha256": "5a3d8b5351c74cfcf8ebef03690bb9fa44b4f8c4df1e9351165347973a31a724",
+        "playlistSha256": "d35b4d88516ca8118c1dc0fbe3c25e1aad4a702a4b82c017260f32eb3b295d45",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deejay Telio"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:24:35.927Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/51/a5/9151a5d5-1ccb-5e8b-302f-b4c09b057298/mzaf_1881659307614269025.plus.aac.p.m4a",
+          "sha256": "714ede02d2c1ab150f724904c0a2ee796013d8be7ed939a37101fab56e6730fc",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.008177182650634,
+          "checkedAt": "2026-12-13T22:24:30.810Z",
+          "recordingId": "apple_music:1494402329",
+          "artist": "Deejay Telio",
+          "song": "Rata",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/51/a5/9151a5d5-1ccb-5e8b-302f-b4c09b057298/mzaf_1881659307614269025.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "09c81be9f3f9c1eb738da9b0a3b461f94d52f5e04ce3ade67c77735a85004f1b",
+          "approvedInputRecordSha256": "3af65ac12cc7b09a6fb145ebca7b46ea5fefb2e5ed5378b2bb6f8135f6f45ce9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Os Negrinhos",
+        "song": "Ta Andar Tipo Pato",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/d9/c9/8fd9c962-3546-66cf-a5fa-174900d29ca0/mzaf_16112106951083803001.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/ec/bc/e5ecbc93-9b26-8b58-4873-db70f47b4b81/192562388594.jpg/100x100bb.jpg",
+        "release_date": "2018-04-02",
+        "duration_sec": "206.001",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/ta-andar-tipo-pato/1367620746?i=1367620823&uo=4",
+        "recording_id": "apple_music:1367620823",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Os Negrinhos",
+        "song": "Ta Andar Tipo Pato",
+        "recordingUrl": "https://music.apple.com/us/album/ta-andar-tipo-pato/1367620746?i=1367620823&uo=4",
+        "recordingId": "apple_music:1367620823",
+        "provider": "apple_music",
+        "appleTrackId": "1367620823",
+        "releaseTitle": "Ta Andar Tipo Pato - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/d9/c9/8fd9c962-3546-66cf-a5fa-174900d29ca0/mzaf_16112106951083803001.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials",
+        "evidenceKind": "playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "1032236852",
+        "appleCollectionId": "1367620746",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://itunes.apple.com/lookup?id=1458542385,1494402329,1455060108,1367620823,1380319869,1159745409,896044739,1278997777,1243646507,1221479815,1447655683,1679788230,1354538755,1478563094,1699479332,1774241239,1882708005,1036130029,1373178632,1464286151,1206792623,1820231061,1498227193,1560478362,998126955,1467187547,1354549934,1233325287,1575274925,1343633321,1796330946,1317302862,1400362614,706022421,1887858575,320876436,6831115829,296394296,1003269026,1061336545,1136723537,816396582,1354918541,1420709140,1011210852&country=us",
+        "metadataSha256": "5a3d8b5351c74cfcf8ebef03690bb9fa44b4f8c4df1e9351165347973a31a724",
+        "playlistSha256": "d35b4d88516ca8118c1dc0fbe3c25e1aad4a702a4b82c017260f32eb3b295d45",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Os Negrinhos"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:24:35.927Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/d9/c9/8fd9c962-3546-66cf-a5fa-174900d29ca0/mzaf_16112106951083803001.plus.aac.p.m4a",
+          "sha256": "080af2cdd84c384e2341bbe30362f772006b254df4ebb4ecc1399b1a14254563",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0131616599772815,
+          "checkedAt": "2026-12-13T22:24:32.010Z",
+          "recordingId": "apple_music:1367620823",
+          "artist": "Os Negrinhos",
+          "song": "Ta Andar Tipo Pato",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/d9/c9/8fd9c962-3546-66cf-a5fa-174900d29ca0/mzaf_16112106951083803001.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "09c81be9f3f9c1eb738da9b0a3b461f94d52f5e04ce3ade67c77735a85004f1b",
+          "approvedInputRecordSha256": "f8dccae60c325d561f55cebe7389774adee0498e20b30b6bb411274c3c5fc6da"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Pé do Galo",
+        "song": "Tou Cair Com Cadeira",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/73/15/6e7315f8-4fca-63f2-4624-23e8a457d2e7/mzaf_1708533048234515593.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ce/95/f7/ce95f71c-0b57-ffc3-d019-72999e7f0d06/192562512302.jpg/100x100bb.jpg",
+        "release_date": "2018-05-02",
+        "duration_sec": "233.521",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/tou-cair-com-cadeira/1380319300?i=1380319869&uo=4",
+        "recording_id": "apple_music:1380319869",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Pé do Galo",
+        "song": "Tou Cair Com Cadeira",
+        "recordingUrl": "https://music.apple.com/us/album/tou-cair-com-cadeira/1380319300?i=1380319869&uo=4",
+        "recordingId": "apple_music:1380319869",
+        "provider": "apple_music",
+        "appleTrackId": "1380319869",
+        "releaseTitle": "Tou Cair Com Cadeira - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/73/15/6e7315f8-4fca-63f2-4624-23e8a457d2e7/mzaf_1708533048234515593.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials",
+        "evidenceKind": "playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "1380319866",
+        "appleCollectionId": "1380319300",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://itunes.apple.com/lookup?id=1458542385,1494402329,1455060108,1367620823,1380319869,1159745409,896044739,1278997777,1243646507,1221479815,1447655683,1679788230,1354538755,1478563094,1699479332,1774241239,1882708005,1036130029,1373178632,1464286151,1206792623,1820231061,1498227193,1560478362,998126955,1467187547,1354549934,1233325287,1575274925,1343633321,1796330946,1317302862,1400362614,706022421,1887858575,320876436,6831115829,296394296,1003269026,1061336545,1136723537,816396582,1354918541,1420709140,1011210852&country=us",
+        "metadataSha256": "5a3d8b5351c74cfcf8ebef03690bb9fa44b4f8c4df1e9351165347973a31a724",
+        "playlistSha256": "d35b4d88516ca8118c1dc0fbe3c25e1aad4a702a4b82c017260f32eb3b295d45",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pé do Galo"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:24:35.927Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/73/15/6e7315f8-4fca-63f2-4624-23e8a457d2e7/mzaf_1708533048234515593.plus.aac.p.m4a",
+          "sha256": "320cb60babd02770af24de14d672bef8e7e68373c5981b9540d9ffd6b93e0a20",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0172379233141973,
+          "checkedAt": "2026-12-13T22:24:34.745Z",
+          "recordingId": "apple_music:1380319869",
+          "artist": "Pé do Galo",
+          "song": "Tou Cair Com Cadeira",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6e/73/15/6e7315f8-4fca-63f2-4624-23e8a457d2e7/mzaf_1708533048234515593.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "09c81be9f3f9c1eb738da9b0a3b461f94d52f5e04ce3ade67c77735a85004f1b",
+          "approvedInputRecordSha256": "2963fe5b59412fa6d41de1a21590e8fba94ce12b682a803fe2d6d2a5c27e21dd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Afro Panico",
+        "song": "Shimbalaya",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/af/2f/59af2ff2-4a52-8780-c999-38403b35cc5f/mzaf_9642831263200735586.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/df/17/c6/df17c679-9ea7-1982-ad01-5a0e1b648064/888174884318.jpg/100x100bb.jpg",
+        "release_date": "2014-08-07",
+        "duration_sec": "280.452",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/shimbalaya/896044716?i=896044739&uo=4",
+        "recording_id": "apple_music:896044739",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Afro Panico",
+        "song": "Shimbalaya",
+        "recordingUrl": "https://music.apple.com/us/album/shimbalaya/896044716?i=896044739&uo=4",
+        "recordingId": "apple_music:896044739",
+        "provider": "apple_music",
+        "appleTrackId": "896044739",
+        "releaseTitle": "Shimbalaya - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/af/2f/59af2ff2-4a52-8780-c999-38403b35cc5f/mzaf_9642831263200735586.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Apple Music · Kuduro Essentials",
+        "evidenceKind": "playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "896044736",
+        "appleCollectionId": "896044716",
+        "applePrimaryGenre": "New Age",
+        "metadataUrl": "https://itunes.apple.com/lookup?id=1458542385,1494402329,1455060108,1367620823,1380319869,1159745409,896044739,1278997777,1243646507,1221479815,1447655683,1679788230,1354538755,1478563094,1699479332,1774241239,1882708005,1036130029,1373178632,1464286151,1206792623,1820231061,1498227193,1560478362,998126955,1467187547,1354549934,1233325287,1575274925,1343633321,1796330946,1317302862,1400362614,706022421,1887858575,320876436,6831115829,296394296,1003269026,1061336545,1136723537,816396582,1354918541,1420709140,1011210852&country=us",
+        "metadataSha256": "5a3d8b5351c74cfcf8ebef03690bb9fa44b4f8c4df1e9351165347973a31a724",
+        "playlistSha256": "d35b4d88516ca8118c1dc0fbe3c25e1aad4a702a4b82c017260f32eb3b295d45",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Afro Panico"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:24:35.927Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/af/2f/59af2ff2-4a52-8780-c999-38403b35cc5f/mzaf_9642831263200735586.plus.aac.p.m4a",
+          "sha256": "2b91de6498f37fc43225584a4bbb18791e41ee4d7e29f31068ff074e8414a2af",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.005036859686945,
+          "checkedAt": "2026-12-13T22:24:35.927Z",
+          "recordingId": "apple_music:896044739",
+          "artist": "Afro Panico",
+          "song": "Shimbalaya",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/af/2f/59af2ff2-4a52-8780-c999-38403b35cc5f/mzaf_9642831263200735586.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "09c81be9f3f9c1eb738da9b0a3b461f94d52f5e04ce3ade67c77735a85004f1b",
+          "approvedInputRecordSha256": "3acee488a774d463968a339b1365c0dc09d1d0b2058609051da6b72fc1142587"
+        }
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": [
+    {
+      "artist": "Noite E Dia",
+      "song": "Lhe Avança",
+      "recordingId": "apple_music:1458542385",
+      "participants": [
+        "Noite E Dia"
+      ]
+    },
+    {
+      "artist": "Deejay Telio",
+      "song": "Rata",
+      "recordingId": "apple_music:1494402329",
+      "participants": [
+        "Deejay Telio"
+      ]
+    },
+    {
+      "artist": "Os Negrinhos",
+      "song": "Ta Andar Tipo Pato",
+      "recordingId": "apple_music:1367620823",
+      "participants": [
+        "Os Negrinhos"
+      ]
+    },
+    {
+      "artist": "Pé do Galo",
+      "song": "Tou Cair Com Cadeira",
+      "recordingId": "apple_music:1380319869",
+      "participants": [
+        "Pé do Galo"
+      ]
+    },
+    {
+      "artist": "Afro Panico",
+      "song": "Shimbalaya",
+      "recordingId": "apple_music:896044739",
+      "participants": [
+        "Afro Panico"
+      ]
+    }
+  ],
+  "provenance": {
+    "newSource": "style_depth_reviewed_20261210",
+    "newRecordingIds": [
+      "apple_music:1458542385",
+      "apple_music:1494402329",
+      "apple_music:1367620823",
+      "apple_music:1380319869",
+      "apple_music:896044739"
+    ],
+    "proposalSha256": "b460079288446335b0671cc770caf51287a04ade06aad667e4bd2af08aca141b",
+    "audioReceiptSha256": "09c81be9f3f9c1eb738da9b0a3b461f94d52f5e04ce3ade67c77735a85004f1b",
+    "priorCatalogs": [],
+    "noProviderEquivalenceInferred": true,
+    "tempoUnknown": true,
+    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability.",
+    "edition": "automatic_variety_20261213",
+    "audioHarnesses": [
+      "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
+    ]
+  }
+}

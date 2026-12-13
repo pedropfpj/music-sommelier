@@ -34,9 +34,21 @@ function proposalRecordingParticipants(proposal) {
    }
    assert.equal(credit.field,'trackName','Only recording-title credits may add a participant');
    assert.ok(typeof credit.substring==='string'&&credit.substring&&row.song.includes(credit.substring),'Credit substring must occur literally in the full recording title');
+   if(credit.kind==='inline_with_credit'){
+    const match=[...row.song.matchAll(/(?:^|\s)w\/([^()[\]]+?)(?=\s*(?:\(|\[|$))/gi)]
+     .find(part=>part[0].trim()===credit.substring && part[1].trim()===credit.value);
+    assert.ok(match,'An inline collaborator must match the complete w/ credit in the recording title');
+    names.add(credit.value);explicit.add(credit.value);continue;
+   }
    assert.ok((credit.substring.startsWith('(')&&credit.substring.endsWith(')'))||(credit.substring.startsWith('[')&&credit.substring.endsWith(']')),'Credit brackets must be an explicit paired title credit');
    let named;
    if(credit.kind==='explicit_named_remixer_credit')named=credit.substring.match(/^[\[(](.+?) Remix[\])]$/i)?.[1];
+   else if(credit.kind==='explicit_named_version_credit'){
+    const version=credit.substring.slice(1,-1);
+    const roles=['Classic Club Remix','UK Hardcore Remix','Radio Edit','Dub Rework','Edit','Mix','Works'];
+    const role=roles.find(suffix=>version.endsWith(' '+suffix));
+    if(role)named=version.slice(0,-role.length-1);
+   }
    else if(credit.kind==='explicit_feature_credit')named=credit.substring.match(/^[\[(](?:feat\.?|ft\.?|featuring) (.+?)[\])]$/i)?.[1];
    else assert.fail('Unsupported participant credit kind');
    assert.equal(named,credit.value,'Credit value must be the literal explicitly named remixer/feature');

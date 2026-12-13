@@ -31,7 +31,27 @@ export const REVIEWED_PLAYBACK_RECOVERY_SOURCES = new Map([
 ]);
 export const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
 export const AUTOMATIC_REVIEWED_STYLE_SOURCES = new Map(
-  ["brazilian_funk", "breakbeat", "breakcore", "dark_experimental", "dark_progressive", "deep_house", "detroit_techno", "drum_and_bass", "dubstep", "ebm", "electro", "experimental_bass", "forest_psy", "frenchcore", "full_on", "full_on_morning", "gabber", "halftime_bass", "hard_techno", "hard_trance", "hardgroove_techno", "hi_tech", "hypnotic_techno", "industrial_techno", "jackin_house", "jungle", "neurofunk", "peak_time_techno", "progressive_psy", "psycore", "raw_techno", "riddim", "schranz", "synthwave", "trance_uplifting", "tribal_techno", "wave"]
+  [
+    "afro_house", "ambient", "ambient_techno", "ballroom_vogue_beats", "bassline", "berlin_school",
+    "big_room_house", "big_room_techno", "brazilian_funk", "breakbeat", "breakcore", "broken_techno",
+    "brostep", "chicago_house", "chillout", "chillstep", "coldwave", "complextro",
+    "dark_experimental", "dark_progressive", "dark_psy", "darkstep", "darksynth", "deconstructed_club",
+    "deep_house", "deep_techno", "detroit_techno", "downtempo", "drum_and_bass", "drumfunk",
+    "dub_techno", "dubstep", "ebm", "edm_trap", "electro", "electronic_dance_pop",
+    "euphoric_hardstyle", "eurodance", "experimental_bass", "footwork_juke", "forest_psy", "freeform",
+    "frenchcore", "full_on", "full_on_morning", "funky_house", "future_garage", "future_house",
+    "futurepop", "gabber", "garage_house", "glitch_hop", "goa_trance", "halftime_bass",
+    "hard_dance", "hard_techno", "hard_trance", "hardcore", "hardgroove_techno", "hardstyle",
+    "hardwave", "hi_nrg", "hi_tech", "hypnotic_techno", "industrial_techno", "jackin_house",
+    "jersey_club", "jungle", "kosmische_musik", "kuduro_eletronico", "liquid_dnb", "melodic_dubstep",
+    "melodic_house", "melodic_techno", "microsound", "minimal_techno", "neurofunk", "nu_skool_breaks",
+    "organic_house", "outrun", "peak_time_techno", "piano_house", "post_dubstep", "progressive_psy",
+    "progressive_trance", "psy_comercial", "psybient", "psycore", "psytrance", "raw_techno",
+    "rawstyle", "retrowave", "reverse_bass", "riddim", "schranz", "slambient",
+    "slap_house", "soulful_house", "synthwave", "tech_house", "terrorcore", "trance_uplifting",
+    "tribal_techno", "trip_hop", "twilight_psy", "uk_bass", "uk_garage", "uk_hardcore",
+    "vocal_trance", "wave"
+  ]
     .map(style => [`data/automatic-style-previews/${style}.json`, style])
 );
 export const REVIEWED_RUNTIME_SOURCES = new Map([

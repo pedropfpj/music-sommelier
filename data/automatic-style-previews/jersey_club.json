@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "style": "jersey_club",
+  "checkedAt": "2026-12-13T22:19:33.506Z",
+  "records": [
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Trippy Turtle",
+        "song": "Trippy's Theme",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/51/1b/62511b9e-3628-6d68-186a-126f4aba252b/mzaf_11454563122815503623.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/00/32/8e0032f0-70c4-9d7e-b7e4-40437e4236a5/413.jpg/100x100bb.jpg",
+        "release_date": "2014-07-01",
+        "duration_sec": "272",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/jersey-club-essentials/pl.9d0ba329b33343599e9a9145a698a96f",
+        "source_url": "https://music.apple.com/us/album/trippys-theme/892558654?i=892558658",
+        "recording_id": "apple_music:892558658",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Trippy Turtle",
+        "song": "Trippy's Theme",
+        "recordingUrl": "https://music.apple.com/us/album/trippys-theme/892558654?i=892558658",
+        "recordingId": "apple_music:892558658",
+        "provider": "apple_music",
+        "appleTrackId": "892558658",
+        "releaseTitle": "Trippy's Theme - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/51/1b/62511b9e-3628-6d68-186a-126f4aba252b/mzaf_11454563122815503623.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/jersey-club-essentials/pl.9d0ba329b33343599e9a9145a698a96f",
+        "evidenceLabel": "Apple Music · Jersey Club Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Trippy Turtle",
+            "id": "892558655"
+          }
+        ],
+        "artistExternalId": "892558655",
+        "appleCollectionId": "892558654",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "cb25fd5c066de8d1bd4b3f222d748d8681dd4baf32b43910019badd30c011ca3",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Trippy Turtle"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:19:33.506Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/51/1b/62511b9e-3628-6d68-186a-126f4aba252b/mzaf_11454563122815503623.plus.aac.p.m4a",
+          "sha256": "83ec1b0a3e0a66967bfef5b17d2454803ba074b81e111058f03dc7863d89e634",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0196968270206344,
+          "checkedAt": "2026-12-13T22:19:26.693Z",
+          "recordingId": "apple_music:892558658",
+          "artist": "Trippy Turtle",
+          "song": "Trippy's Theme",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/51/1b/62511b9e-3628-6d68-186a-126f4aba252b/mzaf_11454563122815503623.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a1e0b3c37d00e8e0ed689c9fe9ab697c2d02dfe4caca63a137c6402a8be9d63",
+          "approvedInputRecordSha256": "9c46094f6b72d3e77aa2c20e4f1e87261a6629653be4442933885aa66dfa1a80"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "813",
+        "song": "Prpl Drunc",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/60/ed/7a60ed98-62a5-450a-18bc-1b64afa0b315/mzaf_1615860064451639454.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/ef/da/b8efda38-962d-b793-57c6-54dba3dd8eaf/453.jpg/100x100bb.jpg",
+        "release_date": "2014-05-06",
+        "duration_sec": "199.478",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/jersey-club-essentials/pl.9d0ba329b33343599e9a9145a698a96f",
+        "source_url": "https://music.apple.com/us/album/prpl-drunc/866401124?i=866401163",
+        "recording_id": "apple_music:866401163",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "813",
+        "song": "Prpl Drunc",
+        "recordingUrl": "https://music.apple.com/us/album/prpl-drunc/866401124?i=866401163",
+        "recordingId": "apple_music:866401163",
+        "provider": "apple_music",
+        "appleTrackId": "866401163",
+        "releaseTitle": "Xoxo - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/60/ed/7a60ed98-62a5-450a-18bc-1b64afa0b315/mzaf_1615860064451639454.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/jersey-club-essentials/pl.9d0ba329b33343599e9a9145a698a96f",
+        "evidenceLabel": "Apple Music · Jersey Club Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "813",
+            "id": "73441538"
+          }
+        ],
+        "artistExternalId": "73441538",
+        "appleCollectionId": "866401124",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "cb25fd5c066de8d1bd4b3f222d748d8681dd4baf32b43910019badd30c011ca3",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "813"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:19:33.506Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/60/ed/7a60ed98-62a5-450a-18bc-1b64afa0b315/mzaf_1615860064451639454.plus.aac.p.m4a",
+          "sha256": "8ce05494a72897119df480391e99b365f796e17c63337f0844f07de3f380b110",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0162908239958517,
+          "checkedAt": "2026-12-13T22:19:28.310Z",
+          "recordingId": "apple_music:866401163",
+          "artist": "813",
+          "song": "Prpl Drunc",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/60/ed/7a60ed98-62a5-450a-18bc-1b64afa0b315/mzaf_1615860064451639454.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a1e0b3c37d00e8e0ed689c9fe9ab697c2d02dfe4caca63a137c6402a8be9d63",
+          "approvedInputRecordSha256": "e94cae6083464957279824d4a25cfd4a0bc109ea59c2c7bc73d8e3144d5a979f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "DJ Tameil",
+        "song": "Rude Boy Giddy Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/4a/10/d24a1034-d99e-fcad-5d5d-58156dcbee49/mzaf_12618014802978000034.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/a3/78/d0a37840-7c9b-83d5-e764-df5b67d5febc/3661585786368.png/100x100bb.jpg",
+        "release_date": "2011-04-12",
+        "duration_sec": "232.777",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/jersey-club-essentials/pl.9d0ba329b33343599e9a9145a698a96f",
+        "source_url": "https://music.apple.com/us/album/rude-boy-giddy-up/1745587602?i=1745587729",
+        "recording_id": "apple_music:1745587729",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "DJ Tameil",
+        "song": "Rude Boy Giddy Up",
+        "recordingUrl": "https://music.apple.com/us/album/rude-boy-giddy-up/1745587602?i=1745587729",
+        "recordingId": "apple_music:1745587729",
+        "provider": "apple_music",
+        "appleTrackId": "1745587729",
+        "releaseTitle": "Tek 9 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/4a/10/d24a1034-d99e-fcad-5d5d-58156dcbee49/mzaf_12618014802978000034.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/jersey-club-essentials/pl.9d0ba329b33343599e9a9145a698a96f",
+        "evidenceLabel": "Apple Music · Jersey Club Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "DJ Tameil",
+            "id": "283301077"
+          }
+        ],
+        "artistExternalId": "283301077",
+        "appleCollectionId": "1745587602",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "cb25fd5c066de8d1bd4b3f222d748d8681dd4baf32b43910019badd30c011ca3",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Tameil"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:19:33.506Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/4a/10/d24a1034-d99e-fcad-5d5d-58156dcbee49/mzaf_12618014802978000034.plus.aac.p.m4a",
+          "sha256": "b5ae3f1220b3a6e5c8c94d644618c7c617f78b85e54cfe7ece5caab0425b2036",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0128878523355467,
+          "checkedAt": "2026-12-13T22:19:31.890Z",
+          "recordingId": "apple_music:1745587729",
+          "artist": "DJ Tameil",
+          "song": "Rude Boy Giddy Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/4a/10/d24a1034-d99e-fcad-5d5d-58156dcbee49/mzaf_12618014802978000034.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a1e0b3c37d00e8e0ed689c9fe9ab697c2d02dfe4caca63a137c6402a8be9d63",
+          "approvedInputRecordSha256": "f1f2135b8f66c456e6d774615cfa20393680993084207cc53141f614185877a5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "DJ Tim Dolla",
+        "song": "Aquafina",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/0f/85/940f8514-3a69-eabb-858a-15332ea1fc8f/mzaf_6458707387714150188.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/a8/db/0aa8dbe0-5d84-f66e-3256-ef9178bc057d/5054286850984.png/100x100bb.jpg",
+        "release_date": "2014-01-21",
+        "duration_sec": "208.488",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/jersey-club-essentials/pl.9d0ba329b33343599e9a9145a698a96f",
+        "source_url": "https://music.apple.com/us/album/aquafina/1747804798?i=1747804813",
+        "recording_id": "apple_music:1747804813",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "DJ Tim Dolla",
+        "song": "Aquafina",
+        "recordingUrl": "https://music.apple.com/us/album/aquafina/1747804798?i=1747804813",
+        "recordingId": "apple_music:1747804813",
+        "provider": "apple_music",
+        "appleTrackId": "1747804813",
+        "releaseTitle": "Dmp6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/0f/85/940f8514-3a69-eabb-858a-15332ea1fc8f/mzaf_6458707387714150188.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/jersey-club-essentials/pl.9d0ba329b33343599e9a9145a698a96f",
+        "evidenceLabel": "Apple Music · Jersey Club Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "DJ Tim Dolla",
+            "id": "300221723"
+          }
+        ],
+        "artistExternalId": "300221723",
+        "appleCollectionId": "1747804798",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "cb25fd5c066de8d1bd4b3f222d748d8681dd4baf32b43910019badd30c011ca3",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Tim Dolla"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:19:33.506Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/0f/85/940f8514-3a69-eabb-858a-15332ea1fc8f/mzaf_6458707387714150188.plus.aac.p.m4a",
+          "sha256": "f142d48ea4fa07db015350e4974e0ba320623b1ab5fc3ec6cced9d3653d8f6f0",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0086811810148304,
+          "checkedAt": "2026-12-13T22:19:32.143Z",
+          "recordingId": "apple_music:1747804813",
+          "artist": "DJ Tim Dolla",
+          "song": "Aquafina",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/0f/85/940f8514-3a69-eabb-858a-15332ea1fc8f/mzaf_6458707387714150188.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a1e0b3c37d00e8e0ed689c9fe9ab697c2d02dfe4caca63a137c6402a8be9d63",
+          "approvedInputRecordSha256": "59dce59985ef14f68484ec2a29318832cd4f54dc91ad9b9403fa5e14b52d10b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Basenji",
+        "song": "Heirloom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c3/38/21/c3382106-5923-fb3e-c400-77622d537b8e/mzaf_9361516867827407542.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/04/5e/ce/045ece53-7bc5-3215-fb72-99a7c7955d36/9397601004515_Cover.jpg/100x100bb.jpg",
+        "release_date": "2014-08-29",
+        "duration_sec": "208.273",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/jersey-club-essentials/pl.9d0ba329b33343599e9a9145a698a96f",
+        "source_url": "https://music.apple.com/us/album/heirloom/1709045853?i=1709046081",
+        "recording_id": "apple_music:1709046081",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261213;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Basenji",
+        "song": "Heirloom",
+        "recordingUrl": "https://music.apple.com/us/album/heirloom/1709045853?i=1709046081",
+        "recordingId": "apple_music:1709046081",
+        "provider": "apple_music",
+        "appleTrackId": "1709046081",
+        "releaseTitle": "Trackpad - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c3/38/21/c3382106-5923-fb3e-c400-77622d537b8e/mzaf_9361516867827407542.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/jersey-club-essentials/pl.9d0ba329b33343599e9a9145a698a96f",
+        "evidenceLabel": "Apple Music · Jersey Club Essentials",
+        "evidenceKind": "official_editorial_playlist_membership",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261213",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleArtistCredits": [
+          {
+            "name": "Basenji",
+            "id": "834077928"
+          }
+        ],
+        "artistExternalId": "834077928",
+        "appleCollectionId": "1709045853",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://itunes.apple.com/lookup?country=us&id=1726639440,1434777213,1440653206,207955925,1408807234,1660486423,20833608,358135617,283159464,1875052823,6830316992,6805064960,6781537382,6763612428,6763448585,1863488425,1849754947,1843318943,1804556808,1800314727,1207938375,1444134333,1458138063,1036141817,851278963,503547907,1151500594,1790764015,805604513,465040932,892558658,866401163,1745587729,1747804813,1709046081,397750237,317366338,1803077366,568386995,1685009430,1684562943,359683301,558844602,1685007700,1685015170,119215808,119215834,119215876,119215896,119215946,119215992,119216025,119216081,119216178,119216247,119216269",
+        "metadataSha256": "d57d1e791ef3717ecad85eedf549ac4c8df144cf241a91359949bbad153ea7ff",
+        "evidenceSha256": "cb25fd5c066de8d1bd4b3f222d748d8681dd4baf32b43910019badd30c011ca3",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Basenji"
+          }
+        ],
+        "checkedAt": "2026-12-13T22:19:33.506Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c3/38/21/c3382106-5923-fb3e-c400-77622d537b8e/mzaf_9361516867827407542.plus.aac.p.m4a",
+          "sha256": "cb2a6d5d79882017e6124bfd998bfe92b22fe1d59174de435d4b89440f4a7388",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.0071849253370386,
+          "checkedAt": "2026-12-13T22:19:33.506Z",
+          "recordingId": "apple_music:1709046081",
+          "artist": "Basenji",
+          "song": "Heirloom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c3/38/21/c3382106-5923-fb3e-c400-77622d537b8e/mzaf_9361516867827407542.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a1e0b3c37d00e8e0ed689c9fe9ab697c2d02dfe4caca63a137c6402a8be9d63",
+          "approvedInputRecordSha256": "ca719527d1e331c0fae31619f5e0d56d2734725a329c8580c7b405c117118738"
+        }
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": [
+    {
+      "artist": "Trippy Turtle",
+      "song": "Trippy's Theme",
+      "recordingId": "apple_music:892558658",
+      "participants": [
+        "Trippy Turtle"
+      ]
+    },
+    {
+      "artist": "813",
+      "song": "Prpl Drunc",
+      "recordingId": "apple_music:866401163",
+      "participants": [
+        "813"
+      ]
+    },
+    {
+      "artist": "DJ Tameil",
+      "song": "Rude Boy Giddy Up",
+      "recordingId": "apple_music:1745587729",
+      "participants": [
+        "DJ Tameil"
+      ]
+    },
+    {
+      "artist": "DJ Tim Dolla",
+      "song": "Aquafina",
+      "recordingId": "apple_music:1747804813",
+      "participants": [
+        "DJ Tim Dolla"
+      ]
+    },
+    {
+      "artist": "Basenji",
+      "song": "Heirloom",
+      "recordingId": "apple_music:1709046081",
+      "participants": [
+        "Basenji"
+      ]
+    }
+  ],
+  "provenance": {
+    "newSource": "style_depth_reviewed_20261210",
+    "newRecordingIds": [
+      "apple_music:892558658",
+      "apple_music:866401163",
+      "apple_music:1745587729",
+      "apple_music:1747804813",
+      "apple_music:1709046081"
+    ],
+    "proposalSha256": "167911fef297c3329fffca95f2ef6eadf08a42d9a266e53f1c4210d6e18e1fad",
+    "audioReceiptSha256": "3a1e0b3c37d00e8e0ed689c9fe9ab697c2d02dfe4caca63a137c6402a8be9d63",
+    "priorCatalogs": [],
+    "noProviderEquivalenceInferred": true,
+    "tempoUnknown": true,
+    "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability.",
+    "edition": "automatic_variety_20261213",
+    "audioHarnesses": [
+      "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
+    ]
+  }
+}

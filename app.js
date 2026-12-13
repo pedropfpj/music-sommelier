@@ -5007,12 +5007,32 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261210all2042";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261213variety2";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
 const AUTOMATIC_REVIEWED_STYLE_CATALOG_PATHS = Object.fromEntries(
-  ["brazilian_funk", "breakbeat", "breakcore", "dark_experimental", "dark_progressive", "deep_house", "detroit_techno", "drum_and_bass", "dubstep", "ebm", "electro", "experimental_bass", "forest_psy", "frenchcore", "full_on", "full_on_morning", "gabber", "halftime_bass", "hard_techno", "hard_trance", "hardgroove_techno", "hi_tech", "hypnotic_techno", "industrial_techno", "jackin_house", "jungle", "neurofunk", "peak_time_techno", "progressive_psy", "psycore", "raw_techno", "riddim", "schranz", "synthwave", "trance_uplifting", "tribal_techno", "wave"]
+  [
+    "afro_house", "ambient", "ambient_techno", "ballroom_vogue_beats", "bassline", "berlin_school",
+    "big_room_house", "big_room_techno", "brazilian_funk", "breakbeat", "breakcore", "broken_techno",
+    "brostep", "chicago_house", "chillout", "chillstep", "coldwave", "complextro",
+    "dark_experimental", "dark_progressive", "dark_psy", "darkstep", "darksynth", "deconstructed_club",
+    "deep_house", "deep_techno", "detroit_techno", "downtempo", "drum_and_bass", "drumfunk",
+    "dub_techno", "dubstep", "ebm", "edm_trap", "electro", "electronic_dance_pop",
+    "euphoric_hardstyle", "eurodance", "experimental_bass", "footwork_juke", "forest_psy", "freeform",
+    "frenchcore", "full_on", "full_on_morning", "funky_house", "future_garage", "future_house",
+    "futurepop", "gabber", "garage_house", "glitch_hop", "goa_trance", "halftime_bass",
+    "hard_dance", "hard_techno", "hard_trance", "hardcore", "hardgroove_techno", "hardstyle",
+    "hardwave", "hi_nrg", "hi_tech", "hypnotic_techno", "industrial_techno", "jackin_house",
+    "jersey_club", "jungle", "kosmische_musik", "kuduro_eletronico", "liquid_dnb", "melodic_dubstep",
+    "melodic_house", "melodic_techno", "microsound", "minimal_techno", "neurofunk", "nu_skool_breaks",
+    "organic_house", "outrun", "peak_time_techno", "piano_house", "post_dubstep", "progressive_psy",
+    "progressive_trance", "psy_comercial", "psybient", "psycore", "psytrance", "raw_techno",
+    "rawstyle", "retrowave", "reverse_bass", "riddim", "schranz", "slambient",
+    "slap_house", "soulful_house", "synthwave", "tech_house", "terrorcore", "trance_uplifting",
+    "tribal_techno", "trip_hop", "twilight_psy", "uk_bass", "uk_garage", "uk_hardcore",
+    "vocal_trance", "wave"
+  ]
     .map(style => [style, `data/automatic-style-previews/${style}.json`])
 );
 const ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS = {
@@ -5076,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261210all2042";
+const SONIC_APP_BUILD_ID = "20261213variety2";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -21115,12 +21135,14 @@ function sanitizeLabel(label, artistName, songName) {
   return raw;
 }
 
-function labelAllowedForStyle(style, labelName) {
+function labelAllowedForStyle(style, labelName, recording = null) {
   const requiredTerms = STYLE_REQUIRED_LABEL_TERMS[style] || [];
   if (!requiredTerms.length) return true;
   const normalizedLabel = normalize(labelName || "");
-  if (!normalizedLabel) return false;
-  return requiredTerms.some((term) => normalizedLabel.includes(normalize(term)));
+  if (normalizedLabel && requiredTerms.some((term) => normalizedLabel.includes(normalize(term)))) return true;
+  // An exact reviewed web recording carries its own style proof even when its
+  // distributor does not publish a label. Raw catalog rows still need a match.
+  return recording?.style === style && automaticReviewedCatalogStyleMembership(recording);
 }
 
 function textHasForbiddenSignalsForStyle(style, rawText = "") {
@@ -54515,7 +54537,7 @@ function findPrecisionReplacement(
       if (!bpmOk) return false;
     }
     if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
-    if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
+    if (prefs.style && !labelAllowedForStyle(prefs.style, track.label, track)) return false;
     if (!allowKnownFallback && artistSetHasTrackMatch(excludedArtists, track)) return false;
     if (trackBlockedByKnownSignals(track, excludedTrackKeys, excludedTrackTitles)) return false;
     if (prefs.energy && energyDistance(track.energy, prefs.energy) > 2) return false;
@@ -54753,7 +54775,7 @@ function styleScopedEligibleTracks(prefs = {}) {
     if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
     if (prefs.style && reviewedCatalogRecording(track)) return true;
     if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
-    if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
+    if (prefs.style && !labelAllowedForStyle(prefs.style, track.label, track)) return false;
     const bpmValue = Number(track.bpmExact);
     if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
     return true;
@@ -58687,7 +58709,7 @@ function pickInstantSwipeTrack({ sourceTrack = null, positive = true, avoidArtis
     if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
     if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
     if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
-    if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
+    if (prefs.style && !labelAllowedForStyle(prefs.style, track.label, track)) return false;
     const bpmValue = Number(track.bpmExact);
     if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
     if (artistSetHasTrackMatch(blockedArtists, track)) return false;
@@ -59386,7 +59408,7 @@ function fastNegativeFeedbackTrackAllowed(track, prefs, rejectedTrack, { avoidAr
   if (!prefs.style && !trackAllowedByTasteMaturity(track, prefs)) return false;
   if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
   if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
-  if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
+  if (prefs.style && !labelAllowedForStyle(prefs.style, track.label, track)) return false;
   const bpmValue = Number(track.bpmExact);
   if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
 
@@ -59704,7 +59726,7 @@ function interactionFallbackTrackAllowed(
   if (!prefs.style && !allowMatureStyle && !trackAllowedByTasteMaturity(track, prefs)) return false;
   if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
   if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
-  if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
+  if (prefs.style && !labelAllowedForStyle(prefs.style, track.label, track)) return false;
   const bpmValue = Number(track.bpmExact);
   if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
   if (artistSetHasTrackMatch(blockedArtists, track)) return false;
@@ -67334,7 +67356,7 @@ async function pickPlayableReplacementForPrefs(
     if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
     if (prefs.bpm && !trackMatchesBpmPreference(track, prefs.bpm)) return false;
     if (prefs.style && !artistAllowedForStyle(prefs.style, track.artist, track)) return false;
-    if (prefs.style && !labelAllowedForStyle(prefs.style, track.label)) return false;
+    if (prefs.style && !labelAllowedForStyle(prefs.style, track.label, track)) return false;
     if (currentKey && recommendationTrackKey(track) === currentKey) return false;
     if (!trackAllowed(track)) return false;
     if (artistSetHasTrackMatch(hardRecentArtists, track)) return false;
@@ -68041,7 +68063,7 @@ async function generateRecommendationFromPrefs(
     (
       currentRecommendation.style !== prefs.style ||
       !artistAllowedForStyle(prefs.style, currentRecommendation.artist, currentRecommendation) ||
-      !labelAllowedForStyle(prefs.style, currentRecommendation.label) ||
+      !labelAllowedForStyle(prefs.style, currentRecommendation.label, currentRecommendation) ||
       (() => {
         const bpmValue = Number(currentRecommendation.bpmExact);
         return Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue);
@@ -68177,7 +68199,7 @@ async function generateRecommendationFromPrefs(
       recommendationSnapshot.style !== prefs.style ||
       !trackMatchesRequestedSubgenreEvidence(recommendationSnapshot, prefs) ||
       !artistAllowedForStyle(prefs.style, recommendationSnapshot.artist, recommendationSnapshot) ||
-      !labelAllowedForStyle(prefs.style, recommendationSnapshot.label) ||
+      !labelAllowedForStyle(prefs.style, recommendationSnapshot.label, recommendationSnapshot) ||
       (() => {
         const bpmValue = Number(recommendationSnapshot.bpmExact);
         return Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue);

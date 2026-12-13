@@ -3,7 +3,7 @@ import {readFile} from 'node:fs/promises';
 import {createRequire} from 'node:module';
 import {createAppRuntimeTestContext} from './app-runtime-test-harness.mjs';
 import {AUTOMATIC_REVIEWED_CATALOG_SOURCE as sourceTag, AUTOMATIC_REVIEWED_STYLE_SOURCES, REVIEWED_RUNTIME_SOURCES, CATALOG_RUNTIME_SOURCE_FILES, REVIEWED_DEPTH_SOURCES, REVIEWED_PLAYBACK_RECOVERY_SOURCES} from './catalog-runtime-sources.mjs';
-import {compactRow, mergeRows, runtimeCoreTracksForStyle} from './build-runtime-catalog.mjs';
+import {compactRow, mergeRows, runtimeCoreTracksForStyle, runtimeRowKey} from './build-runtime-catalog.mjs';
 
 const discovery = createRequire(import.meta.url)('../discovery-experience.js');
 const sourcePath = process.argv.find(arg => arg.startsWith('--app-source='))?.slice('--app-source='.length);
@@ -57,7 +57,8 @@ for (const [file, style] of AUTOMATIC_REVIEWED_STYLE_SOURCES) {
   const preexistingGlobalTitleMultiplicity = [];
   c.mergeExternalDatasetRows(loaded, `dataset_local_runtime_${style}`);
   const scoped = c.styleScopedEligibleTracks({style, bpm: ''});
-  const boundDirect = scoped.filter(track => c.reviewedCatalogRecording(track)?.requiredTags.includes(sourceTag) && c.trackHasAutomaticDiscoveryPreview(track));
+  const automatic = scoped.filter(track => c.trackHasAutomaticDiscoveryPreview(track));
+  const boundDirect = automatic.filter(track => c.reviewedCatalogRecording(track)?.requiredTags.includes(sourceTag));
   for (const {row, proof} of incoming) {
     assert.equal(c.reviewedCatalogRowMatches(row, proof), true, row.recording_id);
     assert.ok(proof.requiredTags.includes(sourceTag)); assert.ok(row.source_tags.split(';').includes('audio_browser_verified'));
@@ -90,6 +91,10 @@ for (const [file, style] of AUTOMATIC_REVIEWED_STYLE_SOURCES) {
         rows: previousRows.map(([prior]) => ({style: prior.style, source: prior.source || null, recordingIds: [...c.catalogTrackRecordingIds(prior)]}))});
     }
     const atomic = compactRow(row, file), stale = {...atomic, source: 'legacy_unreviewed', recording_id: 'apple_music:1', preview_url: '', bpm: '999', source_tags: '', bandcamp_track_id: '1'};
+    if (proof.requiredTags.includes('independent_preview_edition')) {
+      assert.notEqual(runtimeRowKey(atomic), runtimeRowKey(stale), 'The web edition must not replace a legacy source for the same title');
+      assert.notEqual(runtimeRowKey(atomic), runtimeRowKey({...atomic, recording_id: 'apple_music:1'}));
+    }
     assert.deepEqual(mergeRows(stale, atomic), atomic); assert.deepEqual(mergeRows(atomic, stale), atomic);
     assert.ok(runtimeCoreTracksForStyle(style, [atomic, stale]).every(value => value.source !== sourceTag), 'Web-only reviewed recordings cannot enter startup/native core');
     for (const field of ['artist', 'song', 'recording_id', 'source_url', 'preview_url', 'genre_evidence_url']) {
@@ -103,13 +108,26 @@ for (const [file, style] of AUTOMATIC_REVIEWED_STYLE_SOURCES) {
   for (const name of ['context', 'energy', 'bpm', 'vocals']) c[name + 'El'] = {value: ''};
   c.lastPrefs = {style, bpm: '', context: '', energy: '', vocals: ''}; c.swipeUserAnchoredStyle = style;
   const anchor = boundDirect[0]; c.currentRecommendation = anchor;
+  if (style === 'slambient') {
+    const unlistedLabel = anchor.label;
+    assert.equal(c.labelAllowedForStyle(style, unlistedLabel), false, 'The raw label alone does not identify Slambient');
+    assert.equal(c.labelAllowedForStyle(style, unlistedLabel, anchor), true, 'The approved recording itself has exact Slambient evidence');
+    assert.equal(c.labelAllowedForStyle(style, unlistedLabel, {...anchor, song: anchor.song + ' (unverified edition)'}), false,
+      'A recording with a changed title cannot inherit the label exception');
+    assert.equal(c.labelAllowedForStyle(style, unlistedLabel, {...anchor, style: 'ambient'}), false,
+      'The bound style cannot be used as evidence for another style');
+  }
   for (const positive of [true, false]) {
     const next = c.pickInstantSwipeTrack({sourceTrack: anchor, positive});
     assert.ok(next, `${style}: actual fast ${positive ? 'like' : 'pass'} selector must accept bound unknown-BPM audio without a BPM filter`);
     assert.equal(next.track.style, style); assert.notEqual(c.recommendationTrackKey(next.track), c.recommendationTrackKey(anchor));
     assert.equal(c.trackHasAutomaticDiscoveryPreview(next.track), true);
     c.lastPrefs.bpm = '125-145'; c.bpmEl.value = '125-145';
-    assert.equal(c.pickInstantSwipeTrack({sourceTrack: anchor, positive}), null, 'An explicit BPM filter still rejects unknown-BPM recordings');
+    const filtered = c.pickInstantSwipeTrack({sourceTrack: anchor, positive});
+    if (filtered) {
+      assert.ok(automatic.includes(filtered.track) && !boundDirect.includes(filtered.track));
+      assert.ok(c.trackMatchesBpmPreference(filtered.track, '125-145'), 'Only a preexisting track with matching tempo may survive the filter');
+    }
     c.lastPrefs.bpm = ''; c.bpmEl.value = '';
   }
   const heardIds = new Set(), heardArtists = new Set(), delivered = [];
@@ -119,7 +137,8 @@ for (const [file, style] of AUTOMATIC_REVIEWED_STYLE_SOURCES) {
     assert.ok(ids.length && !ids.some(id => heardIds.has(id)), 'No recording repeat across independent editions');
     assert.ok(!artists.some(artist => heardArtists.has(artist)), 'No artist/participant repeat after real delivery bookkeeping');
     ids.forEach(id => heardIds.add(id)); artists.forEach(artist => heardArtists.add(artist));
-    delivered.push(ids[0]); assert.ok(delivered.length <= boundDirect.length, 'Finite automatic pool must exhaust');
+    assert.ok(automatic.includes(selected), style + ': delivery must come from the eligible automatic pool');
+    delivered.push(ids[0]); assert.ok(delivered.length <= automatic.length, style + ': finite automatic pool must exhaust');
     c.currentRecommendation = selected; c.registerRecommendationDelivery(selected, c.lastPrefs);
     const next = c.pickInstantSwipeTrack({sourceTrack: selected, positive: delivered.length % 2 === 1});
     selected = next?.track || null;
