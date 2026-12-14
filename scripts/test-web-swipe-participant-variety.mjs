@@ -57,6 +57,25 @@ test("a guest billed in the title is excluded in both directions, also after rel
   assert.equal(later.trackBlockedByKnownSignals(solo), false);
 });
 
+test("a restored Apple title blocks its guest in either direction and after reload", async () => {
+  const storage = new Map();
+  const app = webGuest(storage);
+  const rows = await data("data/runtime-catalog-v1/styles/electro_house.json");
+  app.mergeExternalDatasetRows(rows, "dataset_local_runtime_electro_house");
+  const track = app.catalogTracksForStyle("electro_house").find(t => t.artist === "Zedd" && t.song === "Clarity");
+  assert.equal(track?.catalogMetadata?.recording_title, "Clarity (feat. Foxes)");
+  const solo = { artist: "Foxes", song: "Youth" };
+  assert.ok(app.reviewedCatalogArtistKeys(track).has("foxes"));
+  assert.ok(app.recommendationArtistBlockedForPresentation(track, solo));
+  assert.ok(app.recommendationArtistBlockedForPresentation(solo, track));
+  app.rememberAnonymousExposure(track);
+  const later = webGuest(storage);
+  assert.ok(later.artistSetHasTrackMatch(later.buildGlobalArtistExclusionSet(), solo));
+  const keys = app.reviewedCatalogArtistKeys({ artist: "Lead", song: "Song (feat. Aiko)",
+    catalogMetadata: { recording_title: "Song [feat. Nila & Arco] (Luna Remix)" } });
+  assert.ok(keys.has("aiko") && keys.has("nila") && keys.has("arco") && !keys.has("luna"));
+});
+
 test("explicit ft. and featuring credits count without treating remixes as artist lists", () => {
   const app = webGuest();
   const keys = song => app.reviewedCatalogArtistKeys({ artist: "Lead", song });

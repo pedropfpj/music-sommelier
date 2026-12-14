@@ -5007,7 +5007,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage4";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage5";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
@@ -5097,7 +5097,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214coverage4";
+const SONIC_APP_BUILD_ID = "20261214coverage5";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19520,12 +19520,17 @@ function reviewedCatalogArtistKeys(track) {
     if (guest) addArtistKeysToSet(keys, guest);
   }
   const proof = reviewedCatalogRecording(track);
-  const title = String(track?.song || "");
-  // A guest credited by name in the title also participates in the recording.
+  const originalTitle = String(track?.song || "");
+  const providerTitle = String(track?.catalogMetadata?.recording_title || "");
+  // A guest credited by name in either title also participates in the recording.
   // Do not infer performers from arbitrary remix or edition text.
-  if (!proof && (!/\b(?:feat(?:uring)?|ft)\b/i.test(title) || !isWebVisualRefreshEnabled())) return keys;
-  const featured = [...title.matchAll(/(?:[(\[]\s*|\s+)(?:feat(?:uring)?|ft)\.?\s+([^()[\]]+)/gi)]
-    .map(match => match[1].trim());
+  const namedGuest = /\b(?:feat(?:uring)?|ft)\b/i;
+  if (!proof && ((!namedGuest.test(originalTitle) && !namedGuest.test(providerTitle || "")) ||
+      !isWebVisualRefreshEnabled())) return keys;
+  const titles = providerTitle && providerTitle !== originalTitle ? [originalTitle, providerTitle] : [originalTitle];
+  const featured = titles.flatMap(title =>
+    [...title.matchAll(/(?:[(\[]\s*|\s+)(?:feat(?:uring)?|ft)\.?\s+([^()[\]]+)/gi)]
+      .map(match => match[1].trim()));
   if (!proof) {
     for (const name of featured) addArtistKeysToSet(keys, name);
     return keys;

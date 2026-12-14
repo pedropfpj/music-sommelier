@@ -447,7 +447,14 @@ export async function buildRuntimeCatalog() {
     if (singleTitleDigest) fixed.apple_single_title_review = singleTitleDigest;
     delete fixed.deezer_track_id;
     if (repair.genre) fixed.album_keywords = repair.genre;
-    if (repair.proof.collaboration) fixed.recording_credit = repair.proof.collaboration.fullCredit;
+    if (repair.proof.collaboration) {
+      fixed.recording_credit = repair.proof.collaboration.fullCredit;
+      // Keep the original history key, but expose guests missing from the
+      // legacy title to both the player and the swipe's artist exclusions.
+      if (repair.proof.song !== original.song && /\b(?:feat(?:uring)?|ft)\.?\s/i.test(repair.proof.song)) {
+        fixed.recording_title = repair.proof.song;
+      }
+    }
     if (repair.proof.edition?.fullCredit) fixed.recording_credit = repair.proof.edition.fullCredit;
     if (repair.proof.edition?.guest) fixed.recording_credit = original.artist + " feat. " + repair.proof.edition.guest;
     if (repair.proof.selection === "legacy_full_title_exact_album") {

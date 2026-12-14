@@ -74,6 +74,27 @@ test('the audio receipt must belong to this exact provider recording and advance
   ]) assert.throws(() => validateAppleBinding(row, { ...result, ...change }));
   assert.throws(() => validateAppleBinding({ ...row, recording_id: 'bandcamp:45' }, result));
 });
+test('an unbound Apple preview can only be refreshed for its original recording', () => {
+  const source_url = 'https://music.apple.com/us/album/track/10?i=12';
+  const existing = { ...row, source_url, preview_url: url.replace('test', 'earlier') };
+  const original = { selection: 'original_apple_recording', candidate: { ...candidate, trackViewUrl: source_url } };
+  const evidence = { ...receipt(), recordingUrl: source_url };
+  const binding = verifiedAppleBinding(existing, original, evidence);
+  const legacy = { ...existing, preview_url: url.replace('AudioPreview121/test', 'Music/f6/2e/ee/mzm.example.aac.p') };
+  assert.equal(verifiedAppleBinding(legacy, original, evidence).previewUrl, url);
+  assert.throws(() => verifiedAppleBinding({ ...legacy, preview_url: legacy.preview_url.replace('/f6/', '/bad/') }, original, evidence));
+  assert.equal(binding.previewUrl, url);
+  assert.equal(binding.id, '12');
+  for (const changes of [
+    { source_url: source_url.replace('i=12', 'i=22') }, { source_url: '' },
+    { preview_url: url }, { recording_id: 'apple_music:12' }, { duration_sec: '180' }
+  ]) assert.throws(() => validateAppleBinding({ ...existing, ...changes }, binding));
+  assert.throws(() => verifiedAppleBinding(existing, { ...original, selection: 'single_exact_provider_match' }, evidence));
+  const other = source_url.replace('i=12', 'i=22');
+  assert.throws(() => verifiedAppleBinding({ ...existing, source_url: other },
+    { ...original, candidate: { ...original.candidate, trackViewUrl: other } }, { ...evidence, recordingUrl: other }));
+});
+
 test('all published bindings have verified provider URLs and preserve the bundled catalog', () => {
   const manifest = catalog('manifest.json');
   assert.equal(Object.keys(manifest.styles).length, 204);

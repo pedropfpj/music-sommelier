@@ -74,6 +74,7 @@ const ctx = {
   catalog: [], CURATED_FRIENDLY_OPENING_TRACKS: [],
   registerSeenArtist() {}, rememberRecentlyPresentedArtist() {}, rememberRecentlyPresentedLabel() {}, saveProgress() {}, clearRecommendationRecovery() {},
   reviewedCatalogRecording: () => null,
+  isWebVisualRefreshEnabled: () => true, seenArtistsMemory: new Set(),
   anonymousTrackWasRecentlyExposed: () => false,
   trackFromRecommendationKey: () => null, normalizeInlineText: value => String(value || '').trim(),
   musicUniverseOfTrack: () => 'electronic', firstSafeExternalUrl: () => '',
@@ -84,7 +85,7 @@ const names = ['webGenreStyle', 'normalize', 'normalizeTitle', 'strictTitleMatch
   'recordingIdentityKeys', 'rememberRecordingIdentity', 'migrateExplicitKnownTrackTitles',
   'trackMatchesKnownTitle', 'trackBlockedByKnownSignals', 'markRecommendationPresented',
   'likedTrackKeyFromEntry', 'tempoAffinityExactBpm', 'likedTrackHistoryEntry', 'canonicalArtistIdentity', 'artistMatchKey',
-  'artistCreditComponents', 'artistMatchingKeys', 'addArtistKeysToSet', 'artistSetHasMatch',
+  'artistCreditComponents', 'artistMatchingKeys', 'addArtistKeysToSet', 'artistSetHasMatch', 'reviewedCatalogArtistKeys',
   'artistsShareIdentity', 'parseKnownArtists'];
 // Load the actual provider-key dependency when testing the newer history code;
 // keeping this conditional also permits comparisons with the frozen baseline.
@@ -111,7 +112,8 @@ assert.deepEqual(Array.from(ctx.migrateExplicitKnownTrackTitles({recordingIdenti
 assert.deepEqual(Array.from(ctx.migrateExplicitKnownTrackTitles({knownTrackTitlesMemory: ['eclipse'], likedTrackHistory: [heard]})), []);
 
 const original = {artist: 'Recording Test', song: 'Original', isrc: 'GB-ABC-24-00001'};
-ctx.markRecommendationPresented(original);
+ctx.markRecommendationPresented({ ...original, catalogMetadata: { recording_title: 'Original (feat. Guest Singer)' } });
+assert.ok(ctx.seenArtistsMemory.has(ctx.artistMatchKey('Guest Singer')), 'Provider-only guests join the presented artist history');
 assert.equal(ctx.trackBlockedByKnownSignals({...original, song: 'Original (Reissue)', isrc: 'GBABC2400001'}), true);
 assert.equal(ctx.trackBlockedByKnownSignals({...original, song: 'Original (Remix)', isrc: 'GBABC2400002'}), false, 'Distinct remixes are not guessed to be the same recording');
 const persisted = JSON.parse(JSON.stringify({tracks: [...ctx.seenTrackKeysMemory], recordings: [...ctx.seenRecordingIdsMemory]}));

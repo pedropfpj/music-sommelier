@@ -41,7 +41,22 @@ function withheld(row, id) {
 export function validateAppleBinding(row, binding) {
   const { id, artistId, recordingUrl, previewUrl, artwork, durationSeconds, proof } = binding;
   assert.ok(row && key(row) === key(binding) && row.duration_sec > 0, 'Missing existing track');
-  assert.ok(!row.recording_id && !/^https:\/\/audio-ssl\./.test(row.preview_url || ''), 'Preserve existing audio');
+  assert.ok(!row.recording_id, 'Preserve existing recording identity');
+  // Some early imports have an Apple URL but no binding for automatic playback.
+  // Only the original Apple edition may refresh its own CDN address.
+  if (proof.selection === 'original_apple_recording') {
+    // The oldest imported links used the Music/xx/xx/xx/ path. A replacement
+    // must still be a verified AudioPreview URL for the same recording below.
+    assert.match(row.preview_url || '', /^https:\/\/audio-ssl\.itunes\.apple\.com\/itunes-assets\/(?:AudioPreview\d+\/[A-Za-z0-9_./-]+|Music\/(?:[0-9a-f]{2}\/){3}mzm\.[a-z0-9]+\.aac\.p)\.m4a$/);
+    assert.equal(proof.originalPreviewSha256, sha(row.preview_url));
+    assert.equal(row.source_url, recordingUrl);
+    const source = new URL(recordingUrl);
+    assert.equal(source.origin, 'https://music.apple.com');
+    assert.equal(source.searchParams.get('i'), id);
+    assert.ok(!proof.collaboration && !proof.edition && !proof.pcmReview && !proof.copies);
+  } else {
+    assert.ok(!proof.originalPreviewSha256 && !/^https:\/\/audio-ssl\./.test(row.preview_url || ''), 'Preserve existing audio');
+  }
   assert.ok(!binding.creditedArtist && !binding.creditedSong && !binding.reviewedExactEdition && binding.bpm === undefined);
   assert.ok(binding.provider === 'apple_music' && /^[1-9]\d*$/.test(id) && /^[1-9]\d*$/.test(artistId));
   assert.ok(!withheld(row, id), 'Unconfirmed recording or artist');
@@ -88,7 +103,8 @@ export function validateAppleBinding(row, binding) {
     kind: 'song', trackId: id, trackViewUrl: recordingUrl, previewUrl, artworkUrl100: artwork,
     artistName: proof.artist, trackName: proof.song, trackTimeMillis: durationSeconds * 1000
   }]);
-  assert.ok(result.candidate && (extra || fullTitle || edition || proof.copies || proof.pcmReview || selections.has(proof.selection)), 'Unbound edition or changed artist/title/duration');
+  assert.ok(result.candidate && (extra || fullTitle || edition || proof.copies || proof.pcmReview ||
+    proof.selection === 'original_apple_recording' || selections.has(proof.selection)), 'Unbound edition or changed artist/title/duration');
   if (fullTitle || proof.selection === 'exact_known_release_name_and_duration') {
     assert.ok(proof.album && proof.album === legacyEvidence(row)?.album && normalize(proof.album) === normalize(proof.collection), 'Unbound release');
   }
@@ -123,6 +139,7 @@ export function verifiedAppleBinding(row, result, receipt, album) {
     durationSeconds: track.trackTimeMillis / 1000, artwork: track.artworkUrl100, genre: track.primaryGenreName,
     proof: {
       artist: track.artistName, song: track.trackName, selection: result.selection,
+      ...(result.selection === 'original_apple_recording' && { originalPreviewSha256: sha(row.preview_url) }),
       ...(result.evidence && { collaboration: result.evidence }),
       ...(result.edition && { edition: result.edition }),
       ...(result.pcmReview && { pcmReview: result.pcmReview }),
