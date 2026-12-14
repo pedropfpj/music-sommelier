@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe23";
+const SONIC_APP_BUILD_ID = "20261214swipe24";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -60568,9 +60568,11 @@ function showSwipeGlideReaction(element, direction, gesture) {
   reaction.style.left = gesture.artCenter.x + "px";
   reaction.style.top = gesture.artCenter.y + "px";
   const remove = () => reaction.remove();
-  reaction.addEventListener("animationend", remove, { once: true });
+  // Fade only after the departing card releases its slot. The hard limit
+  // is cleanup for hidden pages, independent of the feedback deadline.
+  reaction.addEventListener("transitionend", remove, { once: true });
   reaction.addEventListener("animationcancel", remove, { once: true });
-  window.setTimeout(remove, 650);
+  window.setTimeout(remove, 1400);
   element.before(reaction);
 }
 
