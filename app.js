@@ -10862,6 +10862,7 @@ let recentDjRecommendationKeys = [];
 let djRecommendationHistory = [];
 let previewReliabilityByStyle = new Map();
 let suggestionQueueTracks = [];
+let suggestionQueueArtistStyleMatches = null;
 let suggestionQueueContextKey = "";
 const prewarmedSwipeAudioByTrack = new Map();
 const prewarmedSwipeTrackKeys = new Set();
@@ -21768,6 +21769,7 @@ function isArtistMatch(candidateName, seedName) {
   const seedCanonical = canonicalArtistIdentity(seedName || "");
   if (!candidate || !seed) return false;
   if (candidate === seed || candidateCanonical === seedCanonical) return true;
+  if (!candidate.startsWith(seed) && (!seedCanonical || !candidateCanonical.startsWith(seedCanonical))) return false;
 
   const seedEscaped = escapeRegex(seed);
   const seedCanonicalEscaped = seedCanonical ? escapeRegex(seedCanonical) : "";
@@ -21787,8 +21789,11 @@ function allowedStylesForArtist(artistName) {
   const canonicalArtist = canonicalArtistIdentity(artistName || "");
   const canonicalExact = canonicalArtist ? ARTIST_STYLE_OVERRIDES[canonicalArtist] : null;
   if (canonicalExact?.length) return canonicalExact;
+  if (suggestionQueueArtistStyleMatches?.has(normalizedArtist)) return suggestionQueueArtistStyleMatches.get(normalizedArtist);
   const aliasKey = Object.keys(ARTIST_STYLE_OVERRIDES).find((key) => isArtistMatch(normalizedArtist, key));
-  return aliasKey ? ARTIST_STYLE_OVERRIDES[aliasKey] : [];
+  const styles = aliasKey ? ARTIST_STYLE_OVERRIDES[aliasKey] : [];
+  suggestionQueueArtistStyleMatches?.set(normalizedArtist, styles);
+  return styles;
 }
 
 function resolveProfileArtistCandidateStyle(artistName = "", rawStyle = "", targetStyles = [], sourceLabel = "") {
@@ -54828,6 +54833,18 @@ function styleScopedEligibleTracks(prefs = {}) {
 }
 
 function buildSuggestionQueueFromPrefs(prefs = {}, anchorTrack = null) {
+  // Eligibility, scoring and diversity all consult the same overrides during
+  // this synchronous pass. Dataset imports can change them between passes.
+  const previousMatches = suggestionQueueArtistStyleMatches;
+  suggestionQueueArtistStyleMatches = new Map();
+  try {
+    return rankSuggestionQueue(prefs, anchorTrack);
+  } finally {
+    suggestionQueueArtistStyleMatches = previousMatches;
+  }
+}
+
+function rankSuggestionQueue(prefs, anchorTrack) {
   prefs = normalizeRecommendationPrefs(prefs);
   const knownUnion = buildGlobalArtistExclusionSet();
   const knownTrackSignals = buildGlobalTrackExclusionSet();
@@ -57272,6 +57289,7 @@ function handleDjSwipeKeyboard(event) {
 }
 
 function refreshSuggestionQueue(prefs = lastPrefs, anchorTrack = currentRecommendation) {
+  fastSuggestionQueueRefreshToken += 1;
   if (!prefs || !anchorTrack) {
     suggestionQueueTracks = [];
     suggestionQueueContextKey = "";
@@ -57415,12 +57433,22 @@ function scheduleSuggestionQueueRefresh(prefs = lastPrefs, anchorTrack = current
   const contextKey = recommendationContextKey(prefs);
   const anchorKey = recommendationTrackKey(anchorTrack);
   const token = ++fastSuggestionQueueRefreshToken;
-  schedulePostBootIdleTask(() => {
+  const refresh = () => {
     if (token !== fastSuggestionQueueRefreshToken) return;
     if (!lastPrefs || recommendationContextKey(lastPrefs) !== contextKey) return;
-    if (!currentRecommendation || recommendationTrackKey(currentRecommendation) !== anchorKey) return;
+    if (currentRecommendation !== anchorTrack || recommendationTrackKey(currentRecommendation) !== anchorKey) return;
+    const motions = swipeAnimationCompletions();
+    if (motions.length) {
+      void Promise.allSettled(motions).then(() => schedulePostBootIdleTask(refresh));
+      return;
+    }
+    if (swipeDragState) {
+      schedulePostBootIdleTask(refresh, { delayMs: 120 });
+      return;
+    }
     refreshSuggestionQueue(prefs, anchorTrack);
-  }, { delayMs, timeoutMs: 2200 });
+  };
+  schedulePostBootIdleTask(refresh, { delayMs, timeoutMs: 2200 });
 }
 
 function markRecommendationPresented(track) {
@@ -58006,6 +58034,13 @@ function cancelSwipeVisualMotion(element) {
   if (!motion) return;
   swipeVisualMotions.delete(element);
   try { motion.cancel(); } catch (_) {}
+}
+
+function swipeAnimationCompletions() {
+  const motions = [...swipeVisualGhosts].map(({ animation }) => animation.finished);
+  const entry = swipeVisualMotions.get(topSwipeCard);
+  if (entry) motions.push(entry.finished);
+  return motions;
 }
 
 function clearSwipeVisualGhosts() {
@@ -60455,10 +60490,7 @@ function scheduleRecommendationDetailRender(track, prefs, afterWebSwipe = false)
     // Start missing artwork immediately. Secondary panels can wait until the
     // outgoing card and the incoming card have both finished or been canceled.
     void hydrateTrackCoverArt(track);
-    const motions = [...swipeVisualGhosts].map(({ animation }) => animation.finished);
-    const entry = swipeVisualMotions.get(topSwipeCard);
-    if (entry) motions.push(entry.finished);
-    void Promise.allSettled(motions).then(() => schedulePostBootIdleTask(run));
+    void Promise.allSettled(swipeAnimationCompletions()).then(() => schedulePostBootIdleTask(run));
     return;
   }
   window.requestAnimationFrame(() => {
@@ -69396,9 +69428,7 @@ function bindPreferenceAutosave() {
       }
       updateWeightLabels();
       savePreferences();
-      suggestionQueueTracks = [];
-      suggestionQueueContextKey = "";
-      renderSuggestionQueue(null);
+      refreshSuggestionQueue(null);
       if (control === knownArtistsEl) updateStats();
       if ([styleEl, contextEl, energyEl, bpmEl, vocalsEl].includes(control)) setActiveSmartPreset("");
       if (control === styleEl) {
@@ -69414,9 +69444,7 @@ function bindPreferenceAutosave() {
       if (control === styleEl) swipeUserAnchoredStyle = selectableSwipeStyle(styleEl?.value || "");
       updateWeightLabels();
       savePreferences();
-      suggestionQueueTracks = [];
-      suggestionQueueContextKey = "";
-      renderSuggestionQueue(null);
+      refreshSuggestionQueue(null);
       if (control === knownArtistsEl) updateStats();
       if ([styleEl, contextEl, energyEl, bpmEl, vocalsEl].includes(control)) setActiveSmartPreset("");
       if (control === styleEl) {

@@ -46,6 +46,49 @@ function activationFixture(selectedTrack, ctx, currentTrack, prefs = { style: "h
   return { deliveries, renders };
 }
 
+await check("A background queue refresh waits for dragging and motion, and rechecks its anchor", async () => {
+  for (const replacement of ["none", "next track", "other edition"]) {
+    const { ctx, first, second } = fixture();
+    const jobs = [], refreshed = [];
+    ctx.currentRecommendation = first;
+    ctx.lastPrefs = { style: "house" };
+    ctx.schedulePostBootIdleTask = fn => jobs.push(fn);
+    ctx.refreshSuggestionQueue = (_prefs, track) => refreshed.push(track);
+    ctx.swipeDragState = { pointerId: 1 };
+    ctx.scheduleSuggestionQueueRefresh(ctx.lastPrefs, first);
+    jobs.shift()();
+    assert.equal(refreshed.length, 0);
+    ctx.swipeDragState = null;
+    let cancel;
+    const motion = { animation: { finished: new Promise((_, reject) => { cancel = reject; }) } };
+    ctx.swipeVisualGhosts.add(motion);
+    jobs.shift()();
+    assert.equal(jobs.length, 0, "A live animation owns the next callback");
+    if (replacement === "next track") ctx.currentRecommendation = second;
+    if (replacement === "other edition") ctx.currentRecommendation = { ...first, isrc: "USABC2600022" };
+    ctx.swipeVisualGhosts.delete(motion);
+    cancel(new Error("Gesture canceled"));
+    await new Promise(resolve => setImmediate(resolve));
+    jobs.shift()();
+    assert.deepEqual(refreshed, replacement === "none" ? [first] : []);
+  }
+});
+
+await check("Refreshing the queue immediately supersedes a pending refresh for the same card", () => {
+  const { ctx, first } = fixture();
+  const jobs = [];
+  let builds = 0;
+  ctx.currentRecommendation = first;
+  ctx.lastPrefs = { style: "house" };
+  ctx.schedulePostBootIdleTask = fn => jobs.push(fn);
+  ctx.buildSuggestionQueueFromPrefs = () => { builds++; return [first]; };
+  ctx.renderSuggestionQueue = ctx.prewarmSuggestionQueue = () => {};
+  ctx.scheduleSuggestionQueueRefresh(ctx.lastPrefs, first);
+  ctx.refreshSuggestionQueue(ctx.lastPrefs, first);
+  jobs.shift()();
+  assert.equal(builds, 1);
+});
+
 await check("A scarce queue keeps its anchor without recycling heard recordings", () => {
   const { ctx, first, second } = fixture();
   ctx.seenTrackKeysMemory.add(ctx.recommendationTrackKey(first));
@@ -159,6 +202,30 @@ for (const boundary of ["initial preview", "replacement search", "replacement pr
     assert.equal(renders.length, renderedBeforeSwitch);
   });
 }
+
+await check("Queue ranking preserves ordering and scopes artist overrides to the current pass", () => {
+  const { ctx, first } = fixture();
+  const prefs = { style: "house" };
+  const keys = tracks => Array.from(tracks, track => ctx.recommendationTrackKey(track));
+  assert.deepEqual(keys(ctx.buildSuggestionQueueFromPrefs(prefs, first)), keys(ctx.rankSuggestionQueue(prefs, first)));
+
+  const name = "Queue fixture artist and Duo";
+  const styles = [];
+  ctx.styleScopedEligibleTracks = () => {
+    styles.push([...ctx.allowedStylesForArtist(name)]);
+    return [];
+  };
+  ctx.buildSuggestionQueueFromPrefs(prefs);
+  ctx.ARTIST_STYLE_OVERRIDES["queue fixture artist"] = ["house"];
+  ctx.buildSuggestionQueueFromPrefs(prefs);
+  assert.deepEqual(styles, [[], ["house"]], "An import between rankings must invalidate a previous alias miss");
+  ctx.styleScopedEligibleTracks = () => { throw new Error("ranking interrupted"); };
+  assert.throws(() => ctx.buildSuggestionQueueFromPrefs(prefs), /ranking interrupted/);
+  assert.equal(ctx.suggestionQueueArtistStyleMatches, null);
+  assert.equal(ctx.isArtistMatch("Alpha & Duo", "Alpha (project)"), true, "A canonical prefix can match when the raw prefix does not");
+  assert.equal(ctx.isArtistMatch("Alphafeat Duo", "Alpha"), true, "The existing joiner permits no preceding space");
+  assert.equal(ctx.isArtistMatch("AlphaBeta and Duo", "Alpha"), false);
+});
 
 assert.equal(failures.length, 0, failures.join("\n"));
 console.log("Suggestion queue passed: no automatic track/artist recycling, collaborator and recording deduplication, stale-card safety, fresh activation.");
