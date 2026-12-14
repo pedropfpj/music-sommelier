@@ -274,3 +274,28 @@ test("an active guest deck refills from the core when all starter clips were alr
   assert.equal(JSON.stringify(c.readAnonymousExposureLedger()), history);
   assert.equal(c.likedTrackHistory.length + c.dislikedTrackHistory.length, 0);
 });
+
+test("the full catalog timers wait while the active deck is low and resume outside discovery", () => {
+  const { c, step, tasks } = fixture();
+  c.window.clearTimeout = () => {};
+  c.window.requestIdleCallback = fn => fn();
+  c.searchOverlay = null;
+  c.preparedSwipeTracks = [];
+  let fullImports = 0, maintenance = 0;
+  c.hydrateExternalDatasetPackInBackground = async () => { fullImports++; };
+  c.sanitizeCatalogByStyleRules = () => { maintenance++; };
+  c.normalizeTrustedSlambientCatalog = c.purgeDynamicMismatches = c.dedupeCatalogByTrackKey = c.saveDynamicCatalogCache = () => {};
+  c.scheduleExternalDatasetWarmup();
+  c.scheduleCatalogMaintenance();
+  step();
+  step();
+  assert.equal(fullImports, 0);
+  assert.equal(maintenance, 0);
+  assert.equal(tasks.length, 2);
+  c.currentActiveAppTabName = () => "library";
+  step();
+  step();
+  assert.equal(fullImports, 1);
+  assert.equal(maintenance, 1);
+  assert.equal(tasks.length, 0);
+});

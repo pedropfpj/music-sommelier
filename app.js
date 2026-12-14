@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe15";
+const SONIC_APP_BUILD_ID = "20261214swipe16";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19966,6 +19966,14 @@ async function replenishWebOpeningCatalog(source = null) {
   return pending;
 }
 
+// The active web deck replenishes in small batches. A short or empty queue
+// must not trigger a full catalog scan in the middle of a listening session.
+// User-initiated style and BPM loads use their own paths.
+function deferFullCatalogWork() {
+  return isWebVisualRefreshEnabled() && currentActiveAppTabName() === "discover" &&
+    Boolean(currentRecommendation || firstRecommendationBusy || swipeVisualGhosts.size || swipeVisualMotions.has(topSwipeCard));
+}
+
 function scheduleExternalDatasetWarmup(delayMs = BACKGROUND_CATALOG_WARMUP_DELAY_MS) {
   if (externalDatasetImportDone || externalDatasetImportStarted || externalDatasetImportPromise) return;
   const start = () => {
@@ -19979,10 +19987,7 @@ function scheduleExternalDatasetWarmup(delayMs = BACKGROUND_CATALOG_WARMUP_DELAY
       scheduleExternalDatasetWarmup(ACTIVE_DISCOVERY_WARMUP_RETRY_MS);
       return;
     }
-    // A full core merge is expensive. Defer speculative work while the user
-    // already has enough prepared cards on the active discovery surface.
-    if (isWebVisualRefreshEnabled() && currentRecommendation && currentActiveAppTabName() === "discover" &&
-        (preparedSwipeTracks.length >= 6 || swipeVisualGhosts.size || swipeVisualMotions.has(topSwipeCard))) {
+    if (deferFullCatalogWork()) {
       scheduleExternalDatasetWarmup(BACKGROUND_CATALOG_WARMUP_DELAY_MS);
       return;
     }
@@ -20003,6 +20008,10 @@ function scheduleCatalogMaintenance(delayMs = BACKGROUND_CATALOG_WARMUP_DELAY_MS
   catalogMaintenanceTimer = window.setTimeout(() => {
     const run = () => {
       if (catalogMaintenanceDone) return;
+      if (deferFullCatalogWork()) {
+        scheduleCatalogMaintenance(BACKGROUND_CATALOG_WARMUP_DELAY_MS);
+        return;
+      }
       if (
         recommendationRunBusy ||
         swipeFeedbackBusy ||
