@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe8";
+const SONIC_APP_BUILD_ID = "20261214swipe9";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -58694,11 +58694,11 @@ function swipeThresholds(element) {
   };
 }
 
-function swipeGestureDecision(element, dx = 0, dy = 0, elapsedMs = 0, allowFlick = true) {
+function swipeGestureDecision(element, dx = 0, dy = 0, elapsedMs = 0, allowFlick = true, releaseVelocity = null) {
   const thresholds = swipeThresholds(element);
   const absX = Math.abs(dx);
   const absY = Math.abs(dy);
-  const velocity = elapsedMs > 0 ? absX / elapsedMs : 0;
+  const velocity = Number.isFinite(releaseVelocity) ? releaseVelocity : elapsedMs > 0 ? absX / elapsedMs : 0;
   const isMostlyHorizontal = absX >= 34 && absX > absY * 1.12;
   const isRelease = isMostlyHorizontal && absX >= thresholds.release;
   const isFlick = allowFlick && isMostlyHorizontal && absX >= 42 && velocity >= 0.55;
@@ -58738,7 +58738,7 @@ function setSwipeDragVisual(dx = 0, element = swipeDragState?.element || swipeTr
   element.style.setProperty("--swipe-pass-opacity", String(Math.max(0, -progress)));
   element.classList.toggle("is-like", progress > 0.16);
   element.classList.toggle("is-pass", progress < -0.16);
-  element.classList.toggle("is-ready", decision.readiness >= 0.95);
+  element.classList.toggle("is-ready", decision.readiness >= 1);
 }
 
 function swipeAdaptiveNextMessage(plan, finalStyle = "", fallbackMessage = "") {
@@ -59796,11 +59796,13 @@ function presentFastNegativeFeedbackRecommendation({ track, prefs, message = "" 
       return recoverCurrentPreviewAfterPlaybackIssue("missing");
     });
 
-  window.setTimeout(() => {
-    if (token !== fastFeedbackSwapToken) return;
+  // The next card is already presented. Background preview/queue work has its
+  // own ownership checks; a cooldown here would discard the next pointerdown.
+  // The active swipe still owns swipeFeedbackBusy until its outer finally.
+  if (token === fastFeedbackSwapToken) {
     recommendationRunBusy = false;
     setRecommendationRunBusy(false);
-  }, 120);
+  }
 
   return true;
 }
@@ -60443,6 +60445,38 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard, { re
   }
 }
 
+function updateSwipePointerIntent(state, dx, now) {
+  const side = Math.sign(dx);
+  if (side && state.flickSide && side !== state.flickSide) {
+    state.suppressFlick = false;
+    state.flickPeak = 0;
+  }
+  if (side) state.flickSide = side;
+  state.flickPeak = Math.max(Number(state.flickPeak || 0), Math.abs(dx));
+  // A deliberate retreat cancels a flick; normal finger jitter does not.
+  // Compare with the peak so several small retreats still count together.
+  if (state.locked && state.flickPeak - Math.abs(dx) > 12) state.suppressFlick = true;
+  let samples = state.motionSamples || [{ at: state.startedAt, dx: Number(state.dx || 0) }];
+  const last = samples[samples.length - 1];
+  if (!last || now - last.at > 120) {
+    // Time spent listening with the finger held down is not swipe velocity.
+    samples = [{ at: now - 16, dx: Number(state.dx || 0) }];
+  } else {
+    samples = samples.filter(sample => sample.at >= now - 120);
+  }
+  samples.push({ at: now, dx });
+  state.motionSamples = samples.slice(-64);
+}
+
+function swipePointerReleaseVelocity(state) {
+  const samples = state.motionSamples || [];
+  if (samples.length < 2) return 0;
+  const first = samples[0];
+  const last = samples[samples.length - 1];
+  const outwardDistance = (last.dx - first.dx) * Math.sign(last.dx);
+  return Math.max(0, outwardDistance / Math.max(16, last.at - first.at));
+}
+
 function finishSwipePointer(event, canceled = false) {
   if (!swipeDragState) return;
   const state = swipeDragState;
@@ -60455,14 +60489,13 @@ function finishSwipePointer(event, canceled = false) {
   if (event?.type === "lostpointercapture" && event.target !== element && element.hasPointerCapture?.(pointerId)) return;
   const dx = event ? event.clientX - startX : Number(swipeDragState.dx || 0);
   const dy = event ? event.clientY - startY : Number(swipeDragState.dy || 0);
-  const previousDx = Number(state.dx || 0);
-  const previousSide = state.flickSide || Math.sign(previousDx);
-  const currentSide = Math.sign(dx);
-  if (currentSide && previousSide && currentSide !== previousSide) state.suppressFlick = false;
-  else if (state.locked && Math.abs(dx) < Math.abs(previousDx)) state.suppressFlick = true;
-  if (currentSide) state.flickSide = currentSide;
-  const elapsedMs = Math.max(1, (typeof performance !== "undefined" ? performance.now() : Date.now()) - startedAt);
-  const decision = swipeGestureDecision(element, dx, dy, elapsedMs, !state.suppressFlick);
+  const now = typeof performance !== "undefined" ? performance.now() : Date.now();
+  updateSwipePointerIntent(state, dx, now);
+  const elapsedMs = Math.max(1, now - startedAt);
+  // Once horizontal intent is acquired, a curved thumb path stays a drag.
+  // Only the final horizontal position/velocity decides; cancellation still wins.
+  const decision = swipeGestureDecision(element, dx, state.locked ? 0 : dy, elapsedMs,
+    !state.suppressFlick, swipePointerReleaseVelocity(state));
   releaseSwipePointerState();
   const stillCurrent = state.track === currentRecommendation && recommendationSessionIsCurrent(state.generation) &&
     state.tab === currentActiveAppTabName();
@@ -60482,15 +60515,10 @@ function handleSwipePointerMove(event) {
   }
   const dx = event.clientX - swipeDragState.startX;
   const dy = event.clientY - swipeDragState.startY;
-  const previousDx = Number(swipeDragState.dx || 0);
-  const previousSide = swipeDragState.flickSide || Math.sign(previousDx);
-  const currentSide = Math.sign(dx);
-  if (currentSide && previousSide && currentSide !== previousSide) swipeDragState.suppressFlick = false;
-  else if (swipeDragState.locked && Math.abs(dx) < Math.abs(previousDx)) swipeDragState.suppressFlick = true;
-  if (currentSide) swipeDragState.flickSide = currentSide;
+  updateSwipePointerIntent(swipeDragState, dx, typeof performance !== "undefined" ? performance.now() : Date.now());
   swipeDragState.dx = dx;
   swipeDragState.dy = dy;
-  if (shouldCancelSwipeForVerticalGesture(dx, dy) || (!swipeDragState.locked && Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx) * 1.2)) {
+  if (!swipeDragState.locked && shouldCancelSwipeForVerticalGesture(dx, dy)) {
     finishSwipePointer(event, true);
     return;
   }
@@ -60538,6 +60566,7 @@ function beginSwipePointer(event, element) {
   clearSwipeReturnTimer(element);
   cancelSwipeVisualMotion(element);
   element.classList.remove("is-returning", "is-accepted", "is-rejected");
+  const now = typeof performance !== "undefined" ? performance.now() : Date.now();
   swipeDragState = {
     element,
     pointerId: event.pointerId,
@@ -60548,12 +60577,17 @@ function beginSwipePointer(event, element) {
     width: Math.max(1, element.offsetWidth || 320),
     startX: event.clientX,
     startY: event.clientY,
-    startedAt: typeof performance !== "undefined" ? performance.now() : Date.now(),
+    startedAt: now,
     suppressFlick: false,
     flickSide: 0,
+    flickPeak: 0,
+    motionSamples: [{ at: now, dx: 0 }],
     dx: 0,
     dy: 0
   };
+  // Keep fast edge drags and cover/title touches on one owner from the start.
+  // Pointer capture does not suppress native vertical scrolling/pointercancel.
+  try { element.setPointerCapture?.(event.pointerId); } catch (_) {}
   if (element === topSwipeCard && isWebVisualRefreshEnabled()) {
     element.classList.add("is-touching");
     if (!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) {
@@ -71282,20 +71316,12 @@ bind(primaryTrackCard, "pointerdown", (event) => {
   beginSwipePointer(event, primaryTrackCard);
 });
 
-bind(topSwipeCard, "pointermove", (event) => {
-  handleSwipePointerMove(event);
-});
-
 bind(topSwipeCard, "pointerup", (event) => {
   finishSwipePointer(event);
 });
 
 bind(topSwipeCard, "pointercancel", (event) => {
   finishSwipePointer(event, true);
-});
-
-bind(swipeTrackCard, "pointermove", (event) => {
-  handleSwipePointerMove(event);
 });
 
 bind(swipeTrackCard, "pointerup", (event) => {
@@ -71306,7 +71332,9 @@ bind(swipeTrackCard, "pointercancel", (event) => {
   finishSwipePointer(event, true);
 });
 
-bind(primaryTrackCard, "pointermove", (event) => {
+// A fast mouse/pen can leave the card before its first horizontal move.
+// Observe the active pointer once, even when capture is unavailable.
+bind(window, "pointermove", (event) => {
   handleSwipePointerMove(event);
 });
 

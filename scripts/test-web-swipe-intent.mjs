@@ -8,15 +8,16 @@ import {startTestPreviewServer} from './test-preview-server.mjs';
 // Gesture presentation/dispatch contract only. completeSwipeFeedback is replaced
 // by a direction recorder: NO real vote persistence, next selection or audio.
 const requested=process.argv[2]||'both';assert.ok(['both','webkit','chromium'].includes(requested));
-const engines=requested==='both'?['webkit','chromium']:[requested],sourceMode=process.argv.includes('--source');
+const engines=requested==='both'?['webkit','chromium']:[requested],sourceMode=process.argv.includes('--source'),naturalOnly=process.argv.includes('--natural-only');
 const root=fileURLToPath(new URL('../',import.meta.url)),sha=b=>createHash('sha256').update(b).digest('hex');
 const output=path.resolve(process.env.SONIC_SWIPE_INTENT_REPORT||path.join(root,'.vercel/swipe-intent-20261214',new Date().toISOString().replaceAll(':','-')+'.json'));
 await fs.mkdir(path.dirname(output),{recursive:true});await fs.writeFile(output,'',{flag:'wx'});
 const files=['app.js','app.min.js','index.html','web-swipe.css','web-visual-refresh.css','scripts/test-web-swipe-intent.mjs'];
 const sourceHashes=Object.fromEntries(await Promise.all(files.map(async f=>[f,sha(await fs.readFile(path.join(root,f)))])));
-const expectedApp=sourceMode?await fs.readFile(path.join(root,'app.js')):await fs.readFile(path.join(root,'app.min.js'));
+const sourceFile=process.env.SONIC_SWIPE_APP_PATH||path.join(root,sourceMode?'app.js':'app.min.js');
+const expectedApp=await fs.readFile(sourceFile);
 const pw=await import(process.env.SONIC_PLAYWRIGHT_MODULE||'playwright'),server=await startTestPreviewServer(),origin=server.baseUrl;
-const report={kind:'reversible-swipe-intent-ui-contract',startedAt:new Date().toISOString(),mode:sourceMode?'source-served-as-app.min.js':'canonical-bundle',expectedAppSha256:sha(expectedApp),sourceHashes,viewport:{width:402,height:716},plannedCases:engines.reduce((n,e)=>n+7+(e==='chromium'?6:0),0),cases:[],appAssets:[],pageErrors:[],passed:false,
+const report={kind:'reversible-swipe-intent-ui-contract',startedAt:new Date().toISOString(),mode:sourceMode?'source-served-as-app.min.js':'canonical-bundle',sourceFile,naturalOnly,expectedAppSha256:sha(expectedApp),sourceHashes,viewport:{width:402,height:716},plannedCases:engines.reduce((n,e)=>n+(naturalOnly?0:7+(e==='chromium'?6:0))+naturalGestureSpecs(e).length,0),cases:[],appAssets:[],pageErrors:[],passed:false,
   limitations:['Actual eligible catalog rendering, generated cover, offline providers and an isolated completeSwipeFeedback direction spy. No real feedback persistence, recommendation selection or audio claim.','WebKit/Chromium mouse and Chromium CDP trusted touch are separate input scopes; no physical iPhone/Safari or FPS claim.','One synthetic mouse pointercancel case supplements genuine CDP touchCancel and real Escape. Long-title case is synthetic presentation text, not a catalog recording identity.']};
 const save=()=>fs.writeFile(output,JSON.stringify(report,null,2)+'\n');let browser,context,page,current;const assetJobs=[];
 const settle=()=>page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
@@ -121,6 +122,51 @@ async function touchReturn(engine,index,rapid){
     assert.equal(current.after.drag,false);current.passed=true;
   }finally{await cdp.detach();}
 }
+function naturalGestureSpecs(engine){
+  return [
+    {name:'mouse-edge-exit-before-first-move',kind:'mouse',desktop:true,edge:true,points:[[180,3]],expected:'like'},
+    {name:'mouse-curved-return-crosses-center',kind:'mouse',points:[[30,2],[100,10],[10,26],[-110,42]],expected:'pass'},
+    ...(engine==='chromium'?[
+      {name:'touch-curved-return-keeps-horizontal-lock',kind:'touch',points:[[30,2],[100,10],[10,26],[-30,28],[110,24]],expected:'like'},
+      {name:'touch-oblique-start-then-horizontal',kind:'touch',points:[[6,11],[18,15],[55,20],[115,25]],expected:'like'},
+      {name:'touch-diagonal-control',kind:'touch',points:[[16,7],[40,16],[75,30],[115,44]],expected:'like'},
+      {name:'touch-short-flick-with-one-pixel-jitter',kind:'touch',points:[[24,0],[55,1],[54,1],[72,2]],expected:'like',flick:true},
+      {name:'touch-hold-listening-then-short-flick',kind:'touch',holdMs:1200,points:[[24,1],[60,3],[75,4]],expected:'like',flick:true},
+      {name:'touch-horizontal-lock-final-angle-drift',kind:'touch',points:[[25,2],[65,40],[110,110]],expected:'like'},
+      {name:'touch-curved-center-before-release-cancels',kind:'touch',points:[[30,2],[110,10],[0,35]],expected:null,inspectHeldCenter:true}
+    ]:[])
+  ];
+}
+async function naturalGesture(engine,index,spec){
+  if(spec.desktop)await page.setViewportSize({width:1280,height:900});
+  let cdp;
+  try{
+    const {point:initial,before}=await present(index);let point=initial;
+    if(spec.edge){const box=await page.locator('#topSwipeCard').boundingBox();point={x:box.x+box.width-12,y:box.y+Math.min(150,box.height/2)};}
+    cdp=spec.kind==='touch'?await context.newCDPSession(page):null;const d=driver(spec.kind,point,cdp);
+    current={engine,name:spec.name,input:spec.kind==='touch'?'CDP trusted touch':'Playwright mouse',before,point,expected:spec.expected,path:spec.points,initialHoldMs:spec.holdMs||0};report.cases.push(current);
+    await d.down();if(spec.holdMs)await page.waitForTimeout(spec.holdMs);
+    for(const [dx,dy]of spec.points)await d.move(dx,dy,0);
+    if(spec.inspectHeldCenter){await settle();current.heldCenter=await sample(0,before);zeroIntent(current.heldCenter,'Curved return at center while still held');}
+    await d.up();current.events=await recordEvents();current.after=await snapshot();
+    unchanged(before,current.after,'Natural gesture dispatch spy');
+    assert.ok(current.events.length&&current.events.every(e=>e.trusted),'Natural path must use trusted browser input');
+    const down=current.events.find(e=>e.type==='pointerdown'),up=current.events.find(e=>e.type==='pointerup'&&e.pointerId===down?.pointerId);
+    assert.ok(down&&up,'Natural gesture must deliver down and up, not a canceled browser path');
+    current.elapsedMs=up.at-down.at;current.deliveredMoves=current.events.filter(e=>e.type==='pointermove'&&e.pointerId===down.pointerId).map(e=>({dx:e.clientX-point.x,dy:e.clientY-point.y,at:e.at}));
+    let pathIndex=0;
+    for(const move of current.deliveredMoves){const expected=spec.points[pathIndex];if(expected&&Math.abs(move.dx-expected[0])<=1&&Math.abs(move.dy-expected[1])<=1)pathIndex++;}
+    assert.equal(pathIndex,spec.points.length,'All natural path points must actually be delivered in order; coalesced points do not exercise the regression');
+    assert.equal(current.events.some(e=>e.type==='pointercancel'),false,'Intended horizontal path must not become native pointercancel');
+    assert.deepEqual(current.after.calls.map(c=>c.direction),spec.expected?[spec.expected]:[],'Natural gesture must dispatch only its final intended direction');
+    assert.equal(current.after.drag,false,'Released natural gesture must release pointer state');
+    if(spec.flick){const finalDx=spec.points.at(-1)[0];assert.ok(Math.abs(finalDx)<before.thresholds.release,'Flick regression must stay below distance threshold');current.belowDistanceThreshold=true;}
+    if(!spec.expected)current.centered=await centered();
+    current.passed=true;
+  }finally{
+    await cdp?.detach();if(spec.desktop)await page.setViewportSize(report.viewport);
+  }
+}
 try{
   for(const engine of engines){
     browser=await pw[engine].launch();context=await browser.newContext({...pw.devices[engine==='webkit'?'iPhone 13':'Pixel 7'],viewport:report.viewport,locale:'pt-BR',reducedMotion:'no-preference',serviceWorkers:'block'});page=await context.newPage();
@@ -134,9 +180,12 @@ try{
       window.__swipeIntent={original:completeSwipeFeedback,calls:[],events:[]};completeSwipeFeedback=(direction,element)=>{window.__swipeIntent.calls.push({direction,at:performance.now(),key:recommendationTrackKey(currentRecommendation),target:element?.id});return false;};
       for(const type of ['pointerdown','pointermove','pointerup','pointercancel','gotpointercapture','lostpointercapture'])document.addEventListener(type,e=>{if(!e.target?.closest?.('#topSwipeCard')&&!swipeDragState)return;window.__swipeIntent.events.push({type,trusted:e.isTrusted,pointerType:e.pointerType,pointerId:e.pointerId,at:performance.now(),eventTimeStamp:e.timeStamp,clientX:e.clientX,clientY:e.clientY,target:e.target.tagName+'#'+e.target.id});},{capture:true,passive:true});
     });
+    if(!naturalOnly){
     await reverseRelease(engine,'mouse',0);await reverseRelease(engine,'mouse',1,{long:true,hold:false});await reverseRelease(engine,'mouse',2,{reduced:true,hold:false});
     await canceled(engine,'mouse',3,'recenter');await canceled(engine,'mouse',4,'pointercancel');await canceled(engine,'mouse',5,'escape');await canceled(engine,'mouse',6,'vertical');
     if(engine==='chromium'){await reverseRelease(engine,'touch',7);await canceled(engine,'touch',8,'pointercancel');await canceled(engine,'touch',9,'vertical');await canceled(engine,'touch',10,'multitouch');await touchReturn(engine,11,true);await touchReturn(engine,12,false);}
+    }
+    for(const [index,spec]of naturalGestureSpecs(engine).entries())await naturalGesture(engine,20+index,spec);
     await page.evaluate(()=>{completeSwipeFeedback=window.__swipeIntent.original;});await context.close();context=null;await browser.close();browser=null;await save();
   }
   await Promise.all(assetJobs);assert.deepEqual(report.pageErrors,[]);assert.equal(report.cases.filter(c=>c.passed).length,report.plannedCases);assert.equal(report.appAssets.length,engines.length);assert.ok(report.appAssets.every(a=>a.status===200&&a.matched),'Executed app bytes differ from the selected source/bundle');

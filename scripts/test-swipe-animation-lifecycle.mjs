@@ -19,7 +19,7 @@ const helpers = ["cancelSwipeVisualMotion", "finishSwipeVisualMotion", "swipeMot
   "clearSwipeVisualGhosts", "removeSwipeVisualGhost", "clearSwipeVisuals", "releaseSwipePointerState",
   "animateSwipeAfterPaint", "animateTopSwipeEntry", "animateTopSwipeExit", "resetSwipeElementPosition",
   "clearSwipeReturnTimer", "returnSwipeElementToCenter", "swipeThresholds", "swipeGestureDecision",
-  "shouldCancelSwipeForVerticalGesture", "setSwipeDragVisual", "finishSwipePointer", "handleSwipePointerMove",
+  "shouldCancelSwipeForVerticalGesture", "setSwipeDragVisual", "updateSwipePointerIntent", "swipePointerReleaseVelocity", "finishSwipePointer", "handleSwipePointerMove",
   "shouldIgnoreSwipePointerStart", "beginSwipePointer"];
 function extract(text, name) {
   const match = new RegExp(`^(?:async )?function ${name}\\(`, "m").exec(text);

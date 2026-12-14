@@ -3,7 +3,9 @@ import { readFile } from "node:fs/promises";
 import vm from "node:vm";
 
 const source = await readFile(process.env.SONIC_TOUCH_APP_SOURCE || new URL("../app.js", import.meta.url), "utf8");
-const start = source.indexOf("function finishSwipePointer(");
+const finishStart = source.indexOf("function finishSwipePointer(");
+const intentStart = source.indexOf("function updateSwipePointerIntent(");
+const start = intentStart >= 0 ? intentStart : finishStart;
 const end = source.indexOf("function handleSwipePointerMove(", start);
 assert.ok(start > 0 && end > start);
 function setup(ownsCapture = true) {
