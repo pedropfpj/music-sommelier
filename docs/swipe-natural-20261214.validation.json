@@ -1,0 +1,593 @@
+{
+  "build": "20261214swipe19",
+  "commit": "2e5ccde2e63dc838cfcd2d6950de20133c306880",
+  "production": {
+    "id": "dpl_32ieKLcaLsjJvmKACFJ3eBpAjUV2",
+    "url": "music-sommelier1-72wu1oipz-cbklabs.vercel.app",
+    "state": "READY",
+    "target": "production",
+    "commit": "2e5ccde2e63dc838cfcd2d6950de20133c306880",
+    "at": "2026-12-14T16:24:30.707896+00:00"
+  },
+  "publicAssetHashes": {
+    "index.html": "940619ce6eed317adaee3bd2c1e8cacd767f1d4fc121b077ebecba1e351ef30d",
+    "web-visual-refresh.css": "8e2db526bf543d311be4f7cbd2beb65e9b4d9719dc2491a77259811ce3bccf7b",
+    "web-visual-refresh.js": "3edc237f305164d00cfd8a62278eb675fe6b2668d81b081f53715e2a43fdb75f",
+    "app.js": "dec5f95b68c0ec2c98cc3bf3003f544d9e0ff3d03201648d14cdbbd2be53d0f7",
+    "app.min.js": "6c0c718bf086481a5a1a43c008162f4bf40c38d5f24324f8f69dbafd12837eef",
+    "web-swipe.css": "fd7841da0de03250b155ac4e1e8bc148af11c3712d4dee2c99ec5fd917c99944",
+    "catalog-runtime.js": "2f95ab01e1a918f21b4b6bb249b39e306f6b8a6cbb87c8f09afb4a6addff49ce",
+    "catalog-runtime.min.js": "bd37e6922f31553f309b93d6b0a30f12edd1c53aa72e8ae977f1e8aa8e3aa164",
+    "data/runtime-catalog-v1/manifest.json": "e107d9ba7bbe6b8dabfcf661229e2e2d58261ac5157592ec5cecc91e9dce80fb"
+  },
+  "offline": [
+    {
+      "script": "scripts/test-prepared-swipe-deck.mjs",
+      "result": "passed",
+      "logSha256": "35bc4c707c5335c5eb31acc6f7ae6fc7c1040c2de027fb763ded10de990fc077"
+    },
+    {
+      "script": "scripts/test-swipe-natural-gesture.mjs",
+      "result": "passed",
+      "logSha256": "931620f8181434833317e701080453aab68218405a4d7ffb20210e1fb357b096"
+    },
+    {
+      "script": "scripts/test-swipe-pointer-capture.mjs",
+      "result": "passed",
+      "logSha256": "d236717793f75237927e6d5257b1f685402c0d317fe24467ddfa8e3c1a51abcf"
+    },
+    {
+      "script": "scripts/test-swipe-return-intent.mjs",
+      "result": "passed",
+      "logSha256": "01089415e405a7af101ee686ada929fcbae9dfe0103b65e00f695ba8a3fb00a5"
+    },
+    {
+      "script": "scripts/test-swipe-animation-lifecycle.mjs",
+      "result": "passed",
+      "logSha256": "0676b095be17eb8b2c3951c033c2a81a3385ac3533d497a4d90cf436d894700c"
+    },
+    {
+      "script": "scripts/test-swipe-touch-ownership.mjs",
+      "result": "passed",
+      "logSha256": "6c85c8ec5725e41013cbae85162251ca332712cbb863e54b189a8b666ea0f217"
+    },
+    {
+      "script": "scripts/test-swipe-feedback-liveness.mjs",
+      "result": "passed",
+      "logSha256": "4f7bc8f19431cf18bad5b8ae1cae94e75afa82713aed3ab2e38eb0443b7bd7b4"
+    },
+    {
+      "script": "scripts/test-swipe-learning.mjs",
+      "result": "passed",
+      "logSha256": "41b77772da777e1ebb9520105b4f19cbdc6394d57e5b6925fd11caa37cbeadb5"
+    },
+    {
+      "script": "scripts/test-fast-negative-feedback-readiness.mjs",
+      "result": "passed",
+      "logSha256": "f4ec21ff7e03798d4a19c08ec97b2661e0fa4e713ccfd84a864ed288abaa15b2"
+    },
+    {
+      "script": "scripts/test-first-recommendation-lock.mjs",
+      "result": "passed",
+      "logSha256": "2a5744ea959b2de82aa43b9a4bfa45be56e919c88733407773c595b86e8f1ea5"
+    },
+    {
+      "script": "scripts/test-automatic-discovery-preview.mjs",
+      "result": "passed",
+      "logSha256": "be896792f66d6219a2070705ed12873828046540cb390a2ec028df6d03b5d1e5"
+    },
+    {
+      "script": "scripts/test-recommendation-history.mjs",
+      "result": "passed",
+      "logSha256": "70e38f4fed66fdfd964063ea5074b028b3fde94de6f71629dc8b25485ae4b749"
+    },
+    {
+      "script": "scripts/test-auth-recommendation-isolation.mjs",
+      "result": "passed",
+      "logSha256": "a33cb8380b6284ee329ac63c04ed15d8c248036ce39b56ebe478fb1175fe8704"
+    },
+    {
+      "script": "scripts/test-recommendation-no-repeat-fallback.mjs",
+      "result": "passed",
+      "logSha256": "6659720789f487a82e5c9855b39b4740c369b04a3e24500d5e40a308e8f2c474"
+    },
+    {
+      "script": "scripts/test-automatic-exhaustion-status.mjs",
+      "result": "passed",
+      "logSha256": "29e5f1d9f8b91ad619ad74b75b9edeecc9aeae6c4ffca10c34fd2b58769a5265"
+    }
+  ],
+  "localBrowser": {
+    "intent": {
+      "checks": 33,
+      "pageErrors": 0,
+      "passed": true,
+      "reportSha256": "11052eadd3f1697d7a144d714cfb6db2b2f8ca440234b256a18f73d06b0333c8"
+    },
+    "webkit": {
+      "checks": 12,
+      "pageErrors": 0,
+      "passed": true,
+      "reportSha256": "8e7f7b30998bce5ac395454ac00cdb6626a847164b9fab81abe15680d55d6ca4"
+    },
+    "chromium": {
+      "checks": 15,
+      "pageErrors": 0,
+      "passed": true,
+      "reportSha256": "b0251c3c5e74104e01f61dfb8bb195cfc32e60c1eff4c95dfad788ab0b43046b"
+    }
+  },
+  "simulator": {
+    "device": "iPhone 17",
+    "os": "iOS 26.5",
+    "browser": "Safari",
+    "url": "https://sonicsearch.app/",
+    "started": "2026-12-14T16:27:15.215139+00:00",
+    "finished": "2026-12-14T16:28:50.869355+00:00",
+    "passed": true,
+    "sourceHash": "bdbb65ed7908a5daf225f16e0f231e2ede79c43c03dd75743c1da6bc81e12702",
+    "logSha256": "f0d500204649317b56680128df115cff330140077fc40915fa8d1318e8a65644",
+    "initialAudioProgress": true,
+    "playTapsAfterStart": 0,
+    "tracks": [
+      {
+        "title": "I Will Survive",
+        "artist": "Fedo"
+      },
+      {
+        "title": "Chrono (Remastered Version)",
+        "artist": "DJ Hidden"
+      },
+      {
+        "title": "Sirens Song (feat. Robert Manos)",
+        "artist": "Dom & Roland"
+      },
+      {
+        "title": "Airglow",
+        "artist": "Stellardrone"
+      },
+      {
+        "title": "Kimbau Mbau",
+        "artist": "Dogo Niga"
+      },
+      {
+        "title": "Lovely Woman",
+        "artist": "Serial Killaz"
+      },
+      {
+        "title": "Got to Get It",
+        "artist": "Culture Beat"
+      }
+    ],
+    "gestures": [
+      {
+        "index": 1,
+        "kind": "native-coordinate-drag",
+        "region": "cover",
+        "direction": "like",
+        "controlsEnabled": true,
+        "audioProgressSeconds": 1
+      },
+      {
+        "index": 2,
+        "kind": "native-coordinate-drag",
+        "region": "cover",
+        "direction": "pass",
+        "controlsEnabled": true,
+        "audioProgressSeconds": 1
+      },
+      {
+        "index": 3,
+        "kind": "native-coordinate-drag",
+        "region": "title",
+        "direction": "like",
+        "controlsEnabled": true,
+        "audioProgressSeconds": 1
+      },
+      {
+        "index": 4,
+        "kind": "native-coordinate-drag",
+        "region": "title",
+        "direction": "pass",
+        "controlsEnabled": true,
+        "audioProgressSeconds": 1
+      },
+      {
+        "index": 5,
+        "kind": "native-coordinate-drag",
+        "region": "cover",
+        "direction": "like",
+        "controlsEnabled": true,
+        "audioProgressSeconds": 1
+      },
+      {
+        "index": 6,
+        "kind": "native-coordinate-drag",
+        "region": "title",
+        "direction": "pass",
+        "controlsEnabled": true,
+        "audioProgressSeconds": 1
+      }
+    ]
+  },
+  "previousRun": {
+    "build": "20261214swipe13",
+    "swipesSent": 0,
+    "causeObserved": "O teste parou antes do primeiro arrasto na tela de prévias esgotadas. A regressão local reproduziu o caso com as 17 opções iniciais já vistas.",
+    "historyCleared": false
+  },
+  "activeSessionRegression": {
+    "build": "20261214swipe14",
+    "failedCase": "natural-oblique-title-left",
+    "reportSha256": "b76a0face6637ded05a0d90eec6009fa022809487f426ff7954f4ae609beb671",
+    "result": "O quarto gesto dessa sequência terminou sem candidata. A versão 15 reabastece a fila também durante a sessão."
+  },
+  "warmupRegression": {
+    "build": "20261214swipe15",
+    "reportSha256": "e30cd5be2c3dbdb7ff9f347adbf44b9dce85fad7d53b46b3b9adbfb445f3e367",
+    "result": "O teste de gestos excedeu 2,5 segundos ao preparar a 21ª interação durante a carga programada. A versão 16 adiou a carga e a manutenção completas enquanto houver carta ativa."
+  },
+  "limitations": [
+    "Áudio local controlado nos navegadores de teste.",
+    "No simulador, a reprodução foi verificada pelo avanço do contador, pelo controle Pausar e pelo estado Tocando prévia.",
+    "Sem medição em iPhone físico, navegador interno do Instagram ou validação individual do catálogo completo nesta rodada."
+  ],
+  "freshSession": {
+    "browser": "Playwright WebKit iPhone 13 viewport, mouse drag",
+    "build": "20261214swipe19",
+    "passed": true,
+    "stage": "done",
+    "errors": 0,
+    "sha256": "b26a1f4478db63a39c660496e88020515e4481a8629244344b6f2a2ab6c3aaf3"
+  },
+  "slowGestures": {
+    "passed": true,
+    "sourceHash": "6ed702158b6ae97fd895b7c63e57eef2e726d0258795df3e9d733b588229d845",
+    "logSha256": "ff04ad7e9497ead8f22fafe78aba00df26a68a8dce962fe4ee3dc8060144f42a",
+    "speedPointsPerSecond": 120,
+    "returnedToSameTrack": true,
+    "shortDx": -38,
+    "audioProgressSecondsAfterShortRelease": 1,
+    "tracks": [
+      {
+        "title": "Meant to Be",
+        "artist": "Timmo Hendriks"
+      },
+      {
+        "title": "I Am the Program",
+        "artist": "Mega Drive"
+      },
+      {
+        "title": "Istid III, Pt. II",
+        "artist": "Northaunt"
+      }
+    ],
+    "gestures": [
+      {
+        "direction": "like",
+        "area": "cover",
+        "autoplay": true
+      },
+      {
+        "direction": "pass",
+        "area": "title",
+        "autoplay": true
+      }
+    ]
+  },
+  "webkitPositioning": {
+    "syntheticTouch": true,
+    "supportOverridden": true,
+    "centerOffsets": {
+      "right": 106.0,
+      "left": -112.0,
+      "neutral": 0.0,
+      "returnStart": -40.0,
+      "commit": -114.0,
+      "ghost0": -114.02,
+      "next": 0
+    },
+    "exits": [
+      {
+        "sign": 1,
+        "viewport": 393,
+        "frames": 19,
+        "intermediate": 16,
+        "peakPx": 20.984375,
+        "backstepPx": 0,
+        "path": [
+          114.02,
+          114.02,
+          118.11,
+          127.14,
+          148.13,
+          155.8,
+          171.2,
+          189.77,
+          207.67,
+          226.61,
+          244.95,
+          261.3,
+          277.41,
+          291.19,
+          304.2,
+          315.47,
+          324.42,
+          331.73,
+          338.03
+        ]
+      },
+      {
+        "sign": -1,
+        "viewport": 393,
+        "frames": 19,
+        "intermediate": 16,
+        "peakPx": 23.156234741210938,
+        "backstepPx": 0,
+        "path": [
+          -114.02,
+          -114.02,
+          -116.41,
+          -122.2,
+          -133.63,
+          -156.78,
+          -163.86,
+          -180.92,
+          -197.58,
+          -216.64,
+          -235.34,
+          -253.25,
+          -269.05,
+          -284.47,
+          -298.3,
+          -309.73,
+          -320.16,
+          -328.28,
+          -335.14
+        ]
+      }
+    ],
+    "reportSha256": "d2d9b98f923d8ae85261d00d642ad7cc090c2952ed7bd776e6822c3ad023f2b0"
+  },
+  "visualSamples": {
+    "method": "Borda visível da capa na gravação do simulador. Amostras a cada quatro pontos na horizontal, entre 50 ms e 990 ms no gesto curto ou 1.450 ms nos gestos completos, a partir do registro de toque do XCUITest. É uma estimativa por contraste, sem medir a taxa de quadros do aparelho.",
+    "v17": [
+      {
+        "gesture": 1,
+        "sampledEdge": "cover_right",
+        "distinctPositions": 2,
+        "first": 312,
+        "last": 312,
+        "csvSha256": "03380df43c3f926f91a18c184f37d6b99c3d5a2a516e8d044903a96aa2e8b440"
+      },
+      {
+        "gesture": 2,
+        "sampledEdge": "cover_left",
+        "distinctPositions": 1,
+        "first": 88,
+        "last": 88,
+        "csvSha256": "c28ed5f12d846d8e5922add540c9120acbfae9957ba0a60d4d6b83402877012e"
+      },
+      {
+        "gesture": 3,
+        "sampledEdge": "cover_right",
+        "distinctPositions": 2,
+        "first": 312,
+        "last": 312,
+        "csvSha256": "8d65bb94ebe0499bd771bcc9bef0ce891d046fe483c0ebbf3b98b62918e6f0f0"
+      }
+    ],
+    "v18": [
+      {
+        "gesture": 1,
+        "sampledEdge": "cover_right",
+        "distinctPositions": 9,
+        "first": 312,
+        "last": 276,
+        "csvSha256": "28b80f38b5848afcc811636268ceefc9e2ea0a7d24e544d56e5317592ac4bb1c"
+      },
+      {
+        "gesture": 2,
+        "sampledEdge": "cover_left",
+        "distinctPositions": 30,
+        "first": 88,
+        "last": 212,
+        "csvSha256": "9c1320f74152a54d8c029c95e10be9a498c4f9ff28ca1553f988c88a0ce4b564"
+      },
+      {
+        "gesture": 3,
+        "sampledEdge": "cover_right",
+        "distinctPositions": 29,
+        "first": 312,
+        "last": 188,
+        "csvSha256": "fb95a7bfbf90e7f0140c5649bf878f9612e79bf1e781eb32395503dfa415b05d"
+      }
+    ],
+    "v19": [
+      {
+        "gesture": 1,
+        "sampledEdge": "cover_right",
+        "distinctPositions": 10,
+        "first": 312,
+        "last": 276,
+        "csvSha256": "12370ac5667aadc0b25e79ee54a7bd71b37b082974a13779cf1ace0c0408b564"
+      },
+      {
+        "gesture": 2,
+        "sampledEdge": "cover_left",
+        "distinctPositions": 30,
+        "first": 88,
+        "last": 212,
+        "csvSha256": "fd504d19e842b6dc1258a41f92a3bbd4de0d7fbb3b4fa3c65eb81065be5ba89e"
+      },
+      {
+        "gesture": 3,
+        "sampledEdge": "cover_right",
+        "distinctPositions": 28,
+        "first": 316,
+        "last": 184,
+        "csvSha256": "a8d38f0eccb8349ec2b09614c5a4f0cf607d1934a06a271a3d17b1c72ff9536d"
+      }
+    ]
+  },
+  "exitSamples": {
+    "method": "Estimativa de deslocamento adicional em pontos pela correlação da imagem da capa no vídeo. Referência obtida perto do fim do arrasto. A amostragem depende da arte, da sobreposição da próxima capa e do contraste. Apenas deslocamentos crescentes com correlação a partir de 0,28 e escala a partir de 0,09.",
+    "v18": {
+      "slow": [
+        {
+          "gesture": 2,
+          "furtherTravelPt": [],
+          "sha256": "ce057024dd6188e1fbcc41c23db6fe233f8fb30a91186c16e999eda95f388948"
+        },
+        {
+          "gesture": 3,
+          "furtherTravelPt": [],
+          "sha256": "c0eff96d1c4ddccf6671bda931a078828f85b633d7aa54bdad1b22966f286385"
+        }
+      ],
+      "consecutive": [
+        {
+          "gesture": 1,
+          "furtherTravelPt": [
+            2
+          ],
+          "sha256": "6b472ad8b17cc92f80672b4cd6a4cd9989ee213fe0ba2a73703cb895a819e334"
+        },
+        {
+          "gesture": 2,
+          "furtherTravelPt": [
+            2
+          ],
+          "sha256": "cd2ea11bd8e8d0e0fb5327e0efeb544da0dd55d6f69a47fdf65d52cc1945caf2"
+        },
+        {
+          "gesture": 3,
+          "furtherTravelPt": [],
+          "sha256": "20df580fc90438581124054edb6e843ce0158e2c5ca25e1cbdb8b0e14577c2af"
+        },
+        {
+          "gesture": 4,
+          "furtherTravelPt": [
+            2
+          ],
+          "sha256": "420e9bf79f9457ca00e91116cd56bae85845a3c0a8901857fc0a476bcec3cbac"
+        },
+        {
+          "gesture": 5,
+          "furtherTravelPt": [
+            2
+          ],
+          "sha256": "413da07e4a7f6eb5648eb44bfdc962af5817edf418f5194f529093549e0e9fae"
+        },
+        {
+          "gesture": 6,
+          "furtherTravelPt": [
+            2
+          ],
+          "sha256": "f5c1983f09729f1b582809b0d9befa63f804f9be7f74c1fd1c5954b12518a2bf"
+        }
+      ]
+    },
+    "v19": {
+      "slow": [
+        {
+          "gesture": 2,
+          "furtherTravelPt": [
+            16,
+            44,
+            78,
+            114,
+            120
+          ],
+          "sha256": "0ac7315bbc284cee4f1f00b4a79dd947f31dabbc801aa9925967ce8609a8e2e3"
+        },
+        {
+          "gesture": 3,
+          "furtherTravelPt": [
+            4,
+            6,
+            22,
+            50,
+            84,
+            118
+          ],
+          "sha256": "c3debc5641d22642425392ccc2d876a5b2acae51b4b14187510346eeb11c9e52"
+        }
+      ],
+      "consecutive": [
+        {
+          "gesture": 1,
+          "furtherTravelPt": [
+            2,
+            18,
+            46,
+            80,
+            116,
+            136
+          ],
+          "sha256": "3fd0bf6c50ba1341737844c951f44f1b551449638a9b56cde6a5cc80ab16ea3a"
+        },
+        {
+          "gesture": 2,
+          "furtherTravelPt": [
+            6,
+            24,
+            52,
+            86,
+            120,
+            122
+          ],
+          "sha256": "deb545aee7bbd1b60c055ed2bc9ffad7def2204bae96cbdac2bed0f452fb080d"
+        },
+        {
+          "gesture": 3,
+          "furtherTravelPt": [
+            2,
+            18,
+            46,
+            80,
+            92,
+            118,
+            136
+          ],
+          "sha256": "23ba28ae36023550b2974f62e55f30b38dd20f976986a90112d251d1045752de"
+        },
+        {
+          "gesture": 4,
+          "furtherTravelPt": [
+            2,
+            18,
+            46,
+            104,
+            136
+          ],
+          "sha256": "26054b56cb0822344b32a889b00803d0260dd4bf7310a46c5a02387d2bfffdbb"
+        },
+        {
+          "gesture": 5,
+          "furtherTravelPt": [
+            2,
+            18,
+            46,
+            80,
+            116,
+            118,
+            136
+          ],
+          "sha256": "0c51669c24fee74b11a8a4f4b0266e250782123c4e31744e2f22378fa1832daa"
+        },
+        {
+          "gesture": 6,
+          "furtherTravelPt": [
+            2,
+            20,
+            46,
+            78,
+            120
+          ],
+          "sha256": "1e0e380b590320169ace6459a6832388227cd37aaf195c9ef01cfc0cca0c28c1"
+        }
+      ]
+    }
+  }
+}
