@@ -31,6 +31,10 @@ html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-s
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-swipe.is-returning {
   transition: left 280ms cubic-bezier(.18,.9,.25,1), top 280ms cubic-bezier(.18,.9,.25,1), transform 280ms cubic-bezier(.18,.9,.25,1);
 }
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-gliding {
+  opacity: var(--glide-opacity, 1);
+  pointer-events: none;
+}
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-swipe-awaiting { opacity: 0; pointer-events: none; }
 html.sonic-web-refresh #appContent #topSwipeImage { -webkit-user-drag: none; }
 
@@ -59,13 +63,15 @@ html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swi
   -webkit-mask: var(--swipe-intent-icon) center/contain no-repeat;
   mask: var(--swipe-intent-icon) center/contain no-repeat;
 }
-html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-stamp-like {
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-stamp-like,
+.web-swipe-glide-reaction.swipe-stamp-like {
   --swipe-intent-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round' d='M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z'/%3E%3C/svg%3E");
 }
-html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-stamp-pass {
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-stamp-pass,
+.web-swipe-glide-reaction.swipe-stamp-pass {
   --swipe-intent-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' d='m6 6 12 12M18 6 6 18'/%3E%3C/svg%3E");
 }
-html.sonic-web-refresh #appContent #topSwipeCard.is-dragging .swipe-hero-art > .swipe-stamp { transition: none; }
+html.sonic-web-refresh #appContent #topSwipeCard:not(.is-returning) .swipe-hero-art > .swipe-stamp { transition: none; }
 html.sonic-web-refresh #appContent #topSwipeCard.is-empty .swipe-stamp { display: none; }
 html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card {
   background: transparent !important;
@@ -78,6 +84,32 @@ html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card::after 
 @media (prefers-reduced-motion: no-preference) {
   /* Keep the departing title legible until its card clears the incoming one. */
   html.sonic-web-refresh #swipeStartPanel:has(.web-swipe-exit-ghost) #topSwipeCard .swipe-hero-copy { opacity: 0; }
+}
+/* Confirm the decision in the space revealed by the moving cover. */
+.web-swipe-glide-reaction {
+  position: absolute; pointer-events: none; display: grid; place-items: center;
+  width: 116px; height: 116px; margin: -58px 0 0 -58px; border-radius: 50%;
+  color: #84eddf; background: radial-gradient(circle, #17373b 40%, transparent 41%),
+    repeating-radial-gradient(circle, #3c727755 0 1px, transparent 1px 7px);
+  animation: swipe-glide-confirm 460ms ease-out both;
+}
+.web-swipe-glide-reaction.swipe-stamp-pass {
+  color: #f3c5cf; background: radial-gradient(circle, #33262f 40%, transparent 41%),
+    repeating-radial-gradient(circle, #84586b55 0 1px, transparent 1px 7px);
+}
+.web-swipe-glide-reaction::before {
+  content: ""; width: 36px; height: 36px; background: currentColor;
+  -webkit-mask: var(--swipe-intent-icon) center/contain no-repeat;
+  mask: var(--swipe-intent-icon) center/contain no-repeat;
+}
+@keyframes swipe-glide-confirm {
+  0% { opacity: 0; transform: scale(.64); }
+  26% { opacity: 1; transform: scale(1); }
+  65% { opacity: 1; transform: scale(1.08); }
+  100% { opacity: 0; transform: scale(1.24); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .web-swipe-glide-reaction { display: none; animation: none; }
 }
 .web-swipe-reaction {
   position: absolute; display: grid; place-items: center; width: 66px; height: 66px;

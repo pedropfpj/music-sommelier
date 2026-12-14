@@ -179,7 +179,17 @@
       refreshHome();
     });
     const card = doc.getElementById("topSwipeCard");
-    if (card) new root.MutationObserver(refreshHome).observe(card, { attributes: true, attributeFilter: ["class"] });
+    if (card) {
+      // Dragging, voting and player state change classes on every track. The
+      // home copy depends only on whether there is a card.
+      let empty = card.classList.contains("is-empty");
+      new root.MutationObserver(() => {
+        const next = card.classList.contains("is-empty");
+        if (next === empty) return;
+        empty = next;
+        refreshHome();
+      }).observe(card, { attributes: true, attributeFilter: ["class"] });
+    }
     // Picker translations are scheduled after the shared language event.
     root.addEventListener("sonic:language-changed", () => root.queueMicrotask(refreshHome));
     root.addEventListener("sonic:profile-changed", () => root.queueMicrotask(refreshHome));

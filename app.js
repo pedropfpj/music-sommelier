@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe19";
+const SONIC_APP_BUILD_ID = "20261214swipe22";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10870,6 +10870,7 @@ let suggestionQueueTracks = [];
 let suggestionQueueArtistStyleMatches = null;
 let suggestionQueueContextKey = "";
 const prewarmedSwipeAudioByTrack = new Map();
+const prewarmedSwipeCovers = new Map();
 const prewarmedSwipeTrackKeys = new Set();
 const FAST_PREWARM_AUDIO_CACHE_LIMIT = 8;
 let swipeUserAnchoredStyle = "";
@@ -22891,7 +22892,8 @@ function registerTrackFeedback(track, liked, options = {}) {
     if (learned) trackBetaReactionMilestone(event, track, details);
     saveProgress();
   };
-  if (deferEffects) schedulePostBootIdleTask(finishFeedback, { delayMs: 180, timeoutMs: 5000 });
+  if (deferEffects && swipeFeedbackBusy && isWebVisualRefreshEnabled()) scheduleSwipeUiUpdate(finishFeedback);
+  else if (deferEffects) schedulePostBootIdleTask(finishFeedback, { delayMs: 180, timeoutMs: 5000 });
   else finishFeedback();
   return liked ? "liked" : reason;
 }
@@ -57405,9 +57407,20 @@ function prewarmPlaybackCandidates(candidates = []) {
   uniqueCandidates.forEach((track) => {
     const imageUrl = String(track?.coverArtUrl || track?.coverUrl || track?.artworkUrl || "").trim();
     if (imageUrl && typeof Image === "function") {
-      const image = new Image();
-      image.decoding = "async";
-      image.src = imageUrl;
+      // Warm the same size that renderTopSwipeArtwork will actually request.
+      const url = isWebVisualRefreshEnabled() ? topSwipeArtworkUrl(imageUrl) : imageUrl;
+      if (!prewarmedSwipeCovers.has(url)) {
+        const image = new Image();
+        image.decoding = "async";
+        image.onerror = () => {
+          if (prewarmedSwipeCovers.get(url) === image) prewarmedSwipeCovers.delete(url);
+        };
+        image.src = url;
+        prewarmedSwipeCovers.set(url, image);
+        while (prewarmedSwipeCovers.size > FAST_PREWARM_AUDIO_CACHE_LIMIT) {
+          prewarmedSwipeCovers.delete(prewarmedSwipeCovers.keys().next().value);
+        }
+      }
     }
     const warmResolvedPreview = (knownPreview = "") => {
       const trackKey = recommendationTrackKey(track);
@@ -58235,8 +58248,8 @@ function pickDiscovery(prefs, knownArtists, mainArtist, excludedDiscoveryNames =
 function cancelSwipeVisualMotion(element) {
   const motion = element && swipeVisualMotions.get(element);
   if (!motion) return;
-  swipeVisualMotions.delete(element);
   finishSwipeVisualMotion(motion);
+  if (swipeVisualMotions.get(element) === motion) swipeVisualMotions.delete(element);
 }
 
 function finishSwipeVisualMotion(motion) {
@@ -58486,7 +58499,7 @@ function resetSwipeElementPosition(element) {
   if (!element) return;
   clearSwipeReturnTimer(element);
   cancelSwipeVisualMotion(element);
-  element.classList.remove("is-dragging", "is-touching", "is-like", "is-pass", "is-ready", "is-returning", "is-positioned-swipe", "is-accepted", "is-rejected", "is-swipe-awaiting");
+  element.classList.remove("is-dragging", "is-touching", "is-like", "is-pass", "is-ready", "is-returning", "is-gliding", "is-positioned-swipe", "is-accepted", "is-rejected", "is-swipe-awaiting");
   element.style.setProperty("--swipe-x", "0px");
   element.style.setProperty("--swipe-y", "0px");
   element.style.setProperty("--swipe-rotate", "0deg");
@@ -58599,7 +58612,8 @@ function loadNextTopSwipeArtwork(request) {
     topSwipeCard.classList.toggle("has-artist-image", candidate.artistImage);
     topSwipeCard.classList.toggle("has-cover-image", !candidate.artistImage);
   };
-  if (typeof Image !== "function") { commit(); return; }
+  const warm = prewarmedSwipeCovers.get(candidate.url);
+  if ((warm?.complete && warm.naturalWidth) || typeof Image !== "function") { commit(); return; }
   const image = new Image();
   request.image = image;
   image.decoding = "async";
@@ -58876,7 +58890,8 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   setGenreSignalChip(swipeStyleChip, track);
   if (swipeBpmChip) swipeBpmChip.textContent = bpm;
   if (swipeEnergyChip) swipeEnergyChip.textContent = `${t("energyPrefix")} ${energy}`;
-  renderTrackCardSignals(track, prefs);
+  // The post-swipe detail pass already refreshes these hidden badges.
+  if (!swipeFeedbackBusy || !isWebVisualRefreshEnabled()) renderTrackCardSignals(track, prefs);
   syncQuickKnownDecision(track);
   if (recommendationTrackKey(track) !== previousPresentation) animateTopSwipeEntry(track);
 }
@@ -59303,7 +59318,7 @@ function presentInstantSwipeRecommendation({
       .filter((queueTrack) => recommendationTrackKey(queueTrack) !== currentTrackKey)
       .slice(0, SUGGESTION_QUEUE_TARGET);
     suggestionQueueContextKey = recommendationContextKey(finalPrefs);
-    renderSuggestionQueue(finalPrefs);
+    if (!swipeFeedbackBusy || !isWebVisualRefreshEnabled()) renderSuggestionQueue(finalPrefs);
   }
   scheduleSuggestionQueueRefresh(finalPrefs, track, { delayMs: 120 });
 
@@ -60537,20 +60552,81 @@ async function advanceAfterSwipeFeedback({ likedTrack, avoidArtistName = "", mes
   return true;
 }
 
-async function likeCurrentTrackFromSwipe(triggerEl = swipeLikeBtn) {
+// The reaction is behind the moving sleeve. It can finish independently of
+// the player, even while WebKit is switching the source of the next preview.
+function showSwipeGlideReaction(element, direction, gesture) {
+  if (!gesture.artCenter || !element.before) return;
+  const reaction = document.createElement("span");
+  reaction.className = "web-swipe-glide-reaction swipe-stamp-" + direction;
+  reaction.setAttribute("aria-hidden", "true");
+  reaction.style.left = gesture.artCenter.x + "px";
+  reaction.style.top = gesture.artCenter.y + "px";
+  const remove = () => reaction.remove();
+  reaction.addEventListener("animationend", remove, { once: true });
+  reaction.addEventListener("animationcancel", remove, { once: true });
+  window.setTimeout(remove, 650);
+  element.before(reaction);
+}
+
+// Continue moving the actual touch surface, without cloning, reading layout
+// or resetting the player on the release frame. Only use this handoff when
+// the same unlocked direct player can continue playing through the exit.
+function glidePlayingSwipe(element, direction, gesture) {
+  if (!gesture || element !== topSwipeCard || !element.classList.contains("is-positioned-swipe") ||
+      !window.requestAnimationFrame || window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches ||
+      !trackPreview || trackPreview.paused || trackPreview.ended || trackPreview.error ||
+      !activePlaybackMatches({ type: "preview", player: trackPreview }) ||
+      !trackPreviewElementMatchesTrack(currentRecommendation) || !previewAutoplayRequested()) return null;
+
+  clearSwipeVisualGhosts();
+  const sign = direction === "like" ? 1 : -1;
+  const start = gesture.dx;
+  const travel = Math.max(96, gesture.width * .86 - sign * start);
+  const duration = 170;
+  const started = performance.now();
+  let frame, deadline, resolve;
+  const finished = new Promise(done => { resolve = done; });
+  const finish = () => {
+    if (swipeVisualMotions.get(element) !== motion) return;
+    swipeVisualMotions.delete(element);
+    window.cancelAnimationFrame?.(frame);
+    window.clearTimeout(deadline);
+    resolve();
+  };
+  const motion = { finished, cancel: finish };
+  swipeVisualMotions.set(element, motion);
+  element.classList.add("is-gliding");
+  const paint = () => {
+    if (swipeVisualMotions.get(element) !== motion) return;
+    const progress = Math.min(1, (performance.now() - started + 10) / duration);
+    element.style.setProperty("--swipe-x", `${start + sign * travel * progress}px`);
+    element.style.setProperty("--glide-opacity", String(Math.min(1, (1 - progress) * 1.6)));
+    if (progress >= 1) finish();
+    else frame = window.requestAnimationFrame(paint);
+  };
+  // A backgrounded or interrupted tab must not keep ownership of a vote.
+  deadline = window.setTimeout(finish, 215);
+  paint();
+  runSwipeFeedbackUiEffect(() => showSwipeGlideReaction(element, direction, gesture));
+  return finished;
+}
+
+async function likeCurrentTrackFromSwipe(triggerEl = swipeLikeBtn, handoff = null) {
   if (!currentRecommendation) return false;
   const likedTrack = currentRecommendation;
   const feedbackGeneration = recommendationSessionGeneration;
   const heard = hasConfirmedRecommendationListening(likedTrack);
-  // Stop the liked card before selecting its replacement. Besides silencing
-  // the current player immediately, this invalidates late preview/recovery
-  // callbacks that could otherwise restart the previous track over the new
-  // recommendation.
-  stopPlaybackForFeedbackTransition("swipe_like");
   userStats.likedSongs += 1;
   registerTrackFeedback(likedTrack, true, { source: "swipe_like", heard, deferEffects: true });
   let nextMessage = "";
   runSwipeFeedbackUiEffect(() => { nextMessage = appendSwipeLearningMessage(t("swipeLikedNext")); });
+  pendingSwipeAdvance = { likedTrack, message: nextMessage, positive: true };
+  if (handoff) {
+    await handoff;
+    if (!recommendationSessionIsCurrent(feedbackGeneration) || currentRecommendation !== likedTrack ||
+        currentActiveAppTabName() !== "discover") return false;
+  }
+  stopPlaybackForFeedbackTransition("swipe_like");
   runSwipeFeedbackUiEffect(() => registerSpiritSignal(likedTrack.style, 1.25));
   runSwipeFeedbackUiEffect(() => playUiSfx("like"));
   runSwipeFeedbackUiEffect(() => burstConfetti(triggerEl || swipeTrackCard, ["#6effdc", "#7de0ff", "#ffd07d"]));
@@ -60564,7 +60640,6 @@ async function likeCurrentTrackFromSwipe(triggerEl = swipeLikeBtn) {
   runSwipeFeedbackUiEffect(() => { followupOptions.celebrate = shouldCelebrateSpiritUnlockOnSongs(); });
   pendingQuickKnownAdvance = null;
   runSwipeFeedbackUiEffect(() => syncQuickKnownDecision(null));
-  pendingSwipeAdvance = { likedTrack, message: nextMessage, positive: true };
   const generated = await advanceAfterSwipeFeedback(pendingSwipeAdvance);
   if (!recommendationSessionIsCurrent(feedbackGeneration)) return false;
   runSwipeFeedbackUiEffect(() => scheduleSwipeUiUpdate(() => {
@@ -60575,12 +60650,11 @@ async function likeCurrentTrackFromSwipe(triggerEl = swipeLikeBtn) {
   return generated;
 }
 
-async function passCurrentTrackFromSwipe(triggerEl = swipePassBtn) {
+async function passCurrentTrackFromSwipe(triggerEl = swipePassBtn, handoff = null) {
   if (!currentRecommendation || !lastPrefs) return false;
   const rejectedTrack = currentRecommendation;
   const feedbackGeneration = recommendationSessionGeneration;
   const feedbackReason = inferNegativeFeedbackReason(rejectedTrack);
-  stopPlaybackForFeedbackTransition("swipe_pass");
   userStats.skipped += 1;
   registerTrackFeedback(rejectedTrack, false, {
     source: "swipe_pass", reason: feedbackReason, heard: feedbackReason === "taste_mismatch", deferEffects: true
@@ -60599,6 +60673,12 @@ async function passCurrentTrackFromSwipe(triggerEl = swipePassBtn) {
     positive: false,
     feedbackReason
   };
+  if (handoff) {
+    await handoff;
+    if (!recommendationSessionIsCurrent(feedbackGeneration) || currentRecommendation !== rejectedTrack ||
+        currentActiveAppTabName() !== "discover") return false;
+  }
+  stopPlaybackForFeedbackTransition("swipe_pass");
   const generated = await advanceAfterSwipeFeedback(pendingSwipeAdvance);
   if (!recommendationSessionIsCurrent(feedbackGeneration)) return false;
   runSwipeFeedbackUiEffect(() => playUiSfx("dislike"));
@@ -60610,9 +60690,9 @@ async function passCurrentTrackFromSwipe(triggerEl = swipePassBtn) {
   return generated;
 }
 
-function animateSwipeCommit(element, direction = "like") {
+function animateSwipeCommit(element, direction = "like", heldWidth = 0) {
   if (!element) return;
-  const width = swipeThresholds(element).width;
+  const width = heldWidth || swipeThresholds(element).width;
   const sign = direction === "like" ? 1 : -1;
   const exitX = sign * Math.max(width * 1.28, 390);
   element.style.setProperty("--swipe-exit-x", `${exitX}px`);
@@ -60633,7 +60713,8 @@ function runSwipeFeedbackUiEffect(effect) {
   }
 }
 
-async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard, { restoreRejectedGesture = false } = {}) {
+async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard, { restoreRejectedGesture = false, gesture = null } = {}) {
+  let handoff = null;
   let ownsFeedback = false;
   let animatedEl = null;
   let generation = recommendationSessionGeneration;
@@ -60660,8 +60741,10 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard, { re
     runSwipeFeedbackUiEffect(() => renderDiscoveryFilterSummary());
     const decorated = runSwipeFeedbackUiEffect(() => {
       animatedEl.classList.remove("is-dragging", "is-returning");
-      animateSwipeCommit(animatedEl, direction);
-      // Keep selection/audio in the original gesture stack on mobile Safari.
+      animateSwipeCommit(animatedEl, direction, gesture?.width);
+      if (!retry) handoff = glidePlayingSwipe(animatedEl, direction, gesture);
+      if (handoff) return;
+      // A paused or unopened player must still start in this gesture.
       const webMotion = animatedEl === topSwipeCard && animateTopSwipeExit(direction);
       animatedEl.classList.add(webMotion ? "is-swipe-awaiting" : direction === "like" ? "is-accepted" : "is-rejected");
     });
@@ -60681,8 +60764,8 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard, { re
     if (!recommendationSessionIsCurrent(generation) || previousTrack !== currentRecommendation) return false;
     let generated;
     if (retry) generated = await advanceAfterSwipeFeedback(retry);
-    else if (direction === "like") generated = await likeCurrentTrackFromSwipe(triggerEl);
-    else generated = await passCurrentTrackFromSwipe(triggerEl);
+    else if (direction === "like") generated = await likeCurrentTrackFromSwipe(triggerEl, handoff);
+    else generated = await passCurrentTrackFromSwipe(triggerEl, handoff);
     if (generated && recommendationSessionIsCurrent(generation)) pendingSwipeAdvance = null;
     if (recommendationSessionIsCurrent(generation) && !generated &&
         (!currentRecommendation || recommendationTrackKey(currentRecommendation) === previousTrackKey) && currentActiveAppTabName() === startedTab) {
@@ -60790,7 +60873,7 @@ function finishSwipePointer(event, canceled = false) {
   const stillCurrent = state.track === currentRecommendation && recommendationSessionIsCurrent(state.generation) &&
     state.tab === currentActiveAppTabName();
   if (!canceled && (state.locked || horizontalRelease) && stillCurrent && decision.shouldCommit) {
-    void completeSwipeFeedback(decision.direction, element, { restoreRejectedGesture: true });
+    void completeSwipeFeedback(decision.direction, element, { restoreRejectedGesture: true, gesture: state });
     return;
   }
   returnSwipeElementToCenter(element);
@@ -60893,6 +60976,15 @@ function beginSwipePointer(event, element) {
     // Mobile WebKit can keep the cover's accelerated transform frozen while
     // the finger is down. Keep the same coordinate system through recoil.
     const positioned = event.pointerType === "touch" && window.CSS?.supports?.("-webkit-touch-callout", "none");
+    // Read with the existing pointer-down measurements, never at release.
+    const art = positioned && element.querySelector?.(".swipe-hero-art");
+    if (art && art.offsetParent === element) {
+      swipeDragState.artCenter = {
+        x: element.offsetLeft + art.offsetLeft + art.offsetWidth / 2,
+        y: element.offsetTop + art.offsetTop + art.offsetHeight / 2
+      };
+    }
+    element.parentElement?.querySelector?.(".web-swipe-glide-reaction")?.remove();
     element.classList.toggle("is-positioned-swipe", Boolean(positioned));
     element.classList.add("is-touching");
     if (!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) {
@@ -60990,7 +61082,7 @@ function renderRecommendation(track, prefs, { exactEdition = false } = {}) {
         )
       ].slice(0, SUGGESTION_QUEUE_TARGET);
       suggestionQueueContextKey = recommendationContextKey(prefs);
-      renderSuggestionQueue(prefs);
+      if (!webSwipe) renderSuggestionQueue(prefs);
     }
   }
 
