@@ -11,6 +11,10 @@ html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-dragging { t
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-swipe-awaiting { opacity: 0; pointer-events: none; }
 html.sonic-web-refresh #appContent #topSwipeImage { -webkit-user-drag: none; }
 .web-swipe-exit-ghost { pointer-events: none !important; user-select: none; will-change: transform, opacity; }
+@media (prefers-reduced-motion: no-preference) {
+  /* Keep the departing title legible until its card clears the incoming one. */
+  html.sonic-web-refresh #swipeStartPanel:has(.web-swipe-exit-ghost) #topSwipeCard .swipe-hero-copy { opacity: 0; }
+}
 .web-swipe-reaction {
   position: absolute; display: grid; place-items: center; width: 66px; height: 66px;
   z-index: 32; pointer-events: none; border-radius: 50%; background: #13282a;

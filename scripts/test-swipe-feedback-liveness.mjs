@@ -212,4 +212,42 @@ for (const interruption of ["vertical-scroll", "second-pointer", "lost-capture"]
   assert.equal(c.swipeDragState.pointerId, 7, "A fresh interaction starts immediately after cancellation");
   cases += 1;
 }
+for (const superseded of [false, true]) {
+  const { c } = context();
+  let finishExit, cancelEntry;
+  const exit = { finished: new Promise(resolve => { finishExit = resolve; }) };
+  const entry = { finished: new Promise((_, reject) => { cancelEntry = reject; }) };
+  c.swipeVisualGhosts.add({ animation: exit });
+  c.swipeVisualMotions.set(c.topSwipeCard, entry);
+  const scheduled = [], calls = [];
+  c.schedulePostBootIdleTask = job => scheduled.push(job);
+  for (const name of ["hydrateTrackCoverArt", "renderRecommendationWhy", "renderTrackCardSignals", "renderGenreGuide",
+    "renderArtistVisualFallback", "hydrateArtistVisual", "resetRadioBrowserPanel", "revealListeningNarrative",
+    "applyGenreVibeTheme", "renderSwipeStyleRail", "renderArtistHub", "pulseLine", "renderRecentListeners",
+    "renderTopListeners", "renderTrackInsightPanel"]) c[name] = () => calls.push(name);
+  c.scheduleRecommendationDetailRender(original, c.lastPrefs, true);
+  assert.deepEqual(calls, ["hydrateTrackCoverArt"], "Missing artwork starts while the card is entering");
+  finishExit();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(scheduled.length, 0, "The departing card cannot release detail work while entry is pending");
+  if (superseded) c.currentRecommendation = replacement;
+  cancelEntry(new Error("New interaction"));
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(scheduled.length, 1, "Cancellation also releases the detail renderer");
+  scheduled[0]();
+  assert.equal(calls.includes("renderTrackInsightPanel"), !superseded, "Only the current recording can update its panels");
+  assert.equal(calls.filter(name => name === "hydrateTrackCoverArt").length, 1);
+  cases++;
+}
+{
+  const { c } = context();
+  c.canonicalOriginForArtist = () => null;
+  c.catalog = [{ artist: "No origin tags" }, { artist: "Target", artistCountry: "Germany" }, { artist: "Target", artistArea: "Berlin" }];
+  c.isArtistMatch = () => { throw new Error("Rows without origin data must not invoke the artist matcher"); };
+  assert.equal(c.quizOriginSignalForArtist("Target").country, "Germany");
+  assert.equal(c.quizOriginSignalForArtist("Target").area, "Berlin");
+  c.catalog.push({ artist: "Target", artistCountry: "France" });
+  assert.equal(c.quizOriginSignalForArtist("Target"), null, "Conflicting country evidence remains ambiguous");
+  cases++;
+}
 console.log(`Swipe feedback liveness passed: ${cases} offline fault/race/ownership cases; no provider audio or network.`);

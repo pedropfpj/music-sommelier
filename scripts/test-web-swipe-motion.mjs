@@ -24,7 +24,7 @@ const report = { engine, mode: bundle ? "bundle" : "source", origin: preview.bas
 const out = process.env.SONIC_SWIPE_MOTION_REPORT || new URL(`../.vercel/swipe-motion-20261209/${engine}-${bundle ? "bundle" : "source"}.json`, import.meta.url);
 const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600"><rect width="600" height="600" fill="#286c74"/></svg>';
 const previewRecordings = new Map();
-const rate = 16000, samples = rate * 8;
+const rate = 16000, samples = rate * 30;
 const wav = Buffer.alloc(44 + samples * 2);
 wav.write("RIFF"); wav.writeUInt32LE(wav.length - 8, 4); wav.write("WAVEfmt ", 8);
 wav.writeUInt32LE(16, 16); wav.writeUInt16LE(1, 20); wav.writeUInt16LE(1, 22);
@@ -52,7 +52,7 @@ await page.route("**/*", async route => {
 async function playingPreview(key, minimumTime) {
   await page.waitForFunction(({ key, minimumTime }) => recommendationTrackKey(currentRecommendation) === key &&
     trackPreviewElementMatchesTrack(currentRecommendation) && !trackPreview.paused && trackPreview.currentTime >= minimumTime,
-    { key, minimumTime }, { timeout: 6000 });
+    { key, minimumTime }, { polling: 50, timeout: 6000 });
   const playing = await page.evaluate(() => ({ url: trackPreview.currentSrc, time: trackPreview.currentTime }));
   assert.equal(previewRecordings.get(playing.url), key, "The playing synthetic preview must belong to the displayed recording");
   return playing;
@@ -107,7 +107,7 @@ async function finishTrace() {
 async function settle(key) {
   await page.waitForFunction(key => !swipeFeedbackBusy && recommendationTrackKey(currentRecommendation) !== key, key, { timeout: 30000 });
   await page.waitForFunction(() => !document.querySelector(".web-swipe-exit-ghost,.web-swipe-reaction") && topSwipeCard.getAnimations().length === 0,
-    undefined, { timeout: 3000 });
+    undefined, { polling: 50, timeout: 3000 });
   await page.waitForTimeout(60);
   assert.equal(await page.locator(".web-swipe-exit-ghost, .web-swipe-reaction").count(), 0);
   assert.equal(await page.evaluate(() => topSwipeCard.classList.contains("is-swipe-awaiting")), false);
@@ -246,13 +246,21 @@ try {
       const elapsedMs = performance.now() - start, ghost = document.querySelector(".web-swipe-exit-ghost");
       const after = { card: bounds(ghost), art: bounds(ghost.querySelector(".swipe-hero-art")), copy: bounds(ghost.querySelector(".swipe-hero-copy")) };
       const result = { before, after, elapsedMs, inert: ghost.inert, media: ghost.querySelectorAll("audio,video,iframe").length, duplicateIds: ghost.querySelectorAll("[id]").length };
+      const copyOpacity = card => Number(getComputedStyle(card.querySelector(".swipe-hero-copy")).opacity);
+      result.incomingTextDuringExit = copyOpacity(topSwipeCard);
+      result.departingTextDuringExit = copyOpacity(ghost);
       const exit = ghost.getAnimations()[0];
       exit.pause(); exit.currentTime = 215;
       result.overflow = document.documentElement.scrollWidth - document.documentElement.clientWidth;
-      clearSwipeVisualGhosts(); return result;
+      clearSwipeVisualGhosts();
+      result.incomingTextAfterExit = copyOpacity(topSwipeCard);
+      return result;
     });
     report.geometry.push({ width, ...geometry });
     assert.equal(geometry.inert, true); assert.equal(geometry.media, 0); assert.equal(geometry.duplicateIds, 0);
+    assert.equal(geometry.incomingTextDuringExit, 0);
+    assert.equal(geometry.departingTextDuringExit, 1);
+    assert.equal(geometry.incomingTextAfterExit, 1);
     assert.equal(geometry.overflow, 0, `${width}px exit must stay within the horizontal scrolling viewport`);
     for (const node of ["card", "art", "copy"]) for (const key of ["x", "y", "width", "height"]) {
       assert.ok(Math.abs(geometry.before[node][key] - geometry.after[node][key]) < 2, `${width}px ${node}.${key}: ghost must preserve the actual card geometry (${geometry.before[node][key]} vs ${geometry.after[node][key]})`);
@@ -329,6 +337,7 @@ try {
 } catch (error) {
   report.passed = false; report.error = error.stack;
   report.failureState = await page.evaluate(() => ({ busy: swipeFeedbackBusy, key: recommendationTrackKey(currentRecommendation), likes: likedTrackHistory.length, passes: dislikedTrackHistory.length,
+    preview: { url: trackPreview.currentSrc, time: trackPreview.currentTime, paused: trackPreview.paused, ended: trackPreview.ended, status: previewStatus?.textContent },
     animations: [...document.querySelectorAll(".web-swipe-exit-ghost,.web-swipe-reaction")].map(el => ({ className: el.className, animations: el.getAnimations().map(a => ({ time: a.currentTime, state: a.playState, rate: a.playbackRate })) })),
     frames: window.motionTrace })).catch(() => null);
   throw error;

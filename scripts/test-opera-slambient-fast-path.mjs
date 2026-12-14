@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { createAppRuntimeTestContext } from "./app-runtime-test-harness.mjs";
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const source = fs.readFileSync(path.join(rootDir, "app.js"), "utf8");
@@ -64,7 +65,21 @@ assert.doesNotMatch(
   "Opera fast fallback must not recycle a previously presented track."
 );
 assert.match(primaryPicker, /buildGlobalArtistExclusionSet/);
-assert.match(primaryPicker, /artistSetHasMatch\(blockedArtists,\s*track\.artist\)/);
+const app = createAppRuntimeTestContext();
+const slambient = app.CURATED_BANDCAMP_TRACK_EXPANSION.filter(track => track.style === "slambient");
+const duo = slambient.find(track => track.artist === "Cindervomit X Phyllorum");
+const otherArtist = slambient.find(track => track.artist === "Orcoro");
+assert.ok(duo && otherArtist);
+// After the first five recordings, this is the normal catalog/queue continuation.
+for (const track of app.catalog.filter(track => track.style !== "slambient").slice(0, 5)) {
+  app.seenTrackKeysMemory.add(app.recommendationTrackKey(track));
+}
+app.suggestionQueueTracks = app.catalog = [duo];
+assert.equal(app.pickInstantPrimaryNextTrack(null, "slambient"), duo);
+app.blockedArtistsMemory.add("Phyllorum");
+assert.equal(app.pickInstantPrimaryNextTrack(null, "slambient"), null, "Blocking one credited artist must exclude their collaboration from both the queue and catalog");
+app.suggestionQueueTracks = app.catalog = [duo, otherArtist];
+assert.equal(app.pickInstantPrimaryNextTrack(null, "slambient"), otherArtist, "A different playable Slambient artist remains available");
 assert.match(primaryPicker, /trackHasInstantPlaybackRoute/);
 assert.ok(
   instantPresenter.indexOf("renderRecommendation(track, finalPrefs)") < instantPresenter.indexOf("pickDiscovery(finalPrefs"),

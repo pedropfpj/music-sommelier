@@ -461,6 +461,38 @@ await check("a reload keeps a manually selected style and ignores the style prin
   assert.equal(ctx.explicitSwipeAnchorStyle(), track.style);
 });
 
+await check("opening score bounds preserve eligibility, corrections, blocked high scores and first ties", () => {
+  const ctx = fresh("opening-score-bounds");
+  const makeTrack = (song, points, extra = {}) => ({ artist: song, song, style: "house", points, ...extra });
+  const blocked = makeTrack("Blocked", 40, { blocked: true });
+  const leader = makeTrack("Leader", 5);
+  const low = makeTrack("Low", -10);
+  const corrected = makeTrack("Corrected", -5, { curatedPoints: 7 });
+  const tie = makeTrack("Tie", 7);
+  const known = makeTrack("Known", 50, { known: true });
+  const ineligible = makeTrack("Ineligible", 90, { invalid: true });
+  const tracks = [blocked, leader, low, corrected, tie, known, ineligible];
+  ctx.catalogTracksForStyle = () => tracks;
+  ctx.trackHasVerifiedImmediateAudioPreview = () => true;
+  ctx.isTrackEligibleForRecommendation = track => {
+    if (track.curatedPoints !== undefined) track.points = track.curatedPoints;
+    return !track.invalid;
+  };
+  const checked = [];
+  ctx.interactionFallbackTrackMatchesPrefs = track => { checked.push(track); return !track.blocked; };
+  ctx.trackBlockedByKnownSignals = track => Boolean(track.known);
+  ctx.personalTasteScore = track => track.points;
+  for (const name of ["hierarchicalStyleAffinityScore", "getAdaptiveScore", "hashUnit", "previewPenaltyForTrack", "globalExposurePenalty"]) ctx[name] = () => 0;
+  ctx.trackStyleConfidenceValue = () => 1;
+  ctx.hasReliableBpmForTrack = () => true;
+
+  assert.equal(ctx.pickWebOpeningSequenceTrack({ style: "house" }), corrected);
+  assert.ok(!checked.includes(low) && !checked.includes(tie), "Candidates whose upper bound cannot beat the current winner skip further checks");
+  assert.ok(checked.includes(blocked) && checked.includes(known), "Even a high score still requires all exclusions");
+  ctx.interactionFallbackTrackMatchesPrefs = () => false;
+  assert.equal(ctx.pickWebOpeningSequenceTrack({ style: "house" }), null, "No eligible track must leave the deck empty");
+});
+
 await check("anchored feedback preserves an explicit BPM choice when the ready pool is exhausted", async () => {
   const ctx = sequenceVisitor("anchored-filter");
   const prefs = { style: "house", bpm: "110-124" };

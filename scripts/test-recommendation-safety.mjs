@@ -114,6 +114,11 @@ assert.match(
 );
 assert.match(
   functionSource("interactionFallbackTrackAllowed"),
+  /isEligibleInteractionFallbackTrack\(track, sourceTrack\) &&\s*interactionFallbackTrackMatchesPrefs\(track, prefs, sourceTrack, options\)/,
+  "The interaction fallback must require eligibility and the shared preference checks"
+);
+assert.match(
+  functionSource("interactionFallbackTrackMatchesPrefs"),
   /trackMatchesRequestedSubgenreEvidence\(track,\s*prefs\)[\s\S]*return false/,
   "The interaction fallback must keep the verified fine-subgenre contract"
 );

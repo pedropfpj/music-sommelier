@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261213swipe5";
+const SONIC_APP_BUILD_ID = "20261213swipe6";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -58985,8 +58985,8 @@ function pickWebOpeningSequenceTrack(prefs = {}, sourceTrack = null, { reaction 
   // reshuffling a provider-backed suggestion queue must not pick the next card.
   for (const track of catalogTracksForStyle(prefs.style)) {
     if (!styles.has(track.style) || !trackHasVerifiedImmediateAudioPreview(track)) continue;
-    if (!interactionFallbackTrackAllowed(track, prefs, sourceTrack, avoidArtistName, { allowSeen: true, blockedArtists })) continue;
-    if (trackBlockedByKnownSignals(track, exclusions.keys, exclusions.titles)) continue;
+    // Eligibility applies curated style/BPM corrections used by the score.
+    if (!isEligibleInteractionFallbackTrack(track, sourceTrack)) continue;
     const styleFit = hierarchicalStyleAffinityScore(track.style, prefs);
     const sameStyle = track.style === sourceStyle;
     const sameFamily = sourceFamily && familyOf(track.style) === sourceFamily;
@@ -59001,14 +59001,16 @@ function pickWebOpeningSequenceTrack(prefs = {}, sourceTrack = null, { reaction 
     const filterFit =
       moodFit * (prefs.style ? 0.2 : 1) +
       (prefs.vocals && track.vocals === prefs.vocals ? 6 : 0);
-    const score =
-      styleFit + personalTasteScore(track, prefs) + reactionFit + filterFit +
-      getAdaptiveScore(track) * 0.5 +
-      trackStyleConfidenceValue(track) * 2 +
-      (hasReliableBpmForTrack(track) ? 0.35 : 0) -
-      previewPenaltyForTrack(track) -
-      Math.min(3, globalExposurePenalty(track) / 15) +
-      hashUnit(`${seed}::${recommendationTrackKey(track)}`) * 9;
+    const baseScore = styleFit + personalTasteScore(track, prefs) + reactionFit + filterFit + getAdaptiveScore(track) * 0.5;
+    const seededBonus = hashUnit(`${seed}::${recommendationTrackKey(track)}`) * 9;
+    // Confidence contributes at most 2, exact tempo at most 0.35, and the
+    // remaining adjustments are penalties. The earlier candidate wins ties.
+    if (baseScore + 2 + 0.35 + seededBonus <= bestScore) continue;
+    if (!interactionFallbackTrackMatchesPrefs(track, prefs, sourceTrack, { allowSeen: true, blockedArtists })) continue;
+    if (trackBlockedByKnownSignals(track, exclusions.keys, exclusions.titles)) continue;
+    const score = baseScore + trackStyleConfidenceValue(track) * 2 +
+      (hasReliableBpmForTrack(track) ? 0.35 : 0) - previewPenaltyForTrack(track) -
+      Math.min(3, globalExposurePenalty(track) / 15) + seededBonus;
     if (score > bestScore) {
       bestTrack = track;
       bestScore = score;
@@ -59762,18 +59764,23 @@ function interactionFallbackStyleCandidates(prefs = {}, sourceTrack = null) {
   ]).slice(0, INTERACTION_FALLBACK_STYLE_LIMIT);
 }
 
-function interactionFallbackTrackAllowed(
+function isEligibleInteractionFallbackTrack(track, sourceTrack) {
+  if (!track || track === sourceTrack) return false;
+  const trackKey = recommendationTrackKey(track);
+  return Boolean(trackKey && trackKey !== recommendationTrackKey(sourceTrack) && isTrackEligibleForRecommendation(track));
+}
+
+function interactionFallbackTrackAllowed(track, prefs, sourceTrack, avoidArtistName = "", options = {}) {
+  return Boolean(prefs && isEligibleInteractionFallbackTrack(track, sourceTrack) &&
+    interactionFallbackTrackMatchesPrefs(track, prefs, sourceTrack, options));
+}
+
+function interactionFallbackTrackMatchesPrefs(
   track,
   prefs,
   sourceTrack,
-  avoidArtistName = "",
   { allowSeen = false, allowMatureStyle = false, blockedArtists = new Set(), excludedTrackKeys = new Set(), excludedTrackTitles = new Set() } = {}
 ) {
-  if (!track || !prefs || track === sourceTrack) return false;
-  const trackKey = recommendationTrackKey(track);
-  const sourceKey = recommendationTrackKey(sourceTrack);
-  if (!trackKey || (sourceKey && trackKey === sourceKey)) return false;
-  if (!isTrackEligibleForRecommendation(track)) return false;
   // Fast interaction cards must already have a real playback route. A track
   // ID that might resolve later is not enough: Opera exposed that gap as a
   // disabled player after an otherwise fast recommendation.
@@ -60413,7 +60420,7 @@ function beginSwipePointer(event, element) {
   };
 }
 
-function scheduleRecommendationDetailRender(track, prefs) {
+function scheduleRecommendationDetailRender(track, prefs, afterWebSwipe = false) {
   const trackKey = recommendationTrackKey(track);
   const token = ++recommendationDetailRenderToken;
   const run = () => {
@@ -60424,7 +60431,7 @@ function scheduleRecommendationDetailRender(track, prefs) {
     renderGenreGuide(track);
     renderArtistVisualFallback(track);
     void hydrateArtistVisual(track);
-    void hydrateTrackCoverArt(track);
+    if (!afterWebSwipe) void hydrateTrackCoverArt(track);
     resetRadioBrowserPanel(track);
     void revealListeningNarrative(track, prefs);
     applyGenreVibeTheme(track.style);
@@ -60444,6 +60451,16 @@ function scheduleRecommendationDetailRender(track, prefs) {
     renderTrackInsightPanel(track, prefs);
   };
 
+  if (afterWebSwipe) {
+    // Start missing artwork immediately. Secondary panels can wait until the
+    // outgoing card and the incoming card have both finished or been canceled.
+    void hydrateTrackCoverArt(track);
+    const motions = [...swipeVisualGhosts].map(({ animation }) => animation.finished);
+    const entry = swipeVisualMotions.get(topSwipeCard);
+    if (entry) motions.push(entry.finished);
+    void Promise.allSettled(motions).then(() => schedulePostBootIdleTask(run));
+    return;
+  }
   window.requestAnimationFrame(() => {
     window.setTimeout(run, 0);
   });
@@ -60457,8 +60474,10 @@ function renderRecommendation(track, prefs, { exactEdition = false } = {}) {
   if (friendsPlaybackContext && !friendsPlaybackMatches(track)) friendsPlaybackContext = null;
   renderFriendsPlaybackNotice();
   weeklyRecommendsController?.trackChanged?.(track);
-  setActiveAppTab("discover");
+  const webSwipe = swipeFeedbackBusy && isWebVisualRefreshEnabled() && currentActiveAppTabName() === "discover";
+  if (!webSwipe || dailyDjReminderLaunchPending || weeklyHighlightsReminderLaunchPending) setActiveAppTab("discover");
   pendingQuickKnownAdvance = null;
+  updateSwipeFeedbackCard(track, prefs);
   const meta = getTrackMetadata(track);
   const displayLabel = authorizedPreviewDetails.has(track)
     ? sonicTinyCopy("Prévia autorizada", "Authorized preview", "Vista previa autorizada")
@@ -60477,7 +60496,6 @@ function renderRecommendation(track, prefs, { exactEdition = false } = {}) {
   if (keyInfo) keyInfo.textContent = `${t("keyPrefix")}: ${meta.musicalKey}`;
   if (catalogInfo) catalogInfo.textContent = formatCatalogInfo(meta, displayLabel);
   if (songVibe) songVibe.textContent = currentLanguage === "pt" ? track.vibe : t("genericVibe", { style: recommendationStyleDisplayLabel(track) });
-  updateSwipeFeedbackCard(track, prefs);
   // A late preview recovery can replace the painted recommendation after the
   // deck was already prepared. Keep the deck's "Agora" slot anchored to the
   // track the listener is actually seeing, so a stale card is never presented
@@ -60553,7 +60571,7 @@ function renderRecommendation(track, prefs, { exactEdition = false } = {}) {
   if (noveltyEnjoyPrompt) noveltyEnjoyPrompt.classList.add("hidden");
   renderTrackRating(track);
   void loadSocialComments({ targetType: socialCommentsState.targetType, silent: true });
-  scheduleRecommendationDetailRender(track, prefs);
+  scheduleRecommendationDetailRender(track, prefs, webSwipe);
 }
 
 async function renderPreview(track, options = {}) {
@@ -61422,6 +61440,8 @@ function quizOriginSignalForArtist(artistName = "") {
   const countries = new Set();
   const areas = new Set();
   catalog.forEach((track) => {
+    // A row without origin data cannot contribute a country or an area.
+    if (!track?.artistCountry && !track?.artistArea) return;
     const trackArtist = String(track?.artist || "").trim();
     if (!trackArtist) return;
     const trackKey = normalize(trackArtist);
