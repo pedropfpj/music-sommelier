@@ -1,8 +1,8 @@
 {
   "kind": "swipe-return-and-owned-animation-recovery-draft",
-  "status": "prepublication-browser-accepted-awaiting-native-and-public",
-  "passed": null,
-  "updatedAt": "2026-12-14T07:39:50.755528+00:00",
+  "status": "published-and-validated",
+  "passed": true,
+  "updatedAt": "2026-12-14T07:48:13.993395+00:00",
   "implementationBuild": "20261214swipe8",
   "visualVersion": "20261214iphone3",
   "baseCommit": "4561ec80f78cca6c8803559779ad0b91cd773772",
@@ -358,7 +358,6 @@
       },
       "lockRemoved": true
     },
-    "pendingWork": "Browser acceptance complete in WebKit and Chromium; native runtime and public-release receipts remain pending.",
     "preservedFailedAttempts": [
       {
         "status": "failed",
@@ -414,10 +413,129 @@
     }
   },
   "nativeSafari": {
-    "status": "not-run-for-this-recovery",
-    "passed": null,
-    "receipt": null,
+    "status": "passed",
+    "passed": true,
+    "codeCommit": "c1888af8772430c2bd4a83e193a33d3bc281d29f",
+    "applicationBuild": "20261214swipe8",
+    "visualVersion": "20261214iphone3",
+    "implementationSourceSha256": "d692692efb1e240016d7ff76c1e6afbaaf6cb30b0c76f44016cf2c71dfbc2e75",
+    "executedPublicBundleSha256": "6acb56a80baaff704e81a3770d994cdcf8a23c67da45bc9d3acfe4c5d59e725c",
+    "harnessSha256": "fdac097a06c39db66ce44baf5d06df85096af76073391e43ac71fc758235bd89",
+    "device": "iPhone 17 iOS 26.5 Simulator",
     "physicalDevice": false,
+    "environment": {
+      "identifier": "com.apple.CoreSimulator.SimRuntime.iOS-26-5",
+      "deviceType": "com.apple.CoreSimulator.SimDeviceType.iPhone-17",
+      "deviceName": "Sonic Search iPhone 17 iOS 26.5",
+      "deviceMetadataState": 1,
+      "deviceMetadataHash": "db9716bb26427a0ea4fef9e36decf3de692a3643613558cf63283dd98d0e7666",
+      "physicalDevice": false,
+      "profileInfoPath": "/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Info.plist",
+      "profileInfoHash": "b6234798a97fec5b18cc5f60f4a1022ab9379556ca693c08da5a40ade7d63c67",
+      "profileBundleVersion": "384",
+      "profileShortVersion": "384",
+      "safariInfoPath": "/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/Applications/MobileSafari.app/Info.plist",
+      "safariInfoHash": "eb84443f5222e030f08c40a93e130be027ed4c78afa4c774c6616a037982902d",
+      "safariVersion": "26.5",
+      "safariBundleVersion": "8624.2.5.10.4"
+    },
+    "counts": {
+      "steps": 5,
+      "postFeedbackAudioUiConfirmed": 5,
+      "initialAudioCounted": 0,
+      "currentCards": 6,
+      "uniqueCurrentArtistTitlePairs": 6,
+      "uniqueFullArtistDisplayCredits": 6,
+      "priorPairs": 132,
+      "newDeliveryPriorOverlaps": 0,
+      "initialPriorOverlap": false,
+      "allCurrentPriorOverlaps": 0,
+      "positiveReactions": 3,
+      "negativeReactions": 2,
+      "buttonTaps": 2,
+      "nativeDrags": 3,
+      "coverDrags": 2,
+      "titleDrags": 1,
+      "earlyChecks": 5,
+      "lateChecks": 5,
+      "allFourEarlyLateFlagsTrue": true,
+      "fullboundsSamples": 11
+    },
+    "earlyAndLateHittableBooleansTrue": 20,
+    "holdBeforeDragSeconds": 1.2,
+    "audioUiMinimumProgressSeconds": 1,
+    "initialReadiness": {
+      "ready": true,
+      "elapsedSeconds": 1.8804302083153743,
+      "deadlineSeconds": 25,
+      "samples": 1,
+      "originalCard": {
+        "artist": "Bentley Rhythm Ace",
+        "cardFrame": {
+          "height": 370,
+          "width": 366,
+          "x": 18,
+          "y": 225
+        },
+        "key": "midlander (there can only be one...)::bentley rhythm ace",
+        "meta": "Bentley Rhythm Ace • 1997",
+        "title": "Midlander (There Can Only Be One...)",
+        "titleFrame": {
+          "height": 59,
+          "width": 212,
+          "x": 95,
+          "y": 465
+        }
+      },
+      "sameCardThroughReadinessAndFraming": true,
+      "extraInputSent": false
+    },
+    "initialAudioCounted": false,
+    "geometry": {
+      "minimumClearancePt": 43,
+      "requiredClearancePt": 4,
+      "maxAbsCardTopDrift": 0,
+      "betweenDecisionHelperPans": 0,
+      "initialAlignmentMarker": [
+        "SONIC_AUTOPLAY_INITIAL_ALIGNMENT panDistance=-10.0"
+      ]
+    },
+    "historyReset": false,
+    "extraPlayAfterFeedback": false,
+    "normalReloadExactlyOnceInXCTest": true,
+    "receipt": {
+      "file": ".vercel/swipe-recovery-20261214/native/focused-validation.json",
+      "sha256": "e23b91192c392f31a887b92a1c99410aa1c1be64aa0537d5484335aae2f87b61"
+    },
+    "process": {
+      "file": ".vercel/swipe-recovery-20261214/native/native-recovery-process.json",
+      "sha256": "a7bc9927fc532d59fc98b47737064b2c1e558437b00ce8e4e07224aa0bf2b5d9"
+    },
+    "rawLog": {
+      "file": ".vercel/swipe-recovery-20261214/native/native-recovery.log",
+      "sha256": "11e135d485095a744abfa8c592969f571f509cc2bddacb197cb1b259f3635753"
+    },
+    "buildIdentity": {
+      "file": ".vercel/swipe-recovery-20261214/native/build-identity.json",
+      "sha256": "29fdb664a84e8f2193ee1674302a15bc396ed0322831e0d6efbd4ccdad8b983b"
+    },
+    "screenshot": {
+      "file": ".vercel/swipe-recovery-20261214/native/native-recovery-final.png",
+      "sha256": "e98b01c6676f794915547b788a7ada8bd247176f769451eb8b8cc9ea6c5272ab",
+      "inspected": true,
+      "finding": "Final ASTOR/Rise Up card, artwork and both feedback buttons are visible above the app navigation; no departing ghost/reaction overlay or clipping is visible. A stationary final screenshot does not prove animation smoothness."
+    },
+    "cleanup": {
+      "xctestExitCode": 0,
+      "timeout": false,
+      "simulatorShutdownExitCode": 0,
+      "lockRemoved": true,
+      "browserLockAbsentNow": true,
+      "sourceUnchanged": true,
+      "servedPinsStillMatch": true,
+      "publicReceiptStillMatches": true,
+      "elapsedSeconds": 236.76613845900283
+    },
     "buildOnlyPreparation": {
       "status": "build-only-artifact-observed",
       "testExecuted": false,
@@ -427,28 +545,60 @@
         "file": ".vercel/swipe-recovery-20261214/native/build-ready-receipt.json",
         "sha256": "422e9c15781176d485dcedacbb4513ae1eee63d3bd50e2c08a9adb31df29fab9"
       }
-    }
+    },
+    "scope": "One actual published native Safari Simulator mixed5 run. Native AX elapsed/Pausar/Tocando and nominal artist-title credits; not source-owned/PCM/physical-device/FPS proof.",
+    "limitations": [
+      "Native Simulator AX does not expose providerID/currentSrc/volume/PCM; no source-owned or physical-iPhone claim.",
+      "Three straight native drags held1.2s do not measure continuous reversal, FPS or unbroken acoustic playback; separate CDP and motion tests cover other scopes.",
+      "Full display credits and artist-title keys do not resolve aliases, shared participants or natural persons.",
+      "Eleven fullbounds and20 EARLY/LATE flags prove those observation points, not continuous hittability.",
+      "Provider traffic was not intercepted; no zero-request or rate-limit absence claim is inferred from this native run."
+    ]
   },
   "publication": {
-    "status": "pending",
-    "codeCommit": null,
-    "deployment": null,
-    "publicAssetsMatched": null,
-    "receipt": null,
-    "historicalSwipe7IsNotSwipe8Evidence": true
+    "status": "passed-initial-implementation-release",
+    "passed": true,
+    "codeCommit": "c1888af8772430c2bd4a83e193a33d3bc281d29f",
+    "deployment": "dpl_4SyuVn7Q2mGA3MntDbkaApoVRnEm",
+    "target": "production",
+    "state": "READY",
+    "origin": "https://sonicsearch.app",
+    "applicationBuild": "20261214swipe8",
+    "visualVersion": "20261214iphone3",
+    "publicAssetsMatched": 9,
+    "allPublicAssetHttpStatuses": 200,
+    "aliasAssigned": true,
+    "receipt": {
+      "file": ".vercel/swipe-recovery-20261214/published-assets.json",
+      "sha256": "d3fbb1245ad4f3f6503e95bc1e2809c335ae209c1c2d58bef508c542236a5f4a"
+    },
+    "deploymentReceipt": {
+      "file": ".vercel/swipe-recovery-20261214/deployment-ready.json",
+      "sha256": "0deb92d777209f2cab071f05059a6afa094334b9d5f2868bd0cbd40b98f99363"
+    },
+    "initialPublicReceiptImmutable": true,
+    "historicalSwipe7IsNotSwipe8Evidence": true,
+    "scope": "READY and exact static-byte identity for the implementation release; no new native runtime or provider-availability claim.",
+    "postDocumentationContinuity": {
+      "storage": "External private receipts, generated after the documentation commit without rewriting this report.",
+      "publicAssetReceiptFile": ".vercel/swipe-recovery-20261214/final-public-assets.json",
+      "readyReceiptFile": ".vercel/swipe-recovery-20261214/final-deployment-ready.json",
+      "purpose": "Keep documentation-commit deployment continuity outside the tracked report and avoid self-reference.",
+      "trackedReportCertifies": "Implementation commit c1888af8772430c2bd4a83e193a33d3bc281d29f, initial production READY/static pins and the native run on that implementation."
+    }
   },
-  "remainingRequiredReceipts": [
-    "Native Safari runtime validation of swipe8, if required by release",
-    "Git/code identity and READY deployment",
-    "Public asset-byte comparison",
-    "Final continuity and simulator/lock cleanup when native execution occurs"
-  ],
   "limits": [
     "Offline VM cases exercise actual source functions under controlled boundaries; they do not establish browser scheduling, audio or provider availability.",
     "The UI direction-spy suite does not persist feedback or select/play the next track.",
     "900ms and 64ms are scheduled deadlines; blocked event loops and background throttling prevent an unconditional wall-clock guarantee.",
     "Synthetic WAV proves playback mechanics and recording/source binding within the fixture, not every catalog recording or real-provider availability.",
     "No new iPhone physical-device, Instagram browser, FPS, PCM, latency, satisfaction or retention claim.",
-    "Historical swipe7 documentation and evidence remain immutable and do not certify this candidate."
-  ]
+    "Historical swipe7 documentation and evidence remain immutable and do not certify this candidate.",
+    "Native Simulator AX does not expose providerID/currentSrc/volume/PCM; no source-owned or physical-iPhone claim.",
+    "Three straight native drags held1.2s do not measure continuous reversal, FPS or unbroken acoustic playback; separate CDP and motion tests cover other scopes.",
+    "Full display credits and artist-title keys do not resolve aliases, shared participants or natural persons.",
+    "Eleven fullbounds and20 EARLY/LATE flags prove those observation points, not continuous hittability.",
+    "Provider traffic was not intercepted; no zero-request or rate-limit absence claim is inferred from this native run."
+  ],
+  "requiredValidationComplete": true
 }

@@ -1,6 +1,6 @@
 # Recuperação do swipe — 14/12/2026
 
-Registro pré-publicação da candidata `20261214swipe8`, sobre `4561ec80f78cca6c8803559779ad0b91cd773772`, mantendo o visual `20261214iphone3`. **WebKit e Chromium passaram nas suítes WAV finais; Safari nativo e publicação ainda estão pendentes.** Os resultados da versão publicada `swipe7` permanecem nos documentos históricos e não certificam esta candidata. O [recibo deste pacote](swipe-recovery-20261214.validation.json) separa as provas concluídas das etapas em aberto.
+Registro da versão `20261214swipe8`, sobre `4561ec80f78cca6c8803559779ad0b91cd773772`, mantendo o visual `20261214iphone3`. **WebKit e Chromium passaram nas suítes WAV finais; a implementação foi publicada e passou também na execução Safari do simulador.** Os resultados da versão publicada `swipe7` permanecem nos documentos históricos e não certificam esta candidata. O [recibo deste pacote](swipe-recovery-20261214.validation.json) separa as evidências e os limites de cada ensaio.
 
 ## Voltar durante o gesto
 
@@ -50,8 +50,24 @@ A primeira tentativa final WebKit falhou na observação do deslocamento do ghos
 
 A tentativa com cache completou quatro decisões normais, cancelamento vertical e `pointercancel`, mas falhou na checagem dos controles em movimento reduzido. O recibo vermelho não observava os donos de todos os bloqueios, portanto sua causa exata não é atribuída. A fonte e os rastros posteriores demonstram uma condição possível: o estado visual pode encerrar antes da liberação legítima de `runBusy`, programada em 120 ms. O diagnóstico completo WebKit, com teste `8ad90f7b…`, passou na mesma fonte e com as mesmas asserções: seis decisões, 12 verificações e dois casos adversariais. Esse sucesso não substitui os dois recibos vermelhos e, isoladamente, não encerrou a aceitação final. A correção é somente no teste: manter o limite visual independente de 3 s, depois aguardar todos os donos do controlador em orçamento separado de até 8 s antes de exigir botões habilitados, sem limpar ou reparar o estado da aplicação. O harness final `73fd8dd4…` foi congelado antes das duas execuções finais aprovadas, cujos recibos e processos estão anexados ao JSON.
 
-## Etapas ainda não certificadas
+## Publicação da implementação
 
-Não houve execução Safari nativo para esta recuperação no recorte deste registro. Existe recibo de preparação `build-for-testing` com saída zero, sem boot do simulador, execução de teste, abertura de navegador ou mídia; ele não constitui validação nativa. Não há recibo novo de publicação, comparação dos arquivos públicos ou continuidade de `swipe8` neste documento.
+O commit `c1888af8772430c2bd4a83e193a33d3bc281d29f` foi publicado em [sonicsearch.app](https://sonicsearch.app), build `20261214swipe8`, deployment `dpl_4SyuVn7Q2mGA3MntDbkaApoVRnEm`. O recibo de implantação confirma `READY`, destino de produção e alias atribuído. Em uma consulta por arquivo, os nove corpos estáticos públicos responderam HTTP 200 e coincidiram exatamente com os hashes congelados do pacote, incluindo fonte, bundle, estilos e manifesto.
 
-A finalização deve acrescentar o ensaio nativo aplicável, commit/deployment, hashes públicos e limpeza de simulador/lock quando executados. Não há nova afirmação sobre iPhone físico, Instagram, FPS, PCM, latência, satisfação ou retenção. Os arquivos históricos de `swipe7` e os recibos vermelhos permanecem imutáveis.
+O recibo inicial `.vercel/swipe-recovery-20261214/published-assets.json` permanece imutável. Ele comprova a identidade dos arquivos servidos no ensaio nativo abaixo. A continuidade da implantação após o commit documental é registrada externamente em `.vercel/swipe-recovery-20261214/final-public-assets.json` e `final-deployment-ready.json`, sem reescrever este relatório para referenciar seu próprio commit.
+
+## Safari do simulador
+
+Uma única execução da versão publicada passou em cinco decisões mistas: três curtidas e dois passes, por dois toques nos botões e três arrastos nativos. Dois arrastos partiram da capa e um do título, com pressão inicial de 1,2 segundo. As cinco prévias posteriores avançaram pelo menos 1 s na interface de acessibilidade nativa, com os estados Pausar/Tocando, sem outro Play, retry ou limpeza de histórico. A faixa inicial já concluída foi apenas baseline e não contou como prova de reprodução.
+
+Foram seis pares nominais de artista/título e seis créditos completos distintos, sem repetir as 132 apresentações anteriores, incluindo a carta inicial. Esses nomes não resolvem aliases, participantes em comum ou pessoas naturais. As 20 leituras antecipadas e posteriores dos dois botões foram verdadeiras; as 11 medições de limites completos mantiveram pelo menos 43 pontos lógicos acima da navegação, contra quatro exigidos. A carta não mudou de posição e não houve deslocamentos de auxílio entre decisões; o ensaio registrou um alinhamento inicial de −10 pontos. A prontidão inicial foi observada em 1,880 s, com a mesma carta e sem entrada extra.
+
+O ambiente foi confirmado em metadados locais: iPhone 17 Simulator, iOS 26.5 e Safari 26.5, build `8624.2.5.10.4`. A captura final mostra ASTOR — Rise Up, a arte e os dois botões acima da navegação, sem ghost ou reação abandonada nem recorte visível. Essa imagem parada não mede suavidade. O processo terminou com saída zero; o simulador foi encerrado, o lock foi removido e os nove pins servidos e o recibo público inicial permaneceram iguais.
+
+O recibo compacto é `.vercel/swipe-recovery-20261214/native/focused-validation.json`, SHA-256 `e23b91192c392f31a887b92a1c99410aa1c1be64aa0537d5484335aae2f87b61`. Processo, log, identidade do build e captura também estão vinculados por hash no JSON deste pacote. O build preparatório, sozinho, não foi contado como execução; a aprovação vem do teste real posterior e da análise desses registros.
+
+## Alcance da validação
+
+A execução Safari nativa comprova os estados de acessibilidade e as observações descritas. Ela não expõe identificador do provedor, `currentSrc`, volume ou PCM e não demonstra vínculo de fonte, continuidade acústica, FPS ou iPhone físico. Os três arrastos nativos retos não são um teste de reversão contínua: essa propriedade tem ensaios separados por CDP e pelas fixtures de movimento. As leituras dos botões são pontos de observação, não garantia de que permaneceram tocáveis continuamente. O tráfego dos provedores não foi interceptado nesse ensaio, portanto não se infere ausência de requisições ou de limitações de taxa.
+
+Os testes WAV preservam suas próprias provas de vínculo entre URL declarada e gravação, mas não validam a disponibilidade de todo o catálogo. Não há nova afirmação sobre navegador do Instagram, satisfação, retenção ou limite absoluto de latência. Os arquivos históricos de `swipe7`, os dois recibos vermelhos e o diagnóstico intermediário permanecem imutáveis.
