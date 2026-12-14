@@ -1,6 +1,8 @@
 /* Real card gestures. Decorative exits never own audio or feedback state. */
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card {
-  touch-action: pan-y pinch-zoom;
+  /* The sleeve owns one-finger discovery gestures. The surrounding page
+     remains scrollable; native cancellation must never become a vote. */
+  touch-action: none;
   user-select: none;
   -webkit-user-select: none;
   -webkit-touch-callout: none;

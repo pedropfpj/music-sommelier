@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe9";
+const SONIC_APP_BUILD_ID = "20261214swipe10";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -60557,6 +60557,17 @@ function shouldIgnoreSwipePointerStart(event) {
   );
 }
 
+function retainSwipeTouchOwnership(event, element) {
+  if (!event.cancelable || event.touches?.length !== 1 || shouldIgnoreSwipePointerStart(event)) return;
+  const state = swipeDragState;
+  if (!state || state.element !== element || state.track !== currentRecommendation ||
+      !recommendationSessionIsCurrent(state.generation) || state.tab !== currentActiveAppTabName()) return;
+  // Safari can cancel an already captured PointerEvent stream to start its
+  // native gesture. Claim only this accepted single-touch card interaction.
+  // A genuine pointercancel still cancels; only pointerup can commit a vote.
+  event.preventDefault();
+}
+
 function beginSwipePointer(event, element) {
   if (!element || !currentRecommendation || swipeFeedbackBusy || recommendationRunBusy || firstRecommendationBusy || discoverTrendsTrackDetails.has(currentRecommendation)) return;
   if (swipeDragState && swipeDragState.pointerId !== event.pointerId) { finishSwipePointer(null, true); return; }
@@ -71368,6 +71379,8 @@ bind(window, "pointercancel", (event) => {
 
 for (const card of [topSwipeCard, swipeTrackCard, primaryTrackCard].filter(Boolean)) {
   bind(card, "lostpointercapture", event => finishSwipePointer(event, true));
+  card.addEventListener("touchstart", event => retainSwipeTouchOwnership(event, card), { passive: false });
+  card.addEventListener("touchmove", event => retainSwipeTouchOwnership(event, card), { passive: false });
 }
 bind(window, "pointerdown", event => {
   if (swipeDragState && swipeDragState.pointerId !== event.pointerId) finishSwipePointer(null, true);

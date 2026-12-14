@@ -17,7 +17,7 @@ const sourceHashes=Object.fromEntries(await Promise.all(files.map(async f=>[f,sh
 const sourceFile=process.env.SONIC_SWIPE_APP_PATH||path.join(root,sourceMode?'app.js':'app.min.js');
 const expectedApp=await fs.readFile(sourceFile);
 const pw=await import(process.env.SONIC_PLAYWRIGHT_MODULE||'playwright'),server=await startTestPreviewServer(),origin=server.baseUrl;
-const report={kind:'reversible-swipe-intent-ui-contract',startedAt:new Date().toISOString(),mode:sourceMode?'source-served-as-app.min.js':'canonical-bundle',sourceFile,naturalOnly,expectedAppSha256:sha(expectedApp),sourceHashes,viewport:{width:402,height:716},plannedCases:engines.reduce((n,e)=>n+(naturalOnly?0:7+(e==='chromium'?6:0))+naturalGestureSpecs(e).length,0),cases:[],appAssets:[],pageErrors:[],passed:false,
+const report={kind:'reversible-swipe-intent-ui-contract',startedAt:new Date().toISOString(),mode:sourceMode?'source-served-as-app.min.js':'canonical-bundle',sourceFile,naturalOnly,expectedAppSha256:sha(expectedApp),sourceHashes,viewport:{width:402,height:716},plannedCases:engines.reduce((n,e)=>n+(naturalOnly?0:7+(e==='chromium'?7:0))+naturalGestureSpecs(e).length,0),cases:[],appAssets:[],pageErrors:[],passed:false,
   limitations:['Actual eligible catalog rendering, generated cover, offline providers and an isolated completeSwipeFeedback direction spy. No real feedback persistence, recommendation selection or audio claim.','WebKit/Chromium mouse and Chromium CDP trusted touch are separate input scopes; no physical iPhone/Safari or FPS claim.','One synthetic mouse pointercancel case supplements genuine CDP touchCancel and real Escape. Long-title case is synthetic presentation text, not a catalog recording identity.']};
 const save=()=>fs.writeFile(output,JSON.stringify(report,null,2)+'\n');let browser,context,page,current;const assetJobs=[];
 const settle=()=>page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
@@ -79,7 +79,7 @@ async function reverseRelease(engine,kind,index,{long=false,reduced=false,hold=t
   await page.screenshot({path:output.replace(/\.json$/,'')+`-${engine}-${kind}-${index}-left.png`});await d.up();current.after=await snapshot();unchanged(before,current.after,'dispatch spy');assert.deepEqual(current.after.calls.map(c=>c.direction),['pass'],'Release must dispatch exactly the final direction once');assert.equal(current.after.drag,false);current.events=await recordEvents();assert.ok(current.events.length&&current.events.every(e=>e.trusted&&e.pointerType===kind));current.passed=true;await cdp?.detach();
 }
 async function canceled(engine,kind,index,reason){
-  const {point,before,idleFocus}=await present(index),cdp=kind==='touch'?await context.newCDPSession(page):null,d=driver(kind,point,cdp);current={engine,input:kind==='touch'?'CDP trusted touch':'Playwright mouse',name:reason,before,idleFocus,point};report.cases.push(current);
+  const {point,before,idleFocus}=await present(index),cdp=kind==='touch'?await context.newCDPSession(page):null,d=driver(kind,point,cdp);current={engine,input:kind==='touch'?'CDP trusted touch':'Playwright mouse',name:reason==='vertical'&&kind==='touch'?'reserved-card-vertical-no-vote':reason,before,idleFocus,point};report.cases.push(current);
   if(reason==='escape')await page.locator('#topSwipeCard').focus();await d.down();current.started=await snapshot();assert.ok(current.started.drag,'Cancellation must begin with a real active pointer');assert.ok(current.started.paintedOutlineWidth<=.01,'Pointer-down must suppress the keyboard outline');
   if(reason==='vertical'){await d.move(3,-95);await d.up();}
   else if(reason==='recenter'){await d.move(110);current.during=await sample(110,before);for(const x of [-110,10])await d.move(x);await d.up();}
@@ -87,9 +87,49 @@ async function canceled(engine,kind,index,reason){
   else{await d.move(110);current.during=await sample(110,before);if(reason==='escape'){await page.keyboard.press('Escape');await d.up();}else await d.cancel();}
   current.after=await centered();unchanged(before,current.after,'canceled gesture');noDispatch(current.after,'canceled gesture');current.events=await recordEvents();
   if(kind==='touch')assert.ok(current.events.length&&current.events.every(e=>e.trusted&&e.pointerType==='touch'));
-  if(reason==='vertical'&&kind==='touch')assert.ok(current.after.scrollY>before.scrollY+8,'Vertical touch must keep ordinary page scrolling');
+  if(reason==='vertical'&&kind==='touch'){
+    assert.ok(Math.abs(current.after.scrollY-before.scrollY)<=1,'Vertical touch inside the reserved card must not scroll the page');
+    const down=current.events.find(e=>e.type==='pointerdown'),up=current.events.find(e=>e.type==='pointerup'&&e.pointerId===down?.pointerId);
+    assert.ok(down&&up,'Reserved-card vertical control needs a real trusted release');
+    assert.ok(current.events.some(e=>e.type==='pointermove'&&e.pointerId===down.pointerId&&e.clientY-down.clientY<=-80),'The vertical path must actually reach the app');
+    assert.equal(current.events.some(e=>e.type==='pointercancel'),false,'A reserved-card vertical touch must be canceled by the app, without UA takeover');
+  }
   if(reason==='pointercancel'&&kind==='mouse')current.cancellationIsSynthetic=true;
   current.passed=true;await cdp?.detach();
+}
+async function outsideScrollAndRecover(engine,index){
+  const {before,idleFocus}=await present(index),cdp=await context.newCDPSession(page);
+  current={engine,input:'CDP trusted touch',name:'outside-card-vertical-scroll-and-horizontal-recovery',before,idleFocus};report.cases.push(current);
+  try{
+    const point=await page.locator('#topSwipeCard .swipe-hero-art').evaluate(n=>{
+      const r=n.getBoundingClientRect(),x=8,y=r.top+r.height/2,h=document.elementFromPoint(x,y);
+      return{x,y,target:h?.tagName+'#'+h?.id,insideCard:!!h?.closest('#topSwipeCard'),viewportHeight:innerHeight};
+    });
+    assert.ok(!point.insideCard&&point.y>115&&point.y<point.viewportHeight-8,'Ordinary scroll must start in the visible gutter outside the reserved card');current.point=point;
+    await page.evaluate(()=>{window.__swipeIntent.observeOutsideTouch=true;});
+    const d=driver('touch',point,cdp);await d.down();
+    for(const [dx,dy]of [[2,-30],[3,-65],[3,-105]])await d.move(dx,dy,16);
+    await d.up();await page.waitForFunction(y=>scrollY>y+8,before.scrollY,{timeout:1600});
+    current.afterScroll=await centered();unchanged(before,current.afterScroll,'Outside-card vertical scroll');noDispatch(current.afterScroll,'Outside-card vertical scroll');
+    current.scrollEvents=await recordEvents();assert.ok(current.scrollEvents.length&&current.scrollEvents.every(e=>e.trusted&&e.pointerType==='touch'));
+    assert.ok(current.scrollEvents.some(e=>e.type==='pointerdown')&&current.scrollEvents.some(e=>e.type==='pointercancel'),'Outside-card scroll must observe genuine UA cancellation');
+    assert.ok(current.afterScroll.scrollY>before.scrollY+8,'The page must retain ordinary vertical scrolling outside the card');
+    await page.evaluate(()=>{window.__swipeIntent.observeOutsideTouch=false;window.__swipeIntent.events=[];});
+    const recoveryPoint=await page.locator('#topSwipeCard .swipe-hero-art').evaluate(n=>{
+      const r=n.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,h=document.elementFromPoint(x,y);
+      return{x,y,insideCard:!!h?.closest('#topSwipeCard'),viewportHeight:innerHeight};
+    });
+    assert.ok(recoveryPoint.insideCard&&recoveryPoint.y>8&&recoveryPoint.y<recoveryPoint.viewportHeight-8,'Recovery must hit the same actual visible card after scrolling');
+    const recovery=driver('touch',recoveryPoint,cdp),path=[[30,2],[80,5],[130,9]];current.recoveryPoint=recoveryPoint;current.recoveryPath=path;
+    // No present(), restore, vote button or history reset after the UA cancel.
+    await recovery.down();for(const [dx,dy]of path)await recovery.move(dx,dy,16);await recovery.up();
+    current.after=await snapshot();current.events=await recordEvents();unchanged(before,current.after,'Unassisted recovery dispatch spy');assert.equal(current.after.drag,false,'Recovery release must clear pointer state');
+    assert.deepEqual(current.after.calls.map(c=>c.direction),['like'],'Recovery must dispatch one horizontal choice');assert.equal(current.after.calls[0].key,before.key);
+    assert.ok(current.events.length&&current.events.every(e=>e.trusted&&e.pointerType==='touch'));
+    assert.equal(current.events.some(e=>e.type==='pointercancel'),false);assert.equal(current.events.filter(e=>e.type==='pointerdown').length,1);assert.equal(current.events.filter(e=>e.type==='pointerup').length,1);
+    let pathIndex=0;for(const e of current.events.filter(e=>e.type==='pointermove')){const expected=path[pathIndex];if(expected&&Math.abs(e.clientX-recoveryPoint.x-expected[0])<=1&&Math.abs(e.clientY-recoveryPoint.y-expected[1])<=1)pathIndex++;}
+    assert.equal(pathIndex,path.length,'Every recovery path point must actually arrive');current.passed=true;
+  }finally{await page.evaluate(()=>{window.__swipeIntent.observeOutsideTouch=false;});await cdp.detach();}
 }
 async function touchReturn(engine,index,rapid){
   const {point,before,idleFocus}=await present(index),cdp=await context.newCDPSession(page),d=driver('touch',point,cdp);
@@ -130,7 +170,8 @@ function naturalGestureSpecs(engine){
       {name:'touch-curved-return-keeps-horizontal-lock',kind:'touch',points:[[30,2],[100,10],[10,26],[-30,28],[110,24]],expected:'like'},
       {name:'touch-oblique-start-then-horizontal',kind:'touch',points:[[6,11],[18,15],[55,20],[115,25]],expected:'like'},
       {name:'touch-diagonal-control',kind:'touch',points:[[16,7],[40,16],[75,30],[115,44]],expected:'like'},
-      {name:'touch-short-flick-with-one-pixel-jitter',kind:'touch',points:[[24,0],[55,1],[54,1],[72,2]],expected:'like',flick:true},
+      {name:'touch-short-flick-with-one-pixel-jitter',kind:'touch',points:[[65,0],[64,1]],expected:'like',flick:true},
+      {name:'touch-short-drag-pause-before-release-cancels',kind:'touch',points:[[24,0],[55,1],[54,1],[72,2]],preReleaseHoldMs:200,expected:null},
       {name:'touch-hold-listening-then-short-flick',kind:'touch',holdMs:1200,points:[[24,1],[60,3],[75,4]],expected:'like',flick:true},
       {name:'touch-horizontal-lock-final-angle-drift',kind:'touch',points:[[25,2],[65,40],[110,110]],expected:'like'},
       {name:'touch-curved-center-before-release-cancels',kind:'touch',points:[[30,2],[110,10],[0,35]],expected:null,inspectHeldCenter:true}
@@ -147,6 +188,7 @@ async function naturalGesture(engine,index,spec){
     current={engine,name:spec.name,input:spec.kind==='touch'?'CDP trusted touch':'Playwright mouse',before,point,expected:spec.expected,path:spec.points,initialHoldMs:spec.holdMs||0};report.cases.push(current);
     await d.down();if(spec.holdMs)await page.waitForTimeout(spec.holdMs);
     for(const [dx,dy]of spec.points)await d.move(dx,dy,0);
+    if(spec.preReleaseHoldMs)await page.waitForTimeout(spec.preReleaseHoldMs);
     if(spec.inspectHeldCenter){await settle();current.heldCenter=await sample(0,before);zeroIntent(current.heldCenter,'Curved return at center while still held');}
     await d.up();current.events=await recordEvents();current.after=await snapshot();
     unchanged(before,current.after,'Natural gesture dispatch spy');
@@ -158,9 +200,15 @@ async function naturalGesture(engine,index,spec){
     for(const move of current.deliveredMoves){const expected=spec.points[pathIndex];if(expected&&Math.abs(move.dx-expected[0])<=1&&Math.abs(move.dy-expected[1])<=1)pathIndex++;}
     assert.equal(pathIndex,spec.points.length,'All natural path points must actually be delivered in order; coalesced points do not exercise the regression');
     assert.equal(current.events.some(e=>e.type==='pointercancel'),false,'Intended horizontal path must not become native pointercancel');
+    if(spec.flick){
+      const finalDx=spec.points.at(-1)[0];assert.ok(Math.abs(finalDx)<before.thresholds.release,'Flick regression must stay below distance threshold');current.belowDistanceThreshold=true;
+      const firstMove=current.deliveredMoves[0];
+      const activeElapsed=spec.holdMs?up.at-firstMove.at+16:current.elapsedMs;
+      current.measuredFixtureVelocity=Math.abs(finalDx)/activeElapsed;
+      assert.ok(activeElapsed<=115&&current.measuredFixtureVelocity>=.60,'The trusted input must actually be a fast flick; a slow protocol-delivered path does not exercise this case');
+    }
     assert.deepEqual(current.after.calls.map(c=>c.direction),spec.expected?[spec.expected]:[],'Natural gesture must dispatch only its final intended direction');
     assert.equal(current.after.drag,false,'Released natural gesture must release pointer state');
-    if(spec.flick){const finalDx=spec.points.at(-1)[0];assert.ok(Math.abs(finalDx)<before.thresholds.release,'Flick regression must stay below distance threshold');current.belowDistanceThreshold=true;}
     if(!spec.expected)current.centered=await centered();
     current.passed=true;
   }finally{
@@ -178,12 +226,12 @@ try{
     await page.locator('html.sonic-web-refresh').waitFor();await page.evaluate(()=>document.fonts.ready);
     await page.evaluate(()=>{
       window.__swipeIntent={original:completeSwipeFeedback,calls:[],events:[]};completeSwipeFeedback=(direction,element)=>{window.__swipeIntent.calls.push({direction,at:performance.now(),key:recommendationTrackKey(currentRecommendation),target:element?.id});return false;};
-      for(const type of ['pointerdown','pointermove','pointerup','pointercancel','gotpointercapture','lostpointercapture'])document.addEventListener(type,e=>{if(!e.target?.closest?.('#topSwipeCard')&&!swipeDragState)return;window.__swipeIntent.events.push({type,trusted:e.isTrusted,pointerType:e.pointerType,pointerId:e.pointerId,at:performance.now(),eventTimeStamp:e.timeStamp,clientX:e.clientX,clientY:e.clientY,target:e.target.tagName+'#'+e.target.id});},{capture:true,passive:true});
+      for(const type of ['pointerdown','pointermove','pointerup','pointercancel','gotpointercapture','lostpointercapture'])document.addEventListener(type,e=>{if(!e.target?.closest?.('#topSwipeCard')&&!swipeDragState&&!(window.__swipeIntent.observeOutsideTouch&&e.pointerType==='touch'))return;window.__swipeIntent.events.push({type,trusted:e.isTrusted,pointerType:e.pointerType,pointerId:e.pointerId,at:performance.now(),eventTimeStamp:e.timeStamp,clientX:e.clientX,clientY:e.clientY,target:e.target.tagName+'#'+e.target.id});},{capture:true,passive:true});
     });
     if(!naturalOnly){
     await reverseRelease(engine,'mouse',0);await reverseRelease(engine,'mouse',1,{long:true,hold:false});await reverseRelease(engine,'mouse',2,{reduced:true,hold:false});
     await canceled(engine,'mouse',3,'recenter');await canceled(engine,'mouse',4,'pointercancel');await canceled(engine,'mouse',5,'escape');await canceled(engine,'mouse',6,'vertical');
-    if(engine==='chromium'){await reverseRelease(engine,'touch',7);await canceled(engine,'touch',8,'pointercancel');await canceled(engine,'touch',9,'vertical');await canceled(engine,'touch',10,'multitouch');await touchReturn(engine,11,true);await touchReturn(engine,12,false);}
+    if(engine==='chromium'){await reverseRelease(engine,'touch',7);await canceled(engine,'touch',8,'pointercancel');await canceled(engine,'touch',9,'vertical');await canceled(engine,'touch',10,'multitouch');await touchReturn(engine,11,true);await touchReturn(engine,12,false);await outsideScrollAndRecover(engine,13);}
     }
     for(const [index,spec]of naturalGestureSpecs(engine).entries())await naturalGesture(engine,20+index,spec);
     await page.evaluate(()=>{completeSwipeFeedback=window.__swipeIntent.original;});await context.close();context=null;await browser.close();browser=null;await save();

@@ -503,6 +503,7 @@ report.naturalTouch = {
   status: engine === "chromium" ? "planned" : "not-supported-in-this-engine",
   plannedFeedbackCases: engine === "chromium" ? 10 : 0,
   plannedVerticalCancelCases: engine === "chromium" ? 1 : 0,
+  plannedReservedCardVerticalCases: engine === "chromium" ? 1 : 0,
   cases: [],
   limits: ["Synthetic WAV and exact declared preview bindings do not establish provider availability.",
     "Chromium touch is not native Safari, a physical iPhone, continuous acoustic playback or measured FPS.",
@@ -530,13 +531,14 @@ async function naturalTouchSnapshot() {
 async function naturalTouchPoint(region, allowScroll) {
   const target = page.locator(region === "title" ? "#topSwipeCard .swipe-hero-copy h4" : "#topSwipeCard .swipe-hero-art");
   if (allowScroll) await target.scrollIntoViewIfNeeded();
-  const point = await target.evaluate(element => {
-    const box = element.getBoundingClientRect(), x = box.left + box.width / 2, y = box.top + box.height / 2;
+  const point = await target.evaluate((element, region) => {
+    const box = element.getBoundingClientRect(), x = region === "gutter" ? 8 : box.left + box.width / 2, y = box.top + box.height / 2;
     const hit = document.elementFromPoint(x, y);
     return { x, y, target: hit?.tagName + "#" + (hit?.id || ""), insideCard: Boolean(hit?.closest("#topSwipeCard")),
       viewportWidth: innerWidth, viewportHeight: innerHeight };
-  });
-  assert.ok(point.insideCard && point.y > 8 && point.y < point.viewportHeight - 8, "Natural input must start on the real visible card");
+  }, region);
+  if (region === "gutter") assert.ok(!point.insideCard && point.y > 115 && point.y < point.viewportHeight - 8, "Ordinary page scroll must start in the visible gutter outside the card");
+  else assert.ok(point.insideCard && point.y > 8 && point.y < point.viewportHeight - 8, "Natural input must start on the real visible card");
   return point;
 }
 async function naturalTouchInput(cdp, point, moves) {
@@ -569,7 +571,7 @@ async function verifyNaturalTrustedTouchFlow() {
     window.__naturalListeners = [];
     for (const type of ["pointerdown", "pointermove", "pointerup", "pointercancel", "gotpointercapture", "lostpointercapture"]) {
       const listener = event => {
-        if (!event.target?.closest?.("#topSwipeCard") && !swipeDragState) return;
+        if (!event.target?.closest?.("#topSwipeCard") && !swipeDragState && !(window.__naturalObserveOutsideTouch && event.pointerType === "touch")) return;
         const state = swipeDragState;
         window.__naturalEvents.push({ type, trusted: event.isTrusted, pointerType: event.pointerType, pointerId: event.pointerId,
           at: performance.now(), stamp: event.timeStamp, x: event.clientX, y: event.clientY,
@@ -671,12 +673,46 @@ async function verifyNaturalTrustedTouchFlow() {
     }
     for (const spec of cases) await runFeedback(spec);
 
-    activeCase = { name: "natural-vertical-scroll-no-vote", status: "started", input: "CDP trusted touch" };
+    activeCase = { name: "natural-reserved-card-vertical-no-vote", status: "started", input: "CDP trusted touch" };
+    report.naturalTouch.cases.push(activeCase);
+    const insideKey = await page.evaluate(() => recommendationTrackKey(currentRecommendation));
+    await waitForColdPreviewOwnership(insideKey);
+    const insidePoint = await naturalTouchPoint("cover", true), insideBefore = await naturalTouchSnapshot();
+    activeCase.point = insidePoint; activeCase.before = insideBefore;
+    await page.evaluate(() => { window.__naturalEvents = []; window.__naturalPlays = []; window.__naturalEventsDropped = 0; });
+    const insideMoves = [[2, -30], [3, -65], [3, -105]];
+    await naturalTouchInput(cdp, insidePoint, insideMoves);
+    await page.waitForFunction(() => !swipeDragState && !swipeFeedbackBusy &&
+      Math.abs(new DOMMatrixReadOnly(getComputedStyle(topSwipeCard).transform).m41) < .25 &&
+      Math.abs(new DOMMatrixReadOnly(getComputedStyle(topSwipeCard).transform).m42) < .25, undefined, { polling: 20, timeout: 1800 });
+    const insideAfter = await naturalTouchSnapshot(); activeCase.after = insideAfter; activeCase.events = await naturalTouchEvidence();
+    assert.equal(insideAfter.key, insideBefore.key); assert.deepEqual(insideAfter.history, insideBefore.history);
+    assert.equal(insideAfter.completeHandlerOriginal, true); assert.equal(insideAfter.gesture, null);
+    assert.ok(!insideAfter.likeDisabled && !insideAfter.passDisabled && insideAfter.ghosts === 0);
+    assert.ok(Math.abs(insideAfter.scrollY - insideBefore.scrollY) <= 1, "Vertical input inside the reserved card must not scroll the page");
+    assert.equal(insideAfter.preview.source, insideBefore.preview.source); assert.equal(insideAfter.preview.bound, true);
+    assert.equal(insideAfter.preview.source, insideAfter.preview.owned); assert.equal(insideAfter.preview.paused, false);
+    const insideEvents = activeCase.events.events;
+    assert.ok(insideEvents.length && insideEvents.every(event => event.trusted && event.pointerType === "touch"));
+    assert.equal(activeCase.events.droppedEvents, 0); assert.equal(activeCase.events.handlerOriginal, true);
+    assert.equal(insideEvents.filter(event => event.type === "pointerdown").length, 1); assert.equal(insideEvents.filter(event => event.type === "pointerup").length, 1);
+    assert.equal(insideEvents.some(event => event.type === "pointercancel"), false, "Reserved-card vertical input must reject voting without UA takeover");
+    let insidePathIndex = 0;
+    for (const event of insideEvents.filter(event => event.type === "pointermove")) {
+      const expected = insideMoves[insidePathIndex];
+      if (expected && Math.abs(event.x - insidePoint.x - expected[0]) <= 1 && Math.abs(event.y - insidePoint.y - expected[1]) <= 1) insidePathIndex++;
+    }
+    assert.equal(insidePathIndex, insideMoves.length, "The entire reserved-card vertical path must actually be delivered");
+    activeCase.status = "passed"; report.naturalTouch.completedReservedCardVerticalCases = 1;
+    report.checks.push("Reserved-card trusted vertical touch returns centered with no vote, page scroll, UA cancellation or preview source change");
+
+    activeCase = { name: "natural-outside-card-vertical-scroll-no-vote", status: "started", input: "CDP trusted touch" };
     report.naturalTouch.cases.push(activeCase);
     const key = await page.evaluate(() => recommendationTrackKey(currentRecommendation));
     await waitForColdPreviewOwnership(key);
-    const point = await naturalTouchPoint("cover", true), before = await naturalTouchSnapshot();
+    const point = await naturalTouchPoint("gutter", true), before = await naturalTouchSnapshot();
     activeCase.point = point; activeCase.before = before;
+    await page.evaluate(() => { window.__naturalObserveOutsideTouch = true; });
     await page.evaluate(() => { window.__naturalEvents = []; window.__naturalPlays = []; window.__naturalEventsDropped = 0; });
     await naturalTouchInput(cdp, point, [[2, -30], [3, -65], [3, -105]]);
     await page.waitForFunction(() => !swipeDragState && !swipeFeedbackBusy &&
@@ -685,19 +721,22 @@ async function verifyNaturalTrustedTouchFlow() {
     assert.equal(after.key, before.key); assert.deepEqual(after.history, before.history); assert.equal(after.completeHandlerOriginal, true);
     assert.equal(after.gesture, null); assert.ok(!after.likeDisabled && !after.passDisabled);
     assert.ok(after.scrollY > before.scrollY + 8, "The ordinary vertical touch must retain real browser scrolling");
-    assert.ok(activeCase.events.events.some(event => event.type === "pointercancel" && event.trusted), "The vertical control must observe genuine UA cancellation");
+    assert.ok(activeCase.events.events.length && activeCase.events.events.every(event => event.trusted && event.pointerType === "touch"));
+    assert.equal(activeCase.events.droppedEvents, 0); assert.equal(activeCase.events.handlerOriginal, true);
+    assert.ok(activeCase.events.events.some(event => event.type === "pointerdown") && activeCase.events.events.some(event => event.type === "pointercancel" && event.trusted), "The outside-card vertical control must observe genuine UA cancellation");
+    await page.evaluate(() => { window.__naturalObserveOutsideTouch = false; });
     activeCase.status = "passed";
     // No restore, retry, button vote or history reset between UA cancellation
     // and this recovery. Recompute the actual hit target after native scrolling.
     await runFeedback({ name: "natural-horizontal-after-real-vertical-cancel", region: "cover", direction: "like",
       moves: [[25, 2], [65, 4], [110, 7], [130, 9]] }, false);
-    assert.equal(report.naturalTouch.cases.length, 8, "Run all seven feedback paths and the genuine vertical control");
+    assert.equal(report.naturalTouch.cases.length, 9, "Run all seven feedback paths, the reserved-card vertical rejection and genuine outside-card vertical control");
     assert.equal(report.naturalTouch.cases.filter(item => item.direction).length, 7);
     assert.ok(report.naturalTouch.cases.every(item => item.status === "passed"));
     report.naturalTouch.status = "passed";
     report.naturalTouch.completedFeedbackCases = 7;
     report.naturalTouch.completedVerticalCancelCases = 1;
-    report.checks.push("Seven genuine no-hold CDP touch releases through original feedback, persistence, selection and exact bound synthetic audio; both directions, cover/title curved and oblique paths, normal diagonals, real vertical UA cancel then unassisted horizontal recovery");
+    report.checks.push("Seven genuine no-hold CDP touch releases through original feedback, persistence, selection and exact bound synthetic audio; both directions, cover/title curved and oblique paths, normal diagonals, reserved-card vertical rejection, real outside-card vertical UA cancel then unassisted horizontal recovery");
     // Continue from the selector's actual next card as soon as the preceding
     // feedback completes. Do not wait for entry animation, preview or settle()
     // between these three gestures: a finished selection cannot discard DOWN.
@@ -750,7 +789,7 @@ async function verifyNaturalTrustedTouchFlow() {
     report.naturalTouch.burstFinalPreview = await playingPreview(lastCase.after.key, 1);
     report.naturalTouch.completedConsecutiveCases = 3;
     report.naturalTouch.totalFeedbackCases = 10;
-    assert.equal(report.naturalTouch.cases.length, 11);
+    assert.equal(report.naturalTouch.cases.length, 12);
     assert.ok(report.naturalTouch.cases.every(item => item.status === "passed"));
     report.checks.push("Three consecutive actual touch gestures accept the next card without an animation/audio readiness wait, persist once each and end on a different source-bound playing preview");
   } catch (error) {
@@ -762,6 +801,7 @@ async function verifyNaturalTrustedTouchFlow() {
     throw error;
   } finally {
     await page.evaluate(() => {
+      window.__naturalObserveOutsideTouch = false;
       for (const [type, listener] of window.__naturalListeners || []) document.removeEventListener(type, listener, true);
       trackPreview.removeEventListener("play", window.__naturalOnPlay);
     }).catch(() => null);
