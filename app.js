@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe14";
+const SONIC_APP_BUILD_ID = "20261214swipe15";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19909,22 +19909,24 @@ async function hydrateExternalDatasetPackInBackground({ style = "", fetchTimeout
   return externalDatasetImportPromise;
 }
 
-function canReplenishWebOpening() {
-  return isWebVisualRefreshEnabled() && !currentRecommendation && !explicitSwipeAnchorStyle() &&
+function canReplenishWebOpening(source = null) {
+  return isWebVisualRefreshEnabled() && currentRecommendation === source && !explicitSwipeAnchorStyle() &&
     !manualPrefsAreActive(prefsFromManualControls());
 }
 
 // Returning listeners can have heard all local starter clips before the normal
 // catalog warmup. Reuse the cached core request, importing a small, diverse
 // sample through the same metadata and eligibility checks as full hydration.
-async function replenishWebOpeningCatalog() {
-  if (!canReplenishWebOpening()) return false;
+async function replenishWebOpeningCatalog(source = null) {
+  if (!canReplenishWebOpening(source)) return false;
   if (externalDatasetImportDone) return false;
   if (externalDatasetImportPromise) return externalDatasetImportPromise;
   if (openingCatalogRequest) return openingCatalogRequest;
   const generation = recommendationSessionGeneration;
-  const pending = loadExternalDatasetRuntimeRows().then(rows => {
-    if (!recommendationSessionIsCurrent(generation) || !canReplenishWebOpening() || externalDatasetImportDone) return false;
+  const stillCurrent = () => recommendationSessionIsCurrent(generation) &&
+    canReplenishWebOpening(source) && !externalDatasetImportDone;
+  const pending = loadExternalDatasetRuntimeRows().then(async rows => {
+    if (!stillCurrent()) return false;
     const candidates = rows.filter(row =>
       row?.preview_url?.startsWith("https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview"));
     const batch = [], artists = buildGlobalArtistExclusionSet();
@@ -19939,9 +19941,24 @@ async function replenishWebOpeningCatalog() {
       batch.push(row);
     }
     if (!batch.length) return false;
-    const merged = mergeExternalDatasetRows(batch, "dataset_local_runtime_core");
-    finalizeExternalDatasetRuntimeMerge(merged);
-    return merged.tracksImported > 0;
+    // Only inspect new rows here. The regular catalog maintenance pass takes
+    // care of the global seed, cache and index work outside this interaction.
+    let added = 0;
+    for (let from = 0; from < batch.length; from += 6) {
+      if (from) await new Promise(resolve => window.setTimeout(resolve, 12));
+      if (!stillCurrent()) return false;
+      if (source && (document.hidden || currentActiveAppTabName() !== "discover")) return false;
+      while (source && (swipeDragState || swipeFeedbackBusy || swipeVisualGhosts.size || swipeVisualMotions.has(topSwipeCard))) {
+        await new Promise(resolve => window.setTimeout(resolve, 80));
+        if (!stillCurrent()) return false;
+      }
+      const start = catalog.length;
+      mergeExternalDatasetRows(batch.slice(from, from + 6), "dataset_local_runtime_core");
+      sanitizeCatalogByStyleRules(start);
+      purgeDynamicMismatches("", start);
+      added += catalog.length - start;
+    }
+    return added > 0;
   }).finally(() => {
     if (openingCatalogRequest === pending) openingCatalogRequest = null;
   });
@@ -22159,8 +22176,8 @@ function normalizeTrustedSlambientCatalog() {
   });
 }
 
-function purgeDynamicMismatches(style) {
-  for (let i = catalog.length - 1; i >= 0; i -= 1) {
+function purgeDynamicMismatches(style, start = 0) {
+  for (let i = catalog.length - 1; i >= start; i -= 1) {
     const track = catalog[i];
     const styleToCheck = style || track.style;
     if (style && track.style !== style) continue;
@@ -22201,8 +22218,8 @@ function purgeDynamicMismatches(style) {
   }
 }
 
-function sanitizeCatalogByStyleRules() {
-  for (let i = catalog.length - 1; i >= 0; i -= 1) {
+function sanitizeCatalogByStyleRules(start = 0) {
+  for (let i = catalog.length - 1; i >= start; i -= 1) {
     const track = catalog[i];
     if (reviewedCatalogRecording(track) && !trackBlockedForStyle(track.style, track)) continue;
     const meta = TRACK_METADATA[`${track.song}|${track.artist}`] || {};
@@ -57510,7 +57527,7 @@ function preparedSwipeAllowed(track, prefs, source, constraints) {
     trackMatchesRequestedSubgenreEvidence(track, { ...prefs, style: track.style });
 }
 
-function schedulePreparedSwipeDeck() {
+function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
   if (!isWebVisualRefreshEnabled() || !currentRecommendation) return;
   const source = currentRecommendation;
   const generation = recommendationSessionGeneration;
@@ -57570,6 +57587,15 @@ function schedulePreparedSwipeDeck() {
       preparedSwipeJob = null;
       // Share the existing eight-entry audio cache with the visible queue.
       prewarmPlaybackCandidates(preparedSwipeTracks.slice(0, 4));
+      // Refuel while the current song is still playing. Even a fresh session
+      // can consume the starter catalog faster than the delayed full warmup.
+      if (allowRefill && preparedSwipeTracks.length < 10 && !prefs.style && window.SonicCatalogRuntime?.loadCore) {
+        void replenishWebOpeningCatalog(source).then(expanded => {
+          if (!expanded || source !== currentRecommendation || !recommendationSessionIsCurrent(generation) ||
+              context !== generation + "|" + recommendationContextKey(preparedSwipePreferences())) return;
+          schedulePreparedSwipeDeck({ allowRefill: false });
+        }).catch(() => {});
+      }
     }
   };
   window.setTimeout(run, 20);

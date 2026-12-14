@@ -239,3 +239,38 @@ test("a delayed opening catalog cannot update a superseded guest session", async
   assert.equal(c.catalog.length, initialSize);
   assert.equal(c.openingCatalogRequest, null);
 });
+
+test("an active guest deck refills from the core when all starter clips were already heard", async () => {
+  const { c, source, tasks, finish, pick } = fixture();
+  c.currentAuthUser = { mode: "guest" };
+  const storage = new Map();
+  c.localStorage = { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) };
+  const starters = c.catalog.filter(c.trackHasAutomaticDiscoveryPreview);
+  for (const track of starters) c.rememberAnonymousExposure(track);
+  const history = JSON.stringify(c.readAnonymousExposureLedger());
+  const core = JSON.parse(await readFile(new URL("../data/runtime-catalog-v1/core.json", import.meta.url), "utf8"));
+  let loads = 0;
+  c.window.SonicCatalogRuntime = {
+    loadCore: async () => { loads++; return core; },
+    loadStyle: () => assert.fail("An inferred style must not lock the refill")
+  };
+
+  c.schedulePreparedSwipeDeck();
+  finish();
+  assert.equal(pick(), undefined, "The starter catalog is exhausted before the async import");
+  assert.equal(loads, 1, "The background selector must request additional clips");
+  // Each batch yields via a timer before scheduling the next through a Promise.
+  for (let turn = 0; turn < 100; turn++) {
+    await new Promise(resolve => setImmediate(resolve));
+    if (!tasks.length) break;
+    finish();
+  }
+  assert.equal(loads, 1, "Revalidation must not trigger an endless refill");
+  const next = pick();
+  assert.ok(next && c.preparedSwipeTracks.includes(next));
+  assert.ok(c.trackHasAutomaticDiscoveryPreview(next));
+  assert.equal(c.trackBlockedByKnownSignals(next), false);
+  assert.equal(c.currentRecommendation, source);
+  assert.equal(JSON.stringify(c.readAnonymousExposureLedger()), history);
+  assert.equal(c.likedTrackHistory.length + c.dislikedTrackHistory.length, 0);
+});
