@@ -5007,7 +5007,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage1";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage2";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
@@ -5097,7 +5097,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214coverage1";
+const SONIC_APP_BUILD_ID = "20261214coverage2";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19681,6 +19681,10 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
       ].filter(Boolean);
     }
 
+    if (rawRow.apple_single_title_review && sourceTag === `dataset_local_runtime_${style}`) {
+      const proof = appleSingleTitleProofs.get(rawRow);
+      if (proof?.apple_single_title_review === rawRow.apple_single_title_review) appleSingleTitleProofs.set(catalogMetadata, proof);
+    }
     const added = addDynamicTrackToCatalog(
       {
         style,
@@ -19896,7 +19900,7 @@ async function loadExternalDatasetRuntimeRows(style = "", fetchTimeoutMs = EXTER
     ? (cleanStyle ? runtime.loadStyle(cleanStyle) : runtime.loadCore())
     : readExternalDatasetRowsFromPath(path, fetchTimeoutMs);
   const reviewedPath = REVIEWED_STYLE_CATALOG_PATHS[cleanStyle] || ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS[cleanStyle];
-  if (!reviewedPath) return rows;
+  if (!reviewedPath) return registerAppleSingleTitles(cleanStyle, await rows);
 
   const reviewedRequest = reviewedStyleCatalogs.get(cleanStyle)?.rows ?? fetchWithTimeout(
     `${reviewedPath}?v=${SONIC_APP_BUILD_ID}`,
@@ -19907,7 +19911,7 @@ async function loadExternalDatasetRuntimeRows(style = "", fetchTimeoutMs = EXTER
   });
   const [legacyRows, payload] = await Promise.all([rows, reviewedRequest]);
   const reviewedRows = reviewedStyleCatalogs.get(cleanStyle)?.rows ?? registerReviewedStyleCatalog(cleanStyle, payload);
-  return [...reviewedRows, ...legacyRows];
+  return [...reviewedRows, ...registerAppleSingleTitles(cleanStyle, legacyRows)];
 }
 
 async function hydrateExternalDatasetPackInBackground({ style = "", fetchTimeoutMs } = {}) {
@@ -21116,6 +21120,39 @@ async function pickPlayablePreviewSource(audioEl, candidates = [], options = {})
   return "";
 }
 
+// Accept a build-reviewed single only from its bundled web style shard.
+// Neither a copied marker nor a restored dynamic-cache row carries this proof.
+const appleSingleTitleProofs = new WeakMap();
+
+function registerAppleSingleTitles(style, rows) {
+  if (!style || !isWebVisualRefreshEnabled() || !Array.isArray(rows)) return rows;
+  for (const row of rows) {
+    if (!row?.apple_single_title_review || row.style !== style ||
+        !/^[a-f0-9]{64}$/.test(row.apple_single_title_review) ||
+        !catalogTrackMetadataList(row, "source_tags").includes("apple_swipe_audio_verified") ||
+        !trackAppleRecordingId(row) || !appleMusicRecordingLink(row) ||
+        !row.preview_url?.startsWith("https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview")) continue;
+    const { artist, song, recording_id, source_url, preview_url, apple_single_title_review } = row;
+    appleSingleTitleProofs.set(row, Object.freeze({ style, artist, song, recording_id, source_url, preview_url, apple_single_title_review }));
+  }
+  return rows;
+}
+
+function reviewedAppleSingleTitle(track, title = track?.song) {
+  const metadata = track?.catalogMetadata;
+  const proof = appleSingleTitleProofs.get(metadata);
+  return Boolean(proof && isWebVisualRefreshEnabled() &&
+    track.source === `dynamic_dataset_local_runtime_${proof.style}` && track.style === proof.style &&
+    track.artist === proof.artist && title === proof.song && track.song === proof.song &&
+    metadata.recording_id === proof.recording_id && metadata.source_url === proof.source_url &&
+    metadata.preview_url === proof.preview_url && (!track.previewUrl || track.previewUrl === proof.preview_url) &&
+    catalogTrackMetadataList(track, "source_tags").includes("apple_swipe_audio_verified"));
+}
+
+function hasGeneratedRecordingTitle(track) {
+  return isLikelyGeneratedTrackTitle(track.song) && !reviewedAppleSingleTitle(track);
+}
+
 function isLikelyCompilationEntry({ song = "", artist = "", label = "", durationSec = 0 } = {}, recording = null) {
   // A pinned original can have "Live" in its credited performer name.
   if (reviewedExactAppleProof(recording)) return false;
@@ -21128,8 +21165,8 @@ function isLikelyCompilationEntry({ song = "", artist = "", label = "", duration
   if (isLikelyGenreDescriptorEntity(artistRaw)) return true;
   if (isGenreAliasArtistName(artistRaw)) return true;
   if (isLikelyChannelStyleArtistName(artistRaw)) return true;
-  if (isLikelyGeneratedTrackTitle(songRaw)) return true;
-  if (isLikelyDjMixOrSetTitle(songRaw)) return true;
+  const single = reviewedAppleSingleTitle(recording, songRaw) && recording.artist === artistRaw;
+  if (!single && (isLikelyGeneratedTrackTitle(songRaw) || isLikelyDjMixOrSetTitle(songRaw))) return true;
   if (isLikelyDjMixOrSetTitle(artistRaw)) return true;
   if (labelRaw && isGenericAutoEntityName(labelRaw)) return true;
   if (labelRaw && isLikelyGenreDescriptorEntity(labelRaw)) return true;
@@ -21137,7 +21174,7 @@ function isLikelyCompilationEntry({ song = "", artist = "", label = "", duration
   if (Number(durationSec) >= 720) return true;
 
   const songSuspicious = hasSuspiciousDynamicText(songRaw);
-  if (songSuspicious && !hasAllowedMixTerm(songRaw)) return true;
+  if (!single && songSuspicious && !hasAllowedMixTerm(songRaw)) return true;
   if (/\bmix\b/.test(normalize(songRaw)) && !hasAllowedMixTerm(songRaw) && genreKeywordCount(songRaw) >= 2) return true;
   if (hasSuspiciousDynamicText(artistRaw)) return true;
   if (hasSuspiciousDynamicText(labelRaw)) return true;
@@ -22265,7 +22302,7 @@ function purgeDynamicMismatches(style, start = 0) {
     const styleSignalConflict = hasTrackStyleSignalConflict(styleToCheck, track);
     const blockedTrack = trackBlockedForStyle(styleToCheck, track);
     const generatedArtist = isLikelyChannelStyleArtistName(track.artist);
-    const generatedTitle = isLikelyGeneratedTrackTitle(track.song);
+    const generatedTitle = hasGeneratedRecordingTitle(track);
     if (!artistOk || !anchoredArtistOk || !bpmOk || !labelOk || isInvalidDynamic || styleSignalConflict || blockedTrack || generatedArtist || generatedTitle) {
       catalog.splice(i, 1);
       delete TRACK_METADATA[`${track.song}|${track.artist}`];
@@ -22287,7 +22324,7 @@ function sanitizeCatalogByStyleRules(start = 0) {
     }, track);
     const generatedDynamic =
       isDynamicSource(track.source) &&
-      (isLikelyGeneratedTrackTitle(track.song) || isLikelyChannelStyleArtistName(track.artist));
+      (hasGeneratedRecordingTitle(track) || isLikelyChannelStyleArtistName(track.artist));
     const bpmValue = Number(track.bpmExact);
     const bpmPresent = Number.isFinite(bpmValue) && bpmValue > 0;
     const unverifiableFineDynamic =
@@ -23660,7 +23697,7 @@ function isTrackEligibleForRecommendation(track) {
   applyCuratedTrackMetadata(track);
   if (!track.style || !track.artist || !track.song) return false;
   if (isLikelyChannelStyleArtistName(track.artist)) return false;
-  if (isLikelyGeneratedTrackTitle(track.song)) return false;
+  if (hasGeneratedRecordingTitle(track)) return false;
   const trustedCurated = isTrustedCuratedCatalogTrack(track);
   if (track.existenceVerified === false && !trustedCurated) return false;
   if (!artistAllowedForStyle(track.style, track.artist, track)) return false;
@@ -25244,7 +25281,7 @@ function addDynamicTrackToCatalog({
     style
   })) return false;
   if (!reviewed && isLikelyChannelStyleArtistName(artistName)) return false;
-  if (!reviewed && isLikelyGeneratedTrackTitle(songName)) return false;
+  if (!reviewed && hasGeneratedRecordingTitle(recordingIdentity)) return false;
   if (!reviewed && !artistAllowedForStyle(style, artistName, recordingIdentity)) return false;
   if (!reviewed && isDynamicSource(source) && requiresSeedAnchorForDynamicStyle(style) && !artistSeedAnchoredForStyle(style, artistName)) return false;
 
@@ -38604,7 +38641,7 @@ function loadDynamicCatalogCache() {
           durationSec
         }, track)
       ) return;
-      if (isLikelyGeneratedTrackTitle(track.song)) return;
+      if (hasGeneratedRecordingTitle(track)) return;
       if (isLikelyChannelStyleArtistName(track.artist)) return;
       const bpmValue = Number(track.bpmExact);
       if (Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(track.style, bpmValue)) return;

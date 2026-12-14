@@ -7,6 +7,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildCollaborationIndex, restoredTitle, selectRestoredTitle, extendedCredit, legacyEvidence, norm as normalize, selectCollaborationCandidate } from './apple-swipe-credits.mjs';
 import { selectRecoveryCandidate } from './collect-catalog-apple-recovery.mjs';
+import { selectSupplementalCredit, validateSupplementalCredit } from './apple-swipe-supplemental-credits.mjs';
+import { selectEdition, validateEdition, selectIdenticalAudio, validateIdenticalAudio } from './apple-swipe-editions.mjs';
 
 const sha = input => createHash('sha256').update(input).digest('hex');
 
@@ -16,14 +18,38 @@ const digest = /^[a-f0-9]{64}$/;
 const selections = new Set(['single_exact_provider_match', 'identical_provider_preview_asset_across_editions',
   'exact_known_release_name_and_duration']);
 
+// Observed artist homonyms and conflicting secondary credits. Withhold the
+// individual editions for manual review rather than blocking a whole genre.
+const withheldEditions = new Set([
+  '1804591037', '1804591039', '1804591415', // DEUX (K-pop)
+  '1658767508', // Trold (metal)
+  '1721718997', '1741104680', // Tristan (pop)
+  '1296731195', '6770656584', '6770642612', // ambiguous biosphere / Kuba
+  '1877672219', '6769052856', // trance editions in Detroit techno
+  '1383985537' // unconfirmed House / Piano House
+]);
+
+function withheld(row, id) {
+  return withheldEditions.has(id) ||
+    (row.style === 'chicago_house' && id === '964005429'); // Future House version
+}
+
 export function validateAppleBinding(row, binding) {
   const { id, artistId, recordingUrl, previewUrl, artwork, durationSeconds, proof } = binding;
   assert.ok(row && key(row) === key(binding) && row.duration_sec > 0, 'Missing existing track');
   assert.ok(!row.recording_id && !/^https:\/\/audio-ssl\./.test(row.preview_url || ''), 'Preserve existing audio');
   assert.ok(!binding.creditedArtist && !binding.creditedSong && !binding.reviewedExactEdition && binding.bpm === undefined);
   assert.ok(binding.provider === 'apple_music' && /^[1-9]\d*$/.test(id) && /^[1-9]\d*$/.test(artistId));
+  assert.ok(!withheld(row, id), 'Unconfirmed recording or artist');
   const extra = proof.collaboration;
-  if (extra) {
+  const joint = proof.selection === 'legacy_joint_credit_exact_album';
+  const edition = proof.selection === 'verified_catalog_release';
+  if (edition) {
+    assert.ok(!extra);
+    validateEdition(row, binding);
+  } else if (joint) {
+    validateSupplementalCredit(row, binding);
+  } else if (extra) {
     const ref = legacyEvidence(row);
     assert.ok(ref && extra.source === row.source && extra.csv === ref.csv && extra.csvLine === ref.csvLine);
     assert.ok(extra.primaryArtist === row.artist && extendedCredit(proof.artist, normalize(row.artist)));
@@ -39,14 +65,19 @@ export function validateAppleBinding(row, binding) {
       assert.ok(witness.trackId !== id && normalize(witness.title) !== normalize(row.song) && digest.test(witness.metadataSha256));
     }
   }
+  if (proof.copies) validateIdenticalAudio(binding);
   const fullTitle = proof.selection === 'legacy_full_title_exact_album';
   if (fullTitle) assert.ok(!extra && restoredTitle(row, proof.song), 'Invalid expanded credit');
-  const validationRow = extra ? { ...row, artist: proof.artist } : fullTitle ? { ...row, song: proof.song } : row;
+  const validationRow = {
+    ...row,
+    ...((extra || edition) && { artist: proof.artist }),
+    ...((fullTitle || joint || edition) && { song: proof.song })
+  };
   const result = selectRecoveryCandidate(validationRow, [{
     kind: 'song', trackId: id, trackViewUrl: recordingUrl, previewUrl, artworkUrl100: artwork,
     artistName: proof.artist, trackName: proof.song, trackTimeMillis: durationSeconds * 1000
   }]);
-  assert.ok(result.candidate && (extra || fullTitle || selections.has(proof.selection)), 'Unbound edition or changed artist/title/duration');
+  assert.ok(result.candidate && (extra || fullTitle || edition || proof.copies || selections.has(proof.selection)), 'Unbound edition or changed artist/title/duration');
   if (fullTitle || proof.selection === 'exact_known_release_name_and_duration') {
     assert.ok(proof.album && proof.album === legacyEvidence(row)?.album && normalize(proof.album) === normalize(proof.collection), 'Unbound release');
   }
@@ -63,6 +94,7 @@ export function verifiedAppleBinding(row, result, receipt, album) {
   const { http, browser } = receipt;
   const final = browser?.final;
   const id = String(track.trackId), recordingId = 'apple_music:' + id;
+  if (withheld(row, id)) return null;
   const previewUrl = track.previewUrl;
   if (receipt.recordingId !== recordingId || receipt.appleTrackId !== id ||
       String(receipt.artistExternalId) !== String(track.artistId) ||
@@ -81,6 +113,8 @@ export function verifiedAppleBinding(row, result, receipt, album) {
     proof: {
       artist: track.artistName, song: track.trackName, selection: result.selection,
       ...(result.evidence && { collaboration: result.evidence }),
+      ...(result.edition && { edition: result.edition }),
+      ...(result.copies && { copies: result.copies }),
       ...(['exact_known_release_name_and_duration', 'legacy_full_title_exact_album'].includes(result.selection) ? { album, collection: track.collectionName } : {}),
       metadataSha256: track.metadataSha256, audioSha256: http.sha256,
       pcmMs: Math.floor(http.decode.durationSec * 1000), playedMs: Math.floor(browser.minimumObservedSeconds * 1000),
@@ -92,11 +126,13 @@ export function verifiedAppleBinding(row, result, receipt, album) {
   return binding;
 }
 
-function materialize(dir, destination, allowList) {
+function materialize(dir, destination, allowList, duplicateProof) {
   const read = file => JSON.parse(readFileSync(path.join(dir, file), 'utf8'));
   const lines = file => readFileSync(file, 'utf8').trim().split('\n').filter(Boolean).map(line => JSON.parse(line));
   const allowed = allowList && new Map(lines(allowList).map(row => [key(row), row.previewUrl]));
   const rows = read('targets.json');
+  const groups = duplicateProof ? JSON.parse(readFileSync(duplicateProof, 'utf8')).proof : [];
+  const duplicateAudio = new Map(groups.map(group => [key(group), group.receipts]));
   const all = [];
   const receipts = new Map(lines(path.join(dir, 'browser/results.ndjson')).filter(r => r.passed)
     .map(r => [r.recordingId, r]));
@@ -133,6 +169,10 @@ function materialize(dir, destination, allowList) {
     let match = selectRecoveryCandidate({ ...row, album_title: album }, index.get(titleKey(row.artist, row.song)));
     if (!match.candidate) match = selectCollaborationCandidate(collaborations, row, album);
     if (!match.candidate && album) match = selectRestoredTitle(collaborations, row);
+    if (!match.candidate) match = selectEdition(collaborations, row) ?? selectSupplementalCredit(collaborations, row);
+    if (!match.candidate && duplicateAudio.has(key(row))) {
+      match = selectIdenticalAudio(collaborations, row, duplicateAudio.get(key(row))) || match;
+    }
     if (!match.candidate) continue;
     const receipt = receipts.get('apple_music:' + match.candidate.trackId);
     const binding = verifiedAppleBinding(row, match, receipt, album);
@@ -152,6 +192,6 @@ function materialize(dir, destination, allowList) {
 }
 
 if (path.resolve(process.argv[1] || '') === fileURLToPath(import.meta.url)) {
-  assert.ok(process.argv[2] && process.argv[3], 'Expected RESEARCH_DIR OUTPUT_JSONL [ELIGIBLE_JSONL]');
+  assert.ok(process.argv[2] && process.argv[3], 'Expected RESEARCH_DIR OUTPUT_JSONL [ELIGIBLE_JSONL] [DUPLICATE_PROOF]');
   materialize(...process.argv.slice(2));
 }

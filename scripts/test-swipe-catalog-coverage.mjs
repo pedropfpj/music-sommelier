@@ -58,8 +58,8 @@ for (const style of styles) {
       assert.equal(id, 'apple_music:' + binding.id);
       assert.equal(track.previewUrl, binding.previewUrl);
       assert.ok(app.automaticDiscoveryPreviewCandidates(track).includes(binding.previewUrl));
-      if (binding.proof.collaboration || binding.proof.selection === 'legacy_full_title_exact_album') {
-        const credit = binding.proof.collaboration?.fullCredit ||
+      if (binding.proof.collaboration || binding.proof.edition?.fullCredit || binding.proof.edition?.guest || binding.proof.selection === 'legacy_full_title_exact_album') {
+        const credit = binding.proof.collaboration?.fullCredit || binding.proof.edition?.fullCredit || binding.proof.edition?.guest ||
           (binding.proof.song.match(/ \(feat\. ([^()[\]]+)\)$/i)?.[1]);
         if (credit) {
           assert.ok(app.swipeRecordingCredit(track).includes(credit));

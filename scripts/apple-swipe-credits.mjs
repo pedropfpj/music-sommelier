@@ -98,7 +98,7 @@ function documentedAlbum(row, column) {
   return '';
 }
 
-function parseLine(line) {
+export function parseLine(line) {
   const values = [];
   let quoted = false, value = '';
   for (let i = 0; i < line.length; i++) {
@@ -161,7 +161,7 @@ export function legacyEvidence(row) {
   return ref;
 }
 
-function trackShape(t) {
+export function trackShape(t) {
   if (
     !num(t.artistId) || !num(t.trackId) ||
     !Number.isSafeInteger(t.trackTimeMillis) || t.trackTimeMillis <= 0 ||

@@ -88,7 +88,9 @@ test('all published bindings have verified provider URLs and preserve the bundle
       const binding = byKey.get(key(track));
       assert.ok(binding, 'unbound audio in ' + file);
       assert.ok(binding.proof.playedMs >= 3000 && binding.proof.pcmMs >= 3000);
-      if (binding.proof.collaboration) assert.equal(track.recording_credit, binding.proof.artist);
+      if (binding.proof.collaboration) assert.equal(track.recording_credit, binding.proof.collaboration.fullCredit);
+      if (binding.proof.edition?.fullCredit) assert.equal(track.recording_credit, binding.proof.edition.fullCredit);
+      if (binding.proof.edition?.guest) assert.equal(track.recording_credit, track.artist + ' feat. ' + binding.proof.edition.guest);
       assert.equal(track.recording_id, 'apple_music:' + binding.id);
       assert.equal(track.source_url, binding.recordingUrl);
       assert.equal(track.preview_url, binding.previewUrl);

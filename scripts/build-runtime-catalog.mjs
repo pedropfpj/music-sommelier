@@ -15,6 +15,7 @@ import {
 import { isReviewedWebGenreRow, validateReviewedWebGenreCatalog } from "./web-genre-catalog-validation.mjs";
 import { assertStyleCatalogContract } from "./style-catalog-contract.mjs";
 import { restoredTitle } from "./apple-swipe-credits.mjs";
+import { reviewedAppleSingleTitleDigest } from "./apple-single-title-reviews.mjs";
 import { validateAppleBinding } from "./materialize-apple-swipe-repairs.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -435,9 +436,13 @@ export async function buildRuntimeCatalog() {
     }
     validateAppleBinding(original, repair);
     const fixed = applyDiscoveryPreviewRepair(original, repair);
+    const singleTitleDigest = reviewedAppleSingleTitleDigest(repair);
+    if (singleTitleDigest) fixed.apple_single_title_review = singleTitleDigest;
     delete fixed.deezer_track_id;
     if (repair.genre) fixed.album_keywords = repair.genre;
-    if (repair.proof.collaboration) fixed.recording_credit = repair.proof.artist;
+    if (repair.proof.collaboration) fixed.recording_credit = repair.proof.collaboration.fullCredit;
+    if (repair.proof.edition?.fullCredit) fixed.recording_credit = repair.proof.edition.fullCredit;
+    if (repair.proof.edition?.guest) fixed.recording_credit = original.artist + " feat. " + repair.proof.edition.guest;
     if (repair.proof.selection === "legacy_full_title_exact_album") {
       const { base, guest } = restoredTitle(original, repair.proof.song);
       if (guest) fixed.recording_credit = original.artist + " feat. " + guest;
