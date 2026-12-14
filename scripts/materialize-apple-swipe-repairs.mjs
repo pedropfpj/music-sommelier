@@ -10,6 +10,10 @@ import { selectRecoveryCandidate } from './collect-catalog-apple-recovery.mjs';
 import { selectSupplementalCredit, validateSupplementalCredit } from './apple-swipe-supplemental-credits.mjs';
 import { selectEdition, validateEdition, selectIdenticalAudio, validateIdenticalAudio } from './apple-swipe-editions.mjs';
 
+import { selectReviewedCredit, validateReviewedCredit } from './apple-swipe-reviewed-credits.mjs';
+import { selectSpecificRelease, validateSpecificRelease } from './apple-swipe-specific-release.mjs';
+import { selectPCM, validatePCM } from './apple-swipe-pcm.mjs';
+
 const sha = input => createHash('sha256').update(input).digest('hex');
 
 const titleKey = (artist, song) => normalize(artist) + '::' + normalize(song);
@@ -42,11 +46,17 @@ export function validateAppleBinding(row, binding) {
   assert.ok(binding.provider === 'apple_music' && /^[1-9]\d*$/.test(id) && /^[1-9]\d*$/.test(artistId));
   assert.ok(!withheld(row, id), 'Unconfirmed recording or artist');
   const extra = proof.collaboration;
-  const joint = proof.selection === 'legacy_joint_credit_exact_album';
+  const reviewed = proof.selection === 'reviewed_complete_credit';
+  const specific = proof.selection === 'reviewed_specific_release';
+  const joint = reviewed || specific || proof.selection === 'legacy_joint_credit_exact_album';
   const edition = proof.selection === 'verified_catalog_release';
   if (edition) {
     assert.ok(!extra);
     validateEdition(row, binding);
+  } else if (specific) {
+    validateSpecificRelease(row, binding);
+  } else if (reviewed) {
+    validateReviewedCredit(row, binding);
   } else if (joint) {
     validateSupplementalCredit(row, binding);
   } else if (extra) {
@@ -65,6 +75,7 @@ export function validateAppleBinding(row, binding) {
       assert.ok(witness.trackId !== id && normalize(witness.title) !== normalize(row.song) && digest.test(witness.metadataSha256));
     }
   }
+  if (proof.pcmReview) validatePCM(binding);
   if (proof.copies) validateIdenticalAudio(binding);
   const fullTitle = proof.selection === 'legacy_full_title_exact_album';
   if (fullTitle) assert.ok(!extra && restoredTitle(row, proof.song), 'Invalid expanded credit');
@@ -77,7 +88,7 @@ export function validateAppleBinding(row, binding) {
     kind: 'song', trackId: id, trackViewUrl: recordingUrl, previewUrl, artworkUrl100: artwork,
     artistName: proof.artist, trackName: proof.song, trackTimeMillis: durationSeconds * 1000
   }]);
-  assert.ok(result.candidate && (extra || fullTitle || edition || proof.copies || selections.has(proof.selection)), 'Unbound edition or changed artist/title/duration');
+  assert.ok(result.candidate && (extra || fullTitle || edition || proof.copies || proof.pcmReview || selections.has(proof.selection)), 'Unbound edition or changed artist/title/duration');
   if (fullTitle || proof.selection === 'exact_known_release_name_and_duration') {
     assert.ok(proof.album && proof.album === legacyEvidence(row)?.album && normalize(proof.album) === normalize(proof.collection), 'Unbound release');
   }
@@ -114,6 +125,7 @@ export function verifiedAppleBinding(row, result, receipt, album) {
       artist: track.artistName, song: track.trackName, selection: result.selection,
       ...(result.evidence && { collaboration: result.evidence }),
       ...(result.edition && { edition: result.edition }),
+      ...(result.pcmReview && { pcmReview: result.pcmReview }),
       ...(result.copies && { copies: result.copies }),
       ...(['exact_known_release_name_and_duration', 'legacy_full_title_exact_album'].includes(result.selection) ? { album, collection: track.collectionName } : {}),
       metadataSha256: track.metadataSha256, audioSha256: http.sha256,
@@ -132,6 +144,9 @@ function materialize(dir, destination, allowList, duplicateProof) {
   const allowed = allowList && new Map(lines(allowList).map(row => [key(row), row.previewUrl]));
   const rows = read('targets.json');
   const groups = duplicateProof ? JSON.parse(readFileSync(duplicateProof, 'utf8')).proof : [];
+  const filesHere = readdirSync(dir);
+  const pcm = new Map(['pcm.ndjson', 'aligned.ndjson'].filter(f => filesHere.includes(f))
+    .flatMap(lines).filter(r => r.same).map(r => [key(r), r]));
   const duplicateAudio = new Map(groups.map(group => [key(group), group.receipts]));
   const all = [];
   const receipts = new Map(lines(path.join(dir, 'browser/results.ndjson')).filter(r => r.passed)
@@ -173,6 +188,9 @@ function materialize(dir, destination, allowList, duplicateProof) {
     if (!match.candidate && duplicateAudio.has(key(row))) {
       match = selectIdenticalAudio(collaborations, row, duplicateAudio.get(key(row))) || match;
     }
+    if (!match.candidate) match = selectReviewedCredit(collaborations, row) || match;
+    if (!match.candidate && pcm.has(key(row))) match = selectPCM(collaborations, row, pcm.get(key(row))) || match;
+    if (!match.candidate) match = selectSpecificRelease(collaborations, row) || match;
     if (!match.candidate) continue;
     const receipt = receipts.get('apple_music:' + match.candidate.trackId);
     const binding = verifiedAppleBinding(row, match, receipt, album);

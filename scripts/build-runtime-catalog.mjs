@@ -16,6 +16,7 @@ import { isReviewedWebGenreRow, validateReviewedWebGenreCatalog } from "./web-ge
 import { assertStyleCatalogContract } from "./style-catalog-contract.mjs";
 import { restoredTitle } from "./apple-swipe-credits.mjs";
 import { reviewedAppleSingleTitleDigest } from "./apple-single-title-reviews.mjs";
+import { withReviewedAppleDuration } from "./apple-swipe-reviewed-durations.mjs";
 import { validateAppleBinding } from "./materialize-apple-swipe-repairs.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -430,7 +431,7 @@ export async function buildRuntimeCatalog() {
   for (const line of bindings.trim().split("\n").filter(Boolean)) {
     const repair = JSON.parse(line);
     const key = runtimeRowKey(repair);
-    const original = deduped.get(key);
+    const original = withReviewedAppleDuration(deduped.get(key), repair);
     if (repairedTracks.has(key) || !original || reviewedRecordingRow(original)) {
       throw new Error("Conflicting Apple preview binding: " + key);
     }

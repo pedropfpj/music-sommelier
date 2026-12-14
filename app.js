@@ -5007,7 +5007,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage2";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage3";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
@@ -5097,7 +5097,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214coverage2";
+const SONIC_APP_BUILD_ID = "20261214coverage3";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -22751,6 +22751,39 @@ function trackHasInstantPlaybackRoute(track) {
 const automaticDiscoveryPreviewTracks = new WeakSet();
 const automaticDiscoveryPreviewAttempts = new WeakMap();
 
+// Each of these older Apple assets has its own metadata, full decode and
+// browser receipt in web-apple-legacy-previews-v1.jsonl. No directory-wide
+// exception and no extra request on the swipe path.
+const verifiedLegacyPreviewLinks = new Map([
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/08/31/ee/0831eeeb-e50a-8fdd-8394-a1f831654a81/mzaf_8650529909854525339.plus.aac.p.m4a", ["crossbreed", "Switch Technique", "Cursed Angel Revisited", "https://music.apple.com/us/album/cursed-angel-revisited/421815580?i=421815593"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/bb/fb/06/bbfb0608-3034-683d-4167-34ff4922e27b/mzaf_8109211580583518696.plus.aac.p.m4a", ["crossbreed", "Switch Technique", "Kink", "https://music.apple.com/us/album/kink/478522714?i=478522864"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/8c/97/66/mzm.qdiktbfi.aac.p.m4a", ["dream_trance", "Zhi-Vago", "High On Wine", "https://music.apple.com/us/album/high-on-wine/378230214?i=378230323"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/eb/3a/e9/mzm.zniapnlo.aac.p.m4a", ["drumfunk", "Macc", "Drumslut", "https://music.apple.com/us/album/drumslut/478177800?i=478178607"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/b1/03/f3/b103f302-4514-6abc-403b-be332145be80/mzaf_2245958345214737482.plus.aac.p.m4a", ["drumfunk", "Macc", "For Once In My Life", "https://music.apple.com/us/album/for-once-in-my-life/450670580?i=450670633"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/48/6d/89/mzm.qwedsras.aac.p.m4a", ["drumfunk", "Macc", "Messier 51", "https://music.apple.com/us/album/messier-51/478177800?i=478178589"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/c4/73/05/c47305a3-326b-74f3-1c70-e8f5e17fe695/mzaf_6623789656289206030.plus.aac.p.m4a", ["drumfunk", "Macc", "Think Down", "https://music.apple.com/us/album/think-down/450670580?i=450670635"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/82/dc/09/82dc0991-2b46-f7e7-8242-622763b80486/mzaf_669591358912298346.plus.aac.p.m4a", ["electroacoustic", "Luc Ferrari", "Strathoven", "https://music.apple.com/us/album/strathoven/835112441?i=835112539"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/d3/e6/cb/d3e6cbe7-9947-56c4-a7ba-afc5ec8c990b/mzaf_5751150974986461246.plus.aac.p.m4a", ["extratone", "DJ Skull Vomit", "Antigoon (Stazma Illegaly Violent Remix)", "https://music.apple.com/us/album/antigoon-stazma-illegaly-violent-remix/634497000?i=634497334"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/88/39/a7/mzi.jamiqvuw.aac.p.m4a", ["extratone", "DJ Skull Vomit", "Funeral Class [feat. Speedranch]", "https://music.apple.com/us/album/funeral-class-feat-speedranch/551902908?i=551902933"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/53/da/70/53da7071-33d1-5aba-ede7-811b726ff7b2/mzaf_1932496662549055686.plus.aac.p.m4a", ["florida_breaks", "Jackal & Hyde", "MalFunKtion", "https://music.apple.com/us/album/malfunktion/489324633?i=489324642"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/4b/70/45/4b70450e-ac63-f34c-3051-a21aa42644b9/mzaf_7872027216254095353.plus.aac.p.m4a", ["hard_dance", "Rob Tissera", "Burning (feat. Guyver)", "https://music.apple.com/us/album/burning-feat-guyver/794206294?i=794206301"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/1f/78/2a/mzm.urrkepvp.aac.p.m4a", ["musique_concrete", "Michel Chion", "Kyrie eleison", "https://music.apple.com/us/album/kyrie-eleison/279403122?i=279403168"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/57/29/ce/mzm.ninupfhr.aac.p.m4a", ["musique_concrete", "Michel Chion", "Libera me", "https://music.apple.com/us/album/libera-me/279403122?i=279403308"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/87/33/e0/mzm.mmpcjoac.aac.p.m4a", ["musique_concrete", "Michel Chion", "Sanctus", "https://music.apple.com/us/album/sanctus/279403122?i=279403231"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/43/c9/4d/mzm.pnrestsc.aac.p.m4a", ["techstep", "Kemal & Rob Data", "Hybrid", "https://music.apple.com/us/album/hybrid/470398581?i=470398768"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/04/72/1a/04721a2f-af53-b9c3-c9f7-2416dd54a927/mzaf_4175227305933426431.plus.aac.p.m4a", ["tribal_house", "Tom Stephan", "Fire (feat. Celeda) [Pablo Ceballos Drumatika Remix]", "https://music.apple.com/us/album/fire-feat-celeda-pablo-ceballos-drumatika-remix/590426054?i=590426408"]]
+]);
+
+function verifiedLegacyPreviewForTrack(track, value) {
+  const proof = verifiedLegacyPreviewLinks.get(value);
+  if (!proof || !track || value !== track.previewUrl || track.artistPreviewFallback) return false;
+  const [style, artist, song, recordingUrl] = proof;
+  return track.source === `dynamic_dataset_local_runtime_${style}` && track.style === style &&
+    track.artist === artist && track.song === song && appleMusicRecordingLink(track) === recordingUrl &&
+    trackHasVerifiedImmediateAudioPreview(track) && isWebVisualRefreshEnabled() &&
+    !isNativeAppRuntime() && !isAppStoreRuntimeMode();
+}
+
 function automaticDiscoveryPreviewCandidates(track) {
   if (!track || track.artistPreviewFallback) return [];
   if (track.source === AUTHORIZED_PREVIEW_SOURCE) {
@@ -22765,6 +22798,7 @@ function automaticDiscoveryPreviewCandidates(track) {
       // an expiring disabled-provider redirect, or a signed embed stream.
       if (url.protocol === "https:" && url.hostname === "audio-ssl.itunes.apple.com" &&
           url.pathname.startsWith("/itunes-assets/AudioPreview")) return true;
+      if (verifiedLegacyPreviewForTrack(track, value)) return true;
       // Older Apple directories remain valid only for a separately reviewed
       // own-recording edition with real decode and source-bound playback proof.
       if (isWebVisualRefreshEnabled() && !isNativeAppRuntime() && !isAppStoreRuntimeMode() &&

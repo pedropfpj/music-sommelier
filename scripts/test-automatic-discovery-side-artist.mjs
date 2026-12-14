@@ -20,7 +20,7 @@ function element() {
   const classes = new Set();
   return {textContent: '', classList: {add: value => classes.add(value), remove: value => classes.delete(value), contains: value => classes.has(value)}};
 }
-function fixture() {
+function fixture(includeRepaired = false) {
   const c = createAppRuntimeTestContext(source), timers = [], starts = [];
   c.window.SonicDiscoveryExperience = discovery;
   c.window.location.protocol = 'http:'; c.document.documentElement.dataset.webAudience = 'true';
@@ -31,9 +31,15 @@ function fixture() {
   c.localStorage = {getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, String(value)), removeItem: key => storage.delete(key)};
   c.currentAuthUser = {mode: 'guest', username: 'Offline real side-artist regression'};
   c.saveDynamicCatalogCache = () => {};
-  c.mergeExternalDatasetRows(coreRows, 'dataset_local_runtime_core');
+  const inFixture = row => fixtureIds.has(row.recording_id) ||
+    (row.source !== 'style_depth_reviewed_20261210' && !row.preview_url?.includes('audio-ssl.itunes.apple.com')) ||
+    (includeRepaired && row.recording_id === 'apple_music:1654715853');
+  c.mergeExternalDatasetRows(coreRows.filter(row => row.style !== style || inFixture(row)), 'dataset_local_runtime_core');
   c.registerReviewedStyleCatalog(style, fixturePayload);
-  const merged = c.mergeExternalDatasetRows([...fixtureRecords.map(record => record.row), ...styleRows.filter(row => row.source !== 'style_depth_reviewed_20261210' || fixtureIds.has(row.recording_id))], `dataset_local_runtime_${style}`);
+  // Legacy rows may also have direct audio now. Keep the exhaustion case
+  // limited to its two recordings, then exercise a repaired third card below.
+  const inputs = styleRows.filter(inFixture);
+  const merged = c.mergeExternalDatasetRows([...fixtureRecords.map(record => record.row), ...inputs], `dataset_local_runtime_${style}`);
   c.finalizeExternalDatasetRuntimeMerge(merged);
   c.discoveryCatalog = c.discoveryCatalog.filter(artist => artist.style === style && originalArtists.has(artist.name));
   assert.equal(c.discoveryCatalog.length, 2, 'Use the actual published Hardgroove secondary artists');
@@ -46,8 +52,18 @@ function fixture() {
   for (const name of ['renderRecommendation', 'renderStyleInfoBubble', 'applyGenreVibeTheme', 'renderSwipeStyleRail', 'renderDiscoveryFilterSummary', 'renderRecommendationRecovery', 'scrollResultPanelIntoView', 'savePreferences', 'saveProgress', 'saveDynamicCatalogCache', 'scheduleSuggestionQueueRefresh', 'trackRecommendationEvent', 'trackBetaEventOnce', 'recordDailyMusicAction']) c[name] = () => {};
   c.renderPreview = track => { starts.push(track.catalogMetadata.recording_id); return Promise.resolve(true); };
   const direct = c.styleScopedEligibleTracks(prefs).filter(c.trackHasAutomaticDiscoveryPreview);
-  assert.equal(direct.length, 2);
+  assert.equal(direct.length, includeRepaired ? 3 : 2);
+  for (const id of [...fixtureIds].filter(v => v.startsWith('apple_music:'))) assert.ok(direct.some(t => t.catalogMetadata.recording_id === id));
   return {c, timers, starts, direct};
+}
+{
+  const {c, direct} = fixture(true);
+  for (const name of originalArtists) c.registerDiscoveredArtist(name);
+  const remaining = c.pickInstantPrimaryNextTrack(direct.find(t => t.artist === 'Ben Sims'), style);
+  assert.equal(remaining?.artist, 'DJ Shufflemaster');
+  assert.equal(remaining.catalogMetadata.recording_id, 'apple_music:1654715853');
+  c.registerDiscoveredArtist(remaining.artist);
+  assert.equal(c.pickInstantPrimaryNextTrack(remaining, style), null);
 }
 const results = [];
 for (const firstArtist of ['Ben Sims', 'Mark Broom']) {
