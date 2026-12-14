@@ -17,8 +17,22 @@ scripts/
 supabase/
 ios/
 
-reports/*
-!reports/catalog_extra_bulk_local_20260621.rows.json
+# Catalog inputs and verification receipts. Generate the runtime JSON locally.
+/reports/
+/data/*.csv
+/data/*.jsonl
+/data/codex_dataset_pack_v14/
+
+# index.html serves the checked-in minified versions.
+/app.js
+/catalog-runtime.js
+/styles.css
+
+# Keep discovery-mobile.png (iphone.html) and public sharing assets.
+/assets/marketing/app-store/
+/assets/marketing/source/
+/assets/marketing/icon-candidate.png
+/assets/marketing/icon-candidate.svg
 
 importar-club-styles-v2.html
 assets/image-bank-share.zip
