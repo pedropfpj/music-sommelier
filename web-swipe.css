@@ -52,6 +52,13 @@ html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swi
 }
 html.sonic-web-refresh #appContent #topSwipeCard.is-dragging .swipe-hero-art > .swipe-stamp { transition: none; }
 html.sonic-web-refresh #appContent #topSwipeCard.is-empty .swipe-stamp { display: none; }
+html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card {
+  background: transparent !important;
+  box-shadow: none !important;
+  isolation: isolate;
+}
+html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card::before,
+html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card::after { display: none; }
 .web-swipe-exit-ghost { pointer-events: none !important; user-select: none; will-change: transform, opacity; }
 @media (prefers-reduced-motion: no-preference) {
   /* Keep the departing title legible until its card clears the incoming one. */

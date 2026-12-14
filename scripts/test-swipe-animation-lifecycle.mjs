@@ -163,7 +163,11 @@ await test("baseline-old-return-timer-clears-new-return", async () => {
 
 await test("two-frames-start-once-native-finish-detaches", async () => {
   const f = setup(), a = f.c.animateSwipeAfterPaint(f.card, [], { duration: 230 }), done = observe(f.c.swipeMotionFinished(a));
-  assert.equal(a.playState, "paused"); await f.frame(); assert.equal(a.plays, 0); await f.frame(); assert.equal(a.plays, 1);
+  assert.equal(a.playState, "paused");
+  await f.frame(); assert.equal(a.plays, 0);
+  a.currentTime = 175; // Simulate a compositor clock advancing during a pending pause.
+  await f.frame(); assert.equal(a.plays, 1);
+  assert.equal(a.currentTime, 0, "Playback must not start partway through the outgoing animation");
   a.resolveNative(); await flush(); assert.equal(done.settled, true); assert.equal(a.effect, null);
   await f.advance(1200); assert.equal(a.plays, 1); clean(f);
 });

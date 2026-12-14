@@ -915,6 +915,8 @@ try {
       const after = { card: bounds(ghost), art: bounds(ghost.querySelector(".swipe-hero-art")), copy: bounds(ghost.querySelector(".swipe-hero-copy")) };
       const result = { before, after, elapsedMs, inert: ghost.inert, media: ghost.querySelectorAll("audio,video,iframe").length, duplicateIds: ghost.querySelectorAll("[id]").length };
       const copyOpacity = card => Number(getComputedStyle(card.querySelector(".swipe-hero-copy")).opacity);
+      const cover = ghost.querySelector("canvas.swipe-hero-image");
+      result.hasDecodedCover = Boolean(cover && cover.width && cover.height && cover.getBoundingClientRect().width > 0);
       result.incomingTextDuringExit = copyOpacity(topSwipeCard);
       result.departingTextDuringExit = copyOpacity(ghost);
       const exit = ghost.getAnimations()[0];
@@ -926,6 +928,7 @@ try {
     });
     report.geometry.push({ width, ...geometry });
     assert.equal(geometry.inert, true); assert.equal(geometry.media, 0); assert.equal(geometry.duplicateIds, 0);
+    assert.equal(geometry.hasDecodedCover, true, "Exit must retain the decoded sleeve without a new image request");
     assert.equal(geometry.incomingTextDuringExit, 0);
     assert.equal(geometry.departingTextDuringExit, 1);
     assert.equal(geometry.incomingTextAfterExit, 1);

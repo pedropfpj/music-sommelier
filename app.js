@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe16";
+const SONIC_APP_BUILD_ID = "20261214swipe17";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -58318,7 +58318,12 @@ function animateSwipeAfterPaint(element, frames, options) {
     window.clearTimeout(startTimer);
     try { window.cancelAnimationFrame?.(firstFrame); } catch (_) {}
     try { window.cancelAnimationFrame?.(secondFrame); } catch (_) {}
-    try { motion.play(); } catch (_) { finish(); }
+    // Safari can advance a pending pause while the player is switching.
+    // Always show the entire transition starting at the held position.
+    try {
+      motion.currentTime = 0;
+      motion.play();
+    } catch (_) { finish(); }
   };
   if (document.visibilityState === "hidden") { finish(); return motion; }
   // Visuals have an absolute lifetime. A throttled frame callback or unresolved
@@ -58327,6 +58332,7 @@ function animateSwipeAfterPaint(element, frames, options) {
   if (window.requestAnimationFrame) {
     try {
       motion.pause();
+      motion.currentTime = 0;
       startTimer = window.setTimeout(start, 64);
       firstFrame = window.requestAnimationFrame(() => {
         if (!settled && !started) secondFrame = window.requestAnimationFrame(start);
@@ -58371,6 +58377,24 @@ function animateTopSwipeExit(direction) {
     for (const property of properties) copies[index].style.setProperty(property, computed.getPropertyValue(property));
     copies[index].removeAttribute("id");
     copies[index].removeAttribute("tabindex");
+    const image = originals[index];
+    if (image.tagName !== "IMG" || !image.currentSrc || computed.display === "none") continue;
+    // A lazy cloned image may not decode before the card has left Safari's
+    // viewport. Keep the already decoded artwork for the lifetime of the exit.
+    const copy = copies[index];
+    copy.loading = "eager";
+    copy.decoding = "sync";
+    if (!image.complete || !image.naturalWidth || !image.naturalHeight) continue;
+    try {
+      const surface = document.createElement("canvas");
+      const scale = Math.min(1, 768 / Math.max(image.naturalWidth, image.naturalHeight));
+      surface.width = Math.max(1, Math.round(image.naturalWidth * scale));
+      surface.height = Math.max(1, Math.round(image.naturalHeight * scale));
+      surface.className = copy.className;
+      surface.style.cssText = copy.style.cssText;
+      surface.getContext("2d").drawImage(image, 0, 0, surface.width, surface.height);
+      copy.replaceWith(surface);
+    } catch (_) { /* Keep the eager image when canvas is unavailable. */ }
   }
   ghost.querySelectorAll("audio,video,iframe").forEach(node => node.remove());
   ghost.classList.remove("is-dragging", "is-returning", "is-accepted", "is-rejected");
@@ -58389,7 +58413,7 @@ function animateTopSwipeExit(direction) {
     animation = animateSwipeAfterPaint(ghost, [
       { transform: ghost.style.transform || "none", opacity: 1 },
       { transform: `translateX(${sign * Math.max(element.offsetWidth + 64, 320)}px) rotate(${sign * 7}deg) scale(.98)`, opacity: 0 }
-    ], { duration: 230, easing: "cubic-bezier(.3,.05,.5,.8)", fill: "forwards" });
+    ], { duration: 280, easing: "cubic-bezier(.28,.1,.55,.85)", fill: "both" });
   } catch (error) {
     // A node appended before WAAPI rejects is not yet in the cleanup registry.
     ghost.remove();
