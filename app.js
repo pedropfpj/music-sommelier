@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe17";
+const SONIC_APP_BUILD_ID = "20261214swipe18";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -58397,7 +58397,7 @@ function animateTopSwipeExit(direction) {
     } catch (_) { /* Keep the eager image when canvas is unavailable. */ }
   }
   ghost.querySelectorAll("audio,video,iframe").forEach(node => node.remove());
-  ghost.classList.remove("is-dragging", "is-returning", "is-accepted", "is-rejected");
+  ghost.classList.remove("is-dragging", "is-positioned-swipe", "is-returning", "is-accepted", "is-rejected");
   ghost.classList.add("web-swipe-exit-ghost");
   ghost.setAttribute("aria-hidden", "true");
   ghost.inert = true;
@@ -58454,7 +58454,7 @@ function resetSwipeElementPosition(element) {
   if (!element) return;
   clearSwipeReturnTimer(element);
   cancelSwipeVisualMotion(element);
-  element.classList.remove("is-dragging", "is-touching", "is-like", "is-pass", "is-ready", "is-returning", "is-accepted", "is-rejected", "is-swipe-awaiting");
+  element.classList.remove("is-dragging", "is-touching", "is-like", "is-pass", "is-ready", "is-returning", "is-positioned-swipe", "is-accepted", "is-rejected", "is-swipe-awaiting");
   element.style.setProperty("--swipe-x", "0px");
   element.style.setProperty("--swipe-y", "0px");
   element.style.setProperty("--swipe-rotate", "0deg");
@@ -58492,7 +58492,7 @@ function returnSwipeElementToCenter(element) {
   pending.timer = window.setTimeout(() => {
     if (swipeReturnTimers.get(element) !== pending) return;
     swipeReturnTimers.delete(element);
-    element.classList.remove("is-returning");
+    element.classList.remove("is-returning", "is-positioned-swipe");
   }, 420);
 }
 
@@ -60858,6 +60858,10 @@ function beginSwipePointer(event, element) {
   // Pointer capture does not suppress native vertical scrolling/pointercancel.
   try { element.setPointerCapture?.(event.pointerId); } catch (_) {}
   if (element === topSwipeCard && isWebVisualRefreshEnabled()) {
+    // Mobile WebKit can keep the cover's accelerated transform frozen while
+    // the finger is down. Keep the same coordinate system through recoil.
+    const positioned = event.pointerType === "touch" && window.CSS?.supports?.("-webkit-touch-callout", "none");
+    element.classList.toggle("is-positioned-swipe", Boolean(positioned));
     element.classList.add("is-touching");
     if (!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) {
       element.style.setProperty("--swipe-scale", "1.008");

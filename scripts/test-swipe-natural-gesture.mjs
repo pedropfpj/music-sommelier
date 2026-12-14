@@ -116,6 +116,29 @@ async function check(name, fn) {
   try { await fn(); results.push({ name, passed: true }); }
   catch (error) { results.push({ name, passed: false, error: error.message }); }
 }
+await check("ios-position-follows-touch-through-reversal-and-return", async () => {
+  const f = setup();
+  f.c.isWebVisualRefreshEnabled = () => true;
+  f.c.window.CSS = { supports: (key, value) => key === "-webkit-touch-callout" && value === "none" };
+  let finishReturn;
+  f.c.window.setTimeout = fn => { finishReturn = fn; return 1; };
+  f.begin();
+  for (const [dx, at] of [[112, 300], [0, 450], [-110, 700], [-22, 900]]) {
+    f.move(dx, at);
+    assert.ok(f.element.classList.contains("is-positioned-swipe"));
+    assert.equal(f.values.get("--swipe-x"), dx + "px");
+  }
+  await f.release(-22, 1000);
+  verifyResult(f, "cancel");
+  assert.ok(f.element.classList.contains("is-positioned-swipe"));
+  finishReturn();
+  assert.ok(!f.element.classList.contains("is-positioned-swipe"));
+  f.start.pointerType = "mouse";
+  f.begin(1600);
+  assert.ok(!f.element.classList.contains("is-positioned-swipe"));
+  await f.release(0, 1700);
+  verifyResult(f, "cancel");
+});
 for (const spec of specs) await check(spec.name, async () => {
   const f = setup(); f.begin();
   for (const [dx,dy,at] of spec.moves) f.move(dx,at,dy);

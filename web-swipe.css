@@ -16,6 +16,21 @@ html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card:is(.is-touching
   outline: none !important;
 }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-returning { transition: transform 280ms cubic-bezier(.18,.9,.25,1); }
+/* On touch in iOS, move the relative box so artwork and labels paint together.
+   Its offsetLeft/Top also give the exit clone the exact release position. */
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-swipe {
+  left: var(--swipe-x, 0px);
+  top: var(--swipe-y, 0px);
+  transform: rotate(var(--swipe-rotate, 0deg)) scale(var(--swipe-scale, 1));
+  contain: none;
+  will-change: auto;
+  -webkit-backface-visibility: visible;
+  backface-visibility: visible;
+  transition: none;
+}
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-swipe.is-returning {
+  transition: left 280ms cubic-bezier(.18,.9,.25,1), top 280ms cubic-bezier(.18,.9,.25,1), transform 280ms cubic-bezier(.18,.9,.25,1);
+}
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-swipe-awaiting { opacity: 0; pointer-events: none; }
 html.sonic-web-refresh #appContent #topSwipeImage { -webkit-user-drag: none; }
 
@@ -79,7 +94,7 @@ html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card::after 
     transform: none !important;
     opacity: 1 !important;
   }
-  html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-dragging {
+  html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-dragging:not(.is-positioned-swipe) {
     transform: translateX(var(--swipe-x, 0px)) !important;
   }
   .web-swipe-exit-ghost, .web-swipe-reaction { display: none !important; }
