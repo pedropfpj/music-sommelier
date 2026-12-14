@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { createAppRuntimeTestContext } from "./app-runtime-test-harness.mjs";
 
@@ -182,4 +183,59 @@ test("an unheard pass stays neutral and falls back if prepared audio disappears"
   c.runPrimaryRecommendationAction = async options => { fallback = options.source; return true; };
   assert.equal(await c.advanceAfterSwipeFeedback({ likedTrack: source, positive: false, feedbackReason: "unheard_pass" }), true);
   assert.equal(fallback, "feedback_neutral");
+});
+
+test("returning guest can open a fresh track after exhausting the starter clips without bypassing a pinned style", async () => {
+  const c = createAppRuntimeTestContext();
+  Object.assign(c.window, { setTimeout, clearTimeout });
+  c.window.location.protocol = "http:";
+  c.document.documentElement.dataset.webAudience = "true";
+  c.currentAuthUser = { mode: "guest" };
+  c.Math = Object.assign(Object.create(Math), { random: () => 0.37 });
+  c.styleEl = { value: "", options: Object.keys(c.STYLE_BPM_RULES).map(value => ({ value })) };
+  const storage = new Map();
+  c.localStorage = { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) };
+  const heard = c.catalog.filter(c.trackHasAutomaticDiscoveryPreview).filter(c.isTrackEligibleForRecommendation);
+  assert.ok(heard.length);
+  for (const track of heard) c.rememberAnonymousExposure(track);
+  c.anonymousExposureCache = null; // Read persisted guest history as on reload.
+  let delivered, loads = 0;
+  c.presentInstantSwipeRecommendation = ({ track }) => { delivered = track; return true; };
+  assert.equal(c.tryRunInstantPrimaryRecommendation(), false);
+
+  const core = JSON.parse(await readFile(new URL("../data/runtime-catalog-v1/core.json", import.meta.url), "utf8"));
+  c.window.SonicCatalogRuntime = {
+    loadCore: async () => { loads++; return core; },
+    loadStyle: () => assert.fail("The unfiltered opener must not import an arbitrary style")
+  };
+  c.styleEl.value = c.swipeUserAnchoredStyle = "house";
+  await c.replenishWebOpeningCatalog();
+  assert.equal(loads, 0);
+  c.styleEl.value = c.swipeUserAnchoredStyle = "";
+  await c.replenishWebOpeningCatalog();
+  assert.equal(loads, 1);
+  assert.equal(c.tryRunInstantPrimaryRecommendation(), true);
+  assert.ok(c.trackHasAutomaticDiscoveryPreview(delivered));
+  assert.equal(c.trackBlockedByKnownSignals(delivered), false);
+  assert.ok(heard.every(track => c.anonymousTrackWasRecentlyExposed(track)), "Keep guest exclusions intact");
+});
+
+test("a delayed opening catalog cannot update a superseded guest session", async () => {
+  const c = createAppRuntimeTestContext();
+  c.window.location.protocol = "http:";
+  c.document.documentElement.dataset.webAudience = "true";
+  c.currentAuthUser = { mode: "guest" };
+  const initialSize = c.catalog.length;
+  let resolveCore;
+  c.window.SonicCatalogRuntime = {
+    loadCore: () => new Promise(resolve => { resolveCore = resolve; }),
+    loadStyle: () => assert.fail("Expected an unfiltered request")
+  };
+  const pending = c.replenishWebOpeningCatalog();
+  c.recommendationSessionGeneration++;
+  const core = JSON.parse(await readFile(new URL("../data/runtime-catalog-v1/core.json", import.meta.url), "utf8"));
+  resolveCore(core);
+  assert.equal(await pending, false);
+  assert.equal(c.catalog.length, initialSize);
+  assert.equal(c.openingCatalogRequest, null);
 });

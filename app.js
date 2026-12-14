@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe13";
+const SONIC_APP_BUILD_ID = "20261214swipe14";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -11140,6 +11140,7 @@ let djPreviewFrameLoadTimer = 0;
 const authScriptPromises = new Map();
 let externalDatasetImportStarted = false;
 let externalDatasetImportDone = false;
+let openingCatalogRequest = null;
 let externalDatasetImportPromise = null;
 let externalDatasetImportedStyles = new Set();
 let externalDatasetStylePromises = new Map();
@@ -19908,6 +19909,46 @@ async function hydrateExternalDatasetPackInBackground({ style = "", fetchTimeout
   return externalDatasetImportPromise;
 }
 
+function canReplenishWebOpening() {
+  return isWebVisualRefreshEnabled() && !currentRecommendation && !explicitSwipeAnchorStyle() &&
+    !manualPrefsAreActive(prefsFromManualControls());
+}
+
+// Returning listeners can have heard all local starter clips before the normal
+// catalog warmup. Reuse the cached core request, importing a small, diverse
+// sample through the same metadata and eligibility checks as full hydration.
+async function replenishWebOpeningCatalog() {
+  if (!canReplenishWebOpening()) return false;
+  if (externalDatasetImportDone) return false;
+  if (externalDatasetImportPromise) return externalDatasetImportPromise;
+  if (openingCatalogRequest) return openingCatalogRequest;
+  const generation = recommendationSessionGeneration;
+  const pending = loadExternalDatasetRuntimeRows().then(rows => {
+    if (!recommendationSessionIsCurrent(generation) || !canReplenishWebOpening() || externalDatasetImportDone) return false;
+    const candidates = rows.filter(row =>
+      row?.preview_url?.startsWith("https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview"));
+    const batch = [], artists = buildGlobalArtistExclusionSet();
+    // Sample without replacement to avoid exhausting the first style cluster.
+    while (batch.length < 64 && candidates.length) {
+      const i = Math.floor(Math.random() * candidates.length);
+      const row = candidates[i];
+      candidates[i] = candidates[candidates.length - 1];
+      candidates.pop();
+      if (artistSetHasMatch(artists, row.artist) || trackBlockedByKnownSignals(row)) continue;
+      addArtistKeysToSet(artists, row.artist);
+      batch.push(row);
+    }
+    if (!batch.length) return false;
+    const merged = mergeExternalDatasetRows(batch, "dataset_local_runtime_core");
+    finalizeExternalDatasetRuntimeMerge(merged);
+    return merged.tracksImported > 0;
+  }).finally(() => {
+    if (openingCatalogRequest === pending) openingCatalogRequest = null;
+  });
+  openingCatalogRequest = pending;
+  return pending;
+}
+
 function scheduleExternalDatasetWarmup(delayMs = BACKGROUND_CATALOG_WARMUP_DELAY_MS) {
   if (externalDatasetImportDone || externalDatasetImportStarted || externalDatasetImportPromise) return;
   const start = () => {
@@ -19919,6 +19960,13 @@ function scheduleExternalDatasetWarmup(delayMs = BACKGROUND_CATALOG_WARMUP_DELAY
       (searchOverlay && !searchOverlay.classList.contains("hidden"))
     ) {
       scheduleExternalDatasetWarmup(ACTIVE_DISCOVERY_WARMUP_RETRY_MS);
+      return;
+    }
+    // A full core merge is expensive. Defer speculative work while the user
+    // already has enough prepared cards on the active discovery surface.
+    if (isWebVisualRefreshEnabled() && currentRecommendation && currentActiveAppTabName() === "discover" &&
+        (preparedSwipeTracks.length >= 6 || swipeVisualGhosts.size || swipeVisualMotions.has(topSwipeCard))) {
+      scheduleExternalDatasetWarmup(BACKGROUND_CATALOG_WARMUP_DELAY_MS);
       return;
     }
     void hydrateExternalDatasetPackInBackground().catch(() => null);
@@ -59562,6 +59610,16 @@ function runInitialRecommendation({ source = "manual", initialRunner = null } = 
         });
         return true;
       }
+      if (typeof initialRunner !== "function" && canReplenishWebOpening()) {
+        const expanded = await waitForPromiseWithTimeout(replenishWebOpeningCatalog(), 3200, false);
+        assertRecommendationSessionCurrent(sessionGeneration);
+        if (!canReplenishWebOpening()) return false;
+        if (expanded && tryRunInstantPrimaryRecommendation()) {
+          firstRecommendationCompleted = true;
+          trackFirstRecommendationEvent("first_recommendation_ready", source, { catalogState: "expanded_local" });
+          return true;
+        }
+      }
       if (!readiness.ready) {
         trackFirstRecommendationEvent("first_recommendation_fallback", source, {
           reason: `catalog_${readiness.status}`
@@ -67642,6 +67700,10 @@ function ensureSocialMvpReady() {
 function schedulePostBootHydration() {
   if (postBootHydrationScheduled) return;
   postBootHydrationScheduled = true;
+  if (canReplenishWebOpening() && (seenTrackKeysMemory.size >= 8 ||
+      (anonymousDiscoverySession() && readAnonymousExposureLedger().tracks.length >= 8))) {
+    void replenishWebOpeningCatalog().catch(() => false);
+  }
 
   schedulePostBootIdleTask(() => {
     if (!currentDjRecommendation) {
