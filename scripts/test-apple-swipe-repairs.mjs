@@ -77,7 +77,7 @@ test('the audio receipt must belong to this exact provider recording and advance
 test('all published bindings have verified provider URLs and preserve the bundled catalog', () => {
   const manifest = catalog('manifest.json');
   assert.equal(Object.keys(manifest.styles).length, 204);
-  assert.equal(manifest.catalogSummary.titleCount, 12114);
+  assert.equal(manifest.catalogSummary.titleCount, 12116);
   const key = t => JSON.stringify([t.style, t.artist, t.song]);
   const byKey = new Map(bindings.map(r => [key(r), r]));
   assert.equal(byKey.size, bindings.length);

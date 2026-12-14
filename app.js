@@ -5007,7 +5007,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage3";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage4";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
@@ -5097,7 +5097,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214coverage3";
+const SONIC_APP_BUILD_ID = "20261214coverage4";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19565,6 +19565,13 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
     const reviewedProof = sourceTag === `dataset_local_runtime_${style}`
       ? reviewedStyleCatalogs.get(style)?.records.get(rawRow.recording_id) : null;
     const reviewed = reviewedProof && reviewedCatalogRowMatches(rawRow, reviewedProof);
+    const appleReview = sourceTag === `dataset_local_runtime_${style}` &&
+      (rawRow.apple_single_title_review || rawRow.apple_pulse_review) && appleCatalogReviews.get(rawRow);
+    const boundAppleReview = appleReview && appleReview.style === style &&
+      appleReview.artist === artist && appleReview.song === resolvedSong &&
+      appleReview.apple_single_title_review === rawRow.apple_single_title_review &&
+      appleReview.apple_pulse_review === rawRow.apple_pulse_review &&
+      appleReview.pulse === rawRow.apple_preview_pulse;
     if (rawRow.source === AUTOMATIC_REVIEWED_CATALOG_SOURCE &&
         (!reviewed || isNativeAppRuntime() || isAppStoreRuntimeMode() || !isWebVisualRefreshEnabled())) return;
     // New styles require their bound, reviewed recording metadata. Core loading
@@ -19580,10 +19587,15 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
       .some(tag => tag === "reviewed_recording_style_v26" || tag === "reviewed_recording_style_v27" || tag === "full_on_night_recordings_v26");
     if (artist && !recordingScopedEvidence && !reviewed) {
       const recentSignalDate = extractRecentReleaseDateFromDatasetRow(rawRow, fields);
+      // An earlier style shard can already have indexed this artist. Register
+      // this shard's permitted style before the first reviewed song is checked,
+      // just as for later songs. Locked overrides and blocklists still apply.
+      const reviewedPulse = boundAppleReview && appleReview.apple_pulse_review;
+      if (reviewedPulse) upsertArtistOverridesFromDataset(style, artist);
       if (seedStyleArtistFromDataset(style, artist)) {
         seededArtistKeys.add(`${style}::${normalize(artist)}`);
       }
-      upsertArtistOverridesFromDataset(style, artist);
+      if (!reviewedPulse) upsertArtistOverridesFromDataset(style, artist);
       upsertArtistOriginFromDataset(artist, country, area);
       if (recentSignalDate) {
         registerRecentArtistSignal(style, artist, recentSignalDate, sourceTag);
@@ -19681,10 +19693,7 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
       ].filter(Boolean);
     }
 
-    if (rawRow.apple_single_title_review && sourceTag === `dataset_local_runtime_${style}`) {
-      const proof = appleSingleTitleProofs.get(rawRow);
-      if (proof?.apple_single_title_review === rawRow.apple_single_title_review) appleSingleTitleProofs.set(catalogMetadata, proof);
-    }
+    if (boundAppleReview) appleCatalogReviews.set(catalogMetadata, appleReview);
     const added = addDynamicTrackToCatalog(
       {
         style,
@@ -19900,7 +19909,7 @@ async function loadExternalDatasetRuntimeRows(style = "", fetchTimeoutMs = EXTER
     ? (cleanStyle ? runtime.loadStyle(cleanStyle) : runtime.loadCore())
     : readExternalDatasetRowsFromPath(path, fetchTimeoutMs);
   const reviewedPath = REVIEWED_STYLE_CATALOG_PATHS[cleanStyle] || ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS[cleanStyle];
-  if (!reviewedPath) return registerAppleSingleTitles(cleanStyle, await rows);
+  if (!reviewedPath) return registerAppleCatalogReviews(cleanStyle, await rows);
 
   const reviewedRequest = reviewedStyleCatalogs.get(cleanStyle)?.rows ?? fetchWithTimeout(
     `${reviewedPath}?v=${SONIC_APP_BUILD_ID}`,
@@ -19911,7 +19920,7 @@ async function loadExternalDatasetRuntimeRows(style = "", fetchTimeoutMs = EXTER
   });
   const [legacyRows, payload] = await Promise.all([rows, reviewedRequest]);
   const reviewedRows = reviewedStyleCatalogs.get(cleanStyle)?.rows ?? registerReviewedStyleCatalog(cleanStyle, payload);
-  return [...reviewedRows, ...registerAppleSingleTitles(cleanStyle, legacyRows)];
+  return [...reviewedRows, ...registerAppleCatalogReviews(cleanStyle, legacyRows)];
 }
 
 async function hydrateExternalDatasetPackInBackground({ style = "", fetchTimeoutMs } = {}) {
@@ -21120,33 +21129,50 @@ async function pickPlayablePreviewSource(audioEl, candidates = [], options = {})
   return "";
 }
 
-// Accept a build-reviewed single only from its bundled web style shard.
+// Only bundled style rows can carry build-reviewed Apple evidence.
 // Neither a copied marker nor a restored dynamic-cache row carries this proof.
-const appleSingleTitleProofs = new WeakMap();
+const appleCatalogReviews = new WeakMap();
 
-function registerAppleSingleTitles(style, rows) {
+function registerAppleCatalogReviews(style, rows) {
   if (!style || !isWebVisualRefreshEnabled() || !Array.isArray(rows)) return rows;
   for (const row of rows) {
-    if (!row?.apple_single_title_review || row.style !== style ||
-        !/^[a-f0-9]{64}$/.test(row.apple_single_title_review) ||
+    if (!row || row.style !== style || (!row.apple_single_title_review && !row.apple_pulse_review)) continue;
+    const { artist, song, recording_id, source_url, preview_url, apple_single_title_review,
+      apple_pulse_review, apple_preview_pulse: pulse, artist_genre } = row;
+    const digest = /^[a-f0-9]{64}$/;
+    if ((apple_single_title_review && !digest.test(apple_single_title_review)) ||
+        (apple_pulse_review && (!digest.test(apple_pulse_review) || !Number.isInteger(pulse) || !artist_genre || row.bpm)) ||
         !catalogTrackMetadataList(row, "source_tags").includes("apple_swipe_audio_verified") ||
         !trackAppleRecordingId(row) || !appleMusicRecordingLink(row) ||
-        !row.preview_url?.startsWith("https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview")) continue;
-    const { artist, song, recording_id, source_url, preview_url, apple_single_title_review } = row;
-    appleSingleTitleProofs.set(row, Object.freeze({ style, artist, song, recording_id, source_url, preview_url, apple_single_title_review }));
+        !preview_url?.startsWith("https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview")) continue;
+    appleCatalogReviews.set(row, Object.freeze({ style, artist, song, recording_id, source_url, preview_url,
+      apple_single_title_review, apple_pulse_review, pulse, artist_genre }));
   }
   return rows;
 }
 
-function reviewedAppleSingleTitle(track, title = track?.song) {
+function appleReviewMatchesRecording(track, proof) {
   const metadata = track?.catalogMetadata;
-  const proof = appleSingleTitleProofs.get(metadata);
   return Boolean(proof && isWebVisualRefreshEnabled() &&
     track.source === `dynamic_dataset_local_runtime_${proof.style}` && track.style === proof.style &&
-    track.artist === proof.artist && title === proof.song && track.song === proof.song &&
+    track.artist === proof.artist && track.song === proof.song &&
     metadata.recording_id === proof.recording_id && metadata.source_url === proof.source_url &&
     metadata.preview_url === proof.preview_url && (!track.previewUrl || track.previewUrl === proof.preview_url) &&
     catalogTrackMetadataList(track, "source_tags").includes("apple_swipe_audio_verified"));
+}
+
+function reviewedAppleSingleTitle(track, title = track?.song) {
+  const proof = appleCatalogReviews.get(track?.catalogMetadata);
+  return Boolean(proof?.apple_single_title_review && title === proof.song && appleReviewMatchesRecording(track, proof));
+}
+
+// A preview can corroborate an existing artist + subgenre assignment, but
+// cannot supply exact BPM, satisfy tempo filters, or establish artist identity.
+function reviewedPulseSupportsStyle(track) {
+  const proof = appleCatalogReviews.get(track?.catalogMetadata);
+  if (!proof?.apple_pulse_review || track.bpmExact || track.previewUrl !== proof.preview_url ||
+      track.artistGenre !== proof.artist_genre || !appleReviewMatchesRecording(track, proof)) return false;
+  return Boolean(STYLE_BPM_RULES[proof.style] && proof.pulse > 0 && bpmFitsStyle(proof.style, proof.pulse));
 }
 
 function hasGeneratedRecordingTitle(track) {
@@ -53153,7 +53179,6 @@ function trackFineSubgenreHasRecommendationProof(track = null) {
   const allowedStyles = allowedStylesForArtist(track.artist || "");
   const artistLocked = allowedStyles.length > 0 && allowedStyles.includes(style);
   const seedAnchored = artistSeedAnchoredForStyle(style, track.artist || "");
-  const reliableBpm = hasReliableBpmForTrack(track);
   const playable = trackHasPlayablePreviewExperience(track) || track.existenceVerified === true;
   const signalText = [
     track.artistGenre,
@@ -53164,6 +53189,8 @@ function trackFineSubgenreHasRecommendationProof(track = null) {
     catalogExtraSignalText(track)
   ].filter(Boolean).join(" ");
   const specificSignal = textHasSpecificStyleSignal(style, signalText);
+  const reliableBpm = hasReliableBpmForTrack(track) ||
+    (specificSignal && (artistLocked || seedAnchored) && reviewedPulseSupportsStyle(track));
   const trustedFineSource = isTrustedSourceForFineStyle(track.source || "") || sourceKey.includes("verified");
 
   if (!dynamic) return reliableBpm || specificSignal || artistLocked || seedAnchored;
@@ -53220,7 +53247,6 @@ function trackStyleCertainty(track = null) {
   const allowedStyles = allowedStylesForArtist(track.artist || "");
   const artistLocked = allowedStyles.length > 0 && allowedStyles.includes(style);
   const seedAnchored = artistSeedAnchoredForStyle(style, track.artist || "");
-  const reliableBpm = hasReliableBpmForTrack(track);
   const playable = trackHasPlayablePreviewExperience(track) || track.existenceVerified === true;
   const signalText = [
     track.artistGenre,
@@ -53231,6 +53257,8 @@ function trackStyleCertainty(track = null) {
     catalogExtraSignalText(track)
   ].filter(Boolean).join(" ");
   const specificSignal = textHasSpecificStyleSignal(style, signalText);
+  const reliableBpm = hasReliableBpmForTrack(track) ||
+    (specificSignal && (artistLocked || seedAnchored) && reviewedPulseSupportsStyle(track));
   const fineEvidence = fineSubgenreEvidenceLevel(style, track, {
     reliableBpm,
     specificSignal,

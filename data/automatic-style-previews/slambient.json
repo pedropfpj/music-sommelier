@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "slambient",
-  "checkedAt": "2026-12-13T22:26:21.848Z",
+  "checkedAt": "2026-12-14T21:05:04.551Z",
   "records": [
     {
       "row": {
@@ -328,6 +328,170 @@
           "approvedInputRecordSha256": "648757efc875af92e7ed54e6817f69ef56d79ef29abeda47d93f5628269de393"
         }
       }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Clostridium Tetani",
+        "song": "Abrete Corazon (Slambient Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/13/70/d613705f-7cd1-35b6-3361-0d6cdd898026/mzaf_6330630429281767359.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/f4/29/94f4296e-8387-ff29-7da0-23de21f22ac5/artwork.jpg/1200x630bb.jpg",
+        "release_date": "2024-04-08",
+        "duration_sec": "430.569",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://theendlessknot.bandcamp.com/track/abrete-corazon",
+        "source_url": "https://music.apple.com/us/album/abrete-corazon-slambient-version/1740041835?i=1740042077&uo=4",
+        "recording_id": "apple_music:1740042077",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Clostridium Tetani",
+        "song": "Abrete Corazon (Slambient Version)",
+        "recordingUrl": "https://music.apple.com/us/album/abrete-corazon-slambient-version/1740041835?i=1740042077&uo=4",
+        "recordingId": "apple_music:1740042077",
+        "provider": "apple_music",
+        "appleTrackId": "1740042077",
+        "releaseTitle": "A World of Differents Dimensions",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/13/70/d613705f-7cd1-35b6-3361-0d6cdd898026/mzaf_6330630429281767359.plus.aac.p.m4a",
+        "evidenceUrl": "https://theendlessknot.bandcamp.com/track/abrete-corazon",
+        "evidenceLabel": "Apple names the Slambient Version. The Endless Knot tags Abrete Corazon by Clostridium Tetani slambient. Genre context only, without equating releases.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "1739846563",
+        "appleCollectionId": "1740041835",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/a-world-of-differents-dimensions/1740041835?uo=4",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Clostridium Tetani"
+          }
+        ],
+        "checkedAt": "2026-12-14T21:05:04.551Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/13/70/d613705f-7cd1-35b6-3361-0d6cdd898026/mzaf_6330630429281767359.plus.aac.p.m4a",
+          "sha256": "2c68e53ed0a1cfa0b1f86de094fcb92254eaf5bd2971077276ecb9d845d778d3",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.1669261216640905,
+          "checkedAt": "2026-12-14T21:05:04.495Z",
+          "recordingId": "apple_music:1740042077",
+          "artist": "Clostridium Tetani",
+          "song": "Abrete Corazon (Slambient Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/13/70/d613705f-7cd1-35b6-3361-0d6cdd898026/mzaf_6330630429281767359.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd9aae1987865e13f42c248d63a5beffbe353bd785da7adccd1e3ad314d12801",
+          "approvedInputRecordSha256": "919257eba4f705ff3d9563ee63a77a81fe7a46bbc0924ef92aeba93a98d80ce1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Plena Sonitus",
+        "song": "This Is Slambient",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/99/d6/fa99d64f-3f0d-8f3d-d3a5-f15469a85e6e/mzaf_10931937444317513627.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/26/14/05/2614050c-98ef-7513-eff8-ebda637c87ae/5059863765729_cover.jpg/1200x630bb.jpg",
+        "release_date": "2021-10-02",
+        "duration_sec": "341.281",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://naturalfreakrec.bandcamp.com/track/this-is-slamambient-200bpm",
+        "source_url": "https://music.apple.com/us/album/this-is-slambient/1587795332?i=1587795626&uo=4",
+        "recording_id": "apple_music:1587795626",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Plena Sonitus",
+        "song": "This Is Slambient",
+        "recordingUrl": "https://music.apple.com/us/album/this-is-slambient/1587795332?i=1587795626&uo=4",
+        "recordingId": "apple_music:1587795626",
+        "provider": "apple_music",
+        "appleTrackId": "1587795626",
+        "releaseTitle": "Artificial Intelligence - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/99/d6/fa99d64f-3f0d-8f3d-d3a5-f15469a85e6e/mzaf_10931937444317513627.plus.aac.p.m4a",
+        "evidenceUrl": "https://naturalfreakrec.bandcamp.com/track/this-is-slamambient-200bpm",
+        "evidenceLabel": "The official Apple track title explicitly names Slambient. Natural Freak Rec. lists This is Slamambient 200bpm on Artificial Intelligence in a psycore context. No provider equivalence or tempo inferred.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "artistExternalId": "1580198671",
+        "appleCollectionId": "1587795332",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/artificial-intelligence-ep/1587795332?uo=4",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plena Sonitus"
+          }
+        ],
+        "checkedAt": "2026-12-14T21:05:04.551Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/99/d6/fa99d64f-3f0d-8f3d-d3a5-f15469a85e6e/mzaf_10931937444317513627.plus.aac.p.m4a",
+          "sha256": "017e871a79df88abd087561aebb1c9a0621b2d20062685b5c51782aea6a9de7d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate recording availability; integrated automatic swipe is verified separately.",
+          "minimumObservedSeconds": 3.253131080668479,
+          "checkedAt": "2026-12-14T21:05:04.551Z",
+          "recordingId": "apple_music:1587795626",
+          "artist": "Plena Sonitus",
+          "song": "This Is Slambient",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/99/d6/fa99d64f-3f0d-8f3d-d3a5-f15469a85e6e/mzaf_10931937444317513627.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd9aae1987865e13f42c248d63a5beffbe353bd785da7adccd1e3ad314d12801",
+          "approvedInputRecordSha256": "96937b7c4feda971007f40113ec571ccbc2e4cf96d81f88bfdd1a19498786bc4"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -364,25 +528,44 @@
       "participants": [
         "Yamantaka"
       ]
+    },
+    {
+      "artist": "Clostridium Tetani",
+      "song": "Abrete Corazon (Slambient Version)",
+      "recordingId": "apple_music:1740042077",
+      "participants": [
+        "Clostridium Tetani"
+      ]
+    },
+    {
+      "artist": "Plena Sonitus",
+      "song": "This Is Slambient",
+      "recordingId": "apple_music:1587795626",
+      "participants": [
+        "Plena Sonitus"
+      ]
     }
   ],
   "provenance": {
     "newSource": "style_depth_reviewed_20261210",
     "newRecordingIds": [
-      "apple_music:6830104084",
-      "apple_music:1776663028",
-      "apple_music:1705702554",
-      "apple_music:1876753557"
+      "apple_music:1740042077",
+      "apple_music:1587795626"
     ],
-    "proposalSha256": "6b2eb31b8a83705bb8d4b66449aae2e066a3c0361e41df8acd37d40bf69db425",
-    "audioReceiptSha256": "e92bd01b1d20ba6a9b196ff67696bb7a594ea79fda551bf043466a8de9814bb6",
-    "priorCatalogs": [],
+    "proposalSha256": "b049b8304c509422ddc51ea0157413a7b4f740a8e6d9de76a9ed9a3299df0e44",
+    "audioReceiptSha256": "fd9aae1987865e13f42c248d63a5beffbe353bd785da7adccd1e3ad314d12801",
+    "priorCatalogs": [
+      {
+        "file": "data/automatic-style-previews/slambient.json",
+        "sha256": "016637f89349c898a8f53100351579d5332ab3a60b27f9e1572c79fe7cbcfc4e"
+      }
+    ],
     "noProviderEquivalenceInferred": true,
     "tempoUnknown": true,
     "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability.",
-    "edition": "automatic_variety_20261213",
+    "edition": "automatic_variety_20261214",
     "audioHarnesses": [
-      "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
+      "d51e40fad7bd829ebe62213b9dfe256b78ce879d8a5e53307c943abb5e7d5e23"
     ]
   }
 }

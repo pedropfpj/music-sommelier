@@ -18,6 +18,7 @@ import { restoredTitle } from "./apple-swipe-credits.mjs";
 import { reviewedAppleSingleTitleDigest } from "./apple-single-title-reviews.mjs";
 import { withReviewedAppleDuration } from "./apple-swipe-reviewed-durations.mjs";
 import { validateAppleBinding } from "./materialize-apple-swipe-repairs.mjs";
+import { reviewedPreviewPulse } from "./apple-swipe-rhythm.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
@@ -437,6 +438,11 @@ export async function buildRuntimeCatalog() {
     }
     validateAppleBinding(original, repair);
     const fixed = applyDiscoveryPreviewRepair(original, repair);
+    const pulse = reviewedPreviewPulse(original, repair);
+    if (pulse) {
+      fixed.apple_preview_pulse = pulse;
+      fixed.apple_pulse_review = repair.proof.bindingSha256;
+    }
     const singleTitleDigest = reviewedAppleSingleTitleDigest(repair);
     if (singleTitleDigest) fixed.apple_single_title_review = singleTitleDigest;
     delete fixed.deezer_track_id;
