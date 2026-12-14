@@ -1,0 +1,185 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { createAppRuntimeTestContext } from "./app-runtime-test-harness.mjs";
+
+// Exercise the app's selector, exclusions and audio-source checks against the
+// starter catalog. Only scheduling, actual I/O and final presentation are fakes.
+function fixture() {
+  const c = createAppRuntimeTestContext();
+  c.window.location.protocol = "http:";
+  c.document.documentElement.dataset.webAudience = "true";
+  c.currentAuthUser = { mode: "login", username: "offline-deck-test" };
+  c.currentActiveAppTabName = () => "discover";
+  c.Math = Object.assign(Object.create(Math), { random: () => 0 });
+  const [source, sameStyle] = c.catalog.filter(t => t.style === "house" && c.trackHasAutomaticDiscoveryPreview(t));
+  const other = c.catalog.find(t => t.style === "melodic_techno" && c.trackHasAutomaticDiscoveryPreview(t));
+  assert.ok(source && sameStyle && other, "Need playable starter recordings in two families");
+  c.currentRecommendation = source;
+  c.lastPrefs = { style: source.style };
+  c.discoveryModeEl = { checked: true };
+  c.bpmEl = { value: "" };
+  c.canUseMusicDiscovery = () => true;
+  const tasks = [], warmed = [];
+  c.window.setTimeout = fn => tasks.push(fn);
+  c.prewarmPlaybackCandidates = tracks => warmed.push(...tracks);
+  const step = () => { assert.ok(tasks.length, "Preparation should resume"); tasks.shift()(); };
+  const finish = () => {
+    for (let i = 0; tasks.length && i < 1000; i++) step();
+    assert.equal(tasks.length, 0, "Preparation must stop once the pool is exhausted or the deck is full");
+  };
+  const prepare = tracks => {
+    if (tracks) c.catalog = tracks;
+    c.schedulePreparedSwipeDeck();
+    finish();
+  };
+  const pick = () => c.pickPreparedSwipeTrack(source, true)?.track;
+  return { c, source, sameStyle, other, tasks, warmed, step, finish, prepare, pick };
+}
+
+test("background selection yields to the finger, animation and active selector without recording deliveries", () => {
+  const { c, source, step, finish, warmed } = fixture();
+  let checks = 0;
+  const eligible = c.isTrackEligibleForRecommendation;
+  c.isTrackEligibleForRecommendation = track => { checks++; return eligible(track); };
+  c.schedulePreparedSwipeDeck();
+  c.swipeDragState = { pointerId: 1 }; step(); c.swipeDragState = null;
+  c.swipeVisualGhosts.add({}); step(); c.swipeVisualGhosts.clear();
+  c.recommendationRunBusy = true; step(); c.recommendationRunBusy = false;
+  assert.equal(checks, 0);
+  assert.equal(warmed.length, 0);
+  finish();
+  assert.ok(checks > 0 && warmed.length > 0);
+  assert.equal(c.currentRecommendation, source);
+  assert.equal(c.seenTrackKeysMemory.size + c.seenArtistsMemory.size + c.seenRecordingIdsMemory.size, 0);
+  assert.equal(c.likedTrackHistory.length + c.dislikedTrackHistory.length, 0);
+});
+
+test("a large pool is processed in slices and release uses bounded work independent of catalog size", async () => {
+  const { c, source, step, finish } = fixture();
+  const row = c.catalog.find(t => !c.trackHasAutomaticDiscoveryPreview(t));
+  c.catalog = [...Array(500).fill(row), ...c.catalog];
+  let visits = 0, scores = 0;
+  const allowed = c.preparedSwipeAllowed;
+  c.preparedSwipeAllowed = (...args) => { visits++; return allowed(...args); };
+  c.schedulePreparedSwipeDeck();
+  step();
+  assert.ok(visits < 100, "A single callback should not scan the entire catalog");
+  finish();
+  assert.ok(c.preparedSwipeTracks.length > 8, "Exercise a deck larger than the scoring window");
+  visits = 0;
+  c.getAdaptiveScore = () => ++scores;
+  c.pickAuthorizedPreviewTrack = () => assert.fail("Should not enter the fallback search");
+  c.catalog = new Proxy(c.catalog, { get() { assert.fail("No catalog scan on release"); } });
+  let delivered;
+  c.presentInstantSwipeRecommendation = ({ track }) => { delivered = track; return true; };
+  const advance = c.advanceAfterSwipeFeedback({ likedTrack: source });
+  assert.ok(delivered && delivered !== source, "Dispatch presentation inside the gesture task");
+  assert.ok(await advance);
+  assert.ok(scores > 0 && scores <= 8 && visits <= 16);
+});
+
+test("first delivery can be prepared before lastPrefs, then resumed after a hidden tab", () => {
+  const { c, prepare, pick, warmed } = fixture();
+  c.lastPrefs = null;
+  c.document.hidden = true;
+  prepare();
+  assert.equal(c.preparedSwipeJob.suspended, true);
+  assert.equal(warmed.length, 0);
+  c.document.hidden = false;
+  prepare();
+  assert.equal(c.preparedSwipeJob, null);
+  assert.ok(pick());
+});
+
+test("consecutive alternating decisions can consume retained cards without an idle gap", () => {
+  const { c, prepare } = fixture();
+  prepare();
+  const recordings = new Set(), artists = new Set();
+  for (let i = 0; i < 7; i++) {
+    const source = c.currentRecommendation;
+    const key = c.recommendationTrackKey(source);
+    assert.ok(!recordings.has(key) && !artists.has(source.artist));
+    recordings.add(key);
+    artists.add(source.artist);
+    c.seenTrackKeysMemory.add(key);
+    c.seenArtistsMemory.add(source.artist);
+    c.rememberRecordingIdentity(source);
+    if (i === 6) break;
+    const next = c.pickPreparedSwipeTrack(source, i % 2 === 0, "taste_mismatch");
+    assert.ok(next, "A fast swipe should still have a prepared track");
+    c.currentRecommendation = next.track;
+    c.schedulePreparedSwipeDeck();
+  }
+});
+
+test("pending callbacks and populated decks cannot cross filter or session changes", () => {
+  for (const invalidate of [c => c.recommendationSessionGeneration++, c => { c.bpmEl.value = "180-200"; }]) {
+    const { c, step, finish, warmed, prepare, pick } = fixture();
+    prepare();
+    assert.ok(pick());
+    warmed.length = 0;
+    c.schedulePreparedSwipeDeck();
+    step();
+    invalidate(c);
+    finish();
+    assert.equal(pick(), undefined);
+    assert.equal(warmed.length, 0);
+  }
+});
+
+test("an inferred style permits exploration while explicit style and tempo stay strict", () => {
+  const { c, sameStyle, other, prepare, pick } = fixture();
+  prepare([sameStyle, other]);
+  c.crossFamilyExplorationDue = () => true;
+  assert.equal(pick(), other);
+  c.swipeUserAnchoredStyle = "house";
+  prepare();
+  assert.equal(pick(), sameStyle);
+  c.bpmEl.value = "180-200";
+  prepare();
+  assert.equal(pick(), undefined);
+});
+
+test("revalidate exact audio, artist and recording history between preparation and release", () => {
+  const { c, sameStyle, prepare, pick } = fixture();
+  sameStyle.isrc = "GBABC2601234";
+  prepare([sameStyle]);
+  assert.equal(pick(), sameStyle);
+  const key = c.recommendationTrackKey(sameStyle);
+  sameStyle.previewChecked = false;
+  c.prewarmedSwipeTrackKeys.add(key);
+  const audio = { readyState: 4, currentSrc: sameStyle.previewUrl + "?wrong=1" };
+  c.prewarmedSwipeAudioByTrack.set(key, audio);
+  assert.equal(pick(), undefined);
+  audio.currentSrc = sameStyle.previewUrl;
+  assert.equal(pick(), sameStyle);
+  audio.error = { code: 2 };
+  assert.equal(pick(), undefined);
+  audio.error = null;
+  c.blockedArtistsMemory.add(sameStyle.artist);
+  assert.equal(pick(), undefined);
+  c.blockedArtistsMemory.clear();
+  c.rememberRecordingIdentity({ isrc: sameStyle.isrc, song: "Alternate title" });
+  assert.equal(pick(), undefined);
+});
+
+test("an unheard pass stays neutral and falls back if prepared audio disappears", async () => {
+  const { c, source, sameStyle, other, prepare } = fixture();
+  prepare([sameStyle, other]);
+  c.getAdaptiveScore = track => track === sameStyle ? 1 : 0;
+  c.personalTasteScore = () => 0;
+  c.stopPlaybackForFeedbackTransition = c.schedulePostBootIdleTask = () => {};
+  let delivered;
+  c.presentInstantSwipeRecommendation = ({ track }) => { delivered = track; return true; };
+  assert.equal(c.pickPreparedSwipeTrack(source, false, "taste_mismatch").track, other);
+  const signals = c.swipeTrainingSignalCount();
+  assert.equal(await c.passCurrentTrackFromSwipe(), true);
+  assert.equal(delivered, sameStyle);
+  assert.equal(c.swipeTrainingSignalCount(), signals);
+  assert.equal(c.dislikedTrackHistory[0].source, "unheard_pass");
+  sameStyle.previewMissing = other.previewMissing = true;
+  let fallback;
+  c.runPrimaryRecommendationAction = async options => { fallback = options.source; return true; };
+  assert.equal(await c.advanceAfterSwipeFeedback({ likedTrack: source, positive: false, feedbackReason: "unheard_pass" }), true);
+  assert.equal(fallback, "feedback_neutral");
+});

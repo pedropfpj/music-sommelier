@@ -95,6 +95,10 @@ function verifyResult(fixture, expected) {
 
 
 const specs = [
+  { name: "coalesced-right-release", moves: [], release: [125,30,40], expected: "like" },
+  { name: "coalesced-left-release", moves: [], release: [-125,20,40], expected: "pass" },
+  { name: "coalesced-short-release-does-not-flick", moves: [], release: [55,5,40], expected: "cancel" },
+  { name: "coalesced-vertical-release", moves: [], release: [115,155,50], expected: "cancel" },
   { name: "oblique-first-move-then-horizontal", moves: [[6,11,20],[115,25,180]], release: [115,25,200], expected: "like" },
   { name: "locked-horizontal-curves-through-center", moves: [[100,4,40],[10,26,150],[110,29,240]], release: [110,29,260], expected: "like" },
   { name: "one-pixel-jitter-keeps-short-flick", moves: [[55,1,20],[54,2,30],[60,2,60]], release: [60,2,80], expected: "like" },

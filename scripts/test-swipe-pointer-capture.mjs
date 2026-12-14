@@ -3,6 +3,9 @@ import { readFile } from "node:fs/promises";
 import vm from "node:vm";
 
 const source = await readFile(process.env.SONIC_TOUCH_APP_SOURCE || new URL("../app.js", import.meta.url), "utf8");
+const thresholdsStart = source.indexOf("function swipeThresholds(");
+const thresholdsEnd = source.indexOf("function swipeGestureDecision(", thresholdsStart);
+assert.ok(thresholdsStart > 0 && thresholdsEnd > thresholdsStart);
 const finishStart = source.indexOf("function finishSwipePointer(");
 const intentStart = source.indexOf("function updateSwipePointerIntent(");
 const start = intentStart >= 0 ? intentStart : finishStart;
@@ -22,7 +25,7 @@ function setup(ownsCapture = true) {
   sandbox.releaseSwipePointerState = () => { sandbox.swipeDragState = null; };
   sandbox.completeSwipeFeedback = (direction, target) => sandbox.commits.push({ direction, target });
   sandbox.returnSwipeElementToCenter = () => { sandbox.resets += 1; };
-  vm.runInContext(source.slice(start, end), sandbox);
+  vm.runInContext(source.slice(thresholdsStart, thresholdsEnd) + source.slice(start, end), sandbox);
   return { sandbox, state, element, child: {} };
 }
 let checks = 0;
