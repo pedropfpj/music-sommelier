@@ -1,0 +1,108 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import { sameCreditOnOtherAlbum } from './apple-swipe-credits.mjs';
+import { verifiedTitleBpm } from './build-runtime-catalog.mjs';
+import { validateAppleBinding, verifiedAppleBinding } from './materialize-apple-swipe-repairs.mjs';
+import { selectRecoveryCandidate } from './collect-catalog-apple-recovery.mjs';
+
+test('only import tempo printed on both titles when no previous BPM exists', () => {
+  const song = 'Future Kids (148 Bpm)';
+  const check = (title, proof = title, bpm) => verifiedTitleBpm({ song: title, bpm }, { proof: { song: proof } });
+  assert.equal(check(song), '148');
+  assert.equal(check(song, song, '149'), '');
+  assert.equal(check(song, 'Future Kids'), '');
+  for (const title of ['148', 'Future Kids', 'Future Kids (148)', 'Future Kids (401 BPM)', '140 BPM (148 BPM)']) {
+    assert.equal(check(title), '');
+  }
+});
+
+const text = name => readFileSync(new URL('../data/' + name, import.meta.url), 'utf8');
+const catalog = name => JSON.parse(text('runtime-catalog-v1/' + name));
+const bindings = text('web-apple-swipe-repairs-v1.jsonl').trim().split('\n').map(line => JSON.parse(line));
+const row = { style: 'house', artist: 'The Artist', song: 'Track (Original)', duration_sec: '240' };
+const url = 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview121/test.m4a';
+const candidate = { kind: 'song', trackId: 12, artistId: 34, trackTimeMillis: 239500,
+  artistName: row.artist, trackName: row.song, trackViewUrl: 'https://music.apple.com/us/song/track/12',
+  artworkUrl100: 'https://is1-ssl.mzstatic.com/image/thumb/abc/100x100bb.jpg',
+  previewUrl: url, metadataSha256: 'a'.repeat(64), primaryGenreName: 'Dance' };
+const match = selectRecoveryCandidate(row, [candidate]);
+test('a compilation can only corroborate an unchanged recording credit and exact duration', () => {
+  const track = { ...candidate, trackName: 'Track (feat. Guest)', collectionId: 22,
+    artistViewUrl: 'https://music.apple.com/us/artist/artist/34', collectionName: 'Original EP' };
+  const other = { ...track, trackId: 13, collectionId: 23, collectionName: 'Compilation',
+    trackViewUrl: 'https://music.apple.com/us/album/track/23?i=13' };
+  assert.ok(sameCreditOnOtherAlbum(track, other));
+  for (const change of [{ artistId: 33 }, { trackName: 'Track (feat. Someone)' },
+    { trackTimeMillis: 239501 }, { collectionName: 'Original EP' }, { previewUrl: '' }]) {
+    assert.equal(sameCreditOnOtherAlbum(track, { ...other, ...change }), false);
+  }
+});
+
+function receipt() {
+  const recordingId = 'apple_music:12';
+  return {
+    passed: true, recordingId, artistExternalId: '34', appleTrackId: '12', artist: row.artist,
+    title: row.song, candidateUrl: url, recordingUrl: candidate.trackViewUrl,
+    http: { status: 'available_http_decoded', httpStatus: 200, finalUrl: url, sha256: 'b'.repeat(64),
+      decode: { succeeded: true, decodedBytes: 5000000, durationSec: 30 } },
+    browser: { status: 'played', minimumObservedSeconds: 3.1, finishedAt: '2026-12-14T14:00:00Z',
+      final: { recordingId, source: url, owned: url, declared: url, error: null, paused: false, muted: false, volume: 0.01,
+        audit: { clicks: [{ isTrusted: true }], playResolved: true }, time: 3.1, playedSeconds: 3.1 } }
+  };
+}
+test('the audio receipt must belong to this exact provider recording and advance in WebKit', () => {
+  const result = verifiedAppleBinding(row, match, receipt());
+  assert.equal(result.id, '12');
+  for (const change of [
+    r => delete r.http.decode.decodedBytes, r => delete r.browser.final.paused, r => delete r.browser.final.muted,
+    r => r.http.decode.succeeded = false, r => r.browser.final.owned += 'x',
+    r => r.browser.final.playedSeconds = 0.1, r => r.browser.final.paused = true,
+    r => r.browser.final.muted = true, r => r.browser.final.recordingId = 'apple_music:13',
+    r => r.browser.final.audit.clicks = [], r => r.browser.final.audit.playResolved = false,
+    r => r.http.finalUrl = 'https://example.com/file', r => r.artistExternalId = '987',
+    r => r.title = 'Track (Remix)', r => r.passed = false
+  ]) {
+    const changed = receipt();
+    change(changed);
+    assert.equal(verifiedAppleBinding(row, match, changed), null);
+  }
+  for (const change of [
+    { durationSeconds: 181 }, { id: '55' }, { previewUrl: url.replace('test', 'other') },
+    { artwork: 'https://other.example.com/a.jpg' }, { song: 'Track' },
+    { proof: { ...result.proof, playedMs: 2900 } }
+  ]) assert.throws(() => validateAppleBinding(row, { ...result, ...change }));
+  assert.throws(() => validateAppleBinding({ ...row, recording_id: 'bandcamp:45' }, result));
+});
+test('all published bindings have verified provider URLs and preserve the bundled catalog', () => {
+  const manifest = catalog('manifest.json');
+  assert.equal(Object.keys(manifest.styles).length, 204);
+  assert.equal(manifest.catalogSummary.titleCount, 12114);
+  const key = t => JSON.stringify([t.style, t.artist, t.song]);
+  const byKey = new Map(bindings.map(r => [key(r), r]));
+  assert.equal(byKey.size, bindings.length);
+  const audio = new Map();
+  for (const file of Object.values(manifest.styles)) {
+    for (const track of catalog(file)) {
+      if (!track.source_tags?.split(';').includes('apple_swipe_audio_verified')) continue;
+      const binding = byKey.get(key(track));
+      assert.ok(binding, 'unbound audio in ' + file);
+      assert.ok(binding.proof.playedMs >= 3000 && binding.proof.pcmMs >= 3000);
+      if (binding.proof.collaboration) assert.equal(track.recording_credit, binding.proof.artist);
+      assert.equal(track.recording_id, 'apple_music:' + binding.id);
+      assert.equal(track.source_url, binding.recordingUrl);
+      assert.equal(track.preview_url, binding.previewUrl);
+      assert.equal(track.deezer_track_id, undefined);
+      assert.equal(track.cover_art_url, binding.artwork.replace(/\/100x100bb\.jpg$/, '/600x600bb.jpg'));
+      assert.equal(track.album_keywords, binding.genre);
+      if (track.source_tags.split(';').includes('explicit_title_bpm')) {
+        assert.ok(track.bpm && track.bpm === verifiedTitleBpm({ song: track.song }, binding));
+      }
+      const previous = audio.get(binding.id);
+      if (previous) assert.equal(previous, binding.proof.audioSha256);
+      audio.set(binding.id, binding.proof.audioSha256);
+      byKey.delete(key(track));
+    }
+  }
+  assert.equal(byKey.size, 0);
+});

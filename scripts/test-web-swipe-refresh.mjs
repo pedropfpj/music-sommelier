@@ -80,11 +80,12 @@ try {
   await present();
   await page.waitForTimeout(230);
   const original = await history();
-  assert.match(await page.locator("#topSwipeCard").evaluate(el => getComputedStyle(el).touchAction), /pan-y/);
+  assert.equal(await page.locator("#topSwipeCard").evaluate(el => getComputedStyle(el).touchAction), "none",
+    "The active web sleeve owns its gesture through release");
 
   await pointer("pointerdown", 11, 90, 250);
   assert.equal(await page.evaluate(() => swipeDragState.locked), false);
-  assert.equal(await pointer("pointermove", 11, 95, 340), false, "Vertical intent must retain native scrolling");
+  assert.equal(await pointer("pointermove", 11, 95, 340), false, "Vertical intent must not lock a horizontal swipe");
   await pointer("pointerup", 11, 95, 340);
   assert.equal(await page.evaluate(() => swipeDragState), null);
   assert.deepEqual(await history(), original);
@@ -118,7 +119,7 @@ try {
   await present(1);
   await pointer("pointerup", 16, 240, 255);
   assert.deepEqual(await history(), original, "A stale gesture cannot vote on a newly selected recording");
-  report.checks.push("vertical scroll, wrong pointer, Escape, multitouch, lost capture and stale selection preserve feedback");
+  report.checks.push("vertical cancellation, wrong pointer, Escape, multitouch, lost capture and stale selection preserve feedback");
 
   const votedKey = await present(0);
   await page.waitForTimeout(230);

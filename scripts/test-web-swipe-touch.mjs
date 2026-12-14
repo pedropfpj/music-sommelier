@@ -66,8 +66,8 @@ try {
     window.__touchCaptureEvents = [];
     for (const type of ["pointerdown", "pointermove", "pointerup", "pointercancel", "gotpointercapture", "lostpointercapture"]) {
       document.addEventListener(type, event => {
-        if (!event.target?.closest?.("#topSwipeCard")) return;
-        window.__touchCaptureEvents.push({ type, at: performance.now(), trusted: event.isTrusted, pointerType: event.pointerType, pointerId: event.pointerId,
+        const inside = Boolean(event.target?.closest?.("#topSwipeCard"));
+        window.__touchCaptureEvents.push({ type, inside, at: performance.now(), trusted: event.isTrusted, pointerType: event.pointerType, pointerId: event.pointerId,
           target: event.target.tagName + "#" + event.target.id, cardCaptured: topSwipeCard.hasPointerCapture(event.pointerId),
           drag: swipeDragState ? { locked: swipeDragState.locked, id: swipeDragState.pointerId, dx: swipeDragState.dx } : null });
       }, { capture: true, passive: true });
@@ -86,7 +86,8 @@ try {
     { name: "cover-short-return", surface: "cover", dx: 20 },
     { name: "cover-touch-cancel", surface: "cover", dx: 120, cancel: true },
     { name: "cover-multitouch", surface: "cover", dx: 35, multitouch: true },
-    { name: "reduced-motion-cover-pass", surface: "cover", dx: -135, commit: "pass", reduced: true }
+    { name: "reduced-motion-cover-pass", surface: "cover", dx: -135, commit: "pass", reduced: true },
+    { name: "page-vertical", surface: "page", dx: 0, dy: -120 }
   ];
   for (let index = 0; index < cases.length; index += 1) {
     const spec = cases[index];
@@ -110,7 +111,12 @@ try {
     }
     const point = await page.evaluate(surface => {
       const card = topSwipeCard.getBoundingClientRect();
-      const target = (surface === "title" ? topSwipeTitle : topSwipeImage).getBoundingClientRect();
+      // Chromium may redirect a touch in a narrow gutter to the sleeve. Start
+      // well outside it and verify the actual trusted target on pointerdown.
+      const targetEl = surface === "page" ? document.getElementById("discoveryFilterSummary")
+        : surface === "title" ? topSwipeTitle : topSwipeImage;
+      if (surface === "page") targetEl.scrollIntoView({ block: "center", behavior: "instant" });
+      const target = targetEl.getBoundingClientRect();
       let x = target.x + target.width / 2, y = target.y + target.height / 2;
       if (surface === "padding") {
         let found = false;
@@ -123,7 +129,7 @@ try {
       return { x, y, target: hit?.tagName + "#" + hit?.id, inside: Boolean(hit?.closest("#topSwipeCard")), targetBounds: { x: target.x, y: target.y, width: target.width, height: target.height }, viewport: { width: innerWidth, height: innerHeight } };
     }, spec.surface);
     report.lastPlannedTouch = { name: spec.name, point };
-    assert.ok(point.inside, `${spec.name}: touch must hit the card`);
+    assert.equal(point.inside, spec.surface !== "page", `${spec.name}: intended touch surface must be hit`);
     if (spec.surface === "cover") assert.match(point.target, /^IMG#/);
     if (spec.surface === "padding") assert.equal(point.target, "ARTICLE#topSwipeCard");
     const before = await state(), start = await page.evaluate(() => window.__touchCaptureEvents.length);
@@ -147,9 +153,13 @@ try {
       return Number(style.opacity) === 1 && Math.abs(matrix.m41) < 0.1 && Math.abs(matrix.m42) < 0.1;
     }, null, { timeout: 3000 });
     const cleanupWaitMs = Math.round(performance.now() - cleanupStartedAt);
+    if (spec.surface === "page") {
+      await page.waitForFunction(y => scrollY > y + 10, before.scrollY, { timeout: 2000 });
+    }
     const after = await state(), events = await page.evaluate(start => window.__touchCaptureEvents.slice(start), start);
     report.cases.push({ ...spec, point, before, during, after, events, cleanupWaitMs });
     assert.ok(events.length && events.every(event => event.trusted && event.pointerType === "touch"), `${spec.name}: only trusted touch input counts`);
+    assert.equal(events.find(event => event.type === "pointerdown")?.inside, point.inside, "Check the actual trusted start target");
     assert.equal(after.busy, false); assert.equal(after.drag, false); assert.equal(after.awaiting, false); assert.equal(after.ghosts, 0);
     assert.equal(after.likeDisabled, false); assert.equal(after.passDisabled, false);
     if (spec.commit) {
@@ -159,7 +169,14 @@ try {
       assert.notEqual(after.key, before.key);
     } else {
       assert.deepEqual(after.likes, before.likes); assert.deepEqual(after.passes, before.passes); assert.equal(after.key, before.key);
-      if (spec.name === "cover-vertical") assert.ok(after.scrollY > before.scrollY + 10, "Vertical trusted touch must preserve actual page scrolling");
+      if (spec.name === "cover-vertical") {
+        assert.equal(during.drag, false, "Vertical movement cancels the pending vote before release");
+        assert.equal(after.scrollY, before.scrollY, "A touch on the cover stays with the sleeve");
+      }
+      if (spec.surface === "page") {
+        assert.equal(during.drag, false);
+        assert.ok(after.scrollY > before.scrollY + 10, "Outside the sleeve a trusted touch must scroll the actual page");
+      }
     }
   }
   assert.deepEqual(report.errors, []);

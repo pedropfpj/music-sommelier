@@ -172,6 +172,23 @@ try {
     await page.evaluate(() => renderRecommendationWhy(null, {}));
     assert.equal(await page.locator('#recommendationEvidenceBody a').count(), 0);
     assert.equal(await page.locator('#recommendationTrustPanel').evaluate(element => element.classList.contains('hidden')), true);
+    if (width === 375 && language === 'pt') {
+      // Resolve the genuine entry frame after the user has focused a source,
+      // without sleeping, mocking the frame or altering media behavior.
+      const focus = await page.evaluate(async () => {
+        enterAppFromWelcome({ initialTab: 'discover', autoRecommendation: false });
+        renderRecommendationWhy(fitReviewed, { style: 'big_beat' });
+        const details = document.getElementById('recommendationEvidenceDetails');
+        details.open = true;
+        const source = document.querySelector('#recommendationEvidenceBody a');
+        source.focus();
+        const acquired = document.activeElement === source;
+        await new Promise(requestAnimationFrame);
+        return { acquired, retained: document.activeElement === source, open: details.open };
+      });
+      assert.deepEqual(focus, { acquired: true, retained: true, open: true },
+        'A late app entry frame must not steal focus from an open source link');
+    }
     await page.close();
   }
   assert.deepEqual(errors, []);

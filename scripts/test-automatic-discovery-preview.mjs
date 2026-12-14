@@ -11,7 +11,7 @@ import {createAppRuntimeTestContext} from './app-runtime-test-harness.mjs';
 const sourcePath=process.env.SONIC_AUTO_FEED_APP_PATH;
 const source=sourcePath?await readFile(sourcePath,'utf8'):await readFile(new URL('../app.js',import.meta.url),'utf8');
 const rows=JSON.parse(await readFile(new URL('../data/runtime-catalog-v1/styles/disco_house.json',import.meta.url),'utf8'));
-const manualRows=rows.filter(r=>['3903927132','1123673158'].includes(String(r.bandcamp_track_id)));
+const manualRows=rows.filter(r=>['3903927132','658286087'].includes(String(r.bandcamp_track_id)));
 const directRow=rows.find(r=>r.artist==='Art of Tones'&&r.song==='Unstopped');
 assert.equal(manualRows.length,2);assert.ok(directRow?.preview_url);
 const plain=value=>JSON.parse(JSON.stringify(value)),noop=()=>{};
@@ -51,6 +51,16 @@ function renderer(importRows=[]){
  const commit=c.commitTrackPreviewSource;c.commitTrackPreviewSource=(...args)=>{boundaries.commits.push(args);return commit(...args);};
  return f;
 }
+await check('a formerly manual Bandcamp title can play its own verified Apple preview',async()=>{
+ const row=rows.find(r=>r.bandcamp_track_id==='1123673158');
+ assert.equal(row.recording_id,'apple_music:1784009099');
+ const {c,boundaries}=renderer([row]),track=c.catalog.find(t=>t.artist==='Oliver Dollar');
+ c.currentRecommendation=track;
+ assert.ok(c.trackHasAutomaticDiscoveryPreview(track));
+ assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true}),true);
+ assert.equal(boundaries.embeds.length,0);
+ assert.equal(boundaries.direct[0].source,row.preview_url);
+});
 await check('real Bandcamp-only recording cannot satisfy automatic render by opening an iframe',async()=>{
  for(const row of manualRows){const {c,boundaries}=renderer([row]),track=c.catalog.find(t=>t.artist===row.artist&&t.song===row.song);assert.ok(track);
   c.currentRecommendation=track;assert.equal(c.trackHasEmbeddableBandcampTrack(track),true);
@@ -63,8 +73,8 @@ await check('actual automatic selector excludes both real Bandcamp-only rows bef
  assert.equal(selected,null,'The real picker must return exhaustion instead of a manual-only embed');
 });
 await check('manual exact Bandcamp playback remains available independently of the automatic feed',async()=>{
- const {c,boundaries}=renderer(manualRows),track=c.catalog.find(t=>t.artist==='Oliver Dollar');c.currentRecommendation=track;
- c.catalogRecordingPlayback.set(track,{recordingId:'bandcamp:1123673158'});
+ const {c,boundaries}=renderer(manualRows),track=c.catalog.find(t=>t.artist==='Ian Pooley');c.currentRecommendation=track;
+ c.catalogRecordingPlayback.set(track,{recordingId:'bandcamp:658286087'});
  assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:false}),true);
  assert.equal(boundaries.embeds.length,1);assert.equal(boundaries.embeds[0].source,'bandcamp');
  assert.equal(boundaries.artistFallbacks,0);

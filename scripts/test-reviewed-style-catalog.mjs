@@ -97,6 +97,7 @@ async function verifyReviewedStyle(style, { providers, artistsWithDepth }) {
 
   const reviewedTracks = app.catalog.filter((track) => app.reviewedCatalogRecording(track));
   assert.equal(reviewedTracks.length, expectedCount);
+  assert.ok(!app.recordingIdentityKeys(reviewedTracks[0]).includes(""), "A missing optional ID normalizer must not alias every recording");
   const scopedTracks = app.styleScopedEligibleTracks({ style, bpm: "" });
   assert.equal(scopedTracks.length, expectedCount, "All reviewed rows must be eligible in the web discovery pool");
   assert.equal(new Set(reviewedTracks.map((track) => app.reviewedCatalogRecording(track).recordingId)).size, expectedCount);

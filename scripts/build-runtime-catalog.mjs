@@ -14,6 +14,8 @@ import {
 } from "./catalog-runtime-sources.mjs";
 import { isReviewedWebGenreRow, validateReviewedWebGenreCatalog } from "./web-genre-catalog-validation.mjs";
 import { assertStyleCatalogContract } from "./style-catalog-contract.mjs";
+import { restoredTitle } from "./apple-swipe-credits.mjs";
+import { validateAppleBinding } from "./materialize-apple-swipe-repairs.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
@@ -250,6 +252,23 @@ function fullOnNightOpeningPriority(row) {
     reviewedRecordingRow(row) && previewIsCurrent(row.preview_url));
 }
 
+// Accept a tempo only when both original and verified titles explicitly
+// identify a single BPM. Never infer it from genre, artist or duration.
+export function verifiedTitleBpm(original, repair) {
+  if (original.bpm || original.song !== repair.proof?.song) return "";
+  const tempo = original.song.match(/ \((\d{2,3})\s*BPM\)$/i);
+  if (!tempo || (original.song.match(/bpm\b/gi) || []).length !== 1) return "";
+  const value = Number(tempo[1]);
+  return value >= 40 && value <= 400 ? String(value) : "";
+}
+
+function previewCover(artwork) {
+  if (!/^https:\/\/is\d+-ssl\.mzstatic\.com\/image\/thumb\/[A-Za-z0-9._/-]+\/100x100bb\.jpg$/.test(artwork)) {
+    throw new Error("Invalid Apple preview cover");
+  }
+  return artwork.replace(/\/100x100bb\.jpg$/, "/600x600bb.jpg");
+}
+
 export function applyDiscoveryPreviewRepair(row, repair) {
   if (!row || row.style !== repair.style || row.artist !== repair.artist || row.song !== repair.song) {
     throw new Error(`Playback repair must match an existing recording: ${repair.style} / ${repair.artist} / ${repair.song}`);
@@ -321,9 +340,13 @@ export function applyDiscoveryPreviewRepair(row, repair) {
 
 export function selectCoreTracks(rows, limit = CORE_TRACKS_PER_STYLE) {
   // Keep the opening label selections available before the full shard loads.
-  const candidates = rows[0]?.style === "full_on_night"
-    ? rows.slice().sort((a, b) => fullOnNightOpeningPriority(b) - fullOnNightOpeningPriority(a))
-    : rows;
+  const priority = row => {
+    if (row.style === "full_on_night" && fullOnNightOpeningPriority(row)) return 3;
+    if (row.source === TECHNO_OPENING_SOURCE || row.source === HOUSE_OPENING_SOURCE) return 2;
+    return Number(Boolean(row.recording_id && !row.source_tags?.includes("apple_swipe_audio_verified") &&
+      previewIsCurrent(row.preview_url)));
+  };
+  const candidates = rows.slice().sort((a, b) => priority(b) - priority(a));
   const artists = new Map();
   for (const row of candidates) {
     const key = token(row.artist);
@@ -383,15 +406,52 @@ export async function buildRuntimeCatalog() {
 
   const repairs = JSON.parse(await readFile(path.join(rootDir, 'data/web-discovery-preview-repairs-v1.json'), 'utf8'));
   if (repairs.version !== 1 || !Array.isArray(repairs.records)) throw new Error('Invalid discovery playback repairs');
+  const beforeAudioRepair = new WeakMap();
   const repairedTracks = new Set();
   for (const repair of repairs.records) {
     const key = `${token(repair.style)}::${token(repair.artist)}::${token(repair.song)}`;
     if (repairedTracks.has(key)) throw new Error(`Duplicate playback repair: ${key}`);
     const fixed = applyDiscoveryPreviewRepair(deduped.get(key), repair);
+    if (repair.provider === "apple_music" && repair.artwork) {
+      beforeAudioRepair.set(fixed, { ...fixed });
+      fixed.cover_art_url = previewCover(repair.artwork);
+    }
     const fixedKey = `${token(fixed.style)}::${token(fixed.artist)}::${token(fixed.song)}`;
     if (fixedKey !== key && deduped.has(fixedKey)) throw new Error(`Duplicate corrected recording credit: ${fixedKey}`);
     deduped.delete(key);
     deduped.set(fixedKey, fixed);
+    repairedTracks.add(key);
+  }
+
+  // Automatic previews replace a legacy playback path on an existing title.
+  // The old provider ID is not an identity claim about the Apple edition.
+  const bindings = await readFile(path.join(rootDir, "data/web-apple-swipe-repairs-v1.jsonl"), "utf8");
+  for (const line of bindings.trim().split("\n").filter(Boolean)) {
+    const repair = JSON.parse(line);
+    const key = runtimeRowKey(repair);
+    const original = deduped.get(key);
+    if (repairedTracks.has(key) || !original || reviewedRecordingRow(original)) {
+      throw new Error("Conflicting Apple preview binding: " + key);
+    }
+    validateAppleBinding(original, repair);
+    const fixed = applyDiscoveryPreviewRepair(original, repair);
+    delete fixed.deezer_track_id;
+    if (repair.genre) fixed.album_keywords = repair.genre;
+    if (repair.proof.collaboration) fixed.recording_credit = repair.proof.artist;
+    if (repair.proof.selection === "legacy_full_title_exact_album") {
+      const { base, guest } = restoredTitle(original, repair.proof.song);
+      if (guest) fixed.recording_credit = original.artist + " feat. " + guest;
+      if (base !== original.song) fixed.recording_title = base;
+    }
+    fixed.cover_art_url = previewCover(repair.artwork);
+    const tempo = verifiedTitleBpm(original, repair);
+    if (tempo) {
+      fixed.bpm = tempo;
+      fixed.source_tags += ";explicit_title_bpm";
+    }
+    fixed.source_tags += ";apple_swipe_audio_verified";
+    beforeAudioRepair.set(fixed, original);
+    deduped.set(key, fixed);
     repairedTracks.add(key);
   }
 
@@ -400,8 +460,12 @@ export async function buildRuntimeCatalog() {
     if (!byStyle.has(row.style)) byStyle.set(row.style, []);
     byStyle.get(row.style).push(row);
   }
+  const byPlayback = (a, b) => playbackScore(b) - playbackScore(a) ||
+    a.artist.localeCompare(b.artist) || a.song.localeCompare(b.song);
+  // Style ingestion learns artist seeds in row order. A replacement preview
+  // must not move a recording ahead of the sources that established its style.
   for (const rows of byStyle.values()) {
-    rows.sort((a, b) => playbackScore(b) - playbackScore(a) || a.artist.localeCompare(b.artist) || a.song.localeCompare(b.song));
+    rows.sort((a, b) => byPlayback(beforeAudioRepair.get(a) || a, beforeAudioRepair.get(b) || b));
   }
   assertStyleCatalogContract([...byStyle.keys()], "Builder must preserve the legacy catalog and ship every configured new style");
 
@@ -427,7 +491,8 @@ export async function buildRuntimeCatalog() {
     // These tracks can only become eligible with their on-demand style proof.
     // Additive and web-only recordings require their on-demand proof before
     // importing; preserve startup's legacy core without guessing new genres.
-    core.push(...runtimeCoreTracksForStyle(style, rows));
+    // The opening deck still prioritizes the actual available playback routes.
+    core.push(...runtimeCoreTracksForStyle(style, rows.slice().sort(byPlayback)));
   }
   const corePayload = `${JSON.stringify(core)}\n`;
   await writeFile(path.join(outputDir, "core.json"), corePayload);

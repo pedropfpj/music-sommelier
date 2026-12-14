@@ -8,7 +8,7 @@ const rows = JSON.parse(await readFile(new URL("../data/runtime-catalog-v1/style
 const filters = { style: "psybient", context: "foco", energy: "low", bpm: "", vocals: "instrumental" };
 const plain = value => JSON.parse(JSON.stringify(value));
 
-function fixture({ imported = false } = {}) {
+function fixture({ imported = false, isolateRepair = false } = {}) {
   const ctx = createAppRuntimeTestContext(source);
   const calls = { hydration: 0, fast: [], generation: [], presented: [], changes: 0, failed: 0 };
   ctx.window.location.protocol = "http:";
@@ -30,7 +30,10 @@ function fixture({ imported = false } = {}) {
   ctx.presentRecommendationFailure = () => { calls.failed += 1; return false; };
   ctx.withSearchOverlay = async (_message, run) => run(() => {});
   const merge = () => {
-    ctx.mergeExternalDatasetRows(rows, "dataset_local_runtime_psybient");
+    // Retain the exact original regression even as other repairs join this pool.
+    const catalog = isolateRepair ? rows.filter(row => row.song === "Abiogenesis" ||
+      !row.source_tags?.includes("discovery_preview_repair_v1")) : rows;
+    ctx.mergeExternalDatasetRows(catalog, "dataset_local_runtime_psybient");
     ctx.externalDatasetImportedStyles.add("psybient");
   };
   // File-backed production rows replace only the network hydration boundary.
@@ -41,6 +44,7 @@ function fixture({ imported = false } = {}) {
   ctx.presentInstantSwipeRecommendation = ({ track, prefs }) => {
     calls.presented.push({ track, prefs: plain(prefs) });
     ctx.currentRecommendation = track; ctx.lastPrefs = prefs;
+    ctx.automaticDiscoveryPreviewAttempts.set(track, Promise.resolve(ctx.trackHasAutomaticDiscoveryPreview(track)));
     return true;
   };
   const actualFast = ctx.tryPresentInteractionBudgetRecommendation;
@@ -58,8 +62,23 @@ function fixture({ imported = false } = {}) {
   return { ctx, calls };
 }
 
+{
+  const { ctx, calls } = fixture();
+  const load = ctx.hydrateExternalDatasetPackInBackground;
+  // A cold style tap must outlive the 1200 ms single-clip timeout.
+  ctx.hydrateExternalDatasetPackInBackground = async options => {
+    assert.ok(options.fetchTimeoutMs >= 1550);
+    await new Promise(resolve => setTimeout(resolve, 1550));
+    return load(options);
+  };
+  assert.equal(await ctx.chooseWebDiscoveryStyle("psybient"), true);
+  assert.equal(calls.presented.length, 1);
+  assert.equal(calls.failed, 0);
+  assert.equal(calls.hydration, 1);
+}
+
 for (const imported of [false, true]) {
-  const { ctx, calls } = fixture({ imported });
+  const { ctx, calls } = fixture({ imported, isolateRepair: true });
   assert.equal(await ctx.chooseWebDiscoveryStyle("psybient"), true, JSON.stringify({ imported, calls, enabled: ctx.isWebVisualRefreshEnabled(), busy: ctx.discoveryActionBusy() }));
   assert.deepEqual(plain(ctx.prefsFromManualControls()), filters, "Changing style must preserve all other selected filters");
   assert.deepEqual(plain(ctx.lastPrefs), filters);
@@ -87,6 +106,20 @@ for (const imported of [false, true]) {
 }
 
 {
+  for (const imported of [false, true]) {
+    const { ctx, calls } = fixture({ imported });
+    assert.equal(await ctx.chooseWebDiscoveryStyle("psybient"), true);
+    assert.equal(calls.presented.length, 1);
+    const { track, prefs } = calls.presented[0];
+    assert.deepEqual(prefs, filters);
+    assert.ok(ctx.trackHasAutomaticDiscoveryPreview(track));
+    assert.ok(rows.some(row => row.source_tags?.includes("discovery_preview_repair_v1") &&
+      row.artist === track.artist && row.song === track.song && row.preview_url === track.previewUrl),
+      "The full catalog must deliver a verified repair for this exact recording");
+  }
+}
+
+{
   const { ctx, calls } = fixture();
   ctx.bpmEl.value = "90-110";
   ctx.generateRecommendationWithOverlay = async (prefs, options) => {
@@ -102,7 +135,10 @@ for (const imported of [false, true]) {
 
 {
   const { ctx } = fixture({ imported: true });
-  const unresolved = ctx.catalogTracksForStyle("psybient").find(track => track.artist === "Entheogenic" && track.song === "Baranduin");
+  const pool = ctx.catalogTracksForStyle("psybient");
+  const restored = pool.find(track => track.artist === "Entheogenic" && track.song === "Baranduin");
+  assert.ok(restored && ctx.trackHasAutomaticDiscoveryPreview(restored));
+  const unresolved = pool.find(track => track.artist === "Aes Dana" && track.song === "Adonai (Edit)");
   assert.ok(unresolved, "The regression must exercise the actual unresolved production recording");
   assert.equal(ctx.trackHasPlayablePreviewExperience(unresolved), true, "A refreshable provider ID can appear playable before resolution");
   assert.equal(ctx.trackHasReadyPlaybackRoute(unresolved), false, "That provider ID is not evidence of an exact ready route");
@@ -117,4 +153,4 @@ for (const imported of [false, true]) {
   assert.equal(excludedTrackKeys.has(ctx.recommendationTrackKey(unresolved)), true);
 }
 
-console.log("Web style preview route passed: real psybient repair priority before/after hydration, preserved filters/BPM on failure, and actual ready-route replacement of unresolved Baranduin. Metadata/provider-boundary test; no audio playback claimed.");
+console.log("Web style preview route passed: real psybient repair priority before/after hydration, preserved filters/BPM on failure, and actual ready-route replacement of an unresolved track. Metadata/provider-boundary test; no audio playback claimed.");

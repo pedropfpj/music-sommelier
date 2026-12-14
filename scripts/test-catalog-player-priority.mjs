@@ -40,6 +40,15 @@ console.log('Publisher evidence passed: mixed compilations, samples and ambiguou
 // Exercise the browser's real hydration entry point, including its source name
 // and post-import sanitizers; a direct merge alone misses provenance bugs.
 const hydrated=createAppRuntimeTestContext();
+// Style hydration also reads its bundled proof, independently of the shard.
+hydrated.fetch=async input=>{
+  const url=new URL(input,'http://localhost');
+  assert.equal(url.origin,'http://localhost');
+  const file=url.pathname.slice(1);
+  const paths={...hydrated.REVIEWED_STYLE_CATALOG_PATHS,...hydrated.ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS};
+  assert.ok(Object.values(paths).includes(file), 'Only bundled catalog proofs may be requested');
+  return {ok:true,json:async()=>JSON.parse(await fs.readFile(new URL('../'+file,import.meta.url),'utf8'))};
+};
 hydrated.window.SonicCatalogRuntime={loadCore:async()=>[],loadStyle:async()=>[proof]};
 await hydrated.hydrateExternalDatasetPackInBackground({style:proof.style});
 const loaded=hydrated.catalog.find(t=>t.artist===proof.artist&&t.song===proof.song);

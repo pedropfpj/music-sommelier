@@ -5007,7 +5007,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261213variety2";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage1";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
@@ -5087,6 +5087,7 @@ const FAST_OPTIONAL_API_TIMEOUT_MS = 2600;
 const JSONP_LATE_CALLBACK_GRACE_MS = 120000;
 const SOCIAL_COMMENTS_API_TIMEOUT_MS = 9000;
 const EXTERNAL_DATASET_FETCH_TIMEOUT_MS = 2200;
+const SELECTED_STYLE_FETCH_TIMEOUT_MS = 6000;
 const BACKGROUND_CATALOG_WARMUP_DELAY_MS = 22000;
 const ACTIVE_DISCOVERY_WARMUP_RETRY_MS = 8000;
 const POST_BOOT_HYDRATION_DELAY_MS = 4200;
@@ -5096,7 +5097,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe24";
+const SONIC_APP_BUILD_ID = "20261214coverage1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10840,6 +10841,7 @@ let pendingLocalLibraryTransfer = null;
 const PENDING_LIBRARY_TRANSFER_STORAGE_KEY = "sonic_search:pendingLibraryTransfer:v1";
 let swipeFeedbackBusy = false;
 let pendingSwipeAdvance = null;
+const webFeedbackSelections = new Set();
 let swipeDragState = null;
 const swipeVisualMotions = new WeakMap();
 const swipeVisualGhosts = new Set();
@@ -19355,7 +19357,11 @@ function hasReviewedStyleCatalog(style) {
 }
 
 function reviewedStyleAllowsTrackDepth(style) {
-  return hasReviewedStyleCatalog(style) && style !== "batida";
+  // A swipe must stop at artist exhaustion. Explicit catalog browsing can
+  // still explore other unheard recordings by a previously presented artist.
+  return hasReviewedStyleCatalog(style) && style !== "batida" &&
+    !(swipeFeedbackBusy && isWebVisualRefreshEnabled()) &&
+    !webFeedbackSelections.size;
 }
 
 function isReviewedCatalogSource(source) {
@@ -19497,14 +19503,35 @@ function reviewedCatalogRecording(track) {
   }, proof) ? proof : null;
 }
 
+// Keep the historic primary-artist key for likes and listening history.
+// Add the restored provider credit for display and participant exclusions.
+function swipeRecordingCredit(track) {
+  return track?.catalogMetadata?.recording_credit || track?.artist || "";
+}
+
 function reviewedCatalogArtistKeys(track) {
   const keys = artistMatchingKeys(track?.artist);
+  const restoredCredit = track?.catalogMetadata?.recording_credit;
+  if (restoredCredit) {
+    addArtistKeysToSet(keys, restoredCredit);
+    // The legacy title can omit a featured billing entirely. Keep both the
+    // whole billing and its individual names for matching later recordings.
+    const guest = restoredCredit.match(/\s+(?:feat(?:uring)?|ft)\.?\s+(.+)$/i)?.[1];
+    if (guest) addArtistKeysToSet(keys, guest);
+  }
   const proof = reviewedCatalogRecording(track);
-  if (!proof) return keys;
+  const title = String(track?.song || "");
+  // A guest credited by name in the title also participates in the recording.
+  // Do not infer performers from arbitrary remix or edition text.
+  if (!proof && (!/\b(?:feat(?:uring)?|ft)\b/i.test(title) || !isWebVisualRefreshEnabled())) return keys;
+  const featured = [...title.matchAll(/(?:[(\[]\s*|\s+)(?:feat(?:uring)?|ft)\.?\s+([^()[\]]+)/gi)]
+    .map(match => match[1].trim());
+  if (!proof) {
+    for (const name of featured) addArtistKeysToSet(keys, name);
+    return keys;
+  }
   const { aliases, members, participants } = reviewedStyleCatalogs.get(track.style);
   const participantNames = participants.get(proof.recordingId) || [];
-  const featured = [...String(track.song || "").matchAll(/(?:[\(\[]\s*(?:feat(?:uring)?|ft)\.?\s+|\s+(?:feat\.?|ft\.|featuring)\s+)([^\)\]]+)/gi)]
-    .map(match => match[1]);
   const names = [track.artist, ...track.artist.split(/\s+&\s+/), ...participantNames, ...featured];
   const expanded = new Set();
   for (const name of names) {
@@ -19619,6 +19646,8 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
     const catalogMetadata = Object.fromEntries(Object.entries({
       ...(reviewed && webGenreStyle(style) ? { source: rawRow.source, universe: rawRow.universe } : {}),
       recording_id: pickDatasetValue(fields, ["recording_id"]),
+      ...(sourceTag === `dataset_local_runtime_${style}` && sourceTags.includes("apple_swipe_audio_verified") &&
+        isWebVisualRefreshEnabled() ? { recording_credit: rawRow.recording_credit, recording_title: rawRow.recording_title } : {}),
       preview_url: reviewed ? rawRow.preview_url : normalizePreviewUrl(previewUrl),
       ...(reviewed ? { soundcloud_track_id: rawRow.soundcloud_track_id } : {}),
       deezer_track_id: deezerTrackId,
@@ -19881,7 +19910,11 @@ async function loadExternalDatasetRuntimeRows(style = "", fetchTimeoutMs = EXTER
   return [...reviewedRows, ...legacyRows];
 }
 
-async function hydrateExternalDatasetPackInBackground({ style = "", fetchTimeoutMs = EXTERNAL_DATASET_FETCH_TIMEOUT_MS } = {}) {
+async function hydrateExternalDatasetPackInBackground({ style = "", fetchTimeoutMs } = {}) {
+  // The coverage hint can start this shared request before the style picker.
+  // Give the selected shard and its review metadata the same deadline.
+  fetchTimeoutMs ??= style && styleEl?.value === style && isWebVisualRefreshEnabled()
+    ? SELECTED_STYLE_FETCH_TIMEOUT_MS : EXTERNAL_DATASET_FETCH_TIMEOUT_MS;
   const cleanStyle = normalizeDatasetStyle(style || "");
   if (cleanStyle) {
     if (externalDatasetImportedStyles.has(cleanStyle)) return null;
@@ -21582,7 +21615,15 @@ function hasNonElectronicReleaseConflict(track = {}) {
   // Artist-level genre is deliberately excluded: this gate requires evidence
   // from the recording/release itself, not from another part of the artist's career.
   const electronicReleaseEvidence = /\b(?:psytrance|psy\s+trance|goa|full\s+on|hitech|hi\s+tech|psycore|house|techno|trance|electro|electronic|electronica|dance|club|garage|breaks?|breakbeat|drum\s+(?:and|n)\s+bass|dnb|jungle|dubstep|bass\s+music|hardstyle|gabber|hardcore|acid|ambient|downtempo|chillout|trip\s+hop|disco|edm|synth(?:wave|pop)?|industrial|ebm|futurepop|idm|rave|footwork|juke|gqom|amapiano|baile\s+funk|brazilian\s+funk|remix|rework|extended|original\s+mix|club\s+mix|dub\s+mix)\b/;
-  return !electronicReleaseEvidence.test(releaseText);
+  if (electronicReleaseEvidence.test(releaseText)) return false;
+
+  // Apple compound genres such as Jungle/Drum'n'bass lose their word
+  // boundaries in normalize(). Keep the original metadata for identity checks.
+  if (!isWebVisualRefreshEnabled() || track.source !== `dynamic_dataset_local_runtime_${track.style}` ||
+      !catalogTrackMetadataList(track, "source_tags").includes("apple_swipe_audio_verified") ||
+      !/^apple_music:[1-9]\d*$/.test(catalogTrackMetadataText(track, "recording_id"))) return true;
+  const genre = normalize(catalogTrackMetadataText(track, "album_keywords").replace(/[/']/g, " "));
+  return hardNonElectronicRelease.test(genre) || !electronicReleaseEvidence.test(genre);
 }
 
 function titleConfidence(baseTitle, candidateTitle) {
@@ -21650,7 +21691,8 @@ function artistCreditComponents(nameLike = "") {
   if (!raw) return [];
   // These are established joint performer names, rather than incidental credits.
   const jointName = /^(?:above and beyond|camo and krooked|dblock and stefan|dom and roland|dimitri vegas and like mike|chus and ceballos|rhythm and sound|jackal and hyde|jude and frank|klein and mbo|lucas and steve|nalin and kane|pastis and buenri|prok and fitch|shut up and dance|sidewalks and skeletons|sllash and doppe|sparrow and barbossa|w and w|xeno and oaklander)$/;
-  return raw.split(/\s+(?:feat(?:uring)?\.?|ft\.?|x|vs\.?|with)\s+|[,;/]+/i).flatMap(credit => {
+  // An X at the end of a name before "&" belongs to that name (Angel X).
+  return raw.split(/\s+(?:feat(?:uring)?\.?|ft\.?|x(?!\s+&)|vs\.?|with)\s+|[,;/]+/i).flatMap(credit => {
     const parts = credit.split(/\s*&\s*|\s+and\s+/i);
     const result = [];
     for (let index = 0; index < parts.length; index++) {
@@ -21793,7 +21835,10 @@ function artistWasRecentlyPresented(artistName = "", windowSize = RECENT_PRESENT
 function recommendationArtistBlockedForPresentation(track, currentTrack = currentRecommendation, { allowPreviouslyPresented = false } = {}) {
   const candidateArtist = String(track?.artist || "").trim();
   if (!candidateArtist) return true;
-  if (track.source && isReviewedCatalogSource(track.source) && reviewedCatalogRecording(track)) {
+  const namedGuest = /\b(?:feat(?:uring)?|ft)\b/i;
+  if ((track.source && isReviewedCatalogSource(track.source) && reviewedCatalogRecording(track)) ||
+      ((track.catalogMetadata?.recording_credit || currentTrack?.catalogMetadata?.recording_credit ||
+        namedGuest.test(track.song) || namedGuest.test(currentTrack?.song)) && isWebVisualRefreshEnabled())) {
     const blocked = buildGlobalArtistExclusionSet(currentTrack?.artist || "", { includePreviouslyPresented: !allowPreviouslyPresented });
     for (const key of reviewedCatalogArtistKeys(currentTrack)) blocked.add(key);
     if ([...reviewedCatalogArtistKeys(track)].some(key => blocked.has(key))) return true;
@@ -32906,6 +32951,7 @@ function beginRecommendationSession(session) {
   recommendationRunBusy = false;
   swipeFeedbackBusy = false;
   pendingSwipeAdvance = null;
+  webFeedbackSelections.clear();
   fastFeedbackSwapToken += 1;
   fastSuggestionQueueRefreshToken += 1;
   previewRecoveryToken += 1;
@@ -36348,6 +36394,9 @@ function enterAppFromWelcome({ surprise = false, surprisePreset = null, autoReco
   updateSignatureBarForTab();
   window.requestAnimationFrame(() => {
     if (window.SonicDiscoveryExperience?.parseTrackLink(currentAppUrl()?.href)) return;
+    // The first paint can arrive after a keyboard user has already navigated.
+    // Do not scroll away from their control or move focus back to the player.
+    if (appContent?.contains?.(document.activeElement) && document.activeElement !== appContent) return;
     const shouldStartAtTop = urlRequestsScreenshotMode()
       || isNativeAppRuntime()
       || window.matchMedia?.("(max-width: 760px)")?.matches;
@@ -39599,6 +39648,18 @@ function createSurpriseSearchBudget() {
   return { remainingMs, wait };
 }
 
+function waitForSelectedStyle(style, searchBudget) {
+  // Loading the style is a prerequisite, not a speculative preview lookup.
+  // The budget caps the wait and still resolves immediately for a warm shard.
+  const web = isWebVisualRefreshEnabled();
+  return searchBudget.wait(async () => {
+    await hydrateExternalDatasetPackInBackground({
+      style, fetchTimeoutMs: web ? SELECTED_STYLE_FETCH_TIMEOUT_MS : EXTERNAL_DATASET_FETCH_TIMEOUT_MS
+    });
+    return true;
+  }, web ? SURPRISE_SEARCH_BUDGET_MS : SURPRISE_PREVIEW_LOOKUP_MS);
+}
+
 async function pickValidatedSurpriseTrack(baseTrack = currentRecommendation, reportProgress = null, budget = createSurpriseSearchBudget()) {
   const update = (percent, message = "") => {
     if (typeof reportProgress !== "function") return;
@@ -40028,7 +40089,12 @@ function recordingIdentityKeys(track = {}) {
     portableCatalogRecordingId(track.recordingId),
     ...catalogTrackRecordingIds(track)
   ].filter(Boolean));
-  providerIds.forEach(id => keys.push(providerRecordingIdentityKey(id)));
+  // If the discovery module is unavailable, no invalid provider ID should
+  // become a common empty key that blocks every other reviewed recording.
+  for (const id of providerIds) {
+    const key = providerRecordingIdentityKey(id);
+    if (key) keys.push(key);
+  }
   return keys;
 }
 
@@ -40090,7 +40156,11 @@ function buildGlobalArtistExclusionSet(extraArtists = [], { includePreviouslyPre
     addAll(discoveredArtistsInApp);
     addAll(seenArtistsMemory);
     if (anonymousDiscoverySession()) {
-      addAll(readAnonymousExposureLedger().artists.slice(-8).map((entry) => entry?.artistKey || ""));
+      const recent = readAnonymousExposureLedger().artists.slice(-8);
+      addAll(recent.map(entry => entry.artistKey));
+      if (isWebVisualRefreshEnabled()) {
+        for (const entry of recent) for (const key of entry.participantKeys || []) union.add(key);
+      }
     }
   }
   addAll(Array.isArray(extraArtists) ? extraArtists : [extraArtists]);
@@ -54112,7 +54182,13 @@ function readAnonymousExposureLedger({ refresh = false } = {}) {
         })),
       artists: artists.filter(entry => typeof entry?.artistKey === "string" && entry.artistKey)
         .slice(-20)
-        .map(entry => ({ artistKey: entry.artistKey, at: Number(entry.at) || 0 }))
+        .map(entry => ({
+          artistKey: entry.artistKey,
+          at: Number(entry.at) || 0,
+          participantKeys: Array.isArray(entry.participantKeys)
+            ? entry.participantKeys.slice(0, 32).filter(key => typeof key === "string" && key.length > 0 && key.length <= 240)
+            : []
+        }))
     };
     anonymousExposureStoredSnapshot = snapshot;
     anonymousExposureLookup = null;
@@ -54149,9 +54225,13 @@ function rememberAnonymousExposure(track) {
     ].slice(-ANONYMOUS_EXPOSURE_TRACK_LIMIT);
   }
   if (artistKey) {
+    // Preserve the eight-artist recency window even for multi-credit tracks.
+    const participantKeys = isWebVisualRefreshEnabled()
+      ? [...reviewedCatalogArtistKeys(track)].filter(key => key !== artistKey && key.length <= 240).slice(0, 32)
+      : [];
     ledger.artists = [
       ...ledger.artists.filter((entry) => entry.artistKey !== artistKey),
-      { artistKey, at }
+      { artistKey, at, participantKeys }
     ].slice(-20);
   }
   anonymousExposureCache = ledger;
@@ -54241,7 +54321,8 @@ function anonymousArtistWasRecentlyExposed(artistLike = "", windowSize = 8) {
   const safeWindow = Math.max(1, Math.min(20, Number(windowSize) || 8));
   return readAnonymousExposureLedger().artists
     .slice(-safeWindow)
-    .some((entry) => String(entry?.artistKey || "") === artistKey);
+    .some(entry => entry.artistKey === artistKey ||
+      (entry.participantKeys?.includes(artistKey) && isWebVisualRefreshEnabled()));
 }
 
 function discoveryExposureCandidatePayload(tracks = []) {
@@ -57676,7 +57757,7 @@ function markRecommendationPresented(track) {
   if (!track) return;
   clearRecommendationRecovery();
   registerSeenArtist(track.artist);
-  if (reviewedCatalogRecording(track)) {
+  if (reviewedCatalogRecording(track) || isWebVisualRefreshEnabled()) {
     for (const key of reviewedCatalogArtistKeys(track)) seenArtistsMemory.add(key);
   }
   rememberRecentlyPresentedArtist(track.artist);
@@ -57952,6 +58033,7 @@ function reviewedStylePlaybackCandidates(prefs) {
 
 function pickReviewedStyleRecommendation(prefs, {
   sourceTrack = currentRecommendation,
+  freshArtistsOnly = false,
   avoidArtistName = "",
   additionalArtistExclusions = [],
   excludedTrackKeys = new Set(),
@@ -57977,7 +58059,7 @@ function pickReviewedStyleRecommendation(prefs, {
     const direct = preferImmediateAudio ? pool.filter(trackHasVerifiedImmediateAudioPreview) : [];
     return pickBestRecommendationCandidate(direct.length ? direct : pool, prefs, { maxWindow: 14, scoreBand: 8.5 });
   };
-  if (fresh.length || !allowsTrackDepth) {
+  if (fresh.length || freshArtistsOnly || !allowsTrackDepth) {
     return pick(fresh);
   }
   // After the available artist breadth, a different unheard recording can
@@ -58882,16 +58964,17 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   const bpm = formatBpmLine(track);
   const energy = energyLabelByValue(track.energy);
   updateDiscoverySequenceBadges(track);
-  if (topSwipeTitle) topSwipeTitle.textContent = track.song || unknownTrackText;
+  const displayTitle = track.catalogMetadata?.recording_title || track.song || unknownTrackText;
+  if (topSwipeTitle) topSwipeTitle.textContent = displayTitle;
   if (topSwipeMeta) {
-    topSwipeMeta.textContent = `${track.artist || unknownArtistText} • ${sanitizeLabel(track.label, track.artist, track.song)}`;
+    topSwipeMeta.textContent = `${swipeRecordingCredit(track) || unknownArtistText} • ${sanitizeLabel(track.label, track.artist, track.song)}`;
   }
   setGenreSignalChip(topSwipeStyleChip, track);
   if (topSwipeBpmChip) topSwipeBpmChip.textContent = bpm;
   if (topSwipeEnergyChip) topSwipeEnergyChip.textContent = `${t("energyPrefix")} ${energy}`;
-  if (swipeTrackTitle) swipeTrackTitle.textContent = track.song || unknownTrackText;
+  if (swipeTrackTitle) swipeTrackTitle.textContent = displayTitle;
   if (swipeTrackMeta) {
-    swipeTrackMeta.textContent = `${track.artist || unknownArtistText} • ${sanitizeLabel(track.label, track.artist, track.song)}`;
+    swipeTrackMeta.textContent = `${swipeRecordingCredit(track) || unknownArtistText} • ${sanitizeLabel(track.label, track.artist, track.song)}`;
   }
   setGenreSignalChip(swipeStyleChip, track);
   if (swipeBpmChip) swipeBpmChip.textContent = bpm;
@@ -60230,10 +60313,14 @@ function interactionFallbackTrackMatchesPrefs(
   return true;
 }
 
-function pickInteractionBudgetTrack({ prefs = lastPrefs, sourceTrack = currentRecommendation, avoidArtistName = "", preferRepairedPreview = false, excludedTrackKeys = new Set(), excludedTrackTitles = new Set() } = {}) {
+function pickInteractionBudgetTrack({
+  prefs = lastPrefs, sourceTrack = currentRecommendation, avoidArtistName = "",
+  preferRepairedPreview = false, freshArtistsOnly = false,
+  excludedTrackKeys = new Set(), excludedTrackTitles = new Set()
+} = {}) {
   const normalizedPrefs = normalizeRecommendationPrefs(prefs || {});
   if (hasReviewedStyleCatalog(normalizedPrefs.style)) {
-    return pickReviewedStyleRecommendation(normalizedPrefs, { sourceTrack, avoidArtistName, excludedTrackKeys, excludedTrackTitles });
+    return pickReviewedStyleRecommendation(normalizedPrefs, { sourceTrack, avoidArtistName, freshArtistsOnly, excludedTrackKeys, excludedTrackTitles });
   }
   const blockedArtists = buildGlobalArtistExclusionSet(
     [sourceTrack?.artist || "", avoidArtistName].filter(Boolean)
@@ -60422,7 +60509,20 @@ async function generateAdaptiveSwipeNext({ sourceTrack = null, positive = true, 
   return false;
 }
 
-async function advanceAfterSwipeFeedback({ likedTrack, avoidArtistName = "", message = "", positive = true, feedbackReason = "taste_mismatch" } = {}) {
+async function advanceAfterSwipeFeedback(options = {}) {
+  // A neutral pass or a deferred artist answer can advance outside the gesture
+  // lock. Keep artist freshness through async fallback without locking the UI.
+  if (swipeFeedbackBusy || !isWebVisualRefreshEnabled()) return selectAfterSwipeFeedback(options);
+  const selection = {};
+  webFeedbackSelections.add(selection);
+  try {
+    return await selectAfterSwipeFeedback(options);
+  } finally {
+    webFeedbackSelections.delete(selection);
+  }
+}
+
+async function selectAfterSwipeFeedback({ likedTrack, avoidArtistName = "", message = "", positive = true, feedbackReason = "taste_mismatch" } = {}) {
   const recoveryGeneration = recommendationSessionGeneration;
   if (!lastPrefs) {
     if (feedbackMessage && message) feedbackMessage.textContent = message;
@@ -61656,7 +61756,7 @@ async function recoverCurrentPreviewAfterPlaybackIssue(reason = "error") {
     if (requireAutomaticPlayback && !recovered) {
       if (!recoveryContextIsCurrent() || !trackStillActive(track)) return;
       const replacement = lastPrefs ? pickInteractionBudgetTrack({
-        prefs: lastPrefs, sourceTrack: track,
+        prefs: lastPrefs, sourceTrack: track, freshArtistsOnly: true,
         excludedTrackKeys: new Set(trackKey ? [trackKey] : [])
       }) : null;
       if (!replacement || !automaticDiscoveryCandidateAllowed(replacement)) {
@@ -68166,10 +68266,7 @@ async function generateRecommendationFromPrefs(
     if (hasReviewedStyleCatalog(prefs.style)) {
       recommendationBlockedByKnown = false;
       try {
-        const hydrated = await searchBudget.wait(async () => {
-          await hydrateExternalDatasetPackInBackground({ style: prefs.style });
-          return true;
-        });
+        const hydrated = await waitForSelectedStyle(prefs.style, searchBudget);
         // A late import may warm the catalog, but must not resume this selection.
         if (hydrated !== true) return false;
       } catch (_error) {
@@ -68194,7 +68291,7 @@ async function generateRecommendationFromPrefs(
     }
     if (preferReadyStylePreview && prefs.style) {
       // Load verified clips before trying legacy provider IDs for an explicit style.
-      await searchBudget.wait(() => hydrateExternalDatasetPackInBackground({ style: prefs.style }));
+      await waitForSelectedStyle(prefs.style, searchBudget);
       assertRecommendationSessionCurrent(sessionGeneration);
       const track = pickInteractionBudgetTrack({
         prefs, sourceTrack: previousSurfaceSnapshot?.track, avoidArtistName, preferRepairedPreview: true
