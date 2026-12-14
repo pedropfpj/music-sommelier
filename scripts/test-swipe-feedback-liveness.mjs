@@ -10,7 +10,12 @@ const replacement = { artist: "Kerri Chandler", song: "Atmosphere", style: "hous
 function card() {
   const classes = new Set();
   return {
-    classList: { add: (...values) => values.forEach(value => classes.add(value)), remove: (...values) => values.forEach(value => classes.delete(value)), contains: value => classes.has(value) },
+    classList: {
+      add: (...values) => values.forEach(value => classes.add(value)),
+      remove: (...values) => values.forEach(value => classes.delete(value)),
+      contains: value => classes.has(value),
+      toggle: (value, enabled) => enabled ? classes.add(value) : classes.delete(value)
+    },
     style: { setProperty: noop }, getBoundingClientRect: () => ({ width: 320 })
   };
 }
@@ -146,6 +151,65 @@ for (const busy of ["recommendationRunBusy", "firstRecommendationBusy"]) {
     assert.equal(c.nextCalls, 0);
     released(c, buttons);
   } finally { process.off("unhandledRejection", observe); }
+  cases += 1;
+}
+for (const direction of ["like", "pass"]) {
+  const { c, buttons } = context();
+  const nextRequests = [];
+  c.advanceAfterSwipeFeedback = async options => {
+    nextRequests.push(options);
+    if (nextRequests.length === 1) return false;
+    c.currentRecommendation = replacement;
+    return true;
+  };
+  assert.equal(await c.completeSwipeFeedback(direction, c.topSwipeCard), false);
+  const originalVote = [c.quota, c.userStats.likedSongs, c.userStats.skipped, c.userStats.swipeTrainingSignals];
+  // A second like after a like, or a conflicting like after a pass, only retries selection.
+  assert.equal(await c.completeSwipeFeedback("like", c.topSwipeCard), true);
+  assert.equal(nextRequests[1], nextRequests[0], "Retry preserves the accepted decision and original selection constraints");
+  assert.deepEqual([c.quota, c.userStats.likedSongs, c.userStats.skipped, c.userStats.swipeTrainingSignals], originalVote,
+    "A retained card cannot count or learn a second vote");
+  assert.equal(c.likedTrackHistory.length + c.dislikedTrackHistory.length, 1);
+  await c.completeSwipeFeedback("like", c.topSwipeCard);
+  assert.equal(c.userStats.likedSongs, originalVote[1] + 1, "The new recording still accepts a fresh like");
+  released(c, buttons); cases += 1;
+}
+for (const block of ["recommendationRunBusy", "firstRecommendationBusy", "quota"]) {
+  const { c } = context();
+  const element = c.topSwipeCard;
+  const values = new Map();
+  element.style.setProperty = (key, value) => values.set(key, value);
+  c.window.setTimeout = () => 0;
+  c.setSwipeDragVisual(120, element);
+  c.swipeDragState = { element, pointerId: 5, track: c.currentRecommendation, generation: c.recommendationSessionGeneration,
+    tab: c.activeTab, startX: 0, startY: 0, dx: 120, dy: 0, locked: true, startedAt: 0 };
+  if (block === "quota") c.consumeDailyLike = () => false;
+  else c[block] = true;
+  c.finishSwipePointer({ type: "pointerup", pointerId: 5, clientX: 120, clientY: 0 });
+  assert.equal(values.get("--swipe-x"), "0px", "A blocked release must return the dragged card to its origin");
+  assert.equal(values.get("--swipe-progress"), "0");
+  assert.equal(c.swipeDragState, null);
+  assert.equal(c.likedTrackHistory.length, 0);
+  cases += 1;
+}
+for (const interruption of ["vertical-scroll", "second-pointer", "lost-capture"]) {
+  const { c } = context();
+  let prevented = false;
+  const element = c.topSwipeCard;
+  const start = { type: "pointerdown", pointerId: 5, pointerType: "touch", isPrimary: true, button: 0, clientX: 0, clientY: 0 };
+  c.shouldIgnoreSwipePointerStart = () => false;
+  c.window.setTimeout = () => 0;
+  c.beginSwipePointer(start, element);
+  c.handleSwipePointerMove({ ...start, type: "pointermove", cancelable: true, clientX: interruption === "vertical-scroll" ? 2 : 100,
+    clientY: interruption === "vertical-scroll" ? 100 : 2, preventDefault() { prevented = true; } });
+  if (interruption === "second-pointer") c.beginSwipePointer({ ...start, pointerId: 6, isPrimary: false }, element);
+  if (interruption === "lost-capture") c.finishSwipePointer({ ...start, type: "lostpointercapture", target: element }, true);
+  assert.equal(c.swipeDragState, null, "Interrupted drags release ownership");
+  assert.equal(prevented, interruption !== "vertical-scroll", "Scrolling stays native until the horizontal gesture locks");
+  c.finishSwipePointer({ ...start, type: "pointerup", clientX: 140 });
+  assert.equal(c.likedTrackHistory.length + c.dislikedTrackHistory.length, 0, "A late release cannot vote after cancellation");
+  c.beginSwipePointer({ ...start, pointerId: 7 }, element);
+  assert.equal(c.swipeDragState.pointerId, 7, "A fresh interaction starts immediately after cancellation");
   cases += 1;
 }
 console.log(`Swipe feedback liveness passed: ${cases} offline fault/race/ownership cases; no provider audio or network.`);

@@ -170,6 +170,16 @@ try {
   assert.equal(await page.locator(".web-swipe-exit-ghost, .web-swipe-reaction").count(), 0);
   report.checks.push("keyboard vote works, modified/repeated arrows do not vote, reduced motion creates no animated ghost");
 
+  for (const [id, key] of [["topSwipeLikeBtn", "Space"], ["topSwipePassBtn", "Enter"]]) {
+    const button = page.locator("#" + id);
+    await button.focus();
+    const priorKey = await page.evaluate(() => recommendationTrackKey(currentRecommendation));
+    await page.keyboard.press(key);
+    await page.waitForFunction(previous => recommendationTrackKey(currentRecommendation) !== previous && !swipeFeedbackBusy, priorKey);
+    assert.equal(await page.evaluate(() => document.activeElement.id), id, "A keyboard vote must leave the same button ready for the next recording");
+  }
+  report.checks.push("Space and Enter keep keyboard focus on the activated feedback button after the next track appears");
+
   await present(0, `${preview.baseUrl}/__swipe_cover/slow.svg`);
   await page.waitForFunction(() => topSwipeArtworkRequest?.status === "loading");
   await page.evaluate(() => { window.oldCoverTrack = currentRecommendation; });

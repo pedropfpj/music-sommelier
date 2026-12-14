@@ -84,6 +84,39 @@ await check('real verified direct recording with a manual embed retains its dire
  assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.artistFallbacks,0);assert.equal(boundaries.direct.length,1);
  assert.equal(boundaries.direct[0].source,directRow.preview_url);assert.equal(c.ownedTrackPreviewSource(track),directRow.preview_url);
 });
+await check('a failed automatic start offers a manual retry only for the same owned recording',async()=>{
+ const {c,boundaries}=renderer([directRow]),track=c.catalog[0];c.currentRecommendation=track;
+ c.startTrackPreviewPlayback=async()=>{throw Object.assign(new Error('Gesture required'),{name:'NotAllowedError'});};
+ let state='';
+ c.setPreviewPrimaryPlaybackState=value=>{state=value;c.previewPlayBtn.dataset.playbackState=value;c.previewPlayBtn.disabled=value==='loading';};
+ assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true}),false,'A retry button is not automatic playback');
+ assert.equal(state,'retry');assert.equal(c.previewPlayBtn.disabled,false);assert.equal(c.previewPlayBtn.classList.contains('hidden'),false);
+ assert.equal(c.ownedTrackPreviewSource(track,c.trackPreview),directRow.preview_url);
+ c.trackPreview.dataset.previewRenderToken='stale-render';c.showAutomaticDiscoveryPreviewFailure(track,true);
+ assert.equal(c.previewPlayBtn.classList.contains('hidden'),true,'A stale rendered source must not offer a retry');
+ assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.artistFallbacks,0);
+});
+await check('automatic previews with newly loaded data get one bounded startup extension',async()=>{
+ for (const scenario of ['no-progress','starts-in-extension','stalls-in-extension']) {
+  const {c}=renderer([directRow]),track=c.catalog[0],audio=c.trackPreview;
+  c.currentRecommendation=track;audio.readyState=0;
+  assert.ok(c.commitTrackPreviewSource(track,directRow.preview_url,c.recommendationPreviewRenderToken));
+  const generation=c.playbackGeneration;
+  c.activePlayback={type:'preview',trackKey:c.recommendationTrackKey(track),player:audio,generation,state:'loading'};
+  const deadlines=[],events=new Map();
+  c.window.setTimeout=(callback,ms)=>{deadlines.push({callback,ms});return deadlines.length;};
+  audio.addEventListener=(type,fn)=>events.set(type,fn);audio.removeEventListener=type=>events.delete(type);
+  const watch=c.watchDirectPreviewStart(audio,generation,{allowLoadGrace:true});
+  assert.equal(deadlines[0].ms,8000);
+  if(scenario!=='no-progress')audio.readyState=1;
+  deadlines[0].callback();
+  if(scenario==='no-progress'){assert.equal((await watch.promise).ok,false);assert.equal(deadlines.length,1);continue;}
+  assert.equal(deadlines[1].ms,4000);assert.equal(c.activePlayback.player,audio);
+  if(scenario==='starts-in-extension')events.get('playing')();else deadlines[1].callback();
+  assert.equal((await watch.promise).ok,scenario==='starts-in-extension');
+  assert.equal(deadlines.length,2,'A stalled transfer cannot keep extending the deadline');
+ }
+});
 await check('prewarmed key, stale source and failed prepared media never manufacture ready audio',()=>{
  const {c}=runtime(manualRows),track=c.catalog[0],key=c.recommendationTrackKey(track);c.prewarmedSwipeTrackKeys.add(key);
  assert.equal(c.trackHasAutomaticDiscoveryPreview(track),false);

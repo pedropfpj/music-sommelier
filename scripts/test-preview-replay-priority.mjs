@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {createAppRuntimeTestContext} from './app-runtime-test-harness.mjs';
 
 const ctx=createAppRuntimeTestContext();
+ctx.window.clearTimeout=clearTimeout;
 const calls=[];
 const node=()=>({textContent:'',dataset:{},classList:{add(){},remove(){},toggle(){}}});
 for(const name of ['previewPanel','previewStatus','trackPreview','listeningPrompt','previewPlayBtn'])ctx[name]=node();

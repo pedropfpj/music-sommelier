@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261213variety2";
+const SONIC_APP_BUILD_ID = "20261213swipe5";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10836,6 +10836,7 @@ let libraryRemovedTrackHistory = [];
 let pendingLocalLibraryTransfer = null;
 const PENDING_LIBRARY_TRANSFER_STORAGE_KEY = "sonic_search:pendingLibraryTransfer:v1";
 let swipeFeedbackBusy = false;
+let pendingSwipeAdvance = null;
 let swipeDragState = null;
 const swipeVisualMotions = new WeakMap();
 const swipeVisualGhosts = new Set();
@@ -22634,8 +22635,20 @@ function markAutomaticDiscoveryPreview(track) {
   return track;
 }
 
-function showAutomaticDiscoveryPreviewFailure(track) {
+function showAutomaticDiscoveryPreviewFailure(track, offerRetry = false) {
   if (track !== currentRecommendation) return;
+  const retrySource = ownedTrackPreviewSource(track, trackPreview);
+  if ((offerRetry || previewPlayBtn?.dataset.playbackState === "retry") &&
+      previewPlayBtn && trackPreview?.dataset.previewRenderToken === String(recommendationPreviewRenderToken) &&
+      (!activePlayback || activePlayback.type === "none") && retrySource &&
+      automaticDiscoveryPreviewCandidates(track).includes(normalizePreviewUrl(retrySource))) {
+    previewPlayBtn.classList.remove("hidden");
+    previewPlayBtn.dataset.retryReason ||= "automatic";
+    setPreviewPrimaryPlaybackState("retry");
+    setTrackPreviewVisualState("ready");
+    listeningPrompt?.classList.remove("hidden");
+    return;
+  }
   if (!activePlayback || activePlayback.type === "none" ||
       (activePlayback.type === "preview" && activePlayback.trackKey === recommendationTrackKey(track))) {
     stopAllActivePlayback({ reason: "automatic_preview_unavailable" });
@@ -27622,6 +27635,7 @@ const I18N = {
     previewFixedSources: "Abra um player para ouvir ({sources}).",
     previewSoundcloudInlineHint: "SoundCloud disponível no player abaixo. Toque no play do widget se o navegador bloquear autoplay.",
     previewSoundcloudSearchHint: "Não achei link embutível desta faixa no SoundCloud. A busca abre a fonte para você conferir.",
+    automaticPreviewRetry: "A prévia não iniciou automaticamente. Toque em Tentar novamente para ouvir esta faixa.",
     automaticPreviewUnavailable: "Esta prévia não iniciou. Tente outra faixa ou abra a fonte para ouvir manualmente.",
     previewArtistFallbackLoaded: "Prévia tocável do artista: {song} ({artist}). A recomendação continua sendo {original}.",
     previewYoutubeFallback: "Player do YouTube aberto. Se precisar, dê play no vídeo.",
@@ -28565,6 +28579,7 @@ const I18N = {
     previewFixedSources: "Open a player to listen ({sources}).",
     previewSoundcloudInlineHint: "SoundCloud is available in the player below. Tap the widget play button if the browser blocks autoplay.",
     previewSoundcloudSearchHint: "I did not find an embeddable SoundCloud link for this track. Search opens the source so you can check it.",
+    automaticPreviewRetry: "The preview didn’t start automatically. Select Try again to hear this track.",
     automaticPreviewUnavailable: "This preview did not start. Try another track or open its source to listen manually.",
     previewArtistFallbackLoaded: "Playable artist preview: {song} ({artist}). The recommendation is still {original}.",
     previewYoutubeFallback: "YouTube player open. Press play on the video if needed.",
@@ -29508,6 +29523,7 @@ const I18N = {
     previewFixedSources: "Abre un reproductor para escuchar ({sources}).",
     previewSoundcloudInlineHint: "SoundCloud está disponible en el player abajo. Toca play en el widget si el navegador bloquea autoplay.",
     previewSoundcloudSearchHint: "No encontré un enlace embebible de SoundCloud para esta pista. La búsqueda abre la fuente para verificar.",
+    automaticPreviewRetry: "La previa no se inició automáticamente. Pulsa Intentar de nuevo para escuchar esta pista.",
     automaticPreviewUnavailable: "Esta previa no se inició. Prueba otra pista o abre su fuente para escuchar manualmente.",
     previewArtistFallbackLoaded: "Preview reproducible del artista: {song} ({artist}). La recomendación sigue siendo {original}.",
     previewYoutubeFallback: "Reproductor de YouTube abierto. Pulsa reproducir en el vídeo si hace falta.",
@@ -32794,6 +32810,7 @@ function beginRecommendationSession(session) {
   firstRecommendationBusy = false;
   recommendationRunBusy = false;
   swipeFeedbackBusy = false;
+  pendingSwipeAdvance = null;
   fastFeedbackSwapToken += 1;
   fastSuggestionQueueRefreshToken += 1;
   previewRecoveryToken += 1;
@@ -34772,7 +34789,7 @@ function cancelDirectPreviewStartWatch() {
   directPreviewStartWatch?.finish({ ok: false, reason: "stale_playback" });
 }
 
-function watchDirectPreviewStart(audioEl, generation, { buffering = false, resumeAt = 0 } = {}) {
+function watchDirectPreviewStart(audioEl, generation, { buffering = false, resumeAt = 0, allowLoadGrace = false } = {}) {
   if (audioEl !== trackPreview) return null;
   if (directPreviewStartWatch?.generation === generation && directPreviewStartWatch.player === audioEl) {
     return directPreviewStartWatch;
@@ -34788,6 +34805,8 @@ function watchDirectPreviewStart(audioEl, generation, { buffering = false, resum
     audioEl.dataset.previewRenderToken === String(renderToken) &&
     trackKey === recommendationTrackKey(currentRecommendation) &&
     source === ownedTrackPreviewSource(currentRecommendation, audioEl);
+  const initialReadiness = audioEl.readyState;
+  let canExtend = allowLoadGrace && !buffering;
   let resolveStart;
   let settled = false;
   let timer = 0;
@@ -34820,9 +34839,15 @@ function watchDirectPreviewStart(audioEl, generation, { buffering = false, resum
   };
   audioEl.addEventListener("playing", onStarted);
   directPreviewStartWatch = watch;
-  timer = window.setTimeout(() => {
+  const checkDeadline = () => {
     watch.checkProgress();
     if (settled) return;
+    // Safari can receive metadata just as the start timer fires. Keep that transfer alive once.
+    if (canExtend && stillCurrent() && source && !audioEl.error && audioEl.readyState > initialReadiness) {
+      canExtend = false;
+      timer = window.setTimeout(checkDeadline, 4000);
+      return;
+    }
     watch.finish({ ok: false, reason: "preview_start_timeout" });
     if (!stillCurrent() || !source) return;
     // Cancel the old request before retrying the same recording and position.
@@ -34844,7 +34869,8 @@ function watchDirectPreviewStart(audioEl, generation, { buffering = false, resum
       previewKind: "direct_audio",
       reason
     });
-  }, DIRECT_PREVIEW_START_TIMEOUT_MS);
+  };
+  timer = window.setTimeout(checkDeadline, DIRECT_PREVIEW_START_TIMEOUT_MS);
   return watch;
 }
 
@@ -34870,10 +34896,11 @@ async function startTrackPreviewPlayback(audioEl = trackPreview, {
   if (!audioEl || (!userInitiated && !automatic)) {
     return { ok: false, reason: "playback_not_requested" };
   }
+  const playbackRenderToken = recommendationPreviewRenderToken;
+  const preparedSource = audioEl === trackPreview && trackPreviewElementMatchesTrack(currentRecommendation) &&
+    audioEl.dataset.previewRenderToken === String(playbackRenderToken) ? declaredMediaElementSource(audioEl) : "";
   const previewSource = String(
-    (audioEl === trackPreview
-      ? ownedTrackPreviewSource(currentRecommendation, audioEl)
-      : declaredMediaElementSource(audioEl) || audioEl.currentSrc) ||
+    (audioEl === trackPreview ? preparedSource : declaredMediaElementSource(audioEl) || audioEl.currentSrc) ||
     currentRecommendation?.previewUrl ||
     currentRecommendation?.artistPreviewFallback?.previewUrl ||
     ""
@@ -34887,16 +34914,23 @@ async function startTrackPreviewPlayback(audioEl = trackPreview, {
   if (userInitiated) prepareExplicitPreviewAudio();
 
   const playbackTrackKey = recommendationTrackKey(currentRecommendation);
-  const playbackRenderToken = recommendationPreviewRenderToken;
-  const generation = stopAllActivePlayback({ reason: "direct_preview_start" });
+  // The renderer already started loading this recording. Keep that request alive
+  // on WebKit, where currentSrc can still be the preceding card's URL.
+  const keepSource = automatic && !userInitiated && preparedSource === previewSource &&
+    previewSource === currentRecommendation?.previewUrl && !audioEl.error;
+  const generation = stopAllActivePlayback({ reason: "direct_preview_start", preserve: keepSource ? "preview" : "" });
   try {
-    audioEl.src = previewSource;
-    if (audioEl === trackPreview && playbackTrackKey) {
-      audioEl.dataset.previewTrackKey = playbackTrackKey;
-      audioEl.dataset.previewRenderToken = String(playbackRenderToken);
+    if (!keepSource) {
+      audioEl.src = previewSource;
+      if (audioEl === trackPreview && playbackTrackKey) {
+        audioEl.dataset.previewTrackKey = playbackTrackKey;
+        audioEl.dataset.previewRenderToken = String(playbackRenderToken);
+      }
+      audioEl.load();
+    } else {
+      delete audioEl.dataset.previewRetryPosition;
     }
-    audioEl.load();
-    audioEl.currentTime = resumeAt;
+    if (audioEl.currentTime !== resumeAt) audioEl.currentTime = resumeAt;
   } catch (_err) {
     // The play attempt below will expose the actual media error.
   }
@@ -34909,7 +34943,7 @@ async function startTrackPreviewPlayback(audioEl = trackPreview, {
   });
   syncPreviewAudioState();
 
-  const startWatch = watchDirectPreviewStart(audioEl, generation, { resumeAt });
+  const startWatch = watchDirectPreviewStart(audioEl, generation, { resumeAt, allowLoadGrace: automatic });
   try {
     const playing = Promise.resolve(audioEl.play()).then(() => ({ ok: true, generation }));
     const started = await (startWatch ? Promise.race([playing, startWatch.promise]) : playing);
@@ -37788,6 +37822,7 @@ function setActiveAppTab(tabName = "discover", options = {}) {
     renderLibrarySyncStatus();
   }
   if (safeTab === "profile") {
+    renderProfileArtistRecommendations();
     renderWeeklyHighlights();
     void refreshWeeklyHighlightsReminder();
     scheduleMusicalSpiritRefresh({ force: true });
@@ -41616,9 +41651,10 @@ function setPreviewPrimaryPlaybackState(state = "ready") {
       : normalized === "retry"
         ? sonicTinyCopy("Tentar novamente", "Try again", "Intentar de nuevo")
         : sonicTinyCopy("Ouvir faixa", "Listen to track", "Escuchar tema");
-  if (normalized === "retry") updateDirectPreviewStatus(previewPlayBtn.dataset.retryReason === "buffer"
-    ? "previewBufferTimedOut" : "previewStartTimedOut");
-  else delete previewPlayBtn.dataset.retryReason;
+  if (normalized === "retry") {
+    const retryStatus = { buffer: "previewBufferTimedOut", automatic: "automaticPreviewRetry" };
+    updateDirectPreviewStatus(retryStatus[previewPlayBtn.dataset.retryReason] || "previewStartTimedOut");
+  } else delete previewPlayBtn.dataset.retryReason;
   if (normalized === "loading" && activePlayback?.state === "buffering") updateDirectPreviewStatus("previewBuffering");
   if (discoverTrendsTrackDetails.has(currentRecommendation) || discoverTrendsPreviewCredit?.hidden === false) syncDiscoverTrendsPlayback();
 }
@@ -41718,7 +41754,15 @@ function stopPlaybackForFeedbackTransition(reason = "feedback_transition") {
 function resetEmbeddedPreviewFrame(frame) {
   if (!frame) return frame;
   try {
+    if (!frame.hasAttribute("src") && !frame.hasAttribute("srcdoc")) {
+      const doc = frame.contentDocument;
+      // A provider can navigate the iframe without updating its src attribute.
+      if (!frame.contentWindow || (doc?.URL === "about:blank" && !doc.head?.firstChild && !doc.body?.firstChild)) return frame;
+    }
+  } catch (_err) {}
+  try {
     // Navigating first forces WebKit to tear down its remote media document.
+    frame.removeAttribute?.("srcdoc");
     frame.setAttribute?.("src", "about:blank");
   } catch (_err) {}
   try {
@@ -41726,6 +41770,7 @@ function resetEmbeddedPreviewFrame(frame) {
     if (parent && typeof frame.cloneNode === "function" && typeof parent.replaceChild === "function") {
       const replacement = frame.cloneNode(false);
       replacement.removeAttribute?.("src");
+      replacement.removeAttribute?.("srcdoc");
       parent.replaceChild(replacement, frame);
       return replacement;
     }
@@ -57395,6 +57440,7 @@ function markRecommendationPresented(track) {
 
 function registerRecommendationDelivery(track, prefs) {
   if (!track || !prefs || !isTrackEligibleForRecommendation(track)) return;
+  if (!swipeFeedbackBusy) pendingSwipeAdvance = null;
   const decisionDiagnostics = recommendationDecisionDiagnostics(track, prefs);
   recordDailyMusicAction(track, "discovery");
   markRecommendationPresented(track);
@@ -57978,6 +58024,17 @@ function releaseSwipePointerState() {
   try { state.element.releasePointerCapture?.(state.pointerId); } catch (_) {}
 }
 
+function animateSwipeAfterPaint(element, frames, options) {
+  const motion = element.animate(frames, options);
+  if (document.visibilityState === "hidden" || !window.requestAnimationFrame) return motion;
+  // Let the initial card paint before starting the clock. Selection and audio still run in the gesture.
+  motion.pause();
+  window.requestAnimationFrame(() => window.requestAnimationFrame(() => {
+    if (motion.playState === "paused") motion.play();
+  }));
+  return motion;
+}
+
 function animateTopSwipeEntry(track) {
   if (!track || !topSwipeCard || !isWebVisualRefreshEnabled() ||
       window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches ||
@@ -57985,7 +58042,7 @@ function animateTopSwipeEntry(track) {
   cancelSwipeVisualMotion(topSwipeCard);
   let motion;
   try {
-    motion = topSwipeCard.animate([
+    motion = animateSwipeAfterPaint(topSwipeCard, [
       { transform: "translateY(12px) scale(.985)", opacity: 0.35 },
       { transform: "translateY(0) scale(1)", opacity: 1 }
     ], { duration: 190, easing: "cubic-bezier(.2,.8,.3,1)" });
@@ -58027,7 +58084,7 @@ function animateTopSwipeExit(direction) {
   const sign = direction === "like" ? 1 : -1;
   let animation;
   try {
-    animation = ghost.animate([
+    animation = animateSwipeAfterPaint(ghost, [
       { transform: ghost.style.transform || "none", opacity: 1 },
       { transform: `translateX(${sign * Math.max(element.offsetWidth + 64, 320)}px) rotate(${sign * 7}deg) scale(.98)`, opacity: 0 }
     ], { duration: 230, easing: "cubic-bezier(.3,.05,.5,.8)", fill: "forwards" });
@@ -58051,7 +58108,7 @@ function animateTopSwipeExit(direction) {
   svg.appendChild(path); reaction.appendChild(svg); host.appendChild(reaction);
   let reward;
   try {
-    reward = reaction.animate([
+    reward = animateSwipeAfterPaint(reaction, [
       { opacity: 0, transform: "translate(-50%,-35%) scale(.7)" },
       { opacity: 1, transform: "translate(-50%,-50%) scale(1)", offset: 0.35 },
       { opacity: 0, transform: "translate(-50%,-70%) scale(.94)" }
@@ -60088,11 +60145,8 @@ async function likeCurrentTrackFromSwipe(triggerEl = swipeLikeBtn) {
   runSwipeFeedbackUiEffect(() => { followupOptions.celebrate = shouldCelebrateSpiritUnlockOnSongs(); });
   pendingQuickKnownAdvance = null;
   runSwipeFeedbackUiEffect(() => syncQuickKnownDecision(null));
-  const generated = await advanceAfterSwipeFeedback({
-    likedTrack,
-    message: nextMessage,
-    positive: true
-  });
+  pendingSwipeAdvance = { likedTrack, message: nextMessage, positive: true };
+  const generated = await advanceAfterSwipeFeedback(pendingSwipeAdvance);
   if (!recommendationSessionIsCurrent(feedbackGeneration)) return false;
   runSwipeFeedbackUiEffect(() => schedulePostBootIdleTask(() => {
     if (!recommendationSessionIsCurrent(feedbackGeneration)) return;
@@ -60119,13 +60173,14 @@ async function passCurrentTrackFromSwipe(triggerEl = swipePassBtn) {
   ); });
   pendingQuickKnownAdvance = null;
   runSwipeFeedbackUiEffect(() => syncQuickKnownDecision(null));
-  const generated = await advanceAfterSwipeFeedback({
+  pendingSwipeAdvance = {
     likedTrack: rejectedTrack,
     avoidArtistName: feedbackReason === "taste_mismatch" ? rejectedTrack.artist || "" : "",
     message: reasonMessage,
     positive: false,
     feedbackReason
-  });
+  };
+  const generated = await advanceAfterSwipeFeedback(pendingSwipeAdvance);
   if (!recommendationSessionIsCurrent(feedbackGeneration)) return false;
   runSwipeFeedbackUiEffect(() => playUiSfx("dislike"));
   if (generated) runSwipeFeedbackUiEffect(() => showToast(t("toastSwapped")));
@@ -60159,7 +60214,7 @@ function runSwipeFeedbackUiEffect(effect) {
   }
 }
 
-async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard) {
+async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard, { restoreRejectedGesture = false } = {}) {
   let ownsFeedback = false;
   let animatedEl = null;
   let generation = recommendationSessionGeneration;
@@ -60171,7 +60226,11 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard) {
     animatedEl = swipeAnimationElement(triggerEl);
     if (!["like", "pass"].includes(direction) || swipeFeedbackBusy || recommendationRunBusy || firstRecommendationBusy ||
         !currentRecommendation || !animatedEl || discoverTrendsTrackDetails.has(currentRecommendation)) return false;
-    if (direction === "like" && !consumeDailyLike()) return false;
+    // A failed advance can leave the voted card on screen. Retry its selection
+    // without charging another like or applying another training signal.
+    const retry = pendingSwipeAdvance?.likedTrack === currentRecommendation ? pendingSwipeAdvance : null;
+    if (retry) direction = retry.positive ? "like" : "pass";
+    else if (direction === "like" && !consumeDailyLike()) return false;
     generation = recommendationSessionGeneration;
     previousTrack = currentRecommendation;
     previousTrackKey = recommendationTrackKey(previousTrack);
@@ -60201,9 +60260,11 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard) {
     const commitDelay = direction === "pass" ? SWIPE_PASS_COMMIT_DELAY_MS : SWIPE_LIKE_COMMIT_DELAY_MS;
     if (commitDelay > 0) await waitMs(commitDelay);
     if (!recommendationSessionIsCurrent(generation) || previousTrack !== currentRecommendation) return false;
-    const generated = direction === "like"
-      ? await likeCurrentTrackFromSwipe(triggerEl)
-      : await passCurrentTrackFromSwipe(triggerEl);
+    let generated;
+    if (retry) generated = await advanceAfterSwipeFeedback(retry);
+    else if (direction === "like") generated = await likeCurrentTrackFromSwipe(triggerEl);
+    else generated = await passCurrentTrackFromSwipe(triggerEl);
+    if (generated && recommendationSessionIsCurrent(generation)) pendingSwipeAdvance = null;
     if (recommendationSessionIsCurrent(generation) && !generated &&
         (!currentRecommendation || recommendationTrackKey(currentRecommendation) === previousTrackKey) && currentActiveAppTabName() === startedTab) {
       runSwipeFeedbackUiEffect(() => showFirstRecommendationFailureSafely(generation));
@@ -60222,7 +60283,11 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard) {
     }
     return false;
   } finally {
+    if (!ownsFeedback && restoreRejectedGesture && !swipeFeedbackBusy) {
+      runSwipeFeedbackUiEffect(() => returnSwipeElementToCenter(triggerEl));
+    }
     if (ownsFeedback && recommendationSessionIsCurrent(generation)) {
+      if (currentRecommendation !== previousTrack) pendingSwipeAdvance = null;
       // Release critical state before any renderer, animation or diagnostics.
       swipeFeedbackBusy = false;
       runSwipeFeedbackUiEffect(() => releaseSwipePointerState());
@@ -60269,7 +60334,7 @@ function finishSwipePointer(event, canceled = false) {
   const stillCurrent = state.track === currentRecommendation && recommendationSessionIsCurrent(state.generation) &&
     state.tab === currentActiveAppTabName();
   if (!canceled && state.locked && stillCurrent && decision.shouldCommit) {
-    void completeSwipeFeedback(decision.direction, element);
+    void completeSwipeFeedback(decision.direction, element, { restoreRejectedGesture: true });
     return;
   }
   returnSwipeElementToCenter(element);
@@ -60314,7 +60379,7 @@ function handleSwipeKeyboard(event, element) {
   const direction = event.key === "ArrowRight" ? "like" : "pass";
   const width = swipeThresholds(element).width;
   setSwipeDragVisual((direction === "like" ? 1 : -1) * Math.min(140, width * 0.3), element);
-  void completeSwipeFeedback(direction, element);
+  void completeSwipeFeedback(direction, element, { restoreRejectedGesture: true });
 }
 
 function shouldIgnoreSwipePointerStart(event) {
@@ -60326,7 +60391,7 @@ function shouldIgnoreSwipePointerStart(event) {
 }
 
 function beginSwipePointer(event, element) {
-  if (!element || !currentRecommendation || swipeFeedbackBusy || discoverTrendsTrackDetails.has(currentRecommendation)) return;
+  if (!element || !currentRecommendation || swipeFeedbackBusy || recommendationRunBusy || firstRecommendationBusy || discoverTrendsTrackDetails.has(currentRecommendation)) return;
   if (swipeDragState && swipeDragState.pointerId !== event.pointerId) { finishSwipePointer(null, true); return; }
   if (event.isPrimary === false) return;
   if (typeof event.button === "number" && event.button > 0) return;
@@ -60603,7 +60668,7 @@ async function renderPreview(track, options = {}) {
     const exactSource = candidates.includes(normalizePreviewUrl(ownedTrackPreviewSource(track, trackPreview)));
     if (!stillCurrent) return false;
     if (!exactSource || (shouldAutoplay && !started)) {
-      showAutomaticDiscoveryPreviewFailure(track);
+      showAutomaticDiscoveryPreviewFailure(track, exactSource && shouldAutoplay && !started);
       return false;
     }
     renderTrackCardSignals(track, lastPrefs || {});
@@ -62600,6 +62665,7 @@ function profileArtistRecommendationReason(candidate = {}) {
 
 function renderProfileArtistRecommendations() {
   if (!profileArtistRecommendationsCard || !profileArtistRecommendationsList) return;
+  if (currentActiveAppTabName() !== "profile" || appContent?.classList.contains("hidden")) return;
   const { signalCount, targetStyles, recommendations } = pickProfileArtistRecommendations();
   const ready = signalCount >= PROFILE_ARTIST_RECOMMENDATION_MIN_SIGNALS && recommendations.length > 0;
 
@@ -70882,21 +70948,24 @@ bind(noveltyNotYetBtn, "click", async () => {
   }
 });
 
-bind(swipeLikeBtn, "click", () => {
-  void completeSwipeFeedback("like", swipeLikeBtn);
-});
-
-bind(swipePassBtn, "click", () => {
-  void completeSwipeFeedback("pass", swipePassBtn);
-});
-
-bind(topSwipeLikeBtn, "click", () => {
-  void completeSwipeFeedback("like", topSwipeCard);
-});
-
-bind(topSwipePassBtn, "click", () => {
-  void completeSwipeFeedback("pass", topSwipeCard);
-});
+for (const [button, direction, trigger] of [
+  [swipeLikeBtn, "like", swipeLikeBtn],
+  [swipePassBtn, "pass", swipePassBtn],
+  [topSwipeLikeBtn, "like", topSwipeCard],
+  [topSwipePassBtn, "pass", topSwipeCard]
+]) {
+  bind(button, "click", async event => {
+    const retainFocus = event.detail === 0 && document.activeElement === button;
+    const generation = recommendationSessionGeneration;
+    const tab = currentActiveAppTabName();
+    await completeSwipeFeedback(direction, trigger);
+    // Disabling a focused button during feedback can leave keyboard users on the page body.
+    if (retainFocus && !button.disabled && recommendationSessionIsCurrent(generation) &&
+        currentActiveAppTabName() === tab && document.activeElement === document.body && document.hasFocus()) {
+      button.focus({ preventScroll: true });
+    }
+  });
+}
 
 bind(topSwipeSurpriseBtn, "click", async () => {
   await runPrimaryRecommendationAction();

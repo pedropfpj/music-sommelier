@@ -289,8 +289,12 @@ function createPreviewHarness() {
   const audio = {
     dataset: {},
     currentSrc: "https://audio.example/stale-previous.m4a",
-    src: "https://audio.example/fixture.m4a",
+    source: "https://audio.example/fixture.m4a",
+    srcAssignments: 0,
+    get src() { return this.source; },
+    set src(url) { this.source = url; this.srcAssignments += 1; },
     currentTime: 8,
+    loadCalls: 0,
     playCalls: 0,
     pauseCalls: 0,
     getAttribute() { return this.src; },
@@ -299,7 +303,8 @@ function createPreviewHarness() {
       listeners.get(type).add(listener);
     },
     removeEventListener(type, listener) { listeners.get(type)?.delete(listener); },
-    load() {},
+    removeAttribute(name) { if (name === "src") this.source = ""; },
+    load() { this.loadCalls += 1; },
     pause() { this.pauseCalls += 1; },
     play() {
       this.playCalls += 1;
@@ -313,7 +318,9 @@ function createPreviewHarness() {
     currentRecommendation: { artist: "Fixture", song: "Track", previewUrl: audio.src },
     recommendationPreviewRenderToken: 1,
     recommendationTrackKey: () => "fixture::track",
-    trackPreviewElementMatchesTrack: () => true,
+    trackPreviewElementMatchesTrack: () => audio.dataset.previewTrackKey === "fixture::track",
+    isReviewedCatalogSource: () => false,
+    reviewedExactAppleProof: () => null,
     audioEnabled: false,
     audioUnavailable: false,
     audioVolume: 0.35,
@@ -336,8 +343,11 @@ function createPreviewHarness() {
     ${extractFunction("ownedTrackPreviewSource")}
     ${extractFunction("syncPreviewAudioState")}
     ${extractFunction("prepareExplicitPreviewAudio")}
-    function stopAllActivePlayback() {
+    ${extractFunction("resetTrackPreviewElement")}
+    ${extractFunction("commitTrackPreviewSource")}
+    function stopAllActivePlayback({ preserve } = {}) {
       cancelDirectPreviewStartWatch();
+      if (preserve !== "preview") resetTrackPreviewElement(trackPreview);
       playbackGeneration += 1;
       setActivePlayback({ type: "none", generation: playbackGeneration, state: "stopped" });
       return playbackGeneration;
@@ -345,6 +355,35 @@ function createPreviewHarness() {
     ${extractFunction("startTrackPreviewPlayback")}
   `, context);
   return { context, audio, playResolvers, listeners };
+}
+
+async function testPreparedDirectSourceIsRetained() {
+  for (const scenario of ["prepared", "manual", "stale token", "wrong owner", "media error"]) {
+    const { context, audio, playResolvers } = createPreviewHarness();
+    const track = context.currentRecommendation;
+    assert.equal(context.commitTrackPreviewSource(track, track.previewUrl, context.recommendationPreviewRenderToken), true);
+    const loads = audio.loadCalls, assignments = audio.srcAssignments, pauses = audio.pauseCalls;
+    if (scenario === "stale token") {
+      audio.dataset.previewRenderToken = "0";
+      track.previewUrl = "https://audio.example/new-edition.m4a";
+    }
+    if (scenario === "wrong owner") audio.dataset.previewTrackKey = "previous::card";
+    if (scenario === "media error") audio.error = { code: 2 };
+    const manual = scenario === "manual";
+    const attempt = context.startTrackPreviewPlayback(audio, { automatic: !manual, userInitiated: manual, resumeAt: manual ? 2.5 : 0 });
+    if (scenario === "prepared") {
+      assert.equal(audio.loadCalls, loads, scenario + ": the committed request must keep loading");
+      assert.equal(audio.srcAssignments, assignments, scenario + ": reassigning src also restarts the request");
+      assert.equal(audio.pauseCalls, pauses, scenario + ": starting playback must preserve this element");
+    } else {
+      assert.ok(audio.loadCalls > loads && audio.srcAssignments > assignments, scenario + ": the source must be loaded again");
+    }
+    assert.equal(audio.src, track.previewUrl, scenario + ": never start the preceding currentSrc");
+    assert.equal(audio.currentTime, manual ? 2.5 : 0);
+    assert.equal(audio.playCalls, 1);
+    playResolvers[0].resolve();
+    assert.equal((await attempt).ok, true);
+  }
 }
 
 async function testLateDirectPlayCannotPauseNewPlayback() {
@@ -442,6 +481,7 @@ const tests = [
   ["all source transitions keep one active authority", testEveryTransitionKeepsOneAuthority],
   ["negative feedback invalidates rejected preview work", testNegativeFeedbackInvalidatesRejectedPreviewWork],
   ["automatic playback works and rapid requests stay singular", testAutomaticPlaybackAndRapidRequests],
+  ["automatic playback keeps its prepared source and manual retries reload it", testPreparedDirectSourceIsRetained],
   ["late direct play success cannot pause the current recording", testLateDirectPlayCannotPauseNewPlayback],
   ["stale SoundCloud READY callback cannot restart playback", testStaleSoundCloudReadyCannotPlay]
 ];

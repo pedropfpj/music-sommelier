@@ -138,9 +138,17 @@ try {
     if (spec.multitouch) await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [touch(point.x + spec.dx, point.y + 3), touch(point.x + 65, point.y + 15, 1)] });
     await cdp.send("Input.dispatchTouchEvent", { type: spec.cancel ? "touchCancel" : "touchEnd", touchPoints: [] });
     if (spec.commit) await page.waitForFunction(key => recommendationTrackKey(currentRecommendation) !== key && !swipeFeedbackBusy, before.key, { timeout: 20000 });
-    await page.waitForTimeout(550);
+    // Animation completion is frame-driven; a delayed rendering task can outlive a fixed timer.
+    const cleanupStartedAt = performance.now();
+    await page.waitForFunction(() => {
+      if (document.querySelector(".web-swipe-exit-ghost, .web-swipe-reaction") || swipeDragState) return false;
+      const style = getComputedStyle(topSwipeCard);
+      const matrix = new DOMMatrixReadOnly(style.transform === "none" ? undefined : style.transform);
+      return Number(style.opacity) === 1 && Math.abs(matrix.m41) < 0.1 && Math.abs(matrix.m42) < 0.1;
+    }, null, { timeout: 3000 });
+    const cleanupWaitMs = Math.round(performance.now() - cleanupStartedAt);
     const after = await state(), events = await page.evaluate(start => window.__touchCaptureEvents.slice(start), start);
-    report.cases.push({ ...spec, point, before, during, after, events });
+    report.cases.push({ ...spec, point, before, during, after, events, cleanupWaitMs });
     assert.ok(events.length && events.every(event => event.trusted && event.pointerType === "touch"), `${spec.name}: only trusted touch input counts`);
     assert.equal(after.busy, false); assert.equal(after.drag, false); assert.equal(after.awaiting, false); assert.equal(after.ghosts, 0);
     assert.equal(after.likeDisabled, false); assert.equal(after.passDisabled, false);

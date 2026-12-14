@@ -146,6 +146,38 @@ try {
   await page.evaluate(() => socialStoreSession(null));
   assert.equal(await root.locator('[data-profile-content]').isVisible(), false);
   assert.equal(await root.locator('[data-profile-login-panel]').isVisible(), true);
+  const artistRanking = await page.evaluate(() => {
+    setActiveAppTab('discover');
+    const originalPick = pickProfileArtistRecommendations;
+    const calls = [];
+    pickProfileArtistRecommendations = () => {
+      calls.push(currentAuthUser.username);
+      return originalPick();
+    };
+    try {
+      activateUserSession({ mode: 'test', username: 'Ranking A' });
+      userStats.likedSongs = PROFILE_ARTIST_RECOMMENDATION_MIN_SIGNALS;
+      adaptiveModel.likedStyles.set('idm', 4);
+      updateStats();
+      const hiddenCalls = calls.length;
+      setActiveAppTab('profile');
+      const artistsForA = profileArtistRecommendationsList.children.length;
+      updateStats();
+      setActiveAppTab('discover');
+      activateUserSession({ mode: 'test', username: 'Ranking B' });
+      updateStats();
+      const beforeReopen = calls.slice();
+      setActiveAppTab('profile');
+      return { hiddenCalls, artistsForA, beforeReopen, calls, artistsForB: profileArtistRecommendationsList.children.length };
+    } finally {
+      pickProfileArtistRecommendations = originalPick;
+    }
+  });
+  assert.equal(artistRanking.hiddenCalls, 0, 'Updating Discover must skip profile artist ranking');
+  assert.ok(artistRanking.artistsForA > 0, 'Opening Profile must show recommendations for available taste signals');
+  assert.deepEqual(artistRanking.beforeReopen, ['Ranking A', 'Ranking A'], 'Opening Profile and updating it while visible must each refresh its ranking');
+  assert.deepEqual(artistRanking.calls, ['Ranking A', 'Ranking A', 'Ranking B'], 'Reopening Profile must rank artists from the current session');
+  assert.equal(artistRanking.artistsForB, 0, 'A new account must not inherit the previous recommendation list');
   assert.deepEqual(errors, []);
   const demo = await browser.newPage(); let previewProfileRequests = 0;
   await demo.route('**/api/**', route => {
