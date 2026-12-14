@@ -1,6 +1,6 @@
 {
   "kind": "iphone-interface-release",
-  "visualVersion": "20261214iphone2",
+  "visualVersion": "20261214iphone3",
   "baseCommit": "4d314fc96f8748eeb3a9647f27ef983324f9827f",
   "createdAt": "2026-12-14T04:41:42.505097+00:00",
   "ui": {
@@ -37,7 +37,8 @@
         "width": 844,
         "height": 390
       }
-    ]
+    ],
+    "visualVersionTested": "20261214iphone2"
   },
   "multilingual": {
     "file": ".vercel/iphone-ui-20261214/multilingual-final-fixed/webkit/checks.json",
@@ -48,12 +49,13 @@
       "pt",
       "en",
       "es"
-    ]
+    ],
+    "visualVersionTested": "20261214iphone2"
   },
   "assets": {
-    "index.html": "d18870868e7e26e8552ff4f83a555477448f7cd52442379bd98859e1d71560db",
-    "web-visual-refresh.css": "d263a643b8af05d24eb538605a5b019cdaf4c24299a1d37452cb8e06917a6369",
-    "web-visual-refresh.js": "a6666b65d7a2d3b42a74930b309404dfbb8a2d81b967a469b4fbb22b15ddca69",
+    "index.html": "6f5c8dff03724a8ab442a4dab28c0f949e8d8af56df8e03e8e18140ba3f81343",
+    "web-visual-refresh.css": "8e2db526bf543d311be4f7cbd2beb65e9b4d9719dc2491a77259811ce3bccf7b",
+    "web-visual-refresh.js": "3edc237f305164d00cfd8a62278eb675fe6b2668d81b081f53715e2a43fdb75f",
     "app.js": "96a5ff1fca6115b5c69257b81ff9a6dbe53fc1e7fc4fd7924cc89f608489234b",
     "app.min.js": "c0a85aab6340dd46adc29ec43d5c1e5182517214cb8c818fd7b07ce1b135e055",
     "web-swipe.css": "8da0b7a81a46212e86e527bcb0336117caf27add4d83e55bad392a78a92e5ae7",
@@ -61,11 +63,118 @@
     "catalog-runtime.min.js": "bd37e6922f31553f309b93d6b0a30f12edd1c53aa72e8ae977f1e8aa8e3aa164",
     "data/runtime-catalog-v1/manifest.json": "e107d9ba7bbe6b8dabfcf661229e2e2d58261ac5157592ec5cecc91e9dce80fb"
   },
-  "publication": "pending_card_layout_fix",
-  "nativeSafari": "pending_after_card_layout_fix",
+  "publication": {
+    "codeCommit": "8cdca888919d36f54934fef75ad2a7c332d02401",
+    "origin": "https://sonicsearch.app",
+    "deployment": "dpl_3aPLKQkMokCM95BQGdz255XkdaVt",
+    "state": "READY",
+    "publicAssetsMatched": 9,
+    "publicAssets": {
+      "file": ".vercel/iphone-ui-20261214/published-assets-iphone3.json",
+      "sha256": "8783e90854dda1f43b3ef54a63974c2a5e9ea496a6051b43834ffc54af07d0ba"
+    },
+    "deploymentReceipt": {
+      "file": ".vercel/iphone-ui-20261214/vercel-ready-iphone3.json",
+      "sha256": "a8076f4fb26b9baa71c32bfbb9ea128e820670d7804f111b5dc9a0300c7ea981"
+    }
+  },
+  "nativeSafari": {
+    "visualVersionTested": "20261214iphone2",
+    "codeCommit": "e5bd9a29d3953e67a8884ed19d12da8ec77ca831",
+    "device": "iPhone17 iOS26.5 Simulator",
+    "physicalDevice": false,
+    "xctestExitCode": 0,
+    "strictOfflineParserPassed": false,
+    "strictOfflineParserErrors": [
+      "Controls invalid at5",
+      "Controls invalid at15"
+    ],
+    "completedDecisions": 20,
+    "confirmedPostFeedbackAudioUi": 20,
+    "currentCards": 21,
+    "uniqueArtistTitlePairs": 21,
+    "uniqueFullDisplayArtistCredits": 21,
+    "drags": 10,
+    "buttonTaps": 10,
+    "initialAudioCounted": 0,
+    "excludedPriorPresentations": 99,
+    "historyReset": false,
+    "extraPlayAfterFeedback": false,
+    "wholeControlBoundsObservations": 41,
+    "minimumNavigationClearance": 43,
+    "cardHeight": 370,
+    "cardPositionDrift": 0,
+    "earlyLikeHittableFalseSteps": [
+      5,
+      15
+    ],
+    "laterHittableAssertionsPassed": true,
+    "log": {
+      "file": ".vercel/iphone-ui-20261214/native-feedback-final/native-feedback.log",
+      "sha256": "a802a49c577e0af938435af8b924b308ac32fb96651140dba79feebdeeab0fa8"
+    },
+    "process": {
+      "file": ".vercel/iphone-ui-20261214/native-feedback-final/native-feedback-process.json",
+      "sha256": "4dad27d2dfcbc55739bd2cc9b450269bfa418012dda3dbd2f91d18fc84e5fa22"
+    },
+    "strictParser": {
+      "file": ".vercel/iphone-ui-20261214/native-feedback-final/native-feedback-parsed.json",
+      "sha256": "670a5ac7bc0b1b0daaaadbbbb95865b9fb2f009dd52b33ac48ec00a6ca9c3119"
+    },
+    "interpretation": "Actual20-step XCTest passed, but its earlier passive like-hit samples at5/15 were false before later native assertions recovered. Preserve strict parser failure separately; do not relabel as a fully green run. Toast visual overlap was reproduced separately; native flag causality is unproven.",
+    "focusedVisual3Followup": {
+      "visualVersionTested": "20261214iphone3",
+      "codeCommit": "8cdca888919d36f54934fef75ad2a7c332d02401",
+      "passed": true,
+      "xctestExitCode": 0,
+      "completedPositiveReactions": 5,
+      "confirmedPostFeedbackAudioUi": 5,
+      "initialAudioCounted": 0,
+      "currentCards": 6,
+      "uniqueArtistTitlePairs": 6,
+      "uniqueFullDisplayArtistCredits": 6,
+      "excludedPriorPresentations": 120,
+      "drags": 3,
+      "coverDrags": 2,
+      "titleDrags": 1,
+      "buttonTaps": 2,
+      "earlyAndLateHittableBooleansTrue": 20,
+      "wholeControlBoundsObservations": 11,
+      "minimumNavigationClearance": 43,
+      "cardHeight": 370,
+      "cardPositionDrift": 0,
+      "historyReset": false,
+      "extraPlayAfterFeedback": false,
+      "normalNativeReloadCount": 1,
+      "source": {
+        "file": ".vercel/iphone-ui-20261214/native-toast-final/Sources/SonicSafariNativeUITests.swift",
+        "sha256": "54de800945da268863c8c263c964cecd2ca567f3506a181ef3ea96797dcee4b2"
+      },
+      "log": {
+        "file": ".vercel/iphone-ui-20261214/native-toast-final/native-toast.log",
+        "sha256": "0db20e9dec63ad6fb79f920fa43f0c3ff0d498d280366ce0f3d4de069146bb51"
+      },
+      "process": {
+        "file": ".vercel/iphone-ui-20261214/native-toast-final/native-toast-process.json",
+        "sha256": "e9cf5260c11052c926d81faff883e894470f047baaf7f81f06dd2d5a0fb88a7d"
+      },
+      "validation": {
+        "file": ".vercel/iphone-ui-20261214/native-toast-final/focused-validation.json",
+        "sha256": "1cd23d6d43bc18e59600ee6a74517e4a96716dc6d4e09527a6c389f0b13a77d5"
+      },
+      "limitation": "Separate focused5-like scenario after toast placement fix, not a replacement or reclassification of old20 strict-parser failure; no causal native occlusion/FPS/physical-device claim."
+    },
+    "limits": [
+      "Native UI Pausar/Tocando plus elapsed advancing>=1s is not PCM/currentSrc/recordingID evidence.",
+      "Full display artist credits do not resolve aliases or collaboration participants.",
+      "No measured frame pacing, physical iPhone or Instagram in-app browser test."
+    ]
+  },
   "limits": [
-    "UI fixtures use offline providers, not audio evidence.",
-    "iOS Simulator test will be separate; no physical device or Instagram in-app browser claim."
+    "UI fixtures block providers and are not real audio evidence.",
+    "Only simulator Safari has native interaction evidence; no physical iPhone or Instagram claim.",
+    "The20-step XCTest pass and its2early false native-hit samples remain separate from the passing focused5-like visual3 followup.",
+    "The full synthetic motion suite is not green; do not claim perfect animation or measured FPS."
   ],
   "priorFailedUiReceiptsPreserved": [
     ".vercel/iphone-ui-20261214/ui-firstpass/checks.json",
@@ -73,7 +182,7 @@
     ".vercel/iphone-ui-20261214/ui-release/checks.json",
     ".vercel/iphone-ui-20261214/ui-final-candidate/checks.json"
   ],
-  "updatedAt": "2026-12-14T04:56:16.537059+00:00",
+  "updatedAt": "2026-12-14T05:41:22.248183+00:00",
   "longCardRegression": {
     "file": ".vercel/iphone-ui-20261214/long-card-final/checks.json",
     "sha256": "61d4fbb10acbb90eb50a632b164835108b16517d7069f85a212580888ae56636",
@@ -87,7 +196,8 @@
       "cardTop": 256,
       "navTop": 707,
       "minimumWholeVoteClearance": 4
-    }
+    },
+    "visualVersionTested": "20261214iphone2"
   },
   "nativeFirstPass": {
     "visualVersion": "20261214iphone1",
@@ -106,5 +216,80 @@
       "sha256": "e2df676204d7a81ed891da7456f7ecd8c2a3c1c7593c0210dfb42461ac6beb56"
     },
     "preserved": true
+  },
+  "toastRegression": {
+    "visualVersionTested": "20261214iphone3",
+    "cases": 24,
+    "engines": [
+      "webkit",
+      "chromium"
+    ],
+    "sizes": [
+      [
+        402,
+        716
+      ],
+      [
+        390,
+        744
+      ],
+      [
+        320,
+        568
+      ]
+    ],
+    "syntheticTextPresentationOnly": true,
+    "externalProviders": "blocked",
+    "baselineVisibleOverlapCases": 16,
+    "finalOverlapCases": 0,
+    "visibleTargetsStillHit": 40,
+    "targetDimensionsAtLeast44": 72,
+    "maxToastHeight": 51.1875,
+    "passed": true,
+    "final": {
+      "file": ".vercel/iphone-ui-20261214/toast-after-2026-12-14T05-32-18.950Z/checks.json",
+      "sha256": "07319ea215dd8f848180120f657382159e0a105143583f4e2f8eae07809a3f46"
+    },
+    "review": {
+      "file": ".vercel/iphone-ui-20261214/toast-regression-final-review.json",
+      "sha256": "c3fa2d85abcc3947ab4b72830bb5828229647b47d33c1a900a88107e1385b4c4"
+    },
+    "baseline": {
+      "file": ".vercel/iphone-ui-20261214/toast-baseline-2026-12-14T05-30-40.210Z/checks.json",
+      "sha256": "42b6ff150ea12497fc2b5e7784b55b9f650f4ebd951a36d68e8343ec5bc13d96"
+    },
+    "harnessSetupFailurePreserved": {
+      "file": ".vercel/iphone-ui-20261214/toast-after-2026-12-14T05-31-34.934Z/checks.json",
+      "sha256": "391bf23234ec9d68e738f59053e939b3c04e77257b6f0e4b4015f71876cee5fb"
+    },
+    "limits": [
+      "At320x568 some actions require ordinary scrolling in both baseline and final.",
+      "This proves visual nonintersection, not causality for native AX flags."
+    ]
+  },
+  "nativeSetupFailure": {
+    "visualVersionTested": "20261214iphone2",
+    "completedDecisions": 0,
+    "initialPreviewFinishedDuringSetup": true,
+    "initialFullControlBoundsPassed": true,
+    "navigationClearance": 43,
+    "postFeedbackFailure": false,
+    "preserved": true,
+    "log": {
+      "file": ".vercel/iphone-ui-20261214/native-fixed-final/native-iphone-ui.log",
+      "sha256": "55fa4393bdceb3380baefec7ba2918644160bc484198e8303e7f921e504f7249"
+    }
+  },
+  "syntheticMotionSuite": {
+    "visualVersionTested": "20261214iphone2",
+    "fullyPassed": false,
+    "geometryLayoutsPassed": 3,
+    "baseAlsoFailedAtDifferentLaterAudioCase": true,
+    "sameAppBundleAndHarness": true,
+    "comparison": {
+      "file": ".vercel/iphone-ui-20261214/motion-base-vs-ui2-comparison.json",
+      "sha256": "5e8ed2ea689abcf59fd2e6d153c6cd763d131728320f7b57813e81f7ea0ec7d2"
+    },
+    "interpretation": "Decorative-clone geometry passed at320/393/1440. Candidate full suite stopped at animation-settle timeout; one immutable baseline passed that point and later stopped at deliberately faulted synthetic audio. No causal CSS regression or complete suite pass established."
   }
 }
