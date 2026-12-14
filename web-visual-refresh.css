@@ -366,7 +366,8 @@ html.sonic-web-refresh #appContent #discoverExplore .web-style-picker__group > s
   html.sonic-web-refresh #appContent > .app-tab-panel,
   html.sonic-web-refresh #appContent #topSwipeCard,
   html.sonic-web-refresh #appContent #discoverExplore .web-style-picker__group { scroll-margin-top: 90px; }
-  html.sonic-web-refresh #toast { top: auto; bottom: calc(var(--sonic-phone-nav-height) + env(safe-area-inset-bottom) + 12px); }
+  /* Keep confirmations away from the voting controls and bottom navigation. */
+  html.sonic-web-refresh #toast { top: max(12px,env(safe-area-inset-top)); bottom: auto; }
 
   html.sonic-web-refresh #appContent #swipeStartPanel { gap: 20px; }
   html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard:not(.is-empty)) > .swipe-start-head {
