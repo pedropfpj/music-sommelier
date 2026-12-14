@@ -108,8 +108,9 @@ try {
     await page.locator('#appTabBar [data-app-tab-target="discover"]').click();
     const catalog = await page.locator("#webStylePicker button[data-web-picker-style]").evaluateAll(nodes => nodes.map(n => n.dataset.webPickerStyle));
     assertStyleCatalogContract(catalog);
-    assert.equal(await page.locator("#webStylePicker details.web-style-picker__group[open]").count(), EXPECTED_WEB_GROUP_COUNT);
-    const pickerTargets = await page.locator('#discoverGenreSearch, #webStyleCategory, #webStylePicker button[data-web-picker-style]').evaluateAll(nodes => nodes.map(n => ({ id: n.id || n.dataset.webPickerStyle, height: n.getBoundingClientRect().height })));
+    assert.equal(await page.locator("#webStylePicker details.web-style-picker__group").count(), EXPECTED_WEB_GROUP_COUNT);
+    if (width > 760) assert.equal(await page.locator("#webStylePicker details.web-style-picker__group[open]").count(), EXPECTED_WEB_GROUP_COUNT);
+    const pickerTargets = await page.locator('#discoverGenreSearch, #webStyleCategory, #webStylePicker details.web-style-picker__group > summary:visible, #webStylePicker button[data-web-picker-style]:visible').evaluateAll(nodes => nodes.map(n => ({ id: n.id || n.dataset.webPickerStyle, height: n.getBoundingClientRect().height })));
     assert.ok(pickerTargets.every(t => t.height >= 43.9), JSON.stringify({ width, pickerTargets }));
     const volumeSummary = page.locator('.web-volume-menu > summary');
     await volumeSummary.click();

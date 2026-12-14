@@ -22,7 +22,8 @@
     djs: ["M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z", "M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM6 9l2 1m8 4 2 1"],
     news: ["M5 3h14v18H5zM8 7h8M8 11h3M8 15h8M8 18h8M14 10h2v3h-2z"],
     profile: ["M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM4 21v-2a8 8 0 0 1 16 0v2"],
-    volume: ["M3 9v6h4l5 4V5L7 9H3ZM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"]
+    volume: ["M3 9v6h4l5 4V5L7 9H3ZM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"],
+    arrow: ["M5 19 19 5M5 5h14v14"]
   };
   function navIcon(name) {
     const svg = doc.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -129,7 +130,8 @@
       button.dataset.quickGenre = id;
       button.style.setProperty("--tile-index", index);
       button.setAttribute("aria-controls", "discoverStyleBrowse");
-      button.innerHTML = '<span class="discover-genre-tile__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="discover-genre-tile__name"></span><span class="discover-genre-tile__count"></span><span class="discover-genre-tile__arrow" aria-hidden="true">↗</span>';
+      button.innerHTML = '<span class="discover-genre-tile__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="discover-genre-tile__name"></span><span class="discover-genre-tile__count"></span><span class="discover-genre-tile__arrow" aria-hidden="true"></span>';
+      button.querySelector(".discover-genre-tile__arrow").append(navIcon("arrow"));
       button.addEventListener("click", () => {
         const search = doc.getElementById("discoverGenreSearch");
         if (search) { search.value = ""; search.dispatchEvent(new root.Event("input", { bubbles: true })); }
@@ -137,6 +139,7 @@
         category.dispatchEvent(new root.Event("change", { bubbles: true }));
         root.requestAnimationFrame(() => {
           const group = picker.querySelector(`details[data-style-group="${id}"]`);
+          if (group) group.open = true;
           group?.querySelector("summary")?.focus({ preventScroll: true });
           group?.scrollIntoView({ block: "start", behavior: "instant" });
         });
@@ -145,8 +148,36 @@
       choices.append(button);
     }
     section.append(title, choices);
-    picker.before(section);
-    category.addEventListener("change", refreshHome);
+    const phone = root.matchMedia?.("(max-width: 760px)");
+    const browser = doc.getElementById("discoverGenreBrowser");
+    // Reuse the real search field and picker. Phones put search before genres;
+    // wide screens retain the existing editorial arrangement.
+    const placeGenres = () => {
+      if (phone?.matches && browser?.parentElement === picker) browser.after(section);
+      else picker.before(section);
+      picker.querySelectorAll("details[data-style-group]").forEach(group => {
+        group.open = !phone?.matches || group.dataset.styleGroup === category.value;
+      });
+    };
+    placeGenres();
+    phone?.addEventListener?.("change", placeGenres);
+    const search = doc.getElementById("discoverGenreSearch");
+    const syncSearch = () => { section.hidden = Boolean(search?.value.trim()); };
+    search?.addEventListener("input", syncSearch);
+    // Escape is cleared by the app's ancestor key handler. Wait for the whole
+    // event dispatch, rather than a microtask that WebKit can run mid-bubble.
+    search?.addEventListener("keydown", event => {
+      if (event.key === "Escape") root.setTimeout(syncSearch, 0);
+    });
+    doc.getElementById("discoverGenreClear")?.addEventListener("click", () => root.setTimeout(syncSearch, 0));
+    syncSearch();
+    category.addEventListener("change", () => {
+      if (category.value) {
+        const group = picker.querySelector(`details[data-style-group="${category.value}"]`);
+        if (group) group.open = true;
+      }
+      refreshHome();
+    });
     const card = doc.getElementById("topSwipeCard");
     if (card) new root.MutationObserver(refreshHome).observe(card, { attributes: true, attributeFilter: ["class"] });
     // Picker translations are scheduled after the shared language event.
@@ -161,7 +192,7 @@
     if (!hero || !nav) return false;
     mounted = true;
     doc.documentElement.classList.add("sonic-web-refresh");
-    doc.documentElement.dataset.webVisualVersion = "20261209editorial4";
+    doc.documentElement.dataset.webVisualVersion = "20261214iphone1";
     const actions = hero.querySelector(".hero-actions");
     hero.insertBefore(nav, actions || null);
     const volumeControl = doc.getElementById("audioVolumeControl");

@@ -1,0 +1,76 @@
+{
+  "kind": "iphone-interface-release",
+  "visualVersion": "20261214iphone1",
+  "baseCommit": "4d314fc96f8748eeb3a9647f27ef983324f9827f",
+  "createdAt": "2026-12-14T04:41:42.505097+00:00",
+  "ui": {
+    "file": ".vercel/iphone-ui-20261214/ui-approved-candidate/checks.json",
+    "sha256": "4ad7f176ca8a51b551c12ab26df3659020d054172e4da8a226995aabbde4d5ab",
+    "passed": true,
+    "layouts": 12,
+    "engines": [
+      "webkit",
+      "chromium"
+    ],
+    "sizes": [
+      {
+        "width": 320,
+        "height": 568
+      },
+      {
+        "width": 390,
+        "height": 844
+      },
+      {
+        "width": 430,
+        "height": 932
+      },
+      {
+        "width": 768,
+        "height": 1024
+      },
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 844,
+        "height": 390
+      }
+    ]
+  },
+  "multilingual": {
+    "file": ".vercel/iphone-ui-20261214/multilingual-approved-candidate/webkit/checks.json",
+    "sha256": "269c89393253e15891f3813914001f60a69e1b37008ad6e393063a6df8c6d8a9",
+    "layouts": 75,
+    "populatedLayouts": 15,
+    "languages": [
+      "pt",
+      "en",
+      "es"
+    ]
+  },
+  "assets": {
+    "index.html": "29f92aa05e1ec6256adab3bfa6e98be5c17b307681eb6e0d10c3253e97ec68bb",
+    "web-visual-refresh.css": "b84448d4d92c63c46eae909e205e188284e7240ebbe23b45d203666747f242e8",
+    "web-visual-refresh.js": "6e32fdf372400e9deadd028a276e09ffbe1c93e1713629d1a55e23d3d4b06fa6",
+    "app.js": "96a5ff1fca6115b5c69257b81ff9a6dbe53fc1e7fc4fd7924cc89f608489234b",
+    "app.min.js": "c0a85aab6340dd46adc29ec43d5c1e5182517214cb8c818fd7b07ce1b135e055",
+    "web-swipe.css": "8da0b7a81a46212e86e527bcb0336117caf27add4d83e55bad392a78a92e5ae7",
+    "catalog-runtime.js": "2f95ab01e1a918f21b4b6bb249b39e306f6b8a6cbb87c8f09afb4a6addff49ce",
+    "catalog-runtime.min.js": "bd37e6922f31553f309b93d6b0a30f12edd1c53aa72e8ae977f1e8aa8e3aa164",
+    "data/runtime-catalog-v1/manifest.json": "e107d9ba7bbe6b8dabfcf661229e2e2d58261ac5157592ec5cecc91e9dce80fb"
+  },
+  "publication": "pending",
+  "nativeSafari": "pending",
+  "limits": [
+    "UI fixtures use offline providers, not audio evidence.",
+    "iOS Simulator test will be separate; no physical device or Instagram in-app browser claim."
+  ],
+  "priorFailedUiReceiptsPreserved": [
+    ".vercel/iphone-ui-20261214/ui-firstpass/checks.json",
+    ".vercel/iphone-ui-20261214/ui-final/checks.json",
+    ".vercel/iphone-ui-20261214/ui-release/checks.json",
+    ".vercel/iphone-ui-20261214/ui-final-candidate/checks.json"
+  ]
+}
