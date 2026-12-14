@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe11";
+const SONIC_APP_BUILD_ID = "20261214swipe12";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -72136,6 +72136,53 @@ if (new URLSearchParams(window.location.search).has("swipeTrace")) {
     marker.style.cssText = output.style.cssText;
     document.body.append(output, marker);
     const records = [];
+    let measuring = false;
+    let costs = {};
+    const measure = (name, original) => function (...args) {
+      if (!measuring) return original.apply(this, args);
+      const started = performance.now();
+      try { return original.apply(this, args); }
+      finally {
+        const elapsed = performance.now() - started;
+        const item = costs[name] || (costs[name] = { calls: 0, total: 0, max: 0 });
+        item.calls++;
+        item.total += elapsed;
+        item.max = Math.max(item.max, elapsed);
+      }
+    };
+    if (new URLSearchParams(location.search).get("swipeTrace") === "profile") {
+      completeSwipeFeedback = measure("completeSwipeFeedback", completeSwipeFeedback);
+      animateTopSwipeExit = measure("animateTopSwipeExit", animateTopSwipeExit);
+      renderDiscoveryFilterSummary = measure("renderDiscoveryFilterSummary", renderDiscoveryFilterSummary);
+      likeCurrentTrackFromSwipe = measure("likeCurrentTrackFromSwipe", likeCurrentTrackFromSwipe);
+      passCurrentTrackFromSwipe = measure("passCurrentTrackFromSwipe", passCurrentTrackFromSwipe);
+      stopPlaybackForFeedbackTransition = measure("stopPlaybackForFeedbackTransition", stopPlaybackForFeedbackTransition);
+      registerTrackFeedback = measure("registerTrackFeedback", registerTrackFeedback);
+      rememberLikedTrack = measure("rememberLikedTrack", rememberLikedTrack);
+      registerSpiritSignal = measure("registerSpiritSignal", registerSpiritSignal);
+      burstConfetti = measure("burstConfetti", burstConfetti);
+      syncQuickKnownDecision = measure("syncQuickKnownDecision", syncQuickKnownDecision);
+      advanceAfterSwipeFeedback = measure("advanceAfterSwipeFeedback", advanceAfterSwipeFeedback);
+      pickAuthorizedPreviewTrack = measure("pickAuthorizedPreviewTrack", pickAuthorizedPreviewTrack);
+      pickWebOpeningSequenceTrack = measure("pickWebOpeningSequenceTrack", pickWebOpeningSequenceTrack);
+      pickInstantPrimaryNextTrack = measure("pickInstantPrimaryNextTrack", pickInstantPrimaryNextTrack);
+      pickBestRecommendationCandidate = measure("pickBestRecommendationCandidate", pickBestRecommendationCandidate);
+      presentInstantSwipeRecommendation = measure("presentInstantSwipeRecommendation", presentInstantSwipeRecommendation);
+      renderRecommendation = measure("renderRecommendation", renderRecommendation);
+      renderPreview = measure("renderPreview", renderPreview);
+      registerRecommendationDelivery = measure("registerRecommendationDelivery", registerRecommendationDelivery);
+      renderSuggestionQueue = measure("renderSuggestionQueue", renderSuggestionQueue);
+      savePreferences = measure("savePreferences", savePreferences);
+      getTrackMetadata = measure("getTrackMetadata", getTrackMetadata);
+      applyCuratedTrackMetadata = measure("applyCuratedTrackMetadata", applyCuratedTrackMetadata);
+      isTrackEligibleForRecommendation = measure("isTrackEligibleForRecommendation", isTrackEligibleForRecommendation);
+      trackBlockedByKnownSignals = measure("trackBlockedByKnownSignals", trackBlockedByKnownSignals);
+      buildGlobalArtistExclusionSet = measure("buildGlobalArtistExclusionSet", buildGlobalArtistExclusionSet);
+      artistSetHasTrackMatch = measure("artistSetHasTrackMatch", artistSetHasTrackMatch);
+      catalogTracksForStyle = measure("catalogTracksForStyle", catalogTracksForStyle);
+      recommendationScore = measure("recommendationScore", recommendationScore);
+      personalTasteScore = measure("personalTasteScore", personalTasteScore);
+    }
     let flushTimer = 0;
     const safeUrl = value => {
       try {
@@ -72186,6 +72233,7 @@ if (new URLSearchParams(window.location.search).has("swipeTrace")) {
         styles: Array.from(document.querySelectorAll("link[rel=stylesheet]")).map(item => safeUrl(item.href)) };
     };
     const capture = event => {
+      if (event.type === "pointerup") { costs = {}; measuring = true; }
       const point = event.touches?.[0] || event.changedTouches?.[0] || event;
       const detail = { trusted: event.isTrusted, target: nodeName(event.target), prevented: event.defaultPrevented,
         cancelable: event.cancelable, id: event.pointerId, pointerType: event.pointerType,
@@ -72198,7 +72246,11 @@ if (new URLSearchParams(window.location.search).has("swipeTrace")) {
       }
       record(`pre:${event.type}`, detail);
     };
-    const after = event => record(`post:${event.type}`, { prevented: event.defaultPrevented });
+    const after = event => {
+      const detail = { prevented: event.defaultPrevented };
+      if (event.type === "pointerup") { measuring = false; detail.costs = costs; }
+      record(`post:${event.type}`, detail);
+    };
     for (const name of ["pointerdown", "pointermove", "pointerup", "pointercancel", "gotpointercapture", "lostpointercapture", "touchstart", "touchmove", "touchend", "touchcancel", "dragstart", "contextmenu"]) {
       document.addEventListener(name, capture, { capture: true, passive: true });
       window.addEventListener(name, after, { passive: true });
