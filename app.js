@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261213swipe6";
+const SONIC_APP_BUILD_ID = "20261214swipe7";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -36850,6 +36850,7 @@ function primaryRecommendationActionLabel({ hasTrack = Boolean(currentRecommenda
 
 function setInitialRecommendationBusy(isBusy) {
   firstRecommendationBusy = Boolean(isBusy);
+  syncSwipeFeedbackControls();
   renderRecommendationRecovery();
   renderDiscoveryFilterSummary();
   const actionLabel = primaryRecommendationActionLabel({ isBusy });
@@ -36862,6 +36863,7 @@ function setInitialRecommendationBusy(isBusy) {
 }
 
 function setRecommendationRunBusy(isBusy) {
+  syncSwipeFeedbackControls(currentRecommendation, { busy: isBusy });
   renderRecommendationRecovery();
   renderDiscoveryFilterSummary();
   document.body.classList.toggle("is-recommending", Boolean(isBusy));
@@ -36876,14 +36878,9 @@ function setRecommendationRunBusy(isBusy) {
   }
   recommendationTriggerButtons().forEach((button) => {
     if (!button) return;
+    if ([swipeLikeBtn, swipePassBtn, topSwipeLikeBtn, topSwipePassBtn].includes(button)) return;
     button.disabled = Boolean(isBusy);
   });
-  if (!isBusy) {
-    if (topSwipeLikeBtn) topSwipeLikeBtn.disabled = !hasTrack;
-    if (topSwipePassBtn) topSwipePassBtn.disabled = !hasTrack;
-    if (swipeLikeBtn) swipeLikeBtn.disabled = !hasTrack;
-    if (swipePassBtn) swipePassBtn.disabled = !hasTrack;
-  }
   if (smartPresetBar) {
     smartPresetBar.querySelectorAll("button[data-preset]").forEach((button) => {
       button.disabled = Boolean(isBusy);
@@ -58055,7 +58052,7 @@ function releaseSwipePointerState() {
   const state = swipeDragState;
   swipeDragState = null;
   if (!state?.element) return;
-  state.element.classList.remove("is-dragging");
+  state.element.classList.remove("is-dragging", "is-touching");
   try { state.element.releasePointerCapture?.(state.pointerId); } catch (_) {}
 }
 
@@ -58162,7 +58159,7 @@ function animateTopSwipeExit(direction) {
 function resetSwipeElementPosition(element) {
   if (!element) return;
   cancelSwipeVisualMotion(element);
-  element.classList.remove("is-dragging", "is-like", "is-pass", "is-ready", "is-returning", "is-accepted", "is-rejected", "is-swipe-awaiting");
+  element.classList.remove("is-dragging", "is-touching", "is-like", "is-pass", "is-ready", "is-returning", "is-accepted", "is-rejected", "is-swipe-awaiting");
   element.style.setProperty("--swipe-x", "0px");
   element.style.setProperty("--swipe-y", "0px");
   element.style.setProperty("--swipe-rotate", "0deg");
@@ -58177,7 +58174,7 @@ function resetSwipeElementPosition(element) {
 
 function returnSwipeElementToCenter(element) {
   if (!element) return;
-  element.classList.remove("is-dragging", "is-like", "is-pass", "is-ready", "is-accepted", "is-rejected");
+  element.classList.remove("is-dragging", "is-touching", "is-like", "is-pass", "is-ready", "is-accepted", "is-rejected");
   element.classList.add("is-returning");
   element.style.setProperty("--swipe-x", "0px");
   element.style.setProperty("--swipe-y", "0px");
@@ -58453,6 +58450,17 @@ function updateDiscoverySequenceBadges(track) {
   });
 }
 
+function syncSwipeFeedbackControls(track = currentRecommendation, { busy = false } = {}) {
+  const available = Boolean(track) && !discoverTrendsTrackDetails.has(track) &&
+    !busy && !firstRecommendationBusy && !recommendationRunBusy && !swipeFeedbackBusy;
+  for (const button of [swipeLikeBtn, swipePassBtn, topSwipeLikeBtn, topSwipePassBtn]) {
+    try { if (button) button.disabled = !available; } catch (_) {
+      // One detached/broken control must not strand the remaining controls.
+    }
+  }
+  return available;
+}
+
 function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   renderTrackDataReview(track);
   const previousPresentation = topSwipeCard?.dataset.swipeTrackKey || "";
@@ -58461,6 +58469,7 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   const hasTrack = Boolean(track);
   if (topSwipeCard) topSwipeCard.dataset.swipeTrackKey = hasTrack ? recommendationTrackKey(track) : "";
   const chartPreview = discoverTrendsTrackDetails.has(track);
+  syncSwipeFeedbackControls(track);
   const shareButton = document.getElementById("shareTrackBtn");
   if (shareButton) shareButton.disabled = !hasTrack || chartPreview;
   const directShare = document.getElementById("sendTrackToFriendBtn");
@@ -58499,15 +58508,11 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
     setGenreSignalChip(topSwipeStyleChip, null);
     if (topSwipeBpmChip) topSwipeBpmChip.textContent = t("bpm");
     if (topSwipeEnergyChip) topSwipeEnergyChip.textContent = t("freeEnergy");
-    if (topSwipeLikeBtn) topSwipeLikeBtn.disabled = true;
-    if (topSwipePassBtn) topSwipePassBtn.disabled = true;
     if (swipeTrackTitle) swipeTrackTitle.textContent = t("swipeEmptyTitle");
     if (swipeTrackMeta) swipeTrackMeta.textContent = t("swipeEmptyMeta");
     setGenreSignalChip(swipeStyleChip, null);
     if (swipeBpmChip) swipeBpmChip.textContent = t("bpm");
     if (swipeEnergyChip) swipeEnergyChip.textContent = t("freeEnergy");
-    if (swipeLikeBtn) swipeLikeBtn.disabled = true;
-    if (swipePassBtn) swipePassBtn.disabled = true;
     renderTrackCardSignals(null);
     setTrackPreviewVisualState("idle");
     syncQuickKnownDecision(null);
@@ -58524,8 +58529,6 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   setGenreSignalChip(topSwipeStyleChip, track);
   if (topSwipeBpmChip) topSwipeBpmChip.textContent = bpm;
   if (topSwipeEnergyChip) topSwipeEnergyChip.textContent = `${t("energyPrefix")} ${energy}`;
-  if (topSwipeLikeBtn) topSwipeLikeBtn.disabled = chartPreview;
-  if (topSwipePassBtn) topSwipePassBtn.disabled = chartPreview;
   if (swipeTrackTitle) swipeTrackTitle.textContent = track.song || unknownTrackText;
   if (swipeTrackMeta) {
     swipeTrackMeta.textContent = `${track.artist || unknownArtistText} • ${sanitizeLabel(track.label, track.artist, track.song)}`;
@@ -58533,8 +58536,6 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   setGenreSignalChip(swipeStyleChip, track);
   if (swipeBpmChip) swipeBpmChip.textContent = bpm;
   if (swipeEnergyChip) swipeEnergyChip.textContent = `${t("energyPrefix")} ${energy}`;
-  if (swipeLikeBtn) swipeLikeBtn.disabled = chartPreview;
-  if (swipePassBtn) swipePassBtn.disabled = chartPreview;
   renderTrackCardSignals(track, prefs);
   syncQuickKnownDecision(track);
   if (recommendationTrackKey(track) !== previousPresentation) animateTopSwipeEntry(track);
@@ -58600,7 +58601,10 @@ function clearFailedRecommendationSurface({ fallbackSnapshot = null, restartFall
 }
 
 function swipeThresholds(element) {
-  const width = Math.max(1, element?.getBoundingClientRect().width || 320);
+  // Rotation changes the visual bounds. Keep the same physical reference
+  // throughout a held/reversed gesture, without layout reads on every move.
+  const heldWidth = swipeDragState?.element === element ? swipeDragState.width : 0;
+  const width = Math.max(1, heldWidth || element?.offsetWidth || 320);
   return {
     width,
     release: Math.min(168, Math.max(72, width * 0.24)),
@@ -58634,8 +58638,8 @@ function shouldCancelSwipeForVerticalGesture(dx = 0, dy = 0) {
 
 function setSwipeDragVisual(dx = 0, element = swipeDragState?.element || swipeTrackCard, dy = 0) {
   if (!element) return;
-  const { width } = swipeThresholds(element);
-  const progress = Math.max(-1, Math.min(1, dx / (width * 0.36)));
+  const { release } = swipeThresholds(element);
+  const progress = Math.max(-1, Math.min(1, dx / release));
   const decision = swipeGestureDecision(element, dx, dy);
   const intensity = Math.min(1, Math.abs(progress));
   const reducedMotion = typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
@@ -58643,7 +58647,10 @@ function setSwipeDragVisual(dx = 0, element = swipeDragState?.element || swipeTr
   element.style.setProperty("--swipe-x", `${dx}px`);
   element.style.setProperty("--swipe-y", `${verticalDrift}px`);
   element.style.setProperty("--swipe-rotate", `${reducedMotion ? 0 : progress * 7}deg`);
-  element.style.setProperty("--swipe-scale", String(reducedMotion ? 1 : 1 - intensity * 0.018));
+  const scale = element === topSwipeCard && isWebVisualRefreshEnabled()
+    ? 1.008 - intensity * 0.008
+    : 1 - intensity * 0.018;
+  element.style.setProperty("--swipe-scale", String(reducedMotion ? 1 : scale));
   element.style.setProperty("--swipe-progress", String(decision.readiness));
   element.style.setProperty("--swipe-like-opacity", String(Math.max(0, progress)));
   element.style.setProperty("--swipe-pass-opacity", String(Math.max(0, -progress)));
@@ -60334,10 +60341,7 @@ async function completeSwipeFeedback(direction, triggerEl = swipeTrackCard, { re
       swipeFeedbackBusy = false;
       runSwipeFeedbackUiEffect(() => releaseSwipePointerState());
       swipeDragState = null;
-      const hasCurrentTrack = Boolean(currentRecommendation);
-      for (const button of [swipeLikeBtn, swipePassBtn, topSwipeLikeBtn, topSwipePassBtn]) {
-        runSwipeFeedbackUiEffect(() => { if (button) button.disabled = !hasCurrentTrack; });
-      }
+      runSwipeFeedbackUiEffect(() => syncSwipeFeedbackControls());
       let needsVisualReset = recommendationTrackKey(currentRecommendation) === previousTrackKey;
       runSwipeFeedbackUiEffect(() => { needsVisualReset ||= animatedEl.classList.contains("is-swipe-awaiting"); });
       for (const card of [animatedEl, topSwipeCard, swipeTrackCard, primaryTrackCard]) {
@@ -60370,9 +60374,8 @@ function finishSwipePointer(event, canceled = false) {
   const dx = event ? event.clientX - startX : Number(swipeDragState.dx || 0);
   const dy = event ? event.clientY - startY : Number(swipeDragState.dy || 0);
   const elapsedMs = Math.max(1, (typeof performance !== "undefined" ? performance.now() : Date.now()) - startedAt);
-  releaseSwipePointerState();
-
   const decision = swipeGestureDecision(element, dx, dy, elapsedMs);
+  releaseSwipePointerState();
   const stillCurrent = state.track === currentRecommendation && recommendationSessionIsCurrent(state.generation) &&
     state.tab === currentActiveAppTabName();
   if (!canceled && state.locked && stillCurrent && decision.shouldCommit) {
@@ -60447,12 +60450,19 @@ function beginSwipePointer(event, element) {
     generation: recommendationSessionGeneration,
     tab: currentActiveAppTabName(),
     locked: false,
+    width: Math.max(1, element.offsetWidth || 320),
     startX: event.clientX,
     startY: event.clientY,
     startedAt: typeof performance !== "undefined" ? performance.now() : Date.now(),
     dx: 0,
     dy: 0
   };
+  if (element === topSwipeCard && isWebVisualRefreshEnabled()) {
+    element.classList.add("is-touching");
+    if (!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) {
+      element.style.setProperty("--swipe-scale", "1.008");
+    }
+  }
 }
 
 function scheduleRecommendationDetailRender(track, prefs, afterWebSwipe = false) {

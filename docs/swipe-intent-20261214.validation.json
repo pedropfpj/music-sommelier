@@ -1,0 +1,149 @@
+{
+  "kind": "swipe-intent-and-first-feedback-release",
+  "implementationBuild": "20261214swipe7",
+  "visualVersion": "20261214iphone3",
+  "baseCommit": "dea7fabd1bc70083938fcbac4523434fd34b91da",
+  "updatedAt": "2026-12-14T06:37:31.964332+00:00",
+  "assets": {
+    "index.html": "b89bbfb1228ba80bab0b4f306e17870fe71a20f866952d95a7b74739a6d5215e",
+    "web-visual-refresh.css": "8e2db526bf543d311be4f7cbd2beb65e9b4d9719dc2491a77259811ce3bccf7b",
+    "web-visual-refresh.js": "3edc237f305164d00cfd8a62278eb675fe6b2668d81b081f53715e2a43fdb75f",
+    "app.js": "7839e501e1d5098f29f302124f0b57e4364227a67fdd62881cc1a7b9c7dd81dd",
+    "app.min.js": "cb9603e17a73e20f18f24c4868a16c9be587239d45da293da96e2269c9a4731c",
+    "web-swipe.css": "6155cf9269e3502011248c634d2b64ac5e79384f316f7605f10584036c863f5d",
+    "catalog-runtime.js": "2f95ab01e1a918f21b4b6bb249b39e306f6b8a6cbb87c8f09afb4a6addff49ce",
+    "catalog-runtime.min.js": "bd37e6922f31553f309b93d6b0a30f12edd1c53aa72e8ae977f1e8aa8e3aa164",
+    "data/runtime-catalog-v1/manifest.json": "e107d9ba7bbe6b8dabfcf661229e2e2d58261ac5157592ec5cecc91e9dce80fb"
+  },
+  "intent": {
+    "passed": true,
+    "cases": 18,
+    "engines": [
+      "webkit",
+      "chromium"
+    ],
+    "trustedTouch": "ChromiumCDP",
+    "heldSeconds": 2.6,
+    "progressSamples": [
+      0.228,
+      0.569,
+      1
+    ],
+    "idleKeyboardFocusChecks": 18,
+    "activePaintedOutlineZeroSamples": 78,
+    "releaseDispatch": "isolated direction spy; not persistence/audio evidence",
+    "report": {
+      "file": ".vercel/swipe-intent-20261214/2026-12-14T06-28-24.141Z.json",
+      "sha256": "a7977893525ff1bce671988f515d456dd4537ea96032a8b9b885ba7b60bb6458"
+    },
+    "visualReview": {
+      "file": ".vercel/swipe-intent-20261214/outline-final-review.json",
+      "sha256": "ffc79833fc19dc8b73a7f5d32e66bce0c81d612bb942ddea66dd2ae887110945"
+    }
+  },
+  "firstFeedbackReadiness": {
+    "passed": true,
+    "cases": 7,
+    "realSourceVM": true,
+    "baselineViolations": 7,
+    "report": {
+      "file": ".vercel/swipe-intent-20261214/offline-captures/readiness-green.captured.json",
+      "sha256": "abc35bfa114c51b01594052fbabb4eb3bd01745efa560a600fc9f2e2d0e029d3"
+    },
+    "baseline": {
+      "file": ".vercel/swipe-intent-20261214/offline-captures/readiness-baseline-dea7fabd.captured.json",
+      "sha256": "15d050e43a023c3f6d59a4cb4afc4b430be943ccad0c7a311370dcc3cc04946a"
+    },
+    "captureProvenance": {
+      "file": ".vercel/swipe-intent-20261214/offline-captures/capture-provenance.json",
+      "sha256": "9e091ca7a0e214ee61fa5c59e293b3f3e4e8f02ceef6277e2e26ce248e9cb3a0"
+    }
+  },
+  "feedbackLiveness": {
+    "passed": true,
+    "cases": 34,
+    "report": {
+      "file": ".vercel/swipe-intent-20261214/offline-captures/liveness34.captured.stdout.txt",
+      "sha256": "4f7bc8f19431cf18bad5b8ae1cae94e75afa82713aed3ab2e38eb0443b7bd7b4"
+    }
+  },
+  "motionWebKit": {
+    "passed": true,
+    "canonicalBundle": true,
+    "coldUiListenLikeNext": true,
+    "feedbackCases": 6,
+    "cloneGeometryWidths": [
+      320,
+      393,
+      1440
+    ],
+    "realFeedbackWithSyntheticWav": true,
+    "report": {
+      "file": ".vercel/swipe-intent-20261214/motion-webkit-final.json",
+      "sha256": "2a86fc66967fc6413f35b5e819ddb0e544922bc794222598599b4d7c19e13039"
+    },
+    "process": {
+      "file": ".vercel/swipe-intent-20261214/motion-webkit-final-process.json",
+      "sha256": "e68858e6e7cc3a72be63a7b27598d2977de6cd5f0f26a1eefd28adc97e0b1f8b"
+    }
+  },
+  "motionChromium": {
+    "passed": true,
+    "canonicalBundle": true,
+    "coldUiListenLikeNext": true,
+    "feedbackCases": 6,
+    "cloneGeometryWidths": [
+      320,
+      393,
+      1440
+    ],
+    "realFeedbackWithSyntheticWav": true,
+    "report": {
+      "file": ".vercel/swipe-intent-20261214/motion-chromium-diagnostic.json",
+      "sha256": "89477d2957caf34ee39bcbdc7c9391cd388beeec91ce3e27a69ccfb3675536d0"
+    },
+    "process": {
+      "file": ".vercel/swipe-intent-20261214/motion-chromium-diagnostic-process.json",
+      "sha256": "90a3741c356e06c6a8d68458bb50330917b7c137a5b4455831de510420827d89"
+    },
+    "onlyHarnessDeltaFromWebKit": "Passive bounded settle samples and candidate-census timings; same acceptance/inputs/timeouts.",
+    "earlierTimingFailureRetained": true,
+    "causalFixClaim": false
+  },
+  "publication": "pending",
+  "nativeSafari": "pending",
+  "failedChecksPreserved": [
+    {
+      "file": ".vercel/swipe-intent-20261214/2026-12-14T06-27-14.527Z.json",
+      "sha256": "cf831bcf8d734fb469fb7dd385d04f92f7d24ffec80ed5d8c5763b7a99dc4661"
+    },
+    {
+      "file": ".vercel/swipe-intent-20261214/motion-webkit-first.json",
+      "sha256": "dde012a2a330ecf2036472dc53e37ba197df2770f1a3ee4a4bbb25ac6916cf0d"
+    },
+    {
+      "file": ".vercel/swipe-intent-20261214/motion-chromium-final.json",
+      "sha256": "1bb3fbc97fa2621173ed4069f948ad009e578c23fda6b0630b1f0adca0823bdc"
+    }
+  ],
+  "limits": [
+    "Provider availability is not established by synthetic WAV or UI fixtures.",
+    "The isolated gesture spy does not persist or advance a track; separate motion tests use actual handlers/selection.",
+    "Motion fixtures require an automatic declared approved preview; music-only seeds such as the exact Louie Vega mix are excluded only from setup, not from the real post-vote selector.",
+    "No physical iPhone, Instagram in-app browser or measured FPS/PCM claim."
+  ],
+  "priorChromiumSettleFailure": {
+    "passed": false,
+    "coldUiListenLikeNext": true,
+    "completedNormalFeedbackCases": 4,
+    "reason": "Reduced-motion pass reached correct playing next track and released controls, but the unchanged3s decorative-settle predicate timed out. Post-timeout snapshot had no animations; exact timing remains under investigation.",
+    "report": {
+      "file": ".vercel/swipe-intent-20261214/motion-chromium-final.json",
+      "sha256": "1bb3fbc97fa2621173ed4069f948ad009e578c23fda6b0630b1f0adca0823bdc"
+    },
+    "process": {
+      "file": ".vercel/swipe-intent-20261214/motion-chromium-final-process.json",
+      "sha256": "b65fa65fcdcc044d7c22618428554ad921fa4b1a84eefbaf990eda2c4682d667"
+    }
+  }
+}

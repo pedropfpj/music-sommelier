@@ -3,13 +3,53 @@ html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card {
   touch-action: pan-y pinch-zoom;
   user-select: none;
   -webkit-user-select: none;
+  -webkit-touch-callout: none;
   transform: translate3d(var(--swipe-x, 0px), var(--swipe-y, 0px), 0) rotate(var(--swipe-rotate, 0deg)) scale(var(--swipe-scale, 1));
   transform-origin: 50% 50%;
   transition: transform 210ms cubic-bezier(.2,.8,.3,1), opacity 150ms ease;
 }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-dragging { transition: none; cursor: grabbing; }
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card:is(.is-touching,.is-dragging) {
+  will-change: transform;
+  outline: none !important;
+}
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-returning { transition: transform 280ms cubic-bezier(.18,.9,.25,1); }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-swipe-awaiting { opacity: 0; pointer-events: none; }
 html.sonic-web-refresh #appContent #topSwipeImage { -webkit-user-drag: none; }
+
+/* Intention belongs to the sleeve, with no frame around the music card.
+   These two translated labels follow distance, never a timer or a vote. */
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-hero-art { border-radius: 22px; }
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-hero-art > .swipe-stamp {
+  position: absolute; inset: 14px auto auto 14px; z-index: 40;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; max-width: calc(100% - 28px); padding: 10px 14px;
+  border: 0; border-radius: 99px; background: #102b30ed; color: #9af5e4;
+  box-shadow: 0 6px 20px #0003; text-shadow: none;
+  font: 500 13px/1.2 "Public Sans",sans-serif; text-transform: none; letter-spacing: 0;
+  backdrop-filter: none; -webkit-backdrop-filter: none; pointer-events: none;
+  opacity: var(--swipe-like-opacity,0);
+  transform: translateY(calc((1 - var(--swipe-like-opacity,0)) * 6px));
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-hero-art > .swipe-stamp-pass {
+  inset: 14px 14px auto auto; background: #30252ced; color: #f3c5cf;
+  opacity: var(--swipe-pass-opacity,0);
+  transform: translateY(calc((1 - var(--swipe-pass-opacity,0)) * 6px));
+}
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-hero-art > .swipe-stamp::before {
+  content: ""; flex: none; width: 21px; height: 21px; background: currentColor;
+  -webkit-mask: var(--swipe-intent-icon) center/contain no-repeat;
+  mask: var(--swipe-intent-icon) center/contain no-repeat;
+}
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-stamp-like {
+  --swipe-intent-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round' d='M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z'/%3E%3C/svg%3E");
+}
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-stamp-pass {
+  --swipe-intent-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' d='m6 6 12 12M18 6 6 18'/%3E%3C/svg%3E");
+}
+html.sonic-web-refresh #appContent #topSwipeCard.is-dragging .swipe-hero-art > .swipe-stamp { transition: none; }
+html.sonic-web-refresh #appContent #topSwipeCard.is-empty .swipe-stamp { display: none; }
 .web-swipe-exit-ghost { pointer-events: none !important; user-select: none; will-change: transform, opacity; }
 @media (prefers-reduced-motion: no-preference) {
   /* Keep the departing title legible until its card clears the incoming one. */
@@ -33,4 +73,5 @@ html.sonic-web-refresh #appContent #topSwipeImage { -webkit-user-drag: none; }
     transform: translateX(var(--swipe-x, 0px)) !important;
   }
   .web-swipe-exit-ghost, .web-swipe-reaction { display: none !important; }
+  html.sonic-web-refresh #appContent #topSwipeCard .swipe-hero-art > .swipe-stamp { transform: none; transition: none; }
 }

@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {createAppRuntimeTestContext} from './app-runtime-test-harness.mjs';
+const file=process.env.SONIC_FIRST_FEEDBACK_APP_PATH||new URL('../app.js',import.meta.url),source=await fs.readFile(file,'utf8'),diagnose=process.argv.includes('--diagnose'),noop=()=>{};
+// Actual initialization/render/control/feedback functions. Pending runner and
+// cosmetic/storage boundaries are controlled; no selector/network/audio claim.
+const original={artist:'Frankie Knuckles',song:'The Whistle Song',style:'house',energy:'high',bpmExact:124},replacement={artist:'Kerri Chandler',song:'Atmosphere',style:'house',energy:'low',bpmExact:124};
+function node(){const set=new Set();return{dataset:{},disabled:true,textContent:'',classList:{add:(...v)=>v.forEach(x=>set.add(x)),remove:(...v)=>v.forEach(x=>set.delete(x)),contains:x=>set.has(x),toggle:(x,on)=>on?set.add(x):set.delete(x)},style:{setProperty:noop},getBoundingClientRect:()=>({width:320})};}
+const names=['swipeLikeBtn','swipePassBtn','topSwipeLikeBtn','topSwipePassBtn'];
+function context(){const c=createAppRuntimeTestContext(source);c.currentAuthUser={mode:'guest',username:'offline readiness fixture'};c.currentActiveAppTabName=()=> 'discover';c.topSwipeCard=node();c.topSwipeTitle=node();c.topSwipeMeta=node();c.document.body=node();for(const n of [...names,'topSwipeSurpriseBtn','swipeHeroSurpriseBtn'])c[n]=node();
+for(const n of ['renderDiscoveryFilterSummary','renderTrackDataReview','renderSocialDiscussionEntry','renderTopSwipeArtwork','setGenreSignalChip','updateDiscoverySequenceBadges','renderTrackCardSignals','syncQuickKnownDecision','animateTopSwipeEntry','trackFirstRecommendationEvent','stopPlaybackForFeedbackTransition','registerSpiritSignal','playUiSfx','burstConfetti','showToast','schedulePostBootIdleTask','renderRecommendationRecovery','reportDiscoveryInteractionLatency','clearSwipeVisualGhosts'])c[n]=noop;
+c.resetCalls=0;c.resetSwipeCardPosition=()=>{c.resetCalls++};c.t=x=>x;c.formatBpmLine=()=>'';c.energyLabelByValue=()=>'';c.shouldCelebrateSpiritUnlockOnSongs=()=>false;c.saveProgress=noop;c.fetch=async()=>{throw Error('Offline test forbids network')};c.ensureOpeningRotationSlot=()=>Promise.resolve();c.waitForMinimumCatalogReady=async()=>({ready:true,status:'controlled-I/O-ready'});c.tryRunInstantPrimaryRecommendation=()=>false;c.animateTopSwipeExit=()=>true;c.consumeDailyLike=()=>true;c.inferNegativeFeedbackReason=()=> 'taste_mismatch';return c;}
+const state=c=>Object.fromEntries(names.map(n=>[n,c[n].disabled])),all=(s,v)=>Object.values(s).every(x=>x===v),observations=[],failures=[];let cases=0;
+function check(v,m){if(!v)failures.push(m);}
+for(const direction of ['like','pass']){
+ const c=context();let finish;c.runSurpriseRecommendation=()=>{c.recommendationRunBusy=true;c.setRecommendationRunBusy(true);c.currentRecommendation=original;c.lastPrefs={style:'house',bpm:''};c.updateSwipeFeedbackCard(original,c.lastPrefs);return new Promise(r=>finish=r)};
+ const first=c.runInitialRecommendation();await new Promise(setImmediate);const rendered=state(c);check(c.firstRecommendationBusy&&c.recommendationRunBusy,'Both initial owners must be active');check(c.topSwipeTitle.textContent===original.song,'Actual update must paint first title');check(all(rendered,true),'Rendered first card exposed actionable controls while owners busy ('+direction+')');assert.equal(await c.completeSwipeFeedback(direction,c.topSwipeCard),false);assert.equal(c.likedTrackHistory.length+c.dislikedTrackHistory.length,0,'Safety guard must not apply an early vote');
+ c.recommendationRunBusy=false;c.setRecommendationRunBusy(false);const onlyInitial=state(c);check(all(onlyInitial,true),'Releasing run owner enabled controls before initial owner ('+direction+')');
+ finish(true);assert.equal(await first,true);const ready=state(c);check(!c.firstRecommendationBusy&&!c.recommendationRunBusy&&all(ready,false),'Final owner did not restore ready controls ('+direction+')');let advances=0;c.advanceAfterSwipeFeedback=()=>{advances++;c.currentRecommendation=replacement;return true};assert.equal(await c.completeSwipeFeedback(direction,c.topSwipeCard),true);assert.equal(advances,1);assert.equal(c.likedTrackHistory.length+c.dislikedTrackHistory.length,1);assert.equal(c.swipeFeedbackBusy,false);observations.push({direction,renderedWhileBothBusy:rendered,afterRunOwnerReleased:onlyInitial,afterAllReleased:ready,acceptedVotes:1,advances});cases++;
+}
+{
+ const c=context();c.currentRecommendation=original;c.lastPrefs={style:'house'};c.updateSwipeFeedbackCard(original,c.lastPrefs);c.firstRecommendationBusy=true;c.recommendationRunBusy=true;c.setInitialRecommendationBusy(false);check(all(state(c),true),'Releasing initial owner enabled controls while run owner remains');c.recommendationRunBusy=false;c.setRecommendationRunBusy(false);check(all(state(c),false),'Run owner release did not restore controls');cases++;
+}
+{
+ const c=context();c.currentRecommendation=original;c.lastPrefs={style:'house'};c.updateSwipeFeedbackCard(original,c.lastPrefs);let finish;c.advanceAfterSwipeFeedback=()=>new Promise(r=>finish=r);const vote=c.completeSwipeFeedback('like',c.topSwipeCard);c.recommendationRunBusy=true;c.setRecommendationRunBusy(true);finish(false);await vote;check(all(state(c),true),'Swipe finally re-enabled controls owned by another pending run');c.recommendationRunBusy=false;c.setRecommendationRunBusy(false);check(all(state(c),false),'Final other-owner release did not restore controls');cases++;
+}
+{
+ const c=context();c.currentRecommendation=original;c.lastPrefs={style:'house'};c.updateSwipeFeedbackCard(original,c.lastPrefs);const drag={element:c.topSwipeCard,pointerId:4,locked:true};c.swipeDragState=drag;const resets=c.resetCalls;c.setInitialRecommendationBusy(true);c.setInitialRecommendationBusy(false);c.setRecommendationRunBusy(true);c.setRecommendationRunBusy(false);assert.equal(c.swipeDragState,drag,'Availability must not release an owned drag');assert.equal(c.resetCalls,resets,'Availability must not reset the card/layout');cases++;
+}
+{
+ const c=context();c.currentRecommendation=original;c.lastPrefs={style:'house'};c.discoverTrendsTrackDetails.set(original,{});c.updateSwipeFeedbackCard(original,c.lastPrefs);c.setInitialRecommendationBusy(false);c.setRecommendationRunBusy(false);check(all(state(c),true),'Chart-only controls became enabled');c.discoverTrendsTrackDetails.delete(original);c.currentRecommendation=null;c.setInitialRecommendationBusy(false);c.setRecommendationRunBusy(false);check(all(state(c),true),'Empty card controls became enabled');cases++;
+}
+if(typeof context().syncSwipeFeedbackControls==='function'){
+ const c=context();c.currentRecommendation=original;c.firstRecommendationBusy=true;Object.defineProperty(c.swipeLikeBtn,'disabled',{get:()=>false,set(){throw Error('controlled DOM setter failure')}});c.syncSwipeFeedbackControls();check(names.slice(1).every(n=>c[n].disabled),'One setter failure stranded other controls');cases++;
+}
+console.log(JSON.stringify({kind:'first-feedback-readiness-offline-regression',sourceSha256:createHash('sha256').update(source).digest('hex'),cases,passed:failures.length===0,failures,observations,scope:'Actual app initialization/render/availability/feedback; controlled pending runner and cosmetic/I-O boundaries. No browser, provider calls or audio.'},null,2));if(!diagnose)assert.deepEqual(failures,[]);

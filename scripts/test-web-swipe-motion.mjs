@@ -20,10 +20,51 @@ const errors = [];
 page.on("pageerror", error => errors.push(error.message));
 const report = { engine, mode: bundle ? "bundle" : "source", origin: preview.baseUrl, expectedAppHash: sha(app), testHash: sha(await fs.readFile(new URL(import.meta.url))),
   swipeCssHash: sha(await fs.readFile(new URL("../web-swipe.css", import.meta.url))),
-  fixture: `${bundle ? "Unmodified served app.min.js; response hash must match the local canonical bundle." : "Source app.js served as app.min.js."} Actual catalog restore, feedback and selection. A generated cover and a synthetic WAV served at the selected recordings' declared preview URLs isolate motion from provider failures. All external network requests are intercepted. Playback advances before voting. Real mouse pointer gestures and synthetic touch cancellation in mobile browser emulation.`, geometry: [], votes: [], checks: [] };
+  fixture: `${bundle ? "Unmodified served app.min.js; response hash must match the local canonical bundle." : "Source app.js served as app.min.js."} Actual catalog restore, feedback and selection. A generated cover and a synthetic WAV served only at unambiguously declared eligible published candidates' preview URLs isolate motion from provider failures; URL-to-recording-key conflicts are rejected. All external network requests are intercepted. Playback advances before voting. Real mouse pointer gestures and synthetic touch cancellation in mobile browser emulation.`, geometry: [], votes: [], checks: [], fixtureSelections: [], fixtureRefreshes: [], settleWaits: [] };
 const out = process.env.SONIC_SWIPE_MOTION_REPORT || new URL(`../.vercel/swipe-motion-20261209/${engine}-${bundle ? "bundle" : "source"}.json`, import.meta.url);
 const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600"><rect width="600" height="600" fill="#286c74"/></svg>';
 const previewRecordings = new Map();
+const ambiguousPreviewUrls = new Set();
+const fixturePreviewRequests = [];
+let fixtureRefresh = null;
+let fixtureRefreshDiagnostic = null;
+let fixtureRefreshSequence = 0;
+async function refreshPreviewRecordings() {
+  // Hydration can add an actual next recording outside the friendly opening
+  // subset. Read all real published candidate pools; never alter selection.
+  if (fixtureRefresh) { fixtureRefreshDiagnostic.joinedCalls += 1; return fixtureRefresh; }
+  const diagnostic = fixtureRefreshDiagnostic = { id: ++fixtureRefreshSequence, hostStartedEpochMs: Date.now(),
+    hostStartedMonotonicMs: performance.now(), joinedCalls: 0 };
+  report.fixtureRefreshes.push(diagnostic);
+  fixtureRefresh = page.evaluate(() => {
+    const started = performance.now();
+    if (typeof isTrackEligibleForRecommendation !== "function") return { rows: [], diagnostic: { notReady: true, browserStartedEpochMs: performance.timeOrigin + started, browserElapsedMs: performance.now() - started } };
+    const tracks = [...catalog, ...CURATED_FRIENDLY_OPENING_TRACKS, ...suggestionQueueTracks,
+      ...authorizedPreviewTracks, currentRecommendation].filter(Boolean);
+    for (const editions of alternateCatalogRecordings.values()) tracks.push(...editions.values());
+    for (const members of reviewedCatalogMembershipsByStyle.values()) tracks.push(...members.values());
+    const rows = [], uniqueTracks = new Set(tracks);
+    for (const track of uniqueTracks) {
+      if (track.artistPreviewFallback || !isTrackEligibleForRecommendation(track)) continue;
+      const key = recommendationTrackKey(track);
+      if (!key) continue;
+      for (const url of automaticDiscoveryPreviewCandidates(track)) rows.push([url, key]);
+    }
+    return { rows, diagnostic: { browserStartedEpochMs: performance.timeOrigin + started, browserStartedMonotonicMs: started,
+      browserElapsedMs: performance.now() - started, trackReferences: tracks.length, uniqueTrackObjects: uniqueTracks.size, candidatePairs: rows.length } };
+  }).then(result => {
+    Object.assign(diagnostic, result.diagnostic);
+    for (const [url, key] of result.rows) {
+      const keys = previewRecordings.get(url) || new Set(); keys.add(key); previewRecordings.set(url, keys);
+      if (keys.size > 1) ambiguousPreviewUrls.add(url);
+    }
+    diagnostic.declaredUrlsAfter = previewRecordings.size;
+  }, error => { diagnostic.error = { name: error.name, message: error.message }; throw error; }).finally(() => {
+    diagnostic.hostFinishedEpochMs = Date.now(); diagnostic.hostElapsedMs = performance.now() - diagnostic.hostStartedMonotonicMs;
+    fixtureRefresh = null; fixtureRefreshDiagnostic = null;
+  });
+  return fixtureRefresh;
+}
 const rate = 16000, samples = rate * 30;
 const wav = Buffer.alloc(44 + samples * 2);
 wav.write("RIFF"); wav.writeUInt32LE(wav.length - 8, 4); wav.write("WAVEfmt ", 8);
@@ -33,7 +74,14 @@ wav.writeUInt16LE(16, 34); wav.write("data", 36); wav.writeUInt32LE(samples * 2,
 for (let i = 0; i < samples; i++) wav.writeInt16LE(Math.round(90 * Math.sin(i * 2 * Math.PI * 180 / rate)), 44 + 2 * i);
 await page.route("**/*", async route => {
   const url = new URL(route.request().url());
-  if (previewRecordings.has(url.href)) {
+  const previewRequest = previewRecordings.has(url.href) || route.request().resourceType() === "media" ||
+    (url.origin === "https://audio-ssl.itunes.apple.com" && url.pathname.startsWith("/itunes-assets/"));
+  if (previewRequest) {
+    await refreshPreviewRecordings();
+    const keys = previewRecordings.get(url.href);
+    fixturePreviewRequests.push({ url: url.href, method: route.request().method(), recordingKeys: [...(keys || [])],
+      decision: keys?.size === 1 ? "synthetic_bound_preview" : keys?.size > 1 ? "ambiguous_preview_rejected" : "undeclared_preview_rejected" });
+    if (!keys || keys.size !== 1) return route.abort();
     const range = /^bytes=(\d+)-(\d*)$/.exec(route.request().headers().range || "");
     const start = range ? Number(range[1]) : 0;
     const end = range?.[2] ? Math.min(Number(range[2]), wav.length - 1) : wav.length - 1;
@@ -54,23 +102,39 @@ async function playingPreview(key, minimumTime) {
     trackPreviewElementMatchesTrack(currentRecommendation) && !trackPreview.paused && trackPreview.currentTime >= minimumTime,
     { key, minimumTime }, { polling: 50, timeout: 6000 });
   const playing = await page.evaluate(() => ({ url: trackPreview.currentSrc, time: trackPreview.currentTime }));
-  assert.equal(previewRecordings.get(playing.url), key, "The playing synthetic preview must belong to the displayed recording");
+  const declaredKeys = previewRecordings.get(playing.url);
+  assert.equal(declaredKeys?.size, 1, "The playing synthetic preview URL must bind unambiguously to one actual recording key");
+  assert.ok(declaredKeys.has(key), "The playing synthetic preview must belong to the displayed recording");
   return playing;
 }
 async function present(index) {
-  const key = await page.evaluate(({ index, cover }) => {
+  await refreshPreviewRecordings();
+  const declaredPairs = [...previewRecordings].filter(([, keys]) => keys.size === 1).map(([url, keys]) => [url, [...keys][0]]);
+  const selection = await page.evaluate(({ index, cover, declaredPairs }) => {
     stopPlaybackForFeedbackTransition("motion_fixture_selection");
     const votedKeys = new Set([...likedTrackHistory, ...dislikedTrackHistory].map(likedTrackKeyFromEntry));
-    const pool = CURATED_FRIENDLY_OPENING_TRACKS.filter(track => isTrackEligibleForRecommendation(track) && !votedKeys.has(recommendationTrackKey(track)));
+    const declared = new Map(declaredPairs), excludedMusicOnly = [];
+    const pool = CURATED_FRIENDLY_OPENING_TRACKS.filter(track => {
+      if (!isTrackEligibleForRecommendation(track) || votedKeys.has(recommendationTrackKey(track))) return false;
+      const key = recommendationTrackKey(track), candidates = automaticDiscoveryPreviewCandidates(track);
+      const supported = candidates.some(url => declared.get(url) === key);
+      if (!supported) excludedMusicOnly.push({ key, artist: track.artist, title: track.song, style: track.style,
+        rawPreviewUrl: track.previewUrl || "", automaticCandidates: candidates,
+        reason: candidates.length ? "no_unambiguous_declared_direct_preview_binding" : "no_supported_automatic_preview_candidate" });
+      return supported;
+    });
     const selected = pool[index % pool.length];
-    if (!selected) throw new Error("No eligible real fixture recording");
+    if (!selected) throw new Error("No eligible source-bound automatic recording for the synthetic motion fixture");
     const track = { ...selected, coverArtUrl: cover, coverUrl: cover, imageUrl: "", artistImageUrl: "", artistImageSource: "" };
     setActiveAppTab("discover");
     styleEl.value = ""; contextEl.value = ""; energyEl.value = ""; bpmEl.value = ""; vocalsEl.value = "";
     restoreRecommendationSurfaceSnapshot({ track, prefs: prefsFromManualControls(), discovery: null }, { restartPreview: true });
     firstRecommendationCompleted = true;
-    return recommendationTrackKey(track);
-  }, { index, cover: `${preview.baseUrl}/__motion_cover.svg` });
+    return { key: recommendationTrackKey(track), artist: track.artist, title: track.song,
+      automaticCandidates: automaticDiscoveryPreviewCandidates(track), eligibleFixturePoolSize: pool.length, excludedMusicOnly };
+  }, { index, cover: `${preview.baseUrl}/__motion_cover.svg`, declaredPairs });
+  report.fixtureSelections.push({ requestedIndex: index, ...selection });
+  const key = selection.key;
   await page.waitForFunction(() => topSwipeImage.complete && topSwipeImage.naturalWidth > 0);
   await playingPreview(key, 1);
   await page.locator("#topSwipeCard").scrollIntoViewIfNeeded();
@@ -79,6 +143,54 @@ async function present(index) {
 }
 async function history() {
   return page.evaluate(() => ({ likes: likedTrackHistory.length, passes: dislikedTrackHistory.length, signals: userStats.swipeTrainingSignals }));
+}
+async function coldStartState() {
+  return page.evaluate(() => ({ key: currentRecommendation ? recommendationTrackKey(currentRecommendation) : null,
+    emptyCard: topSwipeCard.classList.contains("is-empty"), firstCompleted: firstRecommendationCompleted,
+    firstBusy: firstRecommendationBusy, recommendationBusy: recommendationRunBusy, swipeBusy: swipeFeedbackBusy,
+    actionBusy: discoveryActionBusy(), likeDisabled: topSwipeLikeBtn.disabled, passDisabled: topSwipePassBtn.disabled,
+    owner: { type: activePlayback.type, key: activePlayback.trackKey, state: activePlayback.state, samePlayer: activePlayback.player === trackPreview },
+    source: trackPreview.currentSrc, declared: trackPreview.getAttribute("src") || "",
+    owned: currentRecommendation ? ownedTrackPreviewSource(currentRecommendation, trackPreview) : "",
+    bound: Boolean(currentRecommendation && trackPreviewElementMatchesTrack(currentRecommendation)) }));
+}
+async function waitForColdPreviewOwnership(key) {
+  await page.waitForFunction(key => currentRecommendation && recommendationTrackKey(currentRecommendation) === key &&
+    !firstRecommendationBusy && !recommendationRunBusy && !swipeFeedbackBusy && !discoveryActionBusy() &&
+    !topSwipeLikeBtn.disabled && !topSwipePassBtn.disabled && trackPreviewElementMatchesTrack(currentRecommendation) &&
+    activePlayback.type === "preview" && activePlayback.player === trackPreview && activePlayback.trackKey === key && activePlayback.state === "playing" &&
+    trackPreview.currentSrc && trackPreview.currentSrc === trackPreview.getAttribute("src") &&
+    ownedTrackPreviewSource(currentRecommendation, trackPreview) === trackPreview.currentSrc,
+    key, { polling: 50, timeout: 30000 });
+}
+async function verifyColdStartFirstVote() {
+  const cold = report.coldStart = { status: "started", stage: "fresh_empty_surface", source: "Actual first-listen and Like buttons; no selection restore, preference/state injection or forced first-complete assignment.",
+    syntheticAudioOnly: true, providerAvailabilityClaim: false, physicalDeviceClaim: false, extraPlayInputs: 0, inputs: [] };
+  try {
+    cold.initial = await coldStartState(); cold.historyBefore = await history();
+    assert.equal(cold.initial.key, null, "The fresh post-consent app must have no recommendation before the actual first-listen input");
+    assert.equal(cold.initial.emptyCard, true); assert.equal(cold.initial.firstCompleted, false);
+    assert.equal(cold.historyBefore.likes, 0); assert.equal(cold.historyBefore.passes, 0);
+    cold.stage = "actual_first_listen";
+    await page.locator("#topSwipeSurpriseBtn").click(); cold.inputs.push("#topSwipeSurpriseBtn click");
+    await page.waitForFunction(() => Boolean(currentRecommendation && recommendationTrackKey(currentRecommendation)), undefined, { timeout: 30000 });
+    const firstKey = await page.evaluate(() => recommendationTrackKey(currentRecommendation)); cold.firstKey = firstKey;
+    cold.firstPreview = await playingPreview(firstKey, 1);
+    await waitForColdPreviewOwnership(firstKey); cold.firstReady = await coldStartState();
+    cold.stage = "actual_first_like"; const before = await history();
+    await page.locator("#topSwipeLikeBtn").click(); cold.inputs.push("#topSwipeLikeBtn click");
+    await settle(firstKey);
+    const nextKey = await page.evaluate(() => recommendationTrackKey(currentRecommendation));
+    assert.notEqual(nextKey, firstKey, "The first real Like must advance to another recording");
+    cold.nextKey = nextKey; cold.nextPreview = await playingPreview(nextKey, 1);
+    await waitForColdPreviewOwnership(nextKey); cold.after = await coldStartState(); cold.historyAfter = await history();
+    cold.firstLikeEntries = await page.evaluate(key => likedTrackHistory.filter(entry => likedTrackKeyFromEntry(entry) === key).length, firstKey);
+    cold.firstPassEntries = await page.evaluate(key => dislikedTrackHistory.filter(entry => likedTrackKeyFromEntry(entry) === key).length, firstKey);
+    assert.equal(cold.firstLikeEntries, 1); assert.equal(cold.firstPassEntries, 0);
+    assert.equal(cold.historyAfter.likes, before.likes + 1); assert.equal(cold.historyAfter.passes, before.passes);
+    cold.status = "passed"; cold.stage = "completed";
+    report.checks.push("Fresh actual first-listen starts owned synthetic preview, releases busy owners and controls; one actual Like records once and autoplays the different next recording without extra Play");
+  } catch (error) { cold.status = "failed"; cold.error = error.stack || error.message; throw error; }
 }
 async function trace() {
   await page.evaluate(() => {
@@ -104,10 +216,37 @@ async function trace() {
 async function finishTrace() {
   return page.evaluate(() => { window.motionTraceRunning = false; return window.motionTrace; });
 }
+let settleSequence = 0;
 async function settle(key) {
   await page.waitForFunction(key => !swipeFeedbackBusy && recommendationTrackKey(currentRecommendation) !== key, key, { timeout: 30000 });
-  await page.waitForFunction(() => !document.querySelector(".web-swipe-exit-ghost,.web-swipe-reaction") && topSwipeCard.getAnimations().length === 0,
-    undefined, { polling: 50, timeout: 3000 });
+  const diagnostic = { id: ++settleSequence, beforeKey: key, hostStartedEpochMs: Date.now(), hostStartedMonotonicMs: performance.now() };
+  report.settleWaits.push(diagnostic);
+  try {
+    await page.waitForFunction(id => {
+      // This acceptance expression and its3s/50ms polling contract are unchanged.
+      const settled = !document.querySelector(".web-swipe-exit-ghost,.web-swipe-reaction") && topSwipeCard.getAnimations().length === 0;
+      try {
+        const now = performance.now(), motion = swipeVisualMotions.get(topSwipeCard), animations = topSwipeCard.getAnimations();
+        const all = window.motionSettleDiagnostics ||= [];
+        let trace = all.find(item => item.id === id);
+        if (!trace) { trace = { id, firstSampleEpochMs: performance.timeOrigin + now, totalSamples: 0, shiftedSamples: 0, samples: [] }; all.push(trace); }
+        trace.totalSamples += 1;
+        trace.samples.push({ now, epochMs: performance.timeOrigin + now, settled, visibility: document.visibilityState, hidden: document.hidden,
+          reducedMotion: window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+          ghostCount: document.querySelectorAll(".web-swipe-exit-ghost").length, reactionCount: document.querySelectorAll(".web-swipe-reaction").length,
+          cardAnimationCount: animations.length, cardAnimations: animations.map(animation => ({ kind: animation.constructor?.name || null,
+            animationName: animation.animationName || null, transitionProperty: animation.transitionProperty || null,
+            state: animation.playState, pending: animation.pending, currentTime: animation.currentTime, tracked: animation === motion })),
+          trackedCardMotion: Boolean(motion), busy: swipeFeedbackBusy, currentKey: recommendationTrackKey(currentRecommendation),
+          owner: { type: activePlayback.type, state: activePlayback.state, key: activePlayback.trackKey, generation: activePlayback.generation,
+            samePlayer: activePlayback.player === trackPreview } });
+        if (trace.samples.length > 96) { trace.samples.shift(); trace.shiftedSamples += 1; }
+      } catch (_) { /* Passive diagnostics cannot change the original acceptance result. */ }
+      return settled;
+    }, diagnostic.id, { polling: 50, timeout: 3000 });
+    diagnostic.pollPassed = true;
+  } catch (error) { diagnostic.pollPassed = false; diagnostic.error = { name: error.name, message: error.message }; throw error; }
+  finally { diagnostic.hostFinishedEpochMs = Date.now(); diagnostic.hostElapsedMs = performance.now() - diagnostic.hostStartedMonotonicMs; }
   await page.waitForTimeout(60);
   assert.equal(await page.locator(".web-swipe-exit-ghost, .web-swipe-reaction").count(), 0);
   assert.equal(await page.evaluate(() => topSwipeCard.classList.contains("is-swipe-awaiting")), false);
@@ -188,8 +327,7 @@ try {
   assert.equal(response.status(), 200, "The app asset must be served successfully");
   assert.equal(report.appHash, report.expectedAppHash, "The actual executed app bytes must match the selected local source/canonical bundle");
   await page.waitForFunction(() => typeof completeSwipeFeedback === "function");
-  const recordings = await page.evaluate(() => CURATED_FRIENDLY_OPENING_TRACKS.map(track => [track.previewUrl, recommendationTrackKey(track)]));
-  for (const [url, key] of recordings) if (url) previewRecordings.set(url, key);
+  await refreshPreviewRecordings();
   for (const selector of ["#privacyEssentialBtn", '#languageScreen [data-lang="pt"]', "#authGuestBtn", "#usageGuideContinueBtn", "#tasteCalibrationSkipBtn"]) {
     if (await page.locator(selector).isVisible()) await page.locator(selector).click();
   }
@@ -210,6 +348,7 @@ try {
     }
   });
   report.build = await page.evaluate(() => SONIC_APP_BUILD_ID);
+  await verifyColdStartFirstVote();
   const embedResets = await page.evaluate(() => {
     const host = document.createElement("div");
     host.hidden = true;
@@ -333,17 +472,60 @@ try {
   await vote("like", 7, { fault: true });
   report.checks.push("Decorative WAAPI throw cannot trap real feedback or the next card");
   assert.deepEqual(errors, []);
+  assert.equal(ambiguousPreviewUrls.size, 0, "A synthetic preview URL cannot represent different published recording keys");
   report.passed = true;
 } catch (error) {
   report.passed = false; report.error = error.stack;
-  report.failureState = await page.evaluate(() => ({ busy: swipeFeedbackBusy, key: recommendationTrackKey(currentRecommendation), likes: likedTrackHistory.length, passes: dislikedTrackHistory.length,
-    preview: { url: trackPreview.currentSrc, time: trackPreview.currentTime, paused: trackPreview.paused, ended: trackPreview.ended, status: previewStatus?.textContent },
-    animations: [...document.querySelectorAll(".web-swipe-exit-ghost,.web-swipe-reaction")].map(el => ({ className: el.className, animations: el.getAnimations().map(a => ({ time: a.currentTime, state: a.playState, rate: a.playbackRate })) })),
-    frames: window.motionTrace })).catch(() => null);
+  report.failureState = await page.evaluate(() => {
+    const describe = animation => {
+      try {
+        return { kind: animation.constructor?.name || null, id: animation.id || null, animationName: animation.animationName || null,
+          transitionProperty: animation.transitionProperty || null, playState: animation.playState, pending: animation.pending, currentTime: animation.currentTime,
+          startTime: animation.startTime, playbackRate: animation.playbackRate, replaceState: animation.replaceState,
+          trackedCardMotion: animation === swipeVisualMotions.get(topSwipeCard), targetId: animation.effect?.target?.id || null,
+          pseudoElement: animation.effect?.pseudoElement || null, timing: animation.effect?.getTiming?.(),
+          computedTiming: animation.effect?.getComputedTiming?.(), keyframes: animation.effect?.getKeyframes?.() };
+      } catch (diagnosticError) { return { diagnosticError: diagnosticError.message }; }
+    };
+    const describeTrack = track => {
+      if (!track) return null;
+      try {
+        const metadata = catalogTrackMetadata(track), reviewed = reviewedCatalogRecording(track), publisher = reviewedExactAppleProof(track);
+        return { key: recommendationTrackKey(track), artist: track.artist, title: track.song, style: track.style, source: track.source || "",
+          rawPreviewUrl: track.previewUrl || "", rawPreviewCandidates: [...(track.previewCandidates || [])],
+          publishedCandidates: previewCandidatesForTrack(track), automaticCandidates: automaticDiscoveryPreviewCandidates(track),
+          automaticCapable: trackHasAutomaticDiscoveryPreview(track), automaticRequired: automaticDiscoveryPreviewRequired(track),
+          eligible: isTrackEligibleForRecommendation(track), previewChecked: track.previewChecked, previewMissing: track.previewMissing,
+          existenceVerified: track.existenceVerified, artistPreviewFallback: track.artistPreviewFallback || null,
+          metadata: { recordingId: metadata.recording_id || null, previewUrl: metadata.preview_url || null, sourceUrl: metadata.source_url || null },
+          reviewed: reviewed ? { recordingId: reviewed.recordingId, provider: reviewed.provider, previewUrl: reviewed.previewUrl || null } : null,
+          publisher: publisher ? { appleTrackId: publisher.appleTrackId, applePreviewAsset: publisher.applePreviewAsset } : null };
+      } catch (diagnosticError) { return { diagnosticError: diagnosticError.message }; }
+    };
+    const matching = [...catalog, ...CURATED_FRIENDLY_OPENING_TRACKS, ...suggestionQueueTracks];
+    for (const editions of alternateCatalogRecordings.values()) matching.push(...editions.values());
+    for (const members of reviewedCatalogMembershipsByStyle.values()) matching.push(...members.values());
+    const key = recommendationTrackKey(currentRecommendation);
+    return { busy: swipeFeedbackBusy, key, likes: likedTrackHistory.length, passes: dislikedTrackHistory.length,
+      currentCandidate: describeTrack(currentRecommendation),
+      sameKeyPublishedEditions: [...new Set(matching)].filter(track => recommendationTrackKey(track) === key).map(describeTrack),
+      preview: { url: trackPreview.currentSrc, declared: trackPreview.getAttribute("src") || "", owned: ownedTrackPreviewSource(currentRecommendation, trackPreview),
+        bound: trackPreviewElementMatchesTrack(currentRecommendation), errorCode: trackPreview.error?.code || null,
+        time: trackPreview.currentTime, paused: trackPreview.paused, ended: trackPreview.ended, status: previewStatus?.textContent },
+      activePlayback: { type: activePlayback.type, key: activePlayback.trackKey, state: activePlayback.state, generation: activePlayback.generation, samePlayer: activePlayback.player === trackPreview },
+      cardAnimations: topSwipeCard.getAnimations().map(describe), documentVisibility: document.visibilityState,
+      documentTimelineTime: document.timeline?.currentTime ?? null,
+      animations: [...document.querySelectorAll(".web-swipe-exit-ghost,.web-swipe-reaction")].map(el => ({ className: el.className, animations: el.getAnimations().map(describe) })),
+      frames: window.motionTrace };
+  }).catch(() => null);
   throw error;
 } finally {
   report.pageErrors = errors;
+  report.syntheticPreviewFixture = { scope: "All currently hydrated eligible published candidate pools; exact URL to actual recording-key declarations only. No provider-audio availability claim.",
+    declaredUrls: previewRecordings.size, ambiguousUrls: [...ambiguousPreviewUrls].map(url => ({ url, recordingKeys: [...previewRecordings.get(url)] })),
+    requests: fixturePreviewRequests };
   report.passiveEvents = await page.evaluate(() => window.swipeMotionEvents).catch(() => null);
+  report.settleDiagnostics = await page.evaluate(() => window.motionSettleDiagnostics || []).catch(() => null);
   await fs.mkdir(new URL("../.vercel/swipe-motion-20261209/", import.meta.url), { recursive: true });
   await fs.writeFile(out, JSON.stringify(report, null, 2));
   await context.close(); await browser.close(); await preview.stop();
