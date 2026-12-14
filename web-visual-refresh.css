@@ -369,6 +369,32 @@ html.sonic-web-refresh #appContent #discoverExplore .web-style-picker__group > s
   html.sonic-web-refresh #toast { top: auto; bottom: calc(var(--sonic-phone-nav-height) + env(safe-area-inset-bottom) + 12px); }
 
   html.sonic-web-refresh #appContent #swipeStartPanel { gap: 20px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard:not(.is-empty)) > .swipe-start-head {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 12px;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard:not(.is-empty)) #swipeHeroTitle { font-size: 22px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard:not(.is-empty)) #discoverFiltersBtn {
+    flex: none; width: auto !important; min-height: 44px; padding: 8px 11px; font-size: 11px;
+  }
+  /* Reserve the title's two lines so a long release cannot push voting under
+     the iPhone toolbar. The full strings remain in the accessible DOM. */
+  html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card { gap: 10px; padding: 2px 0 4px; }
+  html.sonic-web-refresh #appContent #topSwipeCard #topSwipeTitle {
+    display: block;
+    min-height: 2.3em; max-height: 2.3em; overflow: hidden;
+    margin: 0; font-size: 24px; line-height: 1.15; overflow-wrap: anywhere;
+  }
+  html.sonic-web-refresh #appContent #topSwipeCard #topSwipeMeta {
+    max-width: 100%; margin: 5px 0 0; font-size: 14px; line-height: 1.45;
+    overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+  }
+  html.sonic-web-refresh #appContent #topSwipeCard .swipe-track-signals { flex-wrap: nowrap; margin-top: 6px; gap: 5px; min-width: 0; }
+  html.sonic-web-refresh #appContent #topSwipeCard .swipe-track-signals > span {
+    flex: 0 1 auto; min-width: 0; padding: 4px 7px; font-size: 10px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  html.sonic-web-refresh #appContent #topSwipeCard #topSwipeStyleChip { max-width: 56%; }
+  html.sonic-web-refresh #appContent #topSwipeCard #topSwipeStyleChip::before { display: none; }
   html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard.is-empty) { gap: 16px; }
   html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard.is-empty) > .swipe-start-head {
     grid-template-columns: minmax(0,1fr) 98px; column-gap: 10px; row-gap: 7px;

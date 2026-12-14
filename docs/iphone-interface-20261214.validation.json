@@ -1,11 +1,11 @@
 {
   "kind": "iphone-interface-release",
-  "visualVersion": "20261214iphone1",
+  "visualVersion": "20261214iphone2",
   "baseCommit": "4d314fc96f8748eeb3a9647f27ef983324f9827f",
   "createdAt": "2026-12-14T04:41:42.505097+00:00",
   "ui": {
-    "file": ".vercel/iphone-ui-20261214/ui-approved-candidate/checks.json",
-    "sha256": "4ad7f176ca8a51b551c12ab26df3659020d054172e4da8a226995aabbde4d5ab",
+    "file": ".vercel/iphone-ui-20261214/ui-final-fixed/checks.json",
+    "sha256": "e09336b851ae251538bd028d495e5d29aaba711ec57a0a095c4db46ec0027707",
     "passed": true,
     "layouts": 12,
     "engines": [
@@ -40,7 +40,7 @@
     ]
   },
   "multilingual": {
-    "file": ".vercel/iphone-ui-20261214/multilingual-approved-candidate/webkit/checks.json",
+    "file": ".vercel/iphone-ui-20261214/multilingual-final-fixed/webkit/checks.json",
     "sha256": "269c89393253e15891f3813914001f60a69e1b37008ad6e393063a6df8c6d8a9",
     "layouts": 75,
     "populatedLayouts": 15,
@@ -51,9 +51,9 @@
     ]
   },
   "assets": {
-    "index.html": "29f92aa05e1ec6256adab3bfa6e98be5c17b307681eb6e0d10c3253e97ec68bb",
-    "web-visual-refresh.css": "b84448d4d92c63c46eae909e205e188284e7240ebbe23b45d203666747f242e8",
-    "web-visual-refresh.js": "6e32fdf372400e9deadd028a276e09ffbe1c93e1713629d1a55e23d3d4b06fa6",
+    "index.html": "d18870868e7e26e8552ff4f83a555477448f7cd52442379bd98859e1d71560db",
+    "web-visual-refresh.css": "d263a643b8af05d24eb538605a5b019cdaf4c24299a1d37452cb8e06917a6369",
+    "web-visual-refresh.js": "a6666b65d7a2d3b42a74930b309404dfbb8a2d81b967a469b4fbb22b15ddca69",
     "app.js": "96a5ff1fca6115b5c69257b81ff9a6dbe53fc1e7fc4fd7924cc89f608489234b",
     "app.min.js": "c0a85aab6340dd46adc29ec43d5c1e5182517214cb8c818fd7b07ce1b135e055",
     "web-swipe.css": "8da0b7a81a46212e86e527bcb0336117caf27add4d83e55bad392a78a92e5ae7",
@@ -61,8 +61,8 @@
     "catalog-runtime.min.js": "bd37e6922f31553f309b93d6b0a30f12edd1c53aa72e8ae977f1e8aa8e3aa164",
     "data/runtime-catalog-v1/manifest.json": "e107d9ba7bbe6b8dabfcf661229e2e2d58261ac5157592ec5cecc91e9dce80fb"
   },
-  "publication": "pending",
-  "nativeSafari": "pending",
+  "publication": "pending_card_layout_fix",
+  "nativeSafari": "pending_after_card_layout_fix",
   "limits": [
     "UI fixtures use offline providers, not audio evidence.",
     "iOS Simulator test will be separate; no physical device or Instagram in-app browser claim."
@@ -72,5 +72,39 @@
     ".vercel/iphone-ui-20261214/ui-final/checks.json",
     ".vercel/iphone-ui-20261214/ui-release/checks.json",
     ".vercel/iphone-ui-20261214/ui-final-candidate/checks.json"
-  ]
+  ],
+  "updatedAt": "2026-12-14T04:56:16.537059+00:00",
+  "longCardRegression": {
+    "file": ".vercel/iphone-ui-20261214/long-card-final/checks.json",
+    "sha256": "61d4fbb10acbb90eb50a632b164835108b16517d7069f85a212580888ae56636",
+    "passed": true,
+    "cases": 8,
+    "textPresentations": 24,
+    "providers": "blocked",
+    "syntheticPresentationOnly": true,
+    "cardHeightAndPositionStable": true,
+    "nativeFailureEnvelope": {
+      "cardTop": 256,
+      "navTop": 707,
+      "minimumWholeVoteClearance": 4
+    }
+  },
+  "nativeFirstPass": {
+    "visualVersion": "20261214iphone1",
+    "commit": "90b23518bcf8c0eca323010f2e22b97d47bb280c",
+    "status": "failed",
+    "completedDecisions": 11,
+    "confirmedAudioUi": 12,
+    "presentedCards": 13,
+    "reason": "On decision12, long title and album expanded the card and obscured voting controls behind bottom navigation.",
+    "process": {
+      "file": ".vercel/iphone-ui-20261214/native/native-iphone-ui-process.json",
+      "sha256": "b6e96b7f112618b84a35506a5e8712c36aa957fb0409656aa0410d82e2529a6f"
+    },
+    "log": {
+      "file": ".vercel/iphone-ui-20261214/native/native-iphone-ui.log",
+      "sha256": "e2df676204d7a81ed891da7456f7ecd8c2a3c1c7593c0210dfb42461ac6beb56"
+    },
+    "preserved": true
+  }
 }

@@ -192,7 +192,7 @@
     if (!hero || !nav) return false;
     mounted = true;
     doc.documentElement.classList.add("sonic-web-refresh");
-    doc.documentElement.dataset.webVisualVersion = "20261214iphone1";
+    doc.documentElement.dataset.webVisualVersion = "20261214iphone2";
     const actions = hero.querySelector(".hero-actions");
     hero.insertBefore(nav, actions || null);
     const volumeControl = doc.getElementById("audioVolumeControl");
