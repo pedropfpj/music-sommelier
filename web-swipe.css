@@ -37,6 +37,14 @@ html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-gliding {
 }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-swipe-awaiting { opacity: 0; pointer-events: none; }
 html.sonic-web-refresh #appContent #topSwipeImage { -webkit-user-drag: none; }
+/* On iOS the initial implicit pointer capture must belong to the same
+   surface as the drag. Don't transfer it from a title, image or pulse. */
+html.sonic-web-refresh.ios-swipe-surface #appContent #topSwipeCard:not(.is-empty) > :is(.swipe-hero-art,.swipe-hero-copy,.swipe-card-count) {
+  pointer-events: none;
+}
+html.sonic-web-refresh.ios-swipe-surface #appContent #topSwipeCard:not(.is-gliding,.is-swipe-awaiting) .swipe-hero-copy :is(a,button,input,select,textarea,audio,iframe,label,[contenteditable="true"]) {
+  pointer-events: auto;
+}
 
 /* Intention belongs to the sleeve, with no frame around the music card.
    These two translated labels follow distance, never a timer or a vote. */

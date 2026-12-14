@@ -534,6 +534,9 @@ async function naturalTouchPoint(region, allowScroll) {
   const point = await target.evaluate((element, region) => {
     const box = element.getBoundingClientRect(), x = region === "gutter" ? 8 : box.left + box.width / 2, y = box.top + box.height / 2;
     const hit = document.elementFromPoint(x, y);
+    if (region !== "gutter" && CSS.supports("-webkit-touch-callout", "none") && hit !== document.getElementById("topSwipeCard")) {
+      throw new Error("iOS must capture both artwork and title touches directly on the card");
+    }
     return { x, y, target: hit?.tagName + "#" + (hit?.id || ""), insideCard: Boolean(hit?.closest("#topSwipeCard")),
       viewportWidth: innerWidth, viewportHeight: innerHeight };
   }, region);

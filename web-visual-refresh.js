@@ -202,6 +202,7 @@
     if (!hero || !nav) return false;
     mounted = true;
     doc.documentElement.classList.add("sonic-web-refresh");
+    if (root.CSS?.supports?.("-webkit-touch-callout", "none")) doc.documentElement.classList.add("ios-swipe-surface");
     doc.documentElement.dataset.webVisualVersion = "20261214iphone3";
     const actions = hero.querySelector(".hero-actions");
     hero.insertBefore(nav, actions || null);

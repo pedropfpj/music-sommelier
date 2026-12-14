@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe22";
+const SONIC_APP_BUILD_ID = "20261214swipe23";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -26396,9 +26396,15 @@ function discoveryFilterSummaryCopy() {
 
 function renderDiscoveryFilterSummary() {
   const busy = discoveryActionBusy();
-  updateDiscoverStyleShortcuts(styleEl?.value || "", busy);
-  for (const button of discoverGenreResults?.children || []) {
-    button.setAttribute("aria-disabled", String(busy));
+  // A swipe briefly locks discovery. Don't write hundreds of attributes
+  // to collapsed pickers on release. The unlock always refreshes them.
+  if (!swipeFeedbackBusy || !discoverStyleShortcuts?.hidden) {
+    updateDiscoverStyleShortcuts(styleEl?.value || "", busy);
+  }
+  if (!swipeFeedbackBusy || !discoverGenreResults?.hidden) {
+    for (const button of discoverGenreResults?.children || []) {
+      button.setAttribute("aria-disabled", String(busy));
+    }
   }
   const summary = document.getElementById("discoveryFilterSummary");
   const chips = document.getElementById("discoveryFilterChips");
