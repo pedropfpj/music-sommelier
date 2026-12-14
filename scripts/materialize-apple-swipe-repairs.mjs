@@ -1,3 +1,5 @@
+import { verifiedHistoricalAudio } from './apple-swipe-historical-assets.mjs';
+
 // Bind only already verified Apple editions to existing catalog tracks.
 // Input is a local metadata cache and playback receipts. Never fetch or store audio.
 import { strict as assert } from 'node:assert';
@@ -108,7 +110,8 @@ export function validateAppleBinding(row, binding) {
   if (fullTitle || proof.selection === 'exact_known_release_name_and_duration') {
     assert.ok(proof.album && proof.album === legacyEvidence(row)?.album && normalize(proof.album) === normalize(proof.collection), 'Unbound release');
   }
-  assert.ok(/^https:\/\/audio-ssl\.itunes\.apple\.com\/itunes-assets\/AudioPreview\d+\/[A-Za-z0-9._/-]+\.m4a$/.test(previewUrl));
+  assert.ok(/^https:\/\/audio-ssl\.itunes\.apple\.com\/itunes-assets\/AudioPreview\d+\/[A-Za-z0-9._/-]+\.m4a$/.test(previewUrl) ||
+    verifiedHistoricalAudio(id, previewUrl, proof.audioSha256));
   assert.ok([proof.audioSha256, proof.metadataSha256].every(h => digest.test(h)));
   assert.ok(proof.pcmMs >= 3000 && proof.playedMs >= 3000 && Number.isFinite(Date.parse(proof.checkedAt)));
   assert.equal(proof.bindingSha256, sha(JSON.stringify({ ...binding, proof: { ...proof, bindingSha256: undefined } })),

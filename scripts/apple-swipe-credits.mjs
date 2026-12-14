@@ -1,3 +1,5 @@
+import { approvedHistoricalPreview } from './apple-swipe-historical-assets.mjs';
+
 // Offline metadata suggestions only. Require a legacy import whose generator
 // stored a primary artist instead of all the participants in the recording.
 import { readFileSync } from 'node:fs';
@@ -162,10 +164,13 @@ export function legacyEvidence(row) {
 }
 
 export function trackShape(t) {
+  return (media.test(t.previewUrl || '') || approvedHistoricalPreview(t.trackId, t.previewUrl)) && trackMetadataShape(t);
+}
+
+export function trackMetadataShape(t) {
   if (
     !num(t.artistId) || !num(t.trackId) ||
     !Number.isSafeInteger(t.trackTimeMillis) || t.trackTimeMillis <= 0 ||
-    !media.test(t.previewUrl || '') ||
     !/^https:\/\/is\d+(?:-ssl)?\.mzstatic\.com\/[^?#]+/i.test(t.artworkUrl100 || '')
   ) return false;
 

@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { approvedHistoricalPreview } from './apple-swipe-historical-assets.mjs';
 // Candidate research only. Never changes catalog rows, activates a provider,
 // claims cross-provider equivalence, or treats a search page as playable audio.
 import fs from 'node:fs/promises';
@@ -60,7 +61,8 @@ export function selectRecoveryCandidate(row,candidates){
  if(!(duration>0))return{status:'missing_original_duration',candidates:[]};
  const matches=candidates.filter(value=>value.kind==='song'&&String(value.trackId)===appleId(value.trackViewUrl)&&
   norm(value.artistName)===norm(row.artist)&&norm(value.trackName)===norm(row.song)&&
-  Math.abs(Number(value.trackTimeMillis)/1000-duration)<=2.1&&previewAllowed(value.previewUrl)&&artworkAllowed(value.artworkUrl100));
+  Math.abs(Number(value.trackTimeMillis)/1000-duration)<=2.1&&
+  (previewAllowed(value.previewUrl)||approvedHistoricalPreview(value.trackId,value.previewUrl))&&artworkAllowed(value.artworkUrl100));
  const distinct=[...new Map(matches.map(value=>[String(value.trackId),value])).values()];
  if(!distinct.length)return{status:'no_exact_artist_title_version_duration_match',candidates:[]};
  if(distinct.length===1)return{status:'metadata_matched_candidate',candidate:distinct[0],selection:'single_exact_provider_match',candidates:distinct};

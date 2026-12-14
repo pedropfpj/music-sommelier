@@ -12,9 +12,10 @@ const csvFiles = new Map();
 
 // CSV path and physical line, original style/artist/title, full Apple artist/title,
 // release, genre, artist ID, track ID, collection ID, duration (ms), release day,
-// and optional reviewed Apple trackExplicitness for album-specific matching.
+// optional reviewed Apple trackExplicitness and optional releaseConstraint flag.
+// Each release constraint requires an explicit release match including its version.
 for (const [csv, csvLine, style, artist, song, artistName, trackName, collectionName,
-  primaryGenreName, artistId, trackId, collectionId, trackTimeMillis, day, explicit] of [
+  primaryGenreName, artistId, trackId, collectionId, trackTimeMillis, day, explicit, releaseConstraint] of [
   ["data/verified_track_expansion_v5.csv", 1136, "brazilian_funk", "MC Kevin o Chris", "Biquini Cavadinho", "MC Kevin O Chris, MC Vitinho Avassalador & DJ CZ", "Biquini Cavadinho", "Biquini Cavadinho - Single", "Latin", 1430297563, 1876985724, 1876985722, 112615, "2026-02-06"],
   ["data/verified_track_expansion_v5.csv", 232, "hard_trance", "Kai Tracid", "Mockmoon (Peace, Love, XTC)", "Kai Tracid & Genlog", "Mockmoon (Peace, Love, XTC)", "Mockmoon (Peace, Love, XTC) - Single", "Techno", 17503195, 1757602723, 1757602719, 368120, "2022-08-05"],
   ["data/verified_track_expansion_v10.csv", 789, "rawstyle", "Crypsis", "Get Hit (Alpha² Remix)", "Crypsis & Sasha F", "Get Hit (Alpha² Remix) [feat. Sasha F]", "Get Hit (Alpha² Remix) - Single", "Dance", 291840596, 1195184852, 1195184176, 179264, "2016-08-05"],
@@ -285,13 +286,138 @@ for (const [csv, csvLine, style, artist, song, artistName, trackName, collection
   ["data/verified_track_expansion_v7.csv", 358, "forest_psy", "Jangaramongara", "BRAZILIAN MAGENTA", "Lulio & Jangaramongara", "BRAZILIAN MAGENTA", "Kaiju Computer Attack - Single", "Trance", 1507182593, 1773999199, 1773998927, 503566, "2024-10-18", "notExplicit"],
   ["data/verified_track_expansion_v7.csv", 366, "forest_psy", "Kabayun", "Future Kids (148 Bpm)", "Fungus Funk, Kabayun & Ingrained Instincts", "Future Kids (148 Bpm)", "Bubble Universe (Compiled by Emiel & Giuseppe)", "Trance", 153653460, 1563046304, 1563046085, 442454, "2019-04-05", "notExplicit"],
   ["data/verified_track_expansion_v7.csv", 367, "forest_psy", "Krapul", "Conductor of Magic", "Daksinamurti & Krapul", "Conductor of Magic", "Galactic Beads", "Trance", 580434383, 1791787446, 1791787437, 488017, "2025-02-01", "notExplicit"],
-  ["data/verified_track_expansion_v7.csv", 400, "forest_psy", "Southwild", "They're After Us", "Cosinus & Southwild", "They're After Us", "Rites of Passage", "Trance", 1000937802, 1672037685, 1672037428, 441541, "2023-02-28", "notExplicit"]
+  ["data/verified_track_expansion_v7.csv", 400, "forest_psy", "Southwild", "They're After Us", "Cosinus & Southwild", "They're After Us", "Rites of Passage", "Trance", 1000937802, 1672037685, 1672037428, 441541, "2023-02-28", "notExplicit"],
+  // Reviewed Apple credits with matched catalog release and edition.
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 792, "microhouse", "Isolee", "Beau mot plage", "Isolée", "Beau mot plage", "Rest", "House", 4040057, 1783616596, 1783616587, 406413, "1998-09-01", "notExplicit"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 790, "microhouse", "Isolee", "Alleinunterhalter", "Isolée", "Alleinunterhalter", "Rest", "Breakbeat", 4040057, 1783617005, 1783616587, 250973, "2000-01-01", "notExplicit"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 795, "microhouse", "Isolee", "Rest", "Isolée", "Rest", "Rest", "Breakbeat", 4040057, 1783616598, 1783616587, 316760, "2000-01-01", "notExplicit"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 1028, "singeli", "Jay Mitta", "Tatizo Pesa", "Jay Mitta, Dogo Mjanja", "Tatizo Pesa (feat. Dogo Janja)", "Tatizo Pesa", "Electronic", 1548442024, 1548442020, 1548442003, 184969, "2019-01-11", "notExplicit"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 230, "edm_trap", "Hucci", "iii", "Hucci & OZZIE", "iii (feat. Johnny Rain)", "iii (feat. Johnny Rain) - Single", "Hip-Hop/Rap", 587956078, 1662749489, 1662749487, 305000, "2023-01-20", "explicit"],
+  ["data/electronic_artist_diversity_v24_20261105.csv", 141, "schranz", "Malke", "Pursuit Of Happiness (feat. Madsin, Peakock) (Original Mix)", "Malke", "Pursuit of Happiness (feat. Madsin, Peakock)", "Ask For Happiness - Single", "Dance", 313498291, 6823307188, 6823307187, 275671, "2026-10-23", "notExplicit"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 110, "chicago_house", "Farley Jackmaster Funk", "Give Yourself to Me", "Farley \"Jackmaster\" Funk", "Give Yourself to Me", "Farley \"Jackmaster\" Funk", "Dance", 56377814, 1601916464, 1601916237, 248307, "2005-03-08", "explicit"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 111, "chicago_house", "Farley Jackmaster Funk", "I Need a Friend", "Farley \"Jackmaster\" Funk", "I Need a Friend", "Farley \"Jackmaster\" Funk", "Dance", 56377814, 1601916940, 1601916237, 365427, "2005-03-08", "explicit"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 113, "chicago_house", "Farley Jackmaster Funk", "Jackin' the Bass", "Farley \"Jackmaster\" Funk", "Jackin' the Bass", "Farley \"Jackmaster\" Funk", "Dance", 56377814, 1601916734, 1601916237, 444907, "2005-01-01", "explicit"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 212, "chillstep", "Blackmill", "Let It Be (feat. Veela)", "Blackmill", "Let It Be", "Miracle", "Electronic", 423339214, 6825376785, 6825376782, 363433, "2011-12-21", "notExplicit"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 243, "complextro", "Wolfgang Gartner", "We Own the Night", "Tiësto & Wolfgang Gartner", "We Own the Night (Original Mix) [feat. Luciana]", "Club Life, Vol. Two - Miami", "Dance", 4091218, 518613807, 518613797, 331385, "2012-04-06", "notExplicit"],
+  ["data/electronic_artist_diversity_v24_20261105.csv", 108, "ebm", "FIX8:SED8", "My Mistress", "Fix8:Sëd8", "My Mistress", "Foren6 (Surgical Precision Edition)", "Electronic", 261358830, 6795934142, 6795934141, 291000, "2026-10-16", "notExplicit"],
+  ["data/verified_track_expansion_v8.csv", 413, "hardstyle", "Brennan Heart", "Explode", "Dimitri Vegas & Like Mike, Timmy Trumpet & Darius & Finlay", "Explode (feat. Brennan Heart)", "Explode (feat. Brennan Heart) - Single", "Dance", 1485761558, 1724049305, 1724049303, 159484, "2024-01-26", "notExplicit"],
+  ["data/verified_track_expansion_v8.csv", 11, "breakcore", "Bong-Ra", "Felbomlasztott Mentökocsi (Bong-Ra Remix)", "Venetian Snares & Bong-Ra", "Felbomlasztott Mentökocsi (Bong-Ra Remix)", "4 Adaptations of Rossz Csillag Alatt Született - EP", "Alternative", 27156818, 720617521, 720617450, 238000, "2006-04-24", "notExplicit"],
+  ["data/verified_track_expansion_v8.csv", 385, "goa_trance", "Pleiadians", "Plasma Light (Imaginarium Remix)", "Etnica & Pleiadians", "Plasma Light (Imaginarium Remix)", "Trancefusion Chapter 2 (Compiled by Boom Shankar)", "Techno", 32616644, 1213892463, 1213892034, 417606, "2017-02-13", "notExplicit"],
+  ["data/verified_track_expansion_v8.csv", 742, "synthwave", "Electric Youth", "Forever (feat. The Hacker & Electric Youth)", "Gesaffelstein", "Forever (feat. The Hacker & Electric Youth)", "Hyperion", "Electronic", 283928791, 1453895669, 1453895416, 271733, "2019-03-08", "notExplicit"],
+  ["data/verified_track_expansion_v7.csv", 300, "dark_psy", "Will O Wisp", "Time Vortex", "Frantic Noise & Will O' Wisp", "Time Vortex", "Trance Nodriza", "Trance", 260058487, 1246826208, 1246826104, 564360, "2017-06-16", "notExplicit"],
+  ["data/verified_track_expansion_v10.csv", 479, "hard_techno", "Charlie Sparks", "Back From The Baker", "Charlie Sparks (UK) & ELEKTRA MUSIC", "Back from the Baker", "Back from the Baker - Single", "Hardcore", 1472817637, 1826593236, 1826593235, 338125, "2025-08-01", "notExplicit"],
+  ["data/verified_track_expansion_v10.csv", 480, "hard_techno", "Charlie Sparks", "Bankai", "Charlie Sparks (UK)", "Bankai", "Bankai - Single", "Dance", 1472817637, 1877674010, 1877674009, 347789, "2026-04-03", "notExplicit"],
+  ["data/verified_track_expansion_v10.csv", 482, "hard_techno", "Charlie Sparks", "Power", "Charlie Sparks (UK) & Azyr", "Power", "Power - Single", "Dance", 1472817637, 1871518030, 1871518028, 254930, "2026-02-20", "notExplicit"],
+  ["data/underrepresented_subgenre_expansion_v18_20260820.csv", 38, "baltimore_club", "Scottie B", "I'm Ill Remix", "DJ Scottie B", "I'm Ill (Remix)", "Mr. International", "Electronic", 123074351, 285275428, 285275383, 256354, "2008-07-15", "cleaned"],
+  ["data/verified_track_expansion_v6.csv", 356, "twilight_psy", "A-Mush", "Fractal Syndrom", "Magneto & A-MUSH", "Fractal Syndrom", "Scope", "Trance", 1734973375, 465072908, 465072807, 478082, "2011-09-30", "notExplicit"],
+  ["data/verified_track_expansion_v5.csv", 30, "twilight_psy", "Aphid Moon", "Hidden Dragon", "Aphid Moon & Atoned Splendor", "Hidden Dragon", "Kui", "Trance", 4698472, 1037033306, 1037032961, 536323, "2012-08-01", "notExplicit"],
+  ["data/catalog_playable_depth_v16_20260622.csv", 169, "forest_psy", "Traxon", "Swamp Shinning", "Traxon & Sutemi", "Swamp Shinning", "Tropical Swamp", "Trance", 543600661, 1000823322, 1000823315, 460816, "2015-06-22", "notExplicit"],
+  ["data/pachamama_2026_playable_tracks.csv", 2, "dark_psy", "Zik", "Changa Reporter", "Elowinz & ZIK", "Changa Reporter", "Ritornello", "Electronic", 842752590, 1792414530, 1792414107, 402262, "2025-01-21", "notExplicit"],
+  ["data/verified_track_expansion_v5.csv", 1230, "rawstyle", "Radical Redemption", "The Mighty Arena", "Radical Redemption & Nolz", "The Mighty Arena (Official Supremacy 2022 Anthem)", "The Mighty Arena (Official Supremacy 2022 Anthem) - Single", "Dance", 498200299, 1641474945, 1641474941, 365173, "2022-09-09", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v5.csv", 272, "minimal_techno", "Carl Craig", "Lotus", "Carl Craig, Dubfire & Kate Elsworth", "Lotus (Edit)", "Lotus (Edit) - Single", "Dance", 4084473, 1677654618, 1677654432, 252581, "2020-02-14", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v5.csv", 968, "wave", "Skeler", "Nose to the Grindstone", "Skeler & Devilish Trio", "Nose to the Grindstone (Skeler Remix)", "Nose to the Grindstone (Skeler Remix) - Single", "Electronic", 1257397468, 1666052141, 1666052140, 199928, "2023-02-17", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v5.csv", 12, "psytrance", "Astrix", "Aztechno Dream", "Astrix & Alien Project", "Aztechno Dream (Faders Remix)", "Aztechno Dream (Faders Remix) - Single", "Trance", 71080670, 1730639706, 1730639705, 509793, "2019-11-25", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 733, "mainstage_techno", "Eli Brown", "XTC", "Solardo & Eli Brown", "XTC (Sosa Remix)", "XTC (Sosa Remix) - Single", "Dance", 1013833249, 1483988917, 1483988916, 251066, "2019-10-25", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 523, "ghetto_house", "DJ Deeon", "Freak Like Me", "Lee Walker & DJ Deeon", "Freak Like Me (Ben Kim Remix)", "Freak Like Me (Ben Kim Remix) - Single", "Dance", 437183717, 1829953557, 1829953556, 175878, "2025-08-22", "notExplicit", "named_version"],
+  ["data/underrepresented_subgenre_expansion_v18_20260820.csv", 293, "makina", "Ruboy", "Formule Makina", "Ruboy & DJ Cesar", "Formule Makina (Short Edit)", "Formule Makina (Short Edit) - Single", "Dance", 1830147089, 1760101954, 1760101953, 248549, "2024-08-02", "notExplicit", "named_version"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 642, "uk_hardcore", "Dougal & Gammer", "Make It If We Try", "Dougal & Gammer & Lyck", "Make It If We Try (Hardcore Mix)", "Make It If We Try (Hardcore Mix) - Single", "Dance", 185276228, 1035208240, 1035208238, 392324, "2015-10-05", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 1150, "uk_hardcore", "Hixxy", "Superhuman", "Hixxy & Re-Con", "Superhuman (Technikore & JTS Remix)", "Superhuman (Technikore & JTS Remix) - Single", "Hardcore", 257858714, 1259705030, 1259705023, 320471, "2017-08-18", "notExplicit", "named_version"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 421, "jersey_club", "R3LL", "All 2 U (feat. Kiff)", "R3LL & HVNS", "All 2 U (feat. Kiff) [MERCE VIP]", "All 2 U (feat. Kiff) [MERCE VIP] - Single", "Electronica", 917019139, 1439652563, 1439652562, 272951, "2016-08-05", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 1131, "uk_bass", "Pearson Sound", "Chant", "Or:la & Pearson Sound", "Chant (Pearson Sound Edit)", "Chant (Pearson Sound Edit) - Single", "Breakbeat", 1156341336, 1779324324, 1779323925, 357020, "2024-11-27", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 492, "future_house", "Oliver Heldens", "Gecko (Overdrive)", "Oliver Heldens & Becky Hill", "Gecko (Overdrive) [Radio Edit]", "Gecko (Overdrive) [Radio Edit] - Single", "Dance", 608826395, 873131250, 873131193, 165441, "2014-05-17", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 501, "future_house", "Tchami", "I Wanna", "Shiba San & Tchami", "I Wanna (Tchami Remix)", "I Wanna (Tchami Remix) - Single", "Dance", 758408397, 1665167744, 1665167743, 215433, "2022-08-25", "notExplicit", "named_version"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 437, "kuduro_eletronico", "Os Lambas", "Stufa Lamba", "Os Lambas, DJ Marcelo & Dj Jesus", "Stufa Lamba (Mix Comboio)", "Stufa Lamba (Mix Comboio) - Single", "Afro House", 639599488, 1803225466, 1803225463, 300000, "2007-12-19", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 184, "brostep", "Skrillex", "Make It Bun Dem", "Skrillex & Damian \"Jr. Gong\" Marley", "Make It Bun Dem", "Make It Bun Dem - Single", "Dance", 356545647, 522765492, 522765477, 213697, "2012-05-01", "notExplicit"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 374, "edm_trap", "Baauer", "Lift You Up", "Danny Brown & Baauer", "Lift You Up (Baauer Remix)", "Lift You Up (Baauer Remix) - Single", "Hip-Hop/Rap", 217291005, 6763542833, 1895365570, 205161, "2026-05-12", "explicit", "named_version"],
+  ["data/verified_track_expansion_v10.csv", 701, "neurofunk", "The Upbeats", "Uncharted", "The Upbeats, Shapeshifter & Workforce", "Uncharted (Workforce Remix)", "Uncharted (Workforce Remix) - Single", "Jungle/Drum'n'bass", 32977858, 1517653312, 1517653311, 301278, "2020-07-03", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v10.csv", 15, "afro_house", "Enoo Napa", "Luxury", "Luka, Jaidene Veda & Enoo Napa", "Luxury (Enoo Napa Remix)", "Luxury (Enoo Napa Remix) - Single", "House", 1247029493, 1643161502, 1643161501, 408830, "2022-09-23", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 420, "euphoric_hardstyle", "Wildstylez", "Lose My Mind", "Brennan Heart, Wildstylez & Sub Zero Project", "Lose My Mind (Sub Zero Project Remix)", "Lose My Mind (Sub Zero Project Remix) - Single", "Dance", 258174147, 1702202386, 1702202074, 253012, "2023-09-01", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 157, "big_room_house", "Hardwell", "Call Me A Spaceman", "Hardwell", "Call Me a Spaceman (feat. Mitch Crown)", "Spaceman", "Dance", 270486655, 1681050403, 1681050401, 189375, "2012-01-23", "notExplicit"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 236, "complextro", "Wolfgang Gartner", "Animal Rights", "deadmau5 & Wolfgang Gartner", "Animal Rights (Westend Remix)", "Animal Rights (Westend Remix) - Single", "Dance", 78011850, 1872539406, 1872539405, 184688, "2026-03-06", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v10.csv", 667, "jungle", "Shy FX", "Disconnect", "Becky Hill, Mr. Williamz & Shy FX", "Disconnect (Shy FX Remix)", "Disconnect (Shy FX Remix) - Single", "Dance", 533839517, 1703060916, 1703060903, 180599, "2023-08-25", "explicit", "named_version"],
+  ["data/verified_track_expansion_v8.csv", 472, "hardstyle", "Warface", "2 Be High", "HOLY PRIEST, Nico Moreno & Warface", "2 Be High (Holy Priest Remix)", "2 Be High (Holy Priest Remix) - Single", "Techno", 315818977, 1783153645, 1783153394, 195656, "2024-12-18", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v10.csv", 319, "frenchcore", "Billx", "My wing", "Billx & Otyken", "My Wing (Rave Music Edit)", "My Wing (Rave Music Edit) - Single", "Dance", 327541828, 1657362556, 1657362255, 246000, "2022-12-02", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v10.csv", 334, "frenchcore", "Maissouille", "Ganjaman", "Alfons & Maissouille", "Ganjaman (Maissouille Remix)", "Ganjaman (Maissouille Remix) - Single", "Dance", 328117619, 1746098602, 1746098237, 213000, "2023-08-04", "explicit", "named_version"],
+  ["data/verified_track_expansion_v8.csv", 191, "frenchcore", "Billx", "La mort avec toi", "Billx & Gargäntua", "La mort avec toi (Billx remix)", "La mort avec toi (Billx remix) - Single", "Hardcore", 327541828, 1607118127, 1607118126, 202857, "2022-01-28", "explicit", "named_version"],
+  ["data/verified_track_expansion_v8.csv", 192, "frenchcore", "Billx", "Shum", "Go_A & Billx", "Shum (Billx Remix)", "Shum (Billx Remix) - Single", "Dance", 1502267232, 1586675400, 1586675399, 264117, "2021-09-24", "notExplicit", "named_version"],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 422, "techno", "Len Faki", "Celtic Cross", "Ian Pooley & Len Faki", "Celtic Cross (Len Faki Remix)", "Celtic Cross (Len Faki Remix) - Single", "Techno", 29212120, 1664926749, 1664926748, 396305, "2016-03-28", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v8.csv", 559, "melodic_techno", "Joris Voorn", "set me free", "Aaron Hibell, Alex Wann & Joris Voorn", "set me free (Joris Voorn Remix)", "set me free (Joris Voorn Remix) - Single", "Dance", 1126849981, 1869144485, 1869144471, 202205, "2026-01-30", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v8.csv", 564, "melodic_techno", "Kevin de Vries", "Another World", "MEDUZA, HAYLA, Kevin de Vries & SLVR", "Another World (Kevin de Vries & SLVR Remix)", "Another World (Kevin de Vries & SLVR Remix) - Single", "Dance", 1449138676, 1778297738, 1778297723, 212126, "2024-11-15", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v8.csv", 576, "melodic_techno", "Mind Against", "Hypercolour", "CamelPhat, Yannis & Mind Against", "Hypercolour (Mind Against Remix)", "Hypercolour (Mind Against Remix) - Single", "Dance", 385810888, 1523752055, 1523752054, 425050, "2020-07-31", "notExplicit", "named_version"],
+  ["data/catalog_playable_depth_v16_20260622.csv", 491, "progressive_psy", "Day Din", "Frequency", "Day Din & Coming Soon!!!", "Frequency (Aura Vortex Remix)", "Frequency (Aura Vortex Remix) - Single", "Trance", 252371175, 1459321294, 1459321293, 435429, "2019-05-03", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 573, "progressive_psy", "Captain Hook", "Liquid Hook", "Captain Hook & Liquid Soul", "Liquid Hook (Gorovich remix)", "Liquid Hook (Gorovich remix) - Single", "Trance", 141585929, 1884577316, 1884577315, 417391, "2026-03-30", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 583, "progressive_psy", "Fabio Fusco", "Bug's Nightmare", "Fabio Fusco & Moon", "Bug's Nightmare (Sesto Sento Remix)", "Bug's Nightmare (Sesto Sento Remix) - Single", "Trance", 323260520, 1730770926, 1730770924, 405634, "2017-01-23", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 587, "progressive_psy", "Flegma", "Shiva", "Zyce, Morten Granau & Flegma", "Shiva (Flegma Remix)", "Shiva (Flegma remix) - Single", "Trance", 303122457, 1497911169, 1497911168, 372000, "2020-03-09", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 593, "progressive_psy", "Hi Profile", "Elipsy", "Vegas (Brazil) & Hi Profile", "Elipsy (Hi Profile Remix)", "Elipsy (Hi Profile Remix) - Single", "Trance", 536287703, 1887658018, 1887658017, 452287, "2020-08-05", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 628, "progressive_psy", "Phaxe", "Falling", "Ghost Rider, Phaxe & Vegas (Brazil)", "Falling (Vegas Remix)", "Falling (Vegas Remix) - Single", "Trance", 214869062, 1894833561, 1894833560, 401143, "2026-05-08", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 637, "progressive_psy", "Ranji", "Can't Sleep", "Ranji & Ghost Rider", "Can't Sleep (Radio Version)", "Can't Sleep (Radio Version) - Single", "Trance", 208924665, 1516039242, 1516039241, 201467, "2020-06-26", "notExplicit", "named_version"],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 107, "house", "Louie Vega", "Cosmic Witch (feat. Anané)", "Louie Vega", "Cosmic Witch (feat. Anané) [Mochakk Remix]", "Cosmic Witch (feat. Anané) [Mochakk Remix] - Single", "Dance", 153848, 1666077051, 1666077050, 240000, "2023-02-03", "notExplicit", "named_version"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 469, "melodic_house", "Nora En Pure", "In The Air Tonight", "Nora En Pure & Lika Morgan", "In The Air Tonight (Croatia Squad Remix)", "In The Air Tonight (Croatia Squad Remix) - Single", "Dance", 346313872, 1505975397, 1505975392, 184426, "2020-03-27", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v10.csv", 624, "hardgroove_techno", "The Advent", "Voodoo", "The Advent & Industrialyzer", "Voodoo", "Solitude - Single", "Dance", 5207790, 1684772583, 1684772578, 339248, "2008-09-08", "notExplicit"],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 276, "tech_house", "Nic Fanciulli", "Witch Doctor", "John Summit & Nic Fanciulli", "Witch Doctor (Hot Since 82 Remix)", "Witch Doctor (Hot Since 82 Remix) - Single", "Dance", 1387587503, 1862824522, 1862824519, 217500, "2026-01-23", "notExplicit", "named_version"],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 313, "tech_house", "Shiba San", "All I Need", "Shiba San & Tim Baresko", "All I Need (Extended Mix)", "All I Need (Extended Mix) - Single", "Dance", 758408397, 1783992985, 1783992984, 369620, "1998-10-19", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 513, "full_on", "Sonic Species", "Spice Travel", "Sonic Species & Zen Mechanics", "Spice Travel (Imagine Mars Remix)", "Spice Travel (Imagine Mars Remix) - Single", "Trance", 280165498, 1742931542, 1742931541, 481690, "2024-06-07", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 425, "full_on", "Bizzare Contact", "Collision", "Dead Musicians Society & Bizzare Contact", "Collision (Dead Musicians Society Remix)", "Collision (Dead Musicians Society Remix) - Single", "Trance", 1492992301, 1500893508, 1500893507, 560902, "2020-03-12", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 498, "full_on", "Rinkadink", "Techmology", "Rinkadink, Akasha (BR) & Synthetic System", "Techmology (Akasha (BR) & Synthetic System Remix)", "Techmology (Akasha (BR) & Synthetic System Remix) - Single", "Trance", 68896351, 1732314473, 1732314471, 431096, "2024-03-21", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 514, "full_on", "Space Cat", "Clear Test Signal", "Pixel & Space Cat", "Clear Test Signal (Artifex Remix Nova Tribute)", "Clear Test Signal (Artifex Remix Nova Tribute) - Single", "Trance", 14942167, 6794118791, 6794118790, 532603, "2023-11-29", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v5.csv", 644, "jump_up", "SOTA", "Machete", "SOTA", "Machete (A.M.C Remix)", "Machete (A.M.C Remix) - Single", "Dance", 1389875801, 1728455808, 1728455807, 181034, "2024-02-29", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v5.csv", 185, "tech_trance", "John Askew", "Shine", "John Askew", "Shine (Sean Tyas Remix)", "Shine (Sean Tyas Remix) - Single", "Trance", 79344983, 1037349939, 1037349632, 363429, "2015-10-09", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v5.csv", 224, "hard_trance", "Scot Project", "O [Overdrive]", "Scot Project", "O [Overdrive] [Mark Sherry’s Acidburst Remix]", "O [Overdrive] [Mark Sherry’s Acidburst Remix] - Single", "Trance", 83913071, 1672545712, 1672545711, 240895, "2020-02-10", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v5.csv", 688, "jungle", "Krust", "Not Necessarily A Man", "Krust", "Not Necessarily A Man (L-Side Remix)", "Not Necessarily a Man (L-Side Remix) - Single", "Dance", 54761, 1488086309, 1488086303, 275959, "2019-12-09", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v5.csv", 691, "breakbeat", "Bicep", "Opal", "Bicep", "Opal (Four Tet Remix)", "Opal (Four Tet Remix) - Single", "Electronic", 406148755, 1344432410, 1344432408, 494257, "2018-03-07", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v5.csv", 11, "psytrance", "Astrix", "Artcore", "Astrix", "Artcore (Hi Profile Remix)", "Artcore (Hi Profile Remix) - Single", "Trance", 71080670, 1454602606, 1454602586, 451268, "2019-03-15", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v5.csv", 302, "deep_house", "Nora En Pure", "Saltwater", "Nora En Pure", "Saltwater (2015 Rework)", "Saltwater (2015 Rework) - Single", "House", 346313872, 1003705762, 1003705754, 372000, "2015-07-20", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v6.csv", 86, "dub_techno", "Charlotte de Witte", "One Mind", "Charlotte de Witte & Amelie Lens", "One Mind", "One Mind - EP", "Techno", 768227318, 1789604366, 1789604362, 345606, "2025-02-06", "notExplicit", "formatted_ep"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 715, "latin_house", "Mambana", "Felicidad", "Mambana", "Felicidad (Low Steppa Remix)", "Felicidad (Low Steppa Remix) - Single", "House", 42237852, 1823614846, 1823614845, 179012, "2025-07-18", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 657, "italo_disco", "Kano", "It's a War", "Kano", "It's a War (Purple Disco Machine & Lorenz Rhode Remix)", "It's a War (Purple Disco Machine & Lorenz Rhode Remix) - EP", "Disco", 596845493, 1637130611, 1637130607, 401773, "2022-08-19", "notExplicit", "named_version"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 652, "uk_hardcore", "Scott Brown", "Technophobia", "Scott Brown", "Technophobia (Darren Styles Remix)", "Technophobia (Darren Styles Remix) - Single", "Dance", 68236798, 6766370009, 6766370008, 152113, "2026-05-22", "notExplicit", "named_version"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 277, "eurodance", "La Bouche", "Be My Lover", "La Bouche", "Be My Lover (Remix)", "Be My Lover (Remix) - Single", "Electronic", 6505625, 1761306337, 1761306336, 203032, "2024-07-18", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 577, "hard_dance", "BK", "Revolution", "BK", "Revolution (Bk's Rework)", "Revolution (Bk's Rework) - Single", "Techno", 1450906234, 1715050674, 1715050479, 419347, "2021-09-10", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 585, "hard_dance", "Lisa Lashes", "What Can You Do 4 Me?", "Lisa Lashes", "What Can You Do 4 Me? (t e s t p r e s s Remix)", "What Can You Do 4 Me? (t e s t p r e s s Remix) - Single", "House", 201620772, 1781277161, 1781277160, 195840, "2024-12-20", "notExplicit", "named_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 856, "nu_skool_breaks", "Plump DJs", "Yes Yes", "Plump DJs", "Yes Yes (Hybrid Theory Remix)", "Yes Yes (Hybrid Theory Remix) - Single", "Garage", 31464235, 1099849446, 1099849432, 303750, "2016-05-02", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v10.csv", 704, "organic_house", "Bedouin", "Petra", "Bedouin", "Petra (Two Lanes Remix)", "Petra (TWO LANES Remix) - Single", "Dance", 466912252, 1836126959, 1836126956, 224385, "2025-01-24", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v10.csv", 419, "garage_house", "Barbara Tucker", "Beautiful People", "Barbara Tucker", "Beautiful People (Obskür Remix)", "Beautiful People (Obskür Remix) - Single", "House", 15833352, 1623603665, 1623603664, 333771, "1994-01-01", "notExplicit", "named_version"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 138, "chillstep", "Synkro", "Lost Here", "Synkro & Manos", "Lost Here", "Lost Here - EP", "Electronic", 119630330, 1116943011, 1116942760, 322349, "2013-12-01", "notExplicit", "formatted_ep"],
+  ["data/verified_track_expansion_v10.csv", 821, "rawstyle", "Rejecta", "Never Give Up", "Rejecta", "Never Give Up (Act of Rage Remix)", "Never Give Up (Act of Rage Remix) - Single", "Dance", 1348041057, 1889119390, 1889119389, 205500, "2026-04-10", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v8.csv", 629, "minimal_techno", "Plastikman", "TripTideThud", "Plastikman", "TripTideThud (Prada SS22 Menswear Version)", "TripTideThud (Prada SS22 Menswear Version) - Single", "Techno", 19379976, 1573560484, 1573560481, 360113, "2021-06-20", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v8.csv", 835, "trip_hop", "Morcheeba", "Hold It Down", "Morcheeba", "Hold It Down (Django Django's Bump & Run Remix)", "Hold It Down (Django Django's Bump & Run Remix) - Single", "Garage", 161916, 1888137251, 1888137248, 173624, "2025-02-25", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v8.csv", 335, "goa_trance", "California Sunshine", "Summer 89", "California Sunshine", "Summer 89 (Talamasca Remix)", "Summer 89 (Talamasca Remix) - Single", "Trance", 319656973, 1455042758, 1455042756, 483357, "2019-04-08", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v8.csv", 375, "goa_trance", "Man With No Name", "Possessed", "Man With No Name", "Possessed (Acid Punks remix)", "Possessed (Acid Punks remix) - Single", "Trance", 41259806, 1855841895, 1855841472, 573986, "2025-12-26", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 62, "ambient", "Laraaji", "Introspection", "Laraaji", "Introspection (Edit)", "Introspection (Edit) - Single", "Electronic", 7249191, 1260593193, 1260592921, 155412, "2017-07-19", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 622, "progressive_psy", "Ovnimoon", "Galactic Mantra", "Ovnimoon", "Galactic Mantra (Killerwatts Remix)", "Galactic Mantra (Killerwatts Remix) - Single", "Trance", 29842090, 1677340219, 1677340218, 492530, "2023-03-31", "notExplicit", "named_version"],
+  ["data/catalog_playable_depth_v16_20260622.csv", 515, "progressive_psy", "Ilai", "Secret Transition", "Ilai", "Secret Transition (Altered State Remix)", "Secret Transition (Altered State Remix) - Single", "Trance", 320728983, 1725152309, 1725152308, 438453, "2024-01-26", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 558, "progressive_psy", "Ace Ventura", "Rebirth", "Ace Ventura", "Rebirth (Faders & Blazy remix)", "Rebirth (Faders & Blazy remix) - Single", "Trance", 73027816, 1882748691, 1882748690, 442817, "2026-04-10", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 629, "progressive_psy", "Phaxe", "Leyenda", "Phaxe", "Leyenda (Groundbass remix)", "Leyenda (Groundbass remix) - Single", "Trance", 270971214, 1798224093, 1798224091, 487391, "2025-03-17", "notExplicit", "named_version"],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 31, "house", "Bob Sinclar", "I Go", "Bob Sinclar & Shine TTW", "I Go", "The Roses - EP", "Electronic", 14606058, 1811967924, 1811967923, 161153, "2025-05-22", "notExplicit", "formatted_ep"],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 60, "house", "Chez Damier", "Feel It", "George Smeddles & Chez Damier", "Feel It", "Angels - EP", "House", 972498717, 6763345845, 1895274792, 231562, "2026-05-22", "notExplicit", "formatted_ep"],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 89, "house", "Jimpster", "My Harmony", "Jimpster & Crackazat", "My Harmony", "Natural Child - EP", "Dance", 3883353, 1840796539, 1840796296, 356129, "2023-09-08", "notExplicit", "formatted_ep"],
+  ["data/verified_track_expansion_v10.csv", 200, "deep_techno", "Claudio PRC", "Rajosa", "Claudio PRC & NESS", "Rajosa", "Acidic Uniformity - EP", "Techno", 265933617, 874825804, 874825795, 400800, "2014-06-09", "notExplicit", "formatted_ep"],
+  ["data/verified_track_expansion_v10.csv", 751, "peak_time_techno", "Enrico Sangiuliano", "Reflection", "Charlotte de Witte & Enrico Sangiuliano", "Reflection", "Reflection - EP", "Techno", 768227318, 1679111474, 1679111468, 406585, "2023-03-17", "notExplicit", "formatted_ep"],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 272, "tech_house", "Nic Fanciulli", "Lalo’s Groove", "Nic Fanciulli", "Lalo’s Groove (Marco Carola Edit)", "Lalo’s Groove (Marco Carola Edit) - Single", "Dance", 80020595, 1846358146, 1846358145, 321631, "2025-10-24", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v10.csv", 384, "gabber", "Mad Dog", "No Gimmick", "DJ Mad Dog", "No Gimmick", "No Gimmick - EP", "Hardcore", 285886900, 1693995444, 1693995441, 300095, "2023-07-06", "notExplicit", "formatted_ep"],
+  ["data/catalog_playable_depth_v16_20260622.csv", 287, "full_on", "GMS", "The Ring", "GMS", "The Ring (DigiCult Remix)", "The Ring (DigiCult Remix) - Single", "Trance", 90320502, 1801798704, 1801798703, 460274, "2025-04-11", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v7.csv", 427, "full_on", "Bizzare Contact", "Sunrise", "Bizzare Contact", "Sunrise (DigiCult Remix)", "Sunrise (DigiCult Remix) - Single", "Trance", 256316423, 1859704003, 1859703999, 476690, "2025-12-26", "notExplicit", "named_version"],
+  ["data/verified_track_expansion_v5.csv", 129, "full_on_morning", "Vini Vici", "Corpo e Canção", "Vini Vici & Blazy", "Corpo e Canção (Festival Mix) (feat. Letícia Fialho)", "Corpo e Canção (Festival Mix) (feat. Letícia Fialho) - Single", "Trance", 733134278, 1785710687, 1785710681, 203239, "2025-01-17", "notExplicit", "guest_version"],
+  ["data/verified_track_expansion_v5.csv", 326, "progressive_house", "Vintage Culture", "Intro (Rework)", "Vintage Culture, Bruno Be & Öwnboss", "Intro (Rework) [feat. Ashibah] [Remix]", "Intro (Rework)[feat. Ashibah] [Remix] - Single", "Electronic", 649942687, 1490095185, 1490094781, 233000, "2019-12-13", "notExplicit", "guest_version"],
+  ["data/verified_track_expansion_v5.csv", 166, "trance_uplifting", "Simon Patterson", "Blink", "Simon Patterson", "Blink (feat. Lucy Pullin) [Ben Gold Remix]", "Blink (feat. Lucy Pullin) [Ben Gold Remix] - Single", "Trance", 140644377, 1519958604, 1519958602, 241429, "2020-07-27", "notExplicit", "guest_version"],
+  ["data/verified_track_expansion_v5.csv", 671, "jungle", "DJ Zinc", "Through It All", "DJ Zinc", "Through It All (feat. Maverick Sabre) [Hedex Remix]", "Through It All (feat. Maverick Sabre) [Hedex Remix] - Single", "Dance", 129531220, 1517093330, 1517093318, 230400, "2020-06-19", "notExplicit", "guest_version"],
+  ["data/low_coverage_subgenre_expansion_v21_20260820.csv", 514, "piano_house", "K-Klass", "Finally", "K-Klass & Reza", "Finally (K-Klass & Reza 2016 Remix) [feat. Bobbi Depasois]", "Finally (K-Klass & Reza 2016 Remix) [feat. Bobbi Depasois] - Single", "House", 4801612, 1130836992, 1130836780, 375605, "2016-08-08", "notExplicit", "guest_version"],
+  ["data/electronic_subgenre_expansion_v15_20260621.csv", 782, "melodic_house", "Lane 8", "Red Lights", "Lane 8", "Red Lights (feat. Emmit Fenn) [EMBRZ Remix]", "Red Lights (feat. Emmit Fenn) [EMBRZ Remix]", "Dance", 634763116, 1610276951, 1610276950, 206000, "2022-03-17", "notExplicit", "guest_version"],
+  ["data/verified_track_expansion_v8.csv", 867, "trip_hop", "UNKLE", "Only You", "UNKLE & Keinemusik", "Only You (feat. Miink & Wil Malone) [&ME Remix]", "Only You (feat. Miink & Wil Malone) [&ME Remix] - Single", "Electronic", 133444, 1743968679, 1743968678, 434233, "2024-05-17", "notExplicit", "guest_version"],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 97, "house", "Kings of Tomorrow", "How I Feel", "Kings of Tomorrow", "How I Feel (feat. April Morgan) [Sandy Rivera's Classic Mix]", "How I Feel (feat. April Morgan) [Sandy Rivera's Classic Mix] - Single", "Dance", 19927905, 1783985775, 1783985774, 315975, "2018-05-04", "notExplicit", "guest_version"],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 100, "house", "Kings of Tomorrow", "Strong Enough", "Kings of Tomorrow", "Strong Enough (feat. Penelope Calloway) [Kings of Tomorrow Deluxe Mix]", "Strong Enough (feat. Penelope Calloway) [Kings of Tomorrow Deluxe Mix] - Single", "Dance", 19927905, 1783984796, 1783984795, 219537, "2020-03-13", "notExplicit", "guest_version"],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 37, "house", "Bob Sinclar", "World Hold On (Children of the Sky)", "Bob Sinclar", "World Hold On (Children of the Sky) [feat. Steve Edwards] [Radio Edit]", "World Hold On (Children of the Sky) [Radio Edit] [feat. Steve Edwards] - Single", "Electronic", 14606058, 1727362089, 1727361822, 199195, "2004-08-10", "notExplicit", "guest_version"],
+  ["data/catalog_playable_depth_v16_20260622.csv", 364, "full_on", "Skazi", "The Drum", "Skazi & Aura Vortex", "The Drum (Aura Vortex Remix) [feat. MC Big Fish]", "The Drum (Aura Vortex Remix) [feat. MC Big Fish] - Single", "Trance", 60707545, 1581385653, 1581385650, 422937, "2021-08-19", "notExplicit", "guest_version"],
+  ["data/verified_track_expansion_v10.csv", 492, "hard_techno", "Klangkuenstler", "Man on the Moon", "Klangkuenstler", "Man on the Moon (feat. Alice Phoebe Lou) [Miguel Campbell Remix]", "Man on the Moon (feat. Alice Phoebe Lou) [Miguel Campbell Remix] - Single", "Dance", 497810051, 901971372, 901971358, 348520, "2014-07-23", "notExplicit", "guest_version"]
 ]) {
   const k = key({ style, artist, song });
   if (explicit !== undefined) assert.ok(['explicit', 'notExplicit', 'cleaned'].includes(explicit));
+  if (releaseConstraint !== undefined) {
+    assert.ok(['named_version', 'formatted_ep', 'guest_version'].includes(releaseConstraint));
+  }
   assert.ok(!byRow.has(k), 'Duplicate credit review');
   byRow.set(k, { csv, csvLine, artistName, trackName, collectionName, primaryGenreName,
-    artistId, trackId, collectionId, trackTimeMillis, day, explicit });
+    artistId, trackId, collectionId, trackTimeMillis, day, explicit, releaseConstraint });
 }
 
 function sourceFor(row, ref) {
@@ -329,6 +455,24 @@ function sourceFor(row, ref) {
   if (/^(verified_deezer_expansion_v[56]|cosmic_crew_2026_research)$/.test(original.source) &&
       (original.release_date !== ref.day || ref.day.endsWith('-01-01'))) return null;
   const base = ref.collectionName.replace(/ - (EP|Single)$/i, '');
+  // Only the punctuation between the name and EP can differ.
+  if (ref.releaseConstraint === 'formatted_ep') {
+    if (!/ - EP$/i.test(ref.collectionName) || release(ref.collectionName) !== release(original.label) ||
+        release(ref.trackName) !== release(original.song)) return null;
+    return { release: original.label };
+  }
+  // A shortened title requires the exact version in the source release,
+  // Apple album and Apple track. If the source omitted a guest, the same
+  // explicit credit must appear in both Apple titles.
+  if (ref.releaseConstraint === 'named_version' || ref.releaseConstraint === 'guest_version') {
+    const guest = ref.releaseConstraint === 'guest_version';
+    const titleCredit = ref.trackName.match(credit)?.[0];
+    if (guest && (!titleCredit || norm(titleCredit) !== norm(base.match(credit)?.[0]))) return null;
+    const version = s => release(guest ? s.replace(credit, '') : s);
+    const complete = version(ref.trackName);
+    if (!complete.startsWith(release(original.song) + ' ') ||
+        complete !== release(original.label) || complete !== version(base)) return null;
+  }
   if (release(base) !== release(original.label)) {
     const guest = base.match(credit)?.[0];
     if (!guest || !norm(ref.trackName).includes(norm(guest)) ||
@@ -344,7 +488,13 @@ const albumKey = name => release(name.replace(/ - (EP|Single)$/i, '').replace(cr
 const artistForms = new Map([
   ['Patife', 'DJ Patife'], ['Mad Dog', 'DJ Mad Dog'], ['Robin S', 'Robin S.'],
   ['PFM', 'P.F.M.'], ["Raison d'etre", "Raison d'Être"],
-  ['Ben Bohmer', 'Ben Böhmer'], ['Patrice Baumel', 'Patrice Bäumel']
+  ['Ben Bohmer', 'Ben Böhmer'], ['Patrice Baumel', 'Patrice Bäumel'],
+  ["Scottie B", "DJ Scottie B"],
+  ["Isolee", "Isolée"],
+  ["Farley Jackmaster Funk", "Farley \"Jackmaster\" Funk"],
+  ["FIX8:SED8", "Fix8:Sëd8"],
+  ["Will O Wisp", "Will O' Wisp"],
+  ["Charlie Sparks", "Charlie Sparks (UK)"]
 ]);
 const delimiter = '(?:, | & | feat\\. | featuring | x | with | vs\\.? )';
 const escape = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -355,10 +505,20 @@ function sourceCredit(row) {
   return new RegExp('(?:^|' + delimiter + ')(?:' + names.join('|') + ')(?=$|' + delimiter + ')');
 }
 
+// A documented participant can be billed only in the official title.
+// Keep the main artist in the candidate search so that an edition which
+// omits or contradicts the guest still disqualifies a disputed recording.
+function billedGuest(artist, title) {
+  const match = title.match(/[(\[]feat\. ([^()[\]]+)[)\]]/i);
+  return Boolean(match && artist.test(norm(match[1])));
+}
+
 function evidence(row, ref, artistUrl) {
   const origin = sourceFor(row, ref);
   const deltaMs = Math.abs(Number(row.duration_sec) * 1000 - ref.trackTimeMillis);
-  if (!origin || !(deltaMs <= 1000) || !sourceCredit(row).test(norm(ref.artistName))) return null;
+  const artist = sourceCredit(row);
+  if (!origin || !(deltaMs <= 1000) ||
+      (!artist.test(norm(ref.artistName)) && !billedGuest(artist, ref.trackName))) return null;
   return {
     source: row.source, csv: ref.csv, csvLine: ref.csvLine, ...origin,
     primaryArtist: row.artist, fullCredit: ref.artistName, fullTitle: ref.trackName,
@@ -379,13 +539,16 @@ export function selectReviewedCredit(index, row) {
   const ref = byRow.get(key(row));
   if (!ref || index.conflicts.has(String(ref.trackId))) return null;
   const artist = sourceCredit(row);
+  const guest = !artist.test(norm(ref.artistName)) && billedGuest(artist, ref.trackName);
   const titles = [norm(row.song), norm(ref.trackName)];
+  if (guest) titles.push(norm(ref.trackName.replace(credit, '')));
   const bucket = Math.round(Number(row.duration_sec) / 5);
   const pool = (index.durations.get(bucket) || []).filter(t => {
     if (Math.abs(t.trackTimeMillis - Number(row.duration_sec) * 1000) > 2100 ||
-        !artist.test(norm(t.artistName))) return false;
+        !(artist.test(norm(t.artistName)) || (guest &&
+          (billedGuest(artist, t.trackName) || norm(ref.artistName) === norm(t.artistName))))) return false;
     return titles.includes(norm(t.trackName)) ||
-      (!credit.test(row.song) && titles.includes(norm(t.trackName.replace(credit, ''))));
+      ((guest || !credit.test(row.song)) && titles.includes(norm(t.trackName.replace(credit, ''))));
   });
   // Only for rows with a reviewed explicitness value. An alternate compilation
   // cannot displace the documented source album. Conflicting versions, complete

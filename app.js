@@ -5007,7 +5007,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage5";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage6";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
@@ -5097,7 +5097,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214coverage5";
+const SONIC_APP_BUILD_ID = "20261214coverage6";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19514,6 +19514,8 @@ function reviewedCatalogArtistKeys(track) {
   const restoredCredit = track?.catalogMetadata?.recording_credit;
   if (restoredCredit) {
     addArtistKeysToSet(keys, restoredCredit);
+    const remixer = track.catalogMetadata.recording_remixer;
+    if (remixer) addArtistKeysToSet(keys, remixer);
     // The legacy title can omit a featured billing entirely. Keep both the
     // whole billing and its individual names for matching later recordings.
     const guest = restoredCredit.match(/\s+(?:feat(?:uring)?|ft)\.?\s+(.+)$/i)?.[1];
@@ -19664,7 +19666,11 @@ function mergeExternalDatasetRows(rows = [], sourceTag = "dataset_external") {
       ...(reviewed && webGenreStyle(style) ? { source: rawRow.source, universe: rawRow.universe } : {}),
       recording_id: pickDatasetValue(fields, ["recording_id"]),
       ...(sourceTag === `dataset_local_runtime_${style}` && sourceTags.includes("apple_swipe_audio_verified") &&
-        isWebVisualRefreshEnabled() ? { recording_credit: rawRow.recording_credit, recording_title: rawRow.recording_title } : {}),
+        isWebVisualRefreshEnabled() ? {
+          recording_credit: rawRow.recording_credit,
+          recording_title: rawRow.recording_title,
+          recording_remixer: rawRow.recording_remixer
+        } : {}),
       preview_url: reviewed ? rawRow.preview_url : normalizePreviewUrl(previewUrl),
       ...(reviewed ? { soundcloud_track_id: rawRow.soundcloud_track_id } : {}),
       deezer_track_id: deezerTrackId,
@@ -21149,7 +21155,8 @@ function registerAppleCatalogReviews(style, rows) {
         (apple_pulse_review && (!digest.test(apple_pulse_review) || !Number.isInteger(pulse) || !artist_genre || row.bpm)) ||
         !catalogTrackMetadataList(row, "source_tags").includes("apple_swipe_audio_verified") ||
         !trackAppleRecordingId(row) || !appleMusicRecordingLink(row) ||
-        !preview_url?.startsWith("https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview")) continue;
+        (!preview_url?.startsWith("https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview") &&
+          !matchesVerifiedLegacyLink(row, preview_url))) continue;
     appleCatalogReviews.set(row, Object.freeze({ style, artist, song, recording_id, source_url, preview_url,
       apple_single_title_review, apple_pulse_review, pulse, artist_genre }));
   }
@@ -22783,8 +22790,8 @@ const automaticDiscoveryPreviewTracks = new WeakSet();
 const automaticDiscoveryPreviewAttempts = new WeakMap();
 
 // Each of these older Apple assets has its own metadata, full decode and
-// browser receipt in web-apple-legacy-previews-v1.jsonl. No directory-wide
-// exception and no extra request on the swipe path.
+// browser receipt in web-apple-legacy-previews-v1.jsonl or in the Apple
+// swipe repairs ledger. No directory-wide exception or network lookup.
 const verifiedLegacyPreviewLinks = new Map([
   ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/08/31/ee/0831eeeb-e50a-8fdd-8394-a1f831654a81/mzaf_8650529909854525339.plus.aac.p.m4a", ["crossbreed", "Switch Technique", "Cursed Angel Revisited", "https://music.apple.com/us/album/cursed-angel-revisited/421815580?i=421815593"]],
   ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/bb/fb/06/bbfb0608-3034-683d-4167-34ff4922e27b/mzaf_8109211580583518696.plus.aac.p.m4a", ["crossbreed", "Switch Technique", "Kink", "https://music.apple.com/us/album/kink/478522714?i=478522864"]],
@@ -22802,15 +22809,68 @@ const verifiedLegacyPreviewLinks = new Map([
   ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/57/29/ce/mzm.ninupfhr.aac.p.m4a", ["musique_concrete", "Michel Chion", "Libera me", "https://music.apple.com/us/album/libera-me/279403122?i=279403308"]],
   ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/87/33/e0/mzm.mmpcjoac.aac.p.m4a", ["musique_concrete", "Michel Chion", "Sanctus", "https://music.apple.com/us/album/sanctus/279403122?i=279403231"]],
   ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/43/c9/4d/mzm.pnrestsc.aac.p.m4a", ["techstep", "Kemal & Rob Data", "Hybrid", "https://music.apple.com/us/album/hybrid/470398581?i=470398768"]],
-  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/04/72/1a/04721a2f-af53-b9c3-c9f7-2416dd54a927/mzaf_4175227305933426431.plus.aac.p.m4a", ["tribal_house", "Tom Stephan", "Fire (feat. Celeda) [Pablo Ceballos Drumatika Remix]", "https://music.apple.com/us/album/fire-feat-celeda-pablo-ceballos-drumatika-remix/590426054?i=590426408"]]
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/04/72/1a/04721a2f-af53-b9c3-c9f7-2416dd54a927/mzaf_4175227305933426431.plus.aac.p.m4a", ["tribal_house", "Tom Stephan", "Fire (feat. Celeda) [Pablo Ceballos Drumatika Remix]", "https://music.apple.com/us/album/fire-feat-celeda-pablo-ceballos-drumatika-remix/590426054?i=590426408"]],
+  // Catalog repairs verified against the original Apple recording.
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/13/ed/44/mzm.aynxqday.aac.p.m4a", ["frenchcore", "The Speed Freak", "Days of anger", "https://music.apple.com/us/album/days-of-anger/307750456?i=307750459"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/3a/ce/ee/mzi.kdcgqnrq.aac.p.m4a", ["frenchcore", "Psiko", "Enter the New Shit", "https://music.apple.com/us/album/enter-the-new-shit/537739796?i=537740224"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/5b/6f/e4/mzi.hozuhvep.aac.p.m4a", ["dub_techno", "Robert Hood", "A Time To Rebuild", "https://music.apple.com/us/album/a-time-to-rebuild/547902059?i=547902102"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/63/ba/3e/mzi.qopvuesb.aac.p.m4a", ["ebm", "Adam X", "Diversion to Bangor", "https://music.apple.com/us/album/diversion-to-bangor/566368546?i=566368865"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/72/93/47/mzm.owtfppgb.aac.p.m4a", ["full_on", "Safi Connection", "Coke", "https://music.apple.com/us/album/coke/160856804?i=160859058"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/99/2f/34/mzm.mpjhiicl.aac.p.m4a", ["full_on", "Hypnoise", "Psycho Plasma", "https://music.apple.com/us/album/psycho-plasma/515425080?i=515425486"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/b5/ce/39/mzi.zdolfxhc.aac.p.m4a", ["tribal_techno", "Ben Sims", "In the City (Ritzi Lee Remix)", "https://music.apple.com/us/album/in-the-city-ritzi-lee-remix/524955024?i=524955321"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/cd/f7/e4/mzm.blbijzad.aac.p.m4a", ["microsound", "Alva Noto", "Party Plasibenpius (for Rune Lindblad)", "https://music.apple.com/us/album/party-plasibenpius-for-rune-lindblad/280919060?i=280919169"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/d7/ac/9b/mzm.qpacubty.aac.p.m4a", ["hard_dance", "Lisa Lashes", "Lashed Track", "https://music.apple.com/br/album/lashed-track/265183747?i=265183780"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/ef/e3/8e/mzm.pslfunpg.aac.p.m4a", ["breakcore", "Doormouse", "Folsom Prison Blue", "https://music.apple.com/us/album/folsom-prison-blue/40773866?i=40773860"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/fd/2c/a9/mzm.yshykjik.aac.p.m4a", ["progressive_psy", "Aerospace", "Free Fall (Ritmo remix)", "https://music.apple.com/us/album/free-fall-ritmo-remix/284655041?i=284657252"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/22/ed/51/22ed513a-8fd3-41b8-29ca-2cd9c56a20f3/mzaf_153080168001595045.plus.aac.p.m4a", ["goa_trance", "Goasia", "Solar Storm", "https://music.apple.com/us/album/solar-storm/476515280?i=476515897"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/4d/f1/de/4df1de53-f8b2-52e6-0dd6-66f2f80efdcc/mzaf_7022800136355666316.plus.aac.p.m4a", ["goa_trance", "Goasia", "10 GOASIA - Reach New Land", "https://music.apple.com/us/album/10-goasia-reach-new-land/404555226?i=404555265"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/6c/eb/fe/6cebfe0f-fcc3-556e-417d-9a5d6121ebe0/mzaf_6465195063331636288.plus.aac.p.m4a", ["darkstep", "Limewax", "Demolished", "https://music.apple.com/us/album/demolished/338898161?i=338901523"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/9f/17/e6/9f17e694-f2b6-3a99-ab0a-81492cd2862f/mzaf_1758736372932437837.plus.aac.p.m4a", ["twilight_psy", "A-Mush", "Fractal Syndrom", "https://music.apple.com/us/album/fractal-syndrom/465072807?i=465072908"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/a5/f8/d1/a5f8d190-7a6b-32df-ba0a-f9154567aa76/mzaf_4816128822157577503.plus.aac.p.m4a", ["electro", "DJ Stingray", "Null Physics (Alex Cortex Remix)", "https://music.apple.com/us/album/null-physics-alex-cortex-remix/469400246?i=469400350"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/a7/d5/3e/a7d53e23-2881-2587-bcc1-401a2f7f9935/mzaf_2094708397005805417.plus.aac.p.m4a", ["breakcore", "Xanopticon", "Suicide", "https://music.apple.com/us/album/suicide/482453271?i=482453272"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/b4/4b/1b/b44b1bdc-3672-e9bf-309b-05450f227a08/mzaf_8329691443745098704.plus.aac.p.m4a", ["idm", "Kettel", "Machine Planet", "https://music.apple.com/us/album/machine-planet/608436333?i=608436416"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/b6/83/a8/b683a825-20c0-37ca-6cb6-650b6886feec/mzaf_451398324088898226.plus.aac.p.m4a", ["baltimore_club", "Scottie B", "I'm Ill Remix", "https://music.apple.com/us/album/im-ill-remix/285275383?i=285275428"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/c6/54/c2/c654c2aa-0b2a-1e23-b7b4-4788dab81450/mzaf_205345054609116543.plus.aac.p.m4a", ["footwork_juke", "DJ Spinn", "Pink Rollz", "https://music.apple.com/us/album/pink-rollz/308433010?i=308433013"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/f4/c7/fc/f4c7fcec-52f9-5820-5643-910c382abb84/mzaf_3186789514859229834.plus.aac.p.m4a", ["forest_psy", "Traxon", "Taxi Pilot", "https://music.apple.com/us/album/taxi-pilot/889663155?i=889663166"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music1/v4/da/d7/5f/dad75f23-37d3-03ec-31da-61e37d710f02/mzaf_4143725100167888510.plus.aac.p.m4a", ["uk_hardcore", "Scott Brown", "Come On (Wind It Up)", "https://music.apple.com/us/album/come-on-wind-it-up/1002273307?i=1002273315"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music2/v4/89/4f/5c/894f5cc3-9531-0a1b-0b06-d0acd5b2fd32/mzaf_8561614434738766799.plus.aac.p.m4a", ["techno", "James Ruskin", "Profile/Time Out/The Hill", "https://music.apple.com/us/album/profile-time-out-the-hill/314023738?i=314023767"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music2/v4/f2/b4/a2/f2b4a2c5-38e4-bf3e-4a5d-9f8c18f288af/mzaf_5276169690523354590.plus.aac.p.m4a", ["techno", "Oscar Mulero", "Simulated Visibility", "https://music.apple.com/gb/album/simulated-visibility/382251383?i=382251438"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music3/v4/72/cf/98/72cf9879-547c-2479-96a8-0149fd205bd6/mzaf_3844924612075549934.plus.aac.p.m4a", ["balearic_trance", "Three Drives", "Back to Basic", "https://music.apple.com/us/album/back-to-basic/973010591?i=973010597"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music3/v4/73/1b/21/731b219c-97e0-0c6e-e252-9c2492e755ba/mzaf_3224149020465427458.plus.aac.p.m4a", ["crossbreed", "Cooh", "Smile", "https://music.apple.com/us/album/smile/926765585?i=926765602"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music3/v4/b5/eb/d1/b5ebd13d-3767-ad1c-ca9d-bddfda95fbb7/mzaf_366425931349676016.plus.aac.p.m4a", ["forest_psy", "Hutti Heita", "Organisticks", "https://music.apple.com/us/album/organisticks/954877464?i=954877468"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music3/v4/e7/26/6d/e7266dc7-358b-e727-f4ee-a349a7b35b1e/mzaf_3468449785735248047.plus.aac.p.m4a", ["twilight_psy", "Aphid Moon", "Hidden Dragon", "https://music.apple.com/us/album/hidden-dragon/1037032961?i=1037033306"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music49/v4/24/d4/9a/24d49ac9-8d49-5e5a-e04b-cba90ffa770f/mzaf_3354861692142606186.plus.aac.p.m4a", ["riddim", "Subfiltronik", "Blood Goblinz", "https://music.apple.com/us/album/blood-goblinz/1084515248?i=1084515249"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music5/v4/f2/76/2d/f2762dc4-c921-4bdd-907a-c08e768cf566/mzaf_589321685956040659.plus.aac.p.m4a", ["darkstep", "Limewax", "R-Killer", "https://music.apple.com/us/album/r-killer/1001215852?i=1001216451"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/07/09/ef/0709ef80-ba8d-2fd5-2766-66f80c6dedc8/mzaf_5581242023398473341.plus.aac.p.m4a", ["microsound", "Pan Sonic", "Vaihtovirta", "https://music.apple.com/us/album/vaihtovirta/827816977?i=827817018"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/24/7a/79/247a7959-1d7a-cabf-ed37-f1d829d7a90e/mzaf_8948659018974431225.plus.aac.p.m4a", ["speedcore", "Noisekick", "HELLRAISER 2014", "https://music.apple.com/us/album/hellraiser-2014/1040099169?i=1040099190"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/25/a2/2f/25a22f25-2c26-329a-6edb-27e035c19aac/mzaf_887764784636609563.plus.aac.p.m4a", ["freeform", "Fractal Cowboys", "Fluid of Life", "https://music.apple.com/us/album/fluid-of-life/731121026?i=731121070"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/37/18/ea/3718eac0-45ed-8784-62ae-0aaf8c66292d/mzaf_6754787829749510360.plus.aac.p.m4a", ["techno", "Luke Slater", "Natural Science", "https://music.apple.com/us/album/natural-science/844286248?i=844286600"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/3d/ec/65/3dec65c3-651f-e1ad-858a-0a106cf24eaa/mzaf_7651657071314380203.plus.aac.p.m4a", ["speedcore", "Noisekick", "FUCKING BASTARDS", "https://music.apple.com/gb/album/fucking-bastards/1040099169?i=1040099179"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/4f/c3/73/4fc3738a-eb85-4b87-f7f6-fb9a57303877/mzaf_7205479570064230532.plus.aac.p.m4a", ["forest_psy", "Nargun", "Swing on the Spiral", "https://music.apple.com/us/album/swing-on-the-spiral/848322496?i=848322728"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/53/3f/dd/533fddaa-d4cd-8824-9043-07ae99f70788/mzaf_1904934171224409665.plus.aac.p.m4a", ["techno", "Slam", "Dark Forces", "https://music.apple.com/us/album/dark-forces/1049910975?i=1049911627"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/6f/52/06/6f5206f8-624a-2b18-52d4-4151cc859a8b/mzaf_4987941871141704934.plus.aac.p.m4a", ["breakcore", "Doormouse", "Peter B. Beautiful", "https://music.apple.com/gb/album/peter-b-beautiful/1046232579?i=1046232580"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/79/32/22/793222b0-169d-bd58-3e61-04ec1319e785/mzaf_3254713368864486603.plus.aac.p.m4a", ["psycore", "Calyptratus", "13 Trumpets", "https://music.apple.com/us/album/13-trumpets/1044371775?i=1044372542"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/b2/5f/2f/b25f2f91-7b62-1531-00dd-7292eafc9ede/mzaf_731660348143845860.plus.aac.p.m4a", ["breakcore", "Doormouse", "Warleg", "https://music.apple.com/gb/album/warleg/1046232579?i=1046232589"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/be/90/c1/be90c1a9-e9b6-8ec9-1643-0ee254a63ad8/mzaf_2747529314419050784.plus.aac.p.m4a", ["techno", "Luke Slater", "Time To Time", "https://music.apple.com/us/album/time-to-time/844286248?i=844286726"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/01/31/0e/01310e0e-cf83-5746-9c07-b4dc98ed76cc/mzaf_1939232777687150714.plus.aac.p.m4a", ["neurofunk", "Agressor Bunx", "Suiside", "https://music.apple.com/us/album/suiside/1046006833?i=1046006839"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/3c/ee/6d/3cee6d06-1cc5-93a0-673a-5e8c5b1ab1c5/mzaf_7483516001098067186.plus.aac.p.m4a", ["full_on", "Braincell", "Reactivation of the Mind", "https://music.apple.com/gb/album/reactivation-of-the-mind/1070496383?i=1070496716"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/c5/75/2f/c5752f0e-531a-9f48-c39b-064e9cba6e70/mzaf_6248580183888765573.plus.aac.p.m4a", ["speedcore", "Noisekick", "IK SCHOP U DOOD", "https://music.apple.com/us/album/ik-schop-u-dood/1040099169?i=1040099189"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/ff/84/31/ff84312f-1016-8f64-1db6-17dd078cd9ac/mzaf_3466369282713341802.plus.aac.p.m4a", ["freeform", "Kiwa", "Deepscan", "https://music.apple.com/gb/album/deepscan/1071053483?i=1071053484"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music7/v4/13/09/45/130945f4-8c7a-76ca-6142-b33f2cd15686/mzaf_3642755434131810669.plus.aac.p.m4a", ["forest_psy", "Traxon", "Swamp Shinning", "https://music.apple.com/us/album/swamp-shinning/1000823315?i=1000823322"]],
+  ["https://audio-ssl.itunes.apple.com/itunes-assets/Music7/v4/9c/bd/5f/9cbd5fbe-7e44-9187-db32-6e6bdc06b32f/mzaf_2282164008555966791.plus.aac.p.m4a", ["house", "Ron Trent", "Outro", "https://music.apple.com/us/album/outro/355233593?i=355233927"]]
 ]);
 
-function verifiedLegacyPreviewForTrack(track, value) {
+function matchesVerifiedLegacyLink(track, value) {
   const proof = verifiedLegacyPreviewLinks.get(value);
-  if (!proof || !track || value !== track.previewUrl || track.artistPreviewFallback) return false;
+  if (!proof || !track) return false;
   const [style, artist, song, recordingUrl] = proof;
-  return track.source === `dynamic_dataset_local_runtime_${style}` && track.style === style &&
-    track.artist === artist && track.song === song && appleMusicRecordingLink(track) === recordingUrl &&
+  return track.style === style && track.artist === artist && track.song === song &&
+    appleMusicRecordingLink(track) === recordingUrl;
+}
+
+function verifiedLegacyPreviewForTrack(track, value) {
+  if (!matchesVerifiedLegacyLink(track, value) || value !== track.previewUrl || track.artistPreviewFallback) return false;
+  return track.source === `dynamic_dataset_local_runtime_${track.style}` &&
     trackHasVerifiedImmediateAudioPreview(track) && isWebVisualRefreshEnabled() &&
     !isNativeAppRuntime() && !isAppStoreRuntimeMode();
 }

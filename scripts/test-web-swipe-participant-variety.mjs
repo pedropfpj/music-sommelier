@@ -9,6 +9,24 @@ const source = process.env.SONIC_VARIETY_SOURCE
 const discovery = createRequire(import.meta.url)("../discovery-experience.js");
 const data = async path => JSON.parse(await readFile(new URL("../" + path, import.meta.url), "utf8"));
 
+test("A verified edition shows the full title and blocks its remixer in either order", async () => {
+  const storage = new Map();
+  const app = webGuest(storage);
+  const rows = await data("data/runtime-catalog-v1/styles/psytrance.json");
+  app.mergeExternalDatasetRows(rows, "dataset_local_runtime_psytrance");
+  const mix = app.catalogTracksForStyle("psytrance").find(t => t.catalogMetadata?.recording_id === "apple_music:1730639706");
+  assert.ok(mix);
+  assert.equal(mix.song, "Aztechno Dream");
+  assert.equal(mix.catalogMetadata.recording_title, "Aztechno Dream (Faders Remix)");
+  const solo = { artist: "Faders", song: "Another title", style: "psytrance" };
+  assert.ok(app.recommendationArtistBlockedForPresentation(solo, mix));
+  assert.ok(app.recommendationArtistBlockedForPresentation(mix, solo));
+  app.markRecommendationPresented(mix);
+  app.rememberAnonymousExposure(mix);
+  const later = webGuest(storage);
+  assert.ok(later.artistSetHasTrackMatch(later.buildGlobalArtistExclusionSet(), solo));
+});
+
 function webGuest(storage = new Map()) {
   const app = createAppRuntimeTestContext(source);
   app.window.location.protocol = "http:";
