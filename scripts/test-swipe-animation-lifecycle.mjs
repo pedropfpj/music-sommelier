@@ -171,6 +171,26 @@ await test("two-frames-start-once-native-finish-detaches", async () => {
   a.resolveNative(); await flush(); assert.equal(done.settled, true); assert.equal(a.effect, null);
   await f.advance(1200); assert.equal(a.plays, 1); clean(f);
 });
+await test("ios-exit-does-not-skip-frames-when-audio-blocks-the-clock", async () => {
+  const f = setup(source, helpers, { nativeNeverSettles: true });
+  f.card.classList.add("is-positioned-swipe");
+  f.card.style.setProperty("--swipe-x", "-125px");
+  f.card.offsetLeft = -125;
+  f.c.animateTopSwipeExit("pass");
+  const [exit, reaction] = f.animations;
+  assert.equal(f.host.children[2].style.left, "183px");
+  const done = observe(f.c.swipeMotionFinished(exit));
+  await f.advance(250); await f.frame();
+  assert.equal(exit.currentTime, 0);
+  await f.advance(150); await f.frame();
+  assert.equal(exit.currentTime, 32);
+  assert.equal(exit.plays, 0);
+  assert.equal(done.settled, false);
+  for (let i = 0; i < 16; i++) await f.frame();
+  assert.equal(done.settled, true);
+  assert.equal(exit.effect, null);
+  reaction.resolveNative(); await flush(); clean(f);
+});
 await test("native-rejection-settles-owned-promise", async () => {
   const f = setup(), a = f.c.animateSwipeAfterPaint(f.card, [], {}), done = observe(f.c.swipeMotionFinished(a));
   a.rejectNative(); await flush(); assert.equal(done.settled, true); assert.equal(a.effect, null); clean(f);

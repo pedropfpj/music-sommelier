@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe18";
+const SONIC_APP_BUILD_ID = "20261214swipe19";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -58287,7 +58287,7 @@ function releaseSwipePointerState() {
   try { state.element.releasePointerCapture?.(state.pointerId); } catch (_) {}
 }
 
-function animateSwipeAfterPaint(element, frames, options) {
+function animateSwipeAfterPaint(element, frames, options, stepWithPaint = false) {
   const motion = element.animate(frames, options);
   let settled = false;
   let started = false;
@@ -58333,6 +58333,25 @@ function animateSwipeAfterPaint(element, frames, options) {
     try {
       motion.pause();
       motion.currentTime = 0;
+      if (stepWithPaint) {
+        // Mobile WebKit can skip the exit entirely while switching the audio
+        // source. Advance the paused effect only on rendered frames. The same
+        // hard deadline and cancellation path still release a stalled effect.
+        let previous;
+        let elapsed = 0;
+        const paint = now => {
+          if (settled) return;
+          if (previous !== undefined) elapsed += Math.min(32, Math.max(0, now - previous));
+          previous = now;
+          if (elapsed >= options.duration) { finish(); return; }
+          try {
+            motion.currentTime = elapsed;
+            firstFrame = window.requestAnimationFrame(paint);
+          } catch (_) { finish(); }
+        };
+        firstFrame = window.requestAnimationFrame(paint);
+        return motion;
+      }
       startTimer = window.setTimeout(start, 64);
       firstFrame = window.requestAnimationFrame(() => {
         if (!settled && !started) secondFrame = window.requestAnimationFrame(start);
@@ -58408,12 +58427,25 @@ function animateTopSwipeExit(direction) {
   });
   host.appendChild(ghost);
   const sign = direction === "like" ? 1 : -1;
+  const positioned = element.classList.contains("is-positioned-swipe");
+  const heldX = positioned ? parseFloat(element.style.getPropertyValue("--swipe-x")) || 0 : 0;
+  const heldY = positioned ? parseFloat(element.style.getPropertyValue("--swipe-y")) || 0 : 0;
+  const originX = element.offsetLeft - heldX;
+  const originY = element.offsetTop - heldY;
   let animation;
   try {
-    animation = animateSwipeAfterPaint(ghost, [
+    // Continue in the same coordinate system as the drag. Only the outgoing
+    // sleeve travels, so the reaction stays centered on the incoming song.
+    if (positioned) ghost.style.willChange = "auto";
+    const exitFrames = positioned ? [
+      { left: ghost.style.left, opacity: 1 },
+      { left: `${originX + sign * Math.max(element.offsetWidth * .95, Math.abs(heldX) + 120)}px`, opacity: 0 }
+    ] : [
       { transform: ghost.style.transform || "none", opacity: 1 },
       { transform: `translateX(${sign * Math.max(element.offsetWidth + 64, 320)}px) rotate(${sign * 7}deg) scale(.98)`, opacity: 0 }
-    ], { duration: 280, easing: "cubic-bezier(.28,.1,.55,.85)", fill: "both" });
+    ];
+    animation = animateSwipeAfterPaint(ghost, exitFrames,
+      { duration: 280, easing: "cubic-bezier(.28,.1,.55,.85)", fill: "both" }, positioned);
   } catch (error) {
     // A node appended before WAAPI rejects is not yet in the cleanup registry.
     ghost.remove();
@@ -58425,8 +58457,8 @@ function animateTopSwipeExit(direction) {
   const reaction = document.createElement("span");
   reaction.className = `web-swipe-reaction ${direction === "like" ? "is-like" : "is-pass"}`;
   reaction.setAttribute("aria-hidden", "true");
-  reaction.style.left = `${element.offsetLeft + element.offsetWidth / 2}px`;
-  reaction.style.top = `${element.offsetTop + element.offsetHeight / 2}px`;
+  reaction.style.left = `${originX + element.offsetWidth / 2}px`;
+  reaction.style.top = `${originY + element.offsetHeight / 2}px`;
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   svg.setAttribute("viewBox", "0 0 24 24");
   const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
