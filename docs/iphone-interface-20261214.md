@@ -1,5 +1,7 @@
 # Interface iPhone — 14/12/2026
 
+Este registro descreve a entrega inicial da interface. O gesto e os controles da primeira faixa foram atualizados depois, na [atualização do swipe](swipe-intent-20261214.md).
+
 O Sonic Search ganhou um cabeçalho compacto, navegação inferior e um caminho mais direto para ouvir e escolher estilos. O tema escuro e a logo permanecem como identidade. Em 390 px, o cabeçalho passou de 159 para 68 px e a primeira escuta subiu de 424 para 313 px. Na horizontal, a navegação volta ao cabeçalho de uma linha.
 
 A busca aparece antes dos gêneros. Os 18 grupos de subgêneros começam recolhidos no celular; escolher uma categoria abre sua lista. Os 204 estilos e seus botões originais foram preservados. Limpar a busca por botão ou Escape restaura os atalhos. Setas vetoriais substituem os caracteres apresentados como emoji pelo iOS. Os controles têm pelo menos 44 px, respeitam as áreas seguras e continuam acessíveis após rolar a página.

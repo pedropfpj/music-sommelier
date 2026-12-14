@@ -8,11 +8,17 @@ A largura sem transformação é capturada no início do gesto. Assim, a inclina
 
 Foi reproduzida uma inconsistência: `updateSwipeFeedbackCard` habilitava Curti/Passar enquanto a inicialização ou uma recomendação ainda segurava o bloqueio. A ação visualmente disponível era então recusada pelo controlador, sem avanço. Uma função única agora sincroniza os quatro controles com os bloqueios reais, a presença da faixa e a restrição das faixas de paradas. Liberar apenas um dos bloqueios não habilita os votos cedo; liberar o último os torna disponíveis. A sincronização não redesenha nem reposiciona a carta.
 
+## Publicação
+
+O código `119b07c83a441bb756a2ec08b1e831ee32e4332b` foi publicado em [sonicsearch.app](https://sonicsearch.app), na versão `20261214swipe7`. Os nove arquivos públicos foram conferidos por SHA-256.
+
 ## Validação
 
 O [recibo de validação](swipe-intent-20261214.validation.json) identifica as fontes e os hashes. Passaram sete casos de disponibilidade da primeira reação e 34 de liberação do controlador. O teste de intenção passou em 18 cenários WebKit/Chromium, incluindo toque confiável via CDP, pausa de 2,6 segundos, reversão, cancelamentos, rolagem vertical e movimento reduzido. Foram preservados 18 focos de teclado e removida a moldura pintada em 78 amostras de ponteiro. Esse teste usa um gravador isolado de direção; a persistência e o áudio são validados separadamente.
 
-No bundle canônico, as suítes WebKit e Chromium passaram no fluxo real de abrir a primeira faixa pelo botão, curtir uma vez e tocar a próxima, além de seis casos de feedback/movimento com áudio WAV sintético, falha decorativa intencional e movimento reduzido. A conferência nativa do Safari do simulador ainda está pendente nesta preparação. Uma tentativa Chromium anterior excedeu a espera de encerramento decorativo, embora a próxima faixa já estivesse tocando; seu recibo foi preservado. A repetição acrescentou somente observação, manteve os mesmos critérios e passou. Não foi atribuída uma causa não demonstrada à falha de tempo anterior.
+No bundle canônico, as suítes WebKit e Chromium passaram no fluxo real de abrir a primeira faixa pelo botão, curtir uma vez e tocar a próxima, além de seis casos de feedback/movimento com áudio WAV sintético, falha decorativa intencional e movimento reduzido. Uma tentativa Chromium anterior excedeu a espera de encerramento decorativo, embora a próxima faixa já estivesse tocando; seu recibo foi preservado. A repetição acrescentou somente observação, manteve os mesmos critérios e passou. Não foi atribuída uma causa não demonstrada à falha de tempo anterior.
+
+No Safari do simulador, uma única execução passou em cinco decisões mistas: dois toques e três arrastos com pressão inicial de 1,2 segundo, três curtidas e dois passes. As cinco próximas prévias começaram automaticamente, sem outro Play ou limpeza do histórico. Os seis pares e créditos completos foram distintos e não repetiram as 126 apresentações anteriores. As 20 leituras antecipadas e posteriores dos botões passaram; as 11 medições mantiveram pelo menos 43 pontos lógicos acima da navegação, sem deslocamento da carta. A espera inicial observada foi de 2,669 segundos, com o mesmo título; a prévia inicial concluída foi apenas baseline e não contou como prova de reprodução.
 
 ## Escopo das provas
 

@@ -3,7 +3,7 @@
   "implementationBuild": "20261214swipe7",
   "visualVersion": "20261214iphone3",
   "baseCommit": "dea7fabd1bc70083938fcbac4523434fd34b91da",
-  "updatedAt": "2026-12-14T06:37:31.964332+00:00",
+  "updatedAt": "2026-12-14T06:49:26.386020+00:00",
   "assets": {
     "index.html": "b89bbfb1228ba80bab0b4f306e17870fe71a20f866952d95a7b74739a6d5215e",
     "web-visual-refresh.css": "8e2db526bf543d311be4f7cbd2beb65e9b4d9719dc2491a77259811ce3bccf7b",
@@ -110,8 +110,73 @@
     "earlierTimingFailureRetained": true,
     "causalFixClaim": false
   },
-  "publication": "pending",
-  "nativeSafari": "pending",
+  "publication": {
+    "codeCommit": "119b07c83a441bb756a2ec08b1e831ee32e4332b",
+    "origin": "https://sonicsearch.app",
+    "state": "READY",
+    "deployment": "dpl_NYDeK5hRBSi3DvJu3ZQEFj73CU9j",
+    "publicAssetsMatched": 9,
+    "receipt": {
+      "file": ".vercel/swipe-intent-20261214/published-assets.json",
+      "sha256": "3a86f33a2f025d24c9364f66d91db4aacdffc4c29b859eedc17801367382b2d9"
+    },
+    "deploymentReceipt": {
+      "file": ".vercel/swipe-intent-20261214/vercel-source.json",
+      "sha256": "a45de2e8fe6add386edab7b140c80116694b6522b03348888dedad4912625031"
+    }
+  },
+  "nativeSafari": {
+    "passed": true,
+    "codeCommit": "119b07c83a441bb756a2ec08b1e831ee32e4332b",
+    "applicationBuild": "20261214swipe7",
+    "visualVersion": "20261214iphone3",
+    "device": "iPhone17 iOS26.5 Simulator",
+    "physicalDevice": false,
+    "xctestExitCode": 0,
+    "completedDecisions": 5,
+    "likes": 3,
+    "passes": 2,
+    "confirmedPostFeedbackAudioUi": 5,
+    "currentArtistTitlePairs": 6,
+    "uniqueFullDisplayArtistCredits": 6,
+    "excludedPriorPresentations": 126,
+    "priorOverlap": 0,
+    "nativeButtonTaps": 2,
+    "nativeDrags": 3,
+    "holdBeforeDragSeconds": 1.2,
+    "earlyAndLateHittableBooleansTrue": 20,
+    "wholeControlBoundsObservations": 11,
+    "minimumNavigationClearanceLogicalPoints": 43,
+    "cardPositionDrift": 0,
+    "layoutAssistancePansBetweenDecisions": 0,
+    "initialReadinessWaitSeconds": 2.669,
+    "initialReadinessDeadlineSeconds": 25,
+    "initialTitleStableDuringWait": true,
+    "initialAudioCounted": 0,
+    "normalReloadCount": 1,
+    "historyReset": false,
+    "extraPlayAfterFeedback": false,
+    "simulatorShutdownExit0": true,
+    "lockRemoved": true,
+    "continuousNativeReversalClaim": false,
+    "validation": {
+      "file": ".vercel/swipe-intent-20261214/native/focused-validation.json",
+      "sha256": "f64a204ab9781d61bd31e7656e45a8063b1f316a8c294c43d50397d2a855acc8"
+    },
+    "process": {
+      "file": ".vercel/swipe-intent-20261214/native/native-intent-process.json",
+      "sha256": "159d053850cfcce309e8b645b9df07ea3bcc4b1d5ccc1ee7e14d3d1043a78cc2"
+    },
+    "log": {
+      "file": ".vercel/swipe-intent-20261214/native/native-intent.log",
+      "sha256": "a4c8520c9fcf1da834247496c5ecdd1d67f38f714d9cca07c33f7f95f72ef0af"
+    },
+    "source": {
+      "file": ".vercel/swipe-intent-20261214/native/Sources/SonicSafariNativeUITests.swift",
+      "sha256": "b3a4776e8e840c0ce713291e83b3c7c0affd37e4f2949840900e3ba7dbaa9493"
+    },
+    "scope": "Native AX elapsed progress>=1s + Pausar/Tocando. Not currentSrc/providerID/PCM/physical-device/FPS proof. Continuous reversal was tested separately with trusted Chromium CDP touch."
+  },
   "failedChecksPreserved": [
     {
       "file": ".vercel/swipe-intent-20261214/2026-12-14T06-27-14.527Z.json",
