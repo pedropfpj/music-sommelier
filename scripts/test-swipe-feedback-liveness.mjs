@@ -21,6 +21,7 @@ function card() {
 }
 function context() {
   const c = createAppRuntimeTestContext();
+  c.window.clearTimeout = clearTimeout;
   c.currentAuthUser = { mode: "login", username: "Swipe liveness fixture" };
   c.currentRecommendation = original;
   c.lastPrefs = { style: "house", bpm: "" };

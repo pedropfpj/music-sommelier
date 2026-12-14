@@ -20,7 +20,7 @@ const errors = [];
 page.on("pageerror", error => errors.push(error.message));
 const report = { engine, mode: bundle ? "bundle" : "source", origin: preview.baseUrl, expectedAppHash: sha(app), testHash: sha(await fs.readFile(new URL(import.meta.url))),
   swipeCssHash: sha(await fs.readFile(new URL("../web-swipe.css", import.meta.url))),
-  fixture: `${bundle ? "Unmodified served app.min.js; response hash must match the local canonical bundle." : "Source app.js served as app.min.js."} Actual catalog restore, feedback and selection. A generated cover and a synthetic WAV served only at unambiguously declared eligible published candidates' preview URLs isolate motion from provider failures; URL-to-recording-key conflicts are rejected. All external network requests are intercepted. Playback advances before voting. Real mouse pointer gestures and synthetic touch cancellation in mobile browser emulation.`, geometry: [], votes: [], checks: [], fixtureSelections: [], fixtureRefreshes: [], settleWaits: [] };
+  fixture: `${bundle ? "Unmodified served app.min.js; response hash must match the local canonical bundle." : "Source app.js served as app.min.js."} Actual catalog restore, feedback and selection. A generated cover and a synthetic WAV served only at unambiguously declared eligible published candidates' preview URLs isolate motion from provider failures; URL-to-recording-key conflicts are rejected. All external network requests are intercepted. Playback advances before voting. Real mouse pointer gestures and synthetic touch cancellation in mobile browser emulation.`, geometry: [], votes: [], checks: [], fixtureSelections: [], fixtureRefreshes: [], settleWaits: [], adversarial: [] };
 const out = process.env.SONIC_SWIPE_MOTION_REPORT || new URL(`../.vercel/swipe-motion-20261209/${engine}-${bundle ? "bundle" : "source"}.json`, import.meta.url);
 const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600"><rect width="600" height="600" fill="#286c74"/></svg>';
 const previewRecordings = new Map();
@@ -29,12 +29,18 @@ const fixturePreviewRequests = [];
 let fixtureRefresh = null;
 let fixtureRefreshDiagnostic = null;
 let fixtureRefreshSequence = 0;
-async function refreshPreviewRecordings() {
+function indexPreviewRecordingRows(rows) {
+  for (const [url, key] of rows) {
+    const keys = previewRecordings.get(url) || new Set(); keys.add(key); previewRecordings.set(url, keys);
+    if (keys.size > 1) ambiguousPreviewUrls.add(url);
+  }
+}
+async function refreshPreviewRecordings(reason) {
   // Hydration can add an actual next recording outside the friendly opening
   // subset. Read all real published candidate pools; never alter selection.
-  if (fixtureRefresh) { fixtureRefreshDiagnostic.joinedCalls += 1; return fixtureRefresh; }
+  if (fixtureRefresh) { fixtureRefreshDiagnostic.joinedCalls += 1; fixtureRefreshDiagnostic.joinedReasons.push(reason); return fixtureRefresh; }
   const diagnostic = fixtureRefreshDiagnostic = { id: ++fixtureRefreshSequence, hostStartedEpochMs: Date.now(),
-    hostStartedMonotonicMs: performance.now(), joinedCalls: 0 };
+    hostStartedMonotonicMs: performance.now(), reason, joinedCalls: 0, joinedReasons: [] };
   report.fixtureRefreshes.push(diagnostic);
   fixtureRefresh = page.evaluate(() => {
     const started = performance.now();
@@ -54,16 +60,47 @@ async function refreshPreviewRecordings() {
       browserElapsedMs: performance.now() - started, trackReferences: tracks.length, uniqueTrackObjects: uniqueTracks.size, candidatePairs: rows.length } };
   }).then(result => {
     Object.assign(diagnostic, result.diagnostic);
-    for (const [url, key] of result.rows) {
-      const keys = previewRecordings.get(url) || new Set(); keys.add(key); previewRecordings.set(url, keys);
-      if (keys.size > 1) ambiguousPreviewUrls.add(url);
-    }
+    indexPreviewRecordingRows(result.rows);
     diagnostic.declaredUrlsAfter = previewRecordings.size;
   }, error => { diagnostic.error = { name: error.name, message: error.message }; throw error; }).finally(() => {
     diagnostic.hostFinishedEpochMs = Date.now(); diagnostic.hostElapsedMs = performance.now() - diagnostic.hostStartedMonotonicMs;
     fixtureRefresh = null; fixtureRefreshDiagnostic = null;
   });
   return fixtureRefresh;
+}
+async function bindRequestedPreview(url) {
+  const started = performance.now(), cachedKeysBefore = [...(previewRecordings.get(url) || [])];
+  const binding = { cachedKeysBefore, cacheKnownUnambiguous: cachedKeysBefore.length === 1,
+    reason: cachedKeysBefore.length ? "cached_declaration_check_current_and_queue" : "unknown_url_check_current_and_queue" };
+  if (cachedKeysBefore.length > 1) return { ...binding, reason: "cached_identity_ambiguity_rejected", hostElapsedMs: performance.now() - started };
+  // A request for a declared URL must not synchronously rescan every catalog
+  // object during the measured animation. Check only the actual current card
+  // and queue; these can reveal a newly hydrated or reassigned URL conflict.
+  const smallStarted = performance.now();
+  const small = await page.evaluate(url => {
+    const started = performance.now(), current = currentRecommendation;
+    const tracks = new Set([current, ...suggestionQueueTracks].filter(Boolean)), rows = [];
+    for (const track of tracks) {
+      if (track.artistPreviewFallback || !isTrackEligibleForRecommendation(track)) continue;
+      const key = recommendationTrackKey(track);
+      if (key && automaticDiscoveryPreviewCandidates(track).includes(url)) rows.push([url, key]);
+    }
+    return { rows, currentKey: current ? recommendationTrackKey(current) : "",
+      isCurrentDeclaredSource: trackPreview.getAttribute("src") === url,
+      browserElapsedMs: performance.now() - started, checkedTrackObjects: tracks.size };
+  }, url);
+  binding.smallRead = { ...small, hostElapsedMs: performance.now() - smallStarted };
+  indexPreviewRecordingRows(small.rows);
+  if (!previewRecordings.has(url)) {
+    binding.reason = "unknown_url_unbound_in_current_queue_full_census";
+    await refreshPreviewRecordings("route_unknown_url_unbound_in_current_queue");
+  } else if (!cachedKeysBefore.length) binding.reason = "unknown_url_bound_by_current_or_queue";
+  const keys = previewRecordings.get(url);
+  binding.currentKeyMismatch = Boolean(small.isCurrentDeclaredSource && (!small.currentKey || !keys?.has(small.currentKey)));
+  if (binding.currentKeyMismatch) binding.reason = "current_declared_source_key_mismatch_rejected";
+  else if (keys?.size > 1) binding.reason = "identity_ambiguity_rejected";
+  binding.hostElapsedMs = performance.now() - started;
+  return binding;
 }
 const rate = 16000, samples = rate * 30;
 const wav = Buffer.alloc(44 + samples * 2);
@@ -77,11 +114,11 @@ await page.route("**/*", async route => {
   const previewRequest = previewRecordings.has(url.href) || route.request().resourceType() === "media" ||
     (url.origin === "https://audio-ssl.itunes.apple.com" && url.pathname.startsWith("/itunes-assets/"));
   if (previewRequest) {
-    await refreshPreviewRecordings();
+    const binding = await bindRequestedPreview(url.href);
     const keys = previewRecordings.get(url.href);
     fixturePreviewRequests.push({ url: url.href, method: route.request().method(), recordingKeys: [...(keys || [])],
-      decision: keys?.size === 1 ? "synthetic_bound_preview" : keys?.size > 1 ? "ambiguous_preview_rejected" : "undeclared_preview_rejected" });
-    if (!keys || keys.size !== 1) return route.abort();
+      binding, decision: binding.currentKeyMismatch ? "current_source_key_mismatch_rejected" : keys?.size === 1 ? "synthetic_bound_preview" : keys?.size > 1 ? "ambiguous_preview_rejected" : "undeclared_preview_rejected" });
+    if (binding.currentKeyMismatch || !keys || keys.size !== 1) return route.abort();
     const range = /^bytes=(\d+)-(\d*)$/.exec(route.request().headers().range || "");
     const start = range ? Number(range[1]) : 0;
     const end = range?.[2] ? Math.min(Number(range[2]), wav.length - 1) : wav.length - 1;
@@ -108,7 +145,7 @@ async function playingPreview(key, minimumTime) {
   return playing;
 }
 async function present(index) {
-  await refreshPreviewRecordings();
+  await refreshPreviewRecordings("outside_gesture_fixture_selection_preparation");
   const declaredPairs = [...previewRecordings].filter(([, keys]) => keys.size === 1).map(([url, keys]) => [url, [...keys][0]]);
   const selection = await page.evaluate(({ index, cover, declaredPairs }) => {
     stopPlaybackForFeedbackTransition("motion_fixture_selection");
@@ -247,6 +284,25 @@ async function settle(key) {
     diagnostic.pollPassed = true;
   } catch (error) { diagnostic.pollPassed = false; diagnostic.error = { name: error.name, message: error.message }; throw error; }
   finally { diagnostic.hostFinishedEpochMs = Date.now(); diagnostic.hostElapsedMs = performance.now() - diagnostic.hostStartedMonotonicMs; }
+  // Visual completion does not release the independent recommendation owner.
+  // Observe its ordinary release; never enable controls or retry the decision.
+  const readiness = diagnostic.controlReadiness = { timeoutMs: 8000, hostStartedEpochMs: Date.now(),
+    hostStartedMonotonicMs: performance.now(), before: await page.evaluate(() => window.motionFeedbackControlState?.() || null) };
+  try {
+    await page.waitForFunction(beforeKey => {
+      const buttons = [topSwipeLikeBtn, topSwipePassBtn, swipeLikeBtn, swipePassBtn];
+      return Boolean(currentRecommendation && recommendationTrackKey(currentRecommendation) !== beforeKey) &&
+        !firstRecommendationBusy && !recommendationRunBusy && !swipeFeedbackBusy && !discoveryActionBusy() &&
+        !firstRecommendationPromise && !pendingSwipeAdvance &&
+        buttons.every(button => button?.isConnected && !button.disabled);
+    }, key, { polling: 50, timeout: readiness.timeoutMs });
+    readiness.passed = true;
+  } catch (error) {
+    readiness.passed = false; readiness.error = { name: error.name, message: error.message }; throw error;
+  } finally {
+    readiness.hostFinishedEpochMs = Date.now(); readiness.hostElapsedMs = performance.now() - readiness.hostStartedMonotonicMs;
+    readiness.after = await page.evaluate(() => window.motionFeedbackControlState?.() || null).catch(() => null);
+  }
   await page.waitForTimeout(60);
   assert.equal(await page.locator(".web-swipe-exit-ghost, .web-swipe-reaction").count(), 0);
   assert.equal(await page.evaluate(() => topSwipeCard.classList.contains("is-swipe-awaiting")), false);
@@ -312,6 +368,129 @@ async function vote(kind, index, { reduced = false, fault = false, doubleTap = f
   report.votes.push({ kind, reduced, fault, doubleTap, key, before, after, drag, frames, nextPreview, ghostFrames: ghosts.length, entryFrames: entries.length });
 }
 
+async function installPausedNativeMotionFixture() {
+  await page.evaluate(() => {
+    if (window.motionPausedNativeFixture) throw new Error("Paused motion fixture is already installed");
+    const fixture = window.motionPausedNativeFixture = { original: Element.prototype.animate, records: [], playEvents: [] };
+    fixture.onPlay = () => fixture.playEvents.push({ at: performance.now(), key: recommendationTrackKey(currentRecommendation),
+      source: trackPreview.currentSrc, owned: ownedTrackPreviewSource(currentRecommendation, trackPreview) });
+    trackPreview.addEventListener("play", fixture.onPlay);
+    Element.prototype.animate = function(...args) {
+      const motion = fixture.original.apply(this, args);
+      if (this !== topSwipeCard && !this.classList.contains("web-swipe-exit-ghost") && !this.classList.contains("web-swipe-reaction")) return motion;
+      const record = { motion, kind: this === topSwipeCard ? "entry" : this.classList.contains("web-swipe-exit-ghost") ? "ghost" : "reaction",
+        createdAt: performance.now(), playCalls: 0, cancelCalls: [], finishedEventAt: null };
+      fixture.records.push(record);
+      motion.pause();
+      // Keep the real native Animation and its native finished promise pending.
+      // This deliberate fault prevents paint/fallback play from advancing it.
+      Object.defineProperty(motion, "play", { configurable: true, value() { record.playCalls += 1; } });
+      const cancel = motion.cancel;
+      Object.defineProperty(motion, "cancel", { configurable: true, value(...cancelArgs) {
+        record.cancelCalls.push(performance.now());
+        return cancel.apply(this, cancelArgs);
+      } });
+      motion.addEventListener("finish", () => { record.finishedEventAt = performance.now(); }, { once: true });
+      return motion;
+    };
+  });
+}
+
+async function pausedNativeMotionState() {
+  return page.evaluate(() => {
+    const fixture = window.motionPausedNativeFixture;
+    const card = getComputedStyle(topSwipeCard), matrix = new DOMMatrixReadOnly(card.transform === "none" ? undefined : card.transform);
+    return { now: performance.now(), key: recommendationTrackKey(currentRecommendation), busy: swipeFeedbackBusy,
+      ghosts: document.querySelectorAll(".web-swipe-exit-ghost").length, reactions: document.querySelectorAll(".web-swipe-reaction").length,
+      ownedEntry: swipeVisualMotions.has(topSwipeCard), nativeCardAnimations: topSwipeCard.getAnimations().length,
+      copyOpacity: Number(getComputedStyle(topSwipeCard.querySelector(".swipe-hero-copy")).opacity), cardOpacity: Number(card.opacity),
+      tx: matrix.m41, ty: matrix.m42, likeDisabled: topSwipeLikeBtn.disabled, passDisabled: topSwipePassBtn.disabled,
+      pointer: swipeDragState ? { id: swipeDragState.pointerId, locked: swipeDragState.locked, dx: swipeDragState.dx, ownsCard: swipeDragState.element === topSwipeCard } : null,
+      records: fixture.records.map(({ motion, ...record }) => ({ ...record, state: motion.playState, pending: motion.pending, currentTime: motion.currentTime })),
+      playEvents: fixture.playEvents.slice() };
+  });
+}
+
+async function restorePausedNativeMotionFixture() {
+  await page.evaluate(() => {
+    const fixture = window.motionPausedNativeFixture;
+    if (!fixture) return;
+    Element.prototype.animate = fixture.original;
+    trackPreview.removeEventListener("play", fixture.onPlay);
+    delete window.motionPausedNativeFixture;
+  });
+}
+
+async function verifyPausedNativeMotionCleanup() {
+  const check = { name: "paused_native_motion_watchdog", status: "started", syntheticAudioOnly: true,
+    fault: "Native WAAPI objects stay paused; their play method is a no-op and native finished does not fulfill." };
+  report.adversarial.push(check);
+  const key = await present(8), before = await history();
+  await installPausedNativeMotionFixture();
+  try {
+    check.key = key; check.before = before;
+    await page.locator("#topSwipeLikeBtn").click();
+    await page.waitForFunction(key => !swipeFeedbackBusy && recommendationTrackKey(currentRecommendation) !== key, key, { timeout: 30000 });
+    check.afterDecision = await pausedNativeMotionState();
+    assert.ok(check.afterDecision.records.some(record => record.kind === "ghost"), "The adversarial input must create an actual paused exit");
+    assert.ok(check.afterDecision.records.some(record => record.kind === "reaction"), "The adversarial input must create an actual paused reaction");
+    assert.ok(check.afterDecision.records.some(record => record.kind === "entry"), "The adversarial input must create an actual paused entry");
+    await page.waitForFunction(() => !document.querySelector(".web-swipe-exit-ghost,.web-swipe-reaction") &&
+      !swipeVisualMotions.has(topSwipeCard) && topSwipeCard.getAnimations().length === 0, undefined, { polling: 20, timeout: 1200 });
+    check.cleaned = await pausedNativeMotionState();
+    assert.ok(check.cleaned.records.every(record => record.finishedEventAt === null), "The native animations cannot naturally finish in this fixture");
+    for (const record of check.cleaned.records) {
+      assert.ok(record.cancelCalls.length, `The ${record.kind} must be explicitly canceled`);
+      assert.ok(record.cancelCalls[0] - record.createdAt <= 1200, `The ${record.kind} cleanup must be bounded to 1200ms`);
+    }
+    assert.equal(check.cleaned.ghosts, 0); assert.equal(check.cleaned.reactions, 0); assert.equal(check.cleaned.ownedEntry, false);
+    assert.equal(check.cleaned.nativeCardAnimations, 0); assert.equal(check.cleaned.copyOpacity, 1); assert.equal(check.cleaned.cardOpacity, 1);
+    assert.equal(check.cleaned.busy, false); assert.equal(check.cleaned.likeDisabled, false); assert.equal(check.cleaned.passDisabled, false);
+    check.nextPreview = await playingPreview(check.cleaned.key, 1);
+    await waitForColdPreviewOwnership(check.cleaned.key);
+    check.after = await history();
+    assert.equal(check.after.likes, before.likes + 1); assert.equal(check.after.passes, before.passes);
+    assert.equal(await page.evaluate(key => likedTrackHistory.filter(entry => likedTrackKeyFromEntry(entry) === key).length, key), 1);
+    check.playEvents = (await pausedNativeMotionState()).playEvents;
+    const nextPlayEvents = check.playEvents.filter(event => event.key === check.cleaned.key);
+    assert.equal(nextPlayEvents.length, 1, "The next displayed recording must emit one actual preview play event, with no extra Play input");
+    assert.equal(nextPlayEvents[0].source, check.nextPreview.url); assert.equal(nextPlayEvents[0].owned, check.nextPreview.url);
+    check.status = "passed";
+    report.checks.push("Paused native exit/reaction/entry cannot finish naturally: one real Like and next source-bound synthetic preview succeed; watchdog cancels all decorations within 1200ms and leaves copy and controls visible");
+  } catch (error) { check.status = "failed"; check.error = error.stack || error.message; check.failure = await pausedNativeMotionState().catch(() => null); throw error; }
+  finally { await restorePausedNativeMotionFixture(); }
+}
+
+async function verifyOldEntryCannotResetHeldDrag() {
+  const check = { name: "old_entry_deadline_preserves_new_held_drag", status: "started", syntheticAudioOnly: true };
+  report.adversarial.push(check);
+  const key = await present(9), before = await history();
+  await installPausedNativeMotionFixture();
+  try {
+    check.entryStartedAt = await page.evaluate(() => { animateTopSwipeEntry(currentRecommendation); return performance.now(); });
+    const box = await page.locator("#topSwipeCard").boundingBox();
+    const x = box.x + box.width * .62, y = box.y + Math.min(box.height / 2, 140);
+    await page.mouse.move(x, y); await page.mouse.down(); await page.mouse.move(x + 110, y + 3, { steps: 8 });
+    check.initialHold = await pausedNativeMotionState();
+    assert.equal(check.initialHold.pointer?.locked, true); assert.equal(check.initialHold.pointer?.ownsCard, true);
+    assert.ok(check.initialHold.tx > 100); assert.equal(check.initialHold.ownedEntry, false);
+    await page.waitForFunction(start => performance.now() - start >= 1200, check.entryStartedAt, { polling: 20, timeout: 3000 });
+    check.lateHold = await pausedNativeMotionState();
+    assert.equal(check.lateHold.key, key); assert.equal(check.lateHold.pointer?.id, check.initialHold.pointer.id);
+    assert.equal(check.lateHold.pointer?.locked, true); assert.equal(check.lateHold.pointer?.ownsCard, true);
+    assert.ok(Math.abs(check.lateHold.tx - check.initialHold.tx) < .1, "An old entry's deadline cannot reset the new held gesture");
+    assert.equal(check.lateHold.ghosts, 0); assert.equal(check.lateHold.reactions, 0); assert.equal(check.lateHold.copyOpacity, 1);
+    assert.deepEqual(await history(), before, "Holding beyond the old deadline cannot register feedback");
+    await page.keyboard.press("Escape"); await page.mouse.up(); await page.waitForTimeout(450);
+    check.canceled = await pausedNativeMotionState();
+    assert.equal(check.canceled.pointer, null); assert.ok(Math.abs(check.canceled.tx) < .1);
+    assert.equal(check.canceled.key, key); assert.deepEqual(await history(), before);
+    check.preview = await playingPreview(key, 1); check.status = "passed";
+    report.checks.push("A real held drag interrupts a paused old entry and survives its former deadline without pointer/transform reset or feedback; Escape returns it without changing the recording");
+  } catch (error) { check.status = "failed"; check.error = error.stack || error.message; check.failure = await pausedNativeMotionState().catch(() => null); throw error; }
+  finally { await restorePausedNativeMotionFixture(); }
+}
+
 try {
   const assetResponse = page.waitForResponse(response => new URL(response.url()).pathname === "/app.min.js");
   const cssResponse = page.waitForResponse(response => new URL(response.url()).pathname === "/web-swipe.css");
@@ -327,13 +506,45 @@ try {
   assert.equal(response.status(), 200, "The app asset must be served successfully");
   assert.equal(report.appHash, report.expectedAppHash, "The actual executed app bytes must match the selected local source/canonical bundle");
   await page.waitForFunction(() => typeof completeSwipeFeedback === "function");
-  await refreshPreviewRecordings();
+  await refreshPreviewRecordings("initial_candidate_declaration_prewarm_before_first_input");
   for (const selector of ["#privacyEssentialBtn", '#languageScreen [data-lang="pt"]', "#authGuestBtn", "#usageGuideContinueBtn", "#tasteCalibrationSkipBtn"]) {
     if (await page.locator(selector).isVisible()) await page.locator(selector).click();
   }
   await page.locator("html.sonic-web-refresh").waitFor();
   await page.evaluate(() => {
     window.swipeMotionEvents = [];
+    window.motionFeedbackControlEvents = [];
+    window.motionFeedbackControlEventsDropped = 0;
+    window.motionFeedbackControlState = () => {
+      try {
+        return { now: performance.now(), key: recommendationTrackKey(currentRecommendation),
+          cardKey: topSwipeCard.dataset.swipeTrackKey || "", generation: recommendationSessionGeneration,
+          hasTrack: Boolean(currentRecommendation), chartPreview: Boolean(currentRecommendation && discoverTrendsTrackDetails.has(currentRecommendation)),
+          firstBusy: firstRecommendationBusy, runBusy: recommendationRunBusy, swipeBusy: swipeFeedbackBusy, actionBusy: discoveryActionBusy(),
+          firstCompleted: firstRecommendationCompleted, firstRetryAvailable: firstRecommendationRetryAvailable,
+          pendingFirstPromise: Boolean(firstRecommendationPromise), recoveryRetryBusy: recommendationRecoveryRetryBusy, previewRecoveryBusy,
+          pendingAdvance: pendingSwipeAdvance ? { key: recommendationTrackKey(pendingSwipeAdvance.track),
+            likedKey: recommendationTrackKey(pendingSwipeAdvance.likedTrack), positive: pendingSwipeAdvance.positive } : null,
+          buttons: [topSwipeLikeBtn, topSwipePassBtn, swipeLikeBtn, swipePassBtn].filter(Boolean).map(button => ({ id: button.id, disabled: button.disabled, connected: button.isConnected })),
+          owner: { type: activePlayback.type, state: activePlayback.state, key: activePlayback.trackKey, samePlayer: activePlayback.player === trackPreview } };
+      } catch (error) { return { diagnosticError: error.message }; }
+    };
+    for (const name of ["syncSwipeFeedbackControls", "setInitialRecommendationBusy", "setRecommendationRunBusy"]) {
+      const original = window[name];
+      window[name] = function(...args) {
+        let event;
+        try {
+          event = { name, before: window.motionFeedbackControlState(),
+            requestedBusy: name === "syncSwipeFeedbackControls" ? args[1]?.busy ?? null : args[0],
+            argumentTrackKey: name === "syncSwipeFeedbackControls" && args[0] ? recommendationTrackKey(args[0]) : null,
+            stack: new Error().stack?.split("\n").slice(0, 8).join("\n") };
+          window.motionFeedbackControlEvents.push(event);
+          if (window.motionFeedbackControlEvents.length > 512) { window.motionFeedbackControlEvents.shift(); window.motionFeedbackControlEventsDropped += 1; }
+        } catch (_) { /* A logger cannot change the setter call or its return. */ }
+        try { return original.apply(this, args); }
+        finally { try { if (event) event.after = window.motionFeedbackControlState(); } catch (_) {} }
+      };
+    }
     for (const name of ["animateTopSwipeExit", "animateTopSwipeEntry", "clearSwipeVisualGhosts", "resetSwipeCardPosition", "updateSwipeFeedbackCard", "advanceAfterSwipeFeedback", "tryInstantSwipeRecommendation"]) {
       const original = window[name];
       if (typeof original !== "function") continue;
@@ -423,12 +634,13 @@ try {
     const card = getComputedStyle(topSwipeCard);
     const matrix = new DOMMatrixReadOnly(card.transform === "none" ? undefined : card.transform);
     return {
-      ghost: getComputedStyle(document.querySelector(".web-swipe-exit-ghost")).display,
-      reaction: getComputedStyle(document.querySelector(".web-swipe-reaction")).display,
+      ghost: document.querySelector(".web-swipe-exit-ghost") ? getComputedStyle(document.querySelector(".web-swipe-exit-ghost")).display : "removed",
+      reaction: document.querySelector(".web-swipe-reaction") ? getComputedStyle(document.querySelector(".web-swipe-reaction")).display : "removed",
       centered: matrix.isIdentity, opacity: Number(card.opacity)
     };
   });
-  assert.deepEqual(switched, { ghost: "none", reaction: "none", centered: true, opacity: 1 }, "Enabling reduced motion must immediately suppress in-flight decorations and entry");
+  assert.ok(["none", "removed"].includes(switched.ghost) && ["none", "removed"].includes(switched.reaction), "Enabling reduced motion must immediately remove or suppress in-flight decorations");
+  assert.equal(switched.centered, true); assert.equal(switched.opacity, 1);
   const dragX = await page.evaluate(() => {
     topSwipeCard.classList.add("is-dragging");
     setSwipeDragVisual(50, topSwipeCard, 10);
@@ -471,6 +683,8 @@ try {
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await vote("like", 7, { fault: true });
   report.checks.push("Decorative WAAPI throw cannot trap real feedback or the next card");
+  await verifyPausedNativeMotionCleanup();
+  await verifyOldEntryCannotResetHeldDrag();
   assert.deepEqual(errors, []);
   assert.equal(ambiguousPreviewUrls.size, 0, "A synthetic preview URL cannot represent different published recording keys");
   report.passed = true;
@@ -506,7 +720,12 @@ try {
     for (const editions of alternateCatalogRecordings.values()) matching.push(...editions.values());
     for (const members of reviewedCatalogMembershipsByStyle.values()) matching.push(...members.values());
     const key = recommendationTrackKey(currentRecommendation);
-    return { busy: swipeFeedbackBusy, key, likes: likedTrackHistory.length, passes: dislikedTrackHistory.length,
+    return { observedAt: performance.now(), busy: swipeFeedbackBusy, key, likes: likedTrackHistory.length, passes: dislikedTrackHistory.length,
+      firstBusy: firstRecommendationBusy, runBusy: recommendationRunBusy, actionBusy: discoveryActionBusy(),
+      pendingFirstPromise: Boolean(firstRecommendationPromise),
+      pendingAdvance: pendingSwipeAdvance ? { key: recommendationTrackKey(pendingSwipeAdvance.track),
+        likedKey: recommendationTrackKey(pendingSwipeAdvance.likedTrack), positive: pendingSwipeAdvance.positive } : null,
+      feedbackControlState: window.motionFeedbackControlState?.() || null,
       currentCandidate: describeTrack(currentRecommendation),
       sameKeyPublishedEditions: [...new Set(matching)].filter(track => recommendationTrackKey(track) === key).map(describeTrack),
       preview: { url: trackPreview.currentSrc, declared: trackPreview.getAttribute("src") || "", owned: ownedTrackPreviewSource(currentRecommendation, trackPreview),
@@ -518,6 +737,18 @@ try {
       animations: [...document.querySelectorAll(".web-swipe-exit-ghost,.web-swipe-reaction")].map(el => ({ className: el.className, animations: el.getAnimations().map(describe) })),
       frames: window.motionTrace };
   }).catch(() => null);
+  // Observation after the already-failed assertion, never an acceptance wait
+  // or a recovery action. Preserve and rethrow the original failure below.
+  await page.waitForTimeout(1000).catch(diagnosticError => {
+    report.postFailureObservationError = { name: diagnosticError.name, message: diagnosticError.message };
+  });
+  report.failureStateAfter1s = await page.evaluate(() => ({ observedAt: performance.now(),
+    controls: window.motionFeedbackControlState?.() || null,
+    preview: { url: trackPreview.currentSrc, declared: trackPreview.getAttribute("src") || "",
+      owned: ownedTrackPreviewSource(currentRecommendation, trackPreview), bound: trackPreviewElementMatchesTrack(currentRecommendation),
+      time: trackPreview.currentTime, paused: trackPreview.paused, status: previewStatus?.textContent },
+    ownedEntry: swipeVisualMotions.has(topSwipeCard), cardAnimationCount: topSwipeCard.getAnimations().length,
+    ghostCount: document.querySelectorAll(".web-swipe-exit-ghost,.web-swipe-reaction").length })).catch(() => null);
   throw error;
 } finally {
   report.pageErrors = errors;
@@ -525,6 +756,8 @@ try {
     declaredUrls: previewRecordings.size, ambiguousUrls: [...ambiguousPreviewUrls].map(url => ({ url, recordingKeys: [...previewRecordings.get(url)] })),
     requests: fixturePreviewRequests };
   report.passiveEvents = await page.evaluate(() => window.swipeMotionEvents).catch(() => null);
+  report.feedbackControlDiagnostics = await page.evaluate(() => ({ events: window.motionFeedbackControlEvents || [],
+    dropped: window.motionFeedbackControlEventsDropped || 0 })).catch(() => null);
   report.settleDiagnostics = await page.evaluate(() => window.motionSettleDiagnostics || []).catch(() => null);
   await fs.mkdir(new URL("../.vercel/swipe-motion-20261209/", import.meta.url), { recursive: true });
   await fs.writeFile(out, JSON.stringify(report, null, 2));

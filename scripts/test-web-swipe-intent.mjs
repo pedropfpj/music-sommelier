@@ -16,7 +16,7 @@ const files=['app.js','app.min.js','index.html','web-swipe.css','web-visual-refr
 const sourceHashes=Object.fromEntries(await Promise.all(files.map(async f=>[f,sha(await fs.readFile(path.join(root,f)))])));
 const expectedApp=sourceMode?await fs.readFile(path.join(root,'app.js')):await fs.readFile(path.join(root,'app.min.js'));
 const pw=await import(process.env.SONIC_PLAYWRIGHT_MODULE||'playwright'),server=await startTestPreviewServer(),origin=server.baseUrl;
-const report={kind:'reversible-swipe-intent-ui-contract',startedAt:new Date().toISOString(),mode:sourceMode?'source-served-as-app.min.js':'canonical-bundle',expectedAppSha256:sha(expectedApp),sourceHashes,viewport:{width:402,height:716},plannedCases:engines.reduce((n,e)=>n+7+(e==='chromium'?4:0),0),cases:[],appAssets:[],pageErrors:[],passed:false,
+const report={kind:'reversible-swipe-intent-ui-contract',startedAt:new Date().toISOString(),mode:sourceMode?'source-served-as-app.min.js':'canonical-bundle',expectedAppSha256:sha(expectedApp),sourceHashes,viewport:{width:402,height:716},plannedCases:engines.reduce((n,e)=>n+7+(e==='chromium'?6:0),0),cases:[],appAssets:[],pageErrors:[],passed:false,
   limitations:['Actual eligible catalog rendering, generated cover, offline providers and an isolated completeSwipeFeedback direction spy. No real feedback persistence, recommendation selection or audio claim.','WebKit/Chromium mouse and Chromium CDP trusted touch are separate input scopes; no physical iPhone/Safari or FPS claim.','One synthetic mouse pointercancel case supplements genuine CDP touchCancel and real Escape. Long-title case is synthetic presentation text, not a catalog recording identity.']};
 const save=()=>fs.writeFile(output,JSON.stringify(report,null,2)+'\n');let browser,context,page,current;const assetJobs=[];
 const settle=()=>page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
@@ -54,8 +54,13 @@ async function present(index,long=false,reduced=false){
 function driver(kind,point,cdp){
   const touch=(x,y,id=0)=>({x,y,id,radiusX:2,radiusY:2,force:1});let dx=0,dy=0;
   return{kind,async down(){if(kind==='touch')await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[touch(point.x,point.y)]});else{await page.mouse.move(point.x,point.y);await page.mouse.down();}},
-    async move(x,y=3){dx=x;dy=y;if(kind==='touch')await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[touch(point.x+x,point.y+y)]});else await page.mouse.move(point.x+x,point.y+y,{steps:3});await page.waitForTimeout(120);},
+    async move(x,y=3,waitMs=120){dx=x;dy=y;if(kind==='touch')await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[touch(point.x+x,point.y+y)]});else await page.mouse.move(point.x+x,point.y+y,{steps:3});if(waitMs)await page.waitForTimeout(waitMs);},
     async up(){if(kind==='touch')await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});else await page.mouse.up();await settle();},
+    async rapidRetreat(){assert.equal(kind,'touch');
+      await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[touch(point.x,point.y)]});
+      await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[touch(point.x+140,point.y)]});
+      await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[touch(point.x+80,point.y)]});
+      await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await settle();},
     async cancel(){if(kind==='touch')await cdp.send('Input.dispatchTouchEvent',{type:'touchCancel',touchPoints:[]});else{await page.evaluate(()=>{const id=swipeDragState.pointerId;topSwipeCard.dispatchEvent(new PointerEvent('pointercancel',{bubbles:true,pointerId:id,pointerType:'mouse'}));});await page.mouse.up();}},
     async secondTouch(){await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[touch(point.x+dx,point.y+dy),touch(point.x+55,point.y+12,1)]});}
   };
@@ -85,6 +90,37 @@ async function canceled(engine,kind,index,reason){
   if(reason==='pointercancel'&&kind==='mouse')current.cancellationIsSynthetic=true;
   current.passed=true;await cdp?.detach();
 }
+async function touchReturn(engine,index,rapid){
+  const {point,before,idleFocus}=await present(index),cdp=await context.newCDPSession(page),d=driver('touch',point,cdp);
+  current={engine,input:'CDP trusted touch',name:rapid?'rapid-same-side-retreat-release':'return-center-while-held',before,idleFocus,point};report.cases.push(current);
+  try{
+    // Sequential CDP acknowledgements preserve both moves. No evaluations,
+    // snapshots, frame waits or clock stubs separate these trusted events.
+    // Final80 replaces the initial50px fixture: measured velocity must still
+    // exercise the old net-displacement flick, below the real release distance.
+    if(rapid)current.rapidFixture={outwardDx:140,finalDx:80,previousFixtureFinalDx:50,legacyFlickThreshold:.55,minimumExercisedVelocity:.60};
+    if(rapid)await d.rapidRetreat();else{await d.down();await d.move(140,0,0);await d.move(0,0,0);}
+    if(!rapid){
+      await page.waitForTimeout(300);current.held=await sample(0,before);zeroIntent(current.held,'held at original center');
+      assert.ok(Math.abs(current.held.x)<.25&&Math.abs(current.held.y)<.25,'Card must return to its original center before pointerup');
+    }
+    if(!rapid)await d.up();current.events=await recordEvents();
+    assert.ok(current.events.length&&current.events.every(e=>e.trusted&&e.pointerType==='touch'),'Return case requires trusted touch events');
+    const down=current.events.find(e=>e.type==='pointerdown'),up=current.events.find(e=>e.type==='pointerup'&&e.pointerId===down?.pointerId);
+    assert.ok(down&&up,'Return case requires real pointerdown and pointerup');current.pointerElapsedMs=up.at-down.at;
+    if(rapid){
+      const sequence=current.events.filter(e=>e.pointerId===down.pointerId&&['pointerdown','pointermove','pointerup'].includes(e.type));
+      current.rapidPathExercised=sequence.length===4&&sequence.map(e=>e.type).join(',')==='pointerdown,pointermove,pointermove,pointerup'&&
+        [0,140,80,80].every((dx,i)=>Math.abs(sequence[i].clientX-point.x-dx)<=1&&Math.abs(sequence[i].clientY-point.y)<=1);
+      assert.ok(current.rapidPathExercised,'Rapid-retreat path was not exercised: trusted +140 then+80 must both arrive before pointerup; coalesced or missing moves are not a pass');
+      current.legacyVelocity=Math.abs(up.clientX-down.clientX)/current.pointerElapsedMs;current.actualReleaseDistance=before.thresholds.release;
+      current.legacyFlickExercised=current.pointerElapsedMs>0&&Math.abs(up.clientX-down.clientX)<current.actualReleaseDistance&&current.legacyVelocity>=.60;
+      assert.ok(current.legacyFlickExercised,`Legacy flick was not exercised: velocity${current.legacyVelocity.toFixed(3)}px/ms must reach0.60 below release${current.actualReleaseDistance.toFixed(2)}px (elapsed${current.pointerElapsedMs.toFixed(1)}ms)`);
+    }
+    current.after=await centered();unchanged(before,current.after,'return before release');noDispatch(current.after,'return before release');
+    assert.equal(current.after.drag,false);current.passed=true;
+  }finally{await cdp.detach();}
+}
 try{
   for(const engine of engines){
     browser=await pw[engine].launch();context=await browser.newContext({...pw.devices[engine==='webkit'?'iPhone 13':'Pixel 7'],viewport:report.viewport,locale:'pt-BR',reducedMotion:'no-preference',serviceWorkers:'block'});page=await context.newPage();
@@ -96,11 +132,11 @@ try{
     await page.locator('html.sonic-web-refresh').waitFor();await page.evaluate(()=>document.fonts.ready);
     await page.evaluate(()=>{
       window.__swipeIntent={original:completeSwipeFeedback,calls:[],events:[]};completeSwipeFeedback=(direction,element)=>{window.__swipeIntent.calls.push({direction,at:performance.now(),key:recommendationTrackKey(currentRecommendation),target:element?.id});return false;};
-      for(const type of ['pointerdown','pointermove','pointerup','pointercancel','gotpointercapture','lostpointercapture'])document.addEventListener(type,e=>{if(!e.target?.closest?.('#topSwipeCard')&&!swipeDragState)return;window.__swipeIntent.events.push({type,trusted:e.isTrusted,pointerType:e.pointerType,pointerId:e.pointerId,target:e.target.tagName+'#'+e.target.id});},{capture:true,passive:true});
+      for(const type of ['pointerdown','pointermove','pointerup','pointercancel','gotpointercapture','lostpointercapture'])document.addEventListener(type,e=>{if(!e.target?.closest?.('#topSwipeCard')&&!swipeDragState)return;window.__swipeIntent.events.push({type,trusted:e.isTrusted,pointerType:e.pointerType,pointerId:e.pointerId,at:performance.now(),eventTimeStamp:e.timeStamp,clientX:e.clientX,clientY:e.clientY,target:e.target.tagName+'#'+e.target.id});},{capture:true,passive:true});
     });
     await reverseRelease(engine,'mouse',0);await reverseRelease(engine,'mouse',1,{long:true,hold:false});await reverseRelease(engine,'mouse',2,{reduced:true,hold:false});
     await canceled(engine,'mouse',3,'recenter');await canceled(engine,'mouse',4,'pointercancel');await canceled(engine,'mouse',5,'escape');await canceled(engine,'mouse',6,'vertical');
-    if(engine==='chromium'){await reverseRelease(engine,'touch',7);await canceled(engine,'touch',8,'pointercancel');await canceled(engine,'touch',9,'vertical');await canceled(engine,'touch',10,'multitouch');}
+    if(engine==='chromium'){await reverseRelease(engine,'touch',7);await canceled(engine,'touch',8,'pointercancel');await canceled(engine,'touch',9,'vertical');await canceled(engine,'touch',10,'multitouch');await touchReturn(engine,11,true);await touchReturn(engine,12,false);}
     await page.evaluate(()=>{completeSwipeFeedback=window.__swipeIntent.original;});await context.close();context=null;await browser.close();browser=null;await save();
   }
   await Promise.all(assetJobs);assert.deepEqual(report.pageErrors,[]);assert.equal(report.cases.filter(c=>c.passed).length,report.plannedCases);assert.equal(report.appAssets.length,engines.length);assert.ok(report.appAssets.every(a=>a.status===200&&a.matched),'Executed app bytes differ from the selected source/bundle');

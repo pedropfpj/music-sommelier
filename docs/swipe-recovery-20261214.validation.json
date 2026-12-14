@@ -1,0 +1,454 @@
+{
+  "kind": "swipe-return-and-owned-animation-recovery-draft",
+  "status": "prepublication-browser-accepted-awaiting-native-and-public",
+  "passed": null,
+  "updatedAt": "2026-12-14T07:39:50.755528+00:00",
+  "implementationBuild": "20261214swipe8",
+  "visualVersion": "20261214iphone3",
+  "baseCommit": "4561ec80f78cca6c8803559779ad0b91cd773772",
+  "baselineSourceSha256": "7839e501e1d5098f29f302124f0b57e4364227a67fdd62881cc1a7b9c7dd81dd",
+  "scope": {
+    "returnMeans": "Return the currently held card to center BEFORE releasing; no Undo, previous-song control or feedback/history rollback.",
+    "decision": "Distance commit remains evaluated on release. Retraction suppresses the short-flick branch on the same side; crossing center to a new side can allow a fresh opposite flick.",
+    "selectionAndAudio": "Selection/audio remain in the original input flow; they do not wait for decorative completion.",
+    "catalogAndProvidersChanged": false
+  },
+  "assetPins": {
+    "index.html": "f0af20c50292a040cbc5bbe0c012f7241330d5df553ddc2117f8bb3ccfc24b5a",
+    "web-visual-refresh.css": "8e2db526bf543d311be4f7cbd2beb65e9b4d9719dc2491a77259811ce3bccf7b",
+    "web-visual-refresh.js": "3edc237f305164d00cfd8a62278eb675fe6b2668d81b081f53715e2a43fdb75f",
+    "app.js": "d692692efb1e240016d7ff76c1e6afbaaf6cb30b0c76f44016cf2c71dfbc2e75",
+    "app.min.js": "6acb56a80baaff704e81a3770d994cdcf8a23c67da45bc9d3acfe4c5d59e725c",
+    "web-swipe.css": "ff5d5d78457c99e9c90aa1aa6e656f085e4639dbbb40ed6b62f3d3c1b0ef166b",
+    "catalog-runtime.js": "2f95ab01e1a918f21b4b6bb249b39e306f6b8a6cbb87c8f09afb4a6addff49ce",
+    "catalog-runtime.min.js": "bd37e6922f31553f309b93d6b0a30f12edd1c53aa72e8ae977f1e8aa8e3aa164",
+    "data/runtime-catalog-v1/manifest.json": "e107d9ba7bbe6b8dabfcf661229e2e2d58261ac5157592ec5cecc91e9dce80fb"
+  },
+  "assetPinsReceipt": {
+    "file": ".vercel/swipe-recovery-20261214/release-assets.json",
+    "sha256": "fcadcea9570d65e83e0a892b13e95db3ce0095046d51ecc712bc93d78d609fd2"
+  },
+  "implementation": {
+    "ownedAnimationDeadlineScheduledMs": 900,
+    "frameStartFallbackScheduledMs": 64,
+    "returnTransitionClassTimerScheduledMs": 420,
+    "hardWallClockGuarantee": false,
+    "cleanupTriggers": [
+      "native finish/rejection",
+      "owned deadline",
+      "blur",
+      "document hidden",
+      "pagehide",
+      "tab change",
+      "session change",
+      "reduced-motion activation"
+    ],
+    "ownership": "Old completion/deadline cannot clear a newer entry, return timer or held pointer. Reduced-motion cleanup leaves a live direct drag intact.",
+    "hydration": "The existing searchBudget.wait bounds reviewed-catalog hydration before selection. Late hydration may warm data but cannot resume the expired selection or commit a late card."
+  },
+  "offline": {
+    "status": "passed",
+    "cases": 71,
+    "sourceSha256": "d692692efb1e240016d7ff76c1e6afbaaf6cb30b0c76f44016cf2c71dfbc2e75",
+    "sourceStillMatches": true,
+    "breakdown": {
+      "test-swipe-return-intent": 14,
+      "test-first-feedback-readiness": 7,
+      "test-swipe-pointer-capture": 8,
+      "test-swipe-feedback-liveness": 34,
+      "test-reviewed-hydration-deadline": 8
+    },
+    "receipt": {
+      "file": ".vercel/swipe-recovery-20261214/offline-final/summary.json",
+      "sha256": "b4e4291ae37b14f5820a1bbbf0503e5952d425e2be08fe69e9f63dc57847735f"
+    },
+    "scope": "Single final run of each five source-level offline suites after hydration fix. No provider requests, browser, actual media or bundle-execution claim. No baseline repeated in this final run."
+  },
+  "animationLifecycle": {
+    "status": "passed",
+    "cases": 16,
+    "baselineDefectsReproduced": 3,
+    "sourceSha256": "d692692efb1e240016d7ff76c1e6afbaaf6cb30b0c76f44016cf2c71dfbc2e75",
+    "baselineSourceSha256": "7839e501e1d5098f29f302124f0b57e4364227a67fdd62881cc1a7b9c7dd81dd",
+    "receipt": {
+      "file": ".vercel/swipe-lifecycle-20261214/2026-12-14T07-15-49.772Z.json",
+      "sha256": "836156ff9de43bc18bd27f5ed400ea57a8c1d72abd92d8704163d11a2388383e"
+    },
+    "scope": "Offline actual-function lifecycle fault injection; no browser, audio, providers, catalog or persistence claims"
+  },
+  "baselineDefects": {
+    "returnIntent": {
+      "cases": 14,
+      "failedCases": 5,
+      "names": [
+        "fast-retreat-inside-release",
+        "retreat-in-final-pointerup",
+        "origin-touch-does-not-reset-same-side-retreat",
+        "same-side-outward-move-does-not-forget-retreat",
+        "new-gesture-restores-fresh-flick"
+      ],
+      "receipt": {
+        "file": ".vercel/swipe-intent-20261214/return-intent-baseline-4561-final.json",
+        "sha256": "b1d4a38ec40dec02bc596bc538efaafa09f5b9e2437b7f83244a9f00d5c6e4b4"
+      }
+    },
+    "reviewedHydration": {
+      "cases": 8,
+      "failedCases": 4,
+      "names": [
+        "never-resolving-import-releases-only-after-deadline",
+        "late-import-cannot-select-or-overwrite-after-timeout",
+        "retry-can-use-the-same-import-promise-after-late-warmup",
+        "exhausted-budget-never-starts-an-import-or-selection"
+      ],
+      "receipt": {
+        "file": ".vercel/swipe-intent-20261214/hydration-deadline-baseline-4561-final.json",
+        "sha256": "efbd29350bc14e03d00e853a07f9aafc318ce1c80de91a9e91f089232dbb805e"
+      }
+    },
+    "lifecycle": [
+      {
+        "name": "baseline-two-rAF-can-remain-paused-forever",
+        "outcome": "baseline defect reproduced",
+        "elapsedMs": 5000,
+        "nativeStillPending": true,
+        "paused": true,
+        "queuedRaf": 1
+      },
+      {
+        "name": "baseline-throwing-cancel-retains-ghost",
+        "outcome": "baseline defect reproduced",
+        "strandedGhosts": 1
+      },
+      {
+        "name": "baseline-old-return-timer-clears-new-return",
+        "outcome": "baseline defect reproduced",
+        "oldTimerRemovedNewReturnAtMs": 420,
+        "expectedNewReturnDeadlineMs": 620
+      }
+    ]
+  },
+  "intentUi": {
+    "status": "passed",
+    "cases": 20,
+    "engines": [
+      "webkit",
+      "chromium"
+    ],
+    "mode": "canonical-bundle",
+    "executedBundleSha256": "6acb56a80baaff704e81a3770d994cdcf8a23c67da45bc9d3acfe4c5d59e725c",
+    "sourceHashes": {
+      "app.js": "d692692efb1e240016d7ff76c1e6afbaaf6cb30b0c76f44016cf2c71dfbc2e75",
+      "app.min.js": "6acb56a80baaff704e81a3770d994cdcf8a23c67da45bc9d3acfe4c5d59e725c",
+      "index.html": "f0af20c50292a040cbc5bbe0c012f7241330d5df553ddc2117f8bb3ccfc24b5a",
+      "web-swipe.css": "ff5d5d78457c99e9c90aa1aa6e656f085e4639dbbb40ed6b62f3d3c1b0ef166b",
+      "web-visual-refresh.css": "8e2db526bf543d311be4f7cbd2beb65e9b4d9719dc2491a77259811ce3bccf7b",
+      "scripts/test-web-swipe-intent.mjs": "7fb2b747045005f462506468c0d91a5a3001f7618800f804756ce218ba84b0b8"
+    },
+    "pageErrors": [],
+    "receipt": {
+      "file": ".vercel/swipe-intent-20261214/2026-12-14T07-20-30.653Z.json",
+      "sha256": "5f656cb8c799b0988799af23d82cbd891c10ad3800bdd46f71845ccf4540fc86"
+    },
+    "rapidRetreat": {
+      "trustedTouch": "Chromium CDP",
+      "outwardDx": 140,
+      "finalDx": 80,
+      "releaseThreshold": 87.84,
+      "elapsedMs": 118.09999999403954,
+      "legacyVelocity": 0.6773920406777102,
+      "legacyFlickThreshold": 0.55,
+      "minimumExercisedVelocity": 0.6,
+      "feedbackCallsAfter": 0
+    },
+    "heldCenter": {
+      "dx": 0,
+      "x": 0,
+      "pointerStillCapturedBeforeRelease": true,
+      "likeAndPassOpacity": 0,
+      "feedbackCallsBeforeRelease": 0
+    },
+    "limitations": [
+      "Actual eligible catalog rendering, generated cover, offline providers and an isolated completeSwipeFeedback direction spy. No real feedback persistence, recommendation selection or audio claim.",
+      "WebKit/Chromium mouse and Chromium CDP trusted touch are separate input scopes; no physical iPhone/Safari or FPS claim.",
+      "One synthetic mouse pointercancel case supplements genuine CDP touchCancel and real Escape. Long-title case is synthetic presentation text, not a catalog recording identity."
+    ]
+  },
+  "finalCanonicalMotion": {
+    "status": "passed-both-engines",
+    "passed": true,
+    "sourceSha256": "d692692efb1e240016d7ff76c1e6afbaaf6cb30b0c76f44016cf2c71dfbc2e75",
+    "bundleSha256": "6acb56a80baaff704e81a3770d994cdcf8a23c67da45bc9d3acfe4c5d59e725c",
+    "media": "Synthetic WAV at unambiguously declared eligible source URLs, not real-provider availability.",
+    "webkitFinalReceipt": {
+      "status": "passed",
+      "passed": true,
+      "mode": "bundle",
+      "sourceSha256": "d692692efb1e240016d7ff76c1e6afbaaf6cb30b0c76f44016cf2c71dfbc2e75",
+      "executedBundleSha256": "6acb56a80baaff704e81a3770d994cdcf8a23c67da45bc9d3acfe4c5d59e725c",
+      "harnessSha256": "73fd8dd4e68b393e155c6325d00f9ea3f93e3a9e47169e2cd63e1d0da4663d10",
+      "coldUiListenLikeNext": true,
+      "feedbackCases": 6,
+      "checks": 12,
+      "normalFeedbackCases": 4,
+      "normalGhostFrames": [
+        14,
+        14,
+        14,
+        15
+      ],
+      "normalEntryFrames": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "reducedMotionPassed": true,
+      "waapiThrowPassed": true,
+      "adversarialCases": [
+        {
+          "name": "paused_native_motion_watchdog",
+          "status": "passed"
+        },
+        {
+          "name": "old_entry_deadline_preserves_new_held_drag",
+          "status": "passed"
+        }
+      ],
+      "cloneGeometryWidths": [
+        320,
+        393,
+        1440
+      ],
+      "pageErrors": [],
+      "controllerReadinessObservations": [
+        {
+          "id": 1,
+          "elapsedMs": 5.581166999999368,
+          "passed": true
+        },
+        {
+          "id": 2,
+          "elapsedMs": 2.42266699999891,
+          "passed": true
+        },
+        {
+          "id": 3,
+          "elapsedMs": 15.539624999997613,
+          "passed": true
+        },
+        {
+          "id": 4,
+          "elapsedMs": 6.197125000002416,
+          "passed": true
+        },
+        {
+          "id": 5,
+          "elapsedMs": 4.2820839999985765,
+          "passed": true
+        },
+        {
+          "id": 6,
+          "elapsedMs": 1912.1168749999997,
+          "passed": true
+        },
+        {
+          "id": 7,
+          "elapsedMs": 11.969292000001587,
+          "passed": true
+        }
+      ],
+      "controllerReadinessTimingClaim": "Observed extra waits only; these are not a guaranteed release latency or FPS measurement.",
+      "receipt": {
+        "file": ".vercel/swipe-intent-20261214/motion-webkit-swipe8-release.json",
+        "sha256": "1b83a91c707f81ac8c9bddbaad3aad4d8d0365da5b3391a1a67134658a26e6c0"
+      },
+      "process": {
+        "file": ".vercel/swipe-intent-20261214/motion-webkit-swipe8-release-process.json",
+        "sha256": "a4d2785e8b441351c889e6f37113677a107f4f3544cb79c693add48251278125"
+      },
+      "lockRemoved": true
+    },
+    "chromiumFinalReceipt": {
+      "status": "passed",
+      "passed": true,
+      "mode": "bundle",
+      "sourceSha256": "d692692efb1e240016d7ff76c1e6afbaaf6cb30b0c76f44016cf2c71dfbc2e75",
+      "executedBundleSha256": "6acb56a80baaff704e81a3770d994cdcf8a23c67da45bc9d3acfe4c5d59e725c",
+      "harnessSha256": "73fd8dd4e68b393e155c6325d00f9ea3f93e3a9e47169e2cd63e1d0da4663d10",
+      "coldUiListenLikeNext": true,
+      "feedbackCases": 6,
+      "checks": 12,
+      "normalFeedbackCases": 4,
+      "normalGhostFrames": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "normalEntryFrames": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "reducedMotionPassed": true,
+      "waapiThrowPassed": true,
+      "adversarialCases": [
+        {
+          "name": "paused_native_motion_watchdog",
+          "status": "passed"
+        },
+        {
+          "name": "old_entry_deadline_preserves_new_held_drag",
+          "status": "passed"
+        }
+      ],
+      "cloneGeometryWidths": [
+        320,
+        393,
+        1440
+      ],
+      "pageErrors": [],
+      "controllerReadinessObservations": [
+        {
+          "id": 1,
+          "elapsedMs": 12.30554200000006,
+          "passed": true
+        },
+        {
+          "id": 2,
+          "elapsedMs": 4.49541599999975,
+          "passed": true
+        },
+        {
+          "id": 3,
+          "elapsedMs": 36.94020900000032,
+          "passed": true
+        },
+        {
+          "id": 4,
+          "elapsedMs": 27.84887499999968,
+          "passed": true
+        },
+        {
+          "id": 5,
+          "elapsedMs": 12.209332999998878,
+          "passed": true
+        },
+        {
+          "id": 6,
+          "elapsedMs": 2300.5414170000004,
+          "passed": true
+        },
+        {
+          "id": 7,
+          "elapsedMs": 5.692457999997714,
+          "passed": true
+        }
+      ],
+      "controllerReadinessTimingClaim": "Observed extra waits only; these are not a guaranteed release latency or FPS measurement.",
+      "receipt": {
+        "file": ".vercel/swipe-intent-20261214/motion-chromium-swipe8-release.json",
+        "sha256": "3cb882b2d21c3126f26a8ae828a7e7086be68524210e0c332e4ffa8dbe08545c"
+      },
+      "process": {
+        "file": ".vercel/swipe-intent-20261214/motion-chromium-swipe8-release-process.json",
+        "sha256": "14599ed26b61658d224c2f04fb947ef0c2da3d43aed526f7c58fcf9a6a5442a1"
+      },
+      "lockRemoved": true
+    },
+    "pendingWork": "Browser acceptance complete in WebKit and Chromium; native runtime and public-release receipts remain pending.",
+    "preservedFailedAttempts": [
+      {
+        "status": "failed",
+        "reason": "Full-census WAV fixture missed visible ghost travel; a census reached 395ms and the observation gap exceeded the 230ms effect. Production causality is not established.",
+        "receipt": {
+          "file": ".vercel/swipe-intent-20261214/motion-webkit-swipe8-final.json",
+          "sha256": "541ad81508b680a65bb733f7bb62c6503ac65c55ae72cc133b6b2b677155df97"
+        },
+        "process": {
+          "file": ".vercel/swipe-intent-20261214/motion-webkit-swipe8-final-process.json",
+          "sha256": "9cd87dbc91a8919f5d6de7e09b368d22e06a6a59a3eb39dfc253ba94e5bf7102"
+        }
+      },
+      {
+        "status": "failed",
+        "reason": "Four normal decisions, vertical cancellation and pointercancel completed; the reduced-motion controls assertion failed. Original raw did not observe all owner flags, so its exact cause is not assigned. Later source/traces show that the existing legitimate 120ms runBusy release can outlive visual settlement.",
+        "receipt": {
+          "file": ".vercel/swipe-intent-20261214/motion-webkit-swipe8-cached.json",
+          "sha256": "0fc43b96d82e781a390bc4198a5155e414ccf9afeebe141d9cfc9dc8706b93bc"
+        },
+        "process": {
+          "file": ".vercel/swipe-intent-20261214/motion-webkit-swipe8-cached-process.json",
+          "sha256": "6da220f4fa2237739e9c8cfb978093517522519b3d0771961a900f1bd25a7c3c"
+        }
+      }
+    ],
+    "laterDiagnostic": {
+      "status": "passed-full-diagnostic",
+      "countsAsFinalAcceptance": false,
+      "receipt": {
+        "file": ".vercel/swipe-intent-20261214/motion-webkit-swipe8-controls-diagnostic.json",
+        "sha256": "fba61f30ee3ebca8cc9ceff49dc0562667e92f6a6d0d3b17a6515910f58219ec"
+      },
+      "process": {
+        "file": ".vercel/swipe-intent-20261214/motion-webkit-swipe8-controls-diagnostic-process.json",
+        "sha256": "b624c701ebb50e6b464ef2bc29ea2795a1eb2d4156652ea81dafa4e42ac9e4e8"
+      },
+      "note": "Full diagnostic passed with the same acceptance assertions; both earlier red receipts remain preserved. Source/traces establish a possible visual-settle/120ms owner-release race, not the unobserved exact cause of the earlier red. Final release suites in both engines remain pending.",
+      "rawPassed": true,
+      "sameSourceAndAcceptanceAssertions": true,
+      "feedbackCases": 6,
+      "checks": 12,
+      "adversarialCases": 2,
+      "testHash": "8ad90f7bad3e2c7542b7cc2e54454ff2ad41dedf54efc7994df49ccfe79ab8fa"
+    },
+    "finalHarnessSha256": "73fd8dd4e68b393e155c6325d00f9ea3f93e3a9e47169e2cd63e1d0da4663d10",
+    "readinessSynchronization": {
+      "visualDeadlineMs": 3000,
+      "separateControllerOwnerDeadlineMs": 8000,
+      "allOwnersMustRelease": true,
+      "repairsOrStateHealing": false,
+      "applicationSourceChanged": false
+    }
+  },
+  "nativeSafari": {
+    "status": "not-run-for-this-recovery",
+    "passed": null,
+    "receipt": null,
+    "physicalDevice": false,
+    "buildOnlyPreparation": {
+      "status": "build-only-artifact-observed",
+      "testExecuted": false,
+      "simulatorBootRequested": false,
+      "countsAsNativeValidation": false,
+      "receipt": {
+        "file": ".vercel/swipe-recovery-20261214/native/build-ready-receipt.json",
+        "sha256": "422e9c15781176d485dcedacbb4513ae1eee63d3bd50e2c08a9adb31df29fab9"
+      }
+    }
+  },
+  "publication": {
+    "status": "pending",
+    "codeCommit": null,
+    "deployment": null,
+    "publicAssetsMatched": null,
+    "receipt": null,
+    "historicalSwipe7IsNotSwipe8Evidence": true
+  },
+  "remainingRequiredReceipts": [
+    "Native Safari runtime validation of swipe8, if required by release",
+    "Git/code identity and READY deployment",
+    "Public asset-byte comparison",
+    "Final continuity and simulator/lock cleanup when native execution occurs"
+  ],
+  "limits": [
+    "Offline VM cases exercise actual source functions under controlled boundaries; they do not establish browser scheduling, audio or provider availability.",
+    "The UI direction-spy suite does not persist feedback or select/play the next track.",
+    "900ms and 64ms are scheduled deadlines; blocked event loops and background throttling prevent an unconditional wall-clock guarantee.",
+    "Synthetic WAV proves playback mechanics and recording/source binding within the fixture, not every catalog recording or real-provider availability.",
+    "No new iPhone physical-device, Instagram browser, FPS, PCM, latency, satisfaction or retention claim.",
+    "Historical swipe7 documentation and evidence remain immutable and do not certify this candidate."
+  ]
+}

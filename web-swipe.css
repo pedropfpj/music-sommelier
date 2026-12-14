@@ -65,7 +65,8 @@ html.sonic-web-refresh #appContent #topSwipeCard.is-empty .swipe-stamp { display
 @media (prefers-reduced-motion: reduce) {
   /* A preference change also applies to the current WAAPI entry and inline-styled exit clone. */
   html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card {
-    transition: none;
+    transition: none !important;
+    animation: none !important;
     transform: none !important;
     opacity: 1 !important;
   }

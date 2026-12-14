@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe7";
+const SONIC_APP_BUILD_ID = "20261214swipe8";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10840,6 +10840,8 @@ let pendingSwipeAdvance = null;
 let swipeDragState = null;
 const swipeVisualMotions = new WeakMap();
 const swipeVisualGhosts = new Set();
+const swipeVisualLifecycles = new WeakMap();
+const swipeReturnTimers = new WeakMap();
 let topSwipeArtworkRequestToken = 0;
 let topSwipeArtworkRequest = null;
 let currentDjRecommendation = null;
@@ -37762,6 +37764,8 @@ function setActiveAppTab(tabName = "discover", options = {}) {
   const safeTab = safeAppTabName(openDailyReminder ? "djs" : openWeeklyReminder ? "profile" : tabName);
   const previousTab = currentActiveAppTabName();
   if (previousTab !== safeTab) {
+    finishSwipePointer(null, true);
+    clearSwipeVisuals();
     const track = currentRecommendation;
     const hasWebPreview = track && previewPanel && !previewPanel.classList.contains("hidden") &&
       !isNativeAppRuntime() && !isAppStoreRuntimeMode();
@@ -58030,22 +58034,47 @@ function cancelSwipeVisualMotion(element) {
   const motion = element && swipeVisualMotions.get(element);
   if (!motion) return;
   swipeVisualMotions.delete(element);
-  try { motion.cancel(); } catch (_) {}
+  finishSwipeVisualMotion(motion);
+}
+
+function finishSwipeVisualMotion(motion) {
+  const lifecycle = motion && swipeVisualLifecycles.get(motion);
+  if (lifecycle) { lifecycle.finish(); return; }
+  try { motion?.cancel(); } catch (_) {}
+  try { if (motion) motion.effect = null; } catch (_) {}
+}
+
+function swipeMotionFinished(motion) {
+  const lifecycle = motion && swipeVisualLifecycles.get(motion);
+  if (lifecycle) return lifecycle.finished;
+  try { return Promise.resolve(motion?.finished).catch(() => {}); }
+  catch (_) { return Promise.resolve(); }
 }
 
 function swipeAnimationCompletions() {
-  const motions = [...swipeVisualGhosts].map(({ animation }) => animation.finished);
+  const motions = [...swipeVisualGhosts].map(({ animation }) => swipeMotionFinished(animation));
   const entry = swipeVisualMotions.get(topSwipeCard);
-  if (entry) motions.push(entry.finished);
+  if (entry) motions.push(swipeMotionFinished(entry));
   return motions;
 }
 
 function clearSwipeVisualGhosts() {
-  for (const ghost of swipeVisualGhosts) {
-    ghost.animation.cancel();
-    ghost.node.remove();
-    swipeVisualGhosts.delete(ghost);
+  for (const ghost of [...swipeVisualGhosts]) {
+    try { finishSwipeVisualMotion(ghost.animation); } catch (_) {}
+    removeSwipeVisualGhost(ghost);
   }
+}
+
+function removeSwipeVisualGhost(ghost) {
+  swipeVisualGhosts.delete(ghost);
+  try { ghost.node.remove(); } catch (_) {
+    try { ghost.node?.parentNode?.removeChild(ghost.node); } catch (_) {}
+  }
+}
+
+function clearSwipeVisuals() {
+  clearSwipeVisualGhosts();
+  cancelSwipeVisualMotion(topSwipeCard);
 }
 
 function releaseSwipePointerState() {
@@ -58058,20 +58087,59 @@ function releaseSwipePointerState() {
 
 function animateSwipeAfterPaint(element, frames, options) {
   const motion = element.animate(frames, options);
-  if (document.visibilityState === "hidden" || !window.requestAnimationFrame) return motion;
-  // Let the initial card paint before starting the clock. Selection and audio still run in the gesture.
-  motion.pause();
-  window.requestAnimationFrame(() => window.requestAnimationFrame(() => {
-    if (motion.playState === "paused") motion.play();
-  }));
+  let settled = false;
+  let started = false;
+  let firstFrame = 0;
+  let secondFrame = 0;
+  let startTimer = 0;
+  let deadline = 0;
+  let resolveFinished;
+  const finished = new Promise(resolve => { resolveFinished = resolve; });
+  const finish = () => {
+    if (settled) return;
+    settled = true;
+    window.clearTimeout(startTimer);
+    window.clearTimeout(deadline);
+    try { window.cancelAnimationFrame?.(firstFrame); } catch (_) {}
+    try { window.cancelAnimationFrame?.(secondFrame); } catch (_) {}
+    try { motion.cancel(); } catch (_) {}
+    // Detach even when the engine's cancel()/finished lifecycle is unreliable.
+    // This affects only this effect, never a newer gesture or the audio player.
+    try { motion.effect = null; } catch (_) { try { motion.finish(); } catch (_) {} }
+    resolveFinished();
+  };
+  swipeVisualLifecycles.set(motion, { finished, finish });
+  try { Promise.resolve(motion.finished).then(finish, finish); } catch (_) { finish(); }
+  const start = () => {
+    if (settled || started) return;
+    started = true;
+    window.clearTimeout(startTimer);
+    try { window.cancelAnimationFrame?.(firstFrame); } catch (_) {}
+    try { window.cancelAnimationFrame?.(secondFrame); } catch (_) {}
+    try { motion.play(); } catch (_) { finish(); }
+  };
+  if (document.visibilityState === "hidden") { finish(); return motion; }
+  // Visuals have an absolute lifetime. A throttled frame callback or unresolved
+  // native promise must never retain a ghost or delay secondary renderers.
+  deadline = window.setTimeout(finish, 900);
+  if (window.requestAnimationFrame) {
+    try {
+      motion.pause();
+      startTimer = window.setTimeout(start, 64);
+      firstFrame = window.requestAnimationFrame(() => {
+        if (!settled && !started) secondFrame = window.requestAnimationFrame(start);
+      });
+    } catch (_) { finish(); }
+  }
   return motion;
 }
 
 function animateTopSwipeEntry(track) {
-  if (!track || !topSwipeCard || !isWebVisualRefreshEnabled() ||
+  if (!topSwipeCard) return;
+  cancelSwipeVisualMotion(topSwipeCard);
+  if (!track || !isWebVisualRefreshEnabled() ||
       window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches ||
       typeof topSwipeCard.animate !== "function") return;
-  cancelSwipeVisualMotion(topSwipeCard);
   let motion;
   try {
     motion = animateSwipeAfterPaint(topSwipeCard, [
@@ -58080,7 +58148,7 @@ function animateTopSwipeEntry(track) {
     ], { duration: 190, easing: "cubic-bezier(.2,.8,.3,1)" });
   } catch (_) { return; }
   swipeVisualMotions.set(topSwipeCard, motion);
-  motion.finished.catch(() => {}).finally(() => {
+  swipeMotionFinished(motion).then(() => {
     if (swipeVisualMotions.get(topSwipeCard) === motion) swipeVisualMotions.delete(topSwipeCard);
   });
 }
@@ -58127,7 +58195,7 @@ function animateTopSwipeExit(direction) {
   }
   const context = { node: ghost, animation };
   swipeVisualGhosts.add(context);
-  animation.finished.catch(() => {}).finally(() => { ghost.remove(); swipeVisualGhosts.delete(context); });
+  swipeMotionFinished(animation).then(() => removeSwipeVisualGhost(context));
   const reaction = document.createElement("span");
   reaction.className = `web-swipe-reaction ${direction === "like" ? "is-like" : "is-pass"}`;
   reaction.setAttribute("aria-hidden", "true");
@@ -58146,18 +58214,19 @@ function animateTopSwipeExit(direction) {
       { opacity: 0, transform: "translate(-50%,-70%) scale(.94)" }
     ], { duration: 360, easing: "ease-out" });
   } catch (error) {
-    reaction.remove(); ghost.remove(); swipeVisualGhosts.delete(context);
-    try { animation.cancel(); } catch (_) {}
+    reaction.remove(); removeSwipeVisualGhost(context);
+    finishSwipeVisualMotion(animation);
     throw error;
   }
   const rewardContext = { node: reaction, animation: reward };
   swipeVisualGhosts.add(rewardContext);
-  reward.finished.catch(() => {}).finally(() => { reaction.remove(); swipeVisualGhosts.delete(rewardContext); });
+  swipeMotionFinished(reward).then(() => removeSwipeVisualGhost(rewardContext));
   return true;
 }
 
 function resetSwipeElementPosition(element) {
   if (!element) return;
+  clearSwipeReturnTimer(element);
   cancelSwipeVisualMotion(element);
   element.classList.remove("is-dragging", "is-touching", "is-like", "is-pass", "is-ready", "is-returning", "is-accepted", "is-rejected", "is-swipe-awaiting");
   element.style.setProperty("--swipe-x", "0px");
@@ -58172,8 +58241,17 @@ function resetSwipeElementPosition(element) {
   element.style.setProperty("--swipe-pass-opacity", "0");
 }
 
+function clearSwipeReturnTimer(element) {
+  const pending = element && swipeReturnTimers.get(element);
+  if (!pending) return;
+  swipeReturnTimers.delete(element);
+  window.clearTimeout(pending.timer);
+}
+
 function returnSwipeElementToCenter(element) {
   if (!element) return;
+  clearSwipeReturnTimer(element);
+  cancelSwipeVisualMotion(element);
   element.classList.remove("is-dragging", "is-touching", "is-like", "is-pass", "is-ready", "is-accepted", "is-rejected");
   element.classList.add("is-returning");
   element.style.setProperty("--swipe-x", "0px");
@@ -58183,7 +58261,11 @@ function returnSwipeElementToCenter(element) {
   element.style.setProperty("--swipe-progress", "0");
   element.style.setProperty("--swipe-like-opacity", "0");
   element.style.setProperty("--swipe-pass-opacity", "0");
-  window.setTimeout(() => {
+  const pending = { timer: 0 };
+  swipeReturnTimers.set(element, pending);
+  pending.timer = window.setTimeout(() => {
+    if (swipeReturnTimers.get(element) !== pending) return;
+    swipeReturnTimers.delete(element);
     element.classList.remove("is-returning");
   }, 420);
 }
@@ -58612,14 +58694,14 @@ function swipeThresholds(element) {
   };
 }
 
-function swipeGestureDecision(element, dx = 0, dy = 0, elapsedMs = 0) {
+function swipeGestureDecision(element, dx = 0, dy = 0, elapsedMs = 0, allowFlick = true) {
   const thresholds = swipeThresholds(element);
   const absX = Math.abs(dx);
   const absY = Math.abs(dy);
   const velocity = elapsedMs > 0 ? absX / elapsedMs : 0;
   const isMostlyHorizontal = absX >= 34 && absX > absY * 1.12;
   const isRelease = isMostlyHorizontal && absX >= thresholds.release;
-  const isFlick = isMostlyHorizontal && absX >= 42 && velocity >= 0.55;
+  const isFlick = allowFlick && isMostlyHorizontal && absX >= 42 && velocity >= 0.55;
   const isHardCommit = isMostlyHorizontal && absX >= thresholds.commit;
   return {
     direction: dx >= 0 ? "like" : "pass",
@@ -60373,8 +60455,14 @@ function finishSwipePointer(event, canceled = false) {
   if (event?.type === "lostpointercapture" && event.target !== element && element.hasPointerCapture?.(pointerId)) return;
   const dx = event ? event.clientX - startX : Number(swipeDragState.dx || 0);
   const dy = event ? event.clientY - startY : Number(swipeDragState.dy || 0);
+  const previousDx = Number(state.dx || 0);
+  const previousSide = state.flickSide || Math.sign(previousDx);
+  const currentSide = Math.sign(dx);
+  if (currentSide && previousSide && currentSide !== previousSide) state.suppressFlick = false;
+  else if (state.locked && Math.abs(dx) < Math.abs(previousDx)) state.suppressFlick = true;
+  if (currentSide) state.flickSide = currentSide;
   const elapsedMs = Math.max(1, (typeof performance !== "undefined" ? performance.now() : Date.now()) - startedAt);
-  const decision = swipeGestureDecision(element, dx, dy, elapsedMs);
+  const decision = swipeGestureDecision(element, dx, dy, elapsedMs, !state.suppressFlick);
   releaseSwipePointerState();
   const stillCurrent = state.track === currentRecommendation && recommendationSessionIsCurrent(state.generation) &&
     state.tab === currentActiveAppTabName();
@@ -60394,6 +60482,12 @@ function handleSwipePointerMove(event) {
   }
   const dx = event.clientX - swipeDragState.startX;
   const dy = event.clientY - swipeDragState.startY;
+  const previousDx = Number(swipeDragState.dx || 0);
+  const previousSide = swipeDragState.flickSide || Math.sign(previousDx);
+  const currentSide = Math.sign(dx);
+  if (currentSide && previousSide && currentSide !== previousSide) swipeDragState.suppressFlick = false;
+  else if (swipeDragState.locked && Math.abs(dx) < Math.abs(previousDx)) swipeDragState.suppressFlick = true;
+  if (currentSide) swipeDragState.flickSide = currentSide;
   swipeDragState.dx = dx;
   swipeDragState.dy = dy;
   if (shouldCancelSwipeForVerticalGesture(dx, dy) || (!swipeDragState.locked && Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx) * 1.2)) {
@@ -60441,6 +60535,7 @@ function beginSwipePointer(event, element) {
   if (event.isPrimary === false) return;
   if (typeof event.button === "number" && event.button > 0) return;
   if (shouldIgnoreSwipePointerStart(event)) return;
+  clearSwipeReturnTimer(element);
   cancelSwipeVisualMotion(element);
   element.classList.remove("is-returning", "is-accepted", "is-rejected");
   swipeDragState = {
@@ -60454,6 +60549,8 @@ function beginSwipePointer(event, element) {
     startX: event.clientX,
     startY: event.clientY,
     startedAt: typeof performance !== "undefined" ? performance.now() : Date.now(),
+    suppressFlick: false,
+    flickSide: 0,
     dx: 0,
     dy: 0
   };
@@ -67620,7 +67717,12 @@ async function generateRecommendationFromPrefs(
     if (hasReviewedStyleCatalog(prefs.style)) {
       recommendationBlockedByKnown = false;
       try {
-        await hydrateExternalDatasetPackInBackground({ style: prefs.style });
+        const hydrated = await searchBudget.wait(async () => {
+          await hydrateExternalDatasetPackInBackground({ style: prefs.style });
+          return true;
+        });
+        // A late import may warm the catalog, but must not resume this selection.
+        if (hydrated !== true) return false;
       } catch (_error) {
         return false;
       }
@@ -71248,14 +71350,18 @@ bind(window, "keydown", event => {
     finishSwipePointer(null, true);
   }
 });
-bind(window, "blur", () => { finishSwipePointer(null, true); clearSwipeVisualGhosts(); });
+bind(window, "blur", () => { finishSwipePointer(null, true); clearSwipeVisuals(); });
 bind(document, "visibilitychange", () => {
-  if (document.hidden) { finishSwipePointer(null, true); clearSwipeVisualGhosts(); }
+  if (document.hidden) { finishSwipePointer(null, true); clearSwipeVisuals(); }
 });
+bind(window, "pagehide", () => { finishSwipePointer(null, true); clearSwipeVisuals(); });
 bind(window, "sonic:online-session-changed", () => {
   finishSwipePointer(null, true);
-  clearSwipeVisualGhosts();
-  cancelSwipeVisualMotion(topSwipeCard);
+  clearSwipeVisuals();
+});
+const swipeMotionPreference = window.matchMedia?.("(prefers-reduced-motion: reduce)");
+swipeMotionPreference?.addEventListener?.("change", event => {
+  if (event.matches) clearSwipeVisuals();
 });
 
 bind(likeSongBtn, "click", async () => {
