@@ -5096,7 +5096,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214swipe10";
+const SONIC_APP_BUILD_ID = "20261214swipe11";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -72121,3 +72121,93 @@ async function bootSonicSearch() {
 }
 
 void bootSonicSearch();
+
+// Explicit, local-only troubleshooting for a real Safari gesture. Nothing is
+// collected, persisted or transmitted during ordinary app use.
+if (new URLSearchParams(window.location.search).has("swipeTrace")) {
+  (() => {
+    const output = document.createElement("textarea");
+    output.readOnly = true;
+    output.tabIndex = -1;
+    output.setAttribute("aria-label", "SonicSwipeTrace");
+    output.style.cssText = "position:fixed;left:0;bottom:0;width:2px;height:2px;opacity:.01;pointer-events:none;padding:0;border:0;font-size:1px;z-index:1";
+    const marker = document.createElement("span");
+    marker.textContent = "SonicSwipeTraceReady";
+    marker.style.cssText = output.style.cssText;
+    document.body.append(output, marker);
+    const records = [];
+    let flushTimer = 0;
+    const safeUrl = value => {
+      try {
+        const url = new URL(value, location.href);
+        return `${url.origin}${url.pathname}${url.searchParams.has("v") ? `?v=${url.searchParams.get("v")}` : ""}`;
+      } catch (_) { return ""; }
+    };
+    const nodeName = node => node?.id ? `#${node.id}` : node?.tagName || "";
+    const status = () => {
+      const state = swipeDragState;
+      return {
+        key: recommendationTrackKey(currentRecommendation), tab: currentActiveAppTabName(),
+        generation: recommendationSessionGeneration,
+        busy: [swipeFeedbackBusy, recommendationRunBusy, firstRecommendationBusy],
+        prefs: Boolean(lastPrefs), completed: firstRecommendationCompleted, allowed: canUseMusicDiscovery(),
+        chart: Boolean(currentRecommendation && discoverTrendsTrackDetails.has(currentRecommendation)),
+        buttons: ["topSwipeLikeBtn", "topSwipePassBtn"].map(id => document.getElementById(id)?.disabled),
+        likes: likedTrackHistory.length, passes: dislikedTrackHistory.length,
+        cardClass: topSwipeCard?.className,
+        drag: state ? { id: state.pointerId, element: nodeName(state.element), locked: state.locked,
+          dx: state.dx, dy: state.dy, sameTrack: state.track === currentRecommendation,
+          sameGeneration: recommendationSessionIsCurrent(state.generation), sameTab: state.tab === currentActiveAppTabName(),
+          capture: Boolean(state.element.hasPointerCapture?.(state.pointerId)) } : null
+      };
+    };
+    const flush = () => {
+      flushTimer = 0;
+      try { output.value = JSON.stringify({ build: SONIC_APP_BUILD_ID, state: status(), records }); } catch (_) {}
+    };
+    const record = (type, detail = {}) => {
+      try {
+        records.push({ at: Math.round(performance.now()), type, ...detail, state: status() });
+        if (records.length > 72) records.shift();
+        if (!flushTimer) flushTimer = window.setTimeout(flush, 180);
+      } catch (_) {}
+    };
+    const geometry = () => {
+      const card = topSwipeCard;
+      const image = topSwipeImage;
+      const rect = card?.getBoundingClientRect();
+      return { refresh: isWebVisualRefreshEnabled(), html: document.documentElement.className,
+        touchAction: card && getComputedStyle(card).touchAction,
+        bounds: rect && [rect.x, rect.y, rect.width, rect.height],
+        image: image && { draggable: image.draggable, src: safeUrl(image.currentSrc || image.src),
+          size: [image.naturalWidth, image.naturalHeight], userDrag: getComputedStyle(image).webkitUserDrag,
+          callout: getComputedStyle(image).webkitTouchCallout, userSelect: getComputedStyle(image).userSelect },
+        scripts: Array.from(document.scripts).filter(item => item.src).map(item => safeUrl(item.src)),
+        styles: Array.from(document.querySelectorAll("link[rel=stylesheet]")).map(item => safeUrl(item.href)) };
+    };
+    const capture = event => {
+      const point = event.touches?.[0] || event.changedTouches?.[0] || event;
+      const detail = { trusted: event.isTrusted, target: nodeName(event.target), prevented: event.defaultPrevented,
+        cancelable: event.cancelable, id: event.pointerId, pointerType: event.pointerType,
+        primary: event.isPrimary, button: event.button, buttons: event.buttons,
+        x: point.clientX, y: point.clientY, touches: event.touches?.length };
+      if (event.type === "pointerdown") {
+        detail.geometry = geometry();
+        detail.hit = nodeName(document.elementFromPoint(point.clientX, point.clientY));
+        detail.path = event.composedPath().slice(0, 9).map(nodeName);
+      }
+      record(`pre:${event.type}`, detail);
+    };
+    const after = event => record(`post:${event.type}`, { prevented: event.defaultPrevented });
+    for (const name of ["pointerdown", "pointermove", "pointerup", "pointercancel", "gotpointercapture", "lostpointercapture", "touchstart", "touchmove", "touchend", "touchcancel", "dragstart", "contextmenu"]) {
+      document.addEventListener(name, capture, { capture: true, passive: true });
+      window.addEventListener(name, after, { passive: true });
+    }
+    document.addEventListener("visibilitychange", () => record("visibility", { hidden: document.hidden }), { passive: true });
+    window.addEventListener("blur", () => record("blur"), { passive: true });
+    window.addEventListener("scroll", () => record("scroll", { x: scrollX, y: scrollY }), { passive: true });
+    record("ready", geometry());
+    window.setInterval(flush, 1000);
+    flush();
+  })();
+}
