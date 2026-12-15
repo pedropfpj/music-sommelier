@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261215swipe26";
+const SONIC_APP_BUILD_ID = "20261215swipe27";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19994,9 +19994,11 @@ async function hydrateExternalDatasetPackInBackground({ style = "", fetchTimeout
     if (externalDatasetStylePromises.has(cleanStyle)) return externalDatasetStylePromises.get(cleanStyle);
     const stylePromise = loadExternalDatasetRuntimeRows(cleanStyle, fetchTimeoutMs)
       .then((rows) => {
-        const merged = mergeExternalDatasetRows(rows, `dataset_local_runtime_${cleanStyle}`);
-        externalDatasetImportedStyles.add(cleanStyle);
-        return finalizeExternalDatasetRuntimeMerge(merged);
+        const merged = finalizeExternalDatasetRuntimeMerge(
+          mergeExternalDatasetRows(rows, `dataset_local_runtime_${cleanStyle}`)
+        );
+        if (rows.length) externalDatasetImportedStyles.add(cleanStyle);
+        return merged;
       })
       .finally(() => externalDatasetStylePromises.delete(cleanStyle));
     externalDatasetStylePromises.set(cleanStyle, stylePromise);
@@ -20007,11 +20009,19 @@ async function hydrateExternalDatasetPackInBackground({ style = "", fetchTimeout
   if (externalDatasetImportPromise) return externalDatasetImportPromise;
   externalDatasetImportStarted = true;
   externalDatasetImportPromise = loadExternalDatasetRuntimeRows("", fetchTimeoutMs)
-    .then((rows) => finalizeExternalDatasetRuntimeMerge(
-      mergeExternalDatasetRows(rows, "dataset_local_runtime_core")
-    ))
-    .finally(() => {
+    .then((rows) => {
+      // The fallback reader also returns [] for a transient network failure.
+      // Only a completed, nonempty import can retire the opening refill.
+      if (!rows.length) return null;
+      const merged = finalizeExternalDatasetRuntimeMerge(
+        mergeExternalDatasetRows(rows, "dataset_local_runtime_core")
+      );
       externalDatasetImportDone = true;
+      return merged;
+    })
+    .finally(() => {
+      externalDatasetImportStarted = false;
+      externalDatasetImportPromise = null;
     });
   return externalDatasetImportPromise;
 }
@@ -20028,49 +20038,83 @@ async function replenishWebOpeningCatalog(source = null) {
   if (!canReplenishWebOpening(source)) return false;
   if (externalDatasetImportDone) return false;
   if (externalDatasetImportPromise) return externalDatasetImportPromise;
-  if (openingCatalogRequest) return openingCatalogRequest;
   const generation = recommendationSessionGeneration;
+  if (openingCatalogRequest?.generation === generation && openingCatalogRequest.source === source) {
+    return openingCatalogRequest.pending;
+  }
   const stillCurrent = () => recommendationSessionIsCurrent(generation) &&
     canReplenishWebOpening(source) && !externalDatasetImportDone;
-  const pending = loadExternalDatasetRuntimeRows().then(async rows => {
-    if (!stillCurrent()) return false;
-    const candidates = rows.filter(row =>
-      row?.preview_url?.startsWith("https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview"));
-    const batch = [], artists = buildGlobalArtistExclusionSet();
-    // Sample without replacement to avoid exhausting the first style cluster.
-    while (batch.length < 64 && candidates.length) {
-      const i = Math.floor(Math.random() * candidates.length);
-      const row = candidates[i];
-      candidates[i] = candidates[candidates.length - 1];
-      candidates.pop();
-      if (artistSetHasMatch(artists, row.artist) || trackBlockedByKnownSignals(row)) continue;
-      addArtistKeysToSet(artists, row.artist);
-      batch.push(row);
-    }
-    if (!batch.length) return false;
-    // Only inspect new rows here. The regular catalog maintenance pass takes
-    // care of the global seed, cache and index work outside this interaction.
-    let added = 0;
-    for (let from = 0; from < batch.length; from += 6) {
-      if (from) await new Promise(resolve => window.setTimeout(resolve, 12));
-      if (!stillCurrent()) return false;
-      if (source && (document.hidden || currentActiveAppTabName() !== "discover")) return false;
-      while (source && (swipeDragState || swipeFeedbackBusy || swipeVisualGhosts.size || swipeVisualMotions.has(topSwipeCard))) {
-        await new Promise(resolve => window.setTimeout(resolve, 80));
-        if (!stillCurrent()) return false;
-      }
-      const start = catalog.length;
-      mergeExternalDatasetRows(batch.slice(from, from + 6), "dataset_local_runtime_core");
-      sanitizeCatalogByStyleRules(start);
-      purgeDynamicMismatches("", start);
-      added += catalog.length - start;
-    }
-    return added > 0;
-  }).finally(() => {
-    if (openingCatalogRequest === pending) openingCatalogRequest = null;
-  });
-  openingCatalogRequest = pending;
+  const pending = loadExternalDatasetRuntimeRows()
+    .then(rows => importWebOpeningRows(rows, source, stillCurrent))
+    .finally(() => {
+      if (openingCatalogRequest?.pending === pending) openingCatalogRequest = null;
+    });
+  openingCatalogRequest = { generation, source, pending };
   return pending;
+}
+
+async function importWebOpeningRows(rows, source, stillCurrent) {
+  if (!stillCurrent()) return false;
+  const candidates = rows.filter(row =>
+    row?.preview_url?.startsWith("https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview"));
+  const batch = [], artists = buildGlobalArtistExclusionSet();
+  // Sample without replacement to avoid exhausting the first style cluster.
+  while (batch.length < 64 && candidates.length) {
+    const i = Math.floor(Math.random() * candidates.length);
+    const row = candidates[i];
+    candidates[i] = candidates[candidates.length - 1];
+    candidates.pop();
+    if (artistSetHasMatch(artists, row.artist) || trackBlockedByKnownSignals(row)) continue;
+    addArtistKeysToSet(artists, row.artist);
+    batch.push(row);
+  }
+  if (!batch.length) return false;
+  // Only inspect new rows here. The regular catalog maintenance pass takes
+  // care of the global seed, cache and index work outside this interaction.
+  let added = 0;
+  for (let from = 0; from < batch.length; from += 6) {
+    if (from) await new Promise(resolve => window.setTimeout(resolve, 12));
+    if (!stillCurrent()) return false;
+    if (source && (document.hidden || currentActiveAppTabName() !== "discover")) return false;
+    while (source && (swipeDragState || swipeFeedbackBusy || swipeVisualGhosts.size || swipeVisualMotions.has(topSwipeCard))) {
+      await new Promise(resolve => window.setTimeout(resolve, 80));
+      if (!stillCurrent()) return false;
+    }
+    const start = catalog.length;
+    mergeExternalDatasetRows(batch.slice(from, from + 6), "dataset_local_runtime_core");
+    sanitizeCatalogByStyleRules(start);
+    purgeDynamicMismatches("", start);
+    added += catalog.length - start;
+  }
+  return added > 0;
+}
+
+// An exhausted guest may tap before the shared manifest or full catalog
+// arrives. Use a separately cached set of recordings on this slow path only.
+// Both branches feed the normal selection and history gates. Neither one
+// owns playback, so a late response cannot replace a card or a new filter.
+async function recoverWebOpening(generation) {
+  const active = () => recommendationSessionIsCurrent(generation) && canReplenishWebOpening();
+  const primary = replenishWebOpeningCatalog().catch(() => false);
+  const loaded = await waitForPromiseWithTimeout(primary, 360, false);
+  if (!active()) return false;
+  if (loaded && tryRunInstantPrimaryRecommendation()) return true;
+  const reserve = readExternalDatasetRowsFromPath("data/runtime-catalog-v1/opening.json")
+    .then(rows => importWebOpeningRows(rows, null, active));
+  // If the core is merely slow, the first usable batch wins. If either
+  // request fails or has no eligible rows, give the other one its chance.
+  const ready = async request => {
+    if (!await request) throw new Error("empty_opening_batch");
+  };
+  const first = await waitForPromiseWithTimeout(Promise.any(loaded ? [ready(reserve)] : [ready(primary), ready(reserve)])
+    .then(() => true), 2400, false);
+  if (!active()) return false;
+  if (first && tryRunInstantPrimaryRecommendation()) return true;
+  if (first && !loaded) {
+    await waitForPromiseWithTimeout(Promise.allSettled([primary, reserve]), 1500);
+    if (active() && tryRunInstantPrimaryRecommendation()) return true;
+  }
+  return false;
 }
 
 // The active web deck replenishes in small batches. A short or empty queue
@@ -22959,6 +23003,12 @@ function automaticDiscoveryPreviewCandidates(track) {
 }
 
 function trackHasAutomaticDiscoveryPreview(track) {
+  if (!track || track.artistPreviewFallback) return false;
+  // Most catalog rows have neither a verified clip nor a prepared player.
+  // Avoid parsing their candidate URLs on every fallback and deck scan.
+  if (track.source !== AUTHORIZED_PREVIEW_SOURCE &&
+      (!track.previewChecked || track.previewMissing || !track.previewUrl) &&
+      (!prewarmedSwipeAudioByTrack.size || !prewarmedSwipeAudioByTrack.has(recommendationTrackKey(track)))) return false;
   const candidates = automaticDiscoveryPreviewCandidates(track);
   if (!candidates.length) return false;
   if (track.source === AUTHORIZED_PREVIEW_SOURCE) return true;
@@ -26778,9 +26828,15 @@ async function warmupCatalogInBackground() {
 
   try {
     for (const style of styles) {
+      // Leave the active deck to its small, interruptible refill. Full
+      // coverage work competes with touches even between two quick swipes.
+      if (deferFullCatalogWork()) {
+        schedulePostBootIdleTask(warmupCatalogInBackground, { delayMs: BACKGROUND_CATALOG_WARMUP_DELAY_MS });
+        return;
+      }
       if (swipeInteractionActive() || recommendationRunBusy) {
         await waitForExternalDatasetIdleSlot();
-        if (swipeInteractionActive() || recommendationRunBusy) continue;
+        if (swipeInteractionActive() || recommendationRunBusy || deferFullCatalogWork()) continue;
       }
       await hydrateCatalogUntilCoverage(style, 2);
       await waitForExternalDatasetIdleSlot();
@@ -55310,15 +55366,17 @@ function rankSuggestionQueue(prefs, anchorTrack) {
   );
 
   const anchorArtistKey = artistMatchKey(anchorTrack?.artist || "");
+  const attempted = new Set();
   const fillFromScored = (entries, { diversify = false } = {}) => {
-    entries.forEach((entry) => {
-      if (queue.length >= SUGGESTION_QUEUE_TARGET) return;
-      if (!entry?.track) return;
+    for (const entry of entries) {
+      if (queue.length >= SUGGESTION_QUEUE_TARGET) break;
+      if (!entry?.track || attempted.has(entry.track)) continue;
       if (diversify && anchorArtistKey && artistMatchKey(entry.track.artist) === anchorArtistKey && queue.length === 1) {
-        return;
+        continue;
       }
+      attempted.add(entry.track);
       maybeAdd(entry.track);
-    });
+    }
   };
 
   const scoredCatalogExtra = scoredUnknown.filter((entry) => isTrustedCatalogExtraTrack(entry.track));
@@ -55329,19 +55387,8 @@ function rankSuggestionQueue(prefs, anchorTrack) {
   if (queue.length < SUGGESTION_QUEUE_TARGET) fillFromScored(scoredUnknown, { diversify: true });
   if (queue.length < SUGGESTION_QUEUE_TARGET) fillFromScored(scoredUnknown);
 
-  if (queue.length < SUGGESTION_QUEUE_TARGET) {
-    const scoredFallback = diversifyScoredRecommendationEntries(
-      eligible.map((track) => ({ track, score: recommendationScore(track, prefs) })),
-      prefs
-    );
-    const scoredReliableFallback = scoredFallback.filter((entry) => hasReliableBpmForTrack(entry.track));
-    fillFromScored(scoredReliableFallback, { diversify: true });
-    scoredFallback.forEach((entry) => {
-      if (queue.length >= SUGGESTION_QUEUE_TARGET) return;
-      maybeAdd(entry.track);
-    });
-  }
-
+  // The last pass covered every unknown artist. Re-ranking the full pool
+  // cannot add anyone else because maybeAdd rejects the same known artists.
   return queue.slice(0, SUGGESTION_QUEUE_TARGET);
 }
 
@@ -58667,7 +58714,7 @@ function releaseSwipePointerState() {
   try { state.element.releasePointerCapture?.(state.pointerId); } catch (_) {}
 }
 
-function animateSwipeAfterPaint(element, frames, options, stepWithPaint = false) {
+function animateSwipeAfterPaint(element, frames, options, stepWithPaint = false, startImmediately = false) {
   const motion = element.animate(frames, options);
   let settled = false;
   let started = false;
@@ -58706,6 +58753,10 @@ function animateSwipeAfterPaint(element, frames, options, stepWithPaint = false)
   // Visuals have an absolute lifetime. A throttled frame callback or unresolved
   // native promise must never retain a ghost or delay secondary renderers.
   deadline = window.setTimeout(finish, 900);
+  // The incoming sleeve has no held drag position to preserve. Let its
+  // compositor clock run through an audio source change instead of pausing
+  // and rewinding on a potentially late main-thread callback.
+  if (startImmediately) return motion;
   if (window.requestAnimationFrame) {
     try {
       motion.pause();
@@ -58747,9 +58798,9 @@ function animateTopSwipeEntry(track) {
   let motion;
   try {
     motion = animateSwipeAfterPaint(topSwipeCard, [
-      { transform: "translateY(4px) scale(.993)", opacity: 0.6 },
+      { transform: "translateY(3px) scale(.995)", opacity: 0.68 },
       { transform: "translateY(0) scale(1)", opacity: 1 }
-    ], { duration: 112, easing: "cubic-bezier(.2,.72,.3,1)" });
+    ], { duration: 96, easing: "cubic-bezier(.2,.72,.3,1)", fill: "backwards" }, false, true);
   } catch (_) { return; }
   swipeVisualMotions.set(topSwipeCard, motion);
   swipeMotionFinished(motion).then(() => {
@@ -58834,7 +58885,7 @@ function animateTopSwipeExit(direction, speed = 0) {
       { transform: `translateX(${sign * Math.max(offsetWidth + 64, 320)}px) rotate(${sign * 7}deg) scale(.98)`, opacity: 0 }
     ];
     animation = animateSwipeAfterPaint(ghost, exitFrames,
-      { duration: Math.round(150 - 20 * speed), easing: "cubic-bezier(.22,.24,.46,1)", fill: "both" }, positioned);
+      { duration: Math.round(138 - 16 * speed), easing: "cubic-bezier(.22,.24,.46,1)", fill: "both" }, positioned);
   } catch (error) {
     // A node appended before WAAPI rejects is not yet in the cleanup registry.
     ghost.remove();
@@ -59717,7 +59768,11 @@ function presentInstantSwipeRecommendation({
     suggestionQueueContextKey = recommendationContextKey(finalPrefs);
     if (!swipeFeedbackBusy || !isWebVisualRefreshEnabled()) renderSuggestionQueue(finalPrefs);
   }
-  scheduleSuggestionQueueRefresh(finalPrefs, track, { delayMs: 120 });
+  // The prepared deck already owns the next swipe. Give it the first idle
+  // slices and coalesce secondary queue work across bursts of votes.
+  scheduleSuggestionQueueRefresh(finalPrefs, track, {
+    delayMs: swipeFeedbackBusy && isWebVisualRefreshEnabled() ? 440 : 120
+  });
 
   if (rerollBtn) rerollBtn.disabled = false;
   if (eventsPanel) eventsPanel.classList.add("hidden");
@@ -59816,7 +59871,8 @@ function pickWebOpeningSequenceTrack(prefs = {}, sourceTrack = null, { reaction 
     // Confidence contributes at most 2, exact tempo at most 0.35, and the
     // remaining adjustments are penalties. The earlier candidate wins ties.
     if (baseScore + 2 + 0.35 + seededBonus <= bestScore) continue;
-    if (!interactionFallbackTrackMatchesPrefs(track, prefs, sourceTrack, { allowSeen: true, blockedArtists })) continue;
+    if (!trackHasInstantPlaybackRoute(track) ||
+        !interactionFallbackTrackMatchesPrefs(track, prefs, sourceTrack, { allowSeen: true, blockedArtists })) continue;
     if (trackBlockedByKnownSignals(track, exclusions.keys, exclusions.titles)) continue;
     const score = baseScore + trackStyleConfidenceValue(track) * 2 +
       (hasReliableBpmForTrack(track) ? 0.35 : 0) - previewPenaltyForTrack(track) -
@@ -60072,7 +60128,7 @@ function restoreInitialRecommendationUiSafely() {
   return restored;
 }
 
-function runInitialRecommendation({ source = "manual", initialRunner = null } = {}) {
+function runInitialRecommendation({ source = "manual", initialRunner = null, localMiss = false } = {}) {
   if (firstRecommendationPromise) return firstRecommendationPromise;
   const sessionGeneration = recommendationSessionGeneration;
 
@@ -60092,7 +60148,7 @@ function runInitialRecommendation({ source = "manual", initialRunner = null } = 
       // prefetch. The primary tap still has its synchronous audio path below.
       await openingSlotRequest;
       assertRecommendationSessionCurrent(sessionGeneration);
-      if (typeof initialRunner !== "function" && tryRunInstantPrimaryRecommendation()) {
+      if (!localMiss && typeof initialRunner !== "function" && tryRunInstantPrimaryRecommendation()) {
         firstRecommendationCompleted = true;
         trackFirstRecommendationEvent("first_recommendation_ready", source, {
           catalogState: "instant_curated"
@@ -60100,9 +60156,22 @@ function runInitialRecommendation({ source = "manual", initialRunner = null } = 
         return true;
       }
 
+      // A returning listener may already have heard every bundled clip.
+      // Refill before repeating the same scan or waiting for seed maintenance.
+      const refill = typeof initialRunner !== "function" && canReplenishWebOpening();
+      if (refill) {
+        const opened = await recoverWebOpening(sessionGeneration);
+        assertRecommendationSessionCurrent(sessionGeneration);
+        if (opened) {
+          firstRecommendationCompleted = true;
+          trackFirstRecommendationEvent("first_recommendation_ready", source, { catalogState: "expanded_local" });
+          return true;
+        }
+        if (!canReplenishWebOpening()) return false;
+      }
       readiness = await waitForMinimumCatalogReady();
-      await openingSlotRequest;
       assertRecommendationSessionCurrent(sessionGeneration);
+      if (refill && !canReplenishWebOpening()) return false;
       // The first tap can arrive before the deferred local catalog hydration
       // finishes. Retry the zero-network path now that the local seeds are
       // ready, instead of entering the slower provider-validation pipeline.
@@ -60112,16 +60181,6 @@ function runInitialRecommendation({ source = "manual", initialRunner = null } = 
           catalogState: `${readiness.status}_instant_local`
         });
         return true;
-      }
-      if (typeof initialRunner !== "function" && canReplenishWebOpening()) {
-        const expanded = await waitForPromiseWithTimeout(replenishWebOpeningCatalog(), 3200, false);
-        assertRecommendationSessionCurrent(sessionGeneration);
-        if (!canReplenishWebOpening()) return false;
-        if (expanded && tryRunInstantPrimaryRecommendation()) {
-          firstRecommendationCompleted = true;
-          trackFirstRecommendationEvent("first_recommendation_ready", source, { catalogState: "expanded_local" });
-          return true;
-        }
       }
       if (!readiness.ready) {
         trackFirstRecommendationEvent("first_recommendation_fallback", source, {
@@ -60224,7 +60283,7 @@ async function runPrimaryRecommendationAction({ source = "manual", initialRunner
       return true;
     }
     const requestSource = firstRecommendationRetryAvailable ? "retry" : source;
-    return runInitialRecommendation({ source: requestSource, initialRunner });
+    return runInitialRecommendation({ source: requestSource, initialRunner, localMiss: true });
   }
   if (tryRunInstantPrimaryRecommendation()) return true;
   if (hasReviewedStyleCatalog(explicitSwipeAnchorStyle())) return runManualFilterSurprise();
@@ -60593,7 +60652,10 @@ function isEligibleInteractionFallbackTrack(track, sourceTrack) {
 }
 
 function interactionFallbackTrackAllowed(track, prefs, sourceTrack, avoidArtistName = "", options = {}) {
-  return Boolean(prefs && isEligibleInteractionFallbackTrack(track, sourceTrack) &&
+  // Reject a missing playback route before the costly metadata and artist
+  // checks. On web this also requires a verified or prewarmed automatic clip.
+  return Boolean(prefs && track && trackHasInstantPlaybackRoute(track) &&
+    isEligibleInteractionFallbackTrack(track, sourceTrack) &&
     interactionFallbackTrackMatchesPrefs(track, prefs, sourceTrack, options));
 }
 
@@ -60603,10 +60665,6 @@ function interactionFallbackTrackMatchesPrefs(
   sourceTrack,
   { allowSeen = false, allowMatureStyle = false, blockedArtists = new Set(), excludedTrackKeys = new Set(), excludedTrackTitles = new Set() } = {}
 ) {
-  // Fast interaction cards must already have a real playback route. A track
-  // ID that might resolve later is not enough: Opera exposed that gap as a
-  // disabled player after an otherwise fast recommendation.
-  if (!trackHasInstantPlaybackRoute(track) || !automaticDiscoveryCandidateAllowed(track)) return false;
   if (prefs.style && track.style !== prefs.style) return false;
   if (!trackMatchesRequestedSubgenreEvidence(track, prefs)) return false;
   if (!prefs.style && !allowMatureStyle && !trackAllowedByTasteMaturity(track, prefs)) return false;
@@ -61488,7 +61546,7 @@ function scheduleRecommendationDetailRender(track, prefs, afterWebSwipe = false)
     // Start missing artwork immediately. Secondary panels can wait until the
     // outgoing card and the incoming card have both finished or been canceled.
     void hydrateTrackCoverArt(track);
-    void Promise.allSettled(swipeAnimationCompletions()).then(() => schedulePostBootIdleTask(run));
+    void Promise.allSettled(swipeAnimationCompletions()).then(() => schedulePostBootIdleTask(run, { delayMs: 80 }));
     return;
   }
   window.requestAnimationFrame(() => {
@@ -68658,7 +68716,17 @@ async function generateRecommendationFromPrefs(
       const sourceTrack = previousSurfaceSnapshot?.track || currentRecommendation;
       const excludedTrackKeys = new Set([avoidTrackKey, ...(Array.isArray(avoidTrackKeys) ? avoidTrackKeys : [])].map(key => normalize(key || "")).filter(Boolean));
       const excludedTrackTitles = new Set(parseKnownTrackTitles([knownTracksText, ...(Array.isArray(avoidTrackTitles) ? avoidTrackTitles : [])].join(",")));
-      const candidate = pickInteractionBudgetTrack({ prefs, sourceTrack, avoidArtistName, excludedTrackKeys, excludedTrackTitles });
+      const choose = () => pickInteractionBudgetTrack({ prefs, sourceTrack, avoidArtistName, excludedTrackKeys, excludedTrackTitles });
+      let candidate = choose();
+      // Restoring a style or retrying does not fire the picker change event.
+      // On a local miss, hydrate that exact style before declaring exhaustion.
+      if (!candidate && prefs.style && !preferReadyStylePreview && !externalDatasetImportedStyles.has(prefs.style)) {
+        const context = recommendationContextKey(prefsFromManualControls());
+        await waitForSelectedStyle(prefs.style, searchBudget);
+        assertRecommendationSessionCurrent(sessionGeneration);
+        if (context !== recommendationContextKey(prefsFromManualControls()) || currentRecommendation !== sourceTrack) return false;
+        candidate = choose();
+      }
       if (!candidate) {
         const eligible = styleScopedEligibleTracks(prefs);
         const automatic = eligible.filter(trackHasAutomaticDiscoveryPreview);

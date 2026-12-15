@@ -337,6 +337,23 @@ test("an active guest deck refills from the core when all starter clips were alr
   assert.equal(c.likedTrackHistory.length + c.dislikedTrackHistory.length, 0);
 });
 
+test("style coverage warmup yields to an active deck, then resumes outside discovery", async () => {
+  const { c, tasks, step } = fixture();
+  const styles = [];
+  c.getAllSelectableStyles = () => ["house", "techno"];
+  c.hydrateCatalogUntilCoverage = async style => { styles.push(style); };
+  c.waitForExternalDatasetIdleSlot = async () => {};
+  c.window.requestIdleCallback = fn => fn();
+  await c.warmupCatalogInBackground();
+  assert.deepEqual(styles, []);
+  assert.equal(tasks.length, 1);
+  c.currentActiveAppTabName = () => "library";
+  step();
+  await new Promise(resolve => setImmediate(resolve));
+  assert.deepEqual(styles, ["house", "techno"]);
+  assert.equal(tasks.length, 0);
+});
+
 test("the full catalog timers wait while the active deck is low and resume outside discovery", () => {
   const { c, step, tasks } = fixture();
   c.window.clearTimeout = () => {};

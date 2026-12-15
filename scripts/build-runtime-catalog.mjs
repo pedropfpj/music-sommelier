@@ -506,6 +506,7 @@ export async function buildRuntimeCatalog() {
   await mkdir(path.join(outputDir, "styles"), { recursive: true });
   const manifest = { version: 1, core: "core.json", catalogSummary, styles: {}, counts: {} };
   const core = [];
+  const openingPools = [];
   let runtimeBytes = 0;
   for (const [style, rows] of Array.from(byStyle.entries()).sort(([a], [b]) => a.localeCompare(b))) {
     const fileName = `${token(style)}.json`;
@@ -518,8 +519,38 @@ export async function buildRuntimeCatalog() {
     // Additive and web-only recordings require their on-demand proof before
     // importing; preserve startup's legacy core without guessing new genres.
     // The opening deck still prioritizes the actual available playback routes.
-    core.push(...runtimeCoreTracksForStyle(style, rows.slice().sort(byPlayback)));
+    const ranked = rows.slice().sort(byPlayback);
+    const primary = runtimeCoreTracksForStyle(style, ranked);
+    core.push(...primary);
+    const remaining = ranked.filter(row =>
+      row.preview_url?.startsWith("https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview") &&
+      row.cover_art_url?.startsWith("https://"));
+    openingPools.push({ style, remaining });
   }
+  // Keep a small, independently fetchable opening reserve. Use the same
+  // source restrictions as core, preferring artists outside the entire
+  // primary catalog. Two styles can still share a recording or an audio URL.
+  const opening = [];
+  const primaryArtists = new Set(core.map(row => token(row.artist)));
+  const openingArtists = new Set();
+  const previews = new Set(core.map(row => row.preview_url));
+  const recordingKey = row => token(row.artist) + "::" + token(row.song);
+  const recordings = new Set(core.map(recordingKey));
+  for (const { style, remaining } of openingPools) {
+    const choices = runtimeCoreTracksForStyle(style, remaining.filter(row =>
+      !previews.has(row.preview_url) && !recordings.has(recordingKey(row)) &&
+      !openingArtists.has(token(row.artist))));
+    const extra = choices.find(row => !primaryArtists.has(token(row.artist))) || choices[0];
+    if (extra) {
+      openingArtists.add(token(extra.artist));
+      previews.add(extra.preview_url);
+      recordings.add(recordingKey(extra));
+      opening.push(extra);
+    }
+  }
+  const openingPayload = `${JSON.stringify(opening)}\n`;
+  await writeFile(path.join(outputDir, "opening.json"), openingPayload);
+  runtimeBytes += Buffer.byteLength(openingPayload);
   const corePayload = `${JSON.stringify(core)}\n`;
   await writeFile(path.join(outputDir, "core.json"), corePayload);
   runtimeBytes += Buffer.byteLength(corePayload);

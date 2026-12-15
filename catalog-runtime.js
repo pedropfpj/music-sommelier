@@ -3,6 +3,7 @@
 
   const BASE_PATH = "data/runtime-catalog-v1";
   const VERSION = "20261214artists15a";
+  const REQUEST_TIMEOUT_MS = 6000;
   let manifestPromise = null;
   let corePromise = null;
   const stylePromises = new Map();
@@ -18,9 +19,19 @@
 
   async function fetchJson(relativePath) {
     const separator = relativePath.includes("?") ? "&" : "?";
-    const response = await fetch(`${relativePath}${separator}v=${VERSION}`, { cache: "force-cache" });
-    if (!response.ok) throw new Error(`runtime_catalog_${response.status}`);
-    return response.json();
+    // A hanging shared fetch would otherwise trap every later tap. Keep the
+    // deadline through body consumption, including a stalled mobile response.
+    const controller = typeof AbortController === "function" ? new AbortController() : null;
+    const deadline = controller && setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
+    try {
+      const response = await fetch(`${relativePath}${separator}v=${VERSION}`, {
+        cache: "force-cache", signal: controller?.signal
+      });
+      if (!response.ok) throw new Error(`runtime_catalog_${response.status}`);
+      return await response.json();
+    } finally {
+      if (controller) clearTimeout(deadline);
+    }
   }
 
   function loadManifest() {
@@ -37,7 +48,10 @@
     if (!corePromise) {
       corePromise = loadManifest()
         .then((manifest) => fetchJson(`${BASE_PATH}/${manifest.core || "core.json"}`))
-        .then((rows) => Array.isArray(rows) ? rows : [])
+        .then((rows) => {
+          if (!Array.isArray(rows) || !rows.length) throw new Error("runtime_catalog_empty_core");
+          return rows;
+        })
         .catch((error) => {
           corePromise = null;
           throw error;
@@ -55,7 +69,10 @@
           const relativePath = manifest?.styles?.[key];
           return relativePath ? fetchJson(`${BASE_PATH}/${relativePath}`) : [];
         })
-        .then((rows) => Array.isArray(rows) ? rows : [])
+        .then((rows) => {
+          if (!Array.isArray(rows) || !rows.length) stylePromises.delete(key);
+          return Array.isArray(rows) ? rows : [];
+        })
         .catch((error) => {
           stylePromises.delete(key);
           throw error;

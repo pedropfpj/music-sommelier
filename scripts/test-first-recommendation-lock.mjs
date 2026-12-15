@@ -136,6 +136,7 @@ function createHarness({ analyticsThrows = false, trackingThrows = false, restor
       if (analyticsThrows) throw new Error("analytics_fixture");
     },
     ensureOpeningRotationSlot: async () => 1,
+    canReplenishWebOpening: () => false,
     waitForMinimumCatalogReady: async () => readiness || { ready: true, status: "already_ready" },
     tryRunInstantPrimaryRecommendation: () => instantAfterReady,
     runSurpriseRecommendation: async () => true

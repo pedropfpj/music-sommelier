@@ -172,6 +172,21 @@ await test("first-frame-starts-once-native-finish-detaches", async () => {
   a.resolveNative(); await flush(); assert.equal(done.settled, true); assert.equal(a.effect, null);
   await f.advance(1200); assert.equal(a.plays, 1); clean(f);
 });
+await test("incoming-card-keeps-running-if-next-frame-is-late", async () => {
+  const f = setup();
+  f.c.animateTopSwipeEntry(f.c.currentRecommendation);
+  const [entry] = f.animations;
+  assert.equal(entry.playState, "running");
+  assert.equal(entry.pauses, 0);
+  entry.currentTime = 70;
+  await f.advance(70);
+  await f.frame();
+  assert.equal(entry.currentTime, 70, "A late callback must not rewind the new cover");
+  entry.resolveNative();
+  await flush();
+  assert.equal(f.c.swipeVisualMotions.has(f.card), false);
+  clean(f);
+});
 await test("ios-exit-does-not-skip-frames-when-audio-blocks-the-clock", async () => {
   const f = setup(source, helpers, { nativeNeverSettles: true });
   f.card.classList.add("is-positioned-swipe");

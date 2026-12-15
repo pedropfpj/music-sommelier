@@ -227,5 +227,15 @@ await check("Queue ranking preserves ordering and scopes artist overrides to the
   assert.equal(ctx.isArtistMatch("AlphaBeta and Duo", "Alpha"), false);
 });
 
+await check("a short queue scores each available recording at most once", () => {
+  const { ctx, first, second } = fixture();
+  const visits = [];
+  ctx.styleScopedEligibleTracks = () => [first, second];
+  ctx.recommendationScore = track => { visits.push(track); return 1; };
+  ctx.buildSuggestionQueueFromPrefs({ style: "house" }, first);
+  assert.ok(visits.includes(second));
+  assert.equal(visits.length, new Set(visits).size);
+});
+
 assert.equal(failures.length, 0, failures.join("\n"));
 console.log("Suggestion queue passed: no automatic track/artist recycling, collaborator and recording deduplication, stale-card safety, fresh activation.");
