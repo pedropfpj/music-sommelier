@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "coldwave",
-  "checkedAt": "2026-12-13T22:28:17.195Z",
+  "checkedAt": "2026-12-15T01:05:34.010Z",
   "records": [
     {
       "row": {
@@ -447,6 +447,498 @@
           "approvedInputRecordSha256": "5a92a85bee8c34682789340bcb6d18deff210afc4c1cdf919a4d3df09f5f56f7"
         }
       }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "Symbolize",
+        "song": "Broken Heart",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5e/bb/10/5ebb101d-dc0f-f68f-3be4-d722a70d857b/mzaf_4890015330694463359.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/69/fe/c5/69fec593-8987-3f5e-e00c-3adcd49b329b/191079900442_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-06-02",
+        "duration_sec": "308.799",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/broken-heart/1313986433",
+        "source_url": "https://music.apple.com/us/album/broken-heart/1313986433?i=1313986450&uo=4",
+        "recording_id": "apple_music:1313986450",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "Symbolize",
+        "song": "Broken Heart",
+        "recordingUrl": "https://music.apple.com/us/album/broken-heart/1313986433?i=1313986450&uo=4",
+        "recordingId": "apple_music:1313986450",
+        "provider": "apple_music",
+        "appleTrackId": "1313986450",
+        "releaseTitle": "Coldwave Collections, New Year Edition, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5e/bb/10/5ebb101d-dc0f-f68f-3be4-d722a70d857b/mzaf_4890015330694463359.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/broken-heart/1313986433",
+        "evidenceLabel": "Apple Music · Coldwave Collections, New Year Edition, Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1313986433",
+        "appleArtistId": "1114924137",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/broken-heart/1313986433",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Symbolize"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:15.526Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5e/bb/10/5ebb101d-dc0f-f68f-3be4-d722a70d857b/mzaf_4890015330694463359.plus.aac.p.m4a",
+          "sha256": "41ecedaace83e40c3644936a4b94c4ed7435909d8af4a41ba043f5ced2a51d52",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0338764829943803,
+          "checkedAt": "2026-12-15T01:03:15.526Z",
+          "recordingId": "apple_music:1313986450",
+          "artist": "Symbolize",
+          "song": "Broken Heart",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5e/bb/10/5ebb101d-dc0f-f68f-3be4-d722a70d857b/mzaf_4890015330694463359.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "edabd12de53f862e34a499deb989712574b0f985fe8d8892f7e119df6a5223c8",
+          "approvedInputRecordSha256": "ffc73782f5e3e378316c35b57e444a327195c18410b8298d97b6abfda886baee"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "Nasty Mask",
+        "song": "Son of the Devil",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/43/a0/35/43a03523-1831-f076-a44a-5ad9afb789fb/mzaf_15525609455841775600.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6e/8f/46/6e8f4686-cfe0-2d5d-de8f-70dd54644736/8033773046182.jpg/600x600bb.jpg",
+        "release_date": "2019-08-30",
+        "duration_sec": "150.0",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/son-of-the-devil/1478403539",
+        "source_url": "https://music.apple.com/us/album/son-of-the-devil/1478403539?i=1478403540&uo=4",
+        "recording_id": "apple_music:1478403540",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "Nasty Mask",
+        "song": "Son of the Devil",
+        "recordingUrl": "https://music.apple.com/us/album/son-of-the-devil/1478403539?i=1478403540&uo=4",
+        "recordingId": "apple_music:1478403540",
+        "provider": "apple_music",
+        "appleTrackId": "1478403540",
+        "releaseTitle": "Post Punk Horror - Goth Coldwave Alternative Tracks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/43/a0/35/43a03523-1831-f076-a44a-5ad9afb789fb/mzaf_15525609455841775600.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/son-of-the-devil/1478403539",
+        "evidenceLabel": "Apple Music · Post Punk Horror - Goth Coldwave Alternative Tracks",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1478403539",
+        "appleArtistId": "1373355457",
+        "applePrimaryGenre": "Goth Rock",
+        "metadataUrl": "https://music.apple.com/us/album/son-of-the-devil/1478403539",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nasty Mask"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:16.029Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/43/a0/35/43a03523-1831-f076-a44a-5ad9afb789fb/mzaf_15525609455841775600.plus.aac.p.m4a",
+          "sha256": "7cbee5cc0022ec0538949a1faf7ea8dc57eddc40867bcf6c0c45ab01c67eacd3",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1957953946630853,
+          "checkedAt": "2026-12-15T01:03:16.029Z",
+          "recordingId": "apple_music:1478403540",
+          "artist": "Nasty Mask",
+          "song": "Son of the Devil",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/43/a0/35/43a03523-1831-f076-a44a-5ad9afb789fb/mzaf_15525609455841775600.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0f81564d438a955e827bae26eb73e6845631fc7b4434d635ebbe30762644786f",
+          "approvedInputRecordSha256": "bd519ddc470902025f4310027500c630f30ab397986d378fe60b9dec8770a2f2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "No Tears Left",
+        "song": "Psycho Hospital",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/33/27/65/3327652b-8491-9b43-3e5f-edc63a424e49/mzaf_11516317685696090448.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6e/8f/46/6e8f4686-cfe0-2d5d-de8f-70dd54644736/8033773046182.jpg/600x600bb.jpg",
+        "release_date": "2019-08-30",
+        "duration_sec": "141.333",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/psycho-hospital/1478403539",
+        "source_url": "https://music.apple.com/us/album/psycho-hospital/1478403539?i=1478403541&uo=4",
+        "recording_id": "apple_music:1478403541",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "No Tears Left",
+        "song": "Psycho Hospital",
+        "recordingUrl": "https://music.apple.com/us/album/psycho-hospital/1478403539?i=1478403541&uo=4",
+        "recordingId": "apple_music:1478403541",
+        "provider": "apple_music",
+        "appleTrackId": "1478403541",
+        "releaseTitle": "Post Punk Horror - Goth Coldwave Alternative Tracks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/33/27/65/3327652b-8491-9b43-3e5f-edc63a424e49/mzaf_11516317685696090448.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/psycho-hospital/1478403539",
+        "evidenceLabel": "Apple Music · Post Punk Horror - Goth Coldwave Alternative Tracks",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1478403539",
+        "appleArtistId": "1387912513",
+        "applePrimaryGenre": "Goth Rock",
+        "metadataUrl": "https://music.apple.com/us/album/psycho-hospital/1478403539",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "No Tears Left"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:20.658Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/33/27/65/3327652b-8491-9b43-3e5f-edc63a424e49/mzaf_11516317685696090448.plus.aac.p.m4a",
+          "sha256": "f1e499a34d5aaea2ebcfe802480c0ee56c8d98dcbda3013aee9d1b5bac9486e7",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.21821690932928,
+          "checkedAt": "2026-12-15T01:05:20.658Z",
+          "recordingId": "apple_music:1478403541",
+          "artist": "No Tears Left",
+          "song": "Psycho Hospital",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/33/27/65/3327652b-8491-9b43-3e5f-edc63a424e49/mzaf_11516317685696090448.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9021ef8efd5691ad28473497c1c989d391bfff092d67b214ef5ee1c8d3200515",
+          "approvedInputRecordSha256": "fca30bb0cca5c3e93ab580807c8ea081523029f84d0a380773cd2624938460f9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "The Grey Middle",
+        "song": "Industrial EDM (Halloween Party)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2e/a1/23/2ea12388-ed57-e194-be2e-3e2f61a179b3/mzaf_1052390047525020548.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6e/8f/46/6e8f4686-cfe0-2d5d-de8f-70dd54644736/8033773046182.jpg/600x600bb.jpg",
+        "release_date": "2019-08-30",
+        "duration_sec": "156.8",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/industrial-edm-halloween-party/1478403539",
+        "source_url": "https://music.apple.com/us/album/industrial-edm-halloween-party/1478403539?i=1478403542&uo=4",
+        "recording_id": "apple_music:1478403542",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "The Grey Middle",
+        "song": "Industrial EDM (Halloween Party)",
+        "recordingUrl": "https://music.apple.com/us/album/industrial-edm-halloween-party/1478403539?i=1478403542&uo=4",
+        "recordingId": "apple_music:1478403542",
+        "provider": "apple_music",
+        "appleTrackId": "1478403542",
+        "releaseTitle": "Post Punk Horror - Goth Coldwave Alternative Tracks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2e/a1/23/2ea12388-ed57-e194-be2e-3e2f61a179b3/mzaf_1052390047525020548.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/industrial-edm-halloween-party/1478403539",
+        "evidenceLabel": "Apple Music · Post Punk Horror - Goth Coldwave Alternative Tracks",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1478403539",
+        "appleArtistId": "1387912557",
+        "applePrimaryGenre": "Goth Rock",
+        "metadataUrl": "https://music.apple.com/us/album/industrial-edm-halloween-party/1478403539",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Grey Middle"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:20.411Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2e/a1/23/2ea12388-ed57-e194-be2e-3e2f61a179b3/mzaf_1052390047525020548.plus.aac.p.m4a",
+          "sha256": "803136c02e35aa3a67a01ef8454d1519c41ba5632b8166fc47de3b463db15071",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1361622703308116,
+          "checkedAt": "2026-12-15T01:05:20.411Z",
+          "recordingId": "apple_music:1478403542",
+          "artist": "The Grey Middle",
+          "song": "Industrial EDM (Halloween Party)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2e/a1/23/2ea12388-ed57-e194-be2e-3e2f61a179b3/mzaf_1052390047525020548.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6eb599ea34194e02ce875b23eca0c69d99dcc9abf230a35dc5f6140a4f18ff9c",
+          "approvedInputRecordSha256": "c2cdf7fb254e47d7f6bbac6966a8314328db4d1d6fba425cfae251c5010ce2cc"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "Witchy Sab",
+        "song": "New Trick",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/11/db/4511db82-d664-ff4b-e55b-fc297f99ed6c/mzaf_1642079390458952018.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6e/8f/46/6e8f4686-cfe0-2d5d-de8f-70dd54644736/8033773046182.jpg/600x600bb.jpg",
+        "release_date": "2019-08-30",
+        "duration_sec": "155.891",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/new-trick/1478403539",
+        "source_url": "https://music.apple.com/us/album/new-trick/1478403539?i=1478403543&uo=4",
+        "recording_id": "apple_music:1478403543",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "Witchy Sab",
+        "song": "New Trick",
+        "recordingUrl": "https://music.apple.com/us/album/new-trick/1478403539?i=1478403543&uo=4",
+        "recordingId": "apple_music:1478403543",
+        "provider": "apple_music",
+        "appleTrackId": "1478403543",
+        "releaseTitle": "Post Punk Horror - Goth Coldwave Alternative Tracks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/11/db/4511db82-d664-ff4b-e55b-fc297f99ed6c/mzaf_1642079390458952018.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/new-trick/1478403539",
+        "evidenceLabel": "Apple Music · Post Punk Horror - Goth Coldwave Alternative Tracks",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1478403539",
+        "appleArtistId": "1446587055",
+        "applePrimaryGenre": "Goth Rock",
+        "metadataUrl": "https://music.apple.com/us/album/new-trick/1478403539",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Witchy Sab"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:20.406Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/11/db/4511db82-d664-ff4b-e55b-fc297f99ed6c/mzaf_1642079390458952018.plus.aac.p.m4a",
+          "sha256": "7115f5b82eb1def9481cb9cd17410b59afeddeee606bdac212f0e9ba689f7d49",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2194741313374635,
+          "checkedAt": "2026-12-15T01:05:20.406Z",
+          "recordingId": "apple_music:1478403543",
+          "artist": "Witchy Sab",
+          "song": "New Trick",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/11/db/4511db82-d664-ff4b-e55b-fc297f99ed6c/mzaf_1642079390458952018.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c5e7c8c120467b1fa3bd76b4caebcc558280cbb0eb3d7436098d310c35394fbb",
+          "approvedInputRecordSha256": "b06454457d7680efacea83bfefaf1bad9878b9df9b3a5439f2551cf91f3b9067"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "coldwave",
+        "artist": "Trap Rat",
+        "song": "Blue Halloween",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/17/17/4d/17174d2a-edc8-e0c8-370e-807670128d76/mzaf_7029485719570844877.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6e/8f/46/6e8f4686-cfe0-2d5d-de8f-70dd54644736/8033773046182.jpg/600x600bb.jpg",
+        "release_date": "2019-08-30",
+        "duration_sec": "169.412",
+        "artist_genre": "coldwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/blue-halloween/1478403539",
+        "source_url": "https://music.apple.com/us/album/blue-halloween/1478403539?i=1478403544&uo=4",
+        "recording_id": "apple_music:1478403544",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "coldwave",
+        "artist": "Trap Rat",
+        "song": "Blue Halloween",
+        "recordingUrl": "https://music.apple.com/us/album/blue-halloween/1478403539?i=1478403544&uo=4",
+        "recordingId": "apple_music:1478403544",
+        "provider": "apple_music",
+        "appleTrackId": "1478403544",
+        "releaseTitle": "Post Punk Horror - Goth Coldwave Alternative Tracks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/17/17/4d/17174d2a-edc8-e0c8-370e-807670128d76/mzaf_7029485719570844877.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/blue-halloween/1478403539",
+        "evidenceLabel": "Apple Music · Post Punk Horror - Goth Coldwave Alternative Tracks",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1478403539",
+        "appleArtistId": "1436276889",
+        "applePrimaryGenre": "Goth Rock",
+        "metadataUrl": "https://music.apple.com/us/album/blue-halloween/1478403539",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Trap Rat"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:34.010Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/17/17/4d/17174d2a-edc8-e0c8-370e-807670128d76/mzaf_7029485719570844877.plus.aac.p.m4a",
+          "sha256": "80aed393c5f67c5c315b1f84da5fd4cd5333f4239efcd032424c1424bfa276d0",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0898323986681335,
+          "checkedAt": "2026-12-15T01:05:34.010Z",
+          "recordingId": "apple_music:1478403544",
+          "artist": "Trap Rat",
+          "song": "Blue Halloween",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/17/17/4d/17174d2a-edc8-e0c8-370e-807670128d76/mzaf_7029485719570844877.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b89b6edaadf3ee31bfdfef66daf721929c878cad9d2e349beddb2aa95429c0f",
+          "approvedInputRecordSha256": "d9786222719a0355f0e75d112ee4ac56a4fa4dbd14eb95eba8a2c32420320e74"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -512,5 +1004,16 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1313986450",
+      "apple_music:1478403540",
+      "apple_music:1478403541",
+      "apple_music:1478403542",
+      "apple_music:1478403543",
+      "apple_music:1478403544"
+    ],
+    "verifiedAt": "2026-12-15T01:05:34.010Z"
   }
 }

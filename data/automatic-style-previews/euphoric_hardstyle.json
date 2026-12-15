@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "euphoric_hardstyle",
-  "checkedAt": "2026-12-13T22:17:16.455Z",
+  "checkedAt": "2026-12-15T01:06:29.186Z",
   "records": [
     {
       "row": {
@@ -412,6 +412,334 @@
           "approvedInputRecordSha256": "60e2fec2fbbb230d0618b11bb8d8a5fb857706477e04de3988756dfa0ced9a3b"
         }
       }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Keyvell.",
+        "song": "Next To Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/6e/e0/fb6ee021-3042-d4a2-c9ea-733a9f9c4884/mzaf_7676210488944692642.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/b7/c5/2fb7c592-fcb8-0405-98e8-7a540255796c/bigup13949631.jpg/600x600bb.jpg",
+        "release_date": "2024-10-27",
+        "duration_sec": "198.29",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://keyvell.bandcamp.com/album/stargazing",
+        "source_url": "https://music.apple.com/gb/album/next-to-me/1778613133?i=1778613169&uo=4",
+        "recording_id": "apple_music:1778613169",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Keyvell.",
+        "song": "Next To Me",
+        "recordingUrl": "https://music.apple.com/gb/album/next-to-me/1778613133?i=1778613169&uo=4",
+        "recordingId": "apple_music:1778613169",
+        "provider": "apple_music",
+        "appleTrackId": "1778613169",
+        "releaseTitle": "Stargazing - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/6e/e0/fb6ee021-3042-d4a2-c9ea-733a9f9c4884/mzaf_7676210488944692642.plus.aac.p.m4a",
+        "evidenceUrl": "https://keyvell.bandcamp.com/album/stargazing",
+        "evidenceLabel": "Prior reviewed euphoric_hardstyle artist evidence and Apple release: Stargazing - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1778613133",
+        "appleArtistId": "1708486864",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/next-to-me/1778613133",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Keyvell."
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:32.527Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/6e/e0/fb6ee021-3042-d4a2-c9ea-733a9f9c4884/mzaf_7676210488944692642.plus.aac.p.m4a",
+          "sha256": "6c7b5e8bf6f20b1fd31d9810309cf2307fac60a9d446ca374416846056432b14",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.010998,
+            "pcmBytes": 5298036
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.146544477338071,
+          "checkedAt": "2026-12-15T00:56:32.527Z",
+          "recordingId": "apple_music:1778613169",
+          "artist": "Keyvell.",
+          "song": "Next To Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/6e/e0/fb6ee021-3042-d4a2-c9ea-733a9f9c4884/mzaf_7676210488944692642.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ea1671409e0dde26afc642450fe20e5a5fb634ce01e4357d298b423f70d87d7d",
+          "approvedInputRecordSha256": "cd1f3ccc320dd0b1386e1f568143b3e125f6c73ae4873fcca9ff5f8aab0706f6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Kronomancer Hard Industrial Techno",
+        "song": "EUPHORIA IGNITION (Euphoric Hardstyle)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/88/e1/aa88e117-bc29-6775-e02a-8cada167aabc/mzaf_16604328939122826731.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/44/eb/5544ebf3-4cab-895b-f767-0ee634edeff7/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-02-20",
+        "duration_sec": "99.96",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/euphoria-ignition-euphoric-hardstyle/1879065238",
+        "source_url": "https://music.apple.com/us/album/euphoria-ignition-euphoric-hardstyle/1879065238?i=1879065343&uo=4",
+        "recording_id": "apple_music:1879065343",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Kronomancer Hard Industrial Techno",
+        "song": "EUPHORIA IGNITION (Euphoric Hardstyle)",
+        "recordingUrl": "https://music.apple.com/us/album/euphoria-ignition-euphoric-hardstyle/1879065238?i=1879065343&uo=4",
+        "recordingId": "apple_music:1879065343",
+        "provider": "apple_music",
+        "appleTrackId": "1879065343",
+        "releaseTitle": "1 HOUR RAWPHORIC & EUPHORIC HARDSTYLE | Extreme Gym Motivation & PR Breaker",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/88/e1/aa88e117-bc29-6775-e02a-8cada167aabc/mzaf_16604328939122826731.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/euphoria-ignition-euphoric-hardstyle/1879065238",
+        "evidenceLabel": "Apple Music · 1 HOUR RAWPHORIC & EUPHORIC HARDSTYLE | Extreme Gym Motivation & PR Breaker",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1879065238",
+        "appleArtistId": "1861502499",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/euphoria-ignition-euphoric-hardstyle/1879065238",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kronomancer Hard Industrial Techno"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:28.824Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/88/e1/aa88e117-bc29-6775-e02a-8cada167aabc/mzaf_16604328939122826731.plus.aac.p.m4a",
+          "sha256": "ad10b9eef5bf6acdb35af6fdd9625159968b30d4815f04cd39823587dc8d1bef",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0390937919979244,
+          "checkedAt": "2026-12-15T01:06:28.824Z",
+          "recordingId": "apple_music:1879065343",
+          "artist": "Kronomancer Hard Industrial Techno",
+          "song": "EUPHORIA IGNITION (Euphoric Hardstyle)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/88/e1/aa88e117-bc29-6775-e02a-8cada167aabc/mzaf_16604328939122826731.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0cd72ee9c851250b1ab6be2475b19d01e230c9e40d4dfcbf3c50d4848b7f610a",
+          "approvedInputRecordSha256": "0914170e9d4a8902b4b1a30467a5fbcd61a384574cb9bcc411adf12fb2ccd506"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "MINDKILLER.EXE",
+        "song": "INTO THE LIGHT  Euphoric Hardstyle Anthem",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/27/69/43276912-2853-73ce-68d5-1116fd8f68a4/mzaf_4721826274938981607.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/0e/e7/450ee781-a284-2f45-25c4-ebc42a15e046/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-05-15",
+        "duration_sec": "197.08",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/into-the-light-euphoric-hardstyle-anthem/1814743612",
+        "source_url": "https://music.apple.com/us/album/into-the-light-euphoric-hardstyle-anthem/1814743612?i=1814743613&uo=4",
+        "recording_id": "apple_music:1814743613",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "MINDKILLER.EXE",
+        "song": "INTO THE LIGHT  Euphoric Hardstyle Anthem",
+        "recordingUrl": "https://music.apple.com/us/album/into-the-light-euphoric-hardstyle-anthem/1814743612?i=1814743613&uo=4",
+        "recordingId": "apple_music:1814743613",
+        "provider": "apple_music",
+        "appleTrackId": "1814743613",
+        "releaseTitle": "INTO THE LIGHT  Euphoric Hardstyle Anthem - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/27/69/43276912-2853-73ce-68d5-1116fd8f68a4/mzaf_4721826274938981607.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/into-the-light-euphoric-hardstyle-anthem/1814743612",
+        "evidenceLabel": "Apple Music · INTO THE LIGHT  Euphoric Hardstyle Anthem - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1814743612",
+        "appleArtistId": "1813029734",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/into-the-light-euphoric-hardstyle-anthem/1814743612",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MINDKILLER.EXE"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:29.186Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/27/69/43276912-2853-73ce-68d5-1116fd8f68a4/mzaf_4721826274938981607.plus.aac.p.m4a",
+          "sha256": "94ec8ed94b3971918972888954aff2a1087ee740df1efb9a0383ec8b2d632411",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0584233359950064,
+          "checkedAt": "2026-12-15T01:06:29.186Z",
+          "recordingId": "apple_music:1814743613",
+          "artist": "MINDKILLER.EXE",
+          "song": "INTO THE LIGHT  Euphoric Hardstyle Anthem",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/27/69/43276912-2853-73ce-68d5-1116fd8f68a4/mzaf_4721826274938981607.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "826c2025738efa5ff3205553efa463a9265ea74cae838fb70543fec4a0dc2410",
+          "approvedInputRecordSha256": "26787f1ef7f1d19231b5aacbf6f51df20f3cc1a6556be8481c8ea591217a2502"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Ric Neko",
+        "song": "The Final Destination (Euphoric Hardstyle)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/35/4f/86354fdc-c5ad-3ba0-54c5-d32744e2f167/mzaf_10325828090641271754.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/a2/c2/b5a2c228-3969-43b1-d5f5-9bdc1ef8371a/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-05-25",
+        "duration_sec": "189.333",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-final-destination-euphoric-hardstyle/1816573708",
+        "source_url": "https://music.apple.com/us/album/the-final-destination-euphoric-hardstyle/1816573708?i=1816573709&uo=4",
+        "recording_id": "apple_music:1816573709",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Ric Neko",
+        "song": "The Final Destination (Euphoric Hardstyle)",
+        "recordingUrl": "https://music.apple.com/us/album/the-final-destination-euphoric-hardstyle/1816573708?i=1816573709&uo=4",
+        "recordingId": "apple_music:1816573709",
+        "provider": "apple_music",
+        "appleTrackId": "1816573709",
+        "releaseTitle": "The Final Destination (Euphoric Hardstyle) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/35/4f/86354fdc-c5ad-3ba0-54c5-d32744e2f167/mzaf_10325828090641271754.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-final-destination-euphoric-hardstyle/1816573708",
+        "evidenceLabel": "Apple Music · The Final Destination (Euphoric Hardstyle) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1816573708",
+        "appleArtistId": "1797745622",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/the-final-destination-euphoric-hardstyle/1816573708",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ric Neko"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:29.077Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/35/4f/86354fdc-c5ad-3ba0-54c5-d32744e2f167/mzaf_10325828090641271754.plus.aac.p.m4a",
+          "sha256": "233bcfc6776be47abcba1e9d8611752f5b11da798f094ef8d7c9b4681fb411cd",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.122483102001256,
+          "checkedAt": "2026-12-15T01:06:29.077Z",
+          "recordingId": "apple_music:1816573709",
+          "artist": "Ric Neko",
+          "song": "The Final Destination (Euphoric Hardstyle)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/35/4f/86354fdc-c5ad-3ba0-54c5-d32744e2f167/mzaf_10325828090641271754.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "08e1d886422c2fd244ba0ac9f56fe6435cef65f33a9df4501203eab63855a63c",
+          "approvedInputRecordSha256": "ca36f7a41ac414fbdd41f0ce8d8812d1754603262c93b8b94d201afb374da1f9"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -477,5 +805,14 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1778613169",
+      "apple_music:1879065343",
+      "apple_music:1814743613",
+      "apple_music:1816573709"
+    ],
+    "verifiedAt": "2026-12-15T01:06:29.186Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "piano_house",
-  "checkedAt": "2026-12-13T22:23:26.978Z",
+  "checkedAt": "2026-12-15T01:05:07.265Z",
   "records": [
     {
       "row": {
@@ -448,6 +448,598 @@
           "approvedInputRecordSha256": "2fcb7852610a8a2db46a82720eac0d8075a69b7fb3899e85c0c5db2988e7a9a9"
         }
       }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Fideles",
+        "song": "Cauliflower",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/85/31/27/853127fb-b063-0185-dae0-d8b8d63fd0ae/mzaf_3148961434668807117.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/67/5f/ec/675fec1b-bdd4-44b0-eb22-6fa04b30b8ce/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-10-04",
+        "duration_sec": "448.773",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/cauliflower/1303522994",
+        "source_url": "https://music.apple.com/gb/album/cauliflower/1303522994?i=1303523661&uo=4",
+        "recording_id": "apple_music:1303523661",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Fideles",
+        "song": "Cauliflower",
+        "recordingUrl": "https://music.apple.com/gb/album/cauliflower/1303522994?i=1303523661&uo=4",
+        "recordingId": "apple_music:1303523661",
+        "provider": "apple_music",
+        "appleTrackId": "1303523661",
+        "releaseTitle": "Déepalma Presents: Piano House Weapons",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/85/31/27/853127fb-b063-0185-dae0-d8b8d63fd0ae/mzaf_3148961434668807117.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/cauliflower/1303522994",
+        "evidenceLabel": "Apple Music release: Déepalma Presents: Piano House Weapons",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1303522994",
+        "appleArtistId": "385733155",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/cauliflower/1303522994",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fideles"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:55:54.381Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/85/31/27/853127fb-b063-0185-dae0-d8b8d63fd0ae/mzaf_3148961434668807117.plus.aac.p.m4a",
+          "sha256": "d57f1be13979d3b476436cb51238ae0f48bd30f9e12fbfcf1163f60b8b70c706",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.063029410996102,
+          "checkedAt": "2026-12-15T00:55:54.381Z",
+          "recordingId": "apple_music:1303523661",
+          "artist": "Fideles",
+          "song": "Cauliflower",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/85/31/27/853127fb-b063-0185-dae0-d8b8d63fd0ae/mzaf_3148961434668807117.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3432693fa819069e4ca45c2e6da733bb1b7e9923054a9144f89e029dc3cf5a65",
+          "approvedInputRecordSha256": "7bd3cb4ee5c8dd3cf18701dd2bb2d79c2f9766b0aa493a880a7647e76206ac81"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Todd Terje",
+        "song": "Strandbar (Disko)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/de/92/d3de9291-3c41-9e75-b7fb-602d12bcc1a6/mzaf_16039058505773783382.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/7b/e3/8c7be350-7e82-5b36-399c-f18fac81d3f4/7071245087272.jpg/600x600bb.jpg",
+        "release_date": "2013-05-14",
+        "duration_sec": "527.705",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "source_url": "https://music.apple.com/us/album/strandbar-disko/1034813240?i=1034813726&uo=4",
+        "recording_id": "apple_music:1034813726",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Todd Terje",
+        "song": "Strandbar (Disko)",
+        "recordingUrl": "https://music.apple.com/us/album/strandbar-disko/1034813240?i=1034813726&uo=4",
+        "recordingId": "apple_music:1034813726",
+        "provider": "apple_music",
+        "appleTrackId": "1034813726",
+        "releaseTitle": "Strandbar - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/de/92/d3de9291-3c41-9e75-b7fb-602d12bcc1a6/mzaf_16039058505773783382.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "evidenceLabel": "Piano House Hits - Playlist - Apple Music · Strandbar (Disko)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1034813240",
+        "appleArtistId": "162165640",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/strandbar-disko/1034813240",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Todd Terje"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:42.460Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/de/92/d3de9291-3c41-9e75-b7fb-602d12bcc1a6/mzaf_16039058505773783382.plus.aac.p.m4a",
+          "sha256": "351ed957ce84e1b120b736bcfa1b81fac65b3271dcbddfa4a14df3b3807c8da4",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0805288679959624,
+          "checkedAt": "2026-12-15T01:04:42.460Z",
+          "recordingId": "apple_music:1034813726",
+          "artist": "Todd Terje",
+          "song": "Strandbar (Disko)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/de/92/d3de9291-3c41-9e75-b7fb-602d12bcc1a6/mzaf_16039058505773783382.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "783c506b5920a1bb06f8402d85809dd1f1ac1feb3d459346d0e99174c4606bff",
+          "approvedInputRecordSha256": "087a9486917bc3379c7e2ef3e675817f1af43214817e358ab0288625f0d755fc"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "FKJ",
+        "song": "Unchained",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/fe/67/cffe673b-25bb-8d8b-2412-e00d6ccc060f/mzaf_4209209841335684639.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/09/2d/f1/092df1ff-5f1f-433e-cff0-599a32f3fcf1/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-07-08",
+        "duration_sec": "398.533",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "source_url": "https://music.apple.com/us/album/unchained/1666509485?i=1666509746&uo=4",
+        "recording_id": "apple_music:1666509746",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "FKJ",
+        "song": "Unchained",
+        "recordingUrl": "https://music.apple.com/us/album/unchained/1666509485?i=1666509746&uo=4",
+        "recordingId": "apple_music:1666509746",
+        "provider": "apple_music",
+        "appleTrackId": "1666509746",
+        "releaseTitle": "Time for a Change - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/fe/67/cffe673b-25bb-8d8b-2412-e00d6ccc060f/mzaf_4209209841335684639.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "evidenceLabel": "Piano House Hits - Playlist - Apple Music · Unchained",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1666509485",
+        "appleArtistId": "644688726",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/unchained/1666509485",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FKJ"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:52.985Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/fe/67/cffe673b-25bb-8d8b-2412-e00d6ccc060f/mzaf_4209209841335684639.plus.aac.p.m4a",
+          "sha256": "44471035038bfefef9196d9527bef66d49db129d5dbc6a65d75eb0025290e060",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.191276710003677,
+          "checkedAt": "2026-12-15T01:04:52.985Z",
+          "recordingId": "apple_music:1666509746",
+          "artist": "FKJ",
+          "song": "Unchained",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/fe/67/cffe673b-25bb-8d8b-2412-e00d6ccc060f/mzaf_4209209841335684639.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6f338118d2622a16017cf5cfc9898b224855f5bca3a487404aed153ce0fa3316",
+          "approvedInputRecordSha256": "22d8ec7883c1874b0afc2b3a09057ac3bdfa8674a0adc1cefe3bc0e659e9c4da"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Moon Boots",
+        "song": "Love Strong",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c3/15/26/c31526b1-9454-6764-4936-8bb2e955bd48/mzaf_18404703516691835114.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/f9/9f/d7f99ff8-4c6d-d3af-802a-1ce669899e05/5060376937558.jpg/600x600bb.jpg",
+        "release_date": "2013-05-14",
+        "duration_sec": "309.261",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "source_url": "https://music.apple.com/us/album/love-strong/1677889311?i=1677889325&uo=4",
+        "recording_id": "apple_music:1677889325",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Moon Boots",
+        "song": "Love Strong",
+        "recordingUrl": "https://music.apple.com/us/album/love-strong/1677889311?i=1677889325&uo=4",
+        "recordingId": "apple_music:1677889325",
+        "provider": "apple_music",
+        "appleTrackId": "1677889325",
+        "releaseTitle": "Love Strong - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c3/15/26/c31526b1-9454-6764-4936-8bb2e955bd48/mzaf_18404703516691835114.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "evidenceLabel": "Piano House Hits - Playlist - Apple Music · Love Strong",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1677889311",
+        "appleArtistId": "212315511",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/love-strong/1677889311",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Moon Boots"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:53.566Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c3/15/26/c31526b1-9454-6764-4936-8bb2e955bd48/mzaf_18404703516691835114.plus.aac.p.m4a",
+          "sha256": "4e5e5b6c4063a4180f4d736a0275423e63eb9e38a4aacf7cdedace1c295357a4",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.003209111335601,
+          "checkedAt": "2026-12-15T01:04:53.566Z",
+          "recordingId": "apple_music:1677889325",
+          "artist": "Moon Boots",
+          "song": "Love Strong",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c3/15/26/c31526b1-9454-6764-4936-8bb2e955bd48/mzaf_18404703516691835114.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fb201b77440232ca41795f5c9905648f74642e4343d7a68258d4e3ade4f09bc4",
+          "approvedInputRecordSha256": "9ee85357fe5c9fb4b10ae4a482b89f4ead5970cfbc42712440d04953b13de480"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Dusky",
+        "song": "It's Not Enough (feat. Janai)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/dd/f4/b4ddf411-01cf-38f3-b257-12e3a42fd932/mzaf_846102391564639436.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/5c/1e/85/mzi.xjtgzfev.jpg/600x600bb.jpg",
+        "release_date": "2011-10-17",
+        "duration_sec": "409.894",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "source_url": "https://music.apple.com/us/album/its-not-enough-feat-janai/466731497?i=466731557&uo=4",
+        "recording_id": "apple_music:466731557",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Dusky",
+        "song": "It's Not Enough (feat. Janai)",
+        "recordingUrl": "https://music.apple.com/us/album/its-not-enough-feat-janai/466731497?i=466731557&uo=4",
+        "recordingId": "apple_music:466731557",
+        "provider": "apple_music",
+        "appleTrackId": "466731557",
+        "releaseTitle": "Stick By This (Bonus Track Version)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/dd/f4/b4ddf411-01cf-38f3-b257-12e3a42fd932/mzaf_846102391564639436.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "evidenceLabel": "Piano House Hits - Playlist - Apple Music · It's Not Enough (feat. Janai)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "466731497",
+        "appleArtistId": "454183812",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/its-not-enough-feat-janai/466731497",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dusky"
+          },
+          {
+            "field": "trackName",
+            "value": "Janai",
+            "substring": "(feat. Janai)",
+            "kind": "explicit_feature_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:06.265Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/dd/f4/b4ddf411-01cf-38f3-b257-12e3a42fd932/mzaf_846102391564639436.plus.aac.p.m4a",
+          "sha256": "beb370b9242e87431e0d33be0a6f62ab475a65e63fa975ccd3768815e0cf3b62",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.013787,
+            "pcmBytes": 5298528
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2794479646667907,
+          "checkedAt": "2026-12-15T01:05:06.265Z",
+          "recordingId": "apple_music:466731557",
+          "artist": "Dusky",
+          "song": "It's Not Enough (feat. Janai)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/dd/f4/b4ddf411-01cf-38f3-b257-12e3a42fd932/mzaf_846102391564639436.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "01baafe6a610fd522d8bc453da7c17acfc6b61b003543f9319002e044cf0d9d6",
+          "approvedInputRecordSha256": "0072e7ba0b45e99bc9c41c2eb05bf2d4bbb7b738c53560b9d1a0e6838d768020"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "Axwell",
+        "song": "I Found U (feat. Max'C) [Vocal Remode]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/a6/72/5aa672d8-f9af-f93d-6de4-187924a0bfb5/mzaf_14936965163827429460.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/6d/0c/c66d0c31-2377-f27d-b9fa-12eb6dc6cb0c/5060199556516.jpg/600x600bb.jpg",
+        "release_date": "2007-08-13",
+        "duration_sec": "311.853",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "source_url": "https://music.apple.com/us/album/i-found-u-feat-maxc-vocal-remode/6825720316?i=6825720344&uo=4",
+        "recording_id": "apple_music:6825720344",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "Axwell",
+        "song": "I Found U (feat. Max'C) [Vocal Remode]",
+        "recordingUrl": "https://music.apple.com/us/album/i-found-u-feat-maxc-vocal-remode/6825720316?i=6825720344&uo=4",
+        "recordingId": "apple_music:6825720344",
+        "provider": "apple_music",
+        "appleTrackId": "6825720344",
+        "releaseTitle": "Axtone Ten",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/a6/72/5aa672d8-f9af-f93d-6de4-187924a0bfb5/mzaf_14936965163827429460.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "evidenceLabel": "Piano House Hits - Playlist - Apple Music · I Found U (feat. Max'C) [Vocal Remode]",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6825720316",
+        "appleArtistId": "41781292",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/i-found-u-feat-maxc-vocal-remode/6825720316",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Axwell"
+          },
+          {
+            "field": "trackName",
+            "value": "Max'C",
+            "substring": "(feat. Max'C)",
+            "kind": "explicit_feature_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:06.259Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/a6/72/5aa672d8-f9af-f93d-6de4-187924a0bfb5/mzaf_14936965163827429460.plus.aac.p.m4a",
+          "sha256": "d8bc27aff074e62225add50115830cdb8d56e86a8d15ce7af163ecf66e6933b9",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.109065888006021,
+          "checkedAt": "2026-12-15T01:05:06.259Z",
+          "recordingId": "apple_music:6825720344",
+          "artist": "Axwell",
+          "song": "I Found U (feat. Max'C) [Vocal Remode]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/a6/72/5aa672d8-f9af-f93d-6de4-187924a0bfb5/mzaf_14936965163827429460.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c7f76fba3e1d7e6960f43c959a1dc09b434f38a10875e8cdb3954738c964390e",
+          "approvedInputRecordSha256": "3c78ed8316bf5a04e5313b1331c5f61ab865ea2430decc1eb2067cc9f8a5d251"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "piano_house",
+        "artist": "George FitzGerald",
+        "song": "I Can Tell (By the Way You Move) [Paul Woolford Remix]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/a2/f5/dea2f53a-b6f8-c944-9dc8-614fa2efa26b/mzaf_466616177776808443.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/f3/12/15/f31215b9-06fb-29c2-6269-06795740b50c/GEORGEFITZGERALD-ICANTELL_1300px.jpg/600x600bb.jpg",
+        "release_date": "2013-10-07",
+        "duration_sec": "398.014",
+        "artist_genre": "piano house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "source_url": "https://music.apple.com/us/album/i-can-tell-by-the-way-you-move-paul-woolford-remix/708573876?i=708579133&uo=4",
+        "recording_id": "apple_music:708579133",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "piano_house",
+        "artist": "George FitzGerald",
+        "song": "I Can Tell (By the Way You Move) [Paul Woolford Remix]",
+        "recordingUrl": "https://music.apple.com/us/album/i-can-tell-by-the-way-you-move-paul-woolford-remix/708573876?i=708579133&uo=4",
+        "recordingId": "apple_music:708579133",
+        "provider": "apple_music",
+        "appleTrackId": "708579133",
+        "releaseTitle": "I Can Tell (By the Way You Move) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/a2/f5/dea2f53a-b6f8-c944-9dc8-614fa2efa26b/mzaf_466616177776808443.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/piano-house-hits/pl.436e09e63dda4d8e8348cf4dda896ce7",
+        "evidenceLabel": "Piano House Hits - Playlist - Apple Music · I Can Tell (By the Way You Move) [Paul Woolford Remix]",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "708573876",
+        "appleArtistId": "448686597",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/i-can-tell-by-the-way-you-move-paul-woolford-remix/708573876",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "George FitzGerald"
+          },
+          {
+            "field": "trackName",
+            "value": "Paul Woolford",
+            "substring": "[Paul Woolford Remix]",
+            "kind": "explicit_named_remixer_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:07.265Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/a2/f5/dea2f53a-b6f8-c944-9dc8-614fa2efa26b/mzaf_466616177776808443.plus.aac.p.m4a",
+          "sha256": "4147f2117097a4a3e0bfb153f4655a053c90d965a283755d3a89298aa9456dfd",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1382519893296466,
+          "checkedAt": "2026-12-15T01:05:07.265Z",
+          "recordingId": "apple_music:708579133",
+          "artist": "George FitzGerald",
+          "song": "I Can Tell (By the Way You Move) [Paul Woolford Remix]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/a2/f5/dea2f53a-b6f8-c944-9dc8-614fa2efa26b/mzaf_466616177776808443.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e0ab65724ea5b0edd891231e6ba49a13456bcd6880ee9ac3932022fd9c82724d",
+          "approvedInputRecordSha256": "779528e184646c40be0ff645a5ce7f1e107af937986a93d8bea037f514951816"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -493,6 +1085,30 @@
       "participants": [
         "Body Sound"
       ]
+    },
+    {
+      "artist": "Dusky",
+      "song": "It's Not Enough (feat. Janai)",
+      "recordingId": "apple_music:466731557",
+      "participants": [
+        "Janai"
+      ]
+    },
+    {
+      "artist": "Axwell",
+      "song": "I Found U (feat. Max'C) [Vocal Remode]",
+      "recordingId": "apple_music:6825720344",
+      "participants": [
+        "Max'C"
+      ]
+    },
+    {
+      "artist": "George FitzGerald",
+      "song": "I Can Tell (By the Way You Move) [Paul Woolford Remix]",
+      "recordingId": "apple_music:708579133",
+      "participants": [
+        "Paul Woolford"
+      ]
     }
   ],
   "provenance": {
@@ -514,5 +1130,17 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1303523661",
+      "apple_music:1034813726",
+      "apple_music:1666509746",
+      "apple_music:1677889325",
+      "apple_music:466731557",
+      "apple_music:6825720344",
+      "apple_music:708579133"
+    ],
+    "verifiedAt": "2026-12-15T01:05:07.265Z"
   }
 }

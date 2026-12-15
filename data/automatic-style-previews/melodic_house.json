@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "melodic_house",
-  "checkedAt": "2026-12-13T22:26:26.378Z",
+  "checkedAt": "2026-12-15T01:04:56.895Z",
   "records": [
     {
       "row": {
@@ -458,6 +458,498 @@
           "approvedInputRecordSha256": "caef2c5ef7ca69a4f98bd0aed3c141389da60ad8c8f70ba9e120b6b66d1d0ee3"
         }
       }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "CMA",
+        "song": "Lets Go!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/2d/a4/27/2da427f4-0959-2d2a-e958-63eeb6477828/mzaf_2220602540425823472.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2b/88/de/2b88de46-ce8b-f5d7-9308-21924fbdd6d4/5057917829366_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-01-01",
+        "duration_sec": "258.104",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lets-go/1415668263",
+        "source_url": "https://music.apple.com/us/album/lets-go/1415668263?i=1415668269&uo=4",
+        "recording_id": "apple_music:1415668269",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "CMA",
+        "song": "Lets Go!",
+        "recordingUrl": "https://music.apple.com/us/album/lets-go/1415668263?i=1415668269&uo=4",
+        "recordingId": "apple_music:1415668269",
+        "provider": "apple_music",
+        "appleTrackId": "1415668269",
+        "releaseTitle": "Instrumental Melodic House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/2d/a4/27/2da427f4-0959-2d2a-e958-63eeb6477828/mzaf_2220602540425823472.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lets-go/1415668263",
+        "evidenceLabel": "Apple Music · Instrumental Melodic House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1415668263",
+        "appleArtistId": "16509807",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lets-go/1415668263",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CMA"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:32.451Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/2d/a4/27/2da427f4-0959-2d2a-e958-63eeb6477828/mzaf_2220602540425823472.plus.aac.p.m4a",
+          "sha256": "b9617bbb46536f6b6f204088fd3b4e9845a8cf4ccad07f84c9d92696ca2529d5",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0288027353314604,
+          "checkedAt": "2026-12-15T01:03:32.451Z",
+          "recordingId": "apple_music:1415668269",
+          "artist": "CMA",
+          "song": "Lets Go!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/2d/a4/27/2da427f4-0959-2d2a-e958-63eeb6477828/mzaf_2220602540425823472.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "826d432b5557bf5cf58ce4ef04c65329190d4c1ff03c2aedf82224bd77c1ae10",
+          "approvedInputRecordSha256": "5bcb2d621487b18c97a28d91289eb7de4cb1e0dc99d3c02c98c34570743b8f21"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "Andhim",
+        "song": "Starz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/32/eb/89/32eb892d-7daa-44ad-03e8-d479565d0733/mzaf_12220092752831595681.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cc/67/2a/cc672aa7-b461-bd29-8aa1-0b52654deb2b/4065328131184.png/600x600bb.jpg",
+        "release_date": "2022-11-04",
+        "duration_sec": "300.976",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "source_url": "https://music.apple.com/us/album/starz/1649325664?i=1649325665&uo=4",
+        "recording_id": "apple_music:1649325665",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "Andhim",
+        "song": "Starz",
+        "recordingUrl": "https://music.apple.com/us/album/starz/1649325664?i=1649325665&uo=4",
+        "recordingId": "apple_music:1649325665",
+        "provider": "apple_music",
+        "appleTrackId": "1649325665",
+        "releaseTitle": "Starz - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/32/eb/89/32eb892d-7daa-44ad-03e8-d479565d0733/mzaf_12220092752831595681.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "evidenceLabel": "Melodic House 2025 by Physical Presents - Apple Music · Starz",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1649325664",
+        "appleArtistId": "360663648",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/starz/1649325664",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andhim"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:48.998Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/32/eb/89/32eb892d-7daa-44ad-03e8-d479565d0733/mzaf_12220092752831595681.plus.aac.p.m4a",
+          "sha256": "1402d15f452e3e4b109535887ea6db6d744179e63800bc41e9f70d69b22aae71",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0391679536705576,
+          "checkedAt": "2026-12-15T01:04:48.998Z",
+          "recordingId": "apple_music:1649325665",
+          "artist": "Andhim",
+          "song": "Starz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/32/eb/89/32eb892d-7daa-44ad-03e8-d479565d0733/mzaf_12220092752831595681.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cf024b7d0c3999cba42d6d1234618ae7bb9bd5f259ba0ceccae4129356604211",
+          "approvedInputRecordSha256": "7b71df7a9004d71cf73b14c61e71d036021f9a86e88f212ec19ba85bf656b419"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "Franky Wah",
+        "song": "I Know You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/83/22/7f/83227ff3-d167-fefc-32f0-9bd953695e9d/mzaf_13314708018961252881.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/20/7a/9d207a17-9fee-5cd1-0ddd-4241005d2a5a/190296039423.jpg/600x600bb.jpg",
+        "release_date": "2022-11-11",
+        "duration_sec": "232.131",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "source_url": "https://music.apple.com/us/album/i-know-you/1650445934?i=1650446482&uo=4",
+        "recording_id": "apple_music:1650446482",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "Franky Wah",
+        "song": "I Know You",
+        "recordingUrl": "https://music.apple.com/us/album/i-know-you/1650445934?i=1650446482&uo=4",
+        "recordingId": "apple_music:1650446482",
+        "provider": "apple_music",
+        "appleTrackId": "1650446482",
+        "releaseTitle": "I Know You - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/83/22/7f/83227ff3-d167-fefc-32f0-9bd953695e9d/mzaf_13314708018961252881.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "evidenceLabel": "Melodic House 2025 by Physical Presents - Apple Music · I Know You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1650445934",
+        "appleArtistId": "1316289895",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/i-know-you/1650445934",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Franky Wah"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:49.753Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/83/22/7f/83227ff3-d167-fefc-32f0-9bd953695e9d/mzaf_13314708018961252881.plus.aac.p.m4a",
+          "sha256": "ffe1414088bca11660611a6f8becb4d0b90bda0d213dee4abaa3f920a6954654",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.034038905664909,
+          "checkedAt": "2026-12-15T01:04:49.753Z",
+          "recordingId": "apple_music:1650446482",
+          "artist": "Franky Wah",
+          "song": "I Know You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/83/22/7f/83227ff3-d167-fefc-32f0-9bd953695e9d/mzaf_13314708018961252881.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7d0fb0c9157bb7dbbdaf049f1b31a622d83907cbbfd55625ef2fd47744a5ac8d",
+          "approvedInputRecordSha256": "eca1a1044acf6365a2b01bce941094b618d83b63cd9ebdc838a693e5c6a190e1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "Gorgon City",
+        "song": "Voodoo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/c7/20/26c72060-b0af-e542-9a50-4d29ffc3b79a/mzaf_16859599452651691602.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/2b/c2/382bc296-17e7-10ba-eacc-f06c2c5b0b90/23UMGIM08744.rgb.jpg/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "213.8",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "source_url": "https://music.apple.com/us/album/voodoo/1675352627?i=1675352628&uo=4",
+        "recording_id": "apple_music:1675352628",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "Gorgon City",
+        "song": "Voodoo",
+        "recordingUrl": "https://music.apple.com/us/album/voodoo/1675352627?i=1675352628&uo=4",
+        "recordingId": "apple_music:1675352628",
+        "provider": "apple_music",
+        "appleTrackId": "1675352628",
+        "releaseTitle": "Voodoo - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/c7/20/26c72060-b0af-e542-9a50-4d29ffc3b79a/mzaf_16859599452651691602.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "evidenceLabel": "Melodic House 2025 by Physical Presents - Apple Music · Voodoo",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1675352627",
+        "appleArtistId": "504531222",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/voodoo/1675352627",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gorgon City"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:52.984Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/c7/20/26c72060-b0af-e542-9a50-4d29ffc3b79a/mzaf_16859599452651691602.plus.aac.p.m4a",
+          "sha256": "6fa137c704ac45a56d71e87ae94bd85cba9c987f6435cd2656eeb4555ae215e0",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.013991,
+            "pcmBytes": 5298564
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.105778800665311,
+          "checkedAt": "2026-12-15T01:04:52.984Z",
+          "recordingId": "apple_music:1675352628",
+          "artist": "Gorgon City",
+          "song": "Voodoo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/c7/20/26c72060-b0af-e542-9a50-4d29ffc3b79a/mzaf_16859599452651691602.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6bcb6d2998fc4163df80eb33c4777f7b19f1e70e2f31f7eed78b15f31e9f4c07",
+          "approvedInputRecordSha256": "33f031ba0c66600f3525643368798747d605e0c032f50d62df515a1209db6564"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "KREAM",
+        "song": "Sweat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/81/a1/bb81a167-ff9a-0f71-45da-dc649c256d9a/mzaf_5826038956373273980.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a7/69/8a/a7698a9f-edf5-1368-c142-feb113e24ec7/5054197668395.jpg/600x600bb.jpg",
+        "release_date": "2023-05-19",
+        "duration_sec": "159.048",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "source_url": "https://music.apple.com/us/album/sweat/1684771514?i=1684771515&uo=4",
+        "recording_id": "apple_music:1684771515",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "KREAM",
+        "song": "Sweat",
+        "recordingUrl": "https://music.apple.com/us/album/sweat/1684771514?i=1684771515&uo=4",
+        "recordingId": "apple_music:1684771515",
+        "provider": "apple_music",
+        "appleTrackId": "1684771515",
+        "releaseTitle": "Sweat - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/81/a1/bb81a167-ff9a-0f71-45da-dc649c256d9a/mzaf_5826038956373273980.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "evidenceLabel": "Melodic House 2025 by Physical Presents - Apple Music · Sweat",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1684771514",
+        "appleArtistId": "1082901629",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sweat/1684771514",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KREAM"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:53.884Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/81/a1/bb81a167-ff9a-0f71-45da-dc649c256d9a/mzaf_5826038956373273980.plus.aac.p.m4a",
+          "sha256": "667a8275887398c54499c305d5233c32bcee4dc72301a1ff1c3173cfcc364444",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.240954039335457,
+          "checkedAt": "2026-12-15T01:04:53.884Z",
+          "recordingId": "apple_music:1684771515",
+          "artist": "KREAM",
+          "song": "Sweat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/81/a1/bb81a167-ff9a-0f71-45da-dc649c256d9a/mzaf_5826038956373273980.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e4bdfbaea19859b4d2346b2f7f31902299f98ea8ec92f5dca62bf5a32f9234c6",
+          "approvedInputRecordSha256": "610ab8387a8fb0055f9172ed32452bb60588fe53cbabba5d5018ca745c266637"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "Paul Edwards",
+        "song": "Dream of You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/7d/a9/4a7da933-de4a-edff-a034-e8c56d563cb5/mzaf_13898617090787630235.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a5/e0/14/a5e01447-2442-020e-8a89-ca911a2e7c9c/823675285431_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-10",
+        "duration_sec": "222.857",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "source_url": "https://music.apple.com/us/album/dream-of-you/1711712386?i=1711712387&uo=4",
+        "recording_id": "apple_music:1711712387",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "Paul Edwards",
+        "song": "Dream of You",
+        "recordingUrl": "https://music.apple.com/us/album/dream-of-you/1711712386?i=1711712387&uo=4",
+        "recordingId": "apple_music:1711712387",
+        "provider": "apple_music",
+        "appleTrackId": "1711712387",
+        "releaseTitle": "Dream of You - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/7d/a9/4a7da933-de4a-edff-a034-e8c56d563cb5/mzaf_13898617090787630235.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "evidenceLabel": "Melodic House 2025 by Physical Presents - Apple Music · Dream of You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1711712386",
+        "appleArtistId": "1655747096",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/dream-of-you/1711712386",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Edwards"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:56.895Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/7d/a9/4a7da933-de4a-edff-a034-e8c56d563cb5/mzaf_13898617090787630235.plus.aac.p.m4a",
+          "sha256": "9ebbf63926fb44986a7517e793e33f79301bb1d0039f4eb0eec51aa7ea8c8657",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.161826827661501,
+          "checkedAt": "2026-12-15T01:04:56.895Z",
+          "recordingId": "apple_music:1711712387",
+          "artist": "Paul Edwards",
+          "song": "Dream of You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/7d/a9/4a7da933-de4a-edff-a034-e8c56d563cb5/mzaf_13898617090787630235.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f95bdf1630f747f4548597694fb46fed4f3fc3f4934cbb413886ffb357772330",
+          "approvedInputRecordSha256": "ba4cade50a19b37487215ffc755a224b66b58c8efce2f88c9deed4d0ef5284bf"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -524,5 +1016,16 @@
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422",
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1415668269",
+      "apple_music:1649325665",
+      "apple_music:1650446482",
+      "apple_music:1675352628",
+      "apple_music:1684771515",
+      "apple_music:1711712387"
+    ],
+    "verifiedAt": "2026-12-15T01:04:56.895Z"
   }
 }

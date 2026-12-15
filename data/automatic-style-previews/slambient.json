@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "slambient",
-  "checkedAt": "2026-12-14T21:05:04.551Z",
+  "checkedAt": "2026-12-15T00:57:17.965Z",
   "records": [
     {
       "row": {
@@ -492,6 +492,1012 @@
           "approvedInputRecordSha256": "96937b7c4feda971007f40113ec571ccbc2e4cf96d81f88bfdd1a19498786bc4"
         }
       }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Dark Wish",
+        "song": "Rock Danger",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/97/5a/42975a86-f2b6-37b4-3447-d7b0e76aeb80/mzaf_8011361820349648364.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fa/54/d6fa54d2-1b5a-33ed-095f-c942a70a71c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "718.884",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "source_url": "https://music.apple.com/us/album/rock-danger/1751966535?i=1751966667&uo=4",
+        "recording_id": "apple_music:1751966667",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Dark Wish",
+        "song": "Rock Danger",
+        "recordingUrl": "https://music.apple.com/us/album/rock-danger/1751966535?i=1751966667&uo=4",
+        "recordingId": "apple_music:1751966667",
+        "provider": "apple_music",
+        "appleTrackId": "1751966667",
+        "releaseTitle": "Monsters of Darkness",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/97/5a/42975a86-f2b6-37b4-3447-d7b0e76aeb80/mzaf_8011361820349648364.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "evidenceLabel": "Publisher tags this release slambient and lists Rock Danger, 215 BPM (11:58). Dark Wish, also credited on Awaken. The second release also carries the slambient tag.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751966535",
+        "appleArtistId": "1586782932",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/rock-danger/1751966535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dark Wish"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:07.382Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/97/5a/42975a86-f2b6-37b4-3447-d7b0e76aeb80/mzaf_8011361820349648364.plus.aac.p.m4a",
+          "sha256": "c163890fb8f940ecb70fe4455222e42e5e05fb3aec6e442a6e7d4405df13bb9c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.001995,
+            "pcmBytes": 5296448
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.187927889328785,
+          "checkedAt": "2026-12-15T00:57:07.382Z",
+          "recordingId": "apple_music:1751966667",
+          "artist": "Dark Wish",
+          "song": "Rock Danger",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/97/5a/42975a86-f2b6-37b4-3447-d7b0e76aeb80/mzaf_8011361820349648364.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "518db78512d039eca30d3af9a4dc01587eb7a1078f86acf7d7049172c3c911d5",
+          "approvedInputRecordSha256": "56b0c168c548a6e9f4f2ceb0149aebf1cedd4851e6666f05895203e13813aead"
+        },
+        "corroborationUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "publisherBpm": 215
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Mental freak",
+        "song": "My Hate for Primates",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/e5/cb/81e5cb04-c15b-3e8c-f057-b1e6fa7e467a/mzaf_15455616854998732558.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/3c/7f/5b3c7fb4-3de8-74df-b44e-0cd3be7fa2e2/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-08-10",
+        "duration_sec": "612.766",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/the-paradox-of-an-existence",
+        "source_url": "https://music.apple.com/us/album/my-hate-for-primates/1759409361?i=1759409363&uo=4",
+        "recording_id": "apple_music:1759409363",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Mental freak",
+        "song": "My Hate for Primates",
+        "recordingUrl": "https://music.apple.com/us/album/my-hate-for-primates/1759409361?i=1759409363&uo=4",
+        "recordingId": "apple_music:1759409363",
+        "provider": "apple_music",
+        "appleTrackId": "1759409363",
+        "releaseTitle": "The Paradox of Existence",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/e5/cb/81e5cb04-c15b-3e8c-f057-b1e6fa7e467a/mzaf_15455616854998732558.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/the-paradox-of-an-existence",
+        "evidenceLabel": "Publisher tags this release slambient and lists My Hate For Primates, 188 BPM (10:12). Mental Freak, also credited on Efeito Cometa. The second release also carries the slambient tag.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1759409361",
+        "appleArtistId": "1695593826",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/my-hate-for-primates/1759409361",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mental freak"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:06.951Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/e5/cb/81e5cb04-c15b-3e8c-f057-b1e6fa7e467a/mzaf_15455616854998732558.plus.aac.p.m4a",
+          "sha256": "07c0d5c32041814a2abb3f53c47c8f2bfb9479517ec3aa6725a8a423d3dc4918",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.013991,
+            "pcmBytes": 5298564
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.184618477330471,
+          "checkedAt": "2026-12-15T00:57:06.951Z",
+          "recordingId": "apple_music:1759409363",
+          "artist": "Mental freak",
+          "song": "My Hate for Primates",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/e5/cb/81e5cb04-c15b-3e8c-f057-b1e6fa7e467a/mzaf_15455616854998732558.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fdc78f2cfdfc147c5147123510b789cb082ff161b48d10f3d6d39c5426e68257",
+          "approvedInputRecordSha256": "3fcd0f224e3a8e18a10131bdffd3567851cd0727338f2652e8032bbd96aebb92"
+        },
+        "corroborationUrl": "https://mandharovahh.bandcamp.com/album/efeito-cometa-single",
+        "publisherBpm": 188
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Rasibu",
+        "song": "Veneno de Dios",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/8a/6a/678a6aa7-2c22-9b17-390e-19cd93a11d88/mzaf_12050695609344614394.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/fa/f2/b5faf2bc-f508-651f-c9fe-919c1953143c/663918252291.jpg/600x600bb.jpg",
+        "release_date": "2025-05-28",
+        "duration_sec": "576.232",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/ep-qliphoth",
+        "source_url": "https://music.apple.com/us/album/veneno-de-dios/1815544817?i=1815544819&uo=4",
+        "recording_id": "apple_music:1815544819",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Rasibu",
+        "song": "Veneno de Dios",
+        "recordingUrl": "https://music.apple.com/us/album/veneno-de-dios/1815544817?i=1815544819&uo=4",
+        "recordingId": "apple_music:1815544819",
+        "provider": "apple_music",
+        "appleTrackId": "1815544819",
+        "releaseTitle": "Qliphoth",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/8a/6a/678a6aa7-2c22-9b17-390e-19cd93a11d88/mzaf_12050695609344614394.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/ep-qliphoth",
+        "evidenceLabel": "Publisher tags this release slambient and lists Veneno de Dios, 220 BPM (9:36). Rasibu, EP Qliphoth.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1815544817",
+        "appleArtistId": "1437206928",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/veneno-de-dios/1815544817",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rasibu"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:09.152Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/8a/6a/678a6aa7-2c22-9b17-390e-19cd93a11d88/mzaf_12050695609344614394.plus.aac.p.m4a",
+          "sha256": "eb3fcab78278428543dc5e7511f77860b82d859e177e8e82cecb7521a8aacb21",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1660712653317957,
+          "checkedAt": "2026-12-15T00:57:09.152Z",
+          "recordingId": "apple_music:1815544819",
+          "artist": "Rasibu",
+          "song": "Veneno de Dios",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/8a/6a/678a6aa7-2c22-9b17-390e-19cd93a11d88/mzaf_12050695609344614394.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2149a1cc57e3a1ec78726f3171614bbbbe741f9afa5528bfd58923ae258f53a3",
+          "approvedInputRecordSha256": "f16e1b1429002e0bf343f2ff613358d6b564f41d4367b339ef704468af708c4d"
+        },
+        "publisherBpm": 220
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Yetzirah",
+        "song": "Cerrado Magnético",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/5f/63/f65f635c-ab8a-f435-a6e6-78ddefb2e891/mzaf_5912026295036776886.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/87/40/ab874062-054a-b6cc-de81-5c23b528c65d/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-28",
+        "duration_sec": "341.346",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "source_url": "https://music.apple.com/us/album/cerrado-magne-tico/1829422473?i=1829422477&uo=4",
+        "recording_id": "apple_music:1829422477",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Yetzirah",
+        "song": "Cerrado Magnético",
+        "recordingUrl": "https://music.apple.com/us/album/cerrado-magne-tico/1829422473?i=1829422477&uo=4",
+        "recordingId": "apple_music:1829422477",
+        "provider": "apple_music",
+        "appleTrackId": "1829422477",
+        "releaseTitle": "Parallel Obscurity: Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/5f/63/f65f635c-ab8a-f435-a6e6-78ddefb2e891/mzaf_5912026295036776886.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "evidenceLabel": "Publisher tags this release slambient and lists Cerrado Magnético, 220 BPM (5:41). Yetzirah, independently credited on Efeito Cometa (Mandharovahh). The second release also carries the slambient tag.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1829422473",
+        "appleArtistId": "6778791988",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/cerrado-magne-tico/1829422473",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yetzirah"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:09.822Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/5f/63/f65f635c-ab8a-f435-a6e6-78ddefb2e891/mzaf_5912026295036776886.plus.aac.p.m4a",
+          "sha256": "49d518e090a8b6b275192b5334a7af5ae63023fcb377aa16c1831801b7b9e0b4",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.014875,
+            "pcmBytes": 5298720
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.151915374666996,
+          "checkedAt": "2026-12-15T00:57:09.822Z",
+          "recordingId": "apple_music:1829422477",
+          "artist": "Yetzirah",
+          "song": "Cerrado Magnético",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/5f/63/f65f635c-ab8a-f435-a6e6-78ddefb2e891/mzaf_5912026295036776886.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f30c9fce63d46b25201138c88bb463e9c75852e21ac62ba098317ef6224b8aed",
+          "approvedInputRecordSha256": "88919bc6d7eadf466b46ad247869109381112a8cfec0fd50fed98dd466ede426"
+        },
+        "corroborationUrl": "https://mandharovahh.bandcamp.com/album/efeito-cometa-single",
+        "publisherBpm": 220
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Dark Simha",
+        "song": "Dragon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/11/bc/a611bcde-980e-7ecb-0962-d72462494d1b/mzaf_12299424760492328044.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/87/40/ab874062-054a-b6cc-de81-5c23b528c65d/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-28",
+        "duration_sec": "447.26",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "source_url": "https://music.apple.com/us/album/dragon/1829422473?i=1829422478&uo=4",
+        "recording_id": "apple_music:1829422478",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Dark Simha",
+        "song": "Dragon",
+        "recordingUrl": "https://music.apple.com/us/album/dragon/1829422473?i=1829422478&uo=4",
+        "recordingId": "apple_music:1829422478",
+        "provider": "apple_music",
+        "appleTrackId": "1829422478",
+        "releaseTitle": "Parallel Obscurity: Volume 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/11/bc/a611bcde-980e-7ecb-0962-d72462494d1b/mzaf_12299424760492328044.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-1",
+        "evidenceLabel": "Publisher tags this release slambient and lists Dragon, 180 BPM (7:27). Dark Simha, also credited on Divine Nature. The second release also carries the slambient tag.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1829422473",
+        "appleArtistId": "1660965008",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/dragon/1829422473",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dark Simha"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:10.281Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/11/bc/a611bcde-980e-7ecb-0962-d72462494d1b/mzaf_12299424760492328044.plus.aac.p.m4a",
+          "sha256": "78c39b31b416f13ce6474b9bd5c2beacbfd291134f9855b1dcc505d3ba0f00a3",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.002812,
+            "pcmBytes": 5296592
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1711022380059255,
+          "checkedAt": "2026-12-15T00:57:10.281Z",
+          "recordingId": "apple_music:1829422478",
+          "artist": "Dark Simha",
+          "song": "Dragon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/11/bc/a611bcde-980e-7ecb-0962-d72462494d1b/mzaf_12299424760492328044.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a639bc9e901b7b4c811ffa8012c6dc7ea3e08f9a8259cb522b2bbe5b1dbfed5",
+          "approvedInputRecordSha256": "134a156d53aed1ddbb73b4ae9c60a21b8466145af9fb728d7a4b101b035fbb5b"
+        },
+        "corroborationUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "publisherBpm": 180
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Brain Cookie",
+        "song": "Singetail",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/89/0a/1a890a75-3b83-19e2-f853-d681ed72e345/mzaf_15799979414883389124.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/62/86/95628605-31fd-e5fb-f2f5-d5224e01dac5/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-24",
+        "duration_sec": "577.5",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "source_url": "https://music.apple.com/us/album/singetail/1872296184?i=1872296197&uo=4",
+        "recording_id": "apple_music:1872296197",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Brain Cookie",
+        "song": "Singetail",
+        "recordingUrl": "https://music.apple.com/us/album/singetail/1872296184?i=1872296197&uo=4",
+        "recordingId": "apple_music:1872296197",
+        "provider": "apple_music",
+        "appleTrackId": "1872296197",
+        "releaseTitle": "Parallel Obscurity, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/89/0a/1a890a75-3b83-19e2-f853-d681ed72e345/mzaf_15799979414883389124.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "evidenceLabel": "Publisher tags this release slambient and lists Singetail, 160 BPM (9:37). Brain Cookie, also credited on Tears among the Leaves (Lucy Forest Records). The second release also carries the slambient tag.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872296184",
+        "appleArtistId": "1493884056",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/singetail/1872296184",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Brain Cookie"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:11.949Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/89/0a/1a890a75-3b83-19e2-f853-d681ed72e345/mzaf_15799979414883389124.plus.aac.p.m4a",
+          "sha256": "d299ee2067a9a05e15a045b1178fc4906968693dee055b8cafdc12b50df6b577",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.018685,
+            "pcmBytes": 5299392
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2266423549965224,
+          "checkedAt": "2026-12-15T00:57:11.949Z",
+          "recordingId": "apple_music:1872296197",
+          "artist": "Brain Cookie",
+          "song": "Singetail",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/89/0a/1a890a75-3b83-19e2-f853-d681ed72e345/mzaf_15799979414883389124.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "99df323f190b602313fee5b3ad93c7cdf74920645054573a2e15f28f07db0656",
+          "approvedInputRecordSha256": "e2a669fef173f34bd23c7fd32971ad9a213b9cb102b5f9f3bdbd81c5c88630be"
+        },
+        "corroborationUrl": "https://lucyforestrecords.bandcamp.com/album/va-satan-roots-vol-1",
+        "publisherBpm": 160
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Distorted AtmosFear",
+        "song": "Timeless",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/65/71/46657187-b15c-e680-53d8-3e6b8f3a4383/mzaf_6659432944131390564.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/62/86/95628605-31fd-e5fb-f2f5-d5224e01dac5/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-24",
+        "duration_sec": "590.049",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "source_url": "https://music.apple.com/us/album/timeless/1872296184?i=1872296198&uo=4",
+        "recording_id": "apple_music:1872296198",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Distorted AtmosFear",
+        "song": "Timeless",
+        "recordingUrl": "https://music.apple.com/us/album/timeless/1872296184?i=1872296198&uo=4",
+        "recordingId": "apple_music:1872296198",
+        "provider": "apple_music",
+        "appleTrackId": "1872296198",
+        "releaseTitle": "Parallel Obscurity, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/65/71/46657187-b15c-e680-53d8-3e6b8f3a4383/mzaf_6659432944131390564.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "evidenceLabel": "Publisher tags this release slambient and lists Timeless, 205 BPM (9:50). Distorted AtmosFear, also credited on Devine Chaos 2. The second release also carries the slambient tag.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872296184",
+        "appleArtistId": "1629707050",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/timeless/1872296184",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Distorted AtmosFear"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:12.534Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/65/71/46657187-b15c-e680-53d8-3e6b8f3a4383/mzaf_6659432944131390564.plus.aac.p.m4a",
+          "sha256": "ca8eab0a55d00ae0c842506a8a5ddd8f39798b68dc7eab2f9057481b56341764",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.009433,
+            "pcmBytes": 5297760
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.221643697002763,
+          "checkedAt": "2026-12-15T00:57:12.534Z",
+          "recordingId": "apple_music:1872296198",
+          "artist": "Distorted AtmosFear",
+          "song": "Timeless",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/65/71/46657187-b15c-e680-53d8-3e6b8f3a4383/mzaf_6659432944131390564.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3a7978c9768f5a9a9273feffbc379676456b223ca3073ca2f308b84a4a7fff40",
+          "approvedInputRecordSha256": "0d80b48dcc05885661698b735f47447c4da0a73d782de8c5fc44b9144a37124d"
+        },
+        "corroborationUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "publisherBpm": 205
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Evil7",
+        "song": "Dark Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/3f/16/9c3f1602-d3a1-4e60-75bd-cd0e84e65bc7/mzaf_16793265771993776125.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/62/86/95628605-31fd-e5fb-f2f5-d5224e01dac5/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-24",
+        "duration_sec": "433.992",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "source_url": "https://music.apple.com/us/album/dark-love/1872296184?i=1872296199&uo=4",
+        "recording_id": "apple_music:1872296199",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Evil7",
+        "song": "Dark Love",
+        "recordingUrl": "https://music.apple.com/us/album/dark-love/1872296184?i=1872296199&uo=4",
+        "recordingId": "apple_music:1872296199",
+        "provider": "apple_music",
+        "appleTrackId": "1872296199",
+        "releaseTitle": "Parallel Obscurity, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/3f/16/9c3f1602-d3a1-4e60-75bd-cd0e84e65bc7/mzaf_16793265771993776125.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "evidenceLabel": "Publisher tags this release slambient and lists Dark Love, 207 BPM (7:13). Evil7, billed as EviL_7 and also credited on Orphicore. The second release also carries the slambient tag.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872296184",
+        "appleArtistId": "1751966662",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/dark-love/1872296184",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Evil7"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:14.015Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/3f/16/9c3f1602-d3a1-4e60-75bd-cd0e84e65bc7/mzaf_16793265771993776125.plus.aac.p.m4a",
+          "sha256": "fa5bbb33546cdb728bf2f763fbc6d23188b016ae27932aa7b804ef37407adf1b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.013605,
+            "pcmBytes": 5298496
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.25058715333394,
+          "checkedAt": "2026-12-15T00:57:14.015Z",
+          "recordingId": "apple_music:1872296199",
+          "artist": "Evil7",
+          "song": "Dark Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/3f/16/9c3f1602-d3a1-4e60-75bd-cd0e84e65bc7/mzaf_16793265771993776125.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0c1fb47f710da769e868a69b7002795a05e2cd8f336594fe88d5ba915402e25e",
+          "approvedInputRecordSha256": "f8aebd7247c7fea0f5802aed48b8aefa582f361aeab9963350c7f30404a97455"
+        },
+        "corroborationUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "publisherBpm": 207
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Umbrella",
+        "song": "Back in Black",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/e3/94/75e394b9-22fc-3f06-6874-ab1e9a07109b/mzaf_11351353371573916099.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/62/86/95628605-31fd-e5fb-f2f5-d5224e01dac5/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-24",
+        "duration_sec": "611.465",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "source_url": "https://music.apple.com/us/album/back-in-black/1872296184?i=1872296201&uo=4",
+        "recording_id": "apple_music:1872296201",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Umbrella",
+        "song": "Back in Black",
+        "recordingUrl": "https://music.apple.com/us/album/back-in-black/1872296184?i=1872296201&uo=4",
+        "recordingId": "apple_music:1872296201",
+        "provider": "apple_music",
+        "appleTrackId": "1872296201",
+        "releaseTitle": "Parallel Obscurity, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/e3/94/75e394b9-22fc-3f06-6874-ab1e9a07109b/mzaf_11351353371573916099.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/parallel-obscurity-volume-3",
+        "evidenceLabel": "Publisher tags this release slambient and lists Back In Black, 157 BPM (10:11). Umbrella, also credited on Voz Da Noite. The second release also carries the slambient tag.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1872296184",
+        "appleArtistId": "86804378",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/back-in-black/1872296184",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Umbrella"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:14.498Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/e3/94/75e394b9-22fc-3f06-6874-ab1e9a07109b/mzaf_11351353371573916099.plus.aac.p.m4a",
+          "sha256": "e8e4f6a0e7faf79e5f5dcea80261068d9cfdcea00bd713a6e0ac9573119299f6",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.015692,
+            "pcmBytes": 5298864
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2226509240009573,
+          "checkedAt": "2026-12-15T00:57:14.498Z",
+          "recordingId": "apple_music:1872296201",
+          "artist": "Umbrella",
+          "song": "Back in Black",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/e3/94/75e394b9-22fc-3f06-6874-ab1e9a07109b/mzaf_11351353371573916099.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b993378643ec03ebc4f63787e04727be1299eb6a4ba0f7d9766f1c755a310f9a",
+          "approvedInputRecordSha256": "cfdf56aa6f042d375a40bc5e956a27acdeb93507d818f50745ea91f4383af2a1"
+        },
+        "corroborationUrl": "https://horrordelic.bandcamp.com/album/monsters-of-darkness",
+        "publisherBpm": 157
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Varia",
+        "song": "Soka",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/26/64/b7266438-1e57-a99c-8b5b-d5b892cd6f40/mzaf_3810048360768975732.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/38/8d/e7388da5-9954-6ad3-5952-ba6460441cdd/663918509753.jpg/600x600bb.jpg",
+        "release_date": "2025-09-20",
+        "duration_sec": "414.545",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://lucyforestrecords.bandcamp.com/album/va-satan-roots-vol-1",
+        "source_url": "https://music.apple.com/us/album/soka/6765753613?i=6765753780&uo=4",
+        "recording_id": "apple_music:6765753780",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Varia",
+        "song": "Soka",
+        "recordingUrl": "https://music.apple.com/us/album/soka/6765753613?i=6765753780&uo=4",
+        "recordingId": "apple_music:6765753780",
+        "provider": "apple_music",
+        "appleTrackId": "6765753780",
+        "releaseTitle": "Satans Roots Vol-1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/26/64/b7266438-1e57-a99c-8b5b-d5b892cd6f40/mzaf_3810048360768975732.plus.aac.p.m4a",
+        "evidenceUrl": "https://lucyforestrecords.bandcamp.com/album/va-satan-roots-vol-1",
+        "evidenceLabel": "Publisher tags this release slambient and lists Soka, 220 BPM (6:54). Varia, also credited on Umbrae Voces (The Endless Knot). The second release also carries the slambient tag.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6765753613",
+        "appleArtistId": "341687375",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/soka/6765753613",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Varia"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:16.048Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/26/64/b7266438-1e57-a99c-8b5b-d5b892cd6f40/mzaf_3810048360768975732.plus.aac.p.m4a",
+          "sha256": "e3eae628b4cddb13aa76d3b949d67be6d4980a3e211f80cc229ea88aa481e665",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.06212626566688,
+          "checkedAt": "2026-12-15T00:57:16.048Z",
+          "recordingId": "apple_music:6765753780",
+          "artist": "Varia",
+          "song": "Soka",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/26/64/b7266438-1e57-a99c-8b5b-d5b892cd6f40/mzaf_3810048360768975732.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7d3a894f4e2bba2ad879c696475760ad53811055d491f3b5b6c18aaa49185d24",
+          "approvedInputRecordSha256": "330f6b924a32ab61ab306a09690384fa78e031de5f45a692f953ae31318d71d9"
+        },
+        "corroborationUrl": "https://theendlessknot.bandcamp.com/album/umbrae-voces",
+        "publisherBpm": 220
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Evil Scream",
+        "song": "Adrenochrome",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/6f/88/ac6f88bd-8942-a8f9-6354-2664bf692462/mzaf_2805916050953666933.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/59/3f/a2593f71-6a06-76e2-bbcd-dda0d55a07f8/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-30",
+        "duration_sec": "375.273",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/thorns-of-abyss",
+        "source_url": "https://music.apple.com/us/album/adrenochrome/1817639861?i=1817639862&uo=4",
+        "recording_id": "apple_music:1817639862",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Evil Scream",
+        "song": "Adrenochrome",
+        "recordingUrl": "https://music.apple.com/us/album/adrenochrome/1817639861?i=1817639862&uo=4",
+        "recordingId": "apple_music:1817639862",
+        "provider": "apple_music",
+        "appleTrackId": "1817639862",
+        "releaseTitle": "Thorns of the Abyss - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/6f/88/ac6f88bd-8942-a8f9-6354-2664bf692462/mzaf_2805916050953666933.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/thorns-of-abyss",
+        "evidenceLabel": "Publisher tags this release slambient and lists Adrenochrome, 220 BPM (6:15). Evil Scream, Thorns of Abyss.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817639861",
+        "appleArtistId": "1629946476",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/adrenochrome/1817639861",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Evil Scream"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:15.906Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/6f/88/ac6f88bd-8942-a8f9-6354-2664bf692462/mzaf_2805916050953666933.plus.aac.p.m4a",
+          "sha256": "ed8fe9e1a2fc292d8c75012760ce7354555f7559344c642131c5dcb09731821c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.011882,
+            "pcmBytes": 5298192
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.171498563994412,
+          "checkedAt": "2026-12-15T00:57:15.906Z",
+          "recordingId": "apple_music:1817639862",
+          "artist": "Evil Scream",
+          "song": "Adrenochrome",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/6f/88/ac6f88bd-8942-a8f9-6354-2664bf692462/mzaf_2805916050953666933.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0ad83f513c7f0cd803e25a8b9b26e7ed70c32e3abce74aadb8e7594a92c05765",
+          "approvedInputRecordSha256": "9d9e62914e63dcc7a88f2eaf31ab5ca3a88c6cfa5e70e84cd8bf7d8b59cba45a"
+        },
+        "publisherBpm": 220
+      }
+    },
+    {
+      "row": {
+        "style": "slambient",
+        "artist": "Obluda",
+        "song": "I Am All and Also You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/bc/04/cdbc0448-46de-9554-a405-c7738295842f/mzaf_2199798382046424068.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/62/07/4c620740-3ccd-352d-6a96-d7141a1a1356/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-09-27",
+        "duration_sec": "385.333",
+        "artist_genre": "slambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://horrordelic.bandcamp.com/album/melon-monster-and-the-infinite-madness",
+        "source_url": "https://music.apple.com/us/album/i-am-all-and-also-you/1840462046?i=1840462049&uo=4",
+        "recording_id": "apple_music:1840462049",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "slambient",
+        "artist": "Obluda",
+        "song": "I Am All and Also You",
+        "recordingUrl": "https://music.apple.com/us/album/i-am-all-and-also-you/1840462046?i=1840462049&uo=4",
+        "recordingId": "apple_music:1840462049",
+        "provider": "apple_music",
+        "appleTrackId": "1840462049",
+        "releaseTitle": "Melon Monster and the Infinite Madness - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/bc/04/cdbc0448-46de-9554-a405-c7738295842f/mzaf_2199798382046424068.plus.aac.p.m4a",
+        "evidenceUrl": "https://horrordelic.bandcamp.com/album/melon-monster-and-the-infinite-madness",
+        "evidenceLabel": "Publisher tags this release slambient and lists I Am All And Also You, 180 BPM (6:25). Obluda, also credited on Internal Bestiary. The second release also carries the slambient tag.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840462046",
+        "appleArtistId": "1769735812",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/i-am-all-and-also-you/1840462046",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Obluda"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:17.965Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/bc/04/cdbc0448-46de-9554-a405-c7738295842f/mzaf_2199798382046424068.plus.aac.p.m4a",
+          "sha256": "eb5953a4432d2ea70867131378833e5d3f2e91dd0f17ac8659a02bea423182b8",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.003991,
+            "pcmBytes": 5296800
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0128317566690024,
+          "checkedAt": "2026-12-15T00:57:17.965Z",
+          "recordingId": "apple_music:1840462049",
+          "artist": "Obluda",
+          "song": "I Am All and Also You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/bc/04/cdbc0448-46de-9554-a405-c7738295842f/mzaf_2199798382046424068.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c5824b43402a58a194b88fa3cec25e3c315fefc3f96fa21e75341b2ad29797d2",
+          "approvedInputRecordSha256": "610bad6f8f2e791883399dfcc29c522a605e0c57aef0f099f1d98353fdc49050"
+        },
+        "corroborationUrl": "https://theendlessknot.bandcamp.com/album/internal-bestiary",
+        "publisherBpm": 180
+      }
     }
   ],
   "identityAliases": [],
@@ -567,5 +1573,22 @@
     "audioHarnesses": [
       "d51e40fad7bd829ebe62213b9dfe256b78ce879d8a5e53307c943abb5e7d5e23"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1751966667",
+      "apple_music:1759409363",
+      "apple_music:1815544819",
+      "apple_music:1829422477",
+      "apple_music:1829422478",
+      "apple_music:1872296197",
+      "apple_music:1872296198",
+      "apple_music:1872296199",
+      "apple_music:1872296201",
+      "apple_music:6765753780",
+      "apple_music:1817639862",
+      "apple_music:1840462049"
+    ],
+    "verifiedAt": "2026-12-15T00:57:17.965Z"
   }
 }

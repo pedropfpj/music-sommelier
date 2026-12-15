@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "downtempo",
-  "checkedAt": "2026-12-13T22:28:27.012Z",
+  "checkedAt": "2026-12-15T01:06:29.072Z",
   "records": [
     {
       "row": {
@@ -452,6 +452,334 @@
           "approvedInputRecordSha256": "382061c56890f19cd6a8510bc803113b45e67c3159c58012db091866cee006c2"
         }
       }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Desert Dwellers",
+        "song": "Point of Awakening",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/1a/76/981a76a0-fc15-4bdb-0964-a4be2d144022/mzaf_822925453707237875.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6d/95/89/6d95892b-4083-d041-5872-dcad02698b0e/s05.pbwtpegk.jpg/600x600bb.jpg",
+        "release_date": "2004-02-06",
+        "duration_sec": "353.427",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/point-of-awakening/41472899",
+        "source_url": "https://music.apple.com/gb/album/point-of-awakening/41472899?i=41472462&uo=4",
+        "recording_id": "apple_music:41472462",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Desert Dwellers",
+        "song": "Point of Awakening",
+        "recordingUrl": "https://music.apple.com/gb/album/point-of-awakening/41472899?i=41472462&uo=4",
+        "recordingId": "apple_music:41472462",
+        "provider": "apple_music",
+        "appleTrackId": "41472462",
+        "releaseTitle": "Groove Closet: Downtempo Bedroom Beats from Ball of Waxx",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/1a/76/981a76a0-fc15-4bdb-0964-a4be2d144022/mzaf_822925453707237875.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/point-of-awakening/41472899",
+        "evidenceLabel": "Apple Music release: Groove Closet: Downtempo Bedroom Beats from Ball of Waxx",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "41472899",
+        "appleArtistId": "6731624",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/point-of-awakening/41472899",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Desert Dwellers"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:55:35.241Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/1a/76/981a76a0-fc15-4bdb-0964-a4be2d144022/mzaf_822925453707237875.plus.aac.p.m4a",
+          "sha256": "0eb67c56feb3db6e35bee7b97d1746046114b63b9ccf3b02879f28c2433158ed",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2024240776664032,
+          "checkedAt": "2026-12-15T00:55:35.241Z",
+          "recordingId": "apple_music:41472462",
+          "artist": "Desert Dwellers",
+          "song": "Point of Awakening",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/1a/76/981a76a0-fc15-4bdb-0964-a4be2d144022/mzaf_822925453707237875.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f8e080f1872a29f057cac0898b653412afb078eeb3d007d9db9136b8919b63eb",
+          "approvedInputRecordSha256": "c39bf352dafa44a12aa9482520c767f037a2fa9065b86513387d59e9acc6a6cf"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Kaya Project",
+        "song": "Majesty of Nature",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/51/64/f2/5164f2b0-2f64-c2cb-d016-59218a046273/mzaf_7461702775479766822.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/23/e1/a6/23e1a60d-c29b-96a6-6d78-13d5a5a3fe20/196925685696.jpg/600x600bb.jpg",
+        "release_date": "2015-11-27",
+        "duration_sec": "95.606",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/majesty-of-nature/1642559511",
+        "source_url": "https://music.apple.com/gb/album/majesty-of-nature/1642559511?i=1642561565&uo=4",
+        "recording_id": "apple_music:1642561565",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Kaya Project",
+        "song": "Majesty of Nature",
+        "recordingUrl": "https://music.apple.com/gb/album/majesty-of-nature/1642559511?i=1642561565&uo=4",
+        "recordingId": "apple_music:1642561565",
+        "provider": "apple_music",
+        "appleTrackId": "1642561565",
+        "releaseTitle": "Seb Taylor: Collected Downtempo, Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/51/64/f2/5164f2b0-2f64-c2cb-d016-59218a046273/mzaf_7461702775479766822.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/majesty-of-nature/1642559511",
+        "evidenceLabel": "Apple Music release: Seb Taylor: Collected Downtempo, Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1642559511",
+        "appleArtistId": "14327730",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/majesty-of-nature/1642559511",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kaya Project"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:12.715Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/51/64/f2/5164f2b0-2f64-c2cb-d016-59218a046273/mzaf_7461702775479766822.plus.aac.p.m4a",
+          "sha256": "b066570db02a216f7c17112272441cf89bac4e36e5c92ca2ed2a9f85dc3cfd5e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.135236267999298,
+          "checkedAt": "2026-12-15T00:56:12.715Z",
+          "recordingId": "apple_music:1642561565",
+          "artist": "Kaya Project",
+          "song": "Majesty of Nature",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/51/64/f2/5164f2b0-2f64-c2cb-d016-59218a046273/mzaf_7461702775479766822.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "068182d88ff717ad7bf2d8aa970be5bf409040481d69d5533b93d7825727fd8e",
+          "approvedInputRecordSha256": "327272d6113debbb7b3ba4bf2bd81aee22c9d1457cd3d8f26df7147feed21855"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Duncan Thornley",
+        "song": "Capricorn",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/e0/d3/19e0d33a-c499-807f-5d6f-8b1f78b1e399/mzaf_4285274505893078222.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/d1/e5/c1d1e54b-d988-38e0-6b8e-74791d1568ef/1963627049113_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-15",
+        "duration_sec": "236.192",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/capricorn/1614659634",
+        "source_url": "https://music.apple.com/us/album/capricorn/1614659634?i=1614659635&uo=4",
+        "recording_id": "apple_music:1614659635",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Duncan Thornley",
+        "song": "Capricorn",
+        "recordingUrl": "https://music.apple.com/us/album/capricorn/1614659634?i=1614659635&uo=4",
+        "recordingId": "apple_music:1614659635",
+        "provider": "apple_music",
+        "appleTrackId": "1614659635",
+        "releaseTitle": "Downtempo Chillout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/e0/d3/19e0d33a-c499-807f-5d6f-8b1f78b1e399/mzaf_4285274505893078222.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/capricorn/1614659634",
+        "evidenceLabel": "Apple Music · Downtempo Chillout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614659634",
+        "appleArtistId": "1090577834",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/capricorn/1614659634",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Duncan Thornley"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:28.825Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/e0/d3/19e0d33a-c499-807f-5d6f-8b1f78b1e399/mzaf_4285274505893078222.plus.aac.p.m4a",
+          "sha256": "fbca9b75eb30a0463e738f8bacdd5626a3b56ef73c9b4e71b940f07b370a1801",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.124712630331117,
+          "checkedAt": "2026-12-15T01:06:28.825Z",
+          "recordingId": "apple_music:1614659635",
+          "artist": "Duncan Thornley",
+          "song": "Capricorn",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/e0/d3/19e0d33a-c499-807f-5d6f-8b1f78b1e399/mzaf_4285274505893078222.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d2d71a0c05e91ad34c5c438a3c8408e7bbcb006941dcf88d602285f9b2721c5a",
+          "approvedInputRecordSha256": "a55e600dc9299489e2fc3cc529c9835fbfa44746363eb83a7fcdad5b4bf166ae"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Ben Beiny",
+        "song": "Fond Memories",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b1/99/4b/b1994b2d-68a7-1545-701c-9fae4d6ada2e/mzaf_1242144528120010948.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/d1/e5/c1d1e54b-d988-38e0-6b8e-74791d1568ef/1963627049113_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-15",
+        "duration_sec": "123.211",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fond-memories/1614659634",
+        "source_url": "https://music.apple.com/us/album/fond-memories/1614659634?i=1614659639&uo=4",
+        "recording_id": "apple_music:1614659639",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Ben Beiny",
+        "song": "Fond Memories",
+        "recordingUrl": "https://music.apple.com/us/album/fond-memories/1614659634?i=1614659639&uo=4",
+        "recordingId": "apple_music:1614659639",
+        "provider": "apple_music",
+        "appleTrackId": "1614659639",
+        "releaseTitle": "Downtempo Chillout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b1/99/4b/b1994b2d-68a7-1545-701c-9fae4d6ada2e/mzaf_1242144528120010948.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fond-memories/1614659634",
+        "evidenceLabel": "Apple Music · Downtempo Chillout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614659634",
+        "appleArtistId": "281357684",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fond-memories/1614659634",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ben Beiny"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:29.072Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b1/99/4b/b1994b2d-68a7-1545-701c-9fae4d6ada2e/mzaf_1242144528120010948.plus.aac.p.m4a",
+          "sha256": "83a8b6054c3fdeb470e8d8fc0e6d7edbce3784fdd57685faaf621032a03b8b9f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.206184683665358,
+          "checkedAt": "2026-12-15T01:06:29.072Z",
+          "recordingId": "apple_music:1614659639",
+          "artist": "Ben Beiny",
+          "song": "Fond Memories",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b1/99/4b/b1994b2d-68a7-1545-701c-9fae4d6ada2e/mzaf_1242144528120010948.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dff12048cb28bab4c00fac7ceef9a8dc79e1fd80d8bfc296cacd264431ab3eef",
+          "approvedInputRecordSha256": "8623310f5e83e3610707c5b01a5ee23028929fd5a2a0324963bdbeee350e4d58"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -517,5 +845,14 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:41472462",
+      "apple_music:1642561565",
+      "apple_music:1614659635",
+      "apple_music:1614659639"
+    ],
+    "verifiedAt": "2026-12-15T01:06:29.072Z"
   }
 }

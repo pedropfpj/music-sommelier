@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "vocal_trance",
-  "checkedAt": "2026-12-13T22:18:20.957Z",
+  "checkedAt": "2026-12-15T01:02:12.139Z",
   "records": [
     {
       "row": {
@@ -430,6 +430,662 @@
           "approvedInputRecordSha256": "9f5b5cd17a590870787464d91bbd7375773289629cb76b00155fec27ab39a84a"
         }
       }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Signum",
+        "song": "Come Around Again (Vocal Extended)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/05/1f/99/051f9956-7bb9-f2f9-f7e2-03b294f09933/mzaf_6928042072741680840.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ea/0f/91/mzi.hubckfze.tif/600x600bb.jpg",
+        "release_date": "2004-04-26",
+        "duration_sec": "518.734",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/come-around-again-vocal-extended/129778017",
+        "source_url": "https://music.apple.com/us/album/come-around-again-vocal-extended/129778017?i=129778029&uo=4",
+        "recording_id": "apple_music:129778029",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Signum",
+        "song": "Come Around Again (Vocal Extended)",
+        "recordingUrl": "https://music.apple.com/us/album/come-around-again-vocal-extended/129778017?i=129778029&uo=4",
+        "recordingId": "apple_music:129778029",
+        "provider": "apple_music",
+        "appleTrackId": "129778029",
+        "releaseTitle": "Vocal Trance Hits, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/05/1f/99/051f9956-7bb9-f2f9-f7e2-03b294f09933/mzaf_6928042072741680840.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/come-around-again-vocal-extended/129778017",
+        "evidenceLabel": "Apple Music · Vocal Trance Hits, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "129778017",
+        "appleArtistId": "79232059",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/come-around-again-vocal-extended/129778017",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Signum"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:57.231Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/05/1f/99/051f9956-7bb9-f2f9-f7e2-03b294f09933/mzaf_6928042072741680840.plus.aac.p.m4a",
+          "sha256": "f60750660bf86c487279c05dbd66db7d3129b8f26c5ca33ae1233559d04c21f9",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.161418618331262,
+          "checkedAt": "2026-12-15T01:01:57.231Z",
+          "recordingId": "apple_music:129778029",
+          "artist": "Signum",
+          "song": "Come Around Again (Vocal Extended)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/05/1f/99/051f9956-7bb9-f2f9-f7e2-03b294f09933/mzaf_6928042072741680840.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5d82e10eebe33e0807dc9a4f92649f763196d7c4c28d6734d046557347a5632a",
+          "approvedInputRecordSha256": "52ccba9f835a74c3f8dc736baadfb4bb20c77d6aaa3e232caa024a70984b6566"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Tim Hornsby",
+        "song": "Protect You (Vocal Extended)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/76/de/ea76de50-19b6-24e9-614a-34cd49fd64a9/mzaf_16949190261207357958.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ea/0f/91/mzi.hubckfze.tif/600x600bb.jpg",
+        "release_date": "2004-07-12",
+        "duration_sec": "559.601",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/protect-you-vocal-extended/129778017",
+        "source_url": "https://music.apple.com/us/album/protect-you-vocal-extended/129778017?i=129778080&uo=4",
+        "recording_id": "apple_music:129778080",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Tim Hornsby",
+        "song": "Protect You (Vocal Extended)",
+        "recordingUrl": "https://music.apple.com/us/album/protect-you-vocal-extended/129778017?i=129778080&uo=4",
+        "recordingId": "apple_music:129778080",
+        "provider": "apple_music",
+        "appleTrackId": "129778080",
+        "releaseTitle": "Vocal Trance Hits, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/76/de/ea76de50-19b6-24e9-614a-34cd49fd64a9/mzaf_16949190261207357958.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/protect-you-vocal-extended/129778017",
+        "evidenceLabel": "Apple Music · Vocal Trance Hits, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "129778017",
+        "appleArtistId": "80842748",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/protect-you-vocal-extended/129778017",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tim Hornsby"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:58.148Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/76/de/ea76de50-19b6-24e9-614a-34cd49fd64a9/mzaf_16949190261207357958.plus.aac.p.m4a",
+          "sha256": "c5cd999b6f9ff589066e4db7338c205680c935dffeb6b3ffec21cb8a15fc379c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2247193039971656,
+          "checkedAt": "2026-12-15T01:01:58.148Z",
+          "recordingId": "apple_music:129778080",
+          "artist": "Tim Hornsby",
+          "song": "Protect You (Vocal Extended)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/76/de/ea76de50-19b6-24e9-614a-34cd49fd64a9/mzaf_16949190261207357958.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38dd32e5fc8a3c17aa8b41e61322a492552bf82afad7df71491d180b8238b445",
+          "approvedInputRecordSha256": "5e3b92109f384ce357f28a2e7372161c5059e88a710cadce11dbb1c9cbb10a24"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "OceanLab",
+        "song": "Clear Blue Water",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/bc/d4/9cbcd4a7-8883-4f3d-278d-7d4dc3cb34b6/mzaf_2997548986477812003.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/55/96/2d/mzi.ujterwqy.jpg/600x600bb.jpg",
+        "release_date": "2008-12-09",
+        "duration_sec": "470.64",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/clear-blue-water/296497181",
+        "source_url": "https://music.apple.com/us/album/clear-blue-water/296497181?i=296497253&uo=4",
+        "recording_id": "apple_music:296497253",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "OceanLab",
+        "song": "Clear Blue Water",
+        "recordingUrl": "https://music.apple.com/us/album/clear-blue-water/296497181?i=296497253&uo=4",
+        "recordingId": "apple_music:296497253",
+        "provider": "apple_music",
+        "appleTrackId": "296497253",
+        "releaseTitle": "The Best of Anjunabeats Vocal Trance, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/bc/d4/9cbcd4a7-8883-4f3d-278d-7d4dc3cb34b6/mzaf_2997548986477812003.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/clear-blue-water/296497181",
+        "evidenceLabel": "Apple Music · The Best of Anjunabeats Vocal Trance, Vol. 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "296497181",
+        "appleArtistId": "18214657",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/clear-blue-water/296497181",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "OceanLab"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:59.787Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/bc/d4/9cbcd4a7-8883-4f3d-278d-7d4dc3cb34b6/mzaf_2997548986477812003.plus.aac.p.m4a",
+          "sha256": "bd1da1d59d04b6372fd8504c7ae5b47a9b4fac7457e25fb7a492b5d829958ea1",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.154146009665422,
+          "checkedAt": "2026-12-15T01:01:59.787Z",
+          "recordingId": "apple_music:296497253",
+          "artist": "OceanLab",
+          "song": "Clear Blue Water",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/bc/d4/9cbcd4a7-8883-4f3d-278d-7d4dc3cb34b6/mzaf_2997548986477812003.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4c7765450be1fb490a20f1c98ca2dde1b3bf6741dad2ce92c8d0f61b8909f6d5",
+          "approvedInputRecordSha256": "9f936363be9235c286c6153d406fcb9e4e678a478d4b484d0afce9489024ad5a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Ana Criado",
+        "song": "In a Thousand Skies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/d0/fe/1cd0feeb-ef8d-a893-8828-16afe0334150/mzaf_17697187636528819061.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/db/b4/57/dbb4578b-2dd9-cb72-f99d-d6bdfc921213/8718857502975.png/600x600bb.jpg",
+        "release_date": "2018-11-30",
+        "duration_sec": "189.565",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-a-thousand-skies/1449771195",
+        "source_url": "https://music.apple.com/us/album/in-a-thousand-skies/1449771195?i=1449771196&uo=4",
+        "recording_id": "apple_music:1449771196",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Ana Criado",
+        "song": "In a Thousand Skies",
+        "recordingUrl": "https://music.apple.com/us/album/in-a-thousand-skies/1449771195?i=1449771196&uo=4",
+        "recordingId": "apple_music:1449771196",
+        "provider": "apple_music",
+        "appleTrackId": "1449771196",
+        "releaseTitle": "Female Vocal Trance 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/d0/fe/1cd0feeb-ef8d-a893-8828-16afe0334150/mzaf_17697187636528819061.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-a-thousand-skies/1449771195",
+        "evidenceLabel": "Apple Music · Female Vocal Trance 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1449771195",
+        "appleArtistId": "316847888",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/in-a-thousand-skies/1449771195",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ana Criado"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:06.467Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/d0/fe/1cd0feeb-ef8d-a893-8828-16afe0334150/mzaf_17697187636528819061.plus.aac.p.m4a",
+          "sha256": "2b379931ca8c5ced079f96d0cf8b74a53930eeaf217c5bf20fc588deebd9d645",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.180434786335008,
+          "checkedAt": "2026-12-15T01:02:06.467Z",
+          "recordingId": "apple_music:1449771196",
+          "artist": "Ana Criado",
+          "song": "In a Thousand Skies",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1c/d0/fe/1cd0feeb-ef8d-a893-8828-16afe0334150/mzaf_17697187636528819061.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ddb834addbfbc47db4aee54a972718ce633c8246155109793b8c6d39a0ea1273",
+          "approvedInputRecordSha256": "8b7078dc7e9245058d60411926fd483aca5aa80de97004f4dad606126cbc9a18"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Alex Ender",
+        "song": "Right Back",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/25/26/b1/2526b1f1-7744-d222-efdb-9a6538d49ba2/mzaf_561030413843655947.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/db/b4/57/dbb4578b-2dd9-cb72-f99d-d6bdfc921213/8718857502975.png/600x600bb.jpg",
+        "release_date": "2019-02-01",
+        "duration_sec": "224.026",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/right-back/1449771195",
+        "source_url": "https://music.apple.com/us/album/right-back/1449771195?i=1449771200&uo=4",
+        "recording_id": "apple_music:1449771200",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Alex Ender",
+        "song": "Right Back",
+        "recordingUrl": "https://music.apple.com/us/album/right-back/1449771195?i=1449771200&uo=4",
+        "recordingId": "apple_music:1449771200",
+        "provider": "apple_music",
+        "appleTrackId": "1449771200",
+        "releaseTitle": "Female Vocal Trance 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/25/26/b1/2526b1f1-7744-d222-efdb-9a6538d49ba2/mzaf_561030413843655947.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/right-back/1449771195",
+        "evidenceLabel": "Apple Music · Female Vocal Trance 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1449771195",
+        "appleArtistId": "624018974",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/right-back/1449771195",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alex Ender"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:07.089Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/25/26/b1/2526b1f1-7744-d222-efdb-9a6538d49ba2/mzaf_561030413843655947.plus.aac.p.m4a",
+          "sha256": "7ebbb0dc63882308cf7ef84cfba19b3a06b2d08841b5c394aa2a7c513f73f223",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.034279238666608,
+          "checkedAt": "2026-12-15T01:02:07.089Z",
+          "recordingId": "apple_music:1449771200",
+          "artist": "Alex Ender",
+          "song": "Right Back",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/25/26/b1/2526b1f1-7744-d222-efdb-9a6538d49ba2/mzaf_561030413843655947.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "710ffe5d0e5e0e3890890f4673b5ec4d503a37eca19c533b3de27d938059723f",
+          "approvedInputRecordSha256": "a6750081616ef5d63d2fcc104f015b26d615e0bc622278bd38eaabb2be230e9f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Trance Nature Alliance",
+        "song": "Out of Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c6/f6/05/c6f60577-c56c-dd61-16a8-2f572999169c/mzaf_12656738399352994424.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f8/b2/20/f8b22028-8f93-e08c-3112-df94aa6bc936/cover_10134369.jpg/600x600bb.jpg",
+        "release_date": "2021-02-27",
+        "duration_sec": "276.064",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/out-of-mind/1691496141",
+        "source_url": "https://music.apple.com/us/album/out-of-mind/1691496141?i=1691496154&uo=4",
+        "recording_id": "apple_music:1691496154",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Trance Nature Alliance",
+        "song": "Out of Mind",
+        "recordingUrl": "https://music.apple.com/us/album/out-of-mind/1691496141?i=1691496154&uo=4",
+        "recordingId": "apple_music:1691496154",
+        "provider": "apple_music",
+        "appleTrackId": "1691496154",
+        "releaseTitle": "Vocal Trance: London",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c6/f6/05/c6f60577-c56c-dd61-16a8-2f572999169c/mzaf_12656738399352994424.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/out-of-mind/1691496141",
+        "evidenceLabel": "Apple Music · Vocal Trance: London",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1691496141",
+        "appleArtistId": "615266490",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/out-of-mind/1691496141",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Trance Nature Alliance"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:09.436Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c6/f6/05/c6f60577-c56c-dd61-16a8-2f572999169c/mzaf_12656738399352994424.plus.aac.p.m4a",
+          "sha256": "f92193f556c78784e33dbdae600729e25412742bb26e2a0834775028714be3dd",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.15912131466603,
+          "checkedAt": "2026-12-15T01:02:09.436Z",
+          "recordingId": "apple_music:1691496154",
+          "artist": "Trance Nature Alliance",
+          "song": "Out of Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c6/f6/05/c6f60577-c56c-dd61-16a8-2f572999169c/mzaf_12656738399352994424.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "110707f12b04ffa0607c7b376baac1885ab2bf0fda5028cdfb6c1297b7b62a91",
+          "approvedInputRecordSha256": "3358e3231fbad73a21a9cc972f694808700e40225c53fd5adcbb6e4a2e7d7139"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Ronoakey",
+        "song": "Firestorm of Rage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/ed/80/7aed8061-2ea6-868d-4f31-a18fe8d0ba9a/mzaf_17562187889367427276.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f8/b2/20/f8b22028-8f93-e08c-3112-df94aa6bc936/cover_10134369.jpg/600x600bb.jpg",
+        "release_date": "2014-06-30",
+        "duration_sec": "375.111",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/firestorm-of-rage/1691496141",
+        "source_url": "https://music.apple.com/us/album/firestorm-of-rage/1691496141?i=1691496165&uo=4",
+        "recording_id": "apple_music:1691496165",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Ronoakey",
+        "song": "Firestorm of Rage",
+        "recordingUrl": "https://music.apple.com/us/album/firestorm-of-rage/1691496141?i=1691496165&uo=4",
+        "recordingId": "apple_music:1691496165",
+        "provider": "apple_music",
+        "appleTrackId": "1691496165",
+        "releaseTitle": "Vocal Trance: London",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/ed/80/7aed8061-2ea6-868d-4f31-a18fe8d0ba9a/mzaf_17562187889367427276.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/firestorm-of-rage/1691496141",
+        "evidenceLabel": "Apple Music · Vocal Trance: London",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1691496141",
+        "appleArtistId": "644354479",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/firestorm-of-rage/1691496141",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ronoakey"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:10.654Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/ed/80/7aed8061-2ea6-868d-4f31-a18fe8d0ba9a/mzaf_17562187889367427276.plus.aac.p.m4a",
+          "sha256": "219647140549fe916d59c202861c61ede89e543db82931d226746dc9437a983e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1004545699984174,
+          "checkedAt": "2026-12-15T01:02:10.654Z",
+          "recordingId": "apple_music:1691496165",
+          "artist": "Ronoakey",
+          "song": "Firestorm of Rage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/ed/80/7aed8061-2ea6-868d-4f31-a18fe8d0ba9a/mzaf_17562187889367427276.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3765fd18386b70331d209b3e0f3cd6d9f663aa09a3deff8302a1483db702badb",
+          "approvedInputRecordSha256": "343bb76cf5fcd96507195aaf22e8adc09cc6f6c85356cd9d59ad4e8199cc574d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "ElectroDoc",
+        "song": "Dreamweaver’s Anthem",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/3b/64/073b6447-2b7a-7fe9-d937-e4e02d56accc/mzaf_16055797439870806604.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/d4/02/97d40221-af51-e33a-4153-fba9ad94bd7e/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-08",
+        "duration_sec": "239.96",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamweavers-anthem/1869348018",
+        "source_url": "https://music.apple.com/us/album/dreamweavers-anthem/1869348018?i=1869348019&uo=4",
+        "recording_id": "apple_music:1869348019",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "ElectroDoc",
+        "song": "Dreamweaver’s Anthem",
+        "recordingUrl": "https://music.apple.com/us/album/dreamweavers-anthem/1869348018?i=1869348019&uo=4",
+        "recordingId": "apple_music:1869348019",
+        "provider": "apple_music",
+        "appleTrackId": "1869348019",
+        "releaseTitle": "Vocal Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/3b/64/073b6447-2b7a-7fe9-d937-e4e02d56accc/mzaf_16055797439870806604.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamweavers-anthem/1869348018",
+        "evidenceLabel": "Apple Music · Vocal Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1869348018",
+        "appleArtistId": "1865027774",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/dreamweavers-anthem/1869348018",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ElectroDoc"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:12.139Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/3b/64/073b6447-2b7a-7fe9-d937-e4e02d56accc/mzaf_16055797439870806604.plus.aac.p.m4a",
+          "sha256": "355784c9a268c3b20462d761f778fc2dc90c5df933d0126f778a9c066c258f29",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.015692,
+            "pcmBytes": 5298864
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0492062326666187,
+          "checkedAt": "2026-12-15T01:02:12.139Z",
+          "recordingId": "apple_music:1869348019",
+          "artist": "ElectroDoc",
+          "song": "Dreamweaver’s Anthem",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/3b/64/073b6447-2b7a-7fe9-d937-e4e02d56accc/mzaf_16055797439870806604.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45ce4703cde5d92c1a86ee80b344ee34981291540c3d9b54610d0382dc6fec5e",
+          "approvedInputRecordSha256": "e12b61e944e6691a5254562a029c00b5e171347f0f2ecf687d2c139a96f77cc0"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -498,5 +1154,18 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:129778029",
+      "apple_music:129778080",
+      "apple_music:296497253",
+      "apple_music:1449771196",
+      "apple_music:1449771200",
+      "apple_music:1691496154",
+      "apple_music:1691496165",
+      "apple_music:1869348019"
+    ],
+    "verifiedAt": "2026-12-15T01:02:12.139Z"
   }
 }

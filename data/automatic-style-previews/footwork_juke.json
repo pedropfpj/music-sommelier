@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "footwork_juke",
-  "checkedAt": "2026-12-13T22:19:07.140Z",
+  "checkedAt": "2026-12-15T01:01:33.499Z",
   "records": [
     {
       "row": {
@@ -456,6 +456,826 @@
           "approvedInputRecordSha256": "1861dec23d2272019e262d544b5286e8bda99252a014015dd9d98d0dc3abe962"
         }
       }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Slugo",
+        "song": "Ghetto House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/17/c5/e9/17c5e964-7360-937f-06b4-cd5ec9ca21e6/mzaf_16480715247063436877.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/04/6b/d8/046bd875-cc4e-ec46-6304-37cc9a4518ba/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-06-17",
+        "duration_sec": "129.573",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ghetto-house/1667187868",
+        "source_url": "https://music.apple.com/us/album/ghetto-house/1667187868?i=1667187875&uo=4",
+        "recording_id": "apple_music:1667187875",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Slugo",
+        "song": "Ghetto House",
+        "recordingUrl": "https://music.apple.com/us/album/ghetto-house/1667187868?i=1667187875&uo=4",
+        "recordingId": "apple_music:1667187875",
+        "provider": "apple_music",
+        "appleTrackId": "1667187875",
+        "releaseTitle": "Juke-A-Matic Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/17/c5/e9/17c5e964-7360-937f-06b4-cd5ec9ca21e6/mzaf_16480715247063436877.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ghetto-house/1667187868",
+        "evidenceLabel": "Apple Music · Juke-A-Matic Vol. 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1667187868",
+        "appleArtistId": "75646365",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ghetto-house/1667187868",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Slugo"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:55:07.193Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/17/c5/e9/17c5e964-7360-937f-06b4-cd5ec9ca21e6/mzaf_16480715247063436877.plus.aac.p.m4a",
+          "sha256": "feb879a9d9722f03f84f6542e194b634cad339fbebdb3c8924899a835d6f6380",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.064772072665,
+          "checkedAt": "2026-12-15T00:55:07.193Z",
+          "recordingId": "apple_music:1667187875",
+          "artist": "DJ Slugo",
+          "song": "Ghetto House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/17/c5/e9/17c5e964-7360-937f-06b4-cd5ec9ca21e6/mzaf_16480715247063436877.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9384e394ec6f1a19b62794da5d0bccaba9566afb94fc39f362ec5d55b58593e3",
+          "approvedInputRecordSha256": "e3224ed146b940a961afae6b8b030245f008bb59cd4e21719a2eb67d5c6d4546"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Nate",
+        "song": "Ima Dog",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/0d/5a/1c0d5abd-f65e-b1a6-4501-55ca07f95cad/mzaf_16908525073333561362.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3f/ce/aa/3fceaab9-7003-fef8-466d-7ab98f7266c8/17916.jpg/600x600bb.jpg",
+        "release_date": "2010-12-06",
+        "duration_sec": "174.84",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ima-dog/687501131",
+        "source_url": "https://music.apple.com/us/album/ima-dog/687501131?i=687501457&uo=4",
+        "recording_id": "apple_music:687501457",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Nate",
+        "song": "Ima Dog",
+        "recordingUrl": "https://music.apple.com/us/album/ima-dog/687501131?i=687501457&uo=4",
+        "recordingId": "apple_music:687501457",
+        "provider": "apple_music",
+        "appleTrackId": "687501457",
+        "releaseTitle": "Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/0d/5a/1c0d5abd-f65e-b1a6-4501-55ca07f95cad/mzaf_16908525073333561362.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ima-dog/687501131",
+        "evidenceLabel": "Apple Music release: Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "687501131",
+        "appleArtistId": "383864395",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ima-dog/687501131",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Nate"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:55:40.987Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/0d/5a/1c0d5abd-f65e-b1a6-4501-55ca07f95cad/mzaf_16908525073333561362.plus.aac.p.m4a",
+          "sha256": "29408a29f5b6fb5c8f4c09b791a42bb8f5a80a7ef713c4bc3f1bde806ae2318b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.238273561666393,
+          "checkedAt": "2026-12-15T00:55:40.987Z",
+          "recordingId": "apple_music:687501457",
+          "artist": "DJ Nate",
+          "song": "Ima Dog",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/0d/5a/1c0d5abd-f65e-b1a6-4501-55ca07f95cad/mzaf_16908525073333561362.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7e74d78d1ff796270f680197292811ed5f3c55b559d544b7638158afbb4675b5",
+          "approvedInputRecordSha256": "40681afe583c348ba292b28847222a517f655718cbf14ae6b27f2bfa93a4a766"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Tha Pope",
+        "song": "Jungle Juke",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/bb/4d/fbbb4d45-1d31-3c20-3f93-cc88e25af72e/mzaf_417972612196765081.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3f/ce/aa/3fceaab9-7003-fef8-466d-7ab98f7266c8/17916.jpg/600x600bb.jpg",
+        "release_date": "2010-12-06",
+        "duration_sec": "120.307",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jungle-juke/687501131",
+        "source_url": "https://music.apple.com/us/album/jungle-juke/687501131?i=687501148&uo=4",
+        "recording_id": "apple_music:687501148",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Tha Pope",
+        "song": "Jungle Juke",
+        "recordingUrl": "https://music.apple.com/us/album/jungle-juke/687501131?i=687501148&uo=4",
+        "recordingId": "apple_music:687501148",
+        "provider": "apple_music",
+        "appleTrackId": "687501148",
+        "releaseTitle": "Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/bb/4d/fbbb4d45-1d31-3c20-3f93-cc88e25af72e/mzaf_417972612196765081.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jungle-juke/687501131",
+        "evidenceLabel": "Apple Music · Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "687501131",
+        "appleArtistId": "290198491",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/jungle-juke/687501131",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tha Pope"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:06.396Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/bb/4d/fbbb4d45-1d31-3c20-3f93-cc88e25af72e/mzaf_417972612196765081.plus.aac.p.m4a",
+          "sha256": "e97d4949ec4b5c5b804862ef13859fd2c0834b126bc1f41d1b7242a726bff053",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.238061265995363,
+          "checkedAt": "2026-12-15T00:58:06.396Z",
+          "recordingId": "apple_music:687501148",
+          "artist": "Tha Pope",
+          "song": "Jungle Juke",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/bb/4d/fbbb4d45-1d31-3c20-3f93-cc88e25af72e/mzaf_417972612196765081.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "30470d34cb6935cbf4a37a99222544a9cd09d5217cf0402b7a8fd96e6007d7d0",
+          "approvedInputRecordSha256": "bf0d66aef3e53229da9c1b89fc24fca61c9340043c13cf6e66c62a8fe47fdeb4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJPJMADEDISTRACK",
+        "song": "TRAFFIC RED LIGHT JUKE",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f5/63/3f/f5633f6a-1e95-d625-2a52-77790b24b152/mzaf_13813990557773711206.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/61/9d/93619d83-e3ab-4dc8-db3f-50ba8109c4f6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-01-10",
+        "duration_sec": "277.055",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/traffic-red-light-juke/1548573530",
+        "source_url": "https://music.apple.com/us/album/traffic-red-light-juke/1548573530?i=1548573532&uo=4",
+        "recording_id": "apple_music:1548573532",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJPJMADEDISTRACK",
+        "song": "TRAFFIC RED LIGHT JUKE",
+        "recordingUrl": "https://music.apple.com/us/album/traffic-red-light-juke/1548573530?i=1548573532&uo=4",
+        "recordingId": "apple_music:1548573532",
+        "provider": "apple_music",
+        "appleTrackId": "1548573532",
+        "releaseTitle": "TRAFFIC RED LIGHT JUKE - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f5/63/3f/f5633f6a-1e95-d625-2a52-77790b24b152/mzaf_13813990557773711206.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/traffic-red-light-juke/1548573530",
+        "evidenceLabel": "Apple Music · TRAFFIC RED LIGHT JUKE - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1548573530",
+        "appleArtistId": "1543814721",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/traffic-red-light-juke/1548573530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJPJMADEDISTRACK"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:08.781Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f5/63/3f/f5633f6a-1e95-d625-2a52-77790b24b152/mzaf_13813990557773711206.plus.aac.p.m4a",
+          "sha256": "32339101ec95fb1833303c8430981c4198d37a6e423b68c22ac210e5c5d8e42b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.230595986005099,
+          "checkedAt": "2026-12-15T00:58:08.781Z",
+          "recordingId": "apple_music:1548573532",
+          "artist": "DJPJMADEDISTRACK",
+          "song": "TRAFFIC RED LIGHT JUKE",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f5/63/3f/f5633f6a-1e95-d625-2a52-77790b24b152/mzaf_13813990557773711206.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e783aba4d7053ba5b83f6545f50c2a68eae9003a639d6e0daf8041f7c016f8c1",
+          "approvedInputRecordSha256": "35aec128efe61cc76b16d0978697923fa9c80bb2de8716e9ec87540121c8a087"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "The Crack Capone DJ Roc",
+        "song": "Juke Me From the Back",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/95/f6/f395f69a-9222-cb16-bb60-b340b3416359/mzaf_1300926586929182905.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/24/4b/b3/244bb3ac-f3fc-6e25-e535-34c65ec519cf/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-10-21",
+        "duration_sec": "146.129",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/juke-me-from-the-back/1651053628",
+        "source_url": "https://music.apple.com/us/album/juke-me-from-the-back/1651053628?i=1651053629&uo=4",
+        "recording_id": "apple_music:1651053629",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "The Crack Capone DJ Roc",
+        "song": "Juke Me From the Back",
+        "recordingUrl": "https://music.apple.com/us/album/juke-me-from-the-back/1651053628?i=1651053629&uo=4",
+        "recordingId": "apple_music:1651053629",
+        "provider": "apple_music",
+        "appleTrackId": "1651053629",
+        "releaseTitle": "Juke Me From the Back - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/95/f6/f395f69a-9222-cb16-bb60-b340b3416359/mzaf_1300926586929182905.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/juke-me-from-the-back/1651053628",
+        "evidenceLabel": "Apple Music · Juke Me From the Back - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1651053628",
+        "appleArtistId": "1482988258",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/juke-me-from-the-back/1651053628",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Crack Capone DJ Roc"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:08.271Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/95/f6/f395f69a-9222-cb16-bb60-b340b3416359/mzaf_1300926586929182905.plus.aac.p.m4a",
+          "sha256": "24bd1d317608f94227cf82f8efbd5fff0d8f9e2555ed3296179475978a1b3289",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2347039803362843,
+          "checkedAt": "2026-12-15T00:58:08.271Z",
+          "recordingId": "apple_music:1651053629",
+          "artist": "The Crack Capone DJ Roc",
+          "song": "Juke Me From the Back",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/95/f6/f395f69a-9222-cb16-bb60-b340b3416359/mzaf_1300926586929182905.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f9aaad57fb2b9709809c58245cc20e7e73000c01ca558350cda3894ea8d5d3d1",
+          "approvedInputRecordSha256": "6aa2fafcf0d60b7ba8d252d39bf8b5ae4c78b75d0f563419ab831de9ccbb193a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Traxman",
+        "song": "Pacman Juke",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/a7/75/b0a77569-f059-9672-c8d8-6ccfeac1aef5/mzaf_10861536652435554179.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/6e/00/a26e003e-3643-43ed-9003-0cc841d26378/3661585700401.png/600x600bb.jpg",
+        "release_date": "2011-02-22",
+        "duration_sec": "223.742",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pacman-juke/1745586939",
+        "source_url": "https://music.apple.com/us/album/pacman-juke/1745586939?i=1745586940&uo=4",
+        "recording_id": "apple_music:1745586940",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Traxman",
+        "song": "Pacman Juke",
+        "recordingUrl": "https://music.apple.com/us/album/pacman-juke/1745586939?i=1745586940&uo=4",
+        "recordingId": "apple_music:1745586940",
+        "provider": "apple_music",
+        "appleTrackId": "1745586940",
+        "releaseTitle": "Pacman Juke - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/a7/75/b0a77569-f059-9672-c8d8-6ccfeac1aef5/mzaf_10861536652435554179.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pacman-juke/1745586939",
+        "evidenceLabel": "Apple Music · Pacman Juke - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1745586939",
+        "appleArtistId": "167622681",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/pacman-juke/1745586939",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Traxman"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:10.181Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/a7/75/b0a77569-f059-9672-c8d8-6ccfeac1aef5/mzaf_10861536652435554179.plus.aac.p.m4a",
+          "sha256": "74e1a1d4e1ea61af26959ed7a962a203f3d2acf4a5a248573ff09989bb684d35",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1775296060017824,
+          "checkedAt": "2026-12-15T00:58:10.181Z",
+          "recordingId": "apple_music:1745586940",
+          "artist": "Traxman",
+          "song": "Pacman Juke",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/a7/75/b0a77569-f059-9672-c8d8-6ccfeac1aef5/mzaf_10861536652435554179.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e1f66da667668b23b8c271f934875996ec0018cdb451c8540cd3a9827bc6e83b",
+          "approvedInputRecordSha256": "96eb570318408ad510896641aae5ed1d7ad88742bd2c10f4fb358d22706b440b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Elmoe",
+        "song": "Whea Yo Ghost At, Whea Yo Dead Man",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/ed/60/87ed60ee-b468-85b7-9d63-5a674468b222/mzaf_761040974373233185.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3f/ce/aa/3fceaab9-7003-fef8-466d-7ab98f7266c8/17916.jpg/600x600bb.jpg",
+        "release_date": "2010-12-06",
+        "duration_sec": "149.16",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/whea-yo-ghost-at-whea-yo-dead-man/687501131",
+        "source_url": "https://music.apple.com/us/album/whea-yo-ghost-at-whea-yo-dead-man/687501131?i=687501142&uo=4",
+        "recording_id": "apple_music:687501142",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Elmoe",
+        "song": "Whea Yo Ghost At, Whea Yo Dead Man",
+        "recordingUrl": "https://music.apple.com/us/album/whea-yo-ghost-at-whea-yo-dead-man/687501131?i=687501142&uo=4",
+        "recordingId": "apple_music:687501142",
+        "provider": "apple_music",
+        "appleTrackId": "687501142",
+        "releaseTitle": "Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/ed/60/87ed60ee-b468-85b7-9d63-5a674468b222/mzaf_761040974373233185.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/whea-yo-ghost-at-whea-yo-dead-man/687501131",
+        "evidenceLabel": "Apple Music · Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "687501131",
+        "appleArtistId": "404956978",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/whea-yo-ghost-at-whea-yo-dead-man/687501131",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Elmoe"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:30.074Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/ed/60/87ed60ee-b468-85b7-9d63-5a674468b222/mzaf_761040974373233185.plus.aac.p.m4a",
+          "sha256": "a77cdca3a6d93a46bd00b623d4e45b94d91341f66060030ff7bb4609531c6966",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1932591430034267,
+          "checkedAt": "2026-12-15T00:58:30.074Z",
+          "recordingId": "apple_music:687501142",
+          "artist": "DJ Elmoe",
+          "song": "Whea Yo Ghost At, Whea Yo Dead Man",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/ed/60/87ed60ee-b468-85b7-9d63-5a674468b222/mzaf_761040974373233185.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dde60d7aa8c1df9df30270738affd9c798a49c8fd5d4f3ff303dd188f56331cd",
+          "approvedInputRecordSha256": "d27a9d3240fc1fc9d148a72d56f38245d65c450e18c6690d2fd1b43484af040a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "DJ Roc",
+        "song": "F**k Dat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/6a/3a/ea6a3a8a-2961-49e6-ffa8-2029851913f5/mzaf_13079300368506701169.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3f/ce/aa/3fceaab9-7003-fef8-466d-7ab98f7266c8/17916.jpg/600x600bb.jpg",
+        "release_date": "2010-12-06",
+        "duration_sec": "133.08",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/f-k-dat/687501131",
+        "source_url": "https://music.apple.com/us/album/f-k-dat/687501131?i=687501333&uo=4",
+        "recording_id": "apple_music:687501333",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "DJ Roc",
+        "song": "F**k Dat",
+        "recordingUrl": "https://music.apple.com/us/album/f-k-dat/687501131?i=687501333&uo=4",
+        "recordingId": "apple_music:687501333",
+        "provider": "apple_music",
+        "appleTrackId": "687501333",
+        "releaseTitle": "Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/6a/3a/ea6a3a8a-2961-49e6-ffa8-2029851913f5/mzaf_13079300368506701169.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/f-k-dat/687501131",
+        "evidenceLabel": "Apple Music · Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "687501131",
+        "appleArtistId": "687501334",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/f-k-dat/687501131",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Roc"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:31.040Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/6a/3a/ea6a3a8a-2961-49e6-ffa8-2029851913f5/mzaf_13079300368506701169.plus.aac.p.m4a",
+          "sha256": "ffaf9d9bc71720eb88e31e95e3b144ca9882b18245fac2f597a3701210ba2f3a",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2208988976625865,
+          "checkedAt": "2026-12-15T00:58:31.040Z",
+          "recordingId": "apple_music:687501333",
+          "artist": "DJ Roc",
+          "song": "F**k Dat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/6a/3a/ea6a3a8a-2961-49e6-ffa8-2029851913f5/mzaf_13079300368506701169.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "acd194bd94a831106adc427f68fe6798ae66badaa74615c0c286a1308402aa77",
+          "approvedInputRecordSha256": "9696957e071c705ffcd9c7ea3faccf6ebd092d40fc2862ad41d88e5698e8ec95"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "RP Boo",
+        "song": "Total Darkness",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/e6/17/bce617cd-6537-a649-f02c-4b1ec7980857/mzaf_36691719072099746.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3f/ce/aa/3fceaab9-7003-fef8-466d-7ab98f7266c8/17916.jpg/600x600bb.jpg",
+        "release_date": "2010-12-06",
+        "duration_sec": "236.893",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/total-darkness/687501131",
+        "source_url": "https://music.apple.com/us/album/total-darkness/687501131?i=687501337&uo=4",
+        "recording_id": "apple_music:687501337",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "RP Boo",
+        "song": "Total Darkness",
+        "recordingUrl": "https://music.apple.com/us/album/total-darkness/687501131?i=687501337&uo=4",
+        "recordingId": "apple_music:687501337",
+        "provider": "apple_music",
+        "appleTrackId": "687501337",
+        "releaseTitle": "Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/e6/17/bce617cd-6537-a649-f02c-4b1ec7980857/mzaf_36691719072099746.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/total-darkness/687501131",
+        "evidenceLabel": "Apple Music · Bangs & Works, Vol. 1 (A Chicago Footwork Compilation)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "687501131",
+        "appleArtistId": "404956999",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/total-darkness/687501131",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "RP Boo"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:31.815Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/e6/17/bce617cd-6537-a649-f02c-4b1ec7980857/mzaf_36691719072099746.plus.aac.p.m4a",
+          "sha256": "850de9ba9331644cabddbddac652aedbf2c4ca7677b5b622fdfdb390babae8fa",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2277806306654764,
+          "checkedAt": "2026-12-15T00:58:31.815Z",
+          "recordingId": "apple_music:687501337",
+          "artist": "RP Boo",
+          "song": "Total Darkness",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/e6/17/bce617cd-6537-a649-f02c-4b1ec7980857/mzaf_36691719072099746.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "afaafd6942d389f75fa63f719af06100a3f41c7b5962c43cdda784aa0878d101",
+          "approvedInputRecordSha256": "da6d7d3f332e52f0b1bc0706da8a0a6e49dc4877a44be2e7f8302eb1f8e3782e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "footwork_juke",
+        "artist": "Tre Oh Fie",
+        "song": "Souse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/01/81/f2/0181f2de-dfbd-37d7-d071-cd88d30e8329/mzaf_4067288124612195957.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/60/e6/d4/60e6d4e8-a6c6-d57e-fc54-ea3eb2addad3/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-10-28",
+        "duration_sec": "138.592",
+        "artist_genre": "footwork juke",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "source_url": "https://music.apple.com/us/album/souse/1592907430?i=1592907432&uo=4",
+        "recording_id": "apple_music:1592907432",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "footwork_juke",
+        "artist": "Tre Oh Fie",
+        "song": "Souse",
+        "recordingUrl": "https://music.apple.com/us/album/souse/1592907430?i=1592907432&uo=4",
+        "recordingId": "apple_music:1592907432",
+        "provider": "apple_music",
+        "appleTrackId": "1592907432",
+        "releaseTitle": "Jook & Vibe (Instrumentals), Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/01/81/f2/0181f2de-dfbd-37d7-d071-cd88d30e8329/mzaf_4067288124612195957.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/footwork/pl.c801b3871bca453a8e9f4de489f14063",
+        "evidenceLabel": "Footwork - Playlist - Apple Music · Souse",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1592907430",
+        "appleArtistId": "1244534952",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/souse/1592907430",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tre Oh Fie"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:33.499Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/01/81/f2/0181f2de-dfbd-37d7-d071-cd88d30e8329/mzaf_4067288124612195957.plus.aac.p.m4a",
+          "sha256": "6db041b07210e52db8cfe6b6acc093b4a60c3ff3c6685639ffebdefa97131806",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.151062986997131,
+          "checkedAt": "2026-12-15T01:01:33.499Z",
+          "recordingId": "apple_music:1592907432",
+          "artist": "Tre Oh Fie",
+          "song": "Souse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/01/81/f2/0181f2de-dfbd-37d7-d071-cd88d30e8329/mzaf_4067288124612195957.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8c608682bd5ab76e70843c2899ce944871f172a064f0ed21e13f3a01114286ea",
+          "approvedInputRecordSha256": "5863ed4e9723cb0e66f760ca8efbaf0cbe0c34d11837d6db0a2c7fc90daa5897"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -521,5 +1341,20 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1667187875",
+      "apple_music:687501457",
+      "apple_music:687501148",
+      "apple_music:1548573532",
+      "apple_music:1651053629",
+      "apple_music:1745586940",
+      "apple_music:687501142",
+      "apple_music:687501333",
+      "apple_music:687501337",
+      "apple_music:1592907432"
+    ],
+    "verifiedAt": "2026-12-15T01:01:33.499Z"
   }
 }

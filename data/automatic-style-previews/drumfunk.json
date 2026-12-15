@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "drumfunk",
-  "checkedAt": "2026-12-13T22:25:31.244Z",
+  "checkedAt": "2026-12-15T01:02:30.029Z",
   "records": [
     {
       "row": {
@@ -456,6 +456,580 @@
           "approvedInputRecordSha256": "58136d910f6d25690e6c7adf2c57f8ae678d43a30cf194b84dd2640fab1e2900"
         }
       }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "RXB FLAC",
+        "song": "Rudley Boyz (Drumfunk Revision)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/90/ee/48/90ee4865-638a-1dfc-1638-6c5054413fdf/mzaf_7135633591168238311.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/1f/41/871f4166-0b62-ff80-79f2-4645c0b5d292/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-02-13",
+        "duration_sec": "184.888",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rudley-boyz-drumfunk-revision/1671546524",
+        "source_url": "https://music.apple.com/us/album/rudley-boyz-drumfunk-revision/1671546524?i=1671546525&uo=4",
+        "recording_id": "apple_music:1671546525",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "RXB FLAC",
+        "song": "Rudley Boyz (Drumfunk Revision)",
+        "recordingUrl": "https://music.apple.com/us/album/rudley-boyz-drumfunk-revision/1671546524?i=1671546525&uo=4",
+        "recordingId": "apple_music:1671546525",
+        "provider": "apple_music",
+        "appleTrackId": "1671546525",
+        "releaseTitle": "Rudley Boyz (Drumfunk Revision) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/90/ee/48/90ee4865-638a-1dfc-1638-6c5054413fdf/mzaf_7135633591168238311.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rudley-boyz-drumfunk-revision/1671546524",
+        "evidenceLabel": "Apple Music · Rudley Boyz (Drumfunk Revision) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1671546524",
+        "appleArtistId": "1669022192",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/rudley-boyz-drumfunk-revision/1671546524",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "RXB FLAC"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:45.908Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/90/ee/48/90ee4865-638a-1dfc-1638-6c5054413fdf/mzaf_7135633591168238311.plus.aac.p.m4a",
+          "sha256": "5d0c58d958b5779aacb6566495100791a71603870ea14817eddb82364f70888e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.095807936662197,
+          "checkedAt": "2026-12-15T01:01:45.908Z",
+          "recordingId": "apple_music:1671546525",
+          "artist": "RXB FLAC",
+          "song": "Rudley Boyz (Drumfunk Revision)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/90/ee/48/90ee4865-638a-1dfc-1638-6c5054413fdf/mzaf_7135633591168238311.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1716ee8a9ccea5434915cfb68c698729d69757e9fa1344c398d7bdcf10115a1e",
+          "approvedInputRecordSha256": "c5642dba092217d1cc7e8caf6c8e4b2621bfabe1257fc226cae8829a2ca20f3b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "E-Z Rollers",
+        "song": "Brass Function",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/e0/4e/3a/e04e3ad7-a5a3-d94b-5b6b-7329c2cfeedb/mzaf_5632336528243766322.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d9/c1/62/d9c162c9-f919-40ac-ef66-0fc851b7e06e/dj.ecpmazoz.jpg/600x600bb.jpg",
+        "release_date": "1998-08-31",
+        "duration_sec": "355.061",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brass-function/81485771",
+        "source_url": "https://music.apple.com/us/album/brass-function/81485771?i=81485715&uo=4",
+        "recording_id": "apple_music:81485715",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "E-Z Rollers",
+        "song": "Brass Function",
+        "recordingUrl": "https://music.apple.com/us/album/brass-function/81485771?i=81485715&uo=4",
+        "recordingId": "apple_music:81485715",
+        "provider": "apple_music",
+        "appleTrackId": "81485715",
+        "releaseTitle": "Drumfunk Hooliganz",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/e0/4e/3a/e04e3ad7-a5a3-d94b-5b6b-7329c2cfeedb/mzaf_5632336528243766322.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brass-function/81485771",
+        "evidenceLabel": "Apple Music · Drumfunk Hooliganz",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "81485771",
+        "appleArtistId": "81281762",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/brass-function/81485771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "E-Z Rollers"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:53.193Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/e0/4e/3a/e04e3ad7-a5a3-d94b-5b6b-7329c2cfeedb/mzaf_5632336528243766322.plus.aac.p.m4a",
+          "sha256": "83d265822f736a8c762da08fc603189bec850c3fcd810358a1953bb477ba4496",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2172468063355786,
+          "checkedAt": "2026-12-15T01:01:53.193Z",
+          "recordingId": "apple_music:81485715",
+          "artist": "E-Z Rollers",
+          "song": "Brass Function",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/e0/4e/3a/e04e3ad7-a5a3-d94b-5b6b-7329c2cfeedb/mzaf_5632336528243766322.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e0de1c2e90fc37947c0ced2770dd95f7a9fd76f9bfff8bcf54f372251410c9ed",
+          "approvedInputRecordSha256": "df23ba35a145103e850ac01e7679601c7960f7c0fc25a84e413492305e5376c0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Tekniq",
+        "song": "Slamdown",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/b3/52/f0b352bb-f040-caef-869c-a25990588def/mzaf_7699797695957522741.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d9/c1/62/d9c162c9-f919-40ac-ef66-0fc851b7e06e/dj.ecpmazoz.jpg/600x600bb.jpg",
+        "release_date": "1998-08-31",
+        "duration_sec": "523.774",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/slamdown/81485771",
+        "source_url": "https://music.apple.com/us/album/slamdown/81485771?i=81485765&uo=4",
+        "recording_id": "apple_music:81485765",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Tekniq",
+        "song": "Slamdown",
+        "recordingUrl": "https://music.apple.com/us/album/slamdown/81485771?i=81485765&uo=4",
+        "recordingId": "apple_music:81485765",
+        "provider": "apple_music",
+        "appleTrackId": "81485765",
+        "releaseTitle": "Drumfunk Hooliganz",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/b3/52/f0b352bb-f040-caef-869c-a25990588def/mzaf_7699797695957522741.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/slamdown/81485771",
+        "evidenceLabel": "Apple Music · Drumfunk Hooliganz",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "81485771",
+        "appleArtistId": "82629600",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/slamdown/81485771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tekniq"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:54.010Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/b3/52/f0b352bb-f040-caef-869c-a25990588def/mzaf_7699797695957522741.plus.aac.p.m4a",
+          "sha256": "6de2e15d3edab7d4fdc2a41bb2557b3f5fc1076418ce8f419ad815679d29fd5a",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1802036870065207,
+          "checkedAt": "2026-12-15T01:01:54.010Z",
+          "recordingId": "apple_music:81485765",
+          "artist": "Tekniq",
+          "song": "Slamdown",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/b3/52/f0b352bb-f040-caef-869c-a25990588def/mzaf_7699797695957522741.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9efcb1c306a356ecd32538cecc45f3d381c3a8b05adcca418ef19368fb16fb7b",
+          "approvedInputRecordSha256": "6aa8ad4295f169e3064b1a150d750c9130cc8b100cafe2f8fd2cd7e9b841bfd5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Kudos",
+        "song": "Step Right Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/68/99/b3/6899b37c-d8d6-6b2c-a115-cb10c6d9793a/mzaf_5715179578705041434.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d9/c1/62/d9c162c9-f919-40ac-ef66-0fc851b7e06e/dj.ecpmazoz.jpg/600x600bb.jpg",
+        "release_date": "1998-08-31",
+        "duration_sec": "470.767",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/step-right-up/81485771",
+        "source_url": "https://music.apple.com/us/album/step-right-up/81485771?i=81485767&uo=4",
+        "recording_id": "apple_music:81485767",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Kudos",
+        "song": "Step Right Up",
+        "recordingUrl": "https://music.apple.com/us/album/step-right-up/81485771?i=81485767&uo=4",
+        "recordingId": "apple_music:81485767",
+        "provider": "apple_music",
+        "appleTrackId": "81485767",
+        "releaseTitle": "Drumfunk Hooliganz",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/68/99/b3/6899b37c-d8d6-6b2c-a115-cb10c6d9793a/mzaf_5715179578705041434.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/step-right-up/81485771",
+        "evidenceLabel": "Apple Music · Drumfunk Hooliganz",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "81485771",
+        "appleArtistId": "79706275",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/step-right-up/81485771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kudos"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:54.391Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/68/99/b3/6899b37c-d8d6-6b2c-a115-cb10c6d9793a/mzaf_5715179578705041434.plus.aac.p.m4a",
+          "sha256": "96c4c281a9eee44b9c78fb718939bb3e3954b3ccd8e712216e092252c0616cfc",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2219921106671547,
+          "checkedAt": "2026-12-15T01:01:54.391Z",
+          "recordingId": "apple_music:81485767",
+          "artist": "Kudos",
+          "song": "Step Right Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/68/99/b3/6899b37c-d8d6-6b2c-a115-cb10c6d9793a/mzaf_5715179578705041434.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "29500edd7765c4672debc9389e61bfd484c7e80bcd0c32d9e0975b44856189c4",
+          "approvedInputRecordSha256": "e9022aceea8e65b1f70d3143e30c0666925822f6def5ec6d294c2307a46b0db0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "60 Minute Man",
+        "song": "Brand Nu Day",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/ee/9c/bcee9c7f-6715-5506-f29a-d7ee64943fe8/mzaf_5047416530144273340.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/cc/03/69cc0369-517e-cded-0cb9-963c0b258c61/dj.dsywmafh.jpg/600x600bb.jpg",
+        "release_date": "2000-05-01",
+        "duration_sec": "411.561",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brand-nu-day/104777186",
+        "source_url": "https://music.apple.com/us/album/brand-nu-day/104777186?i=104775905&uo=4",
+        "recording_id": "apple_music:104775905",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "60 Minute Man",
+        "song": "Brand Nu Day",
+        "recordingUrl": "https://music.apple.com/us/album/brand-nu-day/104777186?i=104775905&uo=4",
+        "recordingId": "apple_music:104775905",
+        "provider": "apple_music",
+        "appleTrackId": "104775905",
+        "releaseTitle": "Drumfunk Hooliganz II",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/ee/9c/bcee9c7f-6715-5506-f29a-d7ee64943fe8/mzaf_5047416530144273340.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brand-nu-day/104777186",
+        "evidenceLabel": "Apple Music · Drumfunk Hooliganz II",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "104777186",
+        "appleArtistId": "107478375",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/brand-nu-day/104777186",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "60 Minute Man"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:56.009Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/ee/9c/bcee9c7f-6715-5506-f29a-d7ee64943fe8/mzaf_5047416530144273340.plus.aac.p.m4a",
+          "sha256": "af7dfc625deab2b45efa5f918c2edaf89fe52d1db0bc7c5e4aa236b30bfecf1f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.21381030566415,
+          "checkedAt": "2026-12-15T01:01:56.009Z",
+          "recordingId": "apple_music:104775905",
+          "artist": "60 Minute Man",
+          "song": "Brand Nu Day",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/ee/9c/bcee9c7f-6715-5506-f29a-d7ee64943fe8/mzaf_5047416530144273340.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f4296b12bd10bbe697bf3da0819256e5ca9c9773f3ec9781c8b09166ffc4f736",
+          "approvedInputRecordSha256": "901de3c226ab7904fe67f6627d0b0dab4cd0c9494d90f0de3c3aa746d6f1ae6f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Calyx",
+        "song": "Fortune Cookie",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/5e/ff/305eff3c-b4cc-4313-b9c1-bacd203ae7fe/mzaf_552687902628642954.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/cc/03/69cc0369-517e-cded-0cb9-963c0b258c61/dj.dsywmafh.jpg/600x600bb.jpg",
+        "release_date": "2000-05-01",
+        "duration_sec": "467.378",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fortune-cookie/104777186",
+        "source_url": "https://music.apple.com/us/album/fortune-cookie/104777186?i=104776099&uo=4",
+        "recording_id": "apple_music:104776099",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Calyx",
+        "song": "Fortune Cookie",
+        "recordingUrl": "https://music.apple.com/us/album/fortune-cookie/104777186?i=104776099&uo=4",
+        "recordingId": "apple_music:104776099",
+        "provider": "apple_music",
+        "appleTrackId": "104776099",
+        "releaseTitle": "Drumfunk Hooliganz II",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/5e/ff/305eff3c-b4cc-4313-b9c1-bacd203ae7fe/mzaf_552687902628642954.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fortune-cookie/104777186",
+        "evidenceLabel": "Apple Music · Drumfunk Hooliganz II",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "104777186",
+        "appleArtistId": "77752700",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fortune-cookie/104777186",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Calyx"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:56.987Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/5e/ff/305eff3c-b4cc-4313-b9c1-bacd203ae7fe/mzaf_552687902628642954.plus.aac.p.m4a",
+          "sha256": "6b9a60ee15eef2e3e98b90db77c98ddded46a03ba6dc091a9350622e6977e93d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.074894345330746,
+          "checkedAt": "2026-12-15T01:01:56.987Z",
+          "recordingId": "apple_music:104776099",
+          "artist": "Calyx",
+          "song": "Fortune Cookie",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/5e/ff/305eff3c-b4cc-4313-b9c1-bacd203ae7fe/mzaf_552687902628642954.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "02557941396ee72330dfd1e363d2e994866f37163d08d4d1541e9f756216bf28",
+          "approvedInputRecordSha256": "0492171adc380fe6ec3e7e98f0bb0081ba8ed5643aa2944f3aae464903bf72c1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "SejoDj",
+        "song": "Drumfunk Fury",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/13/d9/7d/13d97de1-ea60-d789-e542-95f552da8b0c/mzaf_12507045054207153713.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/16/cb/d5/16cbd544-c020-b843-96be-f5932db220cc/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-08-06",
+        "duration_sec": "164.64",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/drumfunk-fury/1701332349?i=1701332546&uo=4",
+        "source_url": "https://music.apple.com/gb/album/drumfunk-fury/1701332349?i=1701332546&uo=4",
+        "recording_id": "apple_music:1701332546",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "SejoDj",
+        "song": "Drumfunk Fury",
+        "recordingUrl": "https://music.apple.com/gb/album/drumfunk-fury/1701332349?i=1701332546&uo=4",
+        "recordingId": "apple_music:1701332546",
+        "provider": "apple_music",
+        "appleTrackId": "1701332546",
+        "releaseTitle": "Liquid Dreams",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/13/d9/7d/13d97de1-ea60-d789-e542-95f552da8b0c/mzaf_12507045054207153713.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/drumfunk-fury/1701332349?i=1701332546&uo=4",
+        "evidenceLabel": "Apple Music · Drumfunk Fury · Jungle/Drum'n'bass",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1701332349",
+        "appleArtistId": "1674611913",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/drumfunk-fury/1701332349",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SejoDj"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:30.029Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/13/d9/7d/13d97de1-ea60-d789-e542-95f552da8b0c/mzaf_12507045054207153713.plus.aac.p.m4a",
+          "sha256": "3369a1662f6371847e416bbc4579a30bf2a6ccdd3041ec851f32d0527255cfb8",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1901633813327166,
+          "checkedAt": "2026-12-15T01:02:30.029Z",
+          "recordingId": "apple_music:1701332546",
+          "artist": "SejoDj",
+          "song": "Drumfunk Fury",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/13/d9/7d/13d97de1-ea60-d789-e542-95f552da8b0c/mzaf_12507045054207153713.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3616ef8ecf90731736bc675ff522395b8e1bba87bef12f387e7e77a043c13c84",
+          "approvedInputRecordSha256": "668f33a328a088884f8193e14286bdc4a21964d7cdbc0d90075d8d3d4ec59b85"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -521,5 +1095,17 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1671546525",
+      "apple_music:81485715",
+      "apple_music:81485765",
+      "apple_music:81485767",
+      "apple_music:104775905",
+      "apple_music:104776099",
+      "apple_music:1701332546"
+    ],
+    "verifiedAt": "2026-12-15T01:02:30.029Z"
   }
 }

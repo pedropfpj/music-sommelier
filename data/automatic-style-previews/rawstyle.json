@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "rawstyle",
-  "checkedAt": "2026-12-13T22:27:57.227Z",
+  "checkedAt": "2026-12-15T01:22:55.554Z",
   "records": [
     {
       "row": {
@@ -423,6 +423,498 @@
           "approvedInputRecordSha256": "e94a77e5a88179bfdd216c12181abfbacada2c00737885b26f2748009e38b672"
         }
       }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "GoldenEggs",
+        "song": "Adulacion a los superiores",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/11/6b/9d116b9a-50aa-7d4e-4791-dda95c91b6cb/mzaf_15116372505840570286.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/85/cd/bf85cd33-ef42-112e-2fbe-415f83c9bcb4/bigup13853049.jpg/600x600bb.jpg",
+        "release_date": "2023-08-13",
+        "duration_sec": "257.062",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/adulacion-a-los-superiores/1753594078",
+        "source_url": "https://music.apple.com/us/album/adulacion-a-los-superiores/1753594078?i=1753594080&uo=4",
+        "recording_id": "apple_music:1753594080",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "GoldenEggs",
+        "song": "Adulacion a los superiores",
+        "recordingUrl": "https://music.apple.com/us/album/adulacion-a-los-superiores/1753594078?i=1753594080&uo=4",
+        "recordingId": "apple_music:1753594080",
+        "provider": "apple_music",
+        "appleTrackId": "1753594080",
+        "releaseTitle": "THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/11/6b/9d116b9a-50aa-7d4e-4791-dda95c91b6cb/mzaf_15116372505840570286.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/adulacion-a-los-superiores/1753594078",
+        "evidenceLabel": "Apple Music · THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753594078",
+        "appleArtistId": "1585771375",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/adulacion-a-los-superiores/1753594078",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "GoldenEggs"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:51.225Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/11/6b/9d116b9a-50aa-7d4e-4791-dda95c91b6cb/mzaf_15116372505840570286.plus.aac.p.m4a",
+          "sha256": "1fd964a911311e55606d96466fa3c2c6eb2ab01a40c557fd7516aa2ccab880e3",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2115220456699918,
+          "checkedAt": "2026-12-15T01:22:51.225Z",
+          "recordingId": "apple_music:1753594080",
+          "artist": "GoldenEggs",
+          "song": "Adulacion a los superiores",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/11/6b/9d116b9a-50aa-7d4e-4791-dda95c91b6cb/mzaf_15116372505840570286.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5880837f7cd3dc1ce011c497094d2fd09cd0316e3c733c641bec32c2b4201a16",
+          "approvedInputRecordSha256": "28844883e7bf45b79423853e2dd69222f74fc6449eff90ee558849a3d777f1c3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Autum-N-clouD.",
+        "song": "#SheffieldStyle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/a1/ee/5ea1ee03-1ae2-2319-a4a7-740b12284e82/mzaf_4979001800821232700.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/85/cd/bf85cd33-ef42-112e-2fbe-415f83c9bcb4/bigup13853049.jpg/600x600bb.jpg",
+        "release_date": "2023-08-13",
+        "duration_sec": "199.742",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sheffieldstyle/1753594078",
+        "source_url": "https://music.apple.com/us/album/sheffieldstyle/1753594078?i=1753594082&uo=4",
+        "recording_id": "apple_music:1753594082",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Autum-N-clouD.",
+        "song": "#SheffieldStyle",
+        "recordingUrl": "https://music.apple.com/us/album/sheffieldstyle/1753594078?i=1753594082&uo=4",
+        "recordingId": "apple_music:1753594082",
+        "provider": "apple_music",
+        "appleTrackId": "1753594082",
+        "releaseTitle": "THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/a1/ee/5ea1ee03-1ae2-2319-a4a7-740b12284e82/mzaf_4979001800821232700.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sheffieldstyle/1753594078",
+        "evidenceLabel": "Apple Music · THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753594078",
+        "appleArtistId": "1752445063",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sheffieldstyle/1753594078",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Autum-N-clouD."
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:51.963Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/a1/ee/5ea1ee03-1ae2-2319-a4a7-740b12284e82/mzaf_4979001800821232700.plus.aac.p.m4a",
+          "sha256": "98f6aaa0b999978513cee917205bc5593dd8f4233e8d7926cb863d5381f32020",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1814871213365685,
+          "checkedAt": "2026-12-15T01:22:51.963Z",
+          "recordingId": "apple_music:1753594082",
+          "artist": "Autum-N-clouD.",
+          "song": "#SheffieldStyle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/a1/ee/5ea1ee03-1ae2-2319-a4a7-740b12284e82/mzaf_4979001800821232700.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b8ccadc2cc0e6d56a8bfcc19b46532ab526969ffa87e396310f846ecc311639",
+          "approvedInputRecordSha256": "96ce797ce7240d9c7e350c4c9b36ddc8b5a16de50c2915e12ba88597da95b2d4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "WIRED",
+        "song": "Ln_hi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/ac/16/c8ac16c5-dff7-4d9c-6096-2fd5ad6eed83/mzaf_2886860867734630037.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/85/cd/bf85cd33-ef42-112e-2fbe-415f83c9bcb4/bigup13853049.jpg/600x600bb.jpg",
+        "release_date": "2023-08-13",
+        "duration_sec": "197.754",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ln-hi/1753594078",
+        "source_url": "https://music.apple.com/us/album/ln-hi/1753594078?i=1753594083&uo=4",
+        "recording_id": "apple_music:1753594083",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "WIRED",
+        "song": "Ln_hi",
+        "recordingUrl": "https://music.apple.com/us/album/ln-hi/1753594078?i=1753594083&uo=4",
+        "recordingId": "apple_music:1753594083",
+        "provider": "apple_music",
+        "appleTrackId": "1753594083",
+        "releaseTitle": "THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/ac/16/c8ac16c5-dff7-4d9c-6096-2fd5ad6eed83/mzaf_2886860867734630037.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ln-hi/1753594078",
+        "evidenceLabel": "Apple Music · THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753594078",
+        "appleArtistId": "1752445026",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ln-hi/1753594078",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "WIRED"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:53.721Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/ac/16/c8ac16c5-dff7-4d9c-6096-2fd5ad6eed83/mzaf_2886860867734630037.plus.aac.p.m4a",
+          "sha256": "a107d5bdecf0d5f37c618a1c0d4816748630ed0a55a5e5e32e81c772b18d4ee3",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.232492928993692,
+          "checkedAt": "2026-12-15T01:22:53.721Z",
+          "recordingId": "apple_music:1753594083",
+          "artist": "WIRED",
+          "song": "Ln_hi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/ac/16/c8ac16c5-dff7-4d9c-6096-2fd5ad6eed83/mzaf_2886860867734630037.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "65e7153a5b148314f0e19a7a5ede19ac81ed1fcd8e5ca589c03c898a570ada7c",
+          "approvedInputRecordSha256": "dd435fc62c59d4711f8a06ddb56dfe83ff3ec8d68bfeef284efc8ba3bd3d4c48"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Kamui.Com",
+        "song": "Mel4ncholia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/3a/1b/323a1b53-98b2-426a-3c6e-11e338708c7c/mzaf_13010017296107408703.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/85/cd/bf85cd33-ef42-112e-2fbe-415f83c9bcb4/bigup13853049.jpg/600x600bb.jpg",
+        "release_date": "2023-08-13",
+        "duration_sec": "184.863",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mel4ncholia/1753594078",
+        "source_url": "https://music.apple.com/us/album/mel4ncholia/1753594078?i=1753594085&uo=4",
+        "recording_id": "apple_music:1753594085",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Kamui.Com",
+        "song": "Mel4ncholia",
+        "recordingUrl": "https://music.apple.com/us/album/mel4ncholia/1753594078?i=1753594085&uo=4",
+        "recordingId": "apple_music:1753594085",
+        "provider": "apple_music",
+        "appleTrackId": "1753594085",
+        "releaseTitle": "THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/3a/1b/323a1b53-98b2-426a-3c6e-11e338708c7c/mzaf_13010017296107408703.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mel4ncholia/1753594078",
+        "evidenceLabel": "Apple Music · THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753594078",
+        "appleArtistId": "1290356157",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/mel4ncholia/1753594078",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kamui.Com"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:53.470Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/3a/1b/323a1b53-98b2-426a-3c6e-11e338708c7c/mzaf_13010017296107408703.plus.aac.p.m4a",
+          "sha256": "723e6247bf7c310803b5113ad219e384d5554c8420b98e5866e64eaf8b527d1a",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0638822709960367,
+          "checkedAt": "2026-12-15T01:22:53.470Z",
+          "recordingId": "apple_music:1753594085",
+          "artist": "Kamui.Com",
+          "song": "Mel4ncholia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/3a/1b/323a1b53-98b2-426a-3c6e-11e338708c7c/mzaf_13010017296107408703.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "acbfdc65cbbddd24aa8cd93f54ace379a61e0e35ddb5d14539b3832908f818b5",
+          "approvedInputRecordSha256": "c655eb997b10d4340382aa47879278f7220cd0aa96fccdc23fbf7d7c8e158436"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "KURORO",
+        "song": "Ice on my chain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/db/93/e5db935c-28e2-e87a-93eb-76e7d71328da/mzaf_550669428583741369.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/85/cd/bf85cd33-ef42-112e-2fbe-415f83c9bcb4/bigup13853049.jpg/600x600bb.jpg",
+        "release_date": "2023-08-13",
+        "duration_sec": "162.75",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ice-on-my-chain/1753594078",
+        "source_url": "https://music.apple.com/us/album/ice-on-my-chain/1753594078?i=1753594086&uo=4",
+        "recording_id": "apple_music:1753594086",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "KURORO",
+        "song": "Ice on my chain",
+        "recordingUrl": "https://music.apple.com/us/album/ice-on-my-chain/1753594078?i=1753594086&uo=4",
+        "recordingId": "apple_music:1753594086",
+        "provider": "apple_music",
+        "appleTrackId": "1753594086",
+        "releaseTitle": "THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/db/93/e5db935c-28e2-e87a-93eb-76e7d71328da/mzaf_550669428583741369.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ice-on-my-chain/1753594078",
+        "evidenceLabel": "Apple Music · THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753594078",
+        "appleArtistId": "1740441853",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ice-on-my-chain/1753594078",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KURORO"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:55.554Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/db/93/e5db935c-28e2-e87a-93eb-76e7d71328da/mzaf_550669428583741369.plus.aac.p.m4a",
+          "sha256": "35963e52841674784bf7daccd537d2299d576f603ead8162c268a6436e952b1c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.167376842669095,
+          "checkedAt": "2026-12-15T01:22:55.554Z",
+          "recordingId": "apple_music:1753594086",
+          "artist": "KURORO",
+          "song": "Ice on my chain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/db/93/e5db935c-28e2-e87a-93eb-76e7d71328da/mzaf_550669428583741369.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "82fb0323b24c62a3fccea2e45754b4e212ed319a7ed8f5c26774be04617d4d9e",
+          "approvedInputRecordSha256": "909895ba94262a2fc4f327ee7c7737aa21649cf944c4cadde27299b1ea8e0cf8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Metamorphosis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/38/54/7e3854cd-329c-a130-1c51-4db22ef317aa/mzaf_7015022501875025230.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/eb/01/f8eb01fd-f957-e836-f37b-fa8f667328c0/5063766670103_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-03-07",
+        "duration_sec": "232.5",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/metamorphosis/1817174453",
+        "source_url": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "recording_id": "apple_music:1817174874",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Ducal",
+        "song": "Metamorphosis",
+        "recordingUrl": "https://music.apple.com/us/album/metamorphosis/1817174453?i=1817174874&uo=4",
+        "recordingId": "apple_music:1817174874",
+        "provider": "apple_music",
+        "appleTrackId": "1817174874",
+        "releaseTitle": "Ducal pres. Cinematic Rawstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/38/54/7e3854cd-329c-a130-1c51-4db22ef317aa/mzaf_7015022501875025230.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/metamorphosis/1817174453",
+        "evidenceLabel": "Apple Music · Ducal pres. Cinematic Rawstyle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817174453",
+        "appleArtistId": "1561620457",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/metamorphosis/1817174453",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ducal"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:55.005Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/38/54/7e3854cd-329c-a130-1c51-4db22ef317aa/mzaf_7015022501875025230.plus.aac.p.m4a",
+          "sha256": "f2eb3b89cbef820991139568ff14c7742bb7241b491d985be6b4c6c5cc9faebe",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.151009380329301,
+          "checkedAt": "2026-12-15T01:22:55.005Z",
+          "recordingId": "apple_music:1817174874",
+          "artist": "Ducal",
+          "song": "Metamorphosis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/38/54/7e3854cd-329c-a130-1c51-4db22ef317aa/mzaf_7015022501875025230.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dcedc6b8f9bdc043da458257b1ee05c36a5d26ec99c481a9f60600adfa0e1acd",
+          "approvedInputRecordSha256": "d5293a9db5c963316b4fbb44091be34b5d9b0707afc22c8107df5bab3bbc4076"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -490,5 +982,16 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1753594080",
+      "apple_music:1753594082",
+      "apple_music:1753594083",
+      "apple_music:1753594085",
+      "apple_music:1753594086",
+      "apple_music:1817174874"
+    ],
+    "verifiedAt": "2026-12-15T01:22:55.554Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "retrowave",
-  "checkedAt": "2026-12-13T22:20:01.076Z",
+  "checkedAt": "2026-12-15T01:00:49.303Z",
   "records": [
     {
       "row": {
@@ -452,6 +452,416 @@
           "approvedInputRecordSha256": "bcc5456cc5375173bf469bad4170a43eaf68519a4c3c6317c29cbfc7d45d5f79"
         }
       }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Robert Parker",
+        "song": "A Memory, A Feeling",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/68/f8/1568f829-c3e4-8d4b-7cd3-3ddbd0b890bc/mzaf_6824076530552956901.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/0d/45/530d45ae-3aa4-18c2-3a91-f8c43301e145/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-08-08",
+        "duration_sec": "249.6",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-memory-a-feeling/1555529768",
+        "source_url": "https://music.apple.com/us/album/a-memory-a-feeling/1555529768?i=1555530594&uo=4",
+        "recording_id": "apple_music:1555530594",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Robert Parker",
+        "song": "A Memory, A Feeling",
+        "recordingUrl": "https://music.apple.com/us/album/a-memory-a-feeling/1555529768?i=1555530594&uo=4",
+        "recordingId": "apple_music:1555530594",
+        "provider": "apple_music",
+        "appleTrackId": "1555530594",
+        "releaseTitle": "Synth Junipero - A Retrowave Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/68/f8/1568f829-c3e4-8d4b-7cd3-3ddbd0b890bc/mzaf_6824076530552956901.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-memory-a-feeling/1555529768",
+        "evidenceLabel": "Apple Music release: Synth Junipero - A Retrowave Compilation",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1555529768",
+        "appleArtistId": "1737236135",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/a-memory-a-feeling/1555529768",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robert Parker"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:06.049Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/68/f8/1568f829-c3e4-8d4b-7cd3-3ddbd0b890bc/mzaf_6824076530552956901.plus.aac.p.m4a",
+          "sha256": "0ecb0448a1ae5a92f546f39af751e82808cdf9dbd1749dd4e88dd6545b38fc51",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2120038100014683,
+          "checkedAt": "2026-12-15T00:56:06.049Z",
+          "recordingId": "apple_music:1555530594",
+          "artist": "Robert Parker",
+          "song": "A Memory, A Feeling",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/68/f8/1568f829-c3e4-8d4b-7cd3-3ddbd0b890bc/mzaf_6824076530552956901.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "33d29d33d68f1d8fa36db211650a49c08d8707e23506ecf52bbb8b75f78a187f",
+          "approvedInputRecordSha256": "39435ba8575518d813cef8e64590602d3a15e2ffa0d373e89495c0010694ab87"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Le Matos",
+        "song": "Montrose",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/7a/6d/187a6db5-a1c0-cf0c-6adc-96223e2cff65/mzaf_4286560922697833036.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/be/30/2bbe30b0-f762-8b27-d06f-81dc183abb22/3663729188724_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-05-16",
+        "duration_sec": "339.999",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/montrose/1605635862",
+        "source_url": "https://music.apple.com/us/album/montrose/1605635862?i=1605635871&uo=4",
+        "recording_id": "apple_music:1605635871",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Le Matos",
+        "song": "Montrose",
+        "recordingUrl": "https://music.apple.com/us/album/montrose/1605635862?i=1605635871&uo=4",
+        "recordingId": "apple_music:1605635871",
+        "provider": "apple_music",
+        "appleTrackId": "1605635871",
+        "releaseTitle": "Retrowave",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/7a/6d/187a6db5-a1c0-cf0c-6adc-96223e2cff65/mzaf_4286560922697833036.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/montrose/1605635862",
+        "evidenceLabel": "Apple Music release: Retrowave",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1605635862",
+        "appleArtistId": "271770392",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/montrose/1605635862",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Le Matos"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:09.529Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/7a/6d/187a6db5-a1c0-cf0c-6adc-96223e2cff65/mzaf_4286560922697833036.plus.aac.p.m4a",
+          "sha256": "7b602b4dc70406cbb82dfb6d54122b006877509517a094f3d85a259697cd3272",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.021542019994421,
+          "checkedAt": "2026-12-15T00:56:09.529Z",
+          "recordingId": "apple_music:1605635871",
+          "artist": "Le Matos",
+          "song": "Montrose",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/7a/6d/187a6db5-a1c0-cf0c-6adc-96223e2cff65/mzaf_4286560922697833036.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "87cc934603e89eecf1bd0bc1bb5cfc5259fc7bb1568037498d075958b301a0c2",
+          "approvedInputRecordSha256": "86c063cd4a4ef65de69379a6dee6b0fce14c5f341f21a85a37a7362bca1ba480"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Com Truise",
+        "song": "Klymaxx",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/58/48/685848cd-e376-392e-cbf5-126f75e6f4b1/mzaf_10784629930786044305.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/69/8a/59/698a591f-db6e-39e6-517c-39c8fdc3cb3e/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-16",
+        "duration_sec": "264.0",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "source_url": "https://music.apple.com/us/album/klymaxx/679252017?i=679252438&uo=4",
+        "recording_id": "apple_music:679252438",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Com Truise",
+        "song": "Klymaxx",
+        "recordingUrl": "https://music.apple.com/us/album/klymaxx/679252017?i=679252438&uo=4",
+        "recordingId": "apple_music:679252438",
+        "provider": "apple_music",
+        "appleTrackId": "679252438",
+        "releaseTitle": "In Decay",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/58/48/685848cd-e376-392e-cbf5-126f75e6f4b1/mzaf_10784629930786044305.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "evidenceLabel": "Synthwave ⚡️ RetroWave by Davagani - Apple Music · Klymaxx",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "679252017",
+        "appleArtistId": "407016659",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/klymaxx/679252017",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Com Truise"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:35.902Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/58/48/685848cd-e376-392e-cbf5-126f75e6f4b1/mzaf_10784629930786044305.plus.aac.p.m4a",
+          "sha256": "7ab64fd8ca34d8e7fc6d538a9bbe6c9d2738b702fa3fea06ca00de374a082b04",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2386369726710456,
+          "checkedAt": "2026-12-15T01:00:35.902Z",
+          "recordingId": "apple_music:679252438",
+          "artist": "Com Truise",
+          "song": "Klymaxx",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/58/48/685848cd-e376-392e-cbf5-126f75e6f4b1/mzaf_10784629930786044305.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "90f1d45a1ea2b09aeca76eb99ddf609c6de975cecd87607fdec2b7827570a7b8",
+          "approvedInputRecordSha256": "0d259bdbb85a6782be8e19d33e2709de994b4bd3eda5f096260146e7ace23f4e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Jordan F",
+        "song": "Let’s Cruise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/ee/75/73ee75e0-07ff-3d75-0a06-968d358ca0c4/mzaf_4719666411347503987.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/e9/9e/73/e99e7354-f11f-c498-5359-75ecbda15e25/mzm.udcwkcau.jpg/600x600bb.jpg",
+        "release_date": "2016-01-01",
+        "duration_sec": "267.741",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "source_url": "https://music.apple.com/us/album/lets-cruise/1058083281?i=1058083285&uo=4",
+        "recording_id": "apple_music:1058083285",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Jordan F",
+        "song": "Let’s Cruise",
+        "recordingUrl": "https://music.apple.com/us/album/lets-cruise/1058083281?i=1058083285&uo=4",
+        "recordingId": "apple_music:1058083285",
+        "provider": "apple_music",
+        "appleTrackId": "1058083285",
+        "releaseTitle": "Timelines",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/ee/75/73ee75e0-07ff-3d75-0a06-968d358ca0c4/mzaf_4719666411347503987.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "evidenceLabel": "Synthwave ⚡️ RetroWave by Davagani - Apple Music · Let’s Cruise",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1058083281",
+        "appleArtistId": "460944384",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/lets-cruise/1058083281",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jordan F"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:39.120Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/ee/75/73ee75e0-07ff-3d75-0a06-968d358ca0c4/mzaf_4719666411347503987.plus.aac.p.m4a",
+          "sha256": "44902d2d93f07d3f028bd691ca85925ee3ba7bb2cf08024a5545aab87e8ededd",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.214376626332144,
+          "checkedAt": "2026-12-15T01:00:39.120Z",
+          "recordingId": "apple_music:1058083285",
+          "artist": "Jordan F",
+          "song": "Let’s Cruise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/ee/75/73ee75e0-07ff-3d75-0a06-968d358ca0c4/mzaf_4719666411347503987.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8c685a3d513bcd30915308cb50366a177f3e061451c058d0909d9c09841c6883",
+          "approvedInputRecordSha256": "fe26852bcfea2810a001f054761482bc85b38b2e794f1041e5a444e386fbbc91"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Honom",
+        "song": "Purple Sun",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/01/69/2d016955-24eb-f9bc-10f8-20cd92fab77e/mzaf_3369706165407757490.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/6c/f1/0b/mzi.qfhtikjh.jpg/600x600bb.jpg",
+        "release_date": "2011-05-02",
+        "duration_sec": "412.12",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "source_url": "https://music.apple.com/us/album/purple-sun/489160281?i=489160283&uo=4",
+        "recording_id": "apple_music:489160283",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Honom",
+        "song": "Purple Sun",
+        "recordingUrl": "https://music.apple.com/us/album/purple-sun/489160281?i=489160283&uo=4",
+        "recordingId": "apple_music:489160283",
+        "provider": "apple_music",
+        "appleTrackId": "489160283",
+        "releaseTitle": "Cosmic Beach - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/01/69/2d016955-24eb-f9bc-10f8-20cd92fab77e/mzaf_3369706165407757490.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "evidenceLabel": "Synthwave ⚡️ RetroWave by Davagani - Apple Music · Purple Sun",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "489160281",
+        "appleArtistId": "409570792",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/purple-sun/489160281",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Honom"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:49.303Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/01/69/2d016955-24eb-f9bc-10f8-20cd92fab77e/mzaf_3369706165407757490.plus.aac.p.m4a",
+          "sha256": "51baa912cfa355b6647cdf65f9435d4da87d11667f9e7bbbcea9b91d05b489f2",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.158150088666728,
+          "checkedAt": "2026-12-15T01:00:49.303Z",
+          "recordingId": "apple_music:489160283",
+          "artist": "Honom",
+          "song": "Purple Sun",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/01/69/2d016955-24eb-f9bc-10f8-20cd92fab77e/mzaf_3369706165407757490.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b3937fb5efb806214dedce0c89ebc5798a9dc3403cc25555129535c05f3a95a7",
+          "approvedInputRecordSha256": "c0c1247367926b16bcb075286d4a9591a8e07267c68ee2b3e6f3b458c4ec9ec5"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -517,5 +927,15 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1555530594",
+      "apple_music:1605635871",
+      "apple_music:679252438",
+      "apple_music:1058083285",
+      "apple_music:489160283"
+    ],
+    "verifiedAt": "2026-12-15T01:00:49.303Z"
   }
 }

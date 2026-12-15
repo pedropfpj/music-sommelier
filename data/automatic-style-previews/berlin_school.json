@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "berlin_school",
-  "checkedAt": "2026-12-13T22:29:02.568Z",
+  "checkedAt": "2026-12-15T01:03:19.606Z",
   "records": [
     {
       "row": {
@@ -414,6 +414,498 @@
           "approvedInputRecordSha256": "28ea40d56d346336a9253d7dc5103aae41aec2f9673c3fd6633e4cdd2fc07992"
         }
       }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Star Maze",
+        "song": "Temporal Vortex (Berlin School)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/73/09/9a/73099ac1-1ca1-c8fe-5995-7048a03cdcf2/mzaf_8288439883056531050.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/52/ea/24/52ea246c-f66f-845a-5356-3242f7764c8f/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-01-08",
+        "duration_sec": "447.273",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/temporal-vortex-berlin-school/1663684390",
+        "source_url": "https://music.apple.com/us/album/temporal-vortex-berlin-school/1663684390?i=1663684391&uo=4",
+        "recording_id": "apple_music:1663684391",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Star Maze",
+        "song": "Temporal Vortex (Berlin School)",
+        "recordingUrl": "https://music.apple.com/us/album/temporal-vortex-berlin-school/1663684390?i=1663684391&uo=4",
+        "recordingId": "apple_music:1663684391",
+        "provider": "apple_music",
+        "appleTrackId": "1663684391",
+        "releaseTitle": "Temporal Vortex (Berlin School) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/73/09/9a/73099ac1-1ca1-c8fe-5995-7048a03cdcf2/mzaf_8288439883056531050.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/temporal-vortex-berlin-school/1663684390",
+        "evidenceLabel": "Apple Music · Temporal Vortex (Berlin School) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1663684390",
+        "appleArtistId": "1602929697",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/temporal-vortex-berlin-school/1663684390",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Star Maze"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:50.233Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/73/09/9a/73099ac1-1ca1-c8fe-5995-7048a03cdcf2/mzaf_8288439883056531050.plus.aac.p.m4a",
+          "sha256": "2347da500b59c890df5e9013c3e2ff85cc40b01da38830e63d849d3cbb2306c0",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.170699416333762,
+          "checkedAt": "2026-12-15T01:02:50.233Z",
+          "recordingId": "apple_music:1663684391",
+          "artist": "Star Maze",
+          "song": "Temporal Vortex (Berlin School)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/73/09/9a/73099ac1-1ca1-c8fe-5995-7048a03cdcf2/mzaf_8288439883056531050.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2e5ce1d88040695841be8a1623142657d133da37aae22624cb74383fc901c1d1",
+          "approvedInputRecordSha256": "005e9a9739857ef29f83e415ec126af8cfc5710b908e629c203b67d781aaaaf9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Hans Hartman",
+        "song": "Berlin School - Return to Zero",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/0a/73/830a73f7-1845-45b4-8102-acf580578a14/mzaf_2443894478934416231.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/23/2a/2f232aa9-f8fd-3b00-5f9d-4cde6f5dd1aa/199999065036.png/600x600bb.jpg",
+        "release_date": "2024-12-13",
+        "duration_sec": "707.125",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/berlin-school-return-to-zero/1785284843",
+        "source_url": "https://music.apple.com/us/album/berlin-school-return-to-zero/1785284843?i=1785284844&uo=4",
+        "recording_id": "apple_music:1785284844",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Hans Hartman",
+        "song": "Berlin School - Return to Zero",
+        "recordingUrl": "https://music.apple.com/us/album/berlin-school-return-to-zero/1785284843?i=1785284844&uo=4",
+        "recordingId": "apple_music:1785284844",
+        "provider": "apple_music",
+        "appleTrackId": "1785284844",
+        "releaseTitle": "Berlin School - Return to Zero - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/0a/73/830a73f7-1845-45b4-8102-acf580578a14/mzaf_2443894478934416231.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/berlin-school-return-to-zero/1785284843",
+        "evidenceLabel": "Apple Music · Berlin School - Return to Zero - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1785284843",
+        "appleArtistId": "1458523775",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/berlin-school-return-to-zero/1785284843",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hans Hartman"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:52.498Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/0a/73/830a73f7-1845-45b4-8102-acf580578a14/mzaf_2443894478934416231.plus.aac.p.m4a",
+          "sha256": "b07a434cdeaf9ae1c1688be593ae4ac9f6345e9e49caeda05120394741b80c99",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1269363250000075,
+          "checkedAt": "2026-12-15T01:02:52.498Z",
+          "recordingId": "apple_music:1785284844",
+          "artist": "Hans Hartman",
+          "song": "Berlin School - Return to Zero",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/0a/73/830a73f7-1845-45b4-8102-acf580578a14/mzaf_2443894478934416231.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "46865af9d3bcc456d105321f6c77229d2ef104bece8f369a8a241a4839f0630a",
+          "approvedInputRecordSha256": "b9097dfe37aa1306397ff344ed61631a558b0497eef4f6ef2f2d8e6453ef740a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Andy Pickford",
+        "song": "Little Pixel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ac/ab/f5/acabf50c-7974-ad2e-6377-6cfd8b8442a4/mzaf_18201066059280963613.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/d7/7f/8ed77f97-5642-0b6e-e150-f729df65952e/5056495315612_1.jpg/600x600bb.jpg",
+        "release_date": "2022-04-15",
+        "duration_sec": "499.29",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/little-pixel/1614413032",
+        "source_url": "https://music.apple.com/us/album/little-pixel/1614413032?i=1614413037&uo=4",
+        "recording_id": "apple_music:1614413037",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Andy Pickford",
+        "song": "Little Pixel",
+        "recordingUrl": "https://music.apple.com/us/album/little-pixel/1614413032?i=1614413037&uo=4",
+        "recordingId": "apple_music:1614413037",
+        "provider": "apple_music",
+        "appleTrackId": "1614413037",
+        "releaseTitle": "Radiosilence: Objective Linearity (Improvised Berlin School Electronica)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ac/ab/f5/acabf50c-7974-ad2e-6377-6cfd8b8442a4/mzaf_18201066059280963613.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/little-pixel/1614413032",
+        "evidenceLabel": "Apple Music · Radiosilence: Objective Linearity (Improvised Berlin School Electronica)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614413032",
+        "appleArtistId": "275099344",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/little-pixel/1614413032",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andy Pickford"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:17.551Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ac/ab/f5/acabf50c-7974-ad2e-6377-6cfd8b8442a4/mzaf_18201066059280963613.plus.aac.p.m4a",
+          "sha256": "009b3e23f1d6760e79b45643084e55682233ac886215e30c93e4047e613abcd3",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1759939916660076,
+          "checkedAt": "2026-12-15T01:03:17.551Z",
+          "recordingId": "apple_music:1614413037",
+          "artist": "Andy Pickford",
+          "song": "Little Pixel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ac/ab/f5/acabf50c-7974-ad2e-6377-6cfd8b8442a4/mzaf_18201066059280963613.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "55348ac71b82f07ce635c0faa053039b896a53405f2b78a04e60cd55b8a29050",
+          "approvedInputRecordSha256": "de4ab7b80efaf9abb4ceffe2a559d4d902d536fe9473e0b690d91fce4b044aaa"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Magmar Internationell C",
+        "song": "Visitors",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f7/c8/2d/f7c82db8-0347-f644-132f-4c9e51da1c50/mzaf_10089298171740607380.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/77/18/55/771855c4-f7c5-5b5f-b79c-afb4bcdaddfc/735910316773_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-02-20",
+        "duration_sec": "576.691",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/visitors/1729387682",
+        "source_url": "https://music.apple.com/us/album/visitors/1729387682?i=1729387684&uo=4",
+        "recording_id": "apple_music:1729387684",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Magmar Internationell C",
+        "song": "Visitors",
+        "recordingUrl": "https://music.apple.com/us/album/visitors/1729387682?i=1729387684&uo=4",
+        "recordingId": "apple_music:1729387684",
+        "provider": "apple_music",
+        "appleTrackId": "1729387684",
+        "releaseTitle": "Berlin School",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f7/c8/2d/f7c82db8-0347-f644-132f-4c9e51da1c50/mzaf_10089298171740607380.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/visitors/1729387682",
+        "evidenceLabel": "Apple Music · Berlin School",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729387682",
+        "appleArtistId": "1620771054",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/visitors/1729387682",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Magmar Internationell C"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:19.169Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f7/c8/2d/f7c82db8-0347-f644-132f-4c9e51da1c50/mzaf_10089298171740607380.plus.aac.p.m4a",
+          "sha256": "0f20f59e6bd17bd1e90e73e0437c3aea7bffcaf7d9f143e72e92445cd98ef142",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.169801170670392,
+          "checkedAt": "2026-12-15T01:03:19.169Z",
+          "recordingId": "apple_music:1729387684",
+          "artist": "Magmar Internationell C",
+          "song": "Visitors",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f7/c8/2d/f7c82db8-0347-f644-132f-4c9e51da1c50/mzaf_10089298171740607380.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1fd23ac8321ab52204f31b0d36a9b3a612824ad75d6ce721df03e9a017e023e3",
+          "approvedInputRecordSha256": "638e8ef4930e969365d1ccf74131401d86041cff67c77951a5492026cdb06c0f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Kurtz Mindfields",
+        "song": "Shipton Manor Mysterious Gate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/50/d4/2a50d4ba-1239-4020-3e8b-748ce6acedcf/mzaf_12937102316425738163.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/f8/86/dff88645-8439-2073-af2f-d98f27f6a1cf/859790946391_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-08-09",
+        "duration_sec": "339.0",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shipton-manor-mysterious-gate/1756782783",
+        "source_url": "https://music.apple.com/us/album/shipton-manor-mysterious-gate/1756782783?i=1756782789&uo=4",
+        "recording_id": "apple_music:1756782789",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Kurtz Mindfields",
+        "song": "Shipton Manor Mysterious Gate",
+        "recordingUrl": "https://music.apple.com/us/album/shipton-manor-mysterious-gate/1756782783?i=1756782789&uo=4",
+        "recordingId": "apple_music:1756782789",
+        "provider": "apple_music",
+        "appleTrackId": "1756782789",
+        "releaseTitle": "Terpsichore, Ultimate Berlin School Tape",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/50/d4/2a50d4ba-1239-4020-3e8b-748ce6acedcf/mzaf_12937102316425738163.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shipton-manor-mysterious-gate/1756782783",
+        "evidenceLabel": "Apple Music · Terpsichore, Ultimate Berlin School Tape",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1756782783",
+        "appleArtistId": "567416513",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/shipton-manor-mysterious-gate/1756782783",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kurtz Mindfields"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:18.241Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/50/d4/2a50d4ba-1239-4020-3e8b-748ce6acedcf/mzaf_12937102316425738163.plus.aac.p.m4a",
+          "sha256": "ca5fd6f2bdfdf0604827a594a45b443d6acbc749b8425ebe55cdc39bfceeae61",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.188926899327848,
+          "checkedAt": "2026-12-15T01:03:18.241Z",
+          "recordingId": "apple_music:1756782789",
+          "artist": "Kurtz Mindfields",
+          "song": "Shipton Manor Mysterious Gate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/50/d4/2a50d4ba-1239-4020-3e8b-748ce6acedcf/mzaf_12937102316425738163.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "87fd8c61bd8fc09eec3d63953235267c7c47d530b901ab591cfee5915bc093ea",
+          "approvedInputRecordSha256": "4c0d7a951bbefe6020b6fcba79200db15f9f78ee4a6b2f86dac150c0cbb20e27"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "Alba Ecstasy",
+        "song": "Reverie Zero",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/2f/93/592f9368-58aa-43d5-f00b-7eaae502be66/mzaf_10611795391037309005.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/1b/b4/e21bb4ca-7fc9-8262-1c5c-eb6c955b27f4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-02-20",
+        "duration_sec": "133.75",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reverie-zero/1798069059",
+        "source_url": "https://music.apple.com/us/album/reverie-zero/1798069059?i=1798069061&uo=4",
+        "recording_id": "apple_music:1798069061",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "Alba Ecstasy",
+        "song": "Reverie Zero",
+        "recordingUrl": "https://music.apple.com/us/album/reverie-zero/1798069059?i=1798069061&uo=4",
+        "recordingId": "apple_music:1798069061",
+        "provider": "apple_music",
+        "appleTrackId": "1798069061",
+        "releaseTitle": "Berlin School Reveries, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/2f/93/592f9368-58aa-43d5-f00b-7eaae502be66/mzaf_10611795391037309005.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reverie-zero/1798069059",
+        "evidenceLabel": "Apple Music · Berlin School Reveries, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1798069059",
+        "appleArtistId": "1081740908",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/reverie-zero/1798069059",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alba Ecstasy"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:19.606Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/2f/93/592f9368-58aa-43d5-f00b-7eaae502be66/mzaf_10611795391037309005.plus.aac.p.m4a",
+          "sha256": "535d6023ac2f52736ee6b3836fbd2227711a962ab463295a13d25652ac2a7631",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0178411909948446,
+          "checkedAt": "2026-12-15T01:03:19.606Z",
+          "recordingId": "apple_music:1798069061",
+          "artist": "Alba Ecstasy",
+          "song": "Reverie Zero",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/2f/93/592f9368-58aa-43d5-f00b-7eaae502be66/mzaf_10611795391037309005.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b3987442c8d49f144ca2c74304c828a53bd8f926927f6a7a205e37ecbc18825f",
+          "approvedInputRecordSha256": "0dbd8a383141d364e294504176d8d94070081114d74e4988f3b3e85b9d3fbbd3"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -479,5 +971,16 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1663684391",
+      "apple_music:1785284844",
+      "apple_music:1614413037",
+      "apple_music:1729387684",
+      "apple_music:1756782789",
+      "apple_music:1798069061"
+    ],
+    "verifiedAt": "2026-12-15T01:03:19.606Z"
   }
 }

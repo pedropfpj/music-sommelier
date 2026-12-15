@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "soulful_house",
-  "checkedAt": "2026-12-13T22:23:33.377Z",
+  "checkedAt": "2026-12-15T01:05:33.974Z",
   "records": [
     {
       "row": {
@@ -454,6 +454,422 @@
           "approvedInputRecordSha256": "6e418192cc1d4c6e6893609717f8b8a5e57c42e317e89f4a175c557c9cabce05"
         }
       }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Hidden Spheres",
+        "song": "Tiamo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/9d/00/9e9d0033-dc83-5a19-c59c-ee71dbaa7448/mzaf_15135677685446644314.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/23/21/c1/2321c11e-2276-f461-5852-566026c9a88a/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-08-25",
+        "duration_sec": "276.16",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tiamo/1705033010",
+        "source_url": "https://music.apple.com/us/album/tiamo/1705033010?i=1705033035&uo=4",
+        "recording_id": "apple_music:1705033035",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Hidden Spheres",
+        "song": "Tiamo",
+        "recordingUrl": "https://music.apple.com/us/album/tiamo/1705033010?i=1705033035&uo=4",
+        "recordingId": "apple_music:1705033035",
+        "provider": "apple_music",
+        "appleTrackId": "1705033035",
+        "releaseTitle": "Nothing But... Soulful House Essentials, Vol. 16",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/9d/00/9e9d0033-dc83-5a19-c59c-ee71dbaa7448/mzaf_15135677685446644314.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tiamo/1705033010",
+        "evidenceLabel": "Apple Music release: Nothing But... Soulful House Essentials, Vol. 16",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1705033010",
+        "appleArtistId": "881817044",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/tiamo/1705033010",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hidden Spheres"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:16.658Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/9d/00/9e9d0033-dc83-5a19-c59c-ee71dbaa7448/mzaf_15135677685446644314.plus.aac.p.m4a",
+          "sha256": "5d307861eb9313cf0f219c4a170a056faa5c2408068efd5ee0abfbef5e0490a0",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.15348577100647,
+          "checkedAt": "2026-12-15T00:56:16.658Z",
+          "recordingId": "apple_music:1705033035",
+          "artist": "Hidden Spheres",
+          "song": "Tiamo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9e/9d/00/9e9d0033-dc83-5a19-c59c-ee71dbaa7448/mzaf_15135677685446644314.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bf069d78d2ae674688743c4d60a2497d0b3d985be5d0a7322bd37e251616f65f",
+          "approvedInputRecordSha256": "7b273f30cef8052bbd8694c60056fce433a9f588de6eed9ca563b281aa1c1cc5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "TM Grooves",
+        "song": "Latin House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/e4/be/4f/e4be4f76-5cd3-7095-eb23-f8714077c565/mzaf_4097834618199679817.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/fe/15/c6/fe15c647-8a4a-7e12-ef7d-5e593af9d9ef/cover_10170209.jpg/600x600bb.jpg",
+        "release_date": "2020-05-04",
+        "duration_sec": "192.787",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/latin-house/1506784958",
+        "source_url": "https://music.apple.com/us/album/latin-house/1506784958?i=1506784960&uo=4",
+        "recording_id": "apple_music:1506784960",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "TM Grooves",
+        "song": "Latin House",
+        "recordingUrl": "https://music.apple.com/us/album/latin-house/1506784958?i=1506784960&uo=4",
+        "recordingId": "apple_music:1506784960",
+        "provider": "apple_music",
+        "appleTrackId": "1506784960",
+        "releaseTitle": "Soulful House Latin Vibes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/e4/be/4f/e4be4f76-5cd3-7095-eb23-f8714077c565/mzaf_4097834618199679817.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/latin-house/1506784958",
+        "evidenceLabel": "Apple Music · Soulful House Latin Vibes",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1506784958",
+        "appleArtistId": "1499070150",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/latin-house/1506784958",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TM Grooves"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:28.682Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/e4/be/4f/e4be4f76-5cd3-7095-eb23-f8714077c565/mzaf_4097834618199679817.plus.aac.p.m4a",
+          "sha256": "4468ce604c1eb7bec93d60be9c466e15b2dc3dc2b3e1988afb2c4e76c795a687",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.174676564670014,
+          "checkedAt": "2026-12-15T00:59:28.682Z",
+          "recordingId": "apple_music:1506784960",
+          "artist": "TM Grooves",
+          "song": "Latin House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/e4/be/4f/e4be4f76-5cd3-7095-eb23-f8714077c565/mzaf_4097834618199679817.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b029597095677fefe545ea58df659cc74455f62712d88113335f479e81c09d6",
+          "approvedInputRecordSha256": "bc5ad94964e0ace312ee3b1b88b8272e7b93696d50a7eca56660f8941e7c6fa7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Barbara Tucker",
+        "song": "No More Broken Hearts (Club Extended Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/de/1a/11de1a42-7ba2-de36-96f5-cd0b8a383baa/mzaf_13221045278881654457.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/81/de/df81de1d-b9a7-f131-e993-2ed7f58e0a35/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-08-22",
+        "duration_sec": "495.36",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/no-more-broken-hearts-club-extended-mix/1884662963",
+        "source_url": "https://music.apple.com/br/album/no-more-broken-hearts-club-extended-mix/1884662963?i=1884662966&uo=4",
+        "recording_id": "apple_music:1884662966",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Barbara Tucker",
+        "song": "No More Broken Hearts (Club Extended Mix)",
+        "recordingUrl": "https://music.apple.com/br/album/no-more-broken-hearts-club-extended-mix/1884662963?i=1884662966&uo=4",
+        "recordingId": "apple_music:1884662966",
+        "provider": "apple_music",
+        "appleTrackId": "1884662966",
+        "releaseTitle": "Nothing But... Soulful House Chronicles, Vol. 14",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/de/1a/11de1a42-7ba2-de36-96f5-cd0b8a383baa/mzaf_13221045278881654457.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/no-more-broken-hearts-club-extended-mix/1884662963",
+        "evidenceLabel": "Apple Music · Nothing But... Soulful House Chronicles, Vol. 14",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1884662963",
+        "appleArtistId": "15833352",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/br/album/no-more-broken-hearts-club-extended-mix/1884662963",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Barbara Tucker"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:38.723Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/de/1a/11de1a42-7ba2-de36-96f5-cd0b8a383baa/mzaf_13221045278881654457.plus.aac.p.m4a",
+          "sha256": "d1772f1c8ab6a7a1712ef376569e8b5ea01abcc4e982df2e252ea7cacf00e37d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.011995,
+            "pcmBytes": 5298212
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.162929985995287,
+          "checkedAt": "2026-12-15T01:03:38.723Z",
+          "recordingId": "apple_music:1884662966",
+          "artist": "Barbara Tucker",
+          "song": "No More Broken Hearts (Club Extended Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/de/1a/11de1a42-7ba2-de36-96f5-cd0b8a383baa/mzaf_13221045278881654457.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e8273e2dfdd6fdb3a3401e4556da82edddf5ff81a53133608941bed90f7cc1ab",
+          "approvedInputRecordSha256": "61b9615ff1d2418d8eb24f5cc3ad76d757e35d2ab6d46edefa48542e9ed7a744"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Osunlade",
+        "song": "Same Thing (feat. Maiya James) [Vocal Mix]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/c7/c2/f8c7c273-258f-9be2-7280-f362474986f1/mzaf_8386320905559800678.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/91/65/99916569-5fd5-decd-93cf-88075e3e2588/846833002527.png/600x600bb.jpg",
+        "release_date": "2002-01-26",
+        "duration_sec": "379.16",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/same-thing-feat-maiya-james-vocal-mix/6802343949",
+        "source_url": "https://music.apple.com/br/album/same-thing-feat-maiya-james-vocal-mix/6802343949?i=6802343973&uo=4",
+        "recording_id": "apple_music:6802343973",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Osunlade",
+        "song": "Same Thing (feat. Maiya James) [Vocal Mix]",
+        "recordingUrl": "https://music.apple.com/br/album/same-thing-feat-maiya-james-vocal-mix/6802343949?i=6802343973&uo=4",
+        "recordingId": "apple_music:6802343973",
+        "provider": "apple_music",
+        "appleTrackId": "6802343973",
+        "releaseTitle": "Play It Like Papa (15 Years of Papa Records 2002 - 2017) [Soulful House]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/c7/c2/f8c7c273-258f-9be2-7280-f362474986f1/mzaf_8386320905559800678.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/same-thing-feat-maiya-james-vocal-mix/6802343949",
+        "evidenceLabel": "Apple Music · Play It Like Papa (15 Years of Papa Records 2002 - 2017) [Soulful House]",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6802343949",
+        "appleArtistId": "267387",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/same-thing-feat-maiya-james-vocal-mix/6802343949",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Osunlade"
+          },
+          {
+            "field": "trackName",
+            "value": "Maiya James",
+            "substring": "(feat. Maiya James)",
+            "kind": "explicit_feature_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:41.049Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/c7/c2/f8c7c273-258f-9be2-7280-f362474986f1/mzaf_8386320905559800678.plus.aac.p.m4a",
+          "sha256": "97ef41b372b8f6756f7845017595741bd7661e2ca3b0701218db0fcf1df493fc",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.100200679331967,
+          "checkedAt": "2026-12-15T01:03:41.049Z",
+          "recordingId": "apple_music:6802343973",
+          "artist": "Osunlade",
+          "song": "Same Thing (feat. Maiya James) [Vocal Mix]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/c7/c2/f8c7c273-258f-9be2-7280-f362474986f1/mzaf_8386320905559800678.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "47efceede21a8b1b3ce73032d2ef01e748906392334bc4b4b5275787d32b7d24",
+          "approvedInputRecordSha256": "c94c8bc9b52249bb070e8de0c6931f2f45169253ae8abc183a2a3c7a403d8525"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Hervé Duboys",
+        "song": "Cocktail Rush",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/47/4d/d2474d2b-a345-38cd-980d-aa4796640416/mzaf_10348170174220128692.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/46/1c/8c/mzi.yoweujmk.jpg/600x600bb.jpg",
+        "release_date": "2010-06-30",
+        "duration_sec": "329.998",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cocktail-rush/377804657",
+        "source_url": "https://music.apple.com/us/album/cocktail-rush/377804657?i=377804764&uo=4",
+        "recording_id": "apple_music:377804764",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Hervé Duboys",
+        "song": "Cocktail Rush",
+        "recordingUrl": "https://music.apple.com/us/album/cocktail-rush/377804657?i=377804764&uo=4",
+        "recordingId": "apple_music:377804764",
+        "provider": "apple_music",
+        "appleTrackId": "377804764",
+        "releaseTitle": "Soulful House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/47/4d/d2474d2b-a345-38cd-980d-aa4796640416/mzaf_10348170174220128692.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cocktail-rush/377804657",
+        "evidenceLabel": "Apple Music · Soulful House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "377804657",
+        "appleArtistId": "377804664",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/cocktail-rush/377804657",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hervé Duboys"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:33.974Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/47/4d/d2474d2b-a345-38cd-980d-aa4796640416/mzaf_10348170174220128692.plus.aac.p.m4a",
+          "sha256": "304c31012fc52d0c34b09ca4f03c92e01d380c8b12032c86e64121d7d4e12a87",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.137890219329368,
+          "checkedAt": "2026-12-15T01:05:33.974Z",
+          "recordingId": "apple_music:377804764",
+          "artist": "Hervé Duboys",
+          "song": "Cocktail Rush",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/47/4d/d2474d2b-a345-38cd-980d-aa4796640416/mzaf_10348170174220128692.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "41f1a2c67a3ff103523299ce2951f6497d3509605ade265e39568d8b36b49ea0",
+          "approvedInputRecordSha256": "f52561deaf87b4c922a28036dc730d661a552883b525e090ed9adffffe30b911"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -500,6 +916,14 @@
         "The Goodfellas",
         "Bini & Martini"
       ]
+    },
+    {
+      "artist": "Osunlade",
+      "song": "Same Thing (feat. Maiya James) [Vocal Mix]",
+      "recordingId": "apple_music:6802343973",
+      "participants": [
+        "Maiya James"
+      ]
     }
   ],
   "provenance": {
@@ -521,5 +945,15 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1705033035",
+      "apple_music:1506784960",
+      "apple_music:1884662966",
+      "apple_music:6802343973",
+      "apple_music:377804764"
+    ],
+    "verifiedAt": "2026-12-15T01:05:33.974Z"
   }
 }

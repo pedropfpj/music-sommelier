@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "peak_time_techno",
-  "checkedAt": "2026-12-14T20:16:46.621Z",
+  "checkedAt": "2026-12-15T00:56:14.849Z",
   "records": [
     {
       "row": {
@@ -2205,6 +2205,334 @@
           "approvedInputRecordSha256": "282f238fe60afd041f708c94b9d4d1182433be801d69f01a438772cb9de34cb8"
         }
       }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Martin Stoilkov",
+        "song": "Hippo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/81/91/85/819185ce-2cd9-104c-5ace-d1b849cef069/mzaf_8147522683281968815.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/f0/5a/e0f05a2f-41ab-e4ff-b95e-b6c6b40aff44/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-01-21",
+        "duration_sec": "387.016",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hippo/1623568253",
+        "source_url": "https://music.apple.com/us/album/hippo/1623568253?i=1623568448&uo=4",
+        "recording_id": "apple_music:1623568448",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Martin Stoilkov",
+        "song": "Hippo",
+        "recordingUrl": "https://music.apple.com/us/album/hippo/1623568253?i=1623568448&uo=4",
+        "recordingId": "apple_music:1623568448",
+        "provider": "apple_music",
+        "appleTrackId": "1623568448",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 08",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/81/91/85/819185ce-2cd9-104c-5ace-d1b849cef069/mzaf_8147522683281968815.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hippo/1623568253",
+        "evidenceLabel": "Apple Music release: Essential Peak Time Techno, Vol. 08",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623568253",
+        "appleArtistId": "1123736378",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/hippo/1623568253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Martin Stoilkov"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:11.620Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/81/91/85/819185ce-2cd9-104c-5ace-d1b849cef069/mzaf_8147522683281968815.plus.aac.p.m4a",
+          "sha256": "a4045b9e1443be22219ef496ffbee698105cc0b599d762dc9454e598c3528c6c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1510169653302973,
+          "checkedAt": "2026-12-15T00:56:11.620Z",
+          "recordingId": "apple_music:1623568448",
+          "artist": "Martin Stoilkov",
+          "song": "Hippo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/81/91/85/819185ce-2cd9-104c-5ace-d1b849cef069/mzaf_8147522683281968815.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f4ad7881425393c9adf47d4a33080d937a8517caa4d9cb88291e0647bed859c2",
+          "approvedInputRecordSha256": "f975b1193109910e5888c2501578a156d163c8091a10f2bb41a8df4b20985e80"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Yukio Bergholdt",
+        "song": "Ascent",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/16/86/a4/1686a4cb-0c16-0677-b0d0-004dd413184f/mzaf_6708193742755781849.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/f0/5a/e0f05a2f-41ab-e4ff-b95e-b6c6b40aff44/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-10",
+        "duration_sec": "339.692",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ascent/1623568253",
+        "source_url": "https://music.apple.com/us/album/ascent/1623568253?i=1623568455&uo=4",
+        "recording_id": "apple_music:1623568455",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Yukio Bergholdt",
+        "song": "Ascent",
+        "recordingUrl": "https://music.apple.com/us/album/ascent/1623568253?i=1623568455&uo=4",
+        "recordingId": "apple_music:1623568455",
+        "provider": "apple_music",
+        "appleTrackId": "1623568455",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 08",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/16/86/a4/1686a4cb-0c16-0677-b0d0-004dd413184f/mzaf_6708193742755781849.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ascent/1623568253",
+        "evidenceLabel": "Apple Music release: Essential Peak Time Techno, Vol. 08",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623568253",
+        "appleArtistId": "347802653",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/ascent/1623568253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yukio Bergholdt"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:12.227Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/16/86/a4/1686a4cb-0c16-0677-b0d0-004dd413184f/mzaf_6708193742755781849.plus.aac.p.m4a",
+          "sha256": "0958b2b3d37bff535cf261aee8cc2ce9bb648b07c0ece14b3829f2ff68ce16be",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1608845506624585,
+          "checkedAt": "2026-12-15T00:56:12.227Z",
+          "recordingId": "apple_music:1623568455",
+          "artist": "Yukio Bergholdt",
+          "song": "Ascent",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/16/86/a4/1686a4cb-0c16-0677-b0d0-004dd413184f/mzaf_6708193742755781849.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "95e0899fea31d41536a24dd721d2d2c507f4664f56fd41502b6499f2d2963133",
+          "approvedInputRecordSha256": "a693491d75a8ed38b74fa0a256c6e6d9115726c93c2505b7c013acd7d7ba159d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Luisenhain",
+        "song": "Flowers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/97/14/da/9714da6c-d515-60aa-619d-43ab8d850a59/mzaf_16963451296962193405.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c0/2a/34/c02a34b3-5d93-0675-dfb3-e2ed6316f6c6/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-25",
+        "duration_sec": "332.94",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/flowers/1635005976",
+        "source_url": "https://music.apple.com/us/album/flowers/1635005976?i=1635005977&uo=4",
+        "recording_id": "apple_music:1635005977",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Luisenhain",
+        "song": "Flowers",
+        "recordingUrl": "https://music.apple.com/us/album/flowers/1635005976?i=1635005977&uo=4",
+        "recordingId": "apple_music:1635005977",
+        "provider": "apple_music",
+        "appleTrackId": "1635005977",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 10",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/97/14/da/9714da6c-d515-60aa-619d-43ab8d850a59/mzaf_16963451296962193405.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/flowers/1635005976",
+        "evidenceLabel": "Apple Music release: Essential Peak Time Techno, Vol. 10",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1635005976",
+        "appleArtistId": "1613520423",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/flowers/1635005976",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luisenhain"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:13.266Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/97/14/da/9714da6c-d515-60aa-619d-43ab8d850a59/mzaf_16963451296962193405.plus.aac.p.m4a",
+          "sha256": "5e475ea9cf755726b4d92db1ec00c19c767f070cffab924d29931b907a197f87",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.174892625336863,
+          "checkedAt": "2026-12-15T00:56:13.266Z",
+          "recordingId": "apple_music:1635005977",
+          "artist": "Luisenhain",
+          "song": "Flowers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/97/14/da/9714da6c-d515-60aa-619d-43ab8d850a59/mzaf_16963451296962193405.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "167b195728e6ed26e5abe0d8a76ee3bedba2fb3f917604a2105ad02f701ce3c1",
+          "approvedInputRecordSha256": "2b00aff118e2cb8a7c7e218eafe331ae0780255355c6f56bcfcaff187d86a51f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Alt8",
+        "song": "Ai que gostoso",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ce/2c/48/ce2c4853-e69c-936a-45d6-d336fae133bf/mzaf_15745864892288000392.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/56/63/90/56639026-a1e1-c94a-c1eb-4d6fc9a6b41c/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-11-04",
+        "duration_sec": "371.531",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ai-que-gostoso/1651668973",
+        "source_url": "https://music.apple.com/us/album/ai-que-gostoso/1651668973?i=1651669083&uo=4",
+        "recording_id": "apple_music:1651669083",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Alt8",
+        "song": "Ai que gostoso",
+        "recordingUrl": "https://music.apple.com/us/album/ai-que-gostoso/1651668973?i=1651669083&uo=4",
+        "recordingId": "apple_music:1651669083",
+        "provider": "apple_music",
+        "appleTrackId": "1651669083",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 12",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ce/2c/48/ce2c4853-e69c-936a-45d6-d336fae133bf/mzaf_15745864892288000392.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ai-que-gostoso/1651668973",
+        "evidenceLabel": "Apple Music release: Essential Peak Time Techno, Vol. 12",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1651668973",
+        "appleArtistId": "1441978705",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/ai-que-gostoso/1651668973",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Alt8"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:14.849Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ce/2c/48/ce2c4853-e69c-936a-45d6-d336fae133bf/mzaf_15745864892288000392.plus.aac.p.m4a",
+          "sha256": "3eb40b74862e21883200ef698d139408eb7e807fabc0eb204fa22dd8953e7885",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2156678866618584,
+          "checkedAt": "2026-12-15T00:56:14.849Z",
+          "recordingId": "apple_music:1651669083",
+          "artist": "Alt8",
+          "song": "Ai que gostoso",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ce/2c/48/ce2c4853-e69c-936a-45d6-d336fae133bf/mzaf_15745864892288000392.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7c5844abdfd0be7e2f1ca9d98755a2af227f53d704420b0f20696885a749ce78",
+          "approvedInputRecordSha256": "3a6279d7333dbd892c14253aa53e6c5611d098b102d5f5834ceac54fec10c35c"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -2234,5 +2562,14 @@
       "apple_music:1779205557",
       "apple_music:1779205552"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1623568448",
+      "apple_music:1623568455",
+      "apple_music:1635005977",
+      "apple_music:1651669083"
+    ],
+    "verifiedAt": "2026-12-15T00:56:14.849Z"
   }
 }

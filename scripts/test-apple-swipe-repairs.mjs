@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import { sameCreditOnOtherAlbum } from './apple-swipe-credits.mjs';
 import { verifiedTitleBpm } from './build-runtime-catalog.mjs';
@@ -98,13 +98,22 @@ test('an unbound Apple preview can only be refreshed for its original recording'
 test('all published bindings have verified provider URLs and preserve the bundled catalog', () => {
   const manifest = catalog('manifest.json');
   assert.equal(Object.keys(manifest.styles).length, 204);
-  assert.equal(manifest.catalogSummary.titleCount, 12116);
+  // The artist expansion adds new titles as well as editions of existing ones.
+  const original = new Set(), expanded = new Set();
+  const packs = readdirSync(new URL('../data/automatic-style-previews/', import.meta.url))
+    .filter(file => file.endsWith('.json')).map(file => 'automatic-style-previews/' + file);
+  const added = new Set([...packs, 'batida-reviewed-recordings.json']
+    .flatMap(file => JSON.parse(text(file)).varietyCheck?.addedIds || []));
+  const token = value => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
   const key = t => JSON.stringify([t.style, t.artist, t.song]);
   const byKey = new Map(bindings.map(r => [key(r), r]));
   assert.equal(byKey.size, bindings.length);
   const audio = new Map();
   for (const file of Object.values(manifest.styles)) {
     for (const track of catalog(file)) {
+      const title = token(track.artist) + '::' + token(track.song);
+      expanded.add(title);
+      if (!added.has(track.recording_id)) original.add(title);
       if (!track.source_tags?.split(';').includes('apple_swipe_audio_verified')) continue;
       const binding = byKey.get(key(track));
       assert.ok(binding, 'unbound audio in ' + file);
@@ -128,4 +137,7 @@ test('all published bindings have verified provider URLs and preserve the bundle
     }
   }
   assert.equal(byKey.size, 0);
+  assert.equal(original.size, 12116);
+  assert.equal(expanded.size, 12995);
+  assert.equal(manifest.catalogSummary.titleCount, expanded.size);
 });

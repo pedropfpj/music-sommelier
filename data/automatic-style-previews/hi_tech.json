@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hi_tech",
-  "checkedAt": "2026-12-10T19:30:57.753Z",
+  "checkedAt": "2026-12-15T01:22:49.963Z",
   "records": [
     {
       "row": {
@@ -1271,6 +1271,498 @@
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
       }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Dark Septum",
+        "song": "The Piano Drowning In You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f5/6a/a1/f56aa119-ba5e-f0e2-56b0-4db8a013b483/mzaf_754090740730158494.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/ca/93/38ca93c7-09c9-847f-d0ee-5a4b9f1429b2/196922737565_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-30",
+        "duration_sec": "496.833",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-piano-drowning-in-you/1718298313",
+        "source_url": "https://music.apple.com/us/album/the-piano-drowning-in-you/1718298313?i=1718298693&uo=4",
+        "recording_id": "apple_music:1718298693",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Dark Septum",
+        "song": "The Piano Drowning In You",
+        "recordingUrl": "https://music.apple.com/us/album/the-piano-drowning-in-you/1718298313?i=1718298693&uo=4",
+        "recordingId": "apple_music:1718298693",
+        "provider": "apple_music",
+        "appleTrackId": "1718298693",
+        "releaseTitle": "Hitech Mafia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f5/6a/a1/f56aa119-ba5e-f0e2-56b0-4db8a013b483/mzaf_754090740730158494.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-piano-drowning-in-you/1718298313",
+        "evidenceLabel": "Apple Music · Hitech Mafia",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718298313",
+        "appleArtistId": "1457399508",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-piano-drowning-in-you/1718298313",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dark Septum"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:46.556Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f5/6a/a1/f56aa119-ba5e-f0e2-56b0-4db8a013b483/mzaf_754090740730158494.plus.aac.p.m4a",
+          "sha256": "3b6abbd00fc37afaefdc5f3867e75e1c10b431a58a52fe7d780380c1f437e151",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1488685883363656,
+          "checkedAt": "2026-12-15T01:22:46.556Z",
+          "recordingId": "apple_music:1718298693",
+          "artist": "Dark Septum",
+          "song": "The Piano Drowning In You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f5/6a/a1/f56aa119-ba5e-f0e2-56b0-4db8a013b483/mzaf_754090740730158494.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e00cfe7b9afe46b3ae45682fc258b7a750078f4b28e7d181b706c4da082a7aac",
+          "approvedInputRecordSha256": "021798bc9a8173510ae5ca166e6ff036d3ec37421dff23fd66042d2a4d725710"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "PsyToHigh",
+        "song": "Mhytos",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e5/6a/00/e56a00cc-3c02-fb27-5aae-93b711c3d86b/mzaf_6001842397633446316.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/ca/93/38ca93c7-09c9-847f-d0ee-5a4b9f1429b2/196922737565_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-30",
+        "duration_sec": "427.541",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mhytos/1718298313",
+        "source_url": "https://music.apple.com/us/album/mhytos/1718298313?i=1718298704&uo=4",
+        "recording_id": "apple_music:1718298704",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "PsyToHigh",
+        "song": "Mhytos",
+        "recordingUrl": "https://music.apple.com/us/album/mhytos/1718298313?i=1718298704&uo=4",
+        "recordingId": "apple_music:1718298704",
+        "provider": "apple_music",
+        "appleTrackId": "1718298704",
+        "releaseTitle": "Hitech Mafia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e5/6a/00/e56a00cc-3c02-fb27-5aae-93b711c3d86b/mzaf_6001842397633446316.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mhytos/1718298313",
+        "evidenceLabel": "Apple Music · Hitech Mafia",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718298313",
+        "appleArtistId": "1583736085",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/mhytos/1718298313",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PsyToHigh"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:46.562Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e5/6a/00/e56a00cc-3c02-fb27-5aae-93b711c3d86b/mzaf_6001842397633446316.plus.aac.p.m4a",
+          "sha256": "92579a61a1527d797f0e9ed278c66ba80586a6c4a03c888ef307aa38eaf33450",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.24110665900208,
+          "checkedAt": "2026-12-15T01:22:46.562Z",
+          "recordingId": "apple_music:1718298704",
+          "artist": "PsyToHigh",
+          "song": "Mhytos",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e5/6a/00/e56a00cc-3c02-fb27-5aae-93b711c3d86b/mzaf_6001842397633446316.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "52ed9d645a87c2fd718da31f9a08062b9828bd60763dfeb8a5fa583944498016",
+          "approvedInputRecordSha256": "8e2ce000a4c563aa221389a59de7369f16de8d77c2adc4552b5c7c5afd67522a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Axcidus",
+        "song": "Katedaya",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/78/5e/eb/785eeb85-033b-47fb-5df2-79e4ad15a885/mzaf_2853900294007853843.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/ca/93/38ca93c7-09c9-847f-d0ee-5a4b9f1429b2/196922737565_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-30",
+        "duration_sec": "442.378",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/katedaya/1718298313",
+        "source_url": "https://music.apple.com/us/album/katedaya/1718298313?i=1718298887&uo=4",
+        "recording_id": "apple_music:1718298887",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Axcidus",
+        "song": "Katedaya",
+        "recordingUrl": "https://music.apple.com/us/album/katedaya/1718298313?i=1718298887&uo=4",
+        "recordingId": "apple_music:1718298887",
+        "provider": "apple_music",
+        "appleTrackId": "1718298887",
+        "releaseTitle": "Hitech Mafia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/78/5e/eb/785eeb85-033b-47fb-5df2-79e4ad15a885/mzaf_2853900294007853843.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/katedaya/1718298313",
+        "evidenceLabel": "Apple Music · Hitech Mafia",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718298313",
+        "appleArtistId": "1471461882",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/katedaya/1718298313",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Axcidus"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:47.879Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/78/5e/eb/785eeb85-033b-47fb-5df2-79e4ad15a885/mzaf_2853900294007853843.plus.aac.p.m4a",
+          "sha256": "2508be1f94c2897387c65f938c76f2900b4705e78fef604104823bd288338c85",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.194216488330029,
+          "checkedAt": "2026-12-15T01:22:47.879Z",
+          "recordingId": "apple_music:1718298887",
+          "artist": "Axcidus",
+          "song": "Katedaya",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/78/5e/eb/785eeb85-033b-47fb-5df2-79e4ad15a885/mzaf_2853900294007853843.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fe9d9a9833a1d24e7840d6fd903394712b59bd4d4e7c0c809dd9084326a5a8c0",
+          "approvedInputRecordSha256": "19fdcd4f8071819277928b58328dc4fd1f6d5c5c57b059723cfeb38342b15237"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Highko",
+        "song": "Schifoan",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/2c/cd/212ccde0-3d30-6592-742a-6d0efbbcaccf/mzaf_10076759552287206667.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/ca/93/38ca93c7-09c9-847f-d0ee-5a4b9f1429b2/196922737565_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-30",
+        "duration_sec": "399.405",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/schifoan/1718298313",
+        "source_url": "https://music.apple.com/us/album/schifoan/1718298313?i=1718298929&uo=4",
+        "recording_id": "apple_music:1718298929",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Highko",
+        "song": "Schifoan",
+        "recordingUrl": "https://music.apple.com/us/album/schifoan/1718298313?i=1718298929&uo=4",
+        "recordingId": "apple_music:1718298929",
+        "provider": "apple_music",
+        "appleTrackId": "1718298929",
+        "releaseTitle": "Hitech Mafia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/2c/cd/212ccde0-3d30-6592-742a-6d0efbbcaccf/mzaf_10076759552287206667.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/schifoan/1718298313",
+        "evidenceLabel": "Apple Music · Hitech Mafia",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718298313",
+        "appleArtistId": "145931094",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/schifoan/1718298313",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Highko"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:47.570Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/2c/cd/212ccde0-3d30-6592-742a-6d0efbbcaccf/mzaf_10076759552287206667.plus.aac.p.m4a",
+          "sha256": "48666bad1c5485d222b5af53f12c3b0bbcfac13834d20244fae5625ce59aa5ff",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0528050180023945,
+          "checkedAt": "2026-12-15T01:22:47.570Z",
+          "recordingId": "apple_music:1718298929",
+          "artist": "Highko",
+          "song": "Schifoan",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/2c/cd/212ccde0-3d30-6592-742a-6d0efbbcaccf/mzaf_10076759552287206667.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "047f29c7f0abd29d3911e88a8ca8c271de8cea0db04733bc6de05062787a5217",
+          "approvedInputRecordSha256": "74ba7b3f0314f8124950c1215f61e7a304fdf1dadb7cadf12647192842993d75"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "MetaHuman _Official",
+        "song": "EcstaSea",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/26/6a/73/266a73b9-c796-9aa1-5ed2-bffb0e4ae93d/mzaf_1374804864073140071.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/ca/93/38ca93c7-09c9-847f-d0ee-5a4b9f1429b2/196922737565_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-30",
+        "duration_sec": "556.035",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ecstasea/1718298313",
+        "source_url": "https://music.apple.com/us/album/ecstasea/1718298313?i=1718299072&uo=4",
+        "recording_id": "apple_music:1718299072",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "MetaHuman _Official",
+        "song": "EcstaSea",
+        "recordingUrl": "https://music.apple.com/us/album/ecstasea/1718298313?i=1718299072&uo=4",
+        "recordingId": "apple_music:1718299072",
+        "provider": "apple_music",
+        "appleTrackId": "1718299072",
+        "releaseTitle": "Hitech Mafia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/26/6a/73/266a73b9-c796-9aa1-5ed2-bffb0e4ae93d/mzaf_1374804864073140071.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ecstasea/1718298313",
+        "evidenceLabel": "Apple Music · Hitech Mafia",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718298313",
+        "appleArtistId": "1523176618",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/ecstasea/1718298313",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MetaHuman _Official"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:49.963Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/26/6a/73/266a73b9-c796-9aa1-5ed2-bffb0e4ae93d/mzaf_1374804864073140071.plus.aac.p.m4a",
+          "sha256": "3074fd3b317bea5d598bb2ba0390e41e26afb26a674f3b50031f2dbcc104d83e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.229109088662402,
+          "checkedAt": "2026-12-15T01:22:49.963Z",
+          "recordingId": "apple_music:1718299072",
+          "artist": "MetaHuman _Official",
+          "song": "EcstaSea",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/26/6a/73/266a73b9-c796-9aa1-5ed2-bffb0e4ae93d/mzaf_1374804864073140071.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d24c7c54b524900afb158272a3509fe2102b1e50cb5ea37a32fda232fbf027fa",
+          "approvedInputRecordSha256": "8ccab47ca9b5f5948335e5a4f159ea28575221f43538dbe27f06512c41ba2fec"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Benjek",
+        "song": "Korruption",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/85/26/c8852604-affc-1403-03df-57ba3db89b26/mzaf_5767318923764492435.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/ca/93/38ca93c7-09c9-847f-d0ee-5a4b9f1429b2/196922737565_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-30",
+        "duration_sec": "648.0",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/korruption/1718298313",
+        "source_url": "https://music.apple.com/us/album/korruption/1718298313?i=1718299084&uo=4",
+        "recording_id": "apple_music:1718299084",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Benjek",
+        "song": "Korruption",
+        "recordingUrl": "https://music.apple.com/us/album/korruption/1718298313?i=1718299084&uo=4",
+        "recordingId": "apple_music:1718299084",
+        "provider": "apple_music",
+        "appleTrackId": "1718299084",
+        "releaseTitle": "Hitech Mafia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/85/26/c8852604-affc-1403-03df-57ba3db89b26/mzaf_5767318923764492435.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/korruption/1718298313",
+        "evidenceLabel": "Apple Music · Hitech Mafia",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718298313",
+        "appleArtistId": "1681102733",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/korruption/1718298313",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Benjek"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:22:48.953Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/85/26/c8852604-affc-1403-03df-57ba3db89b26/mzaf_5767318923764492435.plus.aac.p.m4a",
+          "sha256": "e86596ba7244c868643cf65c440349d910ffc457a34cf84370947f89f4f99f5a",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2409221779990083,
+          "checkedAt": "2026-12-15T01:22:48.953Z",
+          "recordingId": "apple_music:1718299084",
+          "artist": "Benjek",
+          "song": "Korruption",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c8/85/26/c8852604-affc-1403-03df-57ba3db89b26/mzaf_5767318923764492435.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff06ac4453a07744c8862c4d685eee740e9fd6bc269525fb033db145503869d3",
+          "approvedInputRecordSha256": "e8550ff305be6ed0e0de419a629fc3ad40d1baea69027b814cb861682d356258"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -1295,5 +1787,16 @@
     "noProviderEquivalenceInferred": true,
     "tempoUnknown": true,
     "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability."
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1718298693",
+      "apple_music:1718298704",
+      "apple_music:1718298887",
+      "apple_music:1718298929",
+      "apple_music:1718299072",
+      "apple_music:1718299084"
+    ],
+    "verifiedAt": "2026-12-15T01:22:49.963Z"
   }
 }

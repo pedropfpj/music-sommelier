@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "bassline",
-  "checkedAt": "2026-12-13T22:28:07.380Z",
+  "checkedAt": "2026-12-15T01:03:13.759Z",
   "records": [
     {
       "row": {
@@ -253,6 +253,580 @@
           "approvedInputRecordSha256": "44c917c776939a8e7a806368be54b01057393062b8fc4311031ecd3a5bea4f02"
         }
       }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Echo Boy",
+        "song": "Get Do It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a0/aa/e1/a0aae145-1704-4a06-419d-52f8842b3b4c/mzaf_4922036915247231122.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3b/b0/35/3bb03529-fa40-7ea6-0edf-8d80f5a32a47/4680960474163.jpg/600x600bb.jpg",
+        "release_date": "2017-01-30",
+        "duration_sec": "298.065",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/get-do-it/1189774816",
+        "source_url": "https://music.apple.com/gb/album/get-do-it/1189774816?i=1189774834&uo=4",
+        "recording_id": "apple_music:1189774834",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Echo Boy",
+        "song": "Get Do It",
+        "recordingUrl": "https://music.apple.com/gb/album/get-do-it/1189774816?i=1189774834&uo=4",
+        "recordingId": "apple_music:1189774834",
+        "provider": "apple_music",
+        "appleTrackId": "1189774834",
+        "releaseTitle": "Bassline House 2017",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a0/aa/e1/a0aae145-1704-4a06-419d-52f8842b3b4c/mzaf_4922036915247231122.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/get-do-it/1189774816",
+        "evidenceLabel": "Apple Music · Bassline House 2017",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1189774816",
+        "appleArtistId": "1187727123",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/get-do-it/1189774816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Echo Boy"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:08.159Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a0/aa/e1/a0aae145-1704-4a06-419d-52f8842b3b4c/mzaf_4922036915247231122.plus.aac.p.m4a",
+          "sha256": "6e348288dccd8d74943e5eb8c7e9e59311f4dbb21c4277935474bd2911bfcb9b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0063864536706375,
+          "checkedAt": "2026-12-15T01:03:08.159Z",
+          "recordingId": "apple_music:1189774834",
+          "artist": "Echo Boy",
+          "song": "Get Do It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a0/aa/e1/a0aae145-1704-4a06-419d-52f8842b3b4c/mzaf_4922036915247231122.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fe12db95838ab0d83e58d19ca7d4c35ce29419feff43a921d45de633d74f9875",
+          "approvedInputRecordSha256": "91f4f15bc57efd055b3d9ed1e9a836223e9a02958f7b2b78aef74ba3b3ca7bee"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Robin Feelgood",
+        "song": "Pump This Feeling",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/f2/2a/e5/f22ae52a-d271-7bb9-2f1b-fbc16590eaf3/mzaf_8865538825576978685.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3b/b0/35/3bb03529-fa40-7ea6-0edf-8d80f5a32a47/4680960474163.jpg/600x600bb.jpg",
+        "release_date": "2017-02-10",
+        "duration_sec": "271.475",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/pump-this-feeling/1189774816",
+        "source_url": "https://music.apple.com/gb/album/pump-this-feeling/1189774816?i=1189774835&uo=4",
+        "recording_id": "apple_music:1189774835",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Robin Feelgood",
+        "song": "Pump This Feeling",
+        "recordingUrl": "https://music.apple.com/gb/album/pump-this-feeling/1189774816?i=1189774835&uo=4",
+        "recordingId": "apple_music:1189774835",
+        "provider": "apple_music",
+        "appleTrackId": "1189774835",
+        "releaseTitle": "Bassline House 2017",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/f2/2a/e5/f22ae52a-d271-7bb9-2f1b-fbc16590eaf3/mzaf_8865538825576978685.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/pump-this-feeling/1189774816",
+        "evidenceLabel": "Apple Music · Bassline House 2017",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1189774816",
+        "appleArtistId": "1188832835",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/gb/album/pump-this-feeling/1189774816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robin Feelgood"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:10.136Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/f2/2a/e5/f22ae52a-d271-7bb9-2f1b-fbc16590eaf3/mzaf_8865538825576978685.plus.aac.p.m4a",
+          "sha256": "11167db3c4f7f5ee48b5741f5e4b2ea64882ce247354c57403223bf64b0ab8a8",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.020420144332955,
+          "checkedAt": "2026-12-15T01:03:10.136Z",
+          "recordingId": "apple_music:1189774835",
+          "artist": "Robin Feelgood",
+          "song": "Pump This Feeling",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/f2/2a/e5/f22ae52a-d271-7bb9-2f1b-fbc16590eaf3/mzaf_8865538825576978685.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d7d9b5851ac3ffb2f5bb8482874070eb8eb423fc476fed947f6501bc16db9e04",
+          "approvedInputRecordSha256": "5b18af4d6aa000c00cd3eadf900c15a0174f14d2539e8f6813be82a9a18f0925"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Lykov",
+        "song": "Come On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b2/b2/06/b2b206cb-47f2-d02c-f0d0-511f02362b60/mzaf_7827337752565632233.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3b/b0/35/3bb03529-fa40-7ea6-0edf-8d80f5a32a47/4680960474163.jpg/600x600bb.jpg",
+        "release_date": "2016-07-31",
+        "duration_sec": "316.959",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/come-on/1189774816",
+        "source_url": "https://music.apple.com/gb/album/come-on/1189774816?i=1189774836&uo=4",
+        "recording_id": "apple_music:1189774836",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Lykov",
+        "song": "Come On",
+        "recordingUrl": "https://music.apple.com/gb/album/come-on/1189774816?i=1189774836&uo=4",
+        "recordingId": "apple_music:1189774836",
+        "provider": "apple_music",
+        "appleTrackId": "1189774836",
+        "releaseTitle": "Bassline House 2017",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b2/b2/06/b2b206cb-47f2-d02c-f0d0-511f02362b60/mzaf_7827337752565632233.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/come-on/1189774816",
+        "evidenceLabel": "Apple Music · Bassline House 2017",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1189774816",
+        "appleArtistId": "986373239",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/gb/album/come-on/1189774816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lykov"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:10.141Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b2/b2/06/b2b206cb-47f2-d02c-f0d0-511f02362b60/mzaf_7827337752565632233.plus.aac.p.m4a",
+          "sha256": "f7e12a65d844cf84f3bc6b373ded0f58ee203ce01f6c6394f73a9403e489c65b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.11083021766494,
+          "checkedAt": "2026-12-15T01:03:10.141Z",
+          "recordingId": "apple_music:1189774836",
+          "artist": "Lykov",
+          "song": "Come On",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b2/b2/06/b2b206cb-47f2-d02c-f0d0-511f02362b60/mzaf_7827337752565632233.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b46797aae424283835ccd4003262b424642703b05e0fa4f8e40d7ac8ed530463",
+          "approvedInputRecordSha256": "15fab9c66e7db8e0e212f6e36fbc78a158462b57a3857d4b1e838bf4e19689e9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Lucas Blades",
+        "song": "My Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/19/8b/80/198b80e6-8e9a-67c7-3dc3-418fb3cff370/mzaf_1294325476506758715.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3b/b0/35/3bb03529-fa40-7ea6-0edf-8d80f5a32a47/4680960474163.jpg/600x600bb.jpg",
+        "release_date": "2017-01-23",
+        "duration_sec": "266.667",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/my-love/1189774816",
+        "source_url": "https://music.apple.com/gb/album/my-love/1189774816?i=1189774837&uo=4",
+        "recording_id": "apple_music:1189774837",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Lucas Blades",
+        "song": "My Love",
+        "recordingUrl": "https://music.apple.com/gb/album/my-love/1189774816?i=1189774837&uo=4",
+        "recordingId": "apple_music:1189774837",
+        "provider": "apple_music",
+        "appleTrackId": "1189774837",
+        "releaseTitle": "Bassline House 2017",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/19/8b/80/198b80e6-8e9a-67c7-3dc3-418fb3cff370/mzaf_1294325476506758715.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/my-love/1189774816",
+        "evidenceLabel": "Apple Music · Bassline House 2017",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1189774816",
+        "appleArtistId": "1187728549",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/gb/album/my-love/1189774816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lucas Blades"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:10.695Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/19/8b/80/198b80e6-8e9a-67c7-3dc3-418fb3cff370/mzaf_1294325476506758715.plus.aac.p.m4a",
+          "sha256": "61612557454aa67491151888957abed77a469724e45172401481dd0295073516",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.146325488330725,
+          "checkedAt": "2026-12-15T01:03:10.695Z",
+          "recordingId": "apple_music:1189774837",
+          "artist": "Lucas Blades",
+          "song": "My Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/19/8b/80/198b80e6-8e9a-67c7-3dc3-418fb3cff370/mzaf_1294325476506758715.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "92ea9dcf1e35a93bfb5fa121c14578651a143b2074cc12a1cfe557a3e2cbb3cb",
+          "approvedInputRecordSha256": "2ed2cdb617dbed6cd4087fa912eece7040ffaa6dfbddb6d6702a33f117d9a601"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "StepWalker",
+        "song": "Days Go By",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/67/37/d4/6737d4ab-e675-47fa-b706-64719b3e9729/mzaf_3278401389665996839.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3b/b0/35/3bb03529-fa40-7ea6-0edf-8d80f5a32a47/4680960474163.jpg/600x600bb.jpg",
+        "release_date": "2017-01-10",
+        "duration_sec": "282.79",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/days-go-by/1189774816",
+        "source_url": "https://music.apple.com/gb/album/days-go-by/1189774816?i=1189774838&uo=4",
+        "recording_id": "apple_music:1189774838",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "StepWalker",
+        "song": "Days Go By",
+        "recordingUrl": "https://music.apple.com/gb/album/days-go-by/1189774816?i=1189774838&uo=4",
+        "recordingId": "apple_music:1189774838",
+        "provider": "apple_music",
+        "appleTrackId": "1189774838",
+        "releaseTitle": "Bassline House 2017",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/67/37/d4/6737d4ab-e675-47fa-b706-64719b3e9729/mzaf_3278401389665996839.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/days-go-by/1189774816",
+        "evidenceLabel": "Apple Music · Bassline House 2017",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1189774816",
+        "appleArtistId": "1180422430",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/gb/album/days-go-by/1189774816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "StepWalker"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:12.272Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/67/37/d4/6737d4ab-e675-47fa-b706-64719b3e9729/mzaf_3278401389665996839.plus.aac.p.m4a",
+          "sha256": "dd9e126b4f96569983b9d2eb49d3b2d8d75e2b663ba16c301b7cb8f85b56e4db",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1935849916673327,
+          "checkedAt": "2026-12-15T01:03:12.272Z",
+          "recordingId": "apple_music:1189774838",
+          "artist": "StepWalker",
+          "song": "Days Go By",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/67/37/d4/6737d4ab-e675-47fa-b706-64719b3e9729/mzaf_3278401389665996839.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "42be16b638c3d94d20dcfe0200db4e920a2925a84fba6b5e6d1f6baab1e9653d",
+          "approvedInputRecordSha256": "fcd7d49109c3ab2ff315b5a654e64a59bbf4afa402de198907f95024782422e7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Sam Belt",
+        "song": "With You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/d1/8e/2f/d18e2f76-a768-ac97-19ae-21a968db4466/mzaf_7791908278388247203.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3b/b0/35/3bb03529-fa40-7ea6-0edf-8d80f5a32a47/4680960474163.jpg/600x600bb.jpg",
+        "release_date": "2017-01-10",
+        "duration_sec": "330.232",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/with-you/1189774816",
+        "source_url": "https://music.apple.com/gb/album/with-you/1189774816?i=1189774841&uo=4",
+        "recording_id": "apple_music:1189774841",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Sam Belt",
+        "song": "With You",
+        "recordingUrl": "https://music.apple.com/gb/album/with-you/1189774816?i=1189774841&uo=4",
+        "recordingId": "apple_music:1189774841",
+        "provider": "apple_music",
+        "appleTrackId": "1189774841",
+        "releaseTitle": "Bassline House 2017",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/d1/8e/2f/d18e2f76-a768-ac97-19ae-21a968db4466/mzaf_7791908278388247203.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/with-you/1189774816",
+        "evidenceLabel": "Apple Music · Bassline House 2017",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1189774816",
+        "appleArtistId": "1180342277",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/gb/album/with-you/1189774816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sam Belt"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:11.768Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/d1/8e/2f/d18e2f76-a768-ac97-19ae-21a968db4466/mzaf_7791908278388247203.plus.aac.p.m4a",
+          "sha256": "72dcbc49b0725a622487a4ce32ae689f3201091c1838cc1ca16f74ddedea4ada",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1145893926687553,
+          "checkedAt": "2026-12-15T01:03:11.768Z",
+          "recordingId": "apple_music:1189774841",
+          "artist": "Sam Belt",
+          "song": "With You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/d1/8e/2f/d18e2f76-a768-ac97-19ae-21a968db4466/mzaf_7791908278388247203.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cfb4387d36fd41db3f7aac245c29a0a1704b72f1b91533c4024dbb3ca1b39312",
+          "approvedInputRecordSha256": "e8bb42c23778ecea9793939d0af9b147df6ad670af61be7615e57d3a150f387b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bassline",
+        "artist": "Freshdance Project",
+        "song": "Backbeat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/77/f1/99/77f1999c-3de5-6dd5-1d2a-507930fdd6d2/mzaf_1678301570190151099.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3b/b0/35/3bb03529-fa40-7ea6-0edf-8d80f5a32a47/4680960474163.jpg/600x600bb.jpg",
+        "release_date": "2015-08-13",
+        "duration_sec": "299.53",
+        "artist_genre": "bassline",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/backbeat/1189774816",
+        "source_url": "https://music.apple.com/gb/album/backbeat/1189774816?i=1189774843&uo=4",
+        "recording_id": "apple_music:1189774843",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bassline",
+        "artist": "Freshdance Project",
+        "song": "Backbeat",
+        "recordingUrl": "https://music.apple.com/gb/album/backbeat/1189774816?i=1189774843&uo=4",
+        "recordingId": "apple_music:1189774843",
+        "provider": "apple_music",
+        "appleTrackId": "1189774843",
+        "releaseTitle": "Bassline House 2017",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/77/f1/99/77f1999c-3de5-6dd5-1d2a-507930fdd6d2/mzaf_1678301570190151099.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/backbeat/1189774816",
+        "evidenceLabel": "Apple Music · Bassline House 2017",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1189774816",
+        "appleArtistId": "997721510",
+        "applePrimaryGenre": "Garage",
+        "metadataUrl": "https://music.apple.com/gb/album/backbeat/1189774816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Freshdance Project"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:13.759Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/77/f1/99/77f1999c-3de5-6dd5-1d2a-507930fdd6d2/mzaf_1678301570190151099.plus.aac.p.m4a",
+          "sha256": "51d38d57430df8b0c40d45b0a185e0b5c1fba68e021556826586728a946f10f1",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.057049881329827,
+          "checkedAt": "2026-12-15T01:03:13.759Z",
+          "recordingId": "apple_music:1189774843",
+          "artist": "Freshdance Project",
+          "song": "Backbeat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/77/f1/99/77f1999c-3de5-6dd5-1d2a-507930fdd6d2/mzaf_1678301570190151099.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "edc5c9220267f38198e7159a89d9f8248ac8708bba2ec4f1dc11ade68e48decc",
+          "approvedInputRecordSha256": "b658434506ed5fae3bc606357c7fcb9dfadd87f8ffd1a0bfd1d55ad106bb530b"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -300,5 +874,17 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1189774834",
+      "apple_music:1189774835",
+      "apple_music:1189774836",
+      "apple_music:1189774837",
+      "apple_music:1189774838",
+      "apple_music:1189774841",
+      "apple_music:1189774843"
+    ],
+    "verifiedAt": "2026-12-15T01:03:13.759Z"
   }
 }

@@ -1,0 +1,871 @@
+{
+  "version": 1,
+  "style": "space_ambient",
+  "records": [
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "narwhal",
+        "song": "Somewhere out There",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/b7/c0/abb7c00f-508d-30d0-f192-ef428f615a29/mzaf_16103763870098723439.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/2a/76/b72a7693-eb37-6ca5-a9a7-eb80adb7b4b3/616908040293.png/600x600bb.jpg",
+        "release_date": "2024-07-26",
+        "duration_sec": "187.5",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/somewhere-out-there/1757843377",
+        "source_url": "https://music.apple.com/us/album/somewhere-out-there/1757843377?i=1757843378&uo=4",
+        "recording_id": "apple_music:1757843378",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "narwhal",
+        "song": "Somewhere out There",
+        "recordingUrl": "https://music.apple.com/us/album/somewhere-out-there/1757843377?i=1757843378&uo=4",
+        "recordingId": "apple_music:1757843378",
+        "provider": "apple_music",
+        "appleTrackId": "1757843378",
+        "releaseTitle": "Space Ambient - Drifting 002",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/b7/c0/abb7c00f-508d-30d0-f192-ef428f615a29/mzaf_16103763870098723439.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/somewhere-out-there/1757843377",
+        "evidenceLabel": "Apple Music · Space Ambient - Drifting 002",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757843377",
+        "appleArtistId": "1715730604",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/somewhere-out-there/1757843377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "narwhal"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:12.254Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/b7/c0/abb7c00f-508d-30d0-f192-ef428f615a29/mzaf_16103763870098723439.plus.aac.p.m4a",
+          "sha256": "595eaf7bb8919cc0843c321264e409d3582f5e2d0482504681bd757dd3cae084",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.224289833327425,
+          "checkedAt": "2026-12-15T01:00:12.254Z",
+          "recordingId": "apple_music:1757843378",
+          "artist": "narwhal",
+          "song": "Somewhere out There",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/b7/c0/abb7c00f-508d-30d0-f192-ef428f615a29/mzaf_16103763870098723439.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "74dce603bc834d7a521b5b9ca7ef166356fa5884ebfe59835cdb63a933428d7e",
+          "approvedInputRecordSha256": "f36a8530ffc4ca3aad77d5eb017c4ff303183145a7e06a30a67261ad23472f5d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Vaeret",
+        "song": "Lost Moon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/c6/dd/5bc6dd55-e0b8-4213-31c9-376034d8f852/mzaf_11516902189167823680.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/2a/76/b72a7693-eb37-6ca5-a9a7-eb80adb7b4b3/616908040293.png/600x600bb.jpg",
+        "release_date": "2024-07-26",
+        "duration_sec": "173.333",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lost-moon/1757843377",
+        "source_url": "https://music.apple.com/us/album/lost-moon/1757843377?i=1757843380&uo=4",
+        "recording_id": "apple_music:1757843380",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Vaeret",
+        "song": "Lost Moon",
+        "recordingUrl": "https://music.apple.com/us/album/lost-moon/1757843377?i=1757843380&uo=4",
+        "recordingId": "apple_music:1757843380",
+        "provider": "apple_music",
+        "appleTrackId": "1757843380",
+        "releaseTitle": "Space Ambient - Drifting 002",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/c6/dd/5bc6dd55-e0b8-4213-31c9-376034d8f852/mzaf_11516902189167823680.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lost-moon/1757843377",
+        "evidenceLabel": "Apple Music · Space Ambient - Drifting 002",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757843377",
+        "appleArtistId": "1720983785",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/lost-moon/1757843377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vaeret"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:10.540Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/c6/dd/5bc6dd55-e0b8-4213-31c9-376034d8f852/mzaf_11516902189167823680.plus.aac.p.m4a",
+          "sha256": "adb0edb1ca385de04076183ac54eca86a251e334481b135e087d3803738272cd",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1322550676683147,
+          "checkedAt": "2026-12-15T01:00:10.540Z",
+          "recordingId": "apple_music:1757843380",
+          "artist": "Vaeret",
+          "song": "Lost Moon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/c6/dd/5bc6dd55-e0b8-4213-31c9-376034d8f852/mzaf_11516902189167823680.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a30e9fddf4084f4b248f3ef0b99785ab7649508a8a20e8a49f08e2b35a265a98",
+          "approvedInputRecordSha256": "a8d6bc5e93acaeb8897e0d4a9d83f2bffa89499a8355a758b66afc0137b10765"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Dxcember",
+        "song": "Endlessly",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/89/0c/da890c00-edcf-c928-81eb-d48bf6c8b74b/mzaf_14528629065984785479.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/2a/76/b72a7693-eb37-6ca5-a9a7-eb80adb7b4b3/616908040293.png/600x600bb.jpg",
+        "release_date": "2024-07-26",
+        "duration_sec": "174.737",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/endlessly/1757843377",
+        "source_url": "https://music.apple.com/us/album/endlessly/1757843377?i=1757843381&uo=4",
+        "recording_id": "apple_music:1757843381",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Dxcember",
+        "song": "Endlessly",
+        "recordingUrl": "https://music.apple.com/us/album/endlessly/1757843377?i=1757843381&uo=4",
+        "recordingId": "apple_music:1757843381",
+        "provider": "apple_music",
+        "appleTrackId": "1757843381",
+        "releaseTitle": "Space Ambient - Drifting 002",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/89/0c/da890c00-edcf-c928-81eb-d48bf6c8b74b/mzaf_14528629065984785479.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/endlessly/1757843377",
+        "evidenceLabel": "Apple Music · Space Ambient - Drifting 002",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757843377",
+        "appleArtistId": "1530483301",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/endlessly/1757843377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dxcember"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:11.286Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/89/0c/da890c00-edcf-c928-81eb-d48bf6c8b74b/mzaf_14528629065984785479.plus.aac.p.m4a",
+          "sha256": "f0ac2e1a727e82c67102868626a4d19c0760aed5dd95999406a87927b2e58a7e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1869095676641055,
+          "checkedAt": "2026-12-15T01:00:11.286Z",
+          "recordingId": "apple_music:1757843381",
+          "artist": "Dxcember",
+          "song": "Endlessly",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/89/0c/da890c00-edcf-c928-81eb-d48bf6c8b74b/mzaf_14528629065984785479.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3e26e4381c6bb66cadfeb6b5373d29088c03ac7fe34d0d29bf9acef09b42847a",
+          "approvedInputRecordSha256": "81ff93fa9771920d89ad19ccf750a235440273a50eee77158b556ce35098c855"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Calmtone",
+        "song": "Gravitational Waves",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/8c/16/678c164e-8bc9-4679-d505-760cdbb99495/mzaf_13366658861094561323.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/2a/76/b72a7693-eb37-6ca5-a9a7-eb80adb7b4b3/616908040293.png/600x600bb.jpg",
+        "release_date": "2024-07-26",
+        "duration_sec": "179.2",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gravitational-waves/1757843377",
+        "source_url": "https://music.apple.com/us/album/gravitational-waves/1757843377?i=1757843382&uo=4",
+        "recording_id": "apple_music:1757843382",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Calmtone",
+        "song": "Gravitational Waves",
+        "recordingUrl": "https://music.apple.com/us/album/gravitational-waves/1757843377?i=1757843382&uo=4",
+        "recordingId": "apple_music:1757843382",
+        "provider": "apple_music",
+        "appleTrackId": "1757843382",
+        "releaseTitle": "Space Ambient - Drifting 002",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/8c/16/678c164e-8bc9-4679-d505-760cdbb99495/mzaf_13366658861094561323.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gravitational-waves/1757843377",
+        "evidenceLabel": "Apple Music · Space Ambient - Drifting 002",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757843377",
+        "appleArtistId": "1710713157",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/gravitational-waves/1757843377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Calmtone"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:12.653Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/8c/16/678c164e-8bc9-4679-d505-760cdbb99495/mzaf_13366658861094561323.plus.aac.p.m4a",
+          "sha256": "821a948a6ea5d360fa3465b4dcff4517105510cd6b4191ef73562867a54a942f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2013189766667858,
+          "checkedAt": "2026-12-15T01:00:12.653Z",
+          "recordingId": "apple_music:1757843382",
+          "artist": "Calmtone",
+          "song": "Gravitational Waves",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/8c/16/678c164e-8bc9-4679-d505-760cdbb99495/mzaf_13366658861094561323.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6099e16b59f8e5160e1c3f8255c4ed6de8497efe290e0baf5d826799e62f01a7",
+          "approvedInputRecordSha256": "faf891d5edacccd1e400aa24a278d1b2c19a65a28d42a5cc160b606c6d3da7f7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Thorsten A.",
+        "song": "Lost Among the Stars",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/b8/7a/a2b87aab-d15f-12eb-e74f-e8696e69a9a5/mzaf_9734961524284321486.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/2a/76/b72a7693-eb37-6ca5-a9a7-eb80adb7b4b3/616908040293.png/600x600bb.jpg",
+        "release_date": "2024-07-26",
+        "duration_sec": "185.806",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lost-among-the-stars/1757843377",
+        "source_url": "https://music.apple.com/us/album/lost-among-the-stars/1757843377?i=1757843383&uo=4",
+        "recording_id": "apple_music:1757843383",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Thorsten A.",
+        "song": "Lost Among the Stars",
+        "recordingUrl": "https://music.apple.com/us/album/lost-among-the-stars/1757843377?i=1757843383&uo=4",
+        "recordingId": "apple_music:1757843383",
+        "provider": "apple_music",
+        "appleTrackId": "1757843383",
+        "releaseTitle": "Space Ambient - Drifting 002",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/b8/7a/a2b87aab-d15f-12eb-e74f-e8696e69a9a5/mzaf_9734961524284321486.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lost-among-the-stars/1757843377",
+        "evidenceLabel": "Apple Music · Space Ambient - Drifting 002",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757843377",
+        "appleArtistId": "1730825039",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/lost-among-the-stars/1757843377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Thorsten A."
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:13.151Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/b8/7a/a2b87aab-d15f-12eb-e74f-e8696e69a9a5/mzaf_9734961524284321486.plus.aac.p.m4a",
+          "sha256": "ace7970020acd7a91ad925193587db7df9052b02ab9b6a4bf79ea5cdcd2d6b20",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.17821749399999,
+          "checkedAt": "2026-12-15T01:00:13.151Z",
+          "recordingId": "apple_music:1757843383",
+          "artist": "Thorsten A.",
+          "song": "Lost Among the Stars",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/b8/7a/a2b87aab-d15f-12eb-e74f-e8696e69a9a5/mzaf_9734961524284321486.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fcdea4c89272f9099aaeb4603e5a129156f7111573826e7dd66f2f523ce07f3f",
+          "approvedInputRecordSha256": "10da55478ce887faae82816c1772ccb9c5404c9364cbc05b51f9326ec41679ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Morka",
+        "song": "Vega",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/10/be/1810beb2-fcbf-9134-60ff-886e6166a246/mzaf_6395210351167769074.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/2a/76/b72a7693-eb37-6ca5-a9a7-eb80adb7b4b3/616908040293.png/600x600bb.jpg",
+        "release_date": "2024-07-26",
+        "duration_sec": "142.516",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vega/1757843377",
+        "source_url": "https://music.apple.com/us/album/vega/1757843377?i=1757843384&uo=4",
+        "recording_id": "apple_music:1757843384",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Morka",
+        "song": "Vega",
+        "recordingUrl": "https://music.apple.com/us/album/vega/1757843377?i=1757843384&uo=4",
+        "recordingId": "apple_music:1757843384",
+        "provider": "apple_music",
+        "appleTrackId": "1757843384",
+        "releaseTitle": "Space Ambient - Drifting 002",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/10/be/1810beb2-fcbf-9134-60ff-886e6166a246/mzaf_6395210351167769074.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vega/1757843377",
+        "evidenceLabel": "Apple Music · Space Ambient - Drifting 002",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757843377",
+        "appleArtistId": "1478492473",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/vega/1757843377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Morka"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:09.908Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/10/be/1810beb2-fcbf-9134-60ff-886e6166a246/mzaf_6395210351167769074.plus.aac.p.m4a",
+          "sha256": "837402c84200e37b3ced1a709faa1a3689af250e3def05a2301bbf02ed828b9b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0382583130013154,
+          "checkedAt": "2026-12-15T01:02:09.908Z",
+          "recordingId": "apple_music:1757843384",
+          "artist": "Morka",
+          "song": "Vega",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/10/be/1810beb2-fcbf-9134-60ff-886e6166a246/mzaf_6395210351167769074.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f1e22920f7cebc62ea5843e5b899b03f047cfb19ed81a29effa6e727c1910a5",
+          "approvedInputRecordSha256": "d89095d8e8f8e055e8451792b21bc21b6fb9d02210b03337c166606b413e8a0d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "darungara",
+        "song": "Light Echoes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/6e/f1/ba6ef13b-031a-414e-a654-6bd3e93a306f/mzaf_9213057640953352660.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/2a/76/b72a7693-eb37-6ca5-a9a7-eb80adb7b4b3/616908040293.png/600x600bb.jpg",
+        "release_date": "2024-07-26",
+        "duration_sec": "176.0",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/light-echoes/1757843377",
+        "source_url": "https://music.apple.com/us/album/light-echoes/1757843377?i=1757843385&uo=4",
+        "recording_id": "apple_music:1757843385",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "darungara",
+        "song": "Light Echoes",
+        "recordingUrl": "https://music.apple.com/us/album/light-echoes/1757843377?i=1757843385&uo=4",
+        "recordingId": "apple_music:1757843385",
+        "provider": "apple_music",
+        "appleTrackId": "1757843385",
+        "releaseTitle": "Space Ambient - Drifting 002",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/6e/f1/ba6ef13b-031a-414e-a654-6bd3e93a306f/mzaf_9213057640953352660.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/light-echoes/1757843377",
+        "evidenceLabel": "Apple Music · Space Ambient - Drifting 002",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757843377",
+        "appleArtistId": "1717737654",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/light-echoes/1757843377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "darungara"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:39.174Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/6e/f1/ba6ef13b-031a-414e-a654-6bd3e93a306f/mzaf_9213057640953352660.plus.aac.p.m4a",
+          "sha256": "4e663f819b3f6b07b044ee3dfb62c65a2362b7d546013c82f1bf73608d2f56ae",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1914522796700795,
+          "checkedAt": "2026-12-15T01:09:39.174Z",
+          "recordingId": "apple_music:1757843385",
+          "artist": "darungara",
+          "song": "Light Echoes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/6e/f1/ba6ef13b-031a-414e-a654-6bd3e93a306f/mzaf_9213057640953352660.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1f5fa245c2d150ac53960102dcb8e8753faf7a87ed16dd43a6c92323ed24f1fd",
+          "approvedInputRecordSha256": "83f66ef62bcf76bbc1918e4edbfdd7ff3bbc5fe4bedebc43e9c88d24715823c3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Atl4ntis",
+        "song": "Paper Rockets",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/03/36/9c0336ee-bf53-b3fe-992f-29d6e309d0d4/mzaf_14935969279311241775.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/2a/76/b72a7693-eb37-6ca5-a9a7-eb80adb7b4b3/616908040293.png/600x600bb.jpg",
+        "release_date": "2024-07-26",
+        "duration_sec": "195.0",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/paper-rockets/1757843377",
+        "source_url": "https://music.apple.com/us/album/paper-rockets/1757843377?i=1757843386&uo=4",
+        "recording_id": "apple_music:1757843386",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Atl4ntis",
+        "song": "Paper Rockets",
+        "recordingUrl": "https://music.apple.com/us/album/paper-rockets/1757843377?i=1757843386&uo=4",
+        "recordingId": "apple_music:1757843386",
+        "provider": "apple_music",
+        "appleTrackId": "1757843386",
+        "releaseTitle": "Space Ambient - Drifting 002",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/03/36/9c0336ee-bf53-b3fe-992f-29d6e309d0d4/mzaf_14935969279311241775.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/paper-rockets/1757843377",
+        "evidenceLabel": "Apple Music · Space Ambient - Drifting 002",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757843377",
+        "appleArtistId": "1719796812",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/paper-rockets/1757843377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Atl4ntis"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:39.324Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/03/36/9c0336ee-bf53-b3fe-992f-29d6e309d0d4/mzaf_14935969279311241775.plus.aac.p.m4a",
+          "sha256": "e045f58310cab2c2934ed3642ccf6f0b9aaa4c619732393b953b7ecaa746a65f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0029896283369637,
+          "checkedAt": "2026-12-15T01:09:39.324Z",
+          "recordingId": "apple_music:1757843386",
+          "artist": "Atl4ntis",
+          "song": "Paper Rockets",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/03/36/9c0336ee-bf53-b3fe-992f-29d6e309d0d4/mzaf_14935969279311241775.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "932892a21f4b2f335783a1a5800d01f91a592ea79c12d5fb43693414451c7e5b",
+          "approvedInputRecordSha256": "f6dcfb05137e42324c9e85792e7ead750ca743280ddd991ecfbc830c3d7bc445"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Floating Tones",
+        "song": "Walk Among the Stars",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/07/cc/0207cc43-581f-1648-3b14-c1feef6bc15d/mzaf_9468107786398207538.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/2a/76/b72a7693-eb37-6ca5-a9a7-eb80adb7b4b3/616908040293.png/600x600bb.jpg",
+        "release_date": "2024-07-26",
+        "duration_sec": "194.366",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/walk-among-the-stars/1757843377",
+        "source_url": "https://music.apple.com/us/album/walk-among-the-stars/1757843377?i=1757843387&uo=4",
+        "recording_id": "apple_music:1757843387",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Floating Tones",
+        "song": "Walk Among the Stars",
+        "recordingUrl": "https://music.apple.com/us/album/walk-among-the-stars/1757843377?i=1757843387&uo=4",
+        "recordingId": "apple_music:1757843387",
+        "provider": "apple_music",
+        "appleTrackId": "1757843387",
+        "releaseTitle": "Space Ambient - Drifting 002",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/07/cc/0207cc43-581f-1648-3b14-c1feef6bc15d/mzaf_9468107786398207538.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/walk-among-the-stars/1757843377",
+        "evidenceLabel": "Apple Music · Space Ambient - Drifting 002",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757843377",
+        "appleArtistId": "1718519270",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/walk-among-the-stars/1757843377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Floating Tones"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:40.636Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/07/cc/0207cc43-581f-1648-3b14-c1feef6bc15d/mzaf_9468107786398207538.plus.aac.p.m4a",
+          "sha256": "69fd0038ee0a00a6c2bad41a9a267ac2e44ec61701c44e207eafbf481d760bef",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.033056735667073,
+          "checkedAt": "2026-12-15T01:09:40.636Z",
+          "recordingId": "apple_music:1757843387",
+          "artist": "Floating Tones",
+          "song": "Walk Among the Stars",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/07/cc/0207cc43-581f-1648-3b14-c1feef6bc15d/mzaf_9468107786398207538.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fdd7782f3a38442edd694df7ba740c441161a9c588b1aba28c8715713bda1a8d",
+          "approvedInputRecordSha256": "b948656f6cc306e9efed3b57ca003b43ed348e0c7c40ef196d4a5cddaba4b402"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "space_ambient",
+        "artist": "Cloud Architect",
+        "song": "Frozen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ca/9e/c9ca9e57-a16a-082a-a5e6-2bb9bc325ec2/mzaf_7801782147160894466.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/2a/76/b72a7693-eb37-6ca5-a9a7-eb80adb7b4b3/616908040293.png/600x600bb.jpg",
+        "release_date": "2024-07-26",
+        "duration_sec": "171.692",
+        "artist_genre": "space ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/frozen/1757843377",
+        "source_url": "https://music.apple.com/us/album/frozen/1757843377?i=1757843388&uo=4",
+        "recording_id": "apple_music:1757843388",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "space_ambient",
+        "artist": "Cloud Architect",
+        "song": "Frozen",
+        "recordingUrl": "https://music.apple.com/us/album/frozen/1757843377?i=1757843388&uo=4",
+        "recordingId": "apple_music:1757843388",
+        "provider": "apple_music",
+        "appleTrackId": "1757843388",
+        "releaseTitle": "Space Ambient - Drifting 002",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ca/9e/c9ca9e57-a16a-082a-a5e6-2bb9bc325ec2/mzaf_7801782147160894466.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/frozen/1757843377",
+        "evidenceLabel": "Apple Music · Space Ambient - Drifting 002",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757843377",
+        "appleArtistId": "280593796",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/frozen/1757843377",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cloud Architect"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:41.557Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ca/9e/c9ca9e57-a16a-082a-a5e6-2bb9bc325ec2/mzaf_7801782147160894466.plus.aac.p.m4a",
+          "sha256": "ad5c69aa363863066bad5265dfa2a286e35893b175b1defd16e8fa8576ca36c9",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1890443766681145,
+          "checkedAt": "2026-12-15T01:09:41.557Z",
+          "recordingId": "apple_music:1757843388",
+          "artist": "Cloud Architect",
+          "song": "Frozen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ca/9e/c9ca9e57-a16a-082a-a5e6-2bb9bc325ec2/mzaf_7801782147160894466.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "811d6dc89f9c494dd55148780ddc49002798f94483320d42f9423029dfdf269c",
+          "approvedInputRecordSha256": "c16fb56017354d12fcb37e75bf441de3fb43cbfd7d5920e2b38b9631ae308f4f"
+        }
+      }
+    }
+  ],
+  "identityAliases": [],
+  "performerMemberships": [],
+  "recordingParticipants": [],
+  "checkedAt": "2026-12-15T01:09:41.557Z",
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1757843378",
+      "apple_music:1757843380",
+      "apple_music:1757843381",
+      "apple_music:1757843382",
+      "apple_music:1757843383",
+      "apple_music:1757843384",
+      "apple_music:1757843385",
+      "apple_music:1757843386",
+      "apple_music:1757843387",
+      "apple_music:1757843388"
+    ],
+    "verifiedAt": "2026-12-15T01:09:41.557Z"
+  },
+  "provenance": {
+    "newSource": "style_depth_reviewed_20261210",
+    "newRecordingIds": [
+      "apple_music:1757843378",
+      "apple_music:1757843380",
+      "apple_music:1757843381",
+      "apple_music:1757843382",
+      "apple_music:1757843383",
+      "apple_music:1757843384",
+      "apple_music:1757843385",
+      "apple_music:1757843386",
+      "apple_music:1757843387",
+      "apple_music:1757843388"
+    ],
+    "edition": "automatic_variety_20261214",
+    "priorCatalogs": [],
+    "noProviderEquivalenceInferred": true,
+    "tempoUnknown": true,
+    "proposalSha256": "9922aa9c9fb445198920ccf3c18a8ebb155956e29ab659cda345978287c545c6",
+    "audioHarnesses": [
+      "06bbee4d6353ce2ad3ce6dfeff9d5b03e5ee5105fd04d9b9a90ba6b43e6b2554",
+      "c450afb5106a6d4aab183dad89a01bc5a39ec2ffa50b4f566f467bcec0a1ec91"
+    ],
+    "audioReceiptSha256": "d75f550629d26eb9ea2e871acbf2959951db44bf5586208307abda23c850f2e0",
+    "integratedSwipeAcceptance": "Separate release validation. Individual previews have playback receipts."
+  }
+}

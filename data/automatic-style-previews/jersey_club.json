@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "jersey_club",
-  "checkedAt": "2026-12-13T22:19:33.506Z",
+  "checkedAt": "2026-12-15T01:02:53.720Z",
   "records": [
     {
       "row": {
@@ -452,6 +452,580 @@
           "approvedInputRecordSha256": "ca719527d1e331c0fae31619f5e0d56d2734725a329c8580c7b405c117118738"
         }
       }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "DJ Smallz 732",
+        "song": "SOMEBODY ( Jersey Club )",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b9/ed/ac/b9edac08-6752-3d52-f362-dff81176e078/mzaf_4457056013670206679.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/58/41/0f/58410f8f-b647-3ccb-f1b7-f654d3921ea3/e845252f-7d57-49da-8396-4e37ad030a5b.jpg/600x600bb.jpg",
+        "release_date": "2022-07-20",
+        "duration_sec": "126.657",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/somebody-jersey-club/1633419053",
+        "source_url": "https://music.apple.com/us/album/somebody-jersey-club/1633419053?i=1633419058&uo=4",
+        "recording_id": "apple_music:1633419058",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "DJ Smallz 732",
+        "song": "SOMEBODY ( Jersey Club )",
+        "recordingUrl": "https://music.apple.com/us/album/somebody-jersey-club/1633419053?i=1633419058&uo=4",
+        "recordingId": "apple_music:1633419058",
+        "provider": "apple_music",
+        "appleTrackId": "1633419058",
+        "releaseTitle": "SOMEBODY ( Jersey Club ) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b9/ed/ac/b9edac08-6752-3d52-f362-dff81176e078/mzaf_4457056013670206679.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/somebody-jersey-club/1633419053",
+        "evidenceLabel": "Apple Music · SOMEBODY ( Jersey Club ) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1633419053",
+        "appleArtistId": "1011268942",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/somebody-jersey-club/1633419053",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Smallz 732"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:53:36.047Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b9/ed/ac/b9edac08-6752-3d52-f362-dff81176e078/mzaf_4457056013670206679.plus.aac.p.m4a",
+          "sha256": "b19a139fa89c64870b4055e466e63c5f805778234846e93000f675d2414bb870",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2219777586680673,
+          "checkedAt": "2026-12-15T00:53:36.047Z",
+          "recordingId": "apple_music:1633419058",
+          "artist": "DJ Smallz 732",
+          "song": "SOMEBODY ( Jersey Club )",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b9/ed/ac/b9edac08-6752-3d52-f362-dff81176e078/mzaf_4457056013670206679.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e2a03e17a91948b6bad8a3f568a610e9301c0a0ffc0f4d01614e192dce2bbae",
+          "approvedInputRecordSha256": "fbbb759910fcf975156ece67e902a67eb69929578d01d2008806f3a8ea1947e8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "DJ Tray",
+        "song": "I Tote (Jersey Club)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/8d/49/668d49c0-c027-4538-9e5e-ba1444b0ba94/mzaf_12996160479676521377.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/91/57/53/91575382-089c-bbda-ceda-d238788eb709/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-11-30",
+        "duration_sec": "116.82",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/i-tote-jersey-club/1657345227",
+        "source_url": "https://music.apple.com/us/album/i-tote-jersey-club/1657345227?i=1657345229&uo=4",
+        "recording_id": "apple_music:1657345229",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "DJ Tray",
+        "song": "I Tote (Jersey Club)",
+        "recordingUrl": "https://music.apple.com/us/album/i-tote-jersey-club/1657345227?i=1657345229&uo=4",
+        "recordingId": "apple_music:1657345229",
+        "provider": "apple_music",
+        "appleTrackId": "1657345229",
+        "releaseTitle": "I Tote (Jersey Club) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/8d/49/668d49c0-c027-4538-9e5e-ba1444b0ba94/mzaf_12996160479676521377.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/i-tote-jersey-club/1657345227",
+        "evidenceLabel": "Apple Music · I Tote (Jersey Club) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1657345227",
+        "appleArtistId": "349716235",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/i-tote-jersey-club/1657345227",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Tray"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:08.585Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/8d/49/668d49c0-c027-4538-9e5e-ba1444b0ba94/mzaf_12996160479676521377.plus.aac.p.m4a",
+          "sha256": "13815d40670340d72a2f40eb917d1463b3b7f2da20db49706533af9d6671182b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.208624068662603,
+          "checkedAt": "2026-12-15T00:58:08.585Z",
+          "recordingId": "apple_music:1657345229",
+          "artist": "DJ Tray",
+          "song": "I Tote (Jersey Club)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/8d/49/668d49c0-c027-4538-9e5e-ba1444b0ba94/mzaf_12996160479676521377.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1a8b83d5b2205b96d9ca9ec32312efbf9693f28a6da1b3716489f8ab8265758f",
+          "approvedInputRecordSha256": "a8a9e519440ecffd67be79ff5920f2fa9d0d2e52bc4cc4a86dce181a64bf5ab5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Médio grave & TWERNKATION28",
+        "song": "Poison (Jersey Club Remix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/85/36/b485366f-2c64-5524-edb1-ca9581fca847/mzaf_445675065874390118.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/57/e1/9157e148-00e9-bfbd-7727-f66ea9dd1c23/8718521287054.jpg/600x600bb.jpg",
+        "release_date": "2025-05-20",
+        "duration_sec": "149.798",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/poison-jersey-club-remix/6766679911",
+        "source_url": "https://music.apple.com/us/album/poison-jersey-club-remix/6766679911?i=6766679912&uo=4",
+        "recording_id": "apple_music:6766679912",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Médio grave & TWERNKATION28",
+        "song": "Poison (Jersey Club Remix)",
+        "recordingUrl": "https://music.apple.com/us/album/poison-jersey-club-remix/6766679911?i=6766679912&uo=4",
+        "recordingId": "apple_music:6766679912",
+        "provider": "apple_music",
+        "appleTrackId": "6766679912",
+        "releaseTitle": "Poison (Jersey Club Remix) - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/85/36/b485366f-2c64-5524-edb1-ca9581fca847/mzaf_445675065874390118.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/poison-jersey-club-remix/6766679911",
+        "evidenceLabel": "Apple Music · Poison (Jersey Club Remix) - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6766679911",
+        "appleArtistId": "1628231625",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/poison-jersey-club-remix/6766679911",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Médio grave & TWERNKATION28"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:13.163Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/85/36/b485366f-2c64-5524-edb1-ca9581fca847/mzaf_445675065874390118.plus.aac.p.m4a",
+          "sha256": "98c1180cd0677a733e35108001d14f88543d87c4e4ab474b2f5505c8d3af41c7",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.178896813330084,
+          "checkedAt": "2026-12-15T00:58:13.163Z",
+          "recordingId": "apple_music:6766679912",
+          "artist": "Médio grave & TWERNKATION28",
+          "song": "Poison (Jersey Club Remix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/85/36/b485366f-2c64-5524-edb1-ca9581fca847/mzaf_445675065874390118.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e81d5f31c1c089c91cca7f8138c735ae28d59b1982ba75bc185fc095243c3fbe",
+          "approvedInputRecordSha256": "9b2b715bb7b4f538e5f12e377eea57c0d48a8efca7de18b07636256dff6e95c3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "SteezTheProducer",
+        "song": "Bad Habit (Jersey Club)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/42/c7/c442c7f5-e7de-e83f-a9ff-f41b2351def5/mzaf_13790925003323734075.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7d/cb/04/7dcb04ea-4bd1-e4b6-5e69-73a45b8820ee/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-10-01",
+        "duration_sec": "111.484",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bad-habit-jersey-club/1650798693",
+        "source_url": "https://music.apple.com/us/album/bad-habit-jersey-club/1650798693?i=1650798694&uo=4",
+        "recording_id": "apple_music:1650798694",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "SteezTheProducer",
+        "song": "Bad Habit (Jersey Club)",
+        "recordingUrl": "https://music.apple.com/us/album/bad-habit-jersey-club/1650798693?i=1650798694&uo=4",
+        "recordingId": "apple_music:1650798694",
+        "provider": "apple_music",
+        "appleTrackId": "1650798694",
+        "releaseTitle": "Bad Habit (Jersey Club) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/42/c7/c442c7f5-e7de-e83f-a9ff-f41b2351def5/mzaf_13790925003323734075.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bad-habit-jersey-club/1650798693",
+        "evidenceLabel": "Apple Music · Bad Habit (Jersey Club) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1650798693",
+        "appleArtistId": "1637086648",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bad-habit-jersey-club/1650798693",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SteezTheProducer"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:47.817Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/42/c7/c442c7f5-e7de-e83f-a9ff-f41b2351def5/mzaf_13790925003323734075.plus.aac.p.m4a",
+          "sha256": "d52b241921589b0dc879d72b95e9357d92c3b9d694df80b227db7135026a6232",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1384723689965184,
+          "checkedAt": "2026-12-15T01:02:47.817Z",
+          "recordingId": "apple_music:1650798694",
+          "artist": "SteezTheProducer",
+          "song": "Bad Habit (Jersey Club)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/42/c7/c442c7f5-e7de-e83f-a9ff-f41b2351def5/mzaf_13790925003323734075.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9f348f3b84c35effc328f41fde50f524d35f0d02fc1fdcac3299b32a35c69ad5",
+          "approvedInputRecordSha256": "34c4f79bdc12468ac4758fc064903dd88be0c92df6df615d6579212c4103a32e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Jay The Mixer",
+        "song": "Odyssey \"JerseyClub\"",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/db/16/36/db1636d2-4bb0-cf70-feb0-ad14bd3d801c/mzaf_3874781262273243137.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/dc/05/60/dc0560a2-c995-14cc-5492-99cd8a2822a7/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-07-21",
+        "duration_sec": "144.091",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/odyssey-jerseyclub/1668342192",
+        "source_url": "https://music.apple.com/us/album/odyssey-jerseyclub/1668342192?i=1668342193&uo=4",
+        "recording_id": "apple_music:1668342193",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Jay The Mixer",
+        "song": "Odyssey \"JerseyClub\"",
+        "recordingUrl": "https://music.apple.com/us/album/odyssey-jerseyclub/1668342192?i=1668342193&uo=4",
+        "recordingId": "apple_music:1668342193",
+        "provider": "apple_music",
+        "appleTrackId": "1668342193",
+        "releaseTitle": "Odyssey \"JerseyClub\" - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/db/16/36/db1636d2-4bb0-cf70-feb0-ad14bd3d801c/mzaf_3874781262273243137.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/odyssey-jerseyclub/1668342192",
+        "evidenceLabel": "Apple Music · Odyssey \"JerseyClub\" - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1668342192",
+        "appleArtistId": "1605896206",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/odyssey-jerseyclub/1668342192",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jay The Mixer"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:49.200Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/db/16/36/db1636d2-4bb0-cf70-feb0-ad14bd3d801c/mzaf_3874781262273243137.plus.aac.p.m4a",
+          "sha256": "fdbcc53635607ed0c1e526a1eb6d88de85bf714b0afbbf4f6d2f305b0ce451f6",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2418781216679897,
+          "checkedAt": "2026-12-15T01:02:49.200Z",
+          "recordingId": "apple_music:1668342193",
+          "artist": "Jay The Mixer",
+          "song": "Odyssey \"JerseyClub\"",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/db/16/36/db1636d2-4bb0-cf70-feb0-ad14bd3d801c/mzaf_3874781262273243137.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d6cb60b99ee083cc6bd6a85cf0e2aa12281362390e53e35d7219c85ce394cd2c",
+          "approvedInputRecordSha256": "7814cd7bf3454e69167252305bcd5d6812caf6fd47b25159abae03ea5418bad7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "mcvert",
+        "song": "222  JerseyClub",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/89/64/62896448-f05a-bdf7-fac2-366fed66326b/mzaf_8277612566275980350.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/e0/e6/d1e0e62b-ef8b-3ab8-749c-f0029f3361cc/859775644953_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-04-15",
+        "duration_sec": "107.102",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/222-jerseyclub/1696239929",
+        "source_url": "https://music.apple.com/us/album/222-jerseyclub/1696239929?i=1696239931&uo=4",
+        "recording_id": "apple_music:1696239931",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "mcvert",
+        "song": "222  JerseyClub",
+        "recordingUrl": "https://music.apple.com/us/album/222-jerseyclub/1696239929?i=1696239931&uo=4",
+        "recordingId": "apple_music:1696239931",
+        "provider": "apple_music",
+        "appleTrackId": "1696239931",
+        "releaseTitle": "222  JerseyClub - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/89/64/62896448-f05a-bdf7-fac2-366fed66326b/mzaf_8277612566275980350.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/222-jerseyclub/1696239929",
+        "evidenceLabel": "Apple Music · 222  JerseyClub - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1696239929",
+        "appleArtistId": "1684936096",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/222-jerseyclub/1696239929",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mcvert"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:49.571Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/89/64/62896448-f05a-bdf7-fac2-366fed66326b/mzaf_8277612566275980350.plus.aac.p.m4a",
+          "sha256": "acb9ce1a3f4856086aa351a08fbc975eecd1277ba6875e315ede7275a78f8796",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.190528532670438,
+          "checkedAt": "2026-12-15T01:02:49.571Z",
+          "recordingId": "apple_music:1696239931",
+          "artist": "mcvert",
+          "song": "222  JerseyClub",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/89/64/62896448-f05a-bdf7-fac2-366fed66326b/mzaf_8277612566275980350.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bceef353a8721c390cd08e4a33c8225799bd7c4f09fac6a3d70a57fa39850a8f",
+          "approvedInputRecordSha256": "ede1224dc770bb17dbc9a1d14c7e8f58bab8606692c8bddaca41a10116882cfb"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "4BANDZ",
+        "song": "Dance on the wall (JerseyClub )",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/86/66/ee866618-aadf-d68c-2b1d-1d7118c65756/mzaf_7609569157346093859.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/1c/f9/c11cf98e-8a63-31c7-1171-2a49d5b0a7a1/199041917313-copy-b82294c8.png/600x600bb.jpg",
+        "release_date": "2025-02-14",
+        "duration_sec": "106.397",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dance-on-the-wall-jerseyclub/1796018617",
+        "source_url": "https://music.apple.com/us/album/dance-on-the-wall-jerseyclub/1796018617?i=1796018618&uo=4",
+        "recording_id": "apple_music:1796018618",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "4BANDZ",
+        "song": "Dance on the wall (JerseyClub )",
+        "recordingUrl": "https://music.apple.com/us/album/dance-on-the-wall-jerseyclub/1796018617?i=1796018618&uo=4",
+        "recordingId": "apple_music:1796018618",
+        "provider": "apple_music",
+        "appleTrackId": "1796018618",
+        "releaseTitle": "Dance on the wall (JerseyClub ) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/86/66/ee866618-aadf-d68c-2b1d-1d7118c65756/mzaf_7609569157346093859.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dance-on-the-wall-jerseyclub/1796018617",
+        "evidenceLabel": "Apple Music · Dance on the wall (JerseyClub ) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1796018617",
+        "appleArtistId": "1450948011",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/dance-on-the-wall-jerseyclub/1796018617",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "4BANDZ"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:53.720Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/86/66/ee866618-aadf-d68c-2b1d-1d7118c65756/mzaf_7609569157346093859.plus.aac.p.m4a",
+          "sha256": "64aba6cb037b0bf44e46471dc3c4ee14e2a9e10092da67a4bc057202da76bbca",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.070531723328766,
+          "checkedAt": "2026-12-15T01:02:53.720Z",
+          "recordingId": "apple_music:1796018618",
+          "artist": "4BANDZ",
+          "song": "Dance on the wall (JerseyClub )",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/86/66/ee866618-aadf-d68c-2b1d-1d7118c65756/mzaf_7609569157346093859.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ceaaa546d4a069f897f6f3f92c192ba7912daa00fd42b8dae79283f4738fd593",
+          "approvedInputRecordSha256": "f6aed0a1694da6ac260c923e959e3ebaa47a8e65505b91a509d596a88a7ada34"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -517,5 +1091,17 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1633419058",
+      "apple_music:1657345229",
+      "apple_music:6766679912",
+      "apple_music:1650798694",
+      "apple_music:1668342193",
+      "apple_music:1696239931",
+      "apple_music:1796018618"
+    ],
+    "verifiedAt": "2026-12-15T01:02:53.720Z"
   }
 }

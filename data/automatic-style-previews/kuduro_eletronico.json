@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "kuduro_eletronico",
-  "checkedAt": "2026-12-13T22:24:35.927Z",
+  "checkedAt": "2026-12-15T00:59:49.373Z",
   "records": [
     {
       "row": {
@@ -422,6 +422,580 @@
           "approvedInputRecordSha256": "3acee488a774d463968a339b1365c0dc09d1d0b2058609051da6b72fc1142587"
         }
       }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Shabba Tigre",
+        "song": "Kudur C Kuduro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/93/1e/48931ef4-8494-1c32-4cb4-3445657c5db3/mzaf_13605003172168438733.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/1b/66/6b/mzi.kcqqpkts.jpg/600x600bb.jpg",
+        "release_date": "2009-05-22",
+        "duration_sec": "264.347",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kudur-c-kuduro/317765352",
+        "source_url": "https://music.apple.com/us/album/kudur-c-kuduro/317765352?i=317765492&uo=4",
+        "recording_id": "apple_music:317765492",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Shabba Tigre",
+        "song": "Kudur C Kuduro",
+        "recordingUrl": "https://music.apple.com/us/album/kudur-c-kuduro/317765352?i=317765492&uo=4",
+        "recordingId": "apple_music:317765492",
+        "provider": "apple_music",
+        "appleTrackId": "317765492",
+        "releaseTitle": "Kudur C Kuduro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/93/1e/48931ef4-8494-1c32-4cb4-3445657c5db3/mzaf_13605003172168438733.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kudur-c-kuduro/317765352",
+        "evidenceLabel": "Apple Music · Kudur C Kuduro",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "317765352",
+        "appleArtistId": "313214887",
+        "applePrimaryGenre": "French Pop",
+        "metadataUrl": "https://music.apple.com/us/album/kudur-c-kuduro/317765352",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shabba Tigre"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:05.798Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/93/1e/48931ef4-8494-1c32-4cb4-3445657c5db3/mzaf_13605003172168438733.plus.aac.p.m4a",
+          "sha256": "b57dc7f94961e1fd8db9584d88ca227b5f125bdda668c99992b9d1163e9e409b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1599079490014637,
+          "checkedAt": "2026-12-15T00:59:05.798Z",
+          "recordingId": "apple_music:317765492",
+          "artist": "Shabba Tigre",
+          "song": "Kudur C Kuduro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/93/1e/48931ef4-8494-1c32-4cb4-3445657c5db3/mzaf_13605003172168438733.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "932d6dd5d76270834806a9fe076659b5471f6f7fc4cfdffa1bb0cf9f9aa10027",
+          "approvedInputRecordSha256": "958880006f6244654e648ba1e6d5f8e8f6a9137db638d3cd930790fa56da7a9c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Costuleta",
+        "song": "Tchiriri",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/9f/b0/839fb093-0087-7e32-23da-4ba677706646/mzaf_5424472253961903274.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/82/db/e682dbc4-9cc8-c95e-52d0-26b9ce42cfab/mzi.sxuilkjy.jpg/600x600bb.jpg",
+        "release_date": "2008-05-25",
+        "duration_sec": "256.013",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tchiriri/296394291",
+        "source_url": "https://music.apple.com/us/album/tchiriri/296394291?i=296394296&uo=4",
+        "recording_id": "apple_music:296394296",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Costuleta",
+        "song": "Tchiriri",
+        "recordingUrl": "https://music.apple.com/us/album/tchiriri/296394291?i=296394296&uo=4",
+        "recordingId": "apple_music:296394296",
+        "provider": "apple_music",
+        "appleTrackId": "296394296",
+        "releaseTitle": "Kuduro, a Dança Tchiriri !!!",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/9f/b0/839fb093-0087-7e32-23da-4ba677706646/mzaf_5424472253961903274.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tchiriri/296394291",
+        "evidenceLabel": "Apple Music · Kuduro, a Dança Tchiriri !!!",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "296394291",
+        "appleArtistId": "296394292",
+        "applePrimaryGenre": "MPB",
+        "metadataUrl": "https://music.apple.com/us/album/tchiriri/296394291",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Costuleta"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:19.187Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/9f/b0/839fb093-0087-7e32-23da-4ba677706646/mzaf_5424472253961903274.plus.aac.p.m4a",
+          "sha256": "ac782791fe59de0993cc557b7341e0b1160bba830a0381b4251ce8ec058585e2",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1518689959964874,
+          "checkedAt": "2026-12-15T00:59:19.187Z",
+          "recordingId": "apple_music:296394296",
+          "artist": "Costuleta",
+          "song": "Tchiriri",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/9f/b0/839fb093-0087-7e32-23da-4ba677706646/mzaf_5424472253961903274.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "153fd2dc397cf4df9c86c94c0a872973bd318f8b1bb5f2586e110b2327663493",
+          "approvedInputRecordSha256": "7dff3ec532b0743cea0288ba96a058e4d2a408b7062b74db310a3e0f1ad73e22"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Helder",
+        "song": "Chama a mãe dele",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/1b/f5/e11bf578-564c-2f81-e3c1-432e32ebd7dc/mzaf_16787379594638148697.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/e0/7d/ac/e07dac4c-45ff-7195-3714-84821de88df3/cover.jpg/600x600bb.jpg",
+        "release_date": "2002-12-09",
+        "duration_sec": "240.64",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chama-a-m%C3%A3e-dele/576239118",
+        "source_url": "https://music.apple.com/us/album/chama-a-m%C3%A3e-dele/576239118?i=576239126&uo=4",
+        "recording_id": "apple_music:576239126",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Helder",
+        "song": "Chama a mãe dele",
+        "recordingUrl": "https://music.apple.com/us/album/chama-a-m%C3%A3e-dele/576239118?i=576239126&uo=4",
+        "recordingId": "apple_music:576239126",
+        "provider": "apple_music",
+        "appleTrackId": "576239126",
+        "releaseTitle": "Com fusao - Helder, Rei do kuduro (Angola Novos Tempos)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/1b/f5/e11bf578-564c-2f81-e3c1-432e32ebd7dc/mzaf_16787379594638148697.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chama-a-m%C3%A3e-dele/576239118",
+        "evidenceLabel": "Apple Music · Com fusao - Helder, Rei do kuduro (Angola Novos Tempos)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "576239118",
+        "appleArtistId": "260989787",
+        "applePrimaryGenre": "African",
+        "metadataUrl": "https://music.apple.com/us/album/chama-a-m%C3%A3e-dele/576239118",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Helder"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:20.454Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/1b/f5/e11bf578-564c-2f81-e3c1-432e32ebd7dc/mzaf_16787379594638148697.plus.aac.p.m4a",
+          "sha256": "0659daa99e65ce2506d0d8b6ce473fc8e6f3cca22b5f57493f9dfd404ced88b5",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.138939455334014,
+          "checkedAt": "2026-12-15T00:59:20.454Z",
+          "recordingId": "apple_music:576239126",
+          "artist": "Helder",
+          "song": "Chama a mãe dele",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/1b/f5/e11bf578-564c-2f81-e3c1-432e32ebd7dc/mzaf_16787379594638148697.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af846096d363257e7500c382fbb07340f2b93f8e6635c26a9bbe57d62a40c13d",
+          "approvedInputRecordSha256": "968695956e275527962df4bf3605fe760de3f62ddbe18e47d8ae54ad98969cb2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Chefe Kamone",
+        "song": "Mamandumba",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/1b/f1/2b1bf107-b023-5b02-65e6-130f3f2ab460/mzaf_1052694623659693661.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d6/e0/e2/mzi.quxkeffs.jpg/600x600bb.jpg",
+        "release_date": "2009-08-04",
+        "duration_sec": "258.516",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/killer-kuduro-cuts/pl.0f9444d7ee7a4f5b87455426dac2291d",
+        "source_url": "https://music.apple.com/us/album/mamandumba/323919388?i=323919661&uo=4",
+        "recording_id": "apple_music:323919661",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Chefe Kamone",
+        "song": "Mamandumba",
+        "recordingUrl": "https://music.apple.com/us/album/mamandumba/323919388?i=323919661&uo=4",
+        "recordingId": "apple_music:323919661",
+        "provider": "apple_music",
+        "appleTrackId": "323919661",
+        "releaseTitle": "Akwaaba Sem Transporte",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/1b/f1/2b1bf107-b023-5b02-65e6-130f3f2ab460/mzaf_1052694623659693661.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/killer-kuduro-cuts/pl.0f9444d7ee7a4f5b87455426dac2291d",
+        "evidenceLabel": "Killer Kuduro Cuts - Playlist - Apple Music · Mamandumba",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "323919388",
+        "appleArtistId": "323919662",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mamandumba/323919388",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chefe Kamone"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:43.855Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/1b/f1/2b1bf107-b023-5b02-65e6-130f3f2ab460/mzaf_1052694623659693661.plus.aac.p.m4a",
+          "sha256": "54c6162c63e698ce6ff6b3149863271385a3bc1419e71dde8ef42a36efd95f7a",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1565705446678924,
+          "checkedAt": "2026-12-15T00:59:43.855Z",
+          "recordingId": "apple_music:323919661",
+          "artist": "Chefe Kamone",
+          "song": "Mamandumba",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/1b/f1/2b1bf107-b023-5b02-65e6-130f3f2ab460/mzaf_1052694623659693661.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6621684ca88e163d5ea52075b94201f77161d505c3d03a27535c9c9e1b96710a",
+          "approvedInputRecordSha256": "4155e7a415fe343bf0c8228c45cc06f25d5fc11aad3e854778c079606d40a2b5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Dog Murras",
+        "song": "Salalé",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f0/1d/2b/f01d2bae-c082-c74f-10eb-27ebcef77028/mzaf_11072601731324681850.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/34/05/c2/3405c28a-7255-8abb-5ece-42776dbad1d4/886788724778.tif/600x600bb.jpg",
+        "release_date": "2005-09-07",
+        "duration_sec": "262.373",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/salal%C3%A9/511215683?i=511215968&uo=4",
+        "recording_id": "apple_music:511215968",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Dog Murras",
+        "song": "Salalé",
+        "recordingUrl": "https://music.apple.com/us/album/salal%C3%A9/511215683?i=511215968&uo=4",
+        "recordingId": "apple_music:511215968",
+        "provider": "apple_music",
+        "appleTrackId": "511215968",
+        "releaseTitle": "Pátria Nossa",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f0/1d/2b/f01d2bae-c082-c74f-10eb-27ebcef77028/mzaf_11072601731324681850.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Kuduro Essentials - Playlist - Apple Music · Salalé",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "511215683",
+        "appleArtistId": "194851256",
+        "applePrimaryGenre": "African",
+        "metadataUrl": "https://music.apple.com/us/album/salal%C3%A9/511215683",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dog Murras"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:45.998Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f0/1d/2b/f01d2bae-c082-c74f-10eb-27ebcef77028/mzaf_11072601731324681850.plus.aac.p.m4a",
+          "sha256": "814c1459c1714018bb069188761108419fe02ad2dc5c23c06d6cec1f01ea23eb",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1706366593308375,
+          "checkedAt": "2026-12-15T00:59:45.998Z",
+          "recordingId": "apple_music:511215968",
+          "artist": "Dog Murras",
+          "song": "Salalé",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f0/1d/2b/f01d2bae-c082-c74f-10eb-27ebcef77028/mzaf_11072601731324681850.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b722d302a6bd35cd977e326bc0c3b84e1d41c34646d31b95c6d883e65e08de7d",
+          "approvedInputRecordSha256": "51669db085026f283c98319b781b59de7fe0d7a5f8f97a7fedb999f54bf1b3a4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Sottão",
+        "song": "Tá-Se Sentir Moça",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/b5/2f/34b52f00-e7d2-27a9-084f-b3f5e9e99331/mzaf_8534627336635941487.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/61/32/dc/6132dc3d-fd98-02bd-6b8a-2a131eff78e4/5055489289670_1.jpg/600x600bb.jpg",
+        "release_date": "2010-07-01",
+        "duration_sec": "255.267",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/t%C3%A1-se-sentir-mo%C3%A7a/701056633?i=701060884&uo=4",
+        "recording_id": "apple_music:701060884",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "DJ Sottão",
+        "song": "Tá-Se Sentir Moça",
+        "recordingUrl": "https://music.apple.com/us/album/t%C3%A1-se-sentir-mo%C3%A7a/701056633?i=701060884&uo=4",
+        "recordingId": "apple_music:701060884",
+        "provider": "apple_music",
+        "appleTrackId": "701060884",
+        "releaseTitle": "Ritmo e Lógica",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/b5/2f/34b52f00-e7d2-27a9-084f-b3f5e9e99331/mzaf_8534627336635941487.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Kuduro Essentials - Playlist - Apple Music · Tá-Se Sentir Moça",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "701056633",
+        "appleArtistId": "701056848",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/t%C3%A1-se-sentir-mo%C3%A7a/701056633",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Sottão"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:47.640Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/b5/2f/34b52f00-e7d2-27a9-084f-b3f5e9e99331/mzaf_8534627336635941487.plus.aac.p.m4a",
+          "sha256": "f3b6054a36d2ee64c33ef2070d8c50d6b2cc1445d2ae07db38c211429083bdc9",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0889363436659503,
+          "checkedAt": "2026-12-15T00:59:47.640Z",
+          "recordingId": "apple_music:701060884",
+          "artist": "DJ Sottão",
+          "song": "Tá-Se Sentir Moça",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/b5/2f/34b52f00-e7d2-27a9-084f-b3f5e9e99331/mzaf_8534627336635941487.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0c9eaa38c79be96cee3817a3521848a228b0c5c4d73d6283d49b866b29fd15c0",
+          "approvedInputRecordSha256": "8f8493bedd88c96092664eaed98df363e442b8c1a8ea2b9fa30f08a5ad24ff25"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Coréon Dú",
+        "song": "Kuduro Luvin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/20/94/a92094eb-5f0c-0fae-948b-b2d3dba195a1/mzaf_12873451255876872964.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/8f/77/19/8f7719eb-fd3d-fe40-64d4-c483089472f2/5055489290881_1.jpg/600x600bb.jpg",
+        "release_date": "2013-09-14",
+        "duration_sec": "380.653",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/kuduro-luvin/706021177?i=706022421&uo=4",
+        "recording_id": "apple_music:706022421",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Coréon Dú",
+        "song": "Kuduro Luvin",
+        "recordingUrl": "https://music.apple.com/us/album/kuduro-luvin/706021177?i=706022421&uo=4",
+        "recordingId": "apple_music:706022421",
+        "provider": "apple_music",
+        "appleTrackId": "706022421",
+        "releaseTitle": "The We Dú Experiment",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/20/94/a92094eb-5f0c-0fae-948b-b2d3dba195a1/mzaf_12873451255876872964.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Kuduro Essentials - Playlist - Apple Music · Kuduro Luvin",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "706021177",
+        "appleArtistId": "442926359",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/kuduro-luvin/706021177",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Coréon Dú"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:49.373Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/20/94/a92094eb-5f0c-0fae-948b-b2d3dba195a1/mzaf_12873451255876872964.plus.aac.p.m4a",
+          "sha256": "be88d6fd3628c94fde98b380b8be29a8eac56162a396367bed1c413ef84331da",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.216459341668594,
+          "checkedAt": "2026-12-15T00:59:49.373Z",
+          "recordingId": "apple_music:706022421",
+          "artist": "Coréon Dú",
+          "song": "Kuduro Luvin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/20/94/a92094eb-5f0c-0fae-948b-b2d3dba195a1/mzaf_12873451255876872964.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "10ea47a4884bdfe78b0b32ecf22cecc59ed9d787022cfff374f23dbc794a8855",
+          "approvedInputRecordSha256": "e7c1121ad1f4d084a0413afca94aed0c7a3e41301e04443f22624c81aeecdbb4"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -487,5 +1061,17 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:317765492",
+      "apple_music:296394296",
+      "apple_music:576239126",
+      "apple_music:323919661",
+      "apple_music:511215968",
+      "apple_music:701060884",
+      "apple_music:706022421"
+    ],
+    "verifiedAt": "2026-12-15T00:59:49.373Z"
   }
 }

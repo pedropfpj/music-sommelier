@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "edm_trap",
-  "checkedAt": "2026-12-13T22:26:49.250Z",
+  "checkedAt": "2026-12-15T01:03:53.207Z",
   "records": [
     {
       "row": {
@@ -422,6 +422,416 @@
           "approvedInputRecordSha256": "8c1ddd6d96b0bf90c8ead5663f2d95dbecaf3f50695fb500b2f1d9e190f3451b"
         }
       }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Made Monster",
+        "song": "Trap Door",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/d9/62/4ed9625e-42d0-1f16-336b-3ce655699425/mzaf_1783453788715130013.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/59/e0/a3/59e0a393-036a-e8b8-d6b8-8877510c9d55/191018259426.jpg/600x600bb.jpg",
+        "release_date": "2016-04-25",
+        "duration_sec": "143.604",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trap-door/1220221991",
+        "source_url": "https://music.apple.com/us/album/trap-door/1220221991?i=1220221992&uo=4",
+        "recording_id": "apple_music:1220221992",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Made Monster",
+        "song": "Trap Door",
+        "recordingUrl": "https://music.apple.com/us/album/trap-door/1220221991?i=1220221992&uo=4",
+        "recordingId": "apple_music:1220221992",
+        "provider": "apple_music",
+        "appleTrackId": "1220221992",
+        "releaseTitle": "EDM Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/d9/62/4ed9625e-42d0-1f16-336b-3ce655699425/mzaf_1783453788715130013.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trap-door/1220221991",
+        "evidenceLabel": "Apple Music · EDM Trap",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220221991",
+        "appleArtistId": "656618282",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/trap-door/1220221991",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Made Monster"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:50.651Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/d9/62/4ed9625e-42d0-1f16-336b-3ce655699425/mzaf_1783453788715130013.plus.aac.p.m4a",
+          "sha256": "cd3124b92ed2ad7b2910f545d6f07899f0726ce77a2bf16f37760f4b052fbcac",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2243520796609206,
+          "checkedAt": "2026-12-15T01:03:50.651Z",
+          "recordingId": "apple_music:1220221992",
+          "artist": "Made Monster",
+          "song": "Trap Door",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/d9/62/4ed9625e-42d0-1f16-336b-3ce655699425/mzaf_1783453788715130013.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7d5c8d920cf6cfca7bfaaa189cdbe4c8b77d421bf5030dd12cbbbbc97c6168b2",
+          "approvedInputRecordSha256": "002272dd5dcd490bb3a561d0ed53b01561466fe087d3151159842c9f95d2dcc9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Nicholas Hill",
+        "song": "Looking at You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/ac/99/4eac99ce-9242-938c-58fe-cb4c2ecf0928/mzaf_17679265582174246804.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/59/e0/a3/59e0a393-036a-e8b8-d6b8-8877510c9d55/191018259426.jpg/600x600bb.jpg",
+        "release_date": "2016-04-25",
+        "duration_sec": "198.621",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/looking-at-you/1220221991",
+        "source_url": "https://music.apple.com/us/album/looking-at-you/1220221991?i=1220221995&uo=4",
+        "recording_id": "apple_music:1220221995",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Nicholas Hill",
+        "song": "Looking at You",
+        "recordingUrl": "https://music.apple.com/us/album/looking-at-you/1220221991?i=1220221995&uo=4",
+        "recordingId": "apple_music:1220221995",
+        "provider": "apple_music",
+        "appleTrackId": "1220221995",
+        "releaseTitle": "EDM Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/ac/99/4eac99ce-9242-938c-58fe-cb4c2ecf0928/mzaf_17679265582174246804.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/looking-at-you/1220221991",
+        "evidenceLabel": "Apple Music · EDM Trap",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220221991",
+        "appleArtistId": "17879596",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/looking-at-you/1220221991",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nicholas Hill"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:50.940Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/ac/99/4eac99ce-9242-938c-58fe-cb4c2ecf0928/mzaf_17679265582174246804.plus.aac.p.m4a",
+          "sha256": "4c30e3047b81d9fe5cedf0d11f68457914645225c7e3d6cd3ad65ca712a8b099",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1780301963352904,
+          "checkedAt": "2026-12-15T01:03:50.940Z",
+          "recordingId": "apple_music:1220221995",
+          "artist": "Nicholas Hill",
+          "song": "Looking at You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4e/ac/99/4eac99ce-9242-938c-58fe-cb4c2ecf0928/mzaf_17679265582174246804.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a6ea71e9ead5c611617f2eebd91a196c2be3e8278db8d8c32ab3075cc94cfad0",
+          "approvedInputRecordSha256": "7d008d6e0ac02fbcfb4962c69f4e486046b5fc593abd83cc72043742958805ea"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Sacha Collisson",
+        "song": "The Razor",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/70/9d/7c709dcb-e53c-fc72-775e-3c5699f6b919/mzaf_2838508218336163527.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/59/e0/a3/59e0a393-036a-e8b8-d6b8-8877510c9d55/191018259426.jpg/600x600bb.jpg",
+        "release_date": "2016-04-25",
+        "duration_sec": "137.041",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-razor/1220221991",
+        "source_url": "https://music.apple.com/us/album/the-razor/1220221991?i=1220222003&uo=4",
+        "recording_id": "apple_music:1220222003",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Sacha Collisson",
+        "song": "The Razor",
+        "recordingUrl": "https://music.apple.com/us/album/the-razor/1220221991?i=1220222003&uo=4",
+        "recordingId": "apple_music:1220222003",
+        "provider": "apple_music",
+        "appleTrackId": "1220222003",
+        "releaseTitle": "EDM Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/70/9d/7c709dcb-e53c-fc72-775e-3c5699f6b919/mzaf_2838508218336163527.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-razor/1220221991",
+        "evidenceLabel": "Apple Music · EDM Trap",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220221991",
+        "appleArtistId": "134284876",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-razor/1220221991",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sacha Collisson"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:51.364Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/70/9d/7c709dcb-e53c-fc72-775e-3c5699f6b919/mzaf_2838508218336163527.plus.aac.p.m4a",
+          "sha256": "60ac763dba978b11ed7ddab6f291f361c3d6fea6cc3cb0889bf55a9cc5260548",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.173944997336835,
+          "checkedAt": "2026-12-15T01:03:51.364Z",
+          "recordingId": "apple_music:1220222003",
+          "artist": "Sacha Collisson",
+          "song": "The Razor",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/70/9d/7c709dcb-e53c-fc72-775e-3c5699f6b919/mzaf_2838508218336163527.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "03d41dfd7036d7102c2ed03f747cd4e6728061794bddc7dbc98d1b85c1338467",
+          "approvedInputRecordSha256": "46f897862de1bdc2a75387c8a862a28012ef8c227e2bd3c3a6069894bc098275"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Glenn Herweijer",
+        "song": "Dangerous Liaison",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1c/58/55/1c58557d-1dfc-3cb8-919c-8c446620c3e0/mzaf_5024109846702359233.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/59/e0/a3/59e0a393-036a-e8b8-d6b8-8877510c9d55/191018259426.jpg/600x600bb.jpg",
+        "release_date": "2016-04-25",
+        "duration_sec": "117.667",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dangerous-liaison/1220221991",
+        "source_url": "https://music.apple.com/us/album/dangerous-liaison/1220221991?i=1220222388&uo=4",
+        "recording_id": "apple_music:1220222388",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Glenn Herweijer",
+        "song": "Dangerous Liaison",
+        "recordingUrl": "https://music.apple.com/us/album/dangerous-liaison/1220221991?i=1220222388&uo=4",
+        "recordingId": "apple_music:1220222388",
+        "provider": "apple_music",
+        "appleTrackId": "1220222388",
+        "releaseTitle": "EDM Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1c/58/55/1c58557d-1dfc-3cb8-919c-8c446620c3e0/mzaf_5024109846702359233.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dangerous-liaison/1220221991",
+        "evidenceLabel": "Apple Music · EDM Trap",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220221991",
+        "appleArtistId": "266737849",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dangerous-liaison/1220221991",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Glenn Herweijer"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:52.160Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1c/58/55/1c58557d-1dfc-3cb8-919c-8c446620c3e0/mzaf_5024109846702359233.plus.aac.p.m4a",
+          "sha256": "af166757eb9e2b1bef202288c1c338cbef3117ac0cb3285142eab03843b3b2a1",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1126259789985764,
+          "checkedAt": "2026-12-15T01:03:52.160Z",
+          "recordingId": "apple_music:1220222388",
+          "artist": "Glenn Herweijer",
+          "song": "Dangerous Liaison",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1c/58/55/1c58557d-1dfc-3cb8-919c-8c446620c3e0/mzaf_5024109846702359233.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "83b97af52f1ea668b74dd6bd8f0877dffcbb99cc46b2122cd27109b7ca641e5c",
+          "approvedInputRecordSha256": "716b67e7120523fc0373442b9da692b86a0cdceab97ddd2faa95e152fb4f297d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Richard Salter",
+        "song": "Let It Move Ya",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/52/d5/f852d5a9-888b-b680-79f9-af341cdedf97/mzaf_3020452251833771806.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/59/e0/a3/59e0a393-036a-e8b8-d6b8-8877510c9d55/191018259426.jpg/600x600bb.jpg",
+        "release_date": "2016-04-25",
+        "duration_sec": "173.645",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/let-it-move-ya/1220221991",
+        "source_url": "https://music.apple.com/us/album/let-it-move-ya/1220221991?i=1220222395&uo=4",
+        "recording_id": "apple_music:1220222395",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Richard Salter",
+        "song": "Let It Move Ya",
+        "recordingUrl": "https://music.apple.com/us/album/let-it-move-ya/1220221991?i=1220222395&uo=4",
+        "recordingId": "apple_music:1220222395",
+        "provider": "apple_music",
+        "appleTrackId": "1220222395",
+        "releaseTitle": "EDM Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/52/d5/f852d5a9-888b-b680-79f9-af341cdedf97/mzaf_3020452251833771806.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/let-it-move-ya/1220221991",
+        "evidenceLabel": "Apple Music · EDM Trap",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220221991",
+        "appleArtistId": "275901178",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/let-it-move-ya/1220221991",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Richard Salter"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:53.207Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/52/d5/f852d5a9-888b-b680-79f9-af341cdedf97/mzaf_3020452251833771806.plus.aac.p.m4a",
+          "sha256": "02d2261000f37a096f2a98b0e0b53c5a7cd47dce75db2f1faa62830c251e6853",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2229074056622973,
+          "checkedAt": "2026-12-15T01:03:53.207Z",
+          "recordingId": "apple_music:1220222395",
+          "artist": "Richard Salter",
+          "song": "Let It Move Ya",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/52/d5/f852d5a9-888b-b680-79f9-af341cdedf97/mzaf_3020452251833771806.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "612cd49dde34a3add6c3634cbe3e79a6abbdb980794b36e2d2ef599463aab122",
+          "approvedInputRecordSha256": "598b9d597047acc1df06e13c1a18b28d74f2c94044e372e0d9741ce759ce1f69"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -487,5 +897,15 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1220221992",
+      "apple_music:1220221995",
+      "apple_music:1220222003",
+      "apple_music:1220222388",
+      "apple_music:1220222395"
+    ],
+    "verifiedAt": "2026-12-15T01:03:53.207Z"
   }
 }

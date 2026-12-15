@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dark_experimental",
-  "checkedAt": "2026-12-10T20:10:54.262Z",
+  "checkedAt": "2026-12-15T01:06:24.109Z",
   "records": [
     {
       "row": {
@@ -2019,6 +2019,662 @@
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
       }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "HISSUSA",
+        "song": "Convallaria Majalis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/96/23/f5/9623f59a-f309-a57e-854f-72e65953481c/mzaf_15568691895027729924.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/01/71/87017163-b3ea-ec06-8a0c-8a461fb1a958/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-12",
+        "duration_sec": "328.296",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "source_url": "https://music.apple.com/us/album/convallaria-majalis/1614394406?i=1614394748&uo=4",
+        "recording_id": "apple_music:1614394748",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "HISSUSA",
+        "song": "Convallaria Majalis",
+        "recordingUrl": "https://music.apple.com/us/album/convallaria-majalis/1614394406?i=1614394748&uo=4",
+        "recordingId": "apple_music:1614394748",
+        "provider": "apple_music",
+        "appleTrackId": "1614394748",
+        "releaseTitle": "Flores Venenum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/96/23/f5/9623f59a-f309-a57e-854f-72e65953481c/mzaf_15568691895027729924.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "evidenceLabel": "Metacortex Records · Flores Venenum · dark experimental · 190 BPM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614394406",
+        "appleArtistId": "1614340977",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/convallaria-majalis/1614394406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "HISSUSA"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:18.689Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/96/23/f5/9623f59a-f309-a57e-854f-72e65953481c/mzaf_15568691895027729924.plus.aac.p.m4a",
+          "sha256": "591b0b0054aec1c6a9435b804b0fb3f0967aabfc5d4e20a7e4a85dc3b9503c07",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2607373509946576,
+          "checkedAt": "2026-12-15T01:06:18.689Z",
+          "recordingId": "apple_music:1614394748",
+          "artist": "HISSUSA",
+          "song": "Convallaria Majalis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/96/23/f5/9623f59a-f309-a57e-854f-72e65953481c/mzaf_15568691895027729924.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e7383d5a58259d561a732de88ceba338a2eaf6df2ac94437fd51c2a0ed90a7ab",
+          "approvedInputRecordSha256": "1e2f512513455e27db23b9e7bda7a8d0b9bcbef396dfa2b9fb764b069c41974b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Plankton",
+        "song": "Azalea",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e9/1f/1f/e91f1ffb-21ef-9fe2-c317-6dc5f969a297/mzaf_13807038469299113659.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/01/71/87017163-b3ea-ec06-8a0c-8a461fb1a958/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-12",
+        "duration_sec": "530.545",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "source_url": "https://music.apple.com/us/album/azalea/1614394406?i=1614394763&uo=4",
+        "recording_id": "apple_music:1614394763",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Plankton",
+        "song": "Azalea",
+        "recordingUrl": "https://music.apple.com/us/album/azalea/1614394406?i=1614394763&uo=4",
+        "recordingId": "apple_music:1614394763",
+        "provider": "apple_music",
+        "appleTrackId": "1614394763",
+        "releaseTitle": "Flores Venenum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e9/1f/1f/e91f1ffb-21ef-9fe2-c317-6dc5f969a297/mzaf_13807038469299113659.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "evidenceLabel": "Metacortex Records · Flores Venenum · dark experimental · 180 BPM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614394406",
+        "appleArtistId": "1453406267",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/azalea/1614394406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Plankton"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:19.455Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e9/1f/1f/e91f1ffb-21ef-9fe2-c317-6dc5f969a297/mzaf_13807038469299113659.plus.aac.p.m4a",
+          "sha256": "db87cd8e0e7ff98073247b2ce2e9167726562d90ab84fb0da56aa5784efb415a",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.111874356334982,
+          "checkedAt": "2026-12-15T01:06:19.455Z",
+          "recordingId": "apple_music:1614394763",
+          "artist": "Plankton",
+          "song": "Azalea",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e9/1f/1f/e91f1ffb-21ef-9fe2-c317-6dc5f969a297/mzaf_13807038469299113659.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af16043c3fdc49d894645856101099f8d8bc18964777224024282c59191be4ab",
+          "approvedInputRecordSha256": "1ea48e3b3010156c1437d286f7515f2b44519c2acec9ba0180433d82d1d31046"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Numaneith",
+        "song": "Drosera Rotundifola",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3b/65/e5/3b65e50a-f564-c57b-b69f-45f928b5e3ad/mzaf_3892243957746583817.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/01/71/87017163-b3ea-ec06-8a0c-8a461fb1a958/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-12",
+        "duration_sec": "409.87",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "source_url": "https://music.apple.com/us/album/drosera-rotundifola/1614394406?i=1614394768&uo=4",
+        "recording_id": "apple_music:1614394768",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Numaneith",
+        "song": "Drosera Rotundifola",
+        "recordingUrl": "https://music.apple.com/us/album/drosera-rotundifola/1614394406?i=1614394768&uo=4",
+        "recordingId": "apple_music:1614394768",
+        "provider": "apple_music",
+        "appleTrackId": "1614394768",
+        "releaseTitle": "Flores Venenum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3b/65/e5/3b65e50a-f564-c57b-b69f-45f928b5e3ad/mzaf_3892243957746583817.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "evidenceLabel": "Metacortex Records · Flores Venenum · dark experimental · 196 BPM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614394406",
+        "appleArtistId": "1568708248",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/drosera-rotundifola/1614394406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Numaneith"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:19.488Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3b/65/e5/3b65e50a-f564-c57b-b69f-45f928b5e3ad/mzaf_3892243957746583817.plus.aac.p.m4a",
+          "sha256": "1b88477492698644c43151fa12a0b9a6a38f2d077cca5eb02f27253ac97f7f14",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1971808243333797,
+          "checkedAt": "2026-12-15T01:06:19.488Z",
+          "recordingId": "apple_music:1614394768",
+          "artist": "Numaneith",
+          "song": "Drosera Rotundifola",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3b/65/e5/3b65e50a-f564-c57b-b69f-45f928b5e3ad/mzaf_3892243957746583817.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "685ed950053ce261f7b6eaed919c9dfb750cd47ab44afae9426b01cd4dd8d2d8",
+          "approvedInputRecordSha256": "cd62b7bb0c6647689ffff2f07c58385af93aa585c356877aef45ede56db50d8f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Psycorange",
+        "song": "Digitalis Purpurea",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/81/e2/44/81e2444b-7728-cff3-7d23-f9527b8d9d63/mzaf_268820348459341428.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/01/71/87017163-b3ea-ec06-8a0c-8a461fb1a958/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-12",
+        "duration_sec": "498.772",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "source_url": "https://music.apple.com/us/album/digitalis-purpurea/1614394406?i=1614394901&uo=4",
+        "recording_id": "apple_music:1614394901",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Psycorange",
+        "song": "Digitalis Purpurea",
+        "recordingUrl": "https://music.apple.com/us/album/digitalis-purpurea/1614394406?i=1614394901&uo=4",
+        "recordingId": "apple_music:1614394901",
+        "provider": "apple_music",
+        "appleTrackId": "1614394901",
+        "releaseTitle": "Flores Venenum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/81/e2/44/81e2444b-7728-cff3-7d23-f9527b8d9d63/mzaf_268820348459341428.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "evidenceLabel": "Metacortex Records · Flores Venenum · dark experimental · 192 BPM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614394406",
+        "appleArtistId": "1077739129",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/digitalis-purpurea/1614394406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psycorange"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:23.934Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/81/e2/44/81e2444b-7728-cff3-7d23-f9527b8d9d63/mzaf_268820348459341428.plus.aac.p.m4a",
+          "sha256": "8ad07e9bb35ec409d3bd703efd01c97c97c429acdcfe0cc730e0964df8516732",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.077456740004039,
+          "checkedAt": "2026-12-15T01:06:23.934Z",
+          "recordingId": "apple_music:1614394901",
+          "artist": "Psycorange",
+          "song": "Digitalis Purpurea",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/81/e2/44/81e2444b-7728-cff3-7d23-f9527b8d9d63/mzaf_268820348459341428.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f7ce5f3a49b420216db29063bb4e0de237549ef440ef6ae6638a22dd0f8c6043",
+          "approvedInputRecordSha256": "62aeae01b88cfb17460ecc2681c18f3ff0b1cff6724c45ca149bf7984e4a0e17"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Athzira",
+        "song": "Psychotria",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f4/12/02/f4120276-316b-20f8-1502-5203a36c9356/mzaf_11231934534052386866.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/01/71/87017163-b3ea-ec06-8a0c-8a461fb1a958/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-12",
+        "duration_sec": "395.875",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "source_url": "https://music.apple.com/us/album/psychotria/1614394406?i=1614394906&uo=4",
+        "recording_id": "apple_music:1614394906",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Athzira",
+        "song": "Psychotria",
+        "recordingUrl": "https://music.apple.com/us/album/psychotria/1614394406?i=1614394906&uo=4",
+        "recordingId": "apple_music:1614394906",
+        "provider": "apple_music",
+        "appleTrackId": "1614394906",
+        "releaseTitle": "Flores Venenum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f4/12/02/f4120276-316b-20f8-1502-5203a36c9356/mzaf_11231934534052386866.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "evidenceLabel": "Metacortex Records · Flores Venenum · dark experimental · 194 BPM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614394406",
+        "appleArtistId": "1506271093",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/psychotria/1614394406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Athzira"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:23.872Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f4/12/02/f4120276-316b-20f8-1502-5203a36c9356/mzaf_11231934534052386866.plus.aac.p.m4a",
+          "sha256": "7285b44e7676cd98272649f26a5da2e267ca3b22607034ea17d7df231c183a56",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.247597559670693,
+          "checkedAt": "2026-12-15T01:06:23.872Z",
+          "recordingId": "apple_music:1614394906",
+          "artist": "Athzira",
+          "song": "Psychotria",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f4/12/02/f4120276-316b-20f8-1502-5203a36c9356/mzaf_11231934534052386866.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ca1a006939d0bcb293a98adab7d9b19ec9f2b3bd86b384a256cc57d83eb48e8d",
+          "approvedInputRecordSha256": "0ee6ee937a0608a228221b235667fd7b93293d2fd1dafa5289604fa25e90b326"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "MOUCHAWIDA",
+        "song": "Solanum Pseudacapsicum",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/75/16/6175162e-3a7f-6495-588a-9106ab7112a4/mzaf_288073803471073161.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/01/71/87017163-b3ea-ec06-8a0c-8a461fb1a958/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-12",
+        "duration_sec": "485.051",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "source_url": "https://music.apple.com/us/album/solanum-pseudacapsicum/1614394406?i=1614394919&uo=4",
+        "recording_id": "apple_music:1614394919",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "MOUCHAWIDA",
+        "song": "Solanum Pseudacapsicum",
+        "recordingUrl": "https://music.apple.com/us/album/solanum-pseudacapsicum/1614394406?i=1614394919&uo=4",
+        "recordingId": "apple_music:1614394919",
+        "provider": "apple_music",
+        "appleTrackId": "1614394919",
+        "releaseTitle": "Flores Venenum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/75/16/6175162e-3a7f-6495-588a-9106ab7112a4/mzaf_288073803471073161.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "evidenceLabel": "Metacortex Records · Flores Venenum · dark experimental · 190 BPM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614394406",
+        "appleArtistId": "1614341028",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/solanum-pseudacapsicum/1614394406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MOUCHAWIDA"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:24.051Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/75/16/6175162e-3a7f-6495-588a-9106ab7112a4/mzaf_288073803471073161.plus.aac.p.m4a",
+          "sha256": "ee672ba0b0ce405bda8a900872aec4a3f5989f628f45f0449455c3a2ab639192",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0868607359981795,
+          "checkedAt": "2026-12-15T01:06:24.051Z",
+          "recordingId": "apple_music:1614394919",
+          "artist": "MOUCHAWIDA",
+          "song": "Solanum Pseudacapsicum",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/61/75/16/6175162e-3a7f-6495-588a-9106ab7112a4/mzaf_288073803471073161.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1d18669e62dbc122ec3509b9555d39d457b3f4f559ba38744b37cabfaa47a78c",
+          "approvedInputRecordSha256": "2dc7d2d9c12ded2d50df9e5a2c18489d42ba9e909fac58f3e86fbf313c7cf1b4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "SagaVanga",
+        "song": "Lantana",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/88/5c/74/885c7436-5117-6c77-c546-565eaf92d97b/mzaf_16060409453625039966.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/01/71/87017163-b3ea-ec06-8a0c-8a461fb1a958/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-12",
+        "duration_sec": "281.466",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "source_url": "https://music.apple.com/us/album/lantana/1614394406?i=1614395016&uo=4",
+        "recording_id": "apple_music:1614395016",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "SagaVanga",
+        "song": "Lantana",
+        "recordingUrl": "https://music.apple.com/us/album/lantana/1614394406?i=1614395016&uo=4",
+        "recordingId": "apple_music:1614395016",
+        "provider": "apple_music",
+        "appleTrackId": "1614395016",
+        "releaseTitle": "Flores Venenum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/88/5c/74/885c7436-5117-6c77-c546-565eaf92d97b/mzaf_16060409453625039966.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "evidenceLabel": "Metacortex Records · Flores Venenum · dark experimental · 191 BPM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614394406",
+        "appleArtistId": "1536543351",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lantana/1614394406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SagaVanga"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:23.938Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/88/5c/74/885c7436-5117-6c77-c546-565eaf92d97b/mzaf_16060409453625039966.plus.aac.p.m4a",
+          "sha256": "3034d70cb7abd524a002995bf6adfa87d1154e5dfee7c71bdba79bfb6dfb669e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1624561169990377,
+          "checkedAt": "2026-12-15T01:06:23.938Z",
+          "recordingId": "apple_music:1614395016",
+          "artist": "SagaVanga",
+          "song": "Lantana",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/88/5c/74/885c7436-5117-6c77-c546-565eaf92d97b/mzaf_16060409453625039966.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dc172c248d2de7ebdf3929fc0c361356d7123a231bab1d0809d4a080c7676010",
+          "approvedInputRecordSha256": "6405414273dfacc15ecc8368fa1c300ca55157eda45e9b55dabd28e9eb6f8cce"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "SYSTRA",
+        "song": "Aconitum",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4e/02/36/4e0236ac-bd1b-50f6-e604-42653134c27d/mzaf_1204862268685249226.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/01/71/87017163-b3ea-ec06-8a0c-8a461fb1a958/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-12",
+        "duration_sec": "319.68",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "source_url": "https://music.apple.com/us/album/aconitum/1614394406?i=1614395023&uo=4",
+        "recording_id": "apple_music:1614395023",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "SYSTRA",
+        "song": "Aconitum",
+        "recordingUrl": "https://music.apple.com/us/album/aconitum/1614394406?i=1614395023&uo=4",
+        "recordingId": "apple_music:1614395023",
+        "provider": "apple_music",
+        "appleTrackId": "1614395023",
+        "releaseTitle": "Flores Venenum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4e/02/36/4e0236ac-bd1b-50f6-e604-42653134c27d/mzaf_1204862268685249226.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "evidenceLabel": "Metacortex Records · Flores Venenum · dark experimental · 200 BPM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614394406",
+        "appleArtistId": "1614341113",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/aconitum/1614394406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SYSTRA"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:24.109Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4e/02/36/4e0236ac-bd1b-50f6-e604-42653134c27d/mzaf_1204862268685249226.plus.aac.p.m4a",
+          "sha256": "b341907fe21d30e1df980f91a65810e1cfa7e4476b19cfaa514e8f3e2d5d1baa",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1839250396634493,
+          "checkedAt": "2026-12-15T01:06:24.109Z",
+          "recordingId": "apple_music:1614395023",
+          "artist": "SYSTRA",
+          "song": "Aconitum",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4e/02/36/4e0236ac-bd1b-50f6-e604-42653134c27d/mzaf_1204862268685249226.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6003c7eb41717ff3e71d60eaaaa1c13fc81a569502c2d2bedb79716505a17923",
+          "approvedInputRecordSha256": "9d5b25151a19ed028486710c10fbef55e9d49d6d28105803ee1d401dbc3c4093"
+        }
+      }
     }
   ],
   "identityAliases": [
@@ -2127,5 +2783,18 @@
     "noProviderEquivalenceInferred": true,
     "tempoUnknown": true,
     "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability."
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1614394748",
+      "apple_music:1614394763",
+      "apple_music:1614394768",
+      "apple_music:1614394901",
+      "apple_music:1614394906",
+      "apple_music:1614394919",
+      "apple_music:1614395016",
+      "apple_music:1614395023"
+    ],
+    "verifiedAt": "2026-12-15T01:06:24.109Z"
   }
 }

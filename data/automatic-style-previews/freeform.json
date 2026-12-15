@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "freeform",
-  "checkedAt": "2026-12-13T22:26:55.982Z",
+  "checkedAt": "2026-12-15T01:07:41.190Z",
   "records": [
     {
       "row": {
@@ -417,6 +417,252 @@
           "approvedInputRecordSha256": "3da5e39c774b75089a438fcaa109b2449318ea279d2742323658b8acc730d72a"
         }
       }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Anima Animus",
+        "song": "Reincarnation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/40/4f/26/404f26e1-54e1-4e04-6c05-c28febf96f64/mzaf_8608565209151660660.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/f8/cd/85f8cd3e-7305-f2bb-02e5-fcd82c285ccc/9008798317097_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-02-02",
+        "duration_sec": "350.27",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/reincarnation/1496922444",
+        "source_url": "https://music.apple.com/us/album/reincarnation/1496922444?i=1496922667&uo=4",
+        "recording_id": "apple_music:1496922667",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Anima Animus",
+        "song": "Reincarnation",
+        "recordingUrl": "https://music.apple.com/us/album/reincarnation/1496922444?i=1496922667&uo=4",
+        "recordingId": "apple_music:1496922667",
+        "provider": "apple_music",
+        "appleTrackId": "1496922667",
+        "releaseTitle": "Suomisaundi 7.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/40/4f/26/404f26e1-54e1-4e04-6c05-c28febf96f64/mzaf_8608565209151660660.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/reincarnation/1496922444",
+        "evidenceLabel": "Apple Music · Suomisaundi 7.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496922444",
+        "appleArtistId": "600557375",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/reincarnation/1496922444",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Anima Animus"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:07:41.190Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/40/4f/26/404f26e1-54e1-4e04-6c05-c28febf96f64/mzaf_8608565209151660660.plus.aac.p.m4a",
+          "sha256": "37e401e8d31661b4bd62659cfc117a1fef56ae86a5c2fe90b6a6b3de8df9f895",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2457292363359667,
+          "checkedAt": "2026-12-15T01:07:41.190Z",
+          "recordingId": "apple_music:1496922667",
+          "artist": "Anima Animus",
+          "song": "Reincarnation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/40/4f/26/404f26e1-54e1-4e04-6c05-c28febf96f64/mzaf_8608565209151660660.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6e8cf704ecffe9341e75cb3137cf0cf8b5bab2950a83bbbf7da2e8bb7ca7cf82",
+          "approvedInputRecordSha256": "759955ad33816fbc407254ccffb0a3016c9da44d04267383a70b7b6dc75aa44b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Dopeda",
+        "song": "Muukalainen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d7/6c/4a/d76c4af6-f344-09d8-2a57-e6fb2ec96e9f/mzaf_6503647915457437177.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/f8/cd/85f8cd3e-7305-f2bb-02e5-fcd82c285ccc/9008798317097_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-02-02",
+        "duration_sec": "346.173",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/muukalainen/1496922444",
+        "source_url": "https://music.apple.com/us/album/muukalainen/1496922444?i=1496922669&uo=4",
+        "recording_id": "apple_music:1496922669",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Dopeda",
+        "song": "Muukalainen",
+        "recordingUrl": "https://music.apple.com/us/album/muukalainen/1496922444?i=1496922669&uo=4",
+        "recordingId": "apple_music:1496922669",
+        "provider": "apple_music",
+        "appleTrackId": "1496922669",
+        "releaseTitle": "Suomisaundi 7.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d7/6c/4a/d76c4af6-f344-09d8-2a57-e6fb2ec96e9f/mzaf_6503647915457437177.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/muukalainen/1496922444",
+        "evidenceLabel": "Apple Music · Suomisaundi 7.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496922444",
+        "appleArtistId": "1496922670",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/muukalainen/1496922444",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dopeda"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:07:40.533Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d7/6c/4a/d76c4af6-f344-09d8-2a57-e6fb2ec96e9f/mzaf_6503647915457437177.plus.aac.p.m4a",
+          "sha256": "31e1655c8d111695cfd2b1f5d9db40130e8d42c5d129e543d8dcdac7fe6ca512",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0965210193357753,
+          "checkedAt": "2026-12-15T01:07:40.533Z",
+          "recordingId": "apple_music:1496922669",
+          "artist": "Dopeda",
+          "song": "Muukalainen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d7/6c/4a/d76c4af6-f344-09d8-2a57-e6fb2ec96e9f/mzaf_6503647915457437177.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ffe48dbb44962f8988b3e1f0ea89c0fb866af348215bcf1926559f10b1b3d40e",
+          "approvedInputRecordSha256": "94b9b0700206242ba0a625b26950fda5fc403fd77a8aff6b90ce4701a9b6a1e9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Shiwa 2000",
+        "song": "Kebnekajse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/59/b6/e959b6d0-cadf-2ef3-a418-2c7bbde34e71/mzaf_1899509721734484098.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/f8/cd/85f8cd3e-7305-f2bb-02e5-fcd82c285ccc/9008798317097_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-02-02",
+        "duration_sec": "309.565",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kebnekajse/1496922444",
+        "source_url": "https://music.apple.com/us/album/kebnekajse/1496922444?i=1496922676&uo=4",
+        "recording_id": "apple_music:1496922676",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Shiwa 2000",
+        "song": "Kebnekajse",
+        "recordingUrl": "https://music.apple.com/us/album/kebnekajse/1496922444?i=1496922676&uo=4",
+        "recordingId": "apple_music:1496922676",
+        "provider": "apple_music",
+        "appleTrackId": "1496922676",
+        "releaseTitle": "Suomisaundi 7.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/59/b6/e959b6d0-cadf-2ef3-a418-2c7bbde34e71/mzaf_1899509721734484098.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kebnekajse/1496922444",
+        "evidenceLabel": "Apple Music · Suomisaundi 7.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496922444",
+        "appleArtistId": "405850684",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/kebnekajse/1496922444",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shiwa 2000"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:07:41.005Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/59/b6/e959b6d0-cadf-2ef3-a418-2c7bbde34e71/mzaf_1899509721734484098.plus.aac.p.m4a",
+          "sha256": "7ba831971edf7eb14f55e654b84b60698455345fb961e40a6453a22e8ae07162",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.227283270336051,
+          "checkedAt": "2026-12-15T01:07:41.005Z",
+          "recordingId": "apple_music:1496922676",
+          "artist": "Shiwa 2000",
+          "song": "Kebnekajse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/59/b6/e959b6d0-cadf-2ef3-a418-2c7bbde34e71/mzaf_1899509721734484098.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f6db430bc0032b6c6a71386c3820e1c6cb1aa630fb3f931926e8bade526ff221",
+          "approvedInputRecordSha256": "6b64c0797bab7788beeadcfd4897211a392c699a203ae79eb894760ad5d183a8"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -482,5 +728,13 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1496922667",
+      "apple_music:1496922669",
+      "apple_music:1496922676"
+    ],
+    "verifiedAt": "2026-12-15T01:07:41.190Z"
   }
 }

@@ -3802,6 +3802,911 @@
           "publisher_recording_genre_verified"
         ]
       }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "RS Produções",
+        "song": "Caipirinha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/6d/17/406d179d-5fb1-8461-da0d-273b286ff15e/mzaf_18338035626961773695.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/aa/a7/a4aaa734-18f2-77d4-748c-6f03fb77e387/880918231280.jpg/600x600bb.jpg",
+        "release_date": "2018-11-16",
+        "duration_sec": "160.0",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/bagdad-style",
+        "source_url": "https://music.apple.com/us/album/caipirinha/1441629853?i=1441629856&uo=4",
+        "recording_id": "apple_music:1441629856",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "RS Produções",
+        "song": "Caipirinha",
+        "recordingUrl": "https://music.apple.com/us/album/caipirinha/1441629853?i=1441629856&uo=4",
+        "recordingId": "apple_music:1441629856",
+        "provider": "apple_music",
+        "appleTrackId": "1441629856",
+        "releaseTitle": "Bagdad Style",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/6d/17/406d179d-5fb1-8461-da0d-273b286ff15e/mzaf_18338035626961773695.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/bagdad-style",
+        "evidenceLabel": "Príncipe specifically describes Caipirinha as built around batida rhythms. Composed by DJ Narciso and Nuno Beats.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1441629853",
+        "appleArtistId": "1441629854",
+        "applePrimaryGenre": "Bass",
+        "metadataUrl": "https://music.apple.com/us/album/caipirinha/1441629853",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "RS Produções"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:24.564Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/6d/17/406d179d-5fb1-8461-da0d-273b286ff15e/mzaf_18338035626961773695.plus.aac.p.m4a",
+          "sha256": "d82e7df6fc5f4bd353345424b211ce8eff9b1a4c25ca7dbee6b341ba5074b7cd",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1860424203334903,
+          "checkedAt": "2026-12-15T01:02:24.564Z",
+          "recordingId": "apple_music:1441629856",
+          "artist": "RS Produções",
+          "song": "Caipirinha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/40/6d/17/406d179d-5fb1-8461-da0d-273b286ff15e/mzaf_18338035626961773695.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fda8d57dca8d1b98bfeee87c37edeb2653d0172ddf6378ce6e5268cf40112fc4",
+          "approvedInputRecordSha256": "6713181c0ad29f625df070553fe3d76a7074044342cae49e50adc74900b93f81"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Danifox",
+        "song": "Ilha dos Bruxos",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/73/cc/1173ccd5-08af-7813-7444-e418998a0836/mzaf_1596076405671343269.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/25/bd/c1/25bdc1e6-4443-a88b-cb8f-275d3351b21b/880918262307.jpg/600x600bb.jpg",
+        "release_date": "2023-04-11",
+        "duration_sec": "241.047",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/ansiedade",
+        "source_url": "https://music.apple.com/us/album/ilha-dos-bruxos/1680985169?i=1680985170&uo=4",
+        "recording_id": "apple_music:1680985170",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Danifox",
+        "song": "Ilha dos Bruxos",
+        "recordingUrl": "https://music.apple.com/us/album/ilha-dos-bruxos/1680985169?i=1680985170&uo=4",
+        "recordingId": "apple_music:1680985170",
+        "provider": "apple_music",
+        "appleTrackId": "1680985170",
+        "releaseTitle": "Ansiedade",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/73/cc/1173ccd5-08af-7813-7444-e418998a0836/mzaf_1596076405671343269.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/ansiedade",
+        "evidenceLabel": "Príncipe describes this release as DJ Danifox expanding his signature batida. Opening track on the album.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1680985169",
+        "appleArtistId": "1126901049",
+        "applePrimaryGenre": "Downtempo",
+        "metadataUrl": "https://music.apple.com/us/album/ilha-dos-bruxos/1680985169",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Danifox"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:28.872Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/73/cc/1173ccd5-08af-7813-7444-e418998a0836/mzaf_1596076405671343269.plus.aac.p.m4a",
+          "sha256": "a7d0c0b9d77eb0a7de8b3d955c0d869185426e4a377994301be2020629fa64fa",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.057795478670028,
+          "checkedAt": "2026-12-15T01:02:28.872Z",
+          "recordingId": "apple_music:1680985170",
+          "artist": "DJ Danifox",
+          "song": "Ilha dos Bruxos",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/73/cc/1173ccd5-08af-7813-7444-e418998a0836/mzaf_1596076405671343269.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "313c6365ca1e1ad274b7f3d8eb07c0ad108a9c59695953ced6957d148aa7c8da",
+          "approvedInputRecordSha256": "d8e51f06baa46b348d41132c981691e5fbb52156174dc6244c67ebeb9b09f26d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Nigga Fox",
+        "song": "Poder do Vento",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/4d/82/de4d8292-3ab4-2015-3ab5-db4639624a68/mzaf_4277604333085406027.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/12/77/f9/1277f944-b606-16e6-852c-224287fbe6a7/0801061940133.jpg/600x600bb.jpg",
+        "release_date": "2018-03-09",
+        "duration_sec": "244.348",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://pitchfork.com/reviews/albums/dj-nigga-fox-cranio-ep/",
+        "source_url": "https://music.apple.com/us/album/poder-do-vento/1347131779?i=1347131793&uo=4",
+        "recording_id": "apple_music:1347131793",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Nigga Fox",
+        "song": "Poder do Vento",
+        "recordingUrl": "https://music.apple.com/us/album/poder-do-vento/1347131779?i=1347131793&uo=4",
+        "recordingId": "apple_music:1347131793",
+        "provider": "apple_music",
+        "appleTrackId": "1347131793",
+        "releaseTitle": "Crânio - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/4d/82/de4d8292-3ab4-2015-3ab5-db4639624a68/mzaf_4277604333085406027.plus.aac.p.m4a",
+        "evidenceUrl": "https://pitchfork.com/reviews/albums/dj-nigga-fox-cranio-ep/",
+        "evidenceLabel": "Pitchfork covers Crânio as Warp’s first major solo work from the Lisbon batida scene and discusses Poder do Vento in detail.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1347131779",
+        "appleArtistId": "742319352",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/poder-do-vento/1347131779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Nigga Fox"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:35.120Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/4d/82/de4d8292-3ab4-2015-3ab5-db4639624a68/mzaf_4277604333085406027.plus.aac.p.m4a",
+          "sha256": "e645fda31552a5cbcc1771e1e58d6159db1781d2a97de351db2b5d540d1977e8",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.160528767997836,
+          "checkedAt": "2026-12-15T01:02:35.120Z",
+          "recordingId": "apple_music:1347131793",
+          "artist": "DJ Nigga Fox",
+          "song": "Poder do Vento",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/4d/82/de4d8292-3ab4-2015-3ab5-db4639624a68/mzaf_4277604333085406027.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae786663c42a25adfb02fa4f3a132bd8e8b5cf085db7cbb06451d3850fcfce8a",
+          "approvedInputRecordSha256": "7dd7824998aa229377b97f397e1fa8da6b7d2678ddfa4590c72c5c00f367a1a6"
+        },
+        "corroborationUrl": "https://daily.bandcamp.com/lists/batida-kuduro-artists-guide"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "Deejay Veiga",
+        "song": "Boiler Room",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/2d/16/212d16a6-f64f-7170-0cfd-92a690876ed8/mzaf_11807538184896221203.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/f3/ac/4ef3ac77-a582-1596-f9c1-2562005f9bf5/880918267227.jpg/600x600bb.jpg",
+        "release_date": "2024-06-21",
+        "duration_sec": "206.855",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/tudo-no-guetto",
+        "source_url": "https://music.apple.com/us/album/boiler-room/1751282125?i=1751282137&uo=4",
+        "recording_id": "apple_music:1751282137",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "Deejay Veiga",
+        "song": "Boiler Room",
+        "recordingUrl": "https://music.apple.com/us/album/boiler-room/1751282125?i=1751282137&uo=4",
+        "recordingId": "apple_music:1751282137",
+        "provider": "apple_music",
+        "appleTrackId": "1751282137",
+        "releaseTitle": "Tudo é no Guetto - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/2d/16/212d16a6-f64f-7170-0cfd-92a690876ed8/mzaf_11807538184896221203.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/tudo-no-guetto",
+        "evidenceLabel": "Príncipe tags this EP as batida and singles out Boiler Room for its broken beats and vocal and whistle samples.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1751282125",
+        "appleArtistId": "1551506150",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/us/album/boiler-room/1751282125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deejay Veiga"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:38.923Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/2d/16/212d16a6-f64f-7170-0cfd-92a690876ed8/mzaf_11807538184896221203.plus.aac.p.m4a",
+          "sha256": "c6c27ea8ac373061ba767df7d5c8e2c556beaf739d9ce2a80a928469f1381b59",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.011429,
+            "pcmBytes": 5298112
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.20380474599708,
+          "checkedAt": "2026-12-15T01:02:38.923Z",
+          "recordingId": "apple_music:1751282137",
+          "artist": "Deejay Veiga",
+          "song": "Boiler Room",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/2d/16/212d16a6-f64f-7170-0cfd-92a690876ed8/mzaf_11807538184896221203.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2c7f47d4fa5c3f3085f420cd7facfe359917d8afa2a6bab26d66dac56a7e61bf",
+          "approvedInputRecordSha256": "290774433ae5cc98c6bd1fcc5556d990c794b3eccd1034c67eb3f6598562e07b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "CDM & LiloCox",
+        "song": "Tó Ligado",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/71/12/f97112e5-4ab9-3743-ee02-ebe6d915f862/mzaf_9925323094714606872.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4b/f0/8e/4bf08ecd-ab16-0c95-030f-e36b37b4f60b/634457442610.jpg/600x600bb.jpg",
+        "release_date": "2015-02-24",
+        "duration_sec": "190.079",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/malucos-de-raiz",
+        "source_url": "https://music.apple.com/us/album/t%C3%B3-ligado/1348696601?i=1348696614&uo=4",
+        "recording_id": "apple_music:1348696614",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "CDM & LiloCox",
+        "song": "Tó Ligado",
+        "recordingUrl": "https://music.apple.com/us/album/t%C3%B3-ligado/1348696601?i=1348696614&uo=4",
+        "recordingId": "apple_music:1348696614",
+        "provider": "apple_music",
+        "appleTrackId": "1348696614",
+        "releaseTitle": "Malucos De Raiz",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/71/12/f97112e5-4ab9-3743-ee02-ebe6d915f862/mzaf_9925323094714606872.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/malucos-de-raiz",
+        "evidenceLabel": "The Príncipe liner notes specifically describe Lilocox’s To Ligado as batida.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348696601",
+        "appleArtistId": "131282600",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/t%C3%B3-ligado/1348696601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CDM & LiloCox"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:41.472Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/71/12/f97112e5-4ab9-3743-ee02-ebe6d915f862/mzaf_9925323094714606872.plus.aac.p.m4a",
+          "sha256": "63a36d0c7b12e3babbf793373449c5a19e71e33f7b567873093f04a082046904",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.102548159999051,
+          "checkedAt": "2026-12-15T01:02:41.472Z",
+          "recordingId": "apple_music:1348696614",
+          "artist": "CDM & LiloCox",
+          "song": "Tó Ligado",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f9/71/12/f97112e5-4ab9-3743-ee02-ebe6d915f862/mzaf_9925323094714606872.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "00d75cdf07125ba6b3ec04e66f4da006e2153838b48cec83923a1c3ebdf1c7aa",
+          "approvedInputRecordSha256": "c30a36a1d9091b687ed7665aac527e737b46e41800861e891c454eea42224bf3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "Blacksea Não Maya & DJ Kolt",
+        "song": "Reborda",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/1d/3b/121d3bf6-83a5-1eed-fe04-f8f98a55f020/mzaf_2174969026316038300.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/8c/da/368cda2a-8016-1c86-f1ed-c310ffc281a4/880918271644.jpg/600x600bb.jpg",
+        "release_date": "2025-01-17",
+        "duration_sec": "203.667",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/despertar",
+        "source_url": "https://music.apple.com/us/album/reborda/1786680331?i=1786680332&uo=4",
+        "recording_id": "apple_music:1786680332",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "Blacksea Não Maya & DJ Kolt",
+        "song": "Reborda",
+        "recordingUrl": "https://music.apple.com/us/album/reborda/1786680331?i=1786680332&uo=4",
+        "recordingId": "apple_music:1786680332",
+        "provider": "apple_music",
+        "appleTrackId": "1786680332",
+        "releaseTitle": "Despertar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/1d/3b/121d3bf6-83a5-1eed-fe04-f8f98a55f020/mzaf_2174969026316038300.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/despertar",
+        "evidenceLabel": "Príncipe tags Despertar as batida and credits DJ Kolt. Reborda is its opening track.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1786680331",
+        "appleArtistId": "964307179",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/reborda/1786680331",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Blacksea Não Maya & DJ Kolt"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:42.709Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/1d/3b/121d3bf6-83a5-1eed-fe04-f8f98a55f020/mzaf_2174969026316038300.plus.aac.p.m4a",
+          "sha256": "c18c8ff814748af9384b10af8579b32510be7c212a8e06563bae0e97cb2a9cec",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.012971,
+            "pcmBytes": 5298384
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.155418096997241,
+          "checkedAt": "2026-12-15T01:02:42.709Z",
+          "recordingId": "apple_music:1786680332",
+          "artist": "Blacksea Não Maya & DJ Kolt",
+          "song": "Reborda",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/1d/3b/121d3bf6-83a5-1eed-fe04-f8f98a55f020/mzaf_2174969026316038300.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ecbbe91a4dfc8db40f59c779571b3d135f9de482866c340befce56a09faf0801",
+          "approvedInputRecordSha256": "02e87ab5cc9e71b39613e9d246a6adb175b492d90cd86ab7113216ca7515353e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJs Di Guetto & DJ N.K.",
+        "song": "Batida Ta Maluce",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/cc/73/80cc7305-4b75-1da1-3050-fd5c06d765a4/mzaf_14907571723613220059.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/53/bc/6d53bc5f-edce-5ef5-eb43-93d9819a2612/880918279619.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "266.213",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/djs-di-guetto-vol-ii",
+        "source_url": "https://music.apple.com/us/album/batida-ta-maluce/1877963306?i=1877963561&uo=4",
+        "recording_id": "apple_music:1877963561",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJs Di Guetto & DJ N.K.",
+        "song": "Batida Ta Maluce",
+        "recordingUrl": "https://music.apple.com/us/album/batida-ta-maluce/1877963306?i=1877963561&uo=4",
+        "recordingId": "apple_music:1877963561",
+        "provider": "apple_music",
+        "appleTrackId": "1877963561",
+        "releaseTitle": "DJs Di Guetto II",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/cc/73/80cc7305-4b75-1da1-3050-fd5c06d765a4/mzaf_14907571723613220059.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/djs-di-guetto-vol-ii",
+        "evidenceLabel": "Príncipe identifies DJ N.K as the artist of Batida Ta Maluce. Bandcamp Daily explicitly places his group among the founders of batida.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1877963306",
+        "appleArtistId": "1696625425",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/batida-ta-maluce/1877963306",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJs Di Guetto & DJ N.K."
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:43.341Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/cc/73/80cc7305-4b75-1da1-3050-fd5c06d765a4/mzaf_14907571723613220059.plus.aac.p.m4a",
+          "sha256": "9efff0d662377061236ab65a075411822e87d217f2c0d7500b735095ef529aa9",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.00381,
+            "pcmBytes": 5296768
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1879661530028556,
+          "checkedAt": "2026-12-15T01:02:43.341Z",
+          "recordingId": "apple_music:1877963561",
+          "artist": "DJs Di Guetto & DJ N.K.",
+          "song": "Batida Ta Maluce",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/cc/73/80cc7305-4b75-1da1-3050-fd5c06d765a4/mzaf_14907571723613220059.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e0f6186979b9409f7b40d9f8dd5552ffd18dda504881d48465219330584ae560",
+          "approvedInputRecordSha256": "14ec856222202db9d3d3ed9b955c2a0bb172061f11dea670658d5aae164fa3a8"
+        },
+        "corroborationUrl": "https://daily.bandcamp.com/lists/batida-kuduro-artists-guide"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "Tia Maria Produções & DJ B.Boy",
+        "song": "Kuribotas",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/3e/ee/903eeef4-a271-1a47-a0d2-00ea3e7f39d2/mzaf_143325262720480752.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/30/62/80/30628052-4d22-b2cc-758b-80a9ed2ad879/880918238432.jpg/600x600bb.jpg",
+        "release_date": "2020-12-11",
+        "duration_sec": "176.438",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/lei-da-tia-maria",
+        "source_url": "https://music.apple.com/us/album/kuribotas/1541926648?i=1541926911&uo=4",
+        "recording_id": "apple_music:1541926911",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "Tia Maria Produções & DJ B.Boy",
+        "song": "Kuribotas",
+        "recordingUrl": "https://music.apple.com/us/album/kuribotas/1541926648?i=1541926911&uo=4",
+        "recordingId": "apple_music:1541926911",
+        "provider": "apple_music",
+        "appleTrackId": "1541926911",
+        "releaseTitle": "Lei Da Tia Maria - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/3e/ee/903eeef4-a271-1a47-a0d2-00ea3e7f39d2/mzaf_143325262720480752.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/lei-da-tia-maria",
+        "evidenceLabel": "Príncipe identifies the EP as core batida styles and specifically credits the intense Kuribotas beat to DJ B.Boy.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1541926648",
+        "appleArtistId": "893709692",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/kuribotas/1541926648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tia Maria Produções & DJ B.Boy"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:43.405Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/3e/ee/903eeef4-a271-1a47-a0d2-00ea3e7f39d2/mzaf_143325262720480752.plus.aac.p.m4a",
+          "sha256": "d4cfc60425833476af8352b61b8a6f75cab70c6f65605811d65d9a30e021f54e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1697827989993344,
+          "checkedAt": "2026-12-15T01:02:43.405Z",
+          "recordingId": "apple_music:1541926911",
+          "artist": "Tia Maria Produções & DJ B.Boy",
+          "song": "Kuribotas",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/3e/ee/903eeef4-a271-1a47-a0d2-00ea3e7f39d2/mzaf_143325262720480752.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "80529f23ba00dfea78ef2e16274dedf91cd1866fd3123172b42c564bb14c8a58",
+          "approvedInputRecordSha256": "9fd2260faf98d88b1f912476c524fbae1a68694241d96e00368004cb6e6d2199"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Nervoso",
+        "song": "Djj",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/07/5a/29/075a2912-c17e-31cd-e652-94678d39f978/mzaf_6750770185839700621.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/78/a5/d5/78a5d59f-91dd-31be-a382-244f32bebda4/634457464148.jpg/600x600bb.jpg",
+        "release_date": "2016-10-28",
+        "duration_sec": "216.398",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/dj-nervoso",
+        "source_url": "https://music.apple.com/us/album/djj/1348710954?i=1348710964&uo=4",
+        "recording_id": "apple_music:1348710964",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Nervoso",
+        "song": "Djj",
+        "recordingUrl": "https://music.apple.com/us/album/djj/1348710954?i=1348710964&uo=4",
+        "recordingId": "apple_music:1348710964",
+        "provider": "apple_music",
+        "appleTrackId": "1348710964",
+        "releaseTitle": "DJ Nervoso - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/07/5a/29/075a2912-c17e-31cd-e652-94678d39f978/mzaf_6750770185839700621.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/dj-nervoso",
+        "evidenceLabel": "Príncipe quotes the Resident Advisor review of this batida EP. Bandcamp Daily places DJ Nervoso among the core producers of the genre.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1348710954",
+        "appleArtistId": "722855931",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/djj/1348710954",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Nervoso"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:34.950Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/07/5a/29/075a2912-c17e-31cd-e652-94678d39f978/mzaf_6750770185839700621.plus.aac.p.m4a",
+          "sha256": "4156dee4cd09186abb3486108bf8e590ea53373ea6891d792b7db92f7fa66382",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1399029553347013,
+          "checkedAt": "2026-12-15T01:03:34.950Z",
+          "recordingId": "apple_music:1348710964",
+          "artist": "DJ Nervoso",
+          "song": "Djj",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/07/5a/29/075a2912-c17e-31cd-e652-94678d39f978/mzaf_6750770185839700621.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e74d45adc3391c43da63a2897b98c503adfd3e22dbfabadea16d5777418a762f",
+          "approvedInputRecordSha256": "e26cb2723582a5667bb5885b5143c9efade8b8852c4283361ab83e1d928574ba"
+        },
+        "corroborationUrl": "https://daily.bandcamp.com/lists/batida-kuduro-artists-guide"
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "VANYFOX",
+        "song": "Tcha Tcha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/06/6a/3e066a3e-d2f2-19d1-31d8-e821e8f1f368/mzaf_3912834675296832865.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b2/c1/86/b2c18636-dd35-0326-4a2d-5a5c4f808a89/196292378351.jpg/600x600bb.jpg",
+        "release_date": "2021-10-01",
+        "duration_sec": "192.005",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/lists/batida-kuduro-artists-guide",
+        "source_url": "https://music.apple.com/us/album/tcha-tcha/1586628299?i=1586628969&uo=4",
+        "recording_id": "apple_music:1586628969",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "VANYFOX",
+        "song": "Tcha Tcha",
+        "recordingUrl": "https://music.apple.com/us/album/tcha-tcha/1586628299?i=1586628969&uo=4",
+        "recordingId": "apple_music:1586628969",
+        "provider": "apple_music",
+        "appleTrackId": "1586628969",
+        "releaseTitle": "Crazy Times - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/06/6a/3e066a3e-d2f2-19d1-31d8-e821e8f1f368/mzaf_3912834675296832865.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/lists/batida-kuduro-artists-guide",
+        "evidenceLabel": "Bandcamp Daily, Traveling the Wide World of Batida, Vanyfox section. The article specifically identifies the batida sound of Tcha Tcha.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1586628299",
+        "appleArtistId": "1506694971",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tcha-tcha/1586628299",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "VANYFOX"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:48.996Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/06/6a/3e066a3e-d2f2-19d1-31d8-e821e8f1f368/mzaf_3912834675296832865.plus.aac.p.m4a",
+          "sha256": "0f0f2202a47b15d24ac4caa576adffa3a95c46ce53b55c45060a140dcb323b20",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.211444854334401,
+          "checkedAt": "2026-12-15T01:04:48.996Z",
+          "recordingId": "apple_music:1586628969",
+          "artist": "VANYFOX",
+          "song": "Tcha Tcha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/06/6a/3e066a3e-d2f2-19d1-31d8-e821e8f1f368/mzaf_3912834675296832865.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f0de9ee4028ff0f801f62d5587ae37b072f6761947e19c7bbc990eb05ce02117",
+          "approvedInputRecordSha256": "5ac44b59c3782a0979e89a6f3fafa50dcf0dec6373be25c3bb5f905e287b1f83"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ DARIIOFOX",
+        "song": "KALOTE",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/d3/56/1ed3563c-80bf-a7ff-3b00-c231562a8b38/mzaf_9853319601360486544.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/30/ac/ad30ac0f-d74e-52ac-fa12-349bd12bf9dc/5063616897520_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-07-12",
+        "duration_sec": "184.0",
+        "artist_genre": "batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://daily.bandcamp.com/lists/batida-kuduro-artists-guide",
+        "source_url": "https://music.apple.com/us/album/kalote/1784218178?i=1784218187&uo=4",
+        "recording_id": "apple_music:1784218187",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ DARIIOFOX",
+        "song": "KALOTE",
+        "recordingUrl": "https://music.apple.com/us/album/kalote/1784218178?i=1784218187&uo=4",
+        "recordingId": "apple_music:1784218187",
+        "provider": "apple_music",
+        "appleTrackId": "1784218187",
+        "releaseTitle": "Di Ghetto - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/d3/56/1ed3563c-80bf-a7ff-3b00-c231562a8b38/mzaf_9853319601360486544.plus.aac.p.m4a",
+        "evidenceUrl": "https://daily.bandcamp.com/lists/batida-kuduro-artists-guide",
+        "evidenceLabel": "Bandcamp Daily, Traveling the Wide World of Batida, DJ Dariiofox section. Di Ghetto is explicitly described as old-school batida. Kalote is a solo track on that EP.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1784218178",
+        "appleArtistId": "1484954568",
+        "applePrimaryGenre": "Afro House",
+        "metadataUrl": "https://music.apple.com/us/album/kalote/1784218178",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ DARIIOFOX"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:57.395Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/d3/56/1ed3563c-80bf-a7ff-3b00-c231562a8b38/mzaf_9853319601360486544.plus.aac.p.m4a",
+          "sha256": "4c48e29dbf7cccd07175a5eafda93de55473d0a6993fade023cee43f619dfedc",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0710819896661303,
+          "checkedAt": "2026-12-15T01:04:57.395Z",
+          "recordingId": "apple_music:1784218187",
+          "artist": "DJ DARIIOFOX",
+          "song": "KALOTE",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/d3/56/1ed3563c-80bf-a7ff-3b00-c231562a8b38/mzaf_9853319601360486544.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "85f4fe567a0aae6aedb7f9eebecd6bb564475c62a2a0db2bdda248a575e356e2",
+          "approvedInputRecordSha256": "5100a3fb5294cd56d31293c03c0249291f8e88541bf18d4f0a8e8bbfc02f5425"
+        }
+      }
     }
   ],
   "identityAliases": [
@@ -4158,5 +5063,22 @@
         "Wyclef Jean"
       ]
     }
-  ]
+  ],
+  "checkedAt": "2026-12-15T01:04:57.395Z",
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1441629856",
+      "apple_music:1680985170",
+      "apple_music:1347131793",
+      "apple_music:1751282137",
+      "apple_music:1348696614",
+      "apple_music:1786680332",
+      "apple_music:1877963561",
+      "apple_music:1541926911",
+      "apple_music:1348710964",
+      "apple_music:1586628969",
+      "apple_music:1784218187"
+    ],
+    "verifiedAt": "2026-12-15T01:04:57.395Z"
+  }
 }

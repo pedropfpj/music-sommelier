@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hard_dance",
-  "checkedAt": "2026-12-13T22:17:37.710Z",
+  "checkedAt": "2026-12-15T01:03:04.750Z",
   "records": [
     {
       "row": {
@@ -412,6 +412,334 @@
           "approvedInputRecordSha256": "13992c68eb611d8952a91c0110b65405067aa10a11f18972cbc22daaf60619aa"
         }
       }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Try2 Fly",
+        "song": "Dream",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3b/64/8e/3b648e92-de98-31e2-f712-3f6247c2b77a/mzaf_5243440104240170359.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/32/b0/f832b0c9-2fee-2d58-7fa8-01ad7bb2347a/859708768459_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-09-25",
+        "duration_sec": "459.86",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dream/1533219813",
+        "source_url": "https://music.apple.com/us/album/dream/1533219813?i=1533220208&uo=4",
+        "recording_id": "apple_music:1533220208",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Try2 Fly",
+        "song": "Dream",
+        "recordingUrl": "https://music.apple.com/us/album/dream/1533219813?i=1533220208&uo=4",
+        "recordingId": "apple_music:1533220208",
+        "provider": "apple_music",
+        "appleTrackId": "1533220208",
+        "releaseTitle": "101 Hard Dance 2012 Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3b/64/8e/3b648e92-de98-31e2-f712-3f6247c2b77a/mzaf_5243440104240170359.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dream/1533219813",
+        "evidenceLabel": "Apple Music · 101 Hard Dance 2012 Hits",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533219813",
+        "appleArtistId": "566011675",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/dream/1533219813",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Try2 Fly"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:55:01.316Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3b/64/8e/3b648e92-de98-31e2-f712-3f6247c2b77a/mzaf_5243440104240170359.plus.aac.p.m4a",
+          "sha256": "3ebdf3b6e048e493642ffdf4aad80b487e6056b828deafe49d57dff90fe05e7c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.159081146334302,
+          "checkedAt": "2026-12-15T00:55:01.316Z",
+          "recordingId": "apple_music:1533220208",
+          "artist": "Try2 Fly",
+          "song": "Dream",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3b/64/8e/3b648e92-de98-31e2-f712-3f6247c2b77a/mzaf_5243440104240170359.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c6623c4b1810a6be726a36c9313a9c44c3e3bb963b31fd699d7c8164aa514374",
+          "approvedInputRecordSha256": "4b71285d107291420a91a25adb8df0739f9805ebff748569cc431123c32d00ab"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Scott Brown",
+        "song": "OhEmGee",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a4/cd/e7/a4cde7cd-d8e3-8d47-0788-75e8a5aa08ff/mzaf_5540101736356457435.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/89/ca/75/89ca7513-6119-d825-81cf-dace11fb4756/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-06-09",
+        "duration_sec": "245.793",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/de/album/ohemgee/1618476871",
+        "source_url": "https://music.apple.com/de/album/ohemgee/1618476871?i=1618477128&uo=4",
+        "recording_id": "apple_music:1618477128",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Scott Brown",
+        "song": "OhEmGee",
+        "recordingUrl": "https://music.apple.com/de/album/ohemgee/1618476871?i=1618477128&uo=4",
+        "recordingId": "apple_music:1618477128",
+        "provider": "apple_music",
+        "appleTrackId": "1618477128",
+        "releaseTitle": "Nothing But... Hard Dance Essentials, Vol. 10",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a4/cd/e7/a4cde7cd-d8e3-8d47-0788-75e8a5aa08ff/mzaf_5540101736356457435.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/de/album/ohemgee/1618476871",
+        "evidenceLabel": "Apple Music release: Nothing But... Hard Dance Essentials, Vol. 10",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1618476871",
+        "appleArtistId": "68236798",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/de/album/ohemgee/1618476871",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scott Brown"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:10.175Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a4/cd/e7/a4cde7cd-d8e3-8d47-0788-75e8a5aa08ff/mzaf_5540101736356457435.plus.aac.p.m4a",
+          "sha256": "a68885ecd80aaf86ff78e382a0373a1387e439a5d6c6569849a65adca6aafd3f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.235462693329537,
+          "checkedAt": "2026-12-15T00:56:10.175Z",
+          "recordingId": "apple_music:1618477128",
+          "artist": "Scott Brown",
+          "song": "OhEmGee",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a4/cd/e7/a4cde7cd-d8e3-8d47-0788-75e8a5aa08ff/mzaf_5540101736356457435.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b85999eb238c74a1bfa21c5096a106d17d3459f66707dd0dbe43df8a2f00c68",
+          "approvedInputRecordSha256": "4e6254994594b5390ce29388c7fd57175940a5cc9117bb61310683c0e803ce58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "DJ Konik",
+        "song": "I Need a Hero (Radio Hard Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8f/52/c8/8f52c8ff-052d-e2ba-59c0-e348846df95b/mzaf_8999529211523186527.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cb/ab/19/cbab1965-f4eb-ad3d-e020-bd5d676724d9/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-22",
+        "duration_sec": "252.385",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/fr/album/i-need-a-hero-radio-hard-mix/1634461224",
+        "source_url": "https://music.apple.com/fr/album/i-need-a-hero-radio-hard-mix/1634461224?i=1634461245&uo=4",
+        "recording_id": "apple_music:1634461245",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "DJ Konik",
+        "song": "I Need a Hero (Radio Hard Mix)",
+        "recordingUrl": "https://music.apple.com/fr/album/i-need-a-hero-radio-hard-mix/1634461224?i=1634461245&uo=4",
+        "recordingId": "apple_music:1634461245",
+        "provider": "apple_music",
+        "appleTrackId": "1634461245",
+        "releaseTitle": "Hard Dance Selections, Vol. 03",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8f/52/c8/8f52c8ff-052d-e2ba-59c0-e348846df95b/mzaf_8999529211523186527.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/fr/album/i-need-a-hero-radio-hard-mix/1634461224",
+        "evidenceLabel": "Apple Music release: Hard Dance Selections, Vol. 03",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1634461224",
+        "appleArtistId": "158013890",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/fr/album/i-need-a-hero-radio-hard-mix/1634461224",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Konik"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:37.483Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8f/52/c8/8f52c8ff-052d-e2ba-59c0-e348846df95b/mzaf_8999529211523186527.plus.aac.p.m4a",
+          "sha256": "731748bf4a7fd3a80e666865691040e0011ae5f4560692588166ebb0ee8b395f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2367129953350426,
+          "checkedAt": "2026-12-15T00:56:37.483Z",
+          "recordingId": "apple_music:1634461245",
+          "artist": "DJ Konik",
+          "song": "I Need a Hero (Radio Hard Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8f/52/c8/8f52c8ff-052d-e2ba-59c0-e348846df95b/mzaf_8999529211523186527.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "16ac6ef8fff4e7d15d3ba2c57e290c9126bd981727c4631514c55f05e8c516fd",
+          "approvedInputRecordSha256": "757826ba66083ba094cecc1e05be6d679e571574da816c7d74f2d0cd88aa0ca0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Makina Hits, Remember Hard & Hard Musik",
+        "song": "The Beauty of Brokenness (Hard Dance)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/bd/ea/d6bdeae7-0636-7782-f993-29522fa451be/mzaf_6374577830828561215.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/b9/ab/86b9ab96-4247-64b1-58dc-d27ad8fe5965/663918095324.jpg/600x600bb.jpg",
+        "release_date": "2025-07-18",
+        "duration_sec": "125.698",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/album/the-beauty-of-brokenness-hard-dance/1796857456",
+        "source_url": "https://music.apple.com/es/album/the-beauty-of-brokenness-hard-dance/1796857456?i=1796857457&uo=4",
+        "recording_id": "apple_music:1796857457",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Makina Hits, Remember Hard & Hard Musik",
+        "song": "The Beauty of Brokenness (Hard Dance)",
+        "recordingUrl": "https://music.apple.com/es/album/the-beauty-of-brokenness-hard-dance/1796857456?i=1796857457&uo=4",
+        "recordingId": "apple_music:1796857457",
+        "provider": "apple_music",
+        "appleTrackId": "1796857457",
+        "releaseTitle": "The Beauty of Brokenness (Hard Dance) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/bd/ea/d6bdeae7-0636-7782-f993-29522fa451be/mzaf_6374577830828561215.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/album/the-beauty-of-brokenness-hard-dance/1796857456",
+        "evidenceLabel": "Apple Music · The Beauty of Brokenness (Hard Dance) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1796857456",
+        "appleArtistId": "1796856691",
+        "applePrimaryGenre": "Electrónica",
+        "metadataUrl": "https://music.apple.com/es/album/the-beauty-of-brokenness-hard-dance/1796857456",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Makina Hits, Remember Hard & Hard Musik"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:04.750Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/bd/ea/d6bdeae7-0636-7782-f993-29522fa451be/mzaf_6374577830828561215.plus.aac.p.m4a",
+          "sha256": "c877fe63217efe09fb35c4ad36ae88eed3725a5691cc71b6e2f5a0b063d3c988",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.180476142668414,
+          "checkedAt": "2026-12-15T01:03:04.750Z",
+          "recordingId": "apple_music:1796857457",
+          "artist": "Makina Hits, Remember Hard & Hard Musik",
+          "song": "The Beauty of Brokenness (Hard Dance)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/bd/ea/d6bdeae7-0636-7782-f993-29522fa451be/mzaf_6374577830828561215.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1a2857c9dca99d63dff99dfa1a94ad15847068703d9304477f793a51a411c3d0",
+          "approvedInputRecordSha256": "2d1abdc63fb42a312f429b995de677b09c58239c43b056009c66f45d4ea92cc4"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -477,5 +805,14 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1533220208",
+      "apple_music:1618477128",
+      "apple_music:1634461245",
+      "apple_music:1796857457"
+    ],
+    "verifiedAt": "2026-12-15T01:03:04.750Z"
   }
 }

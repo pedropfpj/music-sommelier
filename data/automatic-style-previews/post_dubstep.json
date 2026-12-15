@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "post_dubstep",
-  "checkedAt": "2026-12-13T22:28:41.683Z",
+  "checkedAt": "2026-12-15T01:02:35.865Z",
   "records": [
     {
       "row": {
@@ -251,6 +251,908 @@
           "approvedInputRecordSha256": "cb6a5958954600f6fea8a6122df6041ef0f06070ddad1240424b2b183618b60e"
         }
       }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Extreme Music",
+        "song": "Hero",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/e7/fc/8ae7fc89-088d-9a26-d888-000980fd41a7/mzaf_17608646526748890676.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/6c/51/7f6c519f-a5a7-f8ed-75a4-36c58c6f2674/859715040227.jpg/600x600bb.jpg",
+        "release_date": "2015-06-17",
+        "duration_sec": "239.413",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hero/1757920020",
+        "source_url": "https://music.apple.com/us/album/hero/1757920020?i=1757920219&uo=4",
+        "recording_id": "apple_music:1757920219",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Extreme Music",
+        "song": "Hero",
+        "recordingUrl": "https://music.apple.com/us/album/hero/1757920020?i=1757920219&uo=4",
+        "recordingId": "apple_music:1757920219",
+        "provider": "apple_music",
+        "appleTrackId": "1757920219",
+        "releaseTitle": "Post Dubstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/e7/fc/8ae7fc89-088d-9a26-d888-000980fd41a7/mzaf_17608646526748890676.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hero/1757920020",
+        "evidenceLabel": "Apple Music · Post Dubstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757920020",
+        "appleArtistId": "214148720",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hero/1757920020",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Extreme Music"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:59.407Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/e7/fc/8ae7fc89-088d-9a26-d888-000980fd41a7/mzaf_17608646526748890676.plus.aac.p.m4a",
+          "sha256": "57374c8af3552b5478c7f83a49480da6a9595fc4335bab4871b44ad9c0296b5e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.161048872335828,
+          "checkedAt": "2026-12-15T00:57:59.407Z",
+          "recordingId": "apple_music:1757920219",
+          "artist": "Extreme Music",
+          "song": "Hero",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/e7/fc/8ae7fc89-088d-9a26-d888-000980fd41a7/mzaf_17608646526748890676.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "868b98380bdad7b1636b9a0e7b7e4a5dd94198f735b0f18d78dbd4c239b4c246",
+          "approvedInputRecordSha256": "9333157cc3b60c771638f66a6345963e8431a4c6ed08bcd5367bb0ed67b5fde2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Gold Panda",
+        "song": "You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/63/3a/59633a9a-3a4f-79bc-80ff-cc077f897816/mzaf_5012729352857588119.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/fd/08/63fd08fb-9a2a-28c5-c859-c2f80acf8d91/cover.jpg/600x600bb.jpg",
+        "release_date": "2010-06-15",
+        "duration_sec": "216.373",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "source_url": "https://music.apple.com/us/album/you/679905330?i=679905494&uo=4",
+        "recording_id": "apple_music:679905494",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Gold Panda",
+        "song": "You",
+        "recordingUrl": "https://music.apple.com/us/album/you/679905330?i=679905494&uo=4",
+        "recordingId": "apple_music:679905494",
+        "provider": "apple_music",
+        "appleTrackId": "679905494",
+        "releaseTitle": "Lucky Shiner",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/63/3a/59633a9a-3a4f-79bc-80ff-cc077f897816/mzaf_5012729352857588119.plus.aac.p.m4a",
+        "evidenceUrl": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "evidenceLabel": "List of post-dubstep musicians · artistas com referências editoriais",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "679905330",
+        "appleArtistId": "318231925",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/you/679905330",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gold Panda"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:18.195Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/63/3a/59633a9a-3a4f-79bc-80ff-cc077f897816/mzaf_5012729352857588119.plus.aac.p.m4a",
+          "sha256": "870dede67c4ab25ef58dd100fbc5c03dba836238575162101660d1742444c3cc",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.131319138995535,
+          "checkedAt": "2026-12-15T01:02:18.195Z",
+          "recordingId": "apple_music:679905494",
+          "artist": "Gold Panda",
+          "song": "You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/63/3a/59633a9a-3a4f-79bc-80ff-cc077f897816/mzaf_5012729352857588119.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "359f96fd0457410e1e010e8ac159bf9e3ee578a175c5ca349c0c9aa794326086",
+          "approvedInputRecordSha256": "cada8d6455a5ad460b219a3468ea609a6e60f368b2f054960329ab45e071b657"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Scuba",
+        "song": "Before",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/32/92/273292d4-10ae-acd7-8ad6-ef9489f88407/mzaf_5219664412578185879.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/0d/5e/5e/0d5e5e05-f5cd-549e-8176-7692f9033cf9/5055317204875_Cover.jpg/600x600bb.jpg",
+        "release_date": "2010-03-22",
+        "duration_sec": "253.976",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "source_url": "https://music.apple.com/us/album/before/763165894?i=763165901&uo=4",
+        "recording_id": "apple_music:763165901",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Scuba",
+        "song": "Before",
+        "recordingUrl": "https://music.apple.com/us/album/before/763165894?i=763165901&uo=4",
+        "recordingId": "apple_music:763165901",
+        "provider": "apple_music",
+        "appleTrackId": "763165901",
+        "releaseTitle": "Triangulation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/32/92/273292d4-10ae-acd7-8ad6-ef9489f88407/mzaf_5219664412578185879.plus.aac.p.m4a",
+        "evidenceUrl": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "evidenceLabel": "List of post-dubstep musicians · artistas com referências editoriais",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "763165894",
+        "appleArtistId": "220276686",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/before/763165894",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scuba"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:18.430Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/32/92/273292d4-10ae-acd7-8ad6-ef9489f88407/mzaf_5219664412578185879.plus.aac.p.m4a",
+          "sha256": "4ce9431a9e66273fa06af4ebc577eaeb6b415012524506135228c8b6a2870690",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.111789595328923,
+          "checkedAt": "2026-12-15T01:02:18.430Z",
+          "recordingId": "apple_music:763165901",
+          "artist": "Scuba",
+          "song": "Before",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/32/92/273292d4-10ae-acd7-8ad6-ef9489f88407/mzaf_5219664412578185879.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2292926d2ed2ac8bfebf83ba4c5d829abaadf09d2a5915ac2e604e449ed37740",
+          "approvedInputRecordSha256": "2586f85bfff441201a71d8d3a9d213baa492047d769261c841241a31e731faf5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Burial",
+        "song": "Ghost Hardware",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/06/8c/cf068c0c-953e-02e4-0058-e811b002380d/mzaf_2697843388277117824.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9d/0f/1c/9d0f1c2b-2fae-d8ac-3920-ce9ec5bc85b5/7982.jpg/600x600bb.jpg",
+        "release_date": "2007-11-05",
+        "duration_sec": "293.093",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "source_url": "https://music.apple.com/us/album/ghost-hardware/893175779?i=893175790&uo=4",
+        "recording_id": "apple_music:893175790",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Burial",
+        "song": "Ghost Hardware",
+        "recordingUrl": "https://music.apple.com/us/album/ghost-hardware/893175779?i=893175790&uo=4",
+        "recordingId": "apple_music:893175790",
+        "provider": "apple_music",
+        "appleTrackId": "893175790",
+        "releaseTitle": "Untrue",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/06/8c/cf068c0c-953e-02e4-0058-e811b002380d/mzaf_2697843388277117824.plus.aac.p.m4a",
+        "evidenceUrl": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "evidenceLabel": "List of post-dubstep musicians · artistas com referências editoriais",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "893175779",
+        "appleArtistId": "468355684",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ghost-hardware/893175779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Burial"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:19.726Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/06/8c/cf068c0c-953e-02e4-0058-e811b002380d/mzaf_2697843388277117824.plus.aac.p.m4a",
+          "sha256": "8d610302f63000f6830947b6c6267b80adeba5b2bf371a184880d78b1009eb78",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2127308230002845,
+          "checkedAt": "2026-12-15T01:02:19.726Z",
+          "recordingId": "apple_music:893175790",
+          "artist": "Burial",
+          "song": "Ghost Hardware",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/06/8c/cf068c0c-953e-02e4-0058-e811b002380d/mzaf_2697843388277117824.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "be93c34869fbfe7111ffafe4b24532372181dc821152d911867ec20728d7e154",
+          "approvedInputRecordSha256": "dc68526c2b261a25b696d05d7e4650a9112202e3528ed46e4d6510f380ed7a64"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Djrum",
+        "song": "Arcana (Do I Need You)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/ce/73/0dce7333-6321-feb6-af5b-8fa1e32b9dda/mzaf_11644271793609659465.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/22/25/ca/2225cae6-18c5-1d7e-5b54-8a531bbebd40/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-04-22",
+        "duration_sec": "486.862",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "source_url": "https://music.apple.com/us/album/arcana-do-i-need-you/910606486?i=910606575&uo=4",
+        "recording_id": "apple_music:910606575",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Djrum",
+        "song": "Arcana (Do I Need You)",
+        "recordingUrl": "https://music.apple.com/us/album/arcana-do-i-need-you/910606486?i=910606575&uo=4",
+        "recordingId": "apple_music:910606575",
+        "provider": "apple_music",
+        "appleTrackId": "910606575",
+        "releaseTitle": "Seven Lies",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/ce/73/0dce7333-6321-feb6-af5b-8fa1e32b9dda/mzaf_11644271793609659465.plus.aac.p.m4a",
+        "evidenceUrl": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "evidenceLabel": "List of post-dubstep musicians · artistas com referências editoriais",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "910606486",
+        "appleArtistId": "457834696",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/arcana-do-i-need-you/910606486",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Djrum"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:19.421Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/ce/73/0dce7333-6321-feb6-af5b-8fa1e32b9dda/mzaf_11644271793609659465.plus.aac.p.m4a",
+          "sha256": "e1a165981dd8bdd2a5ec9ec1dd7928c7f8ca04b7cf0098b48ee91f98454d8c4e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2497478919968055,
+          "checkedAt": "2026-12-15T01:02:19.421Z",
+          "recordingId": "apple_music:910606575",
+          "artist": "Djrum",
+          "song": "Arcana (Do I Need You)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/ce/73/0dce7333-6321-feb6-af5b-8fa1e32b9dda/mzaf_11644271793609659465.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6274950be6cc08315ca5612537a5683cd7806705e9f02ca648f203b0fc0277fd",
+          "approvedInputRecordSha256": "fd70b735c96925bd1cb3f9881e65a247be5a6a9d213c6fa2e98723cb4cd1379a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Stubborn Heart",
+        "song": "Penetrate",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/76/01/69/760169a1-c078-77b3-8895-e3577e57c2cf/mzaf_2804337034442180592.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/3c/c1/733cc1e6-40be-5337-ca92-a0c2e98c57a7/5016958167936.png/600x600bb.jpg",
+        "release_date": "2012-11-05",
+        "duration_sec": "239.293",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "source_url": "https://music.apple.com/us/album/penetrate/1726657286?i=1726657287&uo=4",
+        "recording_id": "apple_music:1726657287",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Stubborn Heart",
+        "song": "Penetrate",
+        "recordingUrl": "https://music.apple.com/us/album/penetrate/1726657286?i=1726657287&uo=4",
+        "recordingId": "apple_music:1726657287",
+        "provider": "apple_music",
+        "appleTrackId": "1726657287",
+        "releaseTitle": "Stubborn Heart (Deluxe Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/76/01/69/760169a1-c078-77b3-8895-e3577e57c2cf/mzaf_2804337034442180592.plus.aac.p.m4a",
+        "evidenceUrl": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "evidenceLabel": "List of post-dubstep musicians · artistas com referências editoriais",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1726657286",
+        "appleArtistId": "536589526",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/penetrate/1726657286",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stubborn Heart"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:32.091Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/76/01/69/760169a1-c078-77b3-8895-e3577e57c2cf/mzaf_2804337034442180592.plus.aac.p.m4a",
+          "sha256": "fe94c26aeabdc282cb89fb3d66d188abb04eeb3cd1d546118e34673fcdd6c1a0",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.118765517331617,
+          "checkedAt": "2026-12-15T01:02:32.091Z",
+          "recordingId": "apple_music:1726657287",
+          "artist": "Stubborn Heart",
+          "song": "Penetrate",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/76/01/69/760169a1-c078-77b3-8895-e3577e57c2cf/mzaf_2804337034442180592.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bb1680e6774d101df0cb4077db7ac5710a37d2e674f5ff54041fcdebe68e29a1",
+          "approvedInputRecordSha256": "f4895dd6aff33b87661cabecdcc746152f3c6bae88a6ec830e78e06194b339b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "SBTRKT",
+        "song": "Wildfire",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/81/9f/53/819f53b0-b3f7-67be-eaed-777f594966f0/mzaf_17125405340758692521.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/d5/6f/1dd56f35-e26e-425a-4009-a77f6fd93f1c/634904606169.png/600x600bb.jpg",
+        "release_date": "2011-05-23",
+        "duration_sec": "201.0",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "source_url": "https://music.apple.com/us/album/wildfire/438478169?i=438478171&uo=4",
+        "recording_id": "apple_music:438478171",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "SBTRKT",
+        "song": "Wildfire",
+        "recordingUrl": "https://music.apple.com/us/album/wildfire/438478169?i=438478171&uo=4",
+        "recordingId": "apple_music:438478171",
+        "provider": "apple_music",
+        "appleTrackId": "438478171",
+        "releaseTitle": "Wildfire (feat. Little Dragon) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/81/9f/53/819f53b0-b3f7-67be-eaed-777f594966f0/mzaf_17125405340758692521.plus.aac.p.m4a",
+        "evidenceUrl": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "evidenceLabel": "List of post-dubstep musicians · artistas com referências editoriais",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "438478169",
+        "appleArtistId": "350994798",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/wildfire/438478169",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SBTRKT"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:32.718Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/81/9f/53/819f53b0-b3f7-67be-eaed-777f594966f0/mzaf_17125405340758692521.plus.aac.p.m4a",
+          "sha256": "2b1b96bcc92c86b78147226a0b2a9d533f7d53d7ca56ec1db50fa710d249542b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.137498425664583,
+          "checkedAt": "2026-12-15T01:02:32.718Z",
+          "recordingId": "apple_music:438478171",
+          "artist": "SBTRKT",
+          "song": "Wildfire",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/81/9f/53/819f53b0-b3f7-67be-eaed-777f594966f0/mzaf_17125405340758692521.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9a34aaf1f28c6372ca20cd885ce98d329bdd7d3c5f41b168f63da61fe833cf5d",
+          "approvedInputRecordSha256": "550e7432dd8a5deee91167efa6cf9b06394ee4c7c6b9c1513794a152347277c1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Sepalcure",
+        "song": "Make You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7a/6f/92/7a6f9262-a1fd-f98e-ecaf-e6150baca04b/mzaf_6726822955571529987.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/62/9d/5b/629d5bae-af13-ec4d-0465-96e4bb3ae6cb/5055317236760_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-04-22",
+        "duration_sec": "392.839",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "source_url": "https://music.apple.com/us/album/make-you/763032886?i=763032890&uo=4",
+        "recording_id": "apple_music:763032890",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Sepalcure",
+        "song": "Make You",
+        "recordingUrl": "https://music.apple.com/us/album/make-you/763032886?i=763032890&uo=4",
+        "recordingId": "apple_music:763032890",
+        "provider": "apple_music",
+        "appleTrackId": "763032890",
+        "releaseTitle": "Make You - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7a/6f/92/7a6f9262-a1fd-f98e-ecaf-e6150baca04b/mzaf_6726822955571529987.plus.aac.p.m4a",
+        "evidenceUrl": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "evidenceLabel": "List of post-dubstep musicians · artistas com referências editoriais",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "763032886",
+        "appleArtistId": "374827065",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/make-you/763032886",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sepalcure"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:33.837Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7a/6f/92/7a6f9262-a1fd-f98e-ecaf-e6150baca04b/mzaf_6726822955571529987.plus.aac.p.m4a",
+          "sha256": "ebbd910ed9bcd800eddd90b66400bcf012086572a7a19a62c017140cbb83ecad",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.147586194336192,
+          "checkedAt": "2026-12-15T01:02:33.837Z",
+          "recordingId": "apple_music:763032890",
+          "artist": "Sepalcure",
+          "song": "Make You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/7a/6f/92/7a6f9262-a1fd-f98e-ecaf-e6150baca04b/mzaf_6726822955571529987.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38725d4273dc84688a48e1a09566a2a38a2a1f4b4e46d9afaa48a6cde25f043c",
+          "approvedInputRecordSha256": "9ad2dafd43b6a18af043b748a63697309417fa9367fae1e12af43d245d5a6059"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Ikonika",
+        "song": "Please",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/33/14/7b3314b3-b90f-6a68-a004-f813ec736fe7/mzaf_10600289629506133465.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d2/3a/b4/d23ab4de-1254-5cbf-ccde-3383c1fba6a5/82710.jpg/600x600bb.jpg",
+        "release_date": "2008-02-04",
+        "duration_sec": "278.08",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "source_url": "https://music.apple.com/us/album/please/892559994?i=892559998&uo=4",
+        "recording_id": "apple_music:892559998",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Ikonika",
+        "song": "Please",
+        "recordingUrl": "https://music.apple.com/us/album/please/892559994?i=892559998&uo=4",
+        "recordingId": "apple_music:892559998",
+        "provider": "apple_music",
+        "appleTrackId": "892559998",
+        "releaseTitle": "Please / Simulacrum - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/33/14/7b3314b3-b90f-6a68-a004-f813ec736fe7/mzaf_10600289629506133465.plus.aac.p.m4a",
+        "evidenceUrl": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "evidenceLabel": "List of post-dubstep musicians · artistas com referências editoriais",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "892559994",
+        "appleArtistId": "272918369",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/please/892559994",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ikonika"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:33.817Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/33/14/7b3314b3-b90f-6a68-a004-f813ec736fe7/mzaf_10600289629506133465.plus.aac.p.m4a",
+          "sha256": "84039ebe80a0ae7d1a5794d7545257cf9b227db3a07cab85fe63f3989bbfad06",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.221033790005208,
+          "checkedAt": "2026-12-15T01:02:33.817Z",
+          "recordingId": "apple_music:892559998",
+          "artist": "Ikonika",
+          "song": "Please",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7b/33/14/7b3314b3-b90f-6a68-a004-f813ec736fe7/mzaf_10600289629506133465.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "176b8afa4c38db672980ae81ab04984944ec1b4f650f2ac64d4c428c6fc91045",
+          "approvedInputRecordSha256": "a0c32c46011a70d873c79b14fd2a1561adb4c87e14756b8ab361bf25c3579604"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Jamie xx",
+        "song": "Far Nearer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/ab/55/a0ab555d-8d11-20b9-8dae-1b2c07b9da91/mzaf_17704782057921947255.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/47/4a/6e474a2b-f782-56fa-e24f-d184827eb081/889030015761.png/600x600bb.jpg",
+        "release_date": "2011-06-06",
+        "duration_sec": "410.578",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "source_url": "https://music.apple.com/us/album/far-nearer/1167367242?i=1167367270&uo=4",
+        "recording_id": "apple_music:1167367270",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Jamie xx",
+        "song": "Far Nearer",
+        "recordingUrl": "https://music.apple.com/us/album/far-nearer/1167367242?i=1167367270&uo=4",
+        "recordingId": "apple_music:1167367270",
+        "provider": "apple_music",
+        "appleTrackId": "1167367270",
+        "releaseTitle": "Far Nearer - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/ab/55/a0ab555d-8d11-20b9-8dae-1b2c07b9da91/mzaf_17704782057921947255.plus.aac.p.m4a",
+        "evidenceUrl": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "evidenceLabel": "List of post-dubstep musicians · artistas com referências editoriais",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1167367242",
+        "appleArtistId": "405563985",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/far-nearer/1167367242",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jamie xx"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:35.785Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/ab/55/a0ab555d-8d11-20b9-8dae-1b2c07b9da91/mzaf_17704782057921947255.plus.aac.p.m4a",
+          "sha256": "c8bf6519ae6c00968d121ecbb0ee5b1978179618370a268ed1be8cd627798972",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.222674547663596,
+          "checkedAt": "2026-12-15T01:02:35.785Z",
+          "recordingId": "apple_music:1167367270",
+          "artist": "Jamie xx",
+          "song": "Far Nearer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/ab/55/a0ab555d-8d11-20b9-8dae-1b2c07b9da91/mzaf_17704782057921947255.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ab395d5357a369e6022adfa99906f7b0942cbe993959b8272148a9ba68b38482",
+          "approvedInputRecordSha256": "e21f7c3813ab35b5fcad649034ce221fe51353c21ed5a50133efaa2e88702e37"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "post_dubstep",
+        "artist": "Jamie Woon",
+        "song": "Night Air",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/1e/c1/b41ec12d-c702-012e-2680-94027e03a731/mzaf_13057507443517651680.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bd/3c/dd/bd3cddc0-95a8-8cd0-174b-cc1fc05a393a/00602527568324.rgb.jpg/600x600bb.jpg",
+        "release_date": "2010-10-06",
+        "duration_sec": "323.799",
+        "artist_genre": "post dubstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "source_url": "https://music.apple.com/us/album/night-air/1445312453?i=1445312462&uo=4",
+        "recording_id": "apple_music:1445312462",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "post_dubstep",
+        "artist": "Jamie Woon",
+        "song": "Night Air",
+        "recordingUrl": "https://music.apple.com/us/album/night-air/1445312453?i=1445312462&uo=4",
+        "recordingId": "apple_music:1445312462",
+        "provider": "apple_music",
+        "appleTrackId": "1445312462",
+        "releaseTitle": "Night Air - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/1e/c1/b41ec12d-c702-012e-2680-94027e03a731/mzaf_13057507443517651680.plus.aac.p.m4a",
+        "evidenceUrl": "https://en.wikipedia.org/wiki/List_of_post-dubstep_musicians",
+        "evidenceLabel": "List of post-dubstep musicians · artistas com referências editoriais",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445312453",
+        "appleArtistId": "166541433",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/night-air/1445312453",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jamie Woon"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:35.865Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/1e/c1/b41ec12d-c702-012e-2680-94027e03a731/mzaf_13057507443517651680.plus.aac.p.m4a",
+          "sha256": "b578365c9623853fcbf41d7c9c5bf9ac6cea1f8da60c13ef2d8e79056e9fa7b2",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.00263,
+            "pcmBytes": 5296560
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1371604303361544,
+          "checkedAt": "2026-12-15T01:02:35.865Z",
+          "recordingId": "apple_music:1445312462",
+          "artist": "Jamie Woon",
+          "song": "Night Air",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/1e/c1/b41ec12d-c702-012e-2680-94027e03a731/mzaf_13057507443517651680.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ce9f4935b32fce76dc791fe59aef5c27029d2fd0f29806098782c58f89a1fa4e",
+          "approvedInputRecordSha256": "390e10b2dba97b799816304874c901f9238a31caae59ded54ab13ff6a9566977"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -298,5 +1200,21 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1757920219",
+      "apple_music:679905494",
+      "apple_music:763165901",
+      "apple_music:893175790",
+      "apple_music:910606575",
+      "apple_music:1726657287",
+      "apple_music:438478171",
+      "apple_music:763032890",
+      "apple_music:892559998",
+      "apple_music:1167367270",
+      "apple_music:1445312462"
+    ],
+    "verifiedAt": "2026-12-15T01:02:35.865Z"
   }
 }

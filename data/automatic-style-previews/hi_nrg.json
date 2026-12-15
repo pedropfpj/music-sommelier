@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hi_nrg",
-  "checkedAt": "2026-12-13T22:24:26.794Z",
+  "checkedAt": "2026-12-15T01:00:57.737Z",
   "records": [
     {
       "row": {
@@ -422,6 +422,580 @@
           "approvedInputRecordSha256": "b2c6c88e30b19c3a8b30722c78734f450d392dd55904e17afd25105b14a5d732"
         }
       }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Dead or Alive",
+        "song": "You Spin Me Round (Like a Record)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/59/1c/da591cc1-afde-d1e4-8e7a-16d04c2432a9/mzaf_5298505038126192782.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1c/84/31/1c8431ca-9852-169c-ad8c-bcf97cc62ae4/mzi.dugjeekd.jpg/600x600bb.jpg",
+        "release_date": "1984-11-05",
+        "duration_sec": "267.093",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "source_url": "https://music.apple.com/us/album/you-spin-me-round-like-a-record/187304496?i=187305118&uo=4",
+        "recording_id": "apple_music:187305118",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Dead or Alive",
+        "song": "You Spin Me Round (Like a Record)",
+        "recordingUrl": "https://music.apple.com/us/album/you-spin-me-round-like-a-record/187304496?i=187305118&uo=4",
+        "recordingId": "apple_music:187305118",
+        "provider": "apple_music",
+        "appleTrackId": "187305118",
+        "releaseTitle": "Rip It Up",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/59/1c/da591cc1-afde-d1e4-8e7a-16d04c2432a9/mzaf_5298505038126192782.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "evidenceLabel": "Best of Hi-NRG - Playlist - Apple Music · You Spin Me Round (Like a Record)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "187304496",
+        "appleArtistId": "544302",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/you-spin-me-round-like-a-record/187304496",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dead or Alive"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:32.232Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/59/1c/da591cc1-afde-d1e4-8e7a-16d04c2432a9/mzaf_5298505038126192782.plus.aac.p.m4a",
+          "sha256": "de06c78492a43c77bc877b3cf7067867cc3d7a2a905bbfa9bd2e0eff0ccdab69",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1531585286689894,
+          "checkedAt": "2026-12-15T01:00:32.232Z",
+          "recordingId": "apple_music:187305118",
+          "artist": "Dead or Alive",
+          "song": "You Spin Me Round (Like a Record)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/59/1c/da591cc1-afde-d1e4-8e7a-16d04c2432a9/mzaf_5298505038126192782.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "349d5bba101ce4f4236795cd312edc52e6470ed97a72320ae7590118912417b0",
+          "approvedInputRecordSha256": "29cd35153cefd4fbc5c9c36e46cbe133dbed58016f02d289e782a752179890ef"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Trans-X",
+        "song": "Living On Video (2023 Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d8/e5/73/d8e57336-80c4-42c0-aad6-88fc53aef188/mzaf_9675825413253074683.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7e/45/ac/7e45acb9-0a54-6c33-93fb-cacf9e9b1f61/197188680015.jpg/600x600bb.jpg",
+        "release_date": "1993-10-11",
+        "duration_sec": "356.0",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "source_url": "https://music.apple.com/us/album/living-on-video-2023-remaster/1683925287?i=1683925975&uo=4",
+        "recording_id": "apple_music:1683925975",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Trans-X",
+        "song": "Living On Video (2023 Remaster)",
+        "recordingUrl": "https://music.apple.com/us/album/living-on-video-2023-remaster/1683925287?i=1683925975&uo=4",
+        "recordingId": "apple_music:1683925975",
+        "provider": "apple_music",
+        "appleTrackId": "1683925975",
+        "releaseTitle": "Living On Video (40th Anniversary)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d8/e5/73/d8e57336-80c4-42c0-aad6-88fc53aef188/mzaf_9675825413253074683.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "evidenceLabel": "Best of Hi-NRG - Playlist - Apple Music · Living On Video (2023 Remaster)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1683925287",
+        "appleArtistId": "147578967",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/living-on-video-2023-remaster/1683925287",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Trans-X"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:47.552Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d8/e5/73/d8e57336-80c4-42c0-aad6-88fc53aef188/mzaf_9675825413253074683.plus.aac.p.m4a",
+          "sha256": "baf3532628353655cba8da49fd97da25df9444c064703509689ba80388591293",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.197019826999804,
+          "checkedAt": "2026-12-15T01:00:47.552Z",
+          "recordingId": "apple_music:1683925975",
+          "artist": "Trans-X",
+          "song": "Living On Video (2023 Remaster)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d8/e5/73/d8e57336-80c4-42c0-aad6-88fc53aef188/mzaf_9675825413253074683.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3b1ced68e7bf0683332cac7c2356d0be9bb17828d81c34435a70e861bedb4c6b",
+          "approvedInputRecordSha256": "01edcbd7721354aa98ece17c94de81515e83d4da21f4445a5f7a92edbf95993b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Divine",
+        "song": "You Think You're a Man (7\" Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/47/33/48473388-302c-f3b7-9ec5-9b9733bbbd7a/mzaf_2056904985825607574.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/af/88/1d/af881d64-3750-7a76-25e2-aef7b3a4c57b/mzi.xfypiawn.jpg/600x600bb.jpg",
+        "release_date": "2006-11-27",
+        "duration_sec": "208.954",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "source_url": "https://music.apple.com/us/album/you-think-youre-a-man-7-mix/468399495?i=468399549&uo=4",
+        "recording_id": "apple_music:468399549",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Divine",
+        "song": "You Think You're a Man (7\" Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/you-think-youre-a-man-7-mix/468399495?i=468399549&uo=4",
+        "recordingId": "apple_music:468399549",
+        "provider": "apple_music",
+        "appleTrackId": "468399549",
+        "releaseTitle": "Essential Divine",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/47/33/48473388-302c-f3b7-9ec5-9b9733bbbd7a/mzaf_2056904985825607574.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "evidenceLabel": "Best of Hi-NRG - Playlist - Apple Music · You Think You're a Man (7\" Mix)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "468399495",
+        "appleArtistId": "1696300499",
+        "applePrimaryGenre": "Vocal",
+        "metadataUrl": "https://music.apple.com/us/album/you-think-youre-a-man-7-mix/468399495",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Divine"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:55.322Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/47/33/48473388-302c-f3b7-9ec5-9b9733bbbd7a/mzaf_2056904985825607574.plus.aac.p.m4a",
+          "sha256": "d42b0b97abc449161a5dc39e7702b949dcec58f6326aa9ce6b8d293465f731ad",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2036833996700946,
+          "checkedAt": "2026-12-15T01:00:55.322Z",
+          "recordingId": "apple_music:468399549",
+          "artist": "Divine",
+          "song": "You Think You're a Man (7\" Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/47/33/48473388-302c-f3b7-9ec5-9b9733bbbd7a/mzaf_2056904985825607574.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0e52346e4b6124037c7e0082a9522c8079868f4bb9f4316b644a8f5c22a3894d",
+          "approvedInputRecordSha256": "7d75dd1d78f794d0c9c8f1bab7facf45b680a225692e28e8a729ab3df43c6ce5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Kylie Minogue",
+        "song": "The Loco-Motion (7\" Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/0a/a9/a50aa985-d411-3d49-646b-d2d8b20f9b26/mzaf_8894477304214607573.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b1/b1/86/b1b1863e-cd01-5a3c-0400-9ded894daa98/5060203290139.jpg/600x600bb.jpg",
+        "release_date": "1987-07-20",
+        "duration_sec": "193.515",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "source_url": "https://music.apple.com/us/album/the-loco-motion-7-mix/1440635635?i=1440635636&uo=4",
+        "recording_id": "apple_music:1440635636",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Kylie Minogue",
+        "song": "The Loco-Motion (7\" Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/the-loco-motion-7-mix/1440635635?i=1440635636&uo=4",
+        "recordingId": "apple_music:1440635636",
+        "provider": "apple_music",
+        "appleTrackId": "1440635636",
+        "releaseTitle": "The Loco-Motion",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/0a/a9/a50aa985-d411-3d49-646b-d2d8b20f9b26/mzaf_8894477304214607573.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "evidenceLabel": "Best of Hi-NRG - Playlist - Apple Music · The Loco-Motion (7\" Mix)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440635635",
+        "appleArtistId": "465031",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/the-loco-motion-7-mix/1440635635",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kylie Minogue"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:57.034Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/0a/a9/a50aa985-d411-3d49-646b-d2d8b20f9b26/mzaf_8894477304214607573.plus.aac.p.m4a",
+          "sha256": "0512e12350a7e197deb73ce704432f524c8763fc9bced24a7ca9494cbfec901b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2090335649965027,
+          "checkedAt": "2026-12-15T01:00:57.034Z",
+          "recordingId": "apple_music:1440635636",
+          "artist": "Kylie Minogue",
+          "song": "The Loco-Motion (7\" Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/0a/a9/a50aa985-d411-3d49-646b-d2d8b20f9b26/mzaf_8894477304214607573.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e96970ce8f4dbb098d2a8cacc5582e3bf031a7a9e6813e7e22e89e66296306b0",
+          "approvedInputRecordSha256": "0a79edc3600d822c95929d4bd1cc171fdcda31f50051b7fc2362f3c2c099ff46"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "MAN 2 MAN featuring Paul Zone & Miki Zone",
+        "song": "Male Stripper",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/dd/33/93dd3375-3534-9d30-9267-6584664b4254/mzaf_4044616630784770103.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/16/e7/6b/mzi.vmmbtyxu.tif/600x600bb.jpg",
+        "release_date": "2007-08-20",
+        "duration_sec": "262.16",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "source_url": "https://music.apple.com/us/album/male-stripper/264950651?i=264950655&uo=4",
+        "recording_id": "apple_music:264950655",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "MAN 2 MAN featuring Paul Zone & Miki Zone",
+        "song": "Male Stripper",
+        "recordingUrl": "https://music.apple.com/us/album/male-stripper/264950651?i=264950655&uo=4",
+        "recordingId": "apple_music:264950655",
+        "provider": "apple_music",
+        "appleTrackId": "264950655",
+        "releaseTitle": "Male Stripper (Retrospective 1983-1990)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/dd/33/93dd3375-3534-9d30-9267-6584664b4254/mzaf_4044616630784770103.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "evidenceLabel": "Best of Hi-NRG - Playlist - Apple Music · Male Stripper",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "264950651",
+        "appleArtistId": "264950663",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/male-stripper/264950651",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MAN 2 MAN featuring Paul Zone & Miki Zone"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:56.137Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/dd/33/93dd3375-3534-9d30-9267-6584664b4254/mzaf_4044616630784770103.plus.aac.p.m4a",
+          "sha256": "2dab3780ba71dc3babbd37126e89032f2ec2bf40bb102e50da828fba7869fd8f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0788977026605275,
+          "checkedAt": "2026-12-15T01:00:56.137Z",
+          "recordingId": "apple_music:264950655",
+          "artist": "MAN 2 MAN featuring Paul Zone & Miki Zone",
+          "song": "Male Stripper",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/dd/33/93dd3375-3534-9d30-9267-6584664b4254/mzaf_4044616630784770103.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "485a621a2cfa4101ce61bdf3cee5c9c8800be78027711a46650e6e80ce32e114",
+          "approvedInputRecordSha256": "b6b43606c5f13f19c9c6c849525454c0b00b0969f7a4ec579cd874bd80a51dfe"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Lime",
+        "song": "Angel Eyes (Radio Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/fd/4e/73fd4e61-43cc-8a56-927d-3a6b7f70c9d3/mzaf_4695420798809307019.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/11/d4/9e11d455-42bc-f9f3-c223-682f61d22842/4896.jpg/600x600bb.jpg",
+        "release_date": "1983-01-01",
+        "duration_sec": "286.533",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "source_url": "https://music.apple.com/us/album/angel-eyes-radio-edit/280779710?i=280781127&uo=4",
+        "recording_id": "apple_music:280781127",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Lime",
+        "song": "Angel Eyes (Radio Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/angel-eyes-radio-edit/280779710?i=280781127&uo=4",
+        "recordingId": "apple_music:280781127",
+        "provider": "apple_music",
+        "appleTrackId": "280781127",
+        "releaseTitle": "Lime 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/fd/4e/73fd4e61-43cc-8a56-927d-3a6b7f70c9d3/mzaf_4695420798809307019.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "evidenceLabel": "Best of Hi-NRG - Playlist - Apple Music · Angel Eyes (Radio Edit)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "280779710",
+        "appleArtistId": "125326897",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/angel-eyes-radio-edit/280779710",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lime"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:56.801Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/fd/4e/73fd4e61-43cc-8a56-927d-3a6b7f70c9d3/mzaf_4695420798809307019.plus.aac.p.m4a",
+          "sha256": "f893b11a2c33ab35560f43dbddf68a409c6b8809abff6d7ae624a1e7c3e9eb9e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1383976823363176,
+          "checkedAt": "2026-12-15T01:00:56.801Z",
+          "recordingId": "apple_music:280781127",
+          "artist": "Lime",
+          "song": "Angel Eyes (Radio Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/fd/4e/73fd4e61-43cc-8a56-927d-3a6b7f70c9d3/mzaf_4695420798809307019.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "36c95055d3f709aeaec83aaf340d4e066d6d09c5ba959e265cbec9933b35e00d",
+          "approvedInputRecordSha256": "85d42582d10e466bb8ac537b2a2bbd7ad390511f9341935c6ff8c93a7699bc81"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_nrg",
+        "artist": "Mel & Kim",
+        "song": "Showing Out (Get Fresh At the Weekend) [7''Version]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/c1/14/44c1143f-9423-91eb-15d1-f77849b3f70c/mzaf_3336992465123943598.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/45/77/97457769-d74a-ae2b-5d36-467c32997751/5037300817804.jpg/600x600bb.jpg",
+        "release_date": "1987-04-13",
+        "duration_sec": "214.867",
+        "artist_genre": "hi nrg",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "source_url": "https://music.apple.com/us/album/showing-out-get-fresh-at-the-weekend-7version/1776869119?i=1776869122&uo=4",
+        "recording_id": "apple_music:1776869122",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_nrg",
+        "artist": "Mel & Kim",
+        "song": "Showing Out (Get Fresh At the Weekend) [7''Version]",
+        "recordingUrl": "https://music.apple.com/us/album/showing-out-get-fresh-at-the-weekend-7version/1776869119?i=1776869122&uo=4",
+        "recordingId": "apple_music:1776869122",
+        "provider": "apple_music",
+        "appleTrackId": "1776869122",
+        "releaseTitle": "F.L.M. (Deluxe Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/c1/14/44c1143f-9423-91eb-15d1-f77849b3f70c/mzaf_3336992465123943598.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/best-of-hi-nrg/pl.9547318eef704fad98c86bc8c9f00ee5",
+        "evidenceLabel": "Best of Hi-NRG - Playlist - Apple Music · Showing Out (Get Fresh At the Weekend) [7''Version]",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1776869119",
+        "appleArtistId": "14591777",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/showing-out-get-fresh-at-the-weekend-7version/1776869119",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mel & Kim"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:57.737Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/c1/14/44c1143f-9423-91eb-15d1-f77849b3f70c/mzaf_3336992465123943598.plus.aac.p.m4a",
+          "sha256": "a5098a0277cb30d99e0c3d8ea7424d88078a60ca2412fae468095d43c16d18d0",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1435563946619003,
+          "checkedAt": "2026-12-15T01:00:57.737Z",
+          "recordingId": "apple_music:1776869122",
+          "artist": "Mel & Kim",
+          "song": "Showing Out (Get Fresh At the Weekend) [7''Version]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/c1/14/44c1143f-9423-91eb-15d1-f77849b3f70c/mzaf_3336992465123943598.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d823d9596e5ecf2d23ce4eeebb67ff4c325b4cea2b6e2f406e3e44f5a04e3a59",
+          "approvedInputRecordSha256": "2f3901c806b94c44ade54d89283b0d7703990bd640d75f2e8d699789b519a0c6"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -487,5 +1061,17 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:187305118",
+      "apple_music:1683925975",
+      "apple_music:468399549",
+      "apple_music:1440635636",
+      "apple_music:264950655",
+      "apple_music:280781127",
+      "apple_music:1776869122"
+    ],
+    "verifiedAt": "2026-12-15T01:00:57.737Z"
   }
 }

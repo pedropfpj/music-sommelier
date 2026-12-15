@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "darksynth",
-  "checkedAt": "2026-12-13T22:27:37.629Z",
+  "checkedAt": "2026-12-15T01:06:18.582Z",
   "records": [
     {
       "row": {
@@ -414,6 +414,416 @@
           "approvedInputRecordSha256": "768fbdaf9e2150d444bf76bdb8d4512abbd39839914b6306789bbfc71c7b5ea1"
         }
       }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Destryur",
+        "song": "Fangs",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/97/4d/39/974d393b-8335-070c-3ca7-39e7b10fdc6d/mzaf_10157158554401924866.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/cf/00/69cf00b4-d19b-23a5-524a-db009d06a834/859777106336_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-08-25",
+        "duration_sec": "251.0",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fangs/1702496162",
+        "source_url": "https://music.apple.com/us/album/fangs/1702496162?i=1702496428&uo=4",
+        "recording_id": "apple_music:1702496428",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Destryur",
+        "song": "Fangs",
+        "recordingUrl": "https://music.apple.com/us/album/fangs/1702496162?i=1702496428&uo=4",
+        "recordingId": "apple_music:1702496428",
+        "provider": "apple_music",
+        "appleTrackId": "1702496428",
+        "releaseTitle": "NightWav - A Darksynth Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/97/4d/39/974d393b-8335-070c-3ca7-39e7b10fdc6d/mzaf_10157158554401924866.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fangs/1702496162",
+        "evidenceLabel": "Apple Music release: NightWav - A Darksynth Compilation",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1702496162",
+        "appleArtistId": "943263840",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/fangs/1702496162",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Destryur"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:15.932Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/97/4d/39/974d393b-8335-070c-3ca7-39e7b10fdc6d/mzaf_10157158554401924866.plus.aac.p.m4a",
+          "sha256": "ad05736f6b11dfd4dc5fcbf6845a4e7cb0c93e287c0df437b2da5a31447327e2",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1940746170027,
+          "checkedAt": "2026-12-15T00:56:15.932Z",
+          "recordingId": "apple_music:1702496428",
+          "artist": "Destryur",
+          "song": "Fangs",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/97/4d/39/974d393b-8335-070c-3ca7-39e7b10fdc6d/mzaf_10157158554401924866.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2e4209023cc817358d05fb210173281d8d2166429409fb7fdb423217a95ddb09",
+          "approvedInputRecordSha256": "f8841c7c8ceb12ba69bdf0510646c008576216dfcaf3a967536a5062aa60f7a7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Neon Moonrise",
+        "song": "Trust the Rhythm (Dark Synthwave)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/65/47/616547c5-7be4-c473-b6ca-70a511375212/mzaf_16020440877752237460.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/a5/08/44a5083f-2de5-48f2-3830-424e8f962c99/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-03-14",
+        "duration_sec": "354.96",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trust-the-rhythm-dark-synthwave/1885589936",
+        "source_url": "https://music.apple.com/us/album/trust-the-rhythm-dark-synthwave/1885589936?i=1885589950&uo=4",
+        "recording_id": "apple_music:1885589950",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Neon Moonrise",
+        "song": "Trust the Rhythm (Dark Synthwave)",
+        "recordingUrl": "https://music.apple.com/us/album/trust-the-rhythm-dark-synthwave/1885589936?i=1885589950&uo=4",
+        "recordingId": "apple_music:1885589950",
+        "provider": "apple_music",
+        "appleTrackId": "1885589950",
+        "releaseTitle": "Dark Synthwave: Electric Dawn",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/65/47/616547c5-7be4-c473-b6ca-70a511375212/mzaf_16020440877752237460.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trust-the-rhythm-dark-synthwave/1885589936",
+        "evidenceLabel": "Apple Music · Dark Synthwave: Electric Dawn",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1885589936",
+        "appleArtistId": "1882897917",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/trust-the-rhythm-dark-synthwave/1885589936",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Neon Moonrise"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:43.184Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/65/47/616547c5-7be4-c473-b6ca-70a511375212/mzaf_16020440877752237460.plus.aac.p.m4a",
+          "sha256": "36ebc56702655fdd2a870b77681929166d5e909c610dfdf3d6d379eb5e216660",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1870372273323033,
+          "checkedAt": "2026-12-15T01:03:43.184Z",
+          "recordingId": "apple_music:1885589950",
+          "artist": "Neon Moonrise",
+          "song": "Trust the Rhythm (Dark Synthwave)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/65/47/616547c5-7be4-c473-b6ca-70a511375212/mzaf_16020440877752237460.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "993fc028e06dd7c8e57ebb4e5813e4319630fe7d337112c67f28bd94536dd84e",
+          "approvedInputRecordSha256": "87855ce92f701c8b28170b73251ddf30cf825556961e1b63ba3ee3e378129ad6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Neon Bones",
+        "song": "No Going Back (Dark Synthwave)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/41/1b/9a411b89-3f6c-edc0-ecf4-c2adcb5e12bf/mzaf_2754901543289277479.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/66/fb/0966fbd4-da83-a114-532f-98eac129c873/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-09-18",
+        "duration_sec": "261.12",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/no-going-back-dark-synthwave/6832690402",
+        "source_url": "https://music.apple.com/us/album/no-going-back-dark-synthwave/6832690402?i=6832690647&uo=4",
+        "recording_id": "apple_music:6832690647",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Neon Bones",
+        "song": "No Going Back (Dark Synthwave)",
+        "recordingUrl": "https://music.apple.com/us/album/no-going-back-dark-synthwave/6832690402?i=6832690647&uo=4",
+        "recordingId": "apple_music:6832690647",
+        "provider": "apple_music",
+        "appleTrackId": "6832690647",
+        "releaseTitle": "Cyberpunk Blade Runner (Dark Synthwave)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/41/1b/9a411b89-3f6c-edc0-ecf4-c2adcb5e12bf/mzaf_2754901543289277479.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/no-going-back-dark-synthwave/6832690402",
+        "evidenceLabel": "Apple Music · Cyberpunk Blade Runner (Dark Synthwave)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6832690402",
+        "appleArtistId": "1300081438",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/no-going-back-dark-synthwave/6832690402",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Neon Bones"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:45.601Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/41/1b/9a411b89-3f6c-edc0-ecf4-c2adcb5e12bf/mzaf_2754901543289277479.plus.aac.p.m4a",
+          "sha256": "c0a412f09380307664c98866f82c48b27df0c3aa65a094022d070d2e735e38fd",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.206571426668348,
+          "checkedAt": "2026-12-15T01:03:45.601Z",
+          "recordingId": "apple_music:6832690647",
+          "artist": "Neon Bones",
+          "song": "No Going Back (Dark Synthwave)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/41/1b/9a411b89-3f6c-edc0-ecf4-c2adcb5e12bf/mzaf_2754901543289277479.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4c97925c579823b802e0eb3b4062ef985dcbdc064e586927ef9662f8436533ad",
+          "approvedInputRecordSha256": "3f7ac35ffa9bd1fea9a3db79c229fd1b338ff7719eabfddd2a6f57317cd38802"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Stefano Ercolino",
+        "song": "Ghost-Busters (Dark Synthwave)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/50/d8/0b50d84d-5fc9-24f1-7d72-901745a21c78/mzaf_5908069569417539242.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/df/cc/13dfcc43-ee2f-2afe-5392-27259cf2e19f/859788741250_cover.jpg/600x600bb.jpg",
+        "release_date": "2024-05-02",
+        "duration_sec": "308.21",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ghost-busters-dark-synthwave/1748577723",
+        "source_url": "https://music.apple.com/us/album/ghost-busters-dark-synthwave/1748577723?i=1748577924&uo=4",
+        "recording_id": "apple_music:1748577924",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Stefano Ercolino",
+        "song": "Ghost-Busters (Dark Synthwave)",
+        "recordingUrl": "https://music.apple.com/us/album/ghost-busters-dark-synthwave/1748577723?i=1748577924&uo=4",
+        "recordingId": "apple_music:1748577924",
+        "provider": "apple_music",
+        "appleTrackId": "1748577924",
+        "releaseTitle": "Ghost-Busters (Dark Synthwave) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/50/d8/0b50d84d-5fc9-24f1-7d72-901745a21c78/mzaf_5908069569417539242.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ghost-busters-dark-synthwave/1748577723",
+        "evidenceLabel": "Apple Music · Ghost-Busters (Dark Synthwave) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1748577723",
+        "appleArtistId": "975406509",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ghost-busters-dark-synthwave/1748577723",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stefano Ercolino"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:47.168Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/50/d8/0b50d84d-5fc9-24f1-7d72-901745a21c78/mzaf_5908069569417539242.plus.aac.p.m4a",
+          "sha256": "6839df59d0047c8ff1ff8f689e95b1b49654a76ae72fb8cd6eed3209c30bea39",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1603005940045246,
+          "checkedAt": "2026-12-15T01:03:47.168Z",
+          "recordingId": "apple_music:1748577924",
+          "artist": "Stefano Ercolino",
+          "song": "Ghost-Busters (Dark Synthwave)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/50/d8/0b50d84d-5fc9-24f1-7d72-901745a21c78/mzaf_5908069569417539242.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c26b7d413d541f0f9a5720aa84c90154070a0c24189dc6225e2e8e457606830",
+          "approvedInputRecordSha256": "efac89a8b141742349383c7f7825077351f99b0bfa14943858cd37ced1c7abb9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Occams Laser",
+        "song": "Deficient Justice",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/6c/08/766c0892-8222-7c58-22ea-d1d64c47b118/mzaf_12590578438066744517.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/84/df/99/84df9970-569a-8e61-339b-d3c210a493b2/artwork.jpg/600x600bb.jpg",
+        "release_date": "2017-02-21",
+        "duration_sec": "269.543",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://occamslaser.bandcamp.com/track/deficient-justice",
+        "source_url": "https://music.apple.com/us/album/deficient-justice/1208078513?i=1208078585&uo=4",
+        "recording_id": "apple_music:1208078585",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Occams Laser",
+        "song": "Deficient Justice",
+        "recordingUrl": "https://music.apple.com/us/album/deficient-justice/1208078513?i=1208078585&uo=4",
+        "recordingId": "apple_music:1208078585",
+        "provider": "apple_music",
+        "appleTrackId": "1208078585",
+        "releaseTitle": "Ascension",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/6c/08/766c0892-8222-7c58-22ea-d1d64c47b118/mzaf_12590578438066744517.plus.aac.p.m4a",
+        "evidenceUrl": "https://occamslaser.bandcamp.com/track/deficient-justice",
+        "evidenceLabel": "Occams Laser · Deficient Justice · darksynth",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1208078513",
+        "appleArtistId": "946414874",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/deficient-justice/1208078513",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Occams Laser"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:06:18.582Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/6c/08/766c0892-8222-7c58-22ea-d1d64c47b118/mzaf_12590578438066744517.plus.aac.p.m4a",
+          "sha256": "f513c1e99b39ed669b11e5d8a653a41698556af7baa76e46ea8780a7c5e7aacc",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.151657016001579,
+          "checkedAt": "2026-12-15T01:06:18.582Z",
+          "recordingId": "apple_music:1208078585",
+          "artist": "Occams Laser",
+          "song": "Deficient Justice",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/6c/08/766c0892-8222-7c58-22ea-d1d64c47b118/mzaf_12590578438066744517.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "da263e756a41a947e641c3e45342c6a43cfb3d81d643e487c7281d8db8bb4af9",
+          "approvedInputRecordSha256": "24136681e5551dd1baa2ee0830ba0a3d473b4c96de57d85b34b24124f7b2819b"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -479,5 +889,15 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1702496428",
+      "apple_music:1885589950",
+      "apple_music:6832690647",
+      "apple_music:1748577924",
+      "apple_music:1208078585"
+    ],
+    "verifiedAt": "2026-12-15T01:06:18.582Z"
   }
 }

@@ -5007,31 +5007,39 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261214coverage6";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261214artists15a";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
 const AUTOMATIC_REVIEWED_STYLE_CATALOG_PATHS = Object.fromEntries(
   [
-    "afro_house", "ambient", "ambient_techno", "ballroom_vogue_beats", "bassline", "berlin_school",
-    "big_room_house", "big_room_techno", "brazilian_funk", "breakbeat", "breakcore", "broken_techno",
-    "brostep", "chicago_house", "chillout", "chillstep", "coldwave", "complextro",
-    "dark_experimental", "dark_progressive", "dark_psy", "darkstep", "darksynth", "deconstructed_club",
-    "deep_house", "deep_techno", "detroit_techno", "downtempo", "drum_and_bass", "drumfunk",
-    "dub_techno", "dubstep", "ebm", "edm_trap", "electro", "electronic_dance_pop",
-    "euphoric_hardstyle", "eurodance", "experimental_bass", "footwork_juke", "forest_psy", "freeform",
-    "frenchcore", "full_on", "full_on_morning", "funky_house", "future_garage", "future_house",
-    "futurepop", "gabber", "garage_house", "glitch_hop", "goa_trance", "halftime_bass",
-    "hard_dance", "hard_techno", "hard_trance", "hardcore", "hardgroove_techno", "hardstyle",
-    "hardwave", "hi_nrg", "hi_tech", "hypnotic_techno", "industrial_techno", "jackin_house",
-    "jersey_club", "jungle", "kosmische_musik", "kuduro_eletronico", "liquid_dnb", "melodic_dubstep",
-    "melodic_house", "melodic_techno", "microsound", "minimal_techno", "neurofunk", "nu_skool_breaks",
-    "organic_house", "outrun", "peak_time_techno", "piano_house", "post_dubstep", "progressive_psy",
-    "progressive_trance", "psy_comercial", "psybient", "psycore", "psytrance", "raw_techno",
-    "rawstyle", "retrowave", "reverse_bass", "riddim", "schranz", "slambient",
-    "slap_house", "soulful_house", "synthwave", "tech_house", "terrorcore", "trance_uplifting",
-    "tribal_techno", "trip_hop", "twilight_psy", "uk_bass", "uk_garage", "uk_hardcore",
-    "vocal_trance", "wave"
+    "acid_techno", "acid_trance", "afro_house", "ambient", "ambient_dub", "ambient_house",
+    "ambient_techno", "atmospheric_jungle", "balearic_trance", "ballroom_vogue_beats", "baltimore_club", "bass_house",
+    "bassline", "berlin_school", "big_beat", "big_room_house", "big_room_techno", "brazilian_funk",
+    "breakbeat", "breakcore", "broken_techno", "brostep", "chicago_house", "chillout",
+    "chillstep", "coldwave", "complextro", "crossbreed", "dark_ambient", "dark_experimental",
+    "dark_progressive", "dark_psy", "darkstep", "darksynth", "deconstructed_club", "deep_house",
+    "deep_techno", "detroit_techno", "disco_house", "downtempo", "dream_trance", "drum_and_bass",
+    "drumfunk", "drumstep", "dub_techno", "dubstep", "ebm", "edm",
+    "edm_trap", "electro", "electro_house", "electroacoustic", "electronic_dance_pop", "euphoric_hardstyle",
+    "eurodance", "experimental_bass", "extratone", "florida_breaks", "footwork_juke", "forest_psy",
+    "freeform", "frenchcore", "full_on", "full_on_morning", "funky_house", "future_bass",
+    "future_garage", "future_house", "futurepop", "gabber", "garage_house", "ghetto_house",
+    "ghettotech", "glitch_hop", "goa_trance", "halftime_bass", "hard_dance", "hard_techno",
+    "hard_trance", "hardcore", "hardgroove_techno", "hardstep", "hardstyle", "hardwave",
+    "hi_nrg", "hi_tech", "hypnotic_techno", "idm", "industrial_dance", "industrial_techno",
+    "italo_disco", "jackin_house", "jersey_club", "jump_up", "jungle", "kosmische_musik",
+    "kuduro_eletronico", "latin_house", "liquid_dnb", "lowercase", "mainstage_techno", "makina",
+    "melodic_dubstep", "melodic_house", "melodic_techno", "microhouse", "microsound", "minimal_deep_tech",
+    "minimal_techno", "minimal_wave", "musique_concrete", "neurofunk", "neurohop", "nu_skool_breaks",
+    "organic_house", "outrun", "peak_time_techno", "piano_house", "post_dubstep", "progressive_edm",
+    "progressive_house", "progressive_psy", "progressive_trance", "psy_comercial", "psybient", "psybreaks",
+    "psycore", "psytrance", "ragga_jungle", "raw_techno", "rawstyle", "retrowave",
+    "reverse_bass", "riddim", "sambass", "schranz", "shangaan_electro", "singeli",
+    "slambient", "slap_house", "soulful_house", "space_ambient", "synthwave", "tech_house",
+    "tech_trance", "techstep", "terrorcore", "trance_uplifting", "trap", "tribal_house",
+    "tribal_techno", "trip_hop", "tropical_house", "twilight_psy", "uk_bass", "uk_garage",
+    "uk_hardcore", "vocal_trance", "wave", "wonky"
   ]
     .map(style => [style, `data/automatic-style-previews/${style}.json`])
 );
@@ -5097,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214coverage6";
+const SONIC_APP_BUILD_ID = "20261214artists15a";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -19380,10 +19388,50 @@ function reviewedCatalogHttpsUrl(value) {
   return null;
 }
 
+// These older previews are scoped to the exact recording, URL and decoded asset.
+// Keep accepting them only while the matching review and playback attestations exist.
+const reviewedArtistAssets = new Map([
+  ["apple_music:1022487972", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music7/v4/fd/9f/5c/fd9f5c46-cc0f-d661-9bc1-003bff9dd015/mzaf_6700959120035277633.plus.aac.p.m4a", "78f0dd88b04eecda8895b9f1edb5bdc865661c31aaccb66ff8297ce250613c82"]],
+  ["apple_music:1030048070", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music1/v4/0d/49/b9/0d49b9f6-8d04-728f-8441-33d965a60759/mzaf_2726070503373519577.plus.aac.p.m4a", "ae009e9cc0d82867ea2071a8f59e20a56a60e7c527905fc071d8099bd4ff7935"]],
+  ["apple_music:1030048071", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/ca/ff/29/caff2926-7e6e-4efa-29b9-de7ab5404304/mzaf_6020493069201262434.plus.aac.p.m4a", "b5174d741086c1f948925307e6ffce14ee0ac29fea89e851332114d6b8089c31"]],
+  ["apple_music:1030048072", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music5/v4/49/16/8b/49168be7-d65f-fb46-d5c8-68ae751687cc/mzaf_3481238097369927041.plus.aac.p.m4a", "86840c5d50b6404b915275b093108582cf4d5578a35273b952d73f6d295b5e68"]],
+  ["apple_music:1091901284", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/5d/6f/74/5d6f74be-aa67-7b20-e8b2-f8d41ea87047/mzaf_6496631402770586960.plus.aac.p.m4a", "6fc2e934bfd70934546eca8f473e22a5617685bf51714452dcf0088750b2add6"]],
+  ["apple_music:1091901285", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music49/v4/eb/d9/c4/ebd9c450-dff2-3a93-23f0-a7813be589e2/mzaf_4365826950433247002.plus.aac.p.m4a", "1bde5533fb32f75fe8009f2f577aee1824e250f66cb92d991d481c2a1986274a"]],
+  ["apple_music:349884770", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/b9/12/4a/b9124a15-23a5-45b8-737f-685f169401c8/mzaf_8606468575857532901.plus.aac.p.m4a", "979c86016758aefe6d431253d929e968630c950cc432f5e028e15e90e9ad952f"]],
+  ["apple_music:374500450", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/bf/89/1c/mzm.wismrbqw.aac.p.m4a", "8112ebcfa1739fa4cbc934014c4284fb679e09ceb96cc2cdd928a44f07e6dcd3"]],
+  ["apple_music:374500462", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/d7/7d/14/mzm.asvlduop.aac.p.m4a", "e8c387782c8a0fbd6361a9464a14b5ad931cb91885caec8224d074f0b3f8e815"]],
+  ["apple_music:374500463", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/bf/ea/5a/mzm.ndiqvxla.aac.p.m4a", "12fd9bc186fa6868e4db678997e3a73663747a239a342b6d03c4d4b9c16d0a88"]],
+  ["apple_music:374500464", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/e0/c5/78/mzm.kgyqdjyn.aac.p.m4a", "f48eb0a9b00ec374ef23466d23f2046b1f5b830e8eea121e1bea15a8fe8a2eed"]],
+  ["apple_music:374500474", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/d5/7b/56/mzm.kklyzxap.aac.p.m4a", "02abf2e082beeb03d64a9b54f25ee2a7753ffc80025cdac6362c916e74e0f0e0"]],
+  ["apple_music:374500480", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/7b/c8/d8/mzm.aqybhijs.aac.p.m4a", "e86613ab8f4696c944897f9b245a8abb11bc1ad131754828639002abd268ec45"]],
+  ["apple_music:378497139", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music2/v4/a0/65/80/a0658089-1413-5a57-0ebd-2a6efd074e02/mzaf_5752157447713518571.plus.aac.p.m4a", "ad125ac1e2f804f3aff9f4e10634ec3a1f4d1061ac937385095863e3c6f1ca27"]],
+  ["apple_music:441971099", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/2b/17/fc/2b17fcdc-51bf-1373-4e1b-041bb52b404d/mzaf_3479980478541041761.plus.aac.p.m4a", "71bbb370c81d61eead0c33a91bb9cdf9d31e176b12b2182b26733440c14c2d35"]],
+  ["apple_music:441971158", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/1a/e8/9c/1ae89ccf-8adc-ab1f-2b9f-d6ddd9c9c528/mzaf_2214911106729971959.plus.aac.p.m4a", "b23200b0db81366ab3c0424cbbc7dab39aee3f7b5f5660ef013d020080bdb5a1"]],
+  ["apple_music:441971342", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/9f/e1/45/9fe14560-2baf-c2c5-c130-0975a0a6ef6a/mzaf_1259926166601744897.plus.aac.p.m4a", "ef79f64b4e813ff6717cb87e2943580eae4d69f6b0f3d8679f4d5ee566b3ac82"]],
+  ["apple_music:583552246", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/b4/7e/0d/b47e0d56-2922-337d-e2c1-2c86aca22755/mzaf_2609360002114277369.plus.aac.p.m4a", "c6aa1066bd870b2b5678029dd3d118b113d36e673aea3846e738404cde7c920e"]],
+  ["apple_music:583552247", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/8a/37/97/8a3797a9-4c9f-d5f6-4530-25147aaeef0e/mzaf_8725339824083559912.plus.aac.p.m4a", "1f945e96ad4ae379488c783218f20b597855060f23a177d382948c10b6aa0a93"]],
+  ["apple_music:583552370", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/92/db/83/92db8301-e56f-8753-c36f-559506cdf200/mzaf_4600064491472892923.plus.aac.p.m4a", "b00a577b6a829c9bb8e41ffdb4c1a56ef1ca1d4b18a524a46668f09284e8e16d"]],
+  ["apple_music:583552374", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/92/3e/30/923e3008-6353-cde2-9067-bb3bcb378a79/mzaf_2759795426502603895.plus.aac.p.m4a", "1461cd6ae09e8768047b6778bb684b7050b11c9e73ffc43720b2ac30dde09929"]],
+  ["apple_music:583552375", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/fd/c3/3c/fdc33c9b-b909-983c-1ac2-90bbb763f024/mzaf_7124727944490818798.plus.aac.p.m4a", "f126c4bab80de34276c6d701b8b6e640c1428172d82e53936973d3149d423973"]],
+  ["apple_music:611689080", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/7c/44/86/7c448636-1b71-485f-37d6-a9dcb014cd8e/mzaf_2479981359178912979.plus.aac.p.m4a", "24affbe0097182d6a28bbe085c39ee427ae82f399cd670298d5df907ab23c7d0"]],
+  ["apple_music:696087389", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/3c/e7/ed/3ce7ed6d-fe67-4da2-e41b-7b2773fb2106/mzaf_7094291250133101764.plus.aac.p.m4a", "3590b9fff11a6ad4d9fb532abbd3b9ab5458c1ce6102e0f30a7aecdccaef6b59"]],
+  ["apple_music:696087391", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/4f/2a/06/4f2a06c9-7302-b700-4be7-05256a4b4167/mzaf_2369116760924038194.plus.aac.p.m4a", "37275bbe4d0d8703278e8755344439d1189622bef23bcaf5b6aedd218b63eb8e"]],
+  ["apple_music:696087393", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/2f/14/f8/2f14f8fc-4acd-d960-8f80-4020ce2ae09e/mzaf_3593652067865445330.plus.aac.p.m4a", "15eaee818965238a5a3f052786ccfe59af5a42b219ee670c76a14dab02331ff5"]],
+  ["apple_music:696087395", ["https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/71/77/dd/7177dd3f-685c-0465-b9da-96abd3efc7a4/mzaf_2769317407282182162.plus.aac.p.m4a", "ede4051a7483b940e176c3c6f5b7a3afa58677aac250b2c4fef350e8abd4d01c"]]
+]);
+
+function pinnedArtistPreview(proof, value) {
+  const pin = reviewedArtistAssets.get(proof?.recordingId);
+  return Boolean(pin && value === pin[0] && proof.previewCheck?.sha256 === pin[1] &&
+    proof.requiredTags?.includes("automatic_variety_20261214"));
+}
+
 function reviewedLegacyApplePreviewMatches(proof, value) {
   const url = reviewedCatalogHttpsUrl(value);
   return Boolean(url?.origin === "https://audio-ssl.itunes.apple.com" && !url.search && !url.hash &&
-    /^\/itunes-assets\/Music[135]\/v4\/.+\.m4a$/.test(url.pathname) &&
+    (reviewedArtistAssets.has(proof?.recordingId)
+      ? pinnedArtistPreview(proof, value)
+      : /^\/itunes-assets\/Music[135]\/v4\/.+\.m4a$/.test(url.pathname)) &&
     proof?.provider === "apple_music" && proof.recordingId === `apple_music:${proof.appleTrackId}` &&
     [AUTOMATIC_REVIEWED_CATALOG_SOURCE, "provider_preview_verified", "audio_browser_verified"]
       .every(tag => proof.requiredTags?.includes(tag)) && proof.previewUrl === value &&
@@ -19511,6 +19559,7 @@ function swipeRecordingCredit(track) {
 
 function reviewedCatalogArtistKeys(track) {
   const keys = artistMatchingKeys(track?.artist);
+  if (track?.style === "freeform" && keys.has("at work")) keys.add("atwork");
   const restoredCredit = track?.catalogMetadata?.recording_credit;
   if (restoredCredit) {
     addArtistKeysToSet(keys, restoredCredit);
@@ -21788,6 +21837,11 @@ function artistMatchingKeys(nameLike = "") {
   if (normalized) keys.add(normalized);
   if (canonical) keys.add(canonical);
   if (compact) keys.add(compact);
+  // Alternate credits for the same Shangaan producer, including legacy rows.
+  if (compact === "zinja hlungwani" || compact === "nozinja") {
+    keys.add("nozinja");
+    keys.add("zinja hlungwani");
+  }
   artistCreditComponents(nameLike).forEach((component) => {
     if (component) keys.add(component);
   });
@@ -59421,8 +59475,10 @@ function pickInstantSwipeTrack({ sourceTrack = null, positive = true, avoidArtis
     if (prefs.style && Number.isFinite(bpmValue) && bpmValue > 0 && !bpmFitsStyle(prefs.style, bpmValue)) return false;
     if (artistSetHasTrackMatch(blockedArtists, track)) return false;
     if (trackBlockedByKnownSignals(track, exclusions.keys, exclusions.titles)) return false;
+    // Older reviewed Apple editions can also have an unknown tempo. The
+    // automatic audio and style checks above still apply to every candidate.
     if (!hasReliableBpmForTrack(track) &&
-        (prefs.bpm || !automaticReviewedCatalogStyleMembership(track))) return false;
+        (prefs.bpm || !isWebVisualRefreshEnabled() || reviewedCatalogRecording(track)?.provider !== "apple_music")) return false;
     return trackHasReadyPlaybackRoute(track);
   };
 

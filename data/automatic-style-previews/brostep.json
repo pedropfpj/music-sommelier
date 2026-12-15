@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "brostep",
-  "checkedAt": "2026-12-13T22:28:06.948Z",
+  "checkedAt": "2026-12-15T01:03:48.385Z",
   "records": [
     {
       "row": {
@@ -336,6 +336,416 @@
           "approvedInputRecordSha256": "138e0b62d760febed1b191063e117f50b4ae6c6040e816182dd689f5fcc50693"
         }
       }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Brostep Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/40/9d/9a409d7f-3a8a-a08f-21ef-87620f586520/mzaf_12754428082660543031.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/e9/21/e9e9212b-d45b-ca6c-c57d-7a5f6b7666f8/823191295297_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-05-02",
+        "duration_sec": "162.798",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-love/1888760428",
+        "source_url": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "recording_id": "apple_music:1888760436",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "God's Warrior",
+        "song": "Brostep Love",
+        "recordingUrl": "https://music.apple.com/us/album/brostep-love/1888760428?i=1888760436&uo=4",
+        "recordingId": "apple_music:1888760436",
+        "provider": "apple_music",
+        "appleTrackId": "1888760436",
+        "releaseTitle": "Brostep Love",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/40/9d/9a409d7f-3a8a-a08f-21ef-87620f586520/mzaf_12754428082660543031.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-love/1888760428",
+        "evidenceLabel": "Apple Music · Brostep Love",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1888760428",
+        "appleArtistId": "1430185148",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/brostep-love/1888760428",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "God's Warrior"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:44.584Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/40/9d/9a409d7f-3a8a-a08f-21ef-87620f586520/mzaf_12754428082660543031.plus.aac.p.m4a",
+          "sha256": "d89d96e76da3978ed10535061b0fbe901f62236f9435e25e780b3b95840532ff",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.132306406666083,
+          "checkedAt": "2026-12-15T01:03:44.584Z",
+          "recordingId": "apple_music:1888760436",
+          "artist": "God's Warrior",
+          "song": "Brostep Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/40/9d/9a409d7f-3a8a-a08f-21ef-87620f586520/mzaf_12754428082660543031.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "370be0af9ffa80c265207a7a7497d297193d55995cfdba7cd36695e781057586",
+          "approvedInputRecordSha256": "29a1682861d5936d52343cd8f5a59239b043a8964ce08ee8a508bd486766edfc"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Gammer",
+        "song": "Brostep Strikes Back",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ff/8e/76/ff8e7629-f59e-eea9-3237-a4cd6efd7421/mzaf_13994253477032278943.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3d/8c/ee/3d8cee37-aa29-59ff-5e3f-7a4b99d75fc4/703980547205.png/600x600bb.jpg",
+        "release_date": "2019-11-14",
+        "duration_sec": "154.25",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-strikes-back/1484869449",
+        "source_url": "https://music.apple.com/us/album/brostep-strikes-back/1484869449?i=1484869451&uo=4",
+        "recording_id": "apple_music:1484869451",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Gammer",
+        "song": "Brostep Strikes Back",
+        "recordingUrl": "https://music.apple.com/us/album/brostep-strikes-back/1484869449?i=1484869451&uo=4",
+        "recordingId": "apple_music:1484869451",
+        "provider": "apple_music",
+        "appleTrackId": "1484869451",
+        "releaseTitle": "Brostep Strikes Back - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ff/8e/76/ff8e7629-f59e-eea9-3237-a4cd6efd7421/mzaf_13994253477032278943.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-strikes-back/1484869449",
+        "evidenceLabel": "Apple Music · Brostep Strikes Back - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1484869449",
+        "appleArtistId": "130055286",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/brostep-strikes-back/1484869449",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gammer"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:46.620Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ff/8e/76/ff8e7629-f59e-eea9-3237-a4cd6efd7421/mzaf_13994253477032278943.plus.aac.p.m4a",
+          "sha256": "366800e8122acb0c2ffb1e2e4ec0ee6930bff2bcf72717d580ca3cdf9c6c37cf",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0355630799960736,
+          "checkedAt": "2026-12-15T01:03:46.620Z",
+          "recordingId": "apple_music:1484869451",
+          "artist": "Gammer",
+          "song": "Brostep Strikes Back",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ff/8e/76/ff8e7629-f59e-eea9-3237-a4cd6efd7421/mzaf_13994253477032278943.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "958337adfb0bf28f10cb718842810eac1edecba96761e29d2a4604cb37adc7b4",
+          "approvedInputRecordSha256": "e6a7c72ff8bf28d3c5839ea155f4a754d5a753f018ca5844008c59075ea06c5c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Crow",
+        "song": "Memphis Brostep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cc/cd/92/cccd9269-120e-f940-fe7c-4f042ed53fcc/mzaf_7895080749046954885.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cf/93/ed/cf93edd9-ea4d-24a4-10d0-624a2690068c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "190.345",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/memphis-brostep/1673651642",
+        "source_url": "https://music.apple.com/us/album/memphis-brostep/1673651642?i=1673651648&uo=4",
+        "recording_id": "apple_music:1673651648",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Crow",
+        "song": "Memphis Brostep",
+        "recordingUrl": "https://music.apple.com/us/album/memphis-brostep/1673651642?i=1673651648&uo=4",
+        "recordingId": "apple_music:1673651648",
+        "provider": "apple_music",
+        "appleTrackId": "1673651648",
+        "releaseTitle": "Memphis Brostep - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cc/cd/92/cccd9269-120e-f940-fe7c-4f042ed53fcc/mzaf_7895080749046954885.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/memphis-brostep/1673651642",
+        "evidenceLabel": "Apple Music · Memphis Brostep - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1673651642",
+        "appleArtistId": "1434999513",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/memphis-brostep/1673651642",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Crow"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:46.983Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cc/cd/92/cccd9269-120e-f940-fe7c-4f042ed53fcc/mzaf_7895080749046954885.plus.aac.p.m4a",
+          "sha256": "9ce9f8db428f8c9d6864f1f19d9e02df8e14dfffef212a66ce360f434d8b1aad",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.145838126332896,
+          "checkedAt": "2026-12-15T01:03:46.983Z",
+          "recordingId": "apple_music:1673651648",
+          "artist": "Crow",
+          "song": "Memphis Brostep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cc/cd/92/cccd9269-120e-f940-fe7c-4f042ed53fcc/mzaf_7895080749046954885.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d19c0616c4d782b010e74fd1e525607d41df3962b04bede11a0bcb01eef255a9",
+          "approvedInputRecordSha256": "179a103524f51de1eb3502a6eefbd1d6cca32cdc827353d52ac67aaebdabc5b5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Casey Club",
+        "song": "Brostep Flow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/53/3f/36533fbf-3fd2-80a9-03d5-fe5a744f644d/mzaf_15659240343092957108.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/b9/9e/7ab99e14-4b8d-098e-1ba6-e0102d39df06/5055199576343.png/600x600bb.jpg",
+        "release_date": "2025-02-14",
+        "duration_sec": "168.0",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep-flow/1792495942",
+        "source_url": "https://music.apple.com/us/album/brostep-flow/1792495942?i=1792495943&uo=4",
+        "recording_id": "apple_music:1792495943",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Casey Club",
+        "song": "Brostep Flow",
+        "recordingUrl": "https://music.apple.com/us/album/brostep-flow/1792495942?i=1792495943&uo=4",
+        "recordingId": "apple_music:1792495943",
+        "provider": "apple_music",
+        "appleTrackId": "1792495943",
+        "releaseTitle": "Brostep Flow - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/53/3f/36533fbf-3fd2-80a9-03d5-fe5a744f644d/mzaf_15659240343092957108.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep-flow/1792495942",
+        "evidenceLabel": "Apple Music · Brostep Flow - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1792495942",
+        "appleArtistId": "1732526802",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/brostep-flow/1792495942",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Casey Club"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:47.599Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/53/3f/36533fbf-3fd2-80a9-03d5-fe5a744f644d/mzaf_15659240343092957108.plus.aac.p.m4a",
+          "sha256": "1728cbeb1d206e1adbe4f4d22d17c681a2d80fd00aa29a0d00d7f40ef17aa979",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.015782,
+            "pcmBytes": 5298880
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.245323819004972,
+          "checkedAt": "2026-12-15T01:03:47.599Z",
+          "recordingId": "apple_music:1792495943",
+          "artist": "Casey Club",
+          "song": "Brostep Flow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/53/3f/36533fbf-3fd2-80a9-03d5-fe5a744f644d/mzaf_15659240343092957108.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "461a1e55d04b3ff06f1a2b9602fa9f978f8c875f26929484cd68f65d5d83cdd4",
+          "approvedInputRecordSha256": "550833b97d39816ece4dd9a6be51fbfd91696c3788736c5695ab479c13311dc9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Bvss Botz",
+        "song": "Bring BroStep Back",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/05/c0/5b05c048-83c6-b571-8c57-4a4d04f85a52/mzaf_9554050246488459401.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/2e/a9/562ea960-9c08-4b43-38e1-d1398a68f539/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-05-07",
+        "duration_sec": "210.8",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bring-brostep-back/1796684177",
+        "source_url": "https://music.apple.com/us/album/bring-brostep-back/1796684177?i=1796684360&uo=4",
+        "recording_id": "apple_music:1796684360",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Bvss Botz",
+        "song": "Bring BroStep Back",
+        "recordingUrl": "https://music.apple.com/us/album/bring-brostep-back/1796684177?i=1796684360&uo=4",
+        "recordingId": "apple_music:1796684360",
+        "provider": "apple_music",
+        "appleTrackId": "1796684360",
+        "releaseTitle": "Bring BroStep Back EP - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/05/c0/5b05c048-83c6-b571-8c57-4a4d04f85a52/mzaf_9554050246488459401.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bring-brostep-back/1796684177",
+        "evidenceLabel": "Apple Music · Bring BroStep Back EP - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1796684177",
+        "appleArtistId": "1453972862",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/bring-brostep-back/1796684177",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bvss Botz"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:48.385Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/05/c0/5b05c048-83c6-b571-8c57-4a4d04f85a52/mzaf_9554050246488459401.plus.aac.p.m4a",
+          "sha256": "9ec5b456301a9a00334492f4512acdc55c13af1be65577f9a1ac8d7958457b12",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.091158643660824,
+          "checkedAt": "2026-12-15T01:03:48.385Z",
+          "recordingId": "apple_music:1796684360",
+          "artist": "Bvss Botz",
+          "song": "Bring BroStep Back",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/05/c0/5b05c048-83c6-b571-8c57-4a4d04f85a52/mzaf_9554050246488459401.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8401706e28d88fb366295315b8114123ea6b57cb9f4cecc6761fd4a24838b93d",
+          "approvedInputRecordSha256": "93afee335879d2ae574961d4fc0feed6fd03f2b84a4a6a8735281b0530837575"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -392,5 +802,15 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1888760436",
+      "apple_music:1484869451",
+      "apple_music:1673651648",
+      "apple_music:1792495943",
+      "apple_music:1796684360"
+    ],
+    "verifiedAt": "2026-12-15T01:03:48.385Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "deep_techno",
-  "checkedAt": "2026-12-13T22:22:49.531Z",
+  "checkedAt": "2026-12-15T01:05:37.998Z",
   "records": [
     {
       "row": {
@@ -448,6 +448,334 @@
           "approvedInputRecordSha256": "c036a741553c0df52ca403b31365d2c54f0e17a94e0ba9ea89f7abe362f75915"
         }
       }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Primal Code",
+        "song": "Junkan",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/68/17/4d681779-a2fd-581c-ba7a-9dca883d93c0/mzaf_9505512541917352045.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cd/0f/6d/cd0f6d76-e297-f11b-8142-1b4295ee23f4/8790001222267.png/600x600bb.jpg",
+        "release_date": "2017-11-13",
+        "duration_sec": "418.052",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://hypnus.bandcamp.com/album/teru",
+        "source_url": "https://music.apple.com/us/album/junkan/1299843839?i=1299843845&uo=4",
+        "recording_id": "apple_music:1299843845",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Primal Code",
+        "song": "Junkan",
+        "recordingUrl": "https://music.apple.com/us/album/junkan/1299843839?i=1299843845&uo=4",
+        "recordingId": "apple_music:1299843845",
+        "provider": "apple_music",
+        "appleTrackId": "1299843845",
+        "releaseTitle": "Ēteru - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/68/17/4d681779-a2fd-581c-ba7a-9dca883d93c0/mzaf_9505512541917352045.plus.aac.p.m4a",
+        "evidenceUrl": "https://hypnus.bandcamp.com/album/teru",
+        "evidenceLabel": "Hypnus Records · Ēteru · deep techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1299843839",
+        "appleArtistId": "1299843842",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/junkan/1299843839",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Primal Code"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:29.160Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/68/17/4d681779-a2fd-581c-ba7a-9dca883d93c0/mzaf_9505512541917352045.plus.aac.p.m4a",
+          "sha256": "201f902ac6a2a166da145e877ef4f40f7c600b291fb7204197b199bbacf68dab",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.151952844335061,
+          "checkedAt": "2026-12-15T01:05:29.160Z",
+          "recordingId": "apple_music:1299843845",
+          "artist": "Primal Code",
+          "song": "Junkan",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/68/17/4d681779-a2fd-581c-ba7a-9dca883d93c0/mzaf_9505512541917352045.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ce42e29055bc096be7e934c56fccbd45c327ac3c0f9dfdd485170ff1bb48fee6",
+          "approvedInputRecordSha256": "03c2a8c0f6b7bc529dea0b1c9ff7411da2aab77f05c97a7472b811de0406571a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Techno",
+        "song": "Window (Deep Techno)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/b1/90/cbb19078-c0bf-77a6-6338-66e6e012a3d7/mzaf_14908975406641042762.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a5/a4/c5/a5a4c5ab-1d89-de7e-a8fa-8124aa1fbbe2/9008798188116_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-08-07",
+        "duration_sec": "326.4",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/window-deep-techno/1019090513",
+        "source_url": "https://music.apple.com/us/album/window-deep-techno/1019090513?i=1019090515&uo=4",
+        "recording_id": "apple_music:1019090515",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Techno",
+        "song": "Window (Deep Techno)",
+        "recordingUrl": "https://music.apple.com/us/album/window-deep-techno/1019090513?i=1019090515&uo=4",
+        "recordingId": "apple_music:1019090515",
+        "provider": "apple_music",
+        "appleTrackId": "1019090515",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/b1/90/cbb19078-c0bf-77a6-6338-66e6e012a3d7/mzaf_14908975406641042762.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/window-deep-techno/1019090513",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1019090513",
+        "appleArtistId": "215353034",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/window-deep-techno/1019090513",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Techno"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:29.517Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/b1/90/cbb19078-c0bf-77a6-6338-66e6e012a3d7/mzaf_14908975406641042762.plus.aac.p.m4a",
+          "sha256": "c3a6fb7f66e331c87b75ae70e13bf796a8d18202165d1fd8e3ccac2eca6b5354",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1969574253347326,
+          "checkedAt": "2026-12-15T01:05:29.517Z",
+          "recordingId": "apple_music:1019090515",
+          "artist": "Techno",
+          "song": "Window (Deep Techno)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/b1/90/cbb19078-c0bf-77a6-6338-66e6e012a3d7/mzaf_14908975406641042762.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d878401f38771ba82dcc9b5a77260cc3c4506f1a5646b585c933ce80626af4ed",
+          "approvedInputRecordSha256": "8754795af8c414d507a25e8194f18a544d50014ac6056e02d09f2a6c6880dc2e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Milscot",
+        "song": "Coke Freak",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/42/42/d0424242-ffe2-307c-5a19-f2ad7cd260c1/mzaf_17433673943604150873.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/07/9c/37/079c37a7-8872-1ddc-71e5-7470cc60b9f1/4059473194606_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-10-31",
+        "duration_sec": "387.84",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/coke-freak/1467256364",
+        "source_url": "https://music.apple.com/us/album/coke-freak/1467256364?i=1467256367&uo=4",
+        "recording_id": "apple_music:1467256367",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Milscot",
+        "song": "Coke Freak",
+        "recordingUrl": "https://music.apple.com/us/album/coke-freak/1467256364?i=1467256367&uo=4",
+        "recordingId": "apple_music:1467256367",
+        "provider": "apple_music",
+        "appleTrackId": "1467256367",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/42/42/d0424242-ffe2-307c-5a19-f2ad7cd260c1/mzaf_17433673943604150873.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/coke-freak/1467256364",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1467256364",
+        "appleArtistId": "336856356",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/coke-freak/1467256364",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Milscot"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:34.051Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/42/42/d0424242-ffe2-307c-5a19-f2ad7cd260c1/mzaf_17433673943604150873.plus.aac.p.m4a",
+          "sha256": "bf88757f4ee1fe2afc8c746a0a2c760d0b59ae4b8db8f207588f662500171494",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0459504870030907,
+          "checkedAt": "2026-12-15T01:05:34.051Z",
+          "recordingId": "apple_music:1467256367",
+          "artist": "Milscot",
+          "song": "Coke Freak",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/42/42/d0424242-ffe2-307c-5a19-f2ad7cd260c1/mzaf_17433673943604150873.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5aac3142766c75c7987c1d91a87396e6c5e40fd0b2f1523d57ea3d452b1a9e20",
+          "approvedInputRecordSha256": "4b3ecb26c264e7e9d363ce1d2d80be1c2d692769747bda94659aa29499744b63"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Acrylwaffen",
+        "song": "Endlosschleife",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/00/4c/f7/004cf797-9416-9784-0bd1-81cf8df67454/mzaf_9565848633437480734.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7f/a2/ae/7fa2ae38-1105-c7aa-a95b-414ceea19e36/4059473245360_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-11-29",
+        "duration_sec": "472.615",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/endlosschleife/1482998801",
+        "source_url": "https://music.apple.com/us/album/endlosschleife/1482998801?i=1482998808&uo=4",
+        "recording_id": "apple_music:1482998808",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Acrylwaffen",
+        "song": "Endlosschleife",
+        "recordingUrl": "https://music.apple.com/us/album/endlosschleife/1482998801?i=1482998808&uo=4",
+        "recordingId": "apple_music:1482998808",
+        "provider": "apple_music",
+        "appleTrackId": "1482998808",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/00/4c/f7/004cf797-9416-9784-0bd1-81cf8df67454/mzaf_9565848633437480734.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/endlosschleife/1482998801",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482998801",
+        "appleArtistId": "1164277362",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/endlosschleife/1482998801",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Acrylwaffen"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:37.998Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/00/4c/f7/004cf797-9416-9784-0bd1-81cf8df67454/mzaf_9565848633437480734.plus.aac.p.m4a",
+          "sha256": "7c3d082e27017aede4f1885ae8bd0d677d7f5f0ae1613d3bbd0fb3771d85956b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.063954285668788,
+          "checkedAt": "2026-12-15T01:05:37.998Z",
+          "recordingId": "apple_music:1482998808",
+          "artist": "Acrylwaffen",
+          "song": "Endlosschleife",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/00/4c/f7/004cf797-9416-9784-0bd1-81cf8df67454/mzaf_9565848633437480734.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8c09711cd2a65b197b3e18217e1b556ce7d42a83661e4a22d7cea0365c68a5b3",
+          "approvedInputRecordSha256": "c912be05dec02c3d9375789b82d78b044556fff5996b5fa7aae69977c56b97d0"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -514,5 +842,14 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1299843845",
+      "apple_music:1019090515",
+      "apple_music:1467256367",
+      "apple_music:1482998808"
+    ],
+    "verifiedAt": "2026-12-15T01:05:37.998Z"
   }
 }

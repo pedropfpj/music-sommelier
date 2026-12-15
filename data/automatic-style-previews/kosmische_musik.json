@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "kosmische_musik",
-  "checkedAt": "2026-12-13T22:19:44.006Z",
+  "checkedAt": "2026-12-15T01:01:12.189Z",
   "records": [
     {
       "row": {
@@ -470,6 +470,744 @@
           "approvedInputRecordSha256": "01082ea3e88ea6ea53582a3bb6d54c70dd353a141a75f8161e80cd860ee4e221"
         }
       }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "The Cosmic Jokers",
+        "song": "Im Reich der Magier (2019 Remastered Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a3/5a/2c/a35a2c57-a429-0d23-7bba-cc4e555746a8/mzaf_1241230960673081815.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/99/87/7a/99877a6e-a533-b43f-b25b-f561bae4eed6/cover.jpg/600x600bb.jpg",
+        "release_date": "1974-01-01",
+        "duration_sec": "507.333",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/im-reich-der-magier-2019-remastered-version/1392443696",
+        "source_url": "https://music.apple.com/us/album/im-reich-der-magier-2019-remastered-version/1392443696?i=1392443702&uo=4",
+        "recording_id": "apple_music:1392443702",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "The Cosmic Jokers",
+        "song": "Im Reich der Magier (2019 Remastered Version)",
+        "recordingUrl": "https://music.apple.com/us/album/im-reich-der-magier-2019-remastered-version/1392443696?i=1392443702&uo=4",
+        "recordingId": "apple_music:1392443702",
+        "provider": "apple_music",
+        "appleTrackId": "1392443702",
+        "releaseTitle": "Sci Fi Party (Unser Flug durch die kosmische Musik) [2019 Remastered Version]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a3/5a/2c/a35a2c57-a429-0d23-7bba-cc4e555746a8/mzaf_1241230960673081815.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/im-reich-der-magier-2019-remastered-version/1392443696",
+        "evidenceLabel": "Apple Music · Sci Fi Party (Unser Flug durch die kosmische Musik) [2019 Remastered Version]",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1392443696",
+        "appleArtistId": "1377119376",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/im-reich-der-magier-2019-remastered-version/1392443696",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Cosmic Jokers"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:04.749Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a3/5a/2c/a35a2c57-a429-0d23-7bba-cc4e555746a8/mzaf_1241230960673081815.plus.aac.p.m4a",
+          "sha256": "7bfe07c023b70fdf2cbc66b07d5c36b45eada37e35e60e1ed1e1d9eed712400c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.15762340566675,
+          "checkedAt": "2026-12-15T01:01:04.749Z",
+          "recordingId": "apple_music:1392443702",
+          "artist": "The Cosmic Jokers",
+          "song": "Im Reich der Magier (2019 Remastered Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a3/5a/2c/a35a2c57-a429-0d23-7bba-cc4e555746a8/mzaf_1241230960673081815.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5f9189a023586e2138c0bbbd33b9c259764951ed85f28fc724051c4e9808f8cd",
+          "approvedInputRecordSha256": "4fe40a6f39d6ddc636bcd0929387675898d1377ea8406454648f847bef115b8e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Midi Bitch",
+        "song": "Leipzig",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/89/fd/52/89fd52c2-7969-035b-1abe-45f9cd721261/mzaf_1482004101759687991.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8c/2e/36/8c2e366e-19cd-00ed-bd9d-ba1056b1091a/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-02-04",
+        "duration_sec": "422.4",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/leipzig/1498377135",
+        "source_url": "https://music.apple.com/us/album/leipzig/1498377135?i=1498377139&uo=4",
+        "recording_id": "apple_music:1498377139",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Midi Bitch",
+        "song": "Leipzig",
+        "recordingUrl": "https://music.apple.com/us/album/leipzig/1498377135?i=1498377139&uo=4",
+        "recordingId": "apple_music:1498377139",
+        "provider": "apple_music",
+        "appleTrackId": "1498377139",
+        "releaseTitle": "Kosmische Musik 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/89/fd/52/89fd52c2-7969-035b-1abe-45f9cd721261/mzaf_1482004101759687991.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/leipzig/1498377135",
+        "evidenceLabel": "Apple Music · Kosmische Musik 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1498377135",
+        "appleArtistId": "1497782440",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/leipzig/1498377135",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Midi Bitch"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:07.372Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/89/fd/52/89fd52c2-7969-035b-1abe-45f9cd721261/mzaf_1482004101759687991.plus.aac.p.m4a",
+          "sha256": "7fd3d81f1805ca9d9708f3e8b62d8c2d07b8f4001ddb1561cd4d6f998377a3ab",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1364456970005015,
+          "checkedAt": "2026-12-15T01:01:07.372Z",
+          "recordingId": "apple_music:1498377139",
+          "artist": "Midi Bitch",
+          "song": "Leipzig",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/89/fd/52/89fd52c2-7969-035b-1abe-45f9cd721261/mzaf_1482004101759687991.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "66a52b25a7bf7832fbfc78532cf69b1c65c6862756b99ca358d43104dd9d0ade",
+          "approvedInputRecordSha256": "59ee8db447066d45c6209732a251a8c06866eb91ce0d699c80e082a9dbd4b165"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "The Berlin Serie",
+        "song": "Raummusik",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/61/e0/c4/61e0c475-caeb-56c9-5829-5cc17aab1ac5/mzaf_15546520435746838395.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/49/4e/48494e66-d8a0-d61c-f659-c15c3bb2adb8/8033773084306.jpg/600x600bb.jpg",
+        "release_date": "2020-03-02",
+        "duration_sec": "216.001",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/raummusik/1501211331",
+        "source_url": "https://music.apple.com/us/album/raummusik/1501211331?i=1501211334&uo=4",
+        "recording_id": "apple_music:1501211334",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "The Berlin Serie",
+        "song": "Raummusik",
+        "recordingUrl": "https://music.apple.com/us/album/raummusik/1501211331?i=1501211334&uo=4",
+        "recordingId": "apple_music:1501211334",
+        "provider": "apple_music",
+        "appleTrackId": "1501211334",
+        "releaseTitle": "Kosmische Musik – Eine große Auswahl an funky, alptraumhafter, psychedelischer Musik",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/61/e0/c4/61e0c475-caeb-56c9-5829-5cc17aab1ac5/mzaf_15546520435746838395.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/raummusik/1501211331",
+        "evidenceLabel": "Apple Music · Kosmische Musik – Eine große Auswahl an funky, alptraumhafter, psychedelischer Musik",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1501211331",
+        "appleArtistId": "1444765773",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/raummusik/1501211331",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Berlin Serie"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:08.403Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/61/e0/c4/61e0c475-caeb-56c9-5829-5cc17aab1ac5/mzaf_15546520435746838395.plus.aac.p.m4a",
+          "sha256": "82c94bfdfbeb9c661798acc08f813748bf33b86db0f4c19f7a116b774cda8acd",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2261925226658805,
+          "checkedAt": "2026-12-15T01:01:08.403Z",
+          "recordingId": "apple_music:1501211334",
+          "artist": "The Berlin Serie",
+          "song": "Raummusik",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/61/e0/c4/61e0c475-caeb-56c9-5829-5cc17aab1ac5/mzaf_15546520435746838395.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "633fb28958de6a6206d9d19275ec96b496e0c7a09d67fe528f1502a6d7d9db44",
+          "approvedInputRecordSha256": "ede9236270fec944b95dcddef73b68486518bee39e57be4bb855e6113450a652"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Berlin Minimal Techno",
+        "song": "Krautrock",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/f2/9b/fdf29b28-ef21-8d12-d3b2-ad6943873700/mzaf_14405085460038276669.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ff/81/97/ff8197ec-4d7d-6cfe-8905-2a83331f176f/8033773084313.jpg/600x600bb.jpg",
+        "release_date": "2020-03-02",
+        "duration_sec": "286.999",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/krautrock/1501211510",
+        "source_url": "https://music.apple.com/us/album/krautrock/1501211510?i=1501211511&uo=4",
+        "recording_id": "apple_music:1501211511",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Berlin Minimal Techno",
+        "song": "Krautrock",
+        "recordingUrl": "https://music.apple.com/us/album/krautrock/1501211510?i=1501211511&uo=4",
+        "recordingId": "apple_music:1501211511",
+        "provider": "apple_music",
+        "appleTrackId": "1501211511",
+        "releaseTitle": "Krautrock – 20 essentielle Lieder, Moderne Kosmische Musik",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/f2/9b/fdf29b28-ef21-8d12-d3b2-ad6943873700/mzaf_14405085460038276669.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/krautrock/1501211510",
+        "evidenceLabel": "Apple Music · Krautrock – 20 essentielle Lieder, Moderne Kosmische Musik",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1501211510",
+        "appleArtistId": "1434312383",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/krautrock/1501211510",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Berlin Minimal Techno"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:08.442Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/f2/9b/fdf29b28-ef21-8d12-d3b2-ad6943873700/mzaf_14405085460038276669.plus.aac.p.m4a",
+          "sha256": "935a12f90698124708d4eaaa527795de4bf2dbaccec3bfdd01a81a25960c380d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1822800823393247,
+          "checkedAt": "2026-12-15T01:01:08.442Z",
+          "recordingId": "apple_music:1501211511",
+          "artist": "Berlin Minimal Techno",
+          "song": "Krautrock",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fd/f2/9b/fdf29b28-ef21-8d12-d3b2-ad6943873700/mzaf_14405085460038276669.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "80ef4a5cb73ef45fe428c6eaca9882e79d0e98126a916f259afc750aba782747",
+          "approvedInputRecordSha256": "a441f5da080f07c898448c295b5ddd3fa807008527a09ce763aa350edb77e457"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Tyndall",
+        "song": "Großstadtgefühl",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/85/38/03/8538034c-384b-3709-ca78-f0fd34115ac4/mzaf_10591268843324945981.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5e/9c/64/5e9c64af-0b1f-f57d-2738-6a972063f660/4015698915112.jpg/600x600bb.jpg",
+        "release_date": "1982-01-01",
+        "duration_sec": "210.76",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gro%C3%9Fstadtgef%C3%BChl/1615878076",
+        "source_url": "https://music.apple.com/us/album/gro%C3%9Fstadtgef%C3%BChl/1615878076?i=1615878996&uo=4",
+        "recording_id": "apple_music:1615878996",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Tyndall",
+        "song": "Großstadtgefühl",
+        "recordingUrl": "https://music.apple.com/us/album/gro%C3%9Fstadtgef%C3%BChl/1615878076?i=1615878996&uo=4",
+        "recordingId": "apple_music:1615878996",
+        "provider": "apple_music",
+        "appleTrackId": "1615878996",
+        "releaseTitle": "Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/85/38/03/8538034c-384b-3709-ca78-f0fd34115ac4/mzaf_10591268843324945981.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gro%C3%9Fstadtgef%C3%BChl/1615878076",
+        "evidenceLabel": "Apple Music · Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1615878076",
+        "appleArtistId": "291684955",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/gro%C3%9Fstadtgef%C3%BChl/1615878076",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tyndall"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:09.776Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/85/38/03/8538034c-384b-3709-ca78-f0fd34115ac4/mzaf_10591268843324945981.plus.aac.p.m4a",
+          "sha256": "bd7f34e8931f90210b91be8d9da7a909dcf87e6cf0bcd90c54c79a61bad2a65d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1461000219960296,
+          "checkedAt": "2026-12-15T01:01:09.776Z",
+          "recordingId": "apple_music:1615878996",
+          "artist": "Tyndall",
+          "song": "Großstadtgefühl",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/85/38/03/8538034c-384b-3709-ca78-f0fd34115ac4/mzaf_10591268843324945981.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a195cc3fe70dd7d678319c8a747129412ac50505893644aae40e12a6525f5d06",
+          "approvedInputRecordSha256": "89121ebf700589ac3a706682d2698d6a2eb1bb56abc671996586123bbd40f495"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Phantom Band",
+        "song": "Pulsar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/b7/41/e1b74117-24f5-e954-c3ac-58568d8bce73/mzaf_11679538017783931932.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5e/9c/64/5e9c64af-0b1f-f57d-2738-6a972063f660/4015698915112.jpg/600x600bb.jpg",
+        "release_date": "2022-07-01",
+        "duration_sec": "239.987",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pulsar/1615878076",
+        "source_url": "https://music.apple.com/us/album/pulsar/1615878076?i=1615879006&uo=4",
+        "recording_id": "apple_music:1615879006",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Phantom Band",
+        "song": "Pulsar",
+        "recordingUrl": "https://music.apple.com/us/album/pulsar/1615878076?i=1615879006&uo=4",
+        "recordingId": "apple_music:1615879006",
+        "provider": "apple_music",
+        "appleTrackId": "1615879006",
+        "releaseTitle": "Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/b7/41/e1b74117-24f5-e954-c3ac-58568d8bce73/mzaf_11679538017783931932.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pulsar/1615878076",
+        "evidenceLabel": "Apple Music · Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1615878076",
+        "appleArtistId": "357126131",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/pulsar/1615878076",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phantom Band"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:09.786Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/b7/41/e1b74117-24f5-e954-c3ac-58568d8bce73/mzaf_11679538017783931932.plus.aac.p.m4a",
+          "sha256": "18e105ff63b0934a68b4aa544f884c3a364aa5d6ec960be6eb70cb2811902dcc",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.060995987661816,
+          "checkedAt": "2026-12-15T01:01:09.786Z",
+          "recordingId": "apple_music:1615879006",
+          "artist": "Phantom Band",
+          "song": "Pulsar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/b7/41/e1b74117-24f5-e954-c3ac-58568d8bce73/mzaf_11679538017783931932.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7f4dee3fa1a8b964e691dd869fac62ff0feb465513b10c60ef7a7ce6a78b10d7",
+          "approvedInputRecordSha256": "2878a646fe60462f01cbb4d7d55064b8ea804776b8aa6e92f05100a7481bc7c0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Heiko Maile",
+        "song": "Nachtspaziergang (Tape 40)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3a/8b/0e/3a8b0e1b-ea72-28fd-68d5-7d5263210c98/mzaf_440274517340734977.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5e/9c/64/5e9c64af-0b1f-f57d-2738-6a972063f660/4015698915112.jpg/600x600bb.jpg",
+        "release_date": "2022-07-01",
+        "duration_sec": "221.333",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nachtspaziergang-tape-40/1615878076",
+        "source_url": "https://music.apple.com/us/album/nachtspaziergang-tape-40/1615878076?i=1615879017&uo=4",
+        "recording_id": "apple_music:1615879017",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Heiko Maile",
+        "song": "Nachtspaziergang (Tape 40)",
+        "recordingUrl": "https://music.apple.com/us/album/nachtspaziergang-tape-40/1615878076?i=1615879017&uo=4",
+        "recordingId": "apple_music:1615879017",
+        "provider": "apple_music",
+        "appleTrackId": "1615879017",
+        "releaseTitle": "Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3a/8b/0e/3a8b0e1b-ea72-28fd-68d5-7d5263210c98/mzaf_440274517340734977.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nachtspaziergang-tape-40/1615878076",
+        "evidenceLabel": "Apple Music · Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1615878076",
+        "appleArtistId": "61618004",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/nachtspaziergang-tape-40/1615878076",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Heiko Maile"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:11.322Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3a/8b/0e/3a8b0e1b-ea72-28fd-68d5-7d5263210c98/mzaf_440274517340734977.plus.aac.p.m4a",
+          "sha256": "9d98e9f63a11ac7f92e2ff89cc26de8e0da23efb3d57f1ce4309a1ec0571af66",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.157745838662972,
+          "checkedAt": "2026-12-15T01:01:11.322Z",
+          "recordingId": "apple_music:1615879017",
+          "artist": "Heiko Maile",
+          "song": "Nachtspaziergang (Tape 40)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3a/8b/0e/3a8b0e1b-ea72-28fd-68d5-7d5263210c98/mzaf_440274517340734977.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff9b71b64289c53dda2d6063a0d44f4343280ea7353b48a3ce0fcf351f89efb5",
+          "approvedInputRecordSha256": "714d4a000bd5a768c849285127147ef05c58fc0df40b0079f205f3491eb789ac"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Faust",
+        "song": "Vorsatz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/68/07/6d/68076d2b-dcc1-81ae-bd8f-23f8b3a0921d/mzaf_5164392431368572430.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5e/9c/64/5e9c64af-0b1f-f57d-2738-6a972063f660/4015698915112.jpg/600x600bb.jpg",
+        "release_date": "2022-07-01",
+        "duration_sec": "156.6",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vorsatz/1615878076",
+        "source_url": "https://music.apple.com/us/album/vorsatz/1615878076?i=1615879277&uo=4",
+        "recording_id": "apple_music:1615879277",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Faust",
+        "song": "Vorsatz",
+        "recordingUrl": "https://music.apple.com/us/album/vorsatz/1615878076?i=1615879277&uo=4",
+        "recordingId": "apple_music:1615879277",
+        "provider": "apple_music",
+        "appleTrackId": "1615879277",
+        "releaseTitle": "Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/68/07/6d/68076d2b-dcc1-81ae-bd8f-23f8b3a0921d/mzaf_5164392431368572430.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vorsatz/1615878076",
+        "evidenceLabel": "Apple Music · Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1615878076",
+        "appleArtistId": "14138999",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/vorsatz/1615878076",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Faust"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:10.805Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/68/07/6d/68076d2b-dcc1-81ae-bd8f-23f8b3a0921d/mzaf_5164392431368572430.plus.aac.p.m4a",
+          "sha256": "04592f4d2a89e3b8ac117ce94ec2dd1d7366adcfc6a0b6c08a62f3c2c7646a7e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2414911596653098,
+          "checkedAt": "2026-12-15T01:01:10.805Z",
+          "recordingId": "apple_music:1615879277",
+          "artist": "Faust",
+          "song": "Vorsatz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/68/07/6d/68076d2b-dcc1-81ae-bd8f-23f8b3a0921d/mzaf_5164392431368572430.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "558ddc1709a649435c722b45291de630a734d3658ae3397609c2b52cab327d09",
+          "approvedInputRecordSha256": "c8f33bae270a5dc1ef785593aa7b05d8ed1d701ee903bd30a192ba97f843aec7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Asmus Tietchens",
+        "song": "Trümmerköpfe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/25/a6/ce/25a6ceab-3a1b-c727-98c4-cca059abc720/mzaf_10992576576406213999.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5e/9c/64/5e9c64af-0b1f-f57d-2738-6a972063f660/4015698915112.jpg/600x600bb.jpg",
+        "release_date": "1981-01-01",
+        "duration_sec": "123.893",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tr%C3%BCmmerk%C3%B6pfe/1615878076",
+        "source_url": "https://music.apple.com/us/album/tr%C3%BCmmerk%C3%B6pfe/1615878076?i=1615879294&uo=4",
+        "recording_id": "apple_music:1615879294",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Asmus Tietchens",
+        "song": "Trümmerköpfe",
+        "recordingUrl": "https://music.apple.com/us/album/tr%C3%BCmmerk%C3%B6pfe/1615878076?i=1615879294&uo=4",
+        "recordingId": "apple_music:1615879294",
+        "provider": "apple_music",
+        "appleTrackId": "1615879294",
+        "releaseTitle": "Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/25/a6/ce/25a6ceab-3a1b-c727-98c4-cca059abc720/mzaf_10992576576406213999.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tr%C3%BCmmerk%C3%B6pfe/1615878076",
+        "evidenceLabel": "Apple Music · Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1615878076",
+        "appleArtistId": "39968164",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/tr%C3%BCmmerk%C3%B6pfe/1615878076",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Asmus Tietchens"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:12.189Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/25/a6/ce/25a6ceab-3a1b-c727-98c4-cca059abc720/mzaf_10992576576406213999.plus.aac.p.m4a",
+          "sha256": "e663dfb1535f434f2c4602cfbc1a1459c8733bd11f16376d8e1c5475829bbd09",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.174818461331143,
+          "checkedAt": "2026-12-15T01:01:12.189Z",
+          "recordingId": "apple_music:1615879294",
+          "artist": "Asmus Tietchens",
+          "song": "Trümmerköpfe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/25/a6/ce/25a6ceab-3a1b-c727-98c4-cca059abc720/mzaf_10992576576406213999.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "05a7ef252ab546a411037500d5cbc85140cdd6fa1e1374793beac55f5b0f08c6",
+          "approvedInputRecordSha256": "a290c3a86ee94fffe725fa39d0cb97e8f25ae5e672ab0be5b15980ba8cc4f8c2"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -538,5 +1276,19 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1392443702",
+      "apple_music:1498377139",
+      "apple_music:1501211334",
+      "apple_music:1501211511",
+      "apple_music:1615878996",
+      "apple_music:1615879006",
+      "apple_music:1615879017",
+      "apple_music:1615879277",
+      "apple_music:1615879294"
+    ],
+    "verifiedAt": "2026-12-15T01:01:12.189Z"
   }
 }

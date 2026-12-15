@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "big_room_techno",
-  "checkedAt": "2026-12-13T22:21:44.074Z",
+  "checkedAt": "2026-12-15T01:04:58.111Z",
   "records": [
     {
       "row": {
@@ -476,6 +476,334 @@
           "approvedInputRecordSha256": "e4b3c1505784119b21b154ca8b703130dd005823fa5556c9b4d6d5b96550e833"
         }
       }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Nifra",
+        "song": "Quantum Glitch",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/bb/94/7dbb94ee-f86d-9cb7-cc0b-c6c51f79a3dc/mzaf_6056324517335836295.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/5c/f9/da5cf9b0-ee9c-a449-e6a2-498804cdbcd4/8721215523932.png/600x600bb.jpg",
+        "release_date": "2025-07-04",
+        "duration_sec": "155.745",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/quantum-glitch/1817136504?i=1817136505&uo=4",
+        "recording_id": "apple_music:1817136505",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Nifra",
+        "song": "Quantum Glitch",
+        "recordingUrl": "https://music.apple.com/us/album/quantum-glitch/1817136504?i=1817136505&uo=4",
+        "recordingId": "apple_music:1817136505",
+        "provider": "apple_music",
+        "appleTrackId": "1817136505",
+        "releaseTitle": "Quantum Glitch - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/bb/94/7dbb94ee-f86d-9cb7-cc0b-c6c51f79a3dc/mzaf_6056324517335836295.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Big Room Techno 🤖 Bigroom Techno by Revealed Recordings - Apple Music · Quantum Glitch",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1817136504",
+        "appleArtistId": "277154377",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/quantum-glitch/1817136504",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nifra"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:57.274Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/bb/94/7dbb94ee-f86d-9cb7-cc0b-c6c51f79a3dc/mzaf_6056324517335836295.plus.aac.p.m4a",
+          "sha256": "5512d7c3403e879349889d6eb5fa3c5c839b33aab957a1e5b00681a7aa850511",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.017687,
+            "pcmBytes": 5299216
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2026567220007807,
+          "checkedAt": "2026-12-15T01:04:57.274Z",
+          "recordingId": "apple_music:1817136505",
+          "artist": "Nifra",
+          "song": "Quantum Glitch",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/bb/94/7dbb94ee-f86d-9cb7-cc0b-c6c51f79a3dc/mzaf_6056324517335836295.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b21422d4bab24de434e6995e248f9d511f6502143905a8299b5c4c8d40a4899",
+          "approvedInputRecordSha256": "00ffdd5a2243df30d285ac459783cee2b1b51a2a3bce674039a36e9bb55372bd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Andrew Rayel",
+        "song": "Rave Angel",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/bd/07/e8bd074e-353d-af16-6f7b-d4c3477157b9/mzaf_18087140250562223461.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/c9/aa/f4c9aa8c-6b02-ef5f-c97d-2f1c3ab4c73d/8721215870449.png/600x600bb.jpg",
+        "release_date": "2025-09-05",
+        "duration_sec": "165.434",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/rave-angel/1827462086?i=1827462087&uo=4",
+        "recording_id": "apple_music:1827462087",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Andrew Rayel",
+        "song": "Rave Angel",
+        "recordingUrl": "https://music.apple.com/us/album/rave-angel/1827462086?i=1827462087&uo=4",
+        "recordingId": "apple_music:1827462087",
+        "provider": "apple_music",
+        "appleTrackId": "1827462087",
+        "releaseTitle": "Rave Angel - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/bd/07/e8bd074e-353d-af16-6f7b-d4c3477157b9/mzaf_18087140250562223461.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Big Room Techno 🤖 Bigroom Techno by Revealed Recordings - Apple Music · Rave Angel",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1827462086",
+        "appleArtistId": "398302807",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/rave-angel/1827462086",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andrew Rayel"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:56.980Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/bd/07/e8bd074e-353d-af16-6f7b-d4c3477157b9/mzaf_18087140250562223461.plus.aac.p.m4a",
+          "sha256": "105e85ac94db3e0cd16852711788ede4df7a19e7839dbd0b3804966ce7ad3056",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.014422,
+            "pcmBytes": 5298640
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.076854370332591,
+          "checkedAt": "2026-12-15T01:04:56.980Z",
+          "recordingId": "apple_music:1827462087",
+          "artist": "Andrew Rayel",
+          "song": "Rave Angel",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/bd/07/e8bd074e-353d-af16-6f7b-d4c3477157b9/mzaf_18087140250562223461.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f68f8fc895021f47e285dab892188e7e99d326daa5a94704b665ac5e519d6bcb",
+          "approvedInputRecordSha256": "f1d7cb656dff602535aa64693988f743630b8ba55ca59a98f61361750faf6d39"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Avao",
+        "song": "Our Flight",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/7e/de/0b7ede4f-3960-de41-be56-abca766baa97/mzaf_13777197989239045262.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/e6/5f/a9e65f09-4fcb-41ac-ba3d-aa2554122e69/8721215903703.png/600x600bb.jpg",
+        "release_date": "2025-08-15",
+        "duration_sec": "167.478",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/our-flight/1827918732?i=1827918733&uo=4",
+        "recording_id": "apple_music:1827918733",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Avao",
+        "song": "Our Flight",
+        "recordingUrl": "https://music.apple.com/us/album/our-flight/1827918732?i=1827918733&uo=4",
+        "recordingId": "apple_music:1827918733",
+        "provider": "apple_music",
+        "appleTrackId": "1827918733",
+        "releaseTitle": "Our Flight - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/7e/de/0b7ede4f-3960-de41-be56-abca766baa97/mzaf_13777197989239045262.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Big Room Techno 🤖 Bigroom Techno by Revealed Recordings - Apple Music · Our Flight",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1827918732",
+        "appleArtistId": "942677967",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/our-flight/1827918732",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Avao"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:57.942Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/7e/de/0b7ede4f-3960-de41-be56-abca766baa97/mzaf_13777197989239045262.plus.aac.p.m4a",
+          "sha256": "b00dcbe1538cf0739b44701df3ef86ed9684b6c68c0784b8fffc46512fee2d30",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.012698,
+            "pcmBytes": 5298336
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.187646965329456,
+          "checkedAt": "2026-12-15T01:04:57.942Z",
+          "recordingId": "apple_music:1827918733",
+          "artist": "Avao",
+          "song": "Our Flight",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/7e/de/0b7ede4f-3960-de41-be56-abca766baa97/mzaf_13777197989239045262.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6a12a9ffbb3a0137ec632bb5716b8ce96ae8c7bf89cbba038b0ceebfbafdf47c",
+          "approvedInputRecordSha256": "872c23bce4f8514589a83f3f046c3237d1486b120e7ea2db01145571a0c9c8d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "2ACES",
+        "song": "Therapy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/d3/ee/5ad3eed3-5ccd-630c-f1c6-722a2ed47e22/mzaf_2567361177571855900.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/47/73/9847738b-bf14-378e-ff0a-ab4330f5325c/8721215903567.png/600x600bb.jpg",
+        "release_date": "2025-09-05",
+        "duration_sec": "170.709",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/therapy/1828417097?i=1828417099&uo=4",
+        "recording_id": "apple_music:1828417099",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "2ACES",
+        "song": "Therapy",
+        "recordingUrl": "https://music.apple.com/us/album/therapy/1828417097?i=1828417099&uo=4",
+        "recordingId": "apple_music:1828417099",
+        "provider": "apple_music",
+        "appleTrackId": "1828417099",
+        "releaseTitle": "Therapy - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/d3/ee/5ad3eed3-5ccd-630c-f1c6-722a2ed47e22/mzaf_2567361177571855900.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Big Room Techno 🤖 Bigroom Techno by Revealed Recordings - Apple Music · Therapy",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1828417097",
+        "appleArtistId": "1669054847",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/therapy/1828417097",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "2ACES"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:58.111Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/d3/ee/5ad3eed3-5ccd-630c-f1c6-722a2ed47e22/mzaf_2567361177571855900.plus.aac.p.m4a",
+          "sha256": "18aa16091cf8d9f6b68b12fc075a9b88ba9abfcda68cccbd0828486ce142cbfa",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.012698,
+            "pcmBytes": 5298336
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1857712680016177,
+          "checkedAt": "2026-12-15T01:04:58.111Z",
+          "recordingId": "apple_music:1828417099",
+          "artist": "2ACES",
+          "song": "Therapy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/d3/ee/5ad3eed3-5ccd-630c-f1c6-722a2ed47e22/mzaf_2567361177571855900.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "556af4b36be6a26e10077eaccd68aa9c9a7c2664a8fb66d9f7d34ce0e4fb8dbf",
+          "approvedInputRecordSha256": "c6a1c3cbf01ae868aedd72b78ca3ebdd71f90144fd2ab26cdbba739505a9910d"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -542,5 +870,14 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1817136505",
+      "apple_music:1827462087",
+      "apple_music:1827918733",
+      "apple_music:1828417099"
+    ],
+    "verifiedAt": "2026-12-15T01:04:58.111Z"
   }
 }

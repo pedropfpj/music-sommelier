@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "darkstep",
-  "checkedAt": "2026-12-13T22:25:19.729Z",
+  "checkedAt": "2026-12-15T01:00:31.766Z",
   "records": [
     {
       "row": {
@@ -272,6 +272,662 @@
           "approvedInputRecordSha256": "596e2391066af17e931bc6a90418544c3162566d2f5a0771228255dfb4bc99f7"
         }
       }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Donny",
+        "song": "No Going Back (Original)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/7c/e0/7d/7ce07da2-2114-a2d8-102c-0b8e98f53696/mzaf_13229344338479532487.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/bd/19/79/bd19794c-0c4c-73a5-7b54-0e1c8ed30a8b/8790001260009.png/600x600bb.jpg",
+        "release_date": "2009-06-08",
+        "duration_sec": "389.584",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://barcoderecordings.bandcamp.com/album/fucking-offensive",
+        "source_url": "https://music.apple.com/us/album/no-going-back-original/1469654076?i=1469654079&uo=4",
+        "recording_id": "apple_music:1469654079",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Donny",
+        "song": "No Going Back (Original)",
+        "recordingUrl": "https://music.apple.com/us/album/no-going-back-original/1469654076?i=1469654079&uo=4",
+        "recordingId": "apple_music:1469654079",
+        "provider": "apple_music",
+        "appleTrackId": "1469654079",
+        "releaseTitle": "Fucking Offensive (feat. Counterstrike) - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/7c/e0/7d/7ce07da2-2114-a2d8-102c-0b8e98f53696/mzaf_13229344338479532487.plus.aac.p.m4a",
+        "evidenceUrl": "https://barcoderecordings.bandcamp.com/album/fucking-offensive",
+        "evidenceLabel": "Prior reviewed darkstep artist evidence and Apple release: Fucking Offensive (feat. Counterstrike) - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469654076",
+        "appleArtistId": "1469388640",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/no-going-back-original/1469654076",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Donny"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:31.866Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/7c/e0/7d/7ce07da2-2114-a2d8-102c-0b8e98f53696/mzaf_13229344338479532487.plus.aac.p.m4a",
+          "sha256": "a63dc98f3ffcea9314a5b36fef8bd4f3868cb0d080e62c10ef7f1917737005f4",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0018497326645712,
+          "checkedAt": "2026-12-15T00:56:31.866Z",
+          "recordingId": "apple_music:1469654079",
+          "artist": "Donny",
+          "song": "No Going Back (Original)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/7c/e0/7d/7ce07da2-2114-a2d8-102c-0b8e98f53696/mzaf_13229344338479532487.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e8718c982e8d6b9be92c361ae7075079e690666c8c1f08f7d18bedc045cf1d2d",
+          "approvedInputRecordSha256": "5df281a13877f9a147ae863a1601ad8696a1cacf65144e1940d0e73c93412913"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Zippy Kid",
+        "song": "Darkstep Killa",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/f2/62/dd/f262dd8c-dda9-53ef-a268-cee6ccac6511/mzaf_349203472549094265.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/aa/be/b6/aabeb606-5873-b2b4-3c3a-1eea171cbc48/mU7NP.png/600x600bb.jpg",
+        "release_date": "2016-07-28",
+        "duration_sec": "205.636",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/darkstep-killa/1139018452",
+        "source_url": "https://music.apple.com/us/album/darkstep-killa/1139018452?i=1139018456&uo=4",
+        "recording_id": "apple_music:1139018456",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Zippy Kid",
+        "song": "Darkstep Killa",
+        "recordingUrl": "https://music.apple.com/us/album/darkstep-killa/1139018452?i=1139018456&uo=4",
+        "recordingId": "apple_music:1139018456",
+        "provider": "apple_music",
+        "appleTrackId": "1139018456",
+        "releaseTitle": "Darkstep Killa - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/f2/62/dd/f262dd8c-dda9-53ef-a268-cee6ccac6511/mzaf_349203472549094265.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/darkstep-killa/1139018452",
+        "evidenceLabel": "Apple Music · Darkstep Killa - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1139018452",
+        "appleArtistId": "497919051",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/darkstep-killa/1139018452",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zippy Kid"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:26.398Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/f2/62/dd/f262dd8c-dda9-53ef-a268-cee6ccac6511/mzaf_349203472549094265.plus.aac.p.m4a",
+          "sha256": "90e23e67ba455351bfbe4a99f98adbc8c751215bbcbc7d82714fca7560b0e695",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.207869800996237,
+          "checkedAt": "2026-12-15T01:00:26.398Z",
+          "recordingId": "apple_music:1139018456",
+          "artist": "Zippy Kid",
+          "song": "Darkstep Killa",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/f2/62/dd/f262dd8c-dda9-53ef-a268-cee6ccac6511/mzaf_349203472549094265.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "702537dab85b4aeee8a381cc724bda5d6699d7d49dc388236084be26817e5ca1",
+          "approvedInputRecordSha256": "0a451b7b6f118a84f9234354453e7e18663773ac4ac5cb9a98366da8ea5fab12"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Tekkno Kid",
+        "song": "These Last Hours",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/35/5c/68/355c6896-0c64-8e0b-d387-b00a2bd211b0/mzaf_1850287495129895104.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/72/1d/f0/721df063-d881-2458-4b12-917a2ce518da/4680961419118.jpg/600x600bb.jpg",
+        "release_date": "2023-02-17",
+        "duration_sec": "330.582",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/these-last-hours/1706371809",
+        "source_url": "https://music.apple.com/us/album/these-last-hours/1706371809?i=1706371908&uo=4",
+        "recording_id": "apple_music:1706371908",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Tekkno Kid",
+        "song": "These Last Hours",
+        "recordingUrl": "https://music.apple.com/us/album/these-last-hours/1706371809?i=1706371908&uo=4",
+        "recordingId": "apple_music:1706371908",
+        "provider": "apple_music",
+        "appleTrackId": "1706371908",
+        "releaseTitle": "Darkstep / Implantant X-Compilation",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/35/5c/68/355c6896-0c64-8e0b-d387-b00a2bd211b0/mzaf_1850287495129895104.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/these-last-hours/1706371809",
+        "evidenceLabel": "Apple Music · Darkstep / Implantant X-Compilation",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1706371809",
+        "appleArtistId": "633068112",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/these-last-hours/1706371809",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tekkno Kid"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:27.621Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/35/5c/68/355c6896-0c64-8e0b-d387-b00a2bd211b0/mzaf_1850287495129895104.plus.aac.p.m4a",
+          "sha256": "34589afd2fa21f0cb288ff365c7f4a3c50b3a4e28043c4f4e348cad1b40bfad1",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1496967876645563,
+          "checkedAt": "2026-12-15T01:00:27.621Z",
+          "recordingId": "apple_music:1706371908",
+          "artist": "Tekkno Kid",
+          "song": "These Last Hours",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/35/5c/68/355c6896-0c64-8e0b-d387-b00a2bd211b0/mzaf_1850287495129895104.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "71c5770f912fcb2db80cc72d08d7343ce2ac1a9a4c7d456601f36d3fbf202ee4",
+          "approvedInputRecordSha256": "6df94e186bfcb989256f03e5e538f7f4c27958e2267a23da9cafa6c9f9108040"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Nick Kingsley",
+        "song": "Bad Acid Tastes Fantastic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/06/91/8506910d-4810-b660-e771-a54551f9265e/mzaf_9654399954003838576.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/f6/66/11f666f1-f7dd-088c-1de2-1f2fed6847b4/859744438897.jpg/600x600bb.jpg",
+        "release_date": "2018-04-17",
+        "duration_sec": "160.28",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bad-acid-tastes-fantastic/1757906816",
+        "source_url": "https://music.apple.com/us/album/bad-acid-tastes-fantastic/1757906816?i=1757907052&uo=4",
+        "recording_id": "apple_music:1757907052",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Nick Kingsley",
+        "song": "Bad Acid Tastes Fantastic",
+        "recordingUrl": "https://music.apple.com/us/album/bad-acid-tastes-fantastic/1757906816?i=1757907052&uo=4",
+        "recordingId": "apple_music:1757907052",
+        "provider": "apple_music",
+        "appleTrackId": "1757907052",
+        "releaseTitle": "Darkstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/06/91/8506910d-4810-b660-e771-a54551f9265e/mzaf_9654399954003838576.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bad-acid-tastes-fantastic/1757906816",
+        "evidenceLabel": "Apple Music · Darkstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757906816",
+        "appleArtistId": "1018346568",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bad-acid-tastes-fantastic/1757906816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nick Kingsley"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:28.449Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/06/91/8506910d-4810-b660-e771-a54551f9265e/mzaf_9654399954003838576.plus.aac.p.m4a",
+          "sha256": "8b6efaf558a5580aba87cbe9f08c773df6b522c971f1be55f95e7c281849c913",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.038980646665523,
+          "checkedAt": "2026-12-15T01:00:28.449Z",
+          "recordingId": "apple_music:1757907052",
+          "artist": "Nick Kingsley",
+          "song": "Bad Acid Tastes Fantastic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/06/91/8506910d-4810-b660-e771-a54551f9265e/mzaf_9654399954003838576.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2f7b3c590eac18622939a3c03dbe5296167ab09791388e55acb157c7fe74384b",
+          "approvedInputRecordSha256": "b5fc3808ccbb5d421009da0a3d34ae8d7f9ee111bc60f54f6956d409d668cc44"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Nine One One",
+        "song": "Swallow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/3f/be/bf3fbe99-2acd-947b-c669-5e9fb633bc1a/mzaf_17338177444001587044.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/f6/66/11f666f1-f7dd-088c-1de2-1f2fed6847b4/859744438897.jpg/600x600bb.jpg",
+        "release_date": "2018-04-17",
+        "duration_sec": "174.0",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/swallow/1757906816",
+        "source_url": "https://music.apple.com/us/album/swallow/1757906816?i=1757907234&uo=4",
+        "recording_id": "apple_music:1757907234",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Nine One One",
+        "song": "Swallow",
+        "recordingUrl": "https://music.apple.com/us/album/swallow/1757906816?i=1757907234&uo=4",
+        "recordingId": "apple_music:1757907234",
+        "provider": "apple_music",
+        "appleTrackId": "1757907234",
+        "releaseTitle": "Darkstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/3f/be/bf3fbe99-2acd-947b-c669-5e9fb633bc1a/mzaf_17338177444001587044.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/swallow/1757906816",
+        "evidenceLabel": "Apple Music · Darkstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757906816",
+        "appleArtistId": "875906471",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/swallow/1757906816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nine One One"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:29.154Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/3f/be/bf3fbe99-2acd-947b-c669-5e9fb633bc1a/mzaf_17338177444001587044.plus.aac.p.m4a",
+          "sha256": "27c0803e70392a0039c8594893eb69767ae6b05bb2faec231e5b9ba3ffbfa1e9",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.061649652334143,
+          "checkedAt": "2026-12-15T01:00:29.154Z",
+          "recordingId": "apple_music:1757907234",
+          "artist": "Nine One One",
+          "song": "Swallow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/3f/be/bf3fbe99-2acd-947b-c669-5e9fb633bc1a/mzaf_17338177444001587044.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "83d815d9d3eb6316c92aecc13989e9517e6c59f8048091987145280657859951",
+          "approvedInputRecordSha256": "06fdd0f0f385960ab7786c8dec3dad41d435bd584110fe4edc7123e6a32762da"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Simon Diamond",
+        "song": "Hear It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/c2/99/fcc299a8-f3d2-7413-be76-f3aa32ad37ff/mzaf_15997083360562643981.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/f6/66/11f666f1-f7dd-088c-1de2-1f2fed6847b4/859744438897.jpg/600x600bb.jpg",
+        "release_date": "2018-04-17",
+        "duration_sec": "178.675",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hear-it/1757906816",
+        "source_url": "https://music.apple.com/us/album/hear-it/1757906816?i=1757907959&uo=4",
+        "recording_id": "apple_music:1757907959",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Simon Diamond",
+        "song": "Hear It",
+        "recordingUrl": "https://music.apple.com/us/album/hear-it/1757906816?i=1757907959&uo=4",
+        "recordingId": "apple_music:1757907959",
+        "provider": "apple_music",
+        "appleTrackId": "1757907959",
+        "releaseTitle": "Darkstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/c2/99/fcc299a8-f3d2-7413-be76-f3aa32ad37ff/mzaf_15997083360562643981.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hear-it/1757906816",
+        "evidenceLabel": "Apple Music · Darkstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757906816",
+        "appleArtistId": "333815743",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hear-it/1757906816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Simon Diamond"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:29.469Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/c2/99/fcc299a8-f3d2-7413-be76-f3aa32ad37ff/mzaf_15997083360562643981.plus.aac.p.m4a",
+          "sha256": "807aaf5d8b0564c6dc588374f680e4094482c3b8061ff362c5f2bdd3d8eecbee",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2068212693336617,
+          "checkedAt": "2026-12-15T01:00:29.469Z",
+          "recordingId": "apple_music:1757907959",
+          "artist": "Simon Diamond",
+          "song": "Hear It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/c2/99/fcc299a8-f3d2-7413-be76-f3aa32ad37ff/mzaf_15997083360562643981.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d39a1726e65e25fcc34b4049d880e82795aecda6cd7654d4e8671785fdcb46da",
+          "approvedInputRecordSha256": "55d289fafdcee0532aea2326878964e2546506690d625fb0b806976e27567d41"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "Kelly Nova & Aaron John Shapiro",
+        "song": "Here We Go",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/47/46/74474699-ca7e-4710-19d1-aa2e25d29121/mzaf_12809232332980044500.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/f6/66/11f666f1-f7dd-088c-1de2-1f2fed6847b4/859744438897.jpg/600x600bb.jpg",
+        "release_date": "2018-04-17",
+        "duration_sec": "180.0",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/here-we-go/1757906816",
+        "source_url": "https://music.apple.com/us/album/here-we-go/1757906816?i=1757907518&uo=4",
+        "recording_id": "apple_music:1757907518",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "Kelly Nova & Aaron John Shapiro",
+        "song": "Here We Go",
+        "recordingUrl": "https://music.apple.com/us/album/here-we-go/1757906816?i=1757907518&uo=4",
+        "recordingId": "apple_music:1757907518",
+        "provider": "apple_music",
+        "appleTrackId": "1757907518",
+        "releaseTitle": "Darkstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/47/46/74474699-ca7e-4710-19d1-aa2e25d29121/mzaf_12809232332980044500.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/here-we-go/1757906816",
+        "evidenceLabel": "Apple Music · Darkstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757906816",
+        "appleArtistId": "1286353220",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/here-we-go/1757906816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kelly Nova & Aaron John Shapiro"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:30.168Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/47/46/74474699-ca7e-4710-19d1-aa2e25d29121/mzaf_12809232332980044500.plus.aac.p.m4a",
+          "sha256": "2edf9f3f330114af8a14bee383dbca5eabb20171da805ec86edd9af14962d842",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2219786913317603,
+          "checkedAt": "2026-12-15T01:00:30.168Z",
+          "recordingId": "apple_music:1757907518",
+          "artist": "Kelly Nova & Aaron John Shapiro",
+          "song": "Here We Go",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/47/46/74474699-ca7e-4710-19d1-aa2e25d29121/mzaf_12809232332980044500.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e9e04b5ebf781359b28a03b2e9df11931ae091dfac54b78482ff761033f04b58",
+          "approvedInputRecordSha256": "44000ecbf8d195f8845a49f2efffb028709b1e5b81a3891ca82c8b4840b993d5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darkstep",
+        "artist": "James Donald Davies & Dexter Saunders",
+        "song": "I'll Sleep When I'm Dead",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/15/96/571596a3-0a3e-5ad2-f773-aaa664a9775a/mzaf_4799360665936912582.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/f6/66/11f666f1-f7dd-088c-1de2-1f2fed6847b4/859744438897.jpg/600x600bb.jpg",
+        "release_date": "2018-04-17",
+        "duration_sec": "165.903",
+        "artist_genre": "darkstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ill-sleep-when-im-dead/1757906816",
+        "source_url": "https://music.apple.com/us/album/ill-sleep-when-im-dead/1757906816?i=1757907782&uo=4",
+        "recording_id": "apple_music:1757907782",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darkstep",
+        "artist": "James Donald Davies & Dexter Saunders",
+        "song": "I'll Sleep When I'm Dead",
+        "recordingUrl": "https://music.apple.com/us/album/ill-sleep-when-im-dead/1757906816?i=1757907782&uo=4",
+        "recordingId": "apple_music:1757907782",
+        "provider": "apple_music",
+        "appleTrackId": "1757907782",
+        "releaseTitle": "Darkstep",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/15/96/571596a3-0a3e-5ad2-f773-aaa664a9775a/mzaf_4799360665936912582.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ill-sleep-when-im-dead/1757906816",
+        "evidenceLabel": "Apple Music · Darkstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1757906816",
+        "appleArtistId": "1041349163",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ill-sleep-when-im-dead/1757906816",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "James Donald Davies & Dexter Saunders"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:31.766Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/15/96/571596a3-0a3e-5ad2-f773-aaa664a9775a/mzaf_4799360665936912582.plus.aac.p.m4a",
+          "sha256": "8ba05360dd0221644b031979c8e28545577b31cf6cec5c611da3da6fc2a38765",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.200392713328921,
+          "checkedAt": "2026-12-15T01:00:31.766Z",
+          "recordingId": "apple_music:1757907782",
+          "artist": "James Donald Davies & Dexter Saunders",
+          "song": "I'll Sleep When I'm Dead",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/15/96/571596a3-0a3e-5ad2-f773-aaa664a9775a/mzaf_4799360665936912582.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "be82e8fc231bd13452956f589594b95b70c925f6160bc4ee88428609e0bcc8fa",
+          "approvedInputRecordSha256": "6f1215f1932089eaa182b2320bdad485b5d9b5ab3dcf6c1c3836ac1166a892e9"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -319,5 +975,18 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1469654079",
+      "apple_music:1139018456",
+      "apple_music:1706371908",
+      "apple_music:1757907052",
+      "apple_music:1757907234",
+      "apple_music:1757907959",
+      "apple_music:1757907518",
+      "apple_music:1757907782"
+    ],
+    "verifiedAt": "2026-12-15T01:00:31.766Z"
   }
 }

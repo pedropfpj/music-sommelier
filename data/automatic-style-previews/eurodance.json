@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "eurodance",
-  "checkedAt": "2026-12-13T22:24:21.077Z",
+  "checkedAt": "2026-12-15T00:59:45.604Z",
   "records": [
     {
       "row": {
@@ -338,6 +338,580 @@
           "approvedInputRecordSha256": "8caf265a7701745d3f047e1585d9969d171e07b6cc8e9a9785173f4c951bded6"
         }
       }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Le Click",
+        "song": "Tonight Is the Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/8d/86/648d86af-70b1-b845-84f6-f577eb507c44/mzaf_7593381881022418106.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/26/75/71/26757174-44ac-dc22-547b-9fdd61186f5b/mzi.rvlrcfrw.jpg/600x600bb.jpg",
+        "release_date": "1995-06-12",
+        "duration_sec": "233.467",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/tonight-is-the-night/258632976?i=258635826&uo=4",
+        "recording_id": "apple_music:258635826",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Le Click",
+        "song": "Tonight Is the Night",
+        "recordingUrl": "https://music.apple.com/us/album/tonight-is-the-night/258632976?i=258635826&uo=4",
+        "recordingId": "apple_music:258635826",
+        "provider": "apple_music",
+        "appleTrackId": "258635826",
+        "releaseTitle": "Sweet Dreams",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/8d/86/648d86af-70b1-b845-84f6-f577eb507c44/mzaf_7593381881022418106.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Tonight Is the Night",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "258632976",
+        "appleArtistId": "208061640",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tonight-is-the-night/258632976",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Le Click"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:40.826Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/8d/86/648d86af-70b1-b845-84f6-f577eb507c44/mzaf_7593381881022418106.plus.aac.p.m4a",
+          "sha256": "0eaa562674129005a9dd4ac177d079b5b399ed74d8297eae975e839b7d60b3b1",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.202656199000724,
+          "checkedAt": "2026-12-15T00:59:40.826Z",
+          "recordingId": "apple_music:258635826",
+          "artist": "Le Click",
+          "song": "Tonight Is the Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/8d/86/648d86af-70b1-b845-84f6-f577eb507c44/mzaf_7593381881022418106.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4f3e073a0ce1eecb1dbc469a270e2d790b0c65cd42b3d4d8318f241e6465cae5",
+          "approvedInputRecordSha256": "3e3ce5a865b70d37013766c83d3c9edc6bf2872e13b0e2b04375cb1028c6f3bf"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Magic Affair",
+        "song": "In the Middle of the Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/d9/c6/13d9c654-3c67-0c85-3ba0-bba255c5123c/mzaf_6550709371840340971.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/c5/82/afc58221-5670-5762-122f-a3c05e42b4c4/mzi.ztyrauzs.jpg/600x600bb.jpg",
+        "release_date": "1994-05-16",
+        "duration_sec": "382.36",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/in-the-middle-of-the-night/276609726?i=276609802&uo=4",
+        "recording_id": "apple_music:276609802",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Magic Affair",
+        "song": "In the Middle of the Night",
+        "recordingUrl": "https://music.apple.com/us/album/in-the-middle-of-the-night/276609726?i=276609802&uo=4",
+        "recordingId": "apple_music:276609802",
+        "provider": "apple_music",
+        "appleTrackId": "276609802",
+        "releaseTitle": "Omen - The Story Continues",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/d9/c6/13d9c654-3c67-0c85-3ba0-bba255c5123c/mzaf_6550709371840340971.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · In the Middle of the Night",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "276609726",
+        "appleArtistId": "276609731",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/in-the-middle-of-the-night/276609726",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Magic Affair"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:40.041Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/d9/c6/13d9c654-3c67-0c85-3ba0-bba255c5123c/mzaf_6550709371840340971.plus.aac.p.m4a",
+          "sha256": "2529f156e22a83773af024123ad4123ca93da2b07ddce860d1005493006d4060",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.01941,
+            "pcmBytes": 5299520
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0974975380003076,
+          "checkedAt": "2026-12-15T00:59:40.041Z",
+          "recordingId": "apple_music:276609802",
+          "artist": "Magic Affair",
+          "song": "In the Middle of the Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/d9/c6/13d9c654-3c67-0c85-3ba0-bba255c5123c/mzaf_6550709371840340971.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0492d83be7880ca5a3116d725b08e74e65dd0a063d907a90454b6536e377ef18",
+          "approvedInputRecordSha256": "b52d7a3562db84d86a878611985c8b478a01df76cd9068d56cf84a41680b5095"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "A Touch of Class",
+        "song": "Around the World (La La La La La) [Radio Version]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/a4/7a/4da47a4b-016c-a0d6-e32d-631bd6eb20c1/mzaf_1957788308959970429.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/39/bb/4c/39bb4c81-829f-45be-43d9-9e97cae6c776/dj.ijjnkpcj.jpg/600x600bb.jpg",
+        "release_date": "2000-05-09",
+        "duration_sec": "214.533",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/around-the-world-la-la-la-la-la-radio-version/308190641?i=308190658&uo=4",
+        "recording_id": "apple_music:308190658",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "A Touch of Class",
+        "song": "Around the World (La La La La La) [Radio Version]",
+        "recordingUrl": "https://music.apple.com/us/album/around-the-world-la-la-la-la-la-radio-version/308190641?i=308190658&uo=4",
+        "recordingId": "apple_music:308190658",
+        "provider": "apple_music",
+        "appleTrackId": "308190658",
+        "releaseTitle": "Planet Pop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/a4/7a/4da47a4b-016c-a0d6-e32d-631bd6eb20c1/mzaf_1957788308959970429.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Around the World (La La La La La) [Radio Version]",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "308190641",
+        "appleArtistId": "1451667444",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/around-the-world-la-la-la-la-la-radio-version/308190641",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "A Touch of Class"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:42.162Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/a4/7a/4da47a4b-016c-a0d6-e32d-631bd6eb20c1/mzaf_1957788308959970429.plus.aac.p.m4a",
+          "sha256": "f144ca79cf85887bf7b233bde4ddd2a6f88d34bb12cce6b7cfd028848128b21d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1750926100017796,
+          "checkedAt": "2026-12-15T00:59:42.162Z",
+          "recordingId": "apple_music:308190658",
+          "artist": "A Touch of Class",
+          "song": "Around the World (La La La La La) [Radio Version]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/a4/7a/4da47a4b-016c-a0d6-e32d-631bd6eb20c1/mzaf_1957788308959970429.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d4f64437b20f7ab179c50d23ed2d0f1b3b4860da35e09416fdc2a36f8130aa53",
+          "approvedInputRecordSha256": "7a8e8fd4c8bd14eac46d728a8953b7fa5365acc5171660c884dd587b7a30e68c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "C+C Music Factory",
+        "song": "Gonna Make You Sweat (Everybody Dance Now)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/f0/06/d6f00675-f766-df1c-4d25-47f16cf6cbfe/mzaf_14554747828774755474.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/c6/b8/c5/mzi.qjqcuifc.jpg/600x600bb.jpg",
+        "release_date": "1990-11-18",
+        "duration_sec": "244.093",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/gonna-make-you-sweat-everybody-dance-now/312765555?i=312765737&uo=4",
+        "recording_id": "apple_music:312765737",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "C+C Music Factory",
+        "song": "Gonna Make You Sweat (Everybody Dance Now)",
+        "recordingUrl": "https://music.apple.com/us/album/gonna-make-you-sweat-everybody-dance-now/312765555?i=312765737&uo=4",
+        "recordingId": "apple_music:312765737",
+        "provider": "apple_music",
+        "appleTrackId": "312765737",
+        "releaseTitle": "Super Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/f0/06/d6f00675-f766-df1c-4d25-47f16cf6cbfe/mzaf_14554747828774755474.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Gonna Make You Sweat (Everybody Dance Now)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "312765555",
+        "appleArtistId": "1179951",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/gonna-make-you-sweat-everybody-dance-now/312765555",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "C+C Music Factory"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:42.855Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/f0/06/d6f00675-f766-df1c-4d25-47f16cf6cbfe/mzaf_14554747828774755474.plus.aac.p.m4a",
+          "sha256": "09ff7cde979cb2bdf346aefe4d6ef8201ac6fbe46b7afbfd5c9c8dd624c62589",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0122545116682082,
+          "checkedAt": "2026-12-15T00:59:42.855Z",
+          "recordingId": "apple_music:312765737",
+          "artist": "C+C Music Factory",
+          "song": "Gonna Make You Sweat (Everybody Dance Now)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/f0/06/d6f00675-f766-df1c-4d25-47f16cf6cbfe/mzaf_14554747828774755474.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a92c4d3d349f9331f7df90ae5ea095d5c851b8d167fe3e0b735cff81dc285679",
+          "approvedInputRecordSha256": "3d29fdb93939e69e350da73f4e144c25b589771277470c73a170e34001ef990d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Cappella",
+        "song": "U Got 2 Know",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/0d/6f/500d6f2e-e29a-bf8e-c2a8-77339363fcb8/mzaf_18021414195581395773.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f5/d8/6e/f5d86ecb-756a-905d-9b80-ff75e6b2bb27/dj.gjtblins.jpg/600x600bb.jpg",
+        "release_date": "1993-07-14",
+        "duration_sec": "317.387",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/u-got-2-know/364629366?i=364629500&uo=4",
+        "recording_id": "apple_music:364629500",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Cappella",
+        "song": "U Got 2 Know",
+        "recordingUrl": "https://music.apple.com/us/album/u-got-2-know/364629366?i=364629500&uo=4",
+        "recordingId": "apple_music:364629500",
+        "provider": "apple_music",
+        "appleTrackId": "364629500",
+        "releaseTitle": "U Got 2 Know Album",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/0d/6f/500d6f2e-e29a-bf8e-c2a8-77339363fcb8/mzaf_18021414195581395773.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · U Got 2 Know",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "364629366",
+        "appleArtistId": "48575868",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/u-got-2-know/364629366",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cappella"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:43.851Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/0d/6f/500d6f2e-e29a-bf8e-c2a8-77339363fcb8/mzaf_18021414195581395773.plus.aac.p.m4a",
+          "sha256": "c68a5bc77cd983deeaed17d01e72622824eb47838532dd7efdab064e7211f10c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.069292825665768,
+          "checkedAt": "2026-12-15T00:59:43.851Z",
+          "recordingId": "apple_music:364629500",
+          "artist": "Cappella",
+          "song": "U Got 2 Know",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/0d/6f/500d6f2e-e29a-bf8e-c2a8-77339363fcb8/mzaf_18021414195581395773.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4020898a3ae2d05664794599e9598743aa13cb8173f3b990e45ac2534adac175",
+          "approvedInputRecordSha256": "bd9ff855aab29cb5532905bf29f24fe1f406f457a1b3e0e6e34ce8590ac0697b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Maxx",
+        "song": "Get a Way",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/c1/2e/7fc12e12-9607-c16f-6452-c5089a2c151d/mzaf_11929008886584271683.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/ae/a6/b7aea61b-2f78-7c48-01c1-aca1458fa284/5413647339917.png/600x600bb.jpg",
+        "release_date": "1993-10-27",
+        "duration_sec": "226.734",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/get-a-way/377693402?i=377693415&uo=4",
+        "recording_id": "apple_music:377693415",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Maxx",
+        "song": "Get a Way",
+        "recordingUrl": "https://music.apple.com/us/album/get-a-way/377693402?i=377693415&uo=4",
+        "recordingId": "apple_music:377693415",
+        "provider": "apple_music",
+        "appleTrackId": "377693415",
+        "releaseTitle": "To the Maxximum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/c1/2e/7fc12e12-9607-c16f-6452-c5089a2c151d/mzaf_11929008886584271683.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Get a Way",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "377693402",
+        "appleArtistId": "1458622512",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/get-a-way/377693402",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Maxx"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:45.604Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/c1/2e/7fc12e12-9607-c16f-6452-c5089a2c151d/mzaf_11929008886584271683.plus.aac.p.m4a",
+          "sha256": "ca6e92d9c10899931c018bcaf073054b727847e1ee162629688ccd21c171cdf2",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.008617,
+            "pcmBytes": 5297616
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.032414613660554,
+          "checkedAt": "2026-12-15T00:59:45.604Z",
+          "recordingId": "apple_music:377693415",
+          "artist": "Maxx",
+          "song": "Get a Way",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/c1/2e/7fc12e12-9607-c16f-6452-c5089a2c151d/mzaf_11929008886584271683.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "457fd3d00704405d4da3b577ed666365bc8cfd0e1b74cc7206f21520e735f836",
+          "approvedInputRecordSha256": "4549bce55cb152627e9f559f383d6fa9d96749b1548bec2ca4ed83811c6f3b1f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Paradisio",
+        "song": "Bailando",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/eb/e5/feebe557-ddf6-832d-59cb-698e7e475f4c/mzaf_10898115182251359596.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/05/6b/5a/056b5acc-7fc8-c179-c5c8-133e002cdd05/cover.jpg/600x600bb.jpg",
+        "release_date": "1996-08-20",
+        "duration_sec": "229.254",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/bailando/383840415?i=383840422&uo=4",
+        "recording_id": "apple_music:383840422",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Paradisio",
+        "song": "Bailando",
+        "recordingUrl": "https://music.apple.com/us/album/bailando/383840415?i=383840422&uo=4",
+        "recordingId": "apple_music:383840422",
+        "provider": "apple_music",
+        "appleTrackId": "383840422",
+        "releaseTitle": "Tarpeia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/eb/e5/feebe557-ddf6-832d-59cb-698e7e475f4c/mzaf_10898115182251359596.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Bailando",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "383840415",
+        "appleArtistId": "189758739",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bailando/383840415",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paradisio"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:44.600Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/eb/e5/feebe557-ddf6-832d-59cb-698e7e475f4c/mzaf_10898115182251359596.plus.aac.p.m4a",
+          "sha256": "ea77770a9d748410e7c92d02c22abd252a3daad9f40e3ada8cd38df986a75be1",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.218659227331297,
+          "checkedAt": "2026-12-15T00:59:44.600Z",
+          "recordingId": "apple_music:383840422",
+          "artist": "Paradisio",
+          "song": "Bailando",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/eb/e5/feebe557-ddf6-832d-59cb-698e7e475f4c/mzaf_10898115182251359596.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3cf45d8d188d466e77829344fe50e00ac87bffbc1a4d0f72e0c66feeae16ad13",
+          "approvedInputRecordSha256": "3062a3f54409ff54e8849621963a0a62edccd9860f7dfeafca6e0a56e29191dc"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -394,5 +968,17 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:258635826",
+      "apple_music:276609802",
+      "apple_music:308190658",
+      "apple_music:312765737",
+      "apple_music:364629500",
+      "apple_music:377693415",
+      "apple_music:383840422"
+    ],
+    "verifiedAt": "2026-12-15T00:59:45.604Z"
   }
 }

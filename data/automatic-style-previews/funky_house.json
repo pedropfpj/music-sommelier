@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "funky_house",
-  "checkedAt": "2026-12-13T22:23:00.525Z",
+  "checkedAt": "2026-12-15T01:02:08.689Z",
   "records": [
     {
       "row": {
@@ -450,6 +450,580 @@
           "approvedInputRecordSha256": "756dc878c25242a79b3addcc983da908b0500bc29b01c3d781adc986156102c2"
         }
       }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Grant Nelson",
+        "song": "In the Dark",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/b0/49/9a/b0499a44-3479-1a86-19af-8670dc01cd99/mzaf_71399368859687283.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/fa/6f/37/fa6f379e-fe3e-a940-df1a-9bf7636cd15b/cover_10159734.jpg/600x600bb.jpg",
+        "release_date": "2019-07-10",
+        "duration_sec": "360.242",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-the-dark/1485590354",
+        "source_url": "https://music.apple.com/us/album/in-the-dark/1485590354?i=1485590361&uo=4",
+        "recording_id": "apple_music:1485590361",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Grant Nelson",
+        "song": "In the Dark",
+        "recordingUrl": "https://music.apple.com/us/album/in-the-dark/1485590354?i=1485590361&uo=4",
+        "recordingId": "apple_music:1485590361",
+        "provider": "apple_music",
+        "appleTrackId": "1485590361",
+        "releaseTitle": "Funky House Party",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/b0/49/9a/b0499a44-3479-1a86-19af-8670dc01cd99/mzaf_71399368859687283.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-the-dark/1485590354",
+        "evidenceLabel": "Apple Music release: Funky House Party",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1485590354",
+        "appleArtistId": "21137333",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/in-the-dark/1485590354",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Grant Nelson"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:01.536Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/b0/49/9a/b0499a44-3479-1a86-19af-8670dc01cd99/mzaf_71399368859687283.plus.aac.p.m4a",
+          "sha256": "2fae45c99afa6777ac19fe588e5a9058719ff4942bc34569d2d1bad31674867a",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.220169987001779,
+          "checkedAt": "2026-12-15T00:56:01.536Z",
+          "recordingId": "apple_music:1485590361",
+          "artist": "Grant Nelson",
+          "song": "In the Dark",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/b0/49/9a/b0499a44-3479-1a86-19af-8670dc01cd99/mzaf_71399368859687283.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e96a3f82a76041b3919d80559901bc078d0a8798e319b43cb5cfd3ef12ffcd80",
+          "approvedInputRecordSha256": "b313bacd49405b51bb327ef27f01c117b37289781da043b814a919c7c40c3fa4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Geoff Wilkinson",
+        "song": "Fiesta Brasilia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/5a/96/f25a9666-e914-bf46-30b5-d7bc1f172780/mzaf_3763966282734071737.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bd/e6/13/bde61340-60e1-0e9f-88b2-77963a6d5639/5055312812259.jpg/600x600bb.jpg",
+        "release_date": "2013-04-01",
+        "duration_sec": "205.887",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/fiesta-brasilia/889215290",
+        "source_url": "https://music.apple.com/us/album/fiesta-brasilia/889215290?i=889215592&uo=4",
+        "recording_id": "apple_music:889215592",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Geoff Wilkinson",
+        "song": "Fiesta Brasilia",
+        "recordingUrl": "https://music.apple.com/us/album/fiesta-brasilia/889215290?i=889215592&uo=4",
+        "recordingId": "apple_music:889215592",
+        "provider": "apple_music",
+        "appleTrackId": "889215592",
+        "releaseTitle": "Funky House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/5a/96/f25a9666-e914-bf46-30b5-d7bc1f172780/mzaf_3763966282734071737.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/fiesta-brasilia/889215290",
+        "evidenceLabel": "Apple Music · Funky House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "889215290",
+        "appleArtistId": "193501851",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/fiesta-brasilia/889215290",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Geoff Wilkinson"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:33.034Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/5a/96/f25a9666-e914-bf46-30b5-d7bc1f172780/mzaf_3763966282734071737.plus.aac.p.m4a",
+          "sha256": "01d0621cfe381b759f643f423136977775583e67598cc1b4a45105f2249eab8d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1668582636645297,
+          "checkedAt": "2026-12-15T00:58:33.034Z",
+          "recordingId": "apple_music:889215592",
+          "artist": "Geoff Wilkinson",
+          "song": "Fiesta Brasilia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/5a/96/f25a9666-e914-bf46-30b5-d7bc1f172780/mzaf_3763966282734071737.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c1d0556c93e919ec416f857ca0e7506bc9830f431fd409df2918208d9b00bca",
+          "approvedInputRecordSha256": "736df661dc778da10e4ced0a6855b34d7d95ac35404d284c12d3169c9485133a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Guillaume Emile Jambel",
+        "song": "Pay It Forward",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1a/cb/da/1acbda3c-659c-0ce0-4442-7c66b5b15110/mzaf_2353803360982577318.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bd/e6/13/bde61340-60e1-0e9f-88b2-77963a6d5639/5055312812259.jpg/600x600bb.jpg",
+        "release_date": "2013-04-01",
+        "duration_sec": "215.018",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pay-it-forward/889215290",
+        "source_url": "https://music.apple.com/us/album/pay-it-forward/889215290?i=889217385&uo=4",
+        "recording_id": "apple_music:889217385",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Guillaume Emile Jambel",
+        "song": "Pay It Forward",
+        "recordingUrl": "https://music.apple.com/us/album/pay-it-forward/889215290?i=889217385&uo=4",
+        "recordingId": "apple_music:889217385",
+        "provider": "apple_music",
+        "appleTrackId": "889217385",
+        "releaseTitle": "Funky House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1a/cb/da/1acbda3c-659c-0ce0-4442-7c66b5b15110/mzaf_2353803360982577318.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pay-it-forward/889215290",
+        "evidenceLabel": "Apple Music · Funky House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "889215290",
+        "appleArtistId": "564315663",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pay-it-forward/889215290",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Guillaume Emile Jambel"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:33.673Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1a/cb/da/1acbda3c-659c-0ce0-4442-7c66b5b15110/mzaf_2353803360982577318.plus.aac.p.m4a",
+          "sha256": "2d62be5f839ce1d86e1d515488be5fc583dc6b3681ee45bd8e123ede836bd0e5",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1232076529975554,
+          "checkedAt": "2026-12-15T00:58:33.673Z",
+          "recordingId": "apple_music:889217385",
+          "artist": "Guillaume Emile Jambel",
+          "song": "Pay It Forward",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1a/cb/da/1acbda3c-659c-0ce0-4442-7c66b5b15110/mzaf_2353803360982577318.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df91b485bfcd507e3d72a89a7ac3650241c71b0120425db48066cf62129b9176",
+          "approvedInputRecordSha256": "4b0f4d080bcf9a9151f5deef6da931d4bcd80d22fcc943c954683d17ea471d08"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Villatic",
+        "song": "Disco",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/26/02/b8/2602b810-3a8f-dfbb-cab5-1bfdc7ae5a1c/mzaf_8179837329639174243.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f1/c8/aa/f1c8aaa2-b917-d4c2-ab32-e58aeddd38bd/4631165376257.jpg/600x600bb.jpg",
+        "release_date": "2024-03-01",
+        "duration_sec": "103.304",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/disco/1732733066",
+        "source_url": "https://music.apple.com/us/album/disco/1732733066?i=1732733071&uo=4",
+        "recording_id": "apple_music:1732733071",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Villatic",
+        "song": "Disco",
+        "recordingUrl": "https://music.apple.com/us/album/disco/1732733066?i=1732733071&uo=4",
+        "recordingId": "apple_music:1732733071",
+        "provider": "apple_music",
+        "appleTrackId": "1732733071",
+        "releaseTitle": "Funky House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/26/02/b8/2602b810-3a8f-dfbb-cab5-1bfdc7ae5a1c/mzaf_8179837329639174243.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/disco/1732733066",
+        "evidenceLabel": "Apple Music · Funky House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732733066",
+        "appleArtistId": "1500281173",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/disco/1732733066",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Villatic"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:40.032Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/26/02/b8/2602b810-3a8f-dfbb-cab5-1bfdc7ae5a1c/mzaf_8179837329639174243.plus.aac.p.m4a",
+          "sha256": "f16482f5e57d2fdbfb3846a8e42222a1862f9b1dafe2927a2d49ac27215977c5",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.013991,
+            "pcmBytes": 5298564
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2457486496691628,
+          "checkedAt": "2026-12-15T00:58:40.032Z",
+          "recordingId": "apple_music:1732733071",
+          "artist": "Villatic",
+          "song": "Disco",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/26/02/b8/2602b810-3a8f-dfbb-cab5-1bfdc7ae5a1c/mzaf_8179837329639174243.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "43d3191a3a571e9b1bb37c6f8eace993af177d8f414a7c6e53965fd6fa4c93c2",
+          "approvedInputRecordSha256": "822bc693c4d69f87a924c2292533918abffc2c48c62e926ad80e13a6d70a7894"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Trevor Duncan, Dylan Barnes, Robert Davy & Lorraine Priscilla Cato",
+        "song": "Take Me Save Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/09/94/d8/0994d8f0-c4bf-aee7-a406-27179808bf24/mzaf_14043892194765862578.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bd/e6/13/bde61340-60e1-0e9f-88b2-77963a6d5639/5055312812259.jpg/600x600bb.jpg",
+        "release_date": "2013-04-01",
+        "duration_sec": "213.877",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/take-me-save-me/889215290",
+        "source_url": "https://music.apple.com/us/album/take-me-save-me/889215290?i=889215564&uo=4",
+        "recording_id": "apple_music:889215564",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Trevor Duncan, Dylan Barnes, Robert Davy & Lorraine Priscilla Cato",
+        "song": "Take Me Save Me",
+        "recordingUrl": "https://music.apple.com/us/album/take-me-save-me/889215290?i=889215564&uo=4",
+        "recordingId": "apple_music:889215564",
+        "provider": "apple_music",
+        "appleTrackId": "889215564",
+        "releaseTitle": "Funky House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/09/94/d8/0994d8f0-c4bf-aee7-a406-27179808bf24/mzaf_14043892194765862578.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/take-me-save-me/889215290",
+        "evidenceLabel": "Apple Music · Funky House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "889215290",
+        "appleArtistId": "23949162",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/take-me-save-me/889215290",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Trevor Duncan, Dylan Barnes, Robert Davy & Lorraine Priscilla Cato"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:58:43.888Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/09/94/d8/0994d8f0-c4bf-aee7-a406-27179808bf24/mzaf_14043892194765862578.plus.aac.p.m4a",
+          "sha256": "8868e40e6fdfd2dec94edee9befb4bf76698143d0b98af19d22b26a5484bbb0a",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.245686849999768,
+          "checkedAt": "2026-12-15T00:58:43.888Z",
+          "recordingId": "apple_music:889215564",
+          "artist": "Trevor Duncan, Dylan Barnes, Robert Davy & Lorraine Priscilla Cato",
+          "song": "Take Me Save Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/09/94/d8/0994d8f0-c4bf-aee7-a406-27179808bf24/mzaf_14043892194765862578.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dea5cad8d25febf362e89c76c4aec1a0c942e2904dc7133024a19b468e346202",
+          "approvedInputRecordSha256": "0f92371cf597dd54572ad3d1fcf4d120d309200eb59c53351976856f9c1270a4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "BETRUE",
+        "song": "White Point",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ba/0a/63/ba0a63aa-71bd-3a7c-02ba-cc117bc63bb3/mzaf_4052727578955765630.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/11/57/85/115785b9-9c75-8022-da8f-f09332fa848d/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-01-07",
+        "duration_sec": "336.0",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/white-point/1445376995",
+        "source_url": "https://music.apple.com/us/album/white-point/1445376995?i=1445376998&uo=4",
+        "recording_id": "apple_music:1445376998",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "BETRUE",
+        "song": "White Point",
+        "recordingUrl": "https://music.apple.com/us/album/white-point/1445376995?i=1445376998&uo=4",
+        "recordingId": "apple_music:1445376998",
+        "provider": "apple_music",
+        "appleTrackId": "1445376998",
+        "releaseTitle": "Funky House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ba/0a/63/ba0a63aa-71bd-3a7c-02ba-cc117bc63bb3/mzaf_4052727578955765630.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/white-point/1445376995",
+        "evidenceLabel": "Apple Music · Funky House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1445376995",
+        "appleArtistId": "938164110",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/white-point/1445376995",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BETRUE"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:04.549Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ba/0a/63/ba0a63aa-71bd-3a7c-02ba-cc117bc63bb3/mzaf_4052727578955765630.plus.aac.p.m4a",
+          "sha256": "be5baf305cd4b3f1255d95c6ba0a7fd5f59fe82667432545a6752689f9c1df89",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2193170983358046,
+          "checkedAt": "2026-12-15T01:02:04.549Z",
+          "recordingId": "apple_music:1445376998",
+          "artist": "BETRUE",
+          "song": "White Point",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ba/0a/63/ba0a63aa-71bd-3a7c-02ba-cc117bc63bb3/mzaf_4052727578955765630.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2dc92fc683ce48c95a7e36737e2141735f235be56039994a601293a6855acbd6",
+          "approvedInputRecordSha256": "cb5b6ec08268f0d47b4fa5bb3a13689fed5657910afa5e1e28176d778eefbf12"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Adri Block",
+        "song": "Turn the Music Louder",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6e/f3/3e/6ef33e38-c08e-e938-0c92-f8eaa8beb91a/mzaf_2985556735870193408.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/30/69/be/3069be24-c491-d9dd-0ee2-65c710c50378/4065328139319.png/600x600bb.jpg",
+        "release_date": "2020-09-25",
+        "duration_sec": "284.16",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/turn-the-music-louder/1653072466",
+        "source_url": "https://music.apple.com/us/album/turn-the-music-louder/1653072466?i=1653072467&uo=4",
+        "recording_id": "apple_music:1653072467",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Adri Block",
+        "song": "Turn the Music Louder",
+        "recordingUrl": "https://music.apple.com/us/album/turn-the-music-louder/1653072466?i=1653072467&uo=4",
+        "recordingId": "apple_music:1653072467",
+        "provider": "apple_music",
+        "appleTrackId": "1653072467",
+        "releaseTitle": "Fresh Funky House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6e/f3/3e/6ef33e38-c08e-e938-0c92-f8eaa8beb91a/mzaf_2985556735870193408.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/turn-the-music-louder/1653072466",
+        "evidenceLabel": "Apple Music · Fresh Funky House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1653072466",
+        "appleArtistId": "437609906",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/turn-the-music-louder/1653072466",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Adri Block"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:08.689Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6e/f3/3e/6ef33e38-c08e-e938-0c92-f8eaa8beb91a/mzaf_2985556735870193408.plus.aac.p.m4a",
+          "sha256": "b8c03ff8859c4007ca670d3fb4cd6866db8bc97e329fdd595e74a0472eb61774",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0986704203320823,
+          "checkedAt": "2026-12-15T01:02:08.689Z",
+          "recordingId": "apple_music:1653072467",
+          "artist": "Adri Block",
+          "song": "Turn the Music Louder",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6e/f3/3e/6ef33e38-c08e-e938-0c92-f8eaa8beb91a/mzaf_2985556735870193408.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "28be89d12dda42053b37303d43ba6f6183800204262f72dc123bfd5010d8ffcd",
+          "approvedInputRecordSha256": "eaae6890fd8524272cd62b0c7597ab61d2f443530829a32a2a60cf6ff55dab83"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -515,5 +1089,17 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1485590361",
+      "apple_music:889215592",
+      "apple_music:889217385",
+      "apple_music:1732733071",
+      "apple_music:889215564",
+      "apple_music:1445376998",
+      "apple_music:1653072467"
+    ],
+    "verifiedAt": "2026-12-15T01:02:08.689Z"
   }
 }

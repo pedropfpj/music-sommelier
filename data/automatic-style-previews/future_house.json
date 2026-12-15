@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "future_house",
-  "checkedAt": "2026-12-13T22:22:25.546Z",
+  "checkedAt": "2026-12-15T01:03:14.453Z",
   "records": [
     {
       "row": {
@@ -460,6 +460,580 @@
           "approvedInputRecordSha256": "77485d9f0edd54cac1ca597cefd16c78c01da07e7b92943a9e6875f78dc29d7e"
         }
       }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "ANOTR",
+        "song": "Wrong Beat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/80/fc/c5/80fcc5d4-3c1d-8cc5-2f7f-8ce437fd5446/mzaf_11279538618080666733.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/5a/54/ac/5a54ac67-c722-e059-7119-8a48fe7e6a3f/8718522099496.png/600x600bb.jpg",
+        "release_date": "2016-07-01",
+        "duration_sec": "247.2",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/wrong-beat/1123079476",
+        "source_url": "https://music.apple.com/gb/album/wrong-beat/1123079476?i=1123079638&uo=4",
+        "recording_id": "apple_music:1123079638",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "ANOTR",
+        "song": "Wrong Beat",
+        "recordingUrl": "https://music.apple.com/gb/album/wrong-beat/1123079476?i=1123079638&uo=4",
+        "recordingId": "apple_music:1123079638",
+        "provider": "apple_music",
+        "appleTrackId": "1123079638",
+        "releaseTitle": "Future House 2016-03 - Armada Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/80/fc/c5/80fcc5d4-3c1d-8cc5-2f7f-8ce437fd5446/mzaf_11279538618080666733.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/wrong-beat/1123079476",
+        "evidenceLabel": "Apple Music release: Future House 2016-03 - Armada Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1123079476",
+        "appleArtistId": "1037517622",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/wrong-beat/1123079476",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ANOTR"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:55:42.485Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/80/fc/c5/80fcc5d4-3c1d-8cc5-2f7f-8ce437fd5446/mzaf_11279538618080666733.plus.aac.p.m4a",
+          "sha256": "8ed497214579384aeb77a40e346fd2bb53dbd15d58e7529d41c1aa0e15a397f3",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.196019348998391,
+          "checkedAt": "2026-12-15T00:55:42.485Z",
+          "recordingId": "apple_music:1123079638",
+          "artist": "ANOTR",
+          "song": "Wrong Beat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/80/fc/c5/80fcc5d4-3c1d-8cc5-2f7f-8ce437fd5446/mzaf_11279538618080666733.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "505f268e581ee9c6c99645ebaf710bc882041f4c83d2f84040929f70fee94227",
+          "approvedInputRecordSha256": "37e8ff7836c449591d56ab6d2acef7ece9e8bef77d70454a83286e02002a947f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "DJ Zinc",
+        "song": "Feel the Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/fd/6f/5bfd6fc1-b2d4-3c60-f113-7740d6a2e0e5/mzaf_3622816414781528541.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/c9/c6/c1c9c6a9-ee7d-e8ca-0bd4-346fa9580bbd/8718522128103.png/600x600bb.jpg",
+        "release_date": "2017-01-20",
+        "duration_sec": "132.969",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/feel-the-love/1194970389",
+        "source_url": "https://music.apple.com/gb/album/feel-the-love/1194970389?i=1194970973&uo=4",
+        "recording_id": "apple_music:1194970973",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "DJ Zinc",
+        "song": "Feel the Love",
+        "recordingUrl": "https://music.apple.com/gb/album/feel-the-love/1194970389?i=1194970973&uo=4",
+        "recordingId": "apple_music:1194970973",
+        "provider": "apple_music",
+        "appleTrackId": "1194970973",
+        "releaseTitle": "Future House 2017-01 - Armada Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/fd/6f/5bfd6fc1-b2d4-3c60-f113-7740d6a2e0e5/mzaf_3622816414781528541.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/feel-the-love/1194970389",
+        "evidenceLabel": "Apple Music release: Future House 2017-01 - Armada Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1194970389",
+        "appleArtistId": "129531220",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/feel-the-love/1194970389",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Zinc"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:55:45.031Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/fd/6f/5bfd6fc1-b2d4-3c60-f113-7740d6a2e0e5/mzaf_3622816414781528541.plus.aac.p.m4a",
+          "sha256": "a425e9ced2c8434bafb2864a077f0409a8652cdb0a8b6a1c0221cb91c1bbafe7",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1845553513331692,
+          "checkedAt": "2026-12-15T00:55:45.031Z",
+          "recordingId": "apple_music:1194970973",
+          "artist": "DJ Zinc",
+          "song": "Feel the Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/fd/6f/5bfd6fc1-b2d4-3c60-f113-7740d6a2e0e5/mzaf_3622816414781528541.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "adc4a2aed0b03111a626dd7229a6e8b024b52cef2c70bd781c8be0a0d7f7e8b6",
+          "approvedInputRecordSha256": "06f84580ce0e7b95ad3742bd2e7e6cfcbadad557f78e9a0381f0007bdb96cb1f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Funklow.",
+        "song": "Don't Fake the Funk.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/88/3e/d9883e8f-e103-a125-194f-6fd246af3059/mzaf_14311215269121644071.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/5a/54/ac/5a54ac67-c722-e059-7119-8a48fe7e6a3f/8718522099496.png/600x600bb.jpg",
+        "release_date": "2016-07-01",
+        "duration_sec": "234.22",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dont-fake-the-funk/1123079476",
+        "source_url": "https://music.apple.com/us/album/dont-fake-the-funk/1123079476?i=1123079606&uo=4",
+        "recording_id": "apple_music:1123079606",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Funklow.",
+        "song": "Don't Fake the Funk.",
+        "recordingUrl": "https://music.apple.com/us/album/dont-fake-the-funk/1123079476?i=1123079606&uo=4",
+        "recordingId": "apple_music:1123079606",
+        "provider": "apple_music",
+        "appleTrackId": "1123079606",
+        "releaseTitle": "Future House 2016-03 - Armada Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/88/3e/d9883e8f-e103-a125-194f-6fd246af3059/mzaf_14311215269121644071.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dont-fake-the-funk/1123079476",
+        "evidenceLabel": "Apple Music · Future House 2016-03 - Armada Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1123079476",
+        "appleArtistId": "1078266633",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/dont-fake-the-funk/1123079476",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Funklow."
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:01.167Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/88/3e/d9883e8f-e103-a125-194f-6fd246af3059/mzaf_14311215269121644071.plus.aac.p.m4a",
+          "sha256": "977aa66d2b728fa68303857b843749bd79297dce67781e98242b7bdfc4bf1aac",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0000697983347435,
+          "checkedAt": "2026-12-15T01:02:01.167Z",
+          "recordingId": "apple_music:1123079606",
+          "artist": "Funklow.",
+          "song": "Don't Fake the Funk.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/88/3e/d9883e8f-e103-a125-194f-6fd246af3059/mzaf_14311215269121644071.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4482a7926f969f931f6ab767973d3b34c39c2df982b3291736e9de069c0a9767",
+          "approvedInputRecordSha256": "eff4929f457087de863706d81096152b41624db079da4c598544fa224c45d684"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Mike La Funk",
+        "song": "Going On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b6/e1/51/b6e15175-cc9e-7f59-e7d1-bc309556bb64/mzaf_18356336370662484153.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/c9/c6/c1c9c6a9-ee7d-e8ca-0bd4-346fa9580bbd/8718522128103.png/600x600bb.jpg",
+        "release_date": "2016-11-04",
+        "duration_sec": "189.003",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/going-on/1194970389",
+        "source_url": "https://music.apple.com/us/album/going-on/1194970389?i=1194970998&uo=4",
+        "recording_id": "apple_music:1194970998",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Mike La Funk",
+        "song": "Going On",
+        "recordingUrl": "https://music.apple.com/us/album/going-on/1194970389?i=1194970998&uo=4",
+        "recordingId": "apple_music:1194970998",
+        "provider": "apple_music",
+        "appleTrackId": "1194970998",
+        "releaseTitle": "Future House 2017-01 - Armada Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b6/e1/51/b6e15175-cc9e-7f59-e7d1-bc309556bb64/mzaf_18356336370662484153.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/going-on/1194970389",
+        "evidenceLabel": "Apple Music · Future House 2017-01 - Armada Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1194970389",
+        "appleArtistId": "562606075",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/going-on/1194970389",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mike La Funk"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:02.651Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b6/e1/51/b6e15175-cc9e-7f59-e7d1-bc309556bb64/mzaf_18356336370662484153.plus.aac.p.m4a",
+          "sha256": "e4c547a2f1e2c57297cd86f4231a0bb01af563278d262b8d3a48184aa8d5577e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1180837123346015,
+          "checkedAt": "2026-12-15T01:02:02.651Z",
+          "recordingId": "apple_music:1194970998",
+          "artist": "Mike La Funk",
+          "song": "Going On",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b6/e1/51/b6e15175-cc9e-7f59-e7d1-bc309556bb64/mzaf_18356336370662484153.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4ecfeaf39c1fc3b74558ef1fdd81ffaab989346dced868d19bf98e008be9a89",
+          "approvedInputRecordSha256": "6fadb4df3a363ca821e53540eabaab4cb2cbbc0ba37cb8fcfd431863f67947dc"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Sartek & Gregori Hawk",
+        "song": "I'm Trippin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/80/5d/c0805d37-4efc-7899-b039-36898d39d981/mzaf_11735653273829737967.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/ac/db/ae/acdbaea3-ceaa-7b8e-56bd-4b10effcc188/8718522091094.png/600x600bb.jpg",
+        "release_date": "2016-02-15",
+        "duration_sec": "175.238",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/im-trippin/1090453236",
+        "source_url": "https://music.apple.com/us/album/im-trippin/1090453236?i=1090453445&uo=4",
+        "recording_id": "apple_music:1090453445",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Sartek & Gregori Hawk",
+        "song": "I'm Trippin",
+        "recordingUrl": "https://music.apple.com/us/album/im-trippin/1090453236?i=1090453445&uo=4",
+        "recordingId": "apple_music:1090453445",
+        "provider": "apple_music",
+        "appleTrackId": "1090453445",
+        "releaseTitle": "Future House 2016-01 - Armada Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/80/5d/c0805d37-4efc-7899-b039-36898d39d981/mzaf_11735653273829737967.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/im-trippin/1090453236",
+        "evidenceLabel": "Apple Music · Future House 2016-01 - Armada Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1090453236",
+        "appleArtistId": "382042288",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/im-trippin/1090453236",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sartek & Gregori Hawk"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:14.867Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/80/5d/c0805d37-4efc-7899-b039-36898d39d981/mzaf_11735653273829737967.plus.aac.p.m4a",
+          "sha256": "f5ad2597322452503ce7a3f9dc311027b4abca1285d7aa69ba41d303d3253970",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2185184210014812,
+          "checkedAt": "2026-12-15T01:02:14.867Z",
+          "recordingId": "apple_music:1090453445",
+          "artist": "Sartek & Gregori Hawk",
+          "song": "I'm Trippin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/80/5d/c0805d37-4efc-7899-b039-36898d39d981/mzaf_11735653273829737967.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "27c9a5ed1dcd9ae41257a88b135ad3ba518b4850caefcf325f57a1ae040483ee",
+          "approvedInputRecordSha256": "93752f9237c382b27e1d31b3981bfc0f4320c5f3b4554051506fe017aa86eb06"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Roulsen & East & Young",
+        "song": "Summer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2a/8e/db/2a8edbbf-a520-7926-e989-37bf9ceb1efa/mzaf_10958421362537355113.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/c9/c6/c1c9c6a9-ee7d-e8ca-0bd4-346fa9580bbd/8718522128103.png/600x600bb.jpg",
+        "release_date": "2016-09-29",
+        "duration_sec": "192.107",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/summer/1194970389",
+        "source_url": "https://music.apple.com/us/album/summer/1194970389?i=1194970969&uo=4",
+        "recording_id": "apple_music:1194970969",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Roulsen & East & Young",
+        "song": "Summer",
+        "recordingUrl": "https://music.apple.com/us/album/summer/1194970389?i=1194970969&uo=4",
+        "recordingId": "apple_music:1194970969",
+        "provider": "apple_music",
+        "appleTrackId": "1194970969",
+        "releaseTitle": "Future House 2017-01 - Armada Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2a/8e/db/2a8edbbf-a520-7926-e989-37bf9ceb1efa/mzaf_10958421362537355113.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/summer/1194970389",
+        "evidenceLabel": "Apple Music · Future House 2017-01 - Armada Music",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1194970389",
+        "appleArtistId": "1081632924",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/summer/1194970389",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Roulsen & East & Young"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:15.269Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2a/8e/db/2a8edbbf-a520-7926-e989-37bf9ceb1efa/mzaf_10958421362537355113.plus.aac.p.m4a",
+          "sha256": "02ffe64786c785c8bbdc1814299aae22859bddd8e307b515e3a58fc05da84170",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.187180306001404,
+          "checkedAt": "2026-12-15T01:02:15.269Z",
+          "recordingId": "apple_music:1194970969",
+          "artist": "Roulsen & East & Young",
+          "song": "Summer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2a/8e/db/2a8edbbf-a520-7926-e989-37bf9ceb1efa/mzaf_10958421362537355113.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ddac17fd2970e3f30908d2f1e670a137667bba4ef0d947e96637f79727072b19",
+          "approvedInputRecordSha256": "e75518424479c53f134c9090b5c32434af88d31117444fb2913ff77fb0c016fc"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_house",
+        "artist": "Rico Tubbs",
+        "song": "Bassline",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d8/e1/22/d8e1222a-4d94-f315-7c19-7035c7d6b383/mzaf_6636387734731685396.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music91/v4/80/35/44/803544f5-46ed-cb9f-ec5a-4cd3e2b635d8/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-07-29",
+        "duration_sec": "193.5",
+        "artist_genre": "future house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/bassline/1211167031",
+        "source_url": "https://music.apple.com/gb/album/bassline/1211167031?i=1211167171&uo=4",
+        "recording_id": "apple_music:1211167171",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_house",
+        "artist": "Rico Tubbs",
+        "song": "Bassline",
+        "recordingUrl": "https://music.apple.com/gb/album/bassline/1211167031?i=1211167171&uo=4",
+        "recordingId": "apple_music:1211167171",
+        "provider": "apple_music",
+        "appleTrackId": "1211167171",
+        "releaseTitle": "Big House - Future House Edition",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d8/e1/22/d8e1222a-4d94-f315-7c19-7035c7d6b383/mzaf_6636387734731685396.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/bassline/1211167031",
+        "evidenceLabel": "Apple Music · Big House - Future House Edition",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1211167031",
+        "appleArtistId": "140641904",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/bassline/1211167031",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rico Tubbs"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:14.453Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d8/e1/22/d8e1222a-4d94-f315-7c19-7035c7d6b383/mzaf_6636387734731685396.plus.aac.p.m4a",
+          "sha256": "f5f862ba5d7dfe90ef4b9bc5bf08824b02f31033c64562ae9cadd1a6e9d0708e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1426484213315993,
+          "checkedAt": "2026-12-15T01:03:14.453Z",
+          "recordingId": "apple_music:1211167171",
+          "artist": "Rico Tubbs",
+          "song": "Bassline",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d8/e1/22/d8e1222a-4d94-f315-7c19-7035c7d6b383/mzaf_6636387734731685396.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cb2cc6781c8f28e14cdaba23a6bf67f0747ada3f298d942da6f5e91189e95f67",
+          "approvedInputRecordSha256": "8a0c6d2be5b275083e4a04a84ed7b9dc9ffc4a4615978dbeac1e3c9229e76345"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -526,5 +1100,17 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1123079638",
+      "apple_music:1194970973",
+      "apple_music:1123079606",
+      "apple_music:1194970998",
+      "apple_music:1090453445",
+      "apple_music:1194970969",
+      "apple_music:1211167171"
+    ],
+    "verifiedAt": "2026-12-15T01:03:14.453Z"
   }
 }

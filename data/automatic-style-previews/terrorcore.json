@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "terrorcore",
-  "checkedAt": "2026-12-13T22:20:53.979Z",
+  "checkedAt": "2026-12-15T01:03:05.107Z",
   "records": [
     {
       "row": {
@@ -412,6 +412,498 @@
           "approvedInputRecordSha256": "2c1ec3d155fea51475256ef3b7470c1a515b62dc3c6fda165599e51941f5de40"
         }
       }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Hypervuur",
+        "song": "Industrial Death Terrorcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3b/fa/f3/3bfaf3f4-c0b1-0406-11a3-461daa76e7ec/mzaf_14962974408524597654.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/44/ce/98/44ce9857-d217-dfc6-1ce5-6a233ceb8022/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-08-12",
+        "duration_sec": "199.592",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400",
+        "source_url": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400?i=1622331402&uo=4",
+        "recording_id": "apple_music:1622331402",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Hypervuur",
+        "song": "Industrial Death Terrorcore",
+        "recordingUrl": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400?i=1622331402&uo=4",
+        "recordingId": "apple_music:1622331402",
+        "provider": "apple_music",
+        "appleTrackId": "1622331402",
+        "releaseTitle": "Industrial Death Terrorcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3b/fa/f3/3bfaf3f4-c0b1-0406-11a3-461daa76e7ec/mzaf_14962974408524597654.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400",
+        "evidenceLabel": "Apple Music · Industrial Death Terrorcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1622331400",
+        "appleArtistId": "1621894250",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/industrial-death-terrorcore/1622331400",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hypervuur"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:45.253Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3b/fa/f3/3bfaf3f4-c0b1-0406-11a3-461daa76e7ec/mzaf_14962974408524597654.plus.aac.p.m4a",
+          "sha256": "fb30908192aaa89e1a8b891a5096e0219f6fa7291071ebe8069ed63cc25f984c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1267736856639385,
+          "checkedAt": "2026-12-15T01:02:45.253Z",
+          "recordingId": "apple_music:1622331402",
+          "artist": "Hypervuur",
+          "song": "Industrial Death Terrorcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3b/fa/f3/3bfaf3f4-c0b1-0406-11a3-461daa76e7ec/mzaf_14962974408524597654.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ddc411a84f262d5e70d31a53b31273304916cf2368272c4b01938d2c7cbba056",
+          "approvedInputRecordSha256": "d8178b18a5bf418addaf19c89b923725558e9d1eda358f23972531aada4fb2a7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Fixxxer Acid",
+        "song": "Angel Terrorcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/02/fb/8e/02fb8eca-26ea-d7c0-1045-a9eb48dd100a/mzaf_12141507860505875288.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/da/98/d7/da98d7e2-3ff6-fae5-78ce-c6c55ad47ca8/cover_10277160.jpg/600x600bb.jpg",
+        "release_date": "2022-09-09",
+        "duration_sec": "152.0",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/angel-terrorcore/1683017393",
+        "source_url": "https://music.apple.com/us/album/angel-terrorcore/1683017393?i=1683017396&uo=4",
+        "recording_id": "apple_music:1683017396",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Fixxxer Acid",
+        "song": "Angel Terrorcore",
+        "recordingUrl": "https://music.apple.com/us/album/angel-terrorcore/1683017393?i=1683017396&uo=4",
+        "recordingId": "apple_music:1683017396",
+        "provider": "apple_music",
+        "appleTrackId": "1683017396",
+        "releaseTitle": "Oldest Acidcore & Terrorcore Collection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/02/fb/8e/02fb8eca-26ea-d7c0-1045-a9eb48dd100a/mzaf_12141507860505875288.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/angel-terrorcore/1683017393",
+        "evidenceLabel": "Apple Music · Oldest Acidcore & Terrorcore Collection",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1683017393",
+        "appleArtistId": "1244676446",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/angel-terrorcore/1683017393",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fixxxer Acid"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:44.054Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/02/fb/8e/02fb8eca-26ea-d7c0-1045-a9eb48dd100a/mzaf_12141507860505875288.plus.aac.p.m4a",
+          "sha256": "2aafad911238126b8a8a5ea077b92edea9e123482797e07f4e2fa77f40546e14",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2214080363376403,
+          "checkedAt": "2026-12-15T01:02:44.054Z",
+          "recordingId": "apple_music:1683017396",
+          "artist": "Fixxxer Acid",
+          "song": "Angel Terrorcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/02/fb/8e/02fb8eca-26ea-d7c0-1045-a9eb48dd100a/mzaf_12141507860505875288.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "93e4c07247751378f89536bb0e524f78f9a2362cb7bb9151aea641bece11d129",
+          "approvedInputRecordSha256": "b45fabefffd43ca79a853959886563705b374c7efd470c0b333fb5d5e370f7b1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "riotnoise",
+        "song": "SCORPION (Terrorcore Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/69/38/8d693893-fea3-f3e7-50b0-ed64f487a580/mzaf_4119194687290033423.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/3f/63/ad3f631b-7c6c-64b9-798a-55926dd1deed/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-11-20",
+        "duration_sec": "167.385",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scorpion-terrorcore-version/1779614648",
+        "source_url": "https://music.apple.com/us/album/scorpion-terrorcore-version/1779614648?i=1779614649&uo=4",
+        "recording_id": "apple_music:1779614649",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "riotnoise",
+        "song": "SCORPION (Terrorcore Version)",
+        "recordingUrl": "https://music.apple.com/us/album/scorpion-terrorcore-version/1779614648?i=1779614649&uo=4",
+        "recordingId": "apple_music:1779614649",
+        "provider": "apple_music",
+        "appleTrackId": "1779614649",
+        "releaseTitle": "SCORPION (Terrorcore Version) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/69/38/8d693893-fea3-f3e7-50b0-ed64f487a580/mzaf_4119194687290033423.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scorpion-terrorcore-version/1779614648",
+        "evidenceLabel": "Apple Music · SCORPION (Terrorcore Version) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1779614648",
+        "appleArtistId": "1715180869",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/scorpion-terrorcore-version/1779614648",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "riotnoise"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:52.982Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/69/38/8d693893-fea3-f3e7-50b0-ed64f487a580/mzaf_4119194687290033423.plus.aac.p.m4a",
+          "sha256": "efc54e97b670e4192c959c5562afee35b578ddc279d72627e2ccb5f123a2dcce",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.001995,
+            "pcmBytes": 5296448
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.186287806000924,
+          "checkedAt": "2026-12-15T01:02:52.982Z",
+          "recordingId": "apple_music:1779614649",
+          "artist": "riotnoise",
+          "song": "SCORPION (Terrorcore Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/69/38/8d693893-fea3-f3e7-50b0-ed64f487a580/mzaf_4119194687290033423.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ecb76e1fb2e4bb004de8b7a37a6b1bf2332087cd9139bc4dc59fa96b2eacf25",
+          "approvedInputRecordSha256": "b5c97c00669b41036497306758f062fbf3311a168c2316e17649551fc981a997"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "DTS 037",
+        "song": "In the Hall of the Mountain King (Terrorcore Remake)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/55/16/df551617-018b-0148-da2a-76e1ded3e442/mzaf_9970650762351712269.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/0b/ae/670bae62-7e09-2557-1b9d-1f0345391d82/859799623910_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-01-24",
+        "duration_sec": "129.905",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-the-hall-of-the-mountain-king-terrorcore-remake/1787847385",
+        "source_url": "https://music.apple.com/us/album/in-the-hall-of-the-mountain-king-terrorcore-remake/1787847385?i=1787847392&uo=4",
+        "recording_id": "apple_music:1787847392",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "DTS 037",
+        "song": "In the Hall of the Mountain King (Terrorcore Remake)",
+        "recordingUrl": "https://music.apple.com/us/album/in-the-hall-of-the-mountain-king-terrorcore-remake/1787847385?i=1787847392&uo=4",
+        "recordingId": "apple_music:1787847392",
+        "provider": "apple_music",
+        "appleTrackId": "1787847392",
+        "releaseTitle": "In the Hall of the Mountain King (Terrorcore Remake) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/55/16/df551617-018b-0148-da2a-76e1ded3e442/mzaf_9970650762351712269.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-the-hall-of-the-mountain-king-terrorcore-remake/1787847385",
+        "evidenceLabel": "Apple Music · In the Hall of the Mountain King (Terrorcore Remake) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1787847385",
+        "appleArtistId": "1643775156",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/in-the-hall-of-the-mountain-king-terrorcore-remake/1787847385",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DTS 037"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:54.009Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/55/16/df551617-018b-0148-da2a-76e1ded3e442/mzaf_9970650762351712269.plus.aac.p.m4a",
+          "sha256": "17ec384167a22037e8230f9ae3f9ae1e596222d9cc37715714ea34446eabb601",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.021559706996943,
+          "checkedAt": "2026-12-15T01:02:54.009Z",
+          "recordingId": "apple_music:1787847392",
+          "artist": "DTS 037",
+          "song": "In the Hall of the Mountain King (Terrorcore Remake)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/55/16/df551617-018b-0148-da2a-76e1ded3e442/mzaf_9970650762351712269.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38f9ebdc330ecef23b3f52c7e1a4a932e1684431bb60973149664c84b7906a30",
+          "approvedInputRecordSha256": "a87fa3358b4fc763a7bcb5f988d2593e67ffb4f81222af9acb44c759c3b3da6c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "РэрѕЎ666",
+        "song": "Rebirth of Terrorcore",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/f6/56/19f65630-1d45-a918-7d9c-5893283e4cdf/mzaf_12281572586038219699.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/fe/77/89fe772c-3bce-46cd-d308-ca518e00fd03/5063778312848_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-07-18",
+        "duration_sec": "151.51",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rebirth-of-terrorcore/1825654782",
+        "source_url": "https://music.apple.com/us/album/rebirth-of-terrorcore/1825654782?i=1825654790&uo=4",
+        "recording_id": "apple_music:1825654790",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "РэрѕЎ666",
+        "song": "Rebirth of Terrorcore",
+        "recordingUrl": "https://music.apple.com/us/album/rebirth-of-terrorcore/1825654782?i=1825654790&uo=4",
+        "recordingId": "apple_music:1825654790",
+        "provider": "apple_music",
+        "appleTrackId": "1825654790",
+        "releaseTitle": "Rebirth of Terrorcore - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/f6/56/19f65630-1d45-a918-7d9c-5893283e4cdf/mzaf_12281572586038219699.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rebirth-of-terrorcore/1825654782",
+        "evidenceLabel": "Apple Music · Rebirth of Terrorcore - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1825654782",
+        "appleArtistId": "1580207228",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/rebirth-of-terrorcore/1825654782",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "РэрѕЎ666"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:54.717Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/f6/56/19f65630-1d45-a918-7d9c-5893283e4cdf/mzaf_12281572586038219699.plus.aac.p.m4a",
+          "sha256": "a34ceb7da909be75531e7fec9b208ebd41c4461a8d982f4473be6a113784324b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2159285506694193,
+          "checkedAt": "2026-12-15T01:02:54.717Z",
+          "recordingId": "apple_music:1825654790",
+          "artist": "РэрѕЎ666",
+          "song": "Rebirth of Terrorcore",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/f6/56/19f65630-1d45-a918-7d9c-5893283e4cdf/mzaf_12281572586038219699.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e476dd3b45026e634ea22513e45eea079f91774eef7d68fc4cbdc5560c4deb55",
+          "approvedInputRecordSha256": "9046d5a336c40d10f4bcd4944ead4ad368a7cfc9fb6d9c5300a447ed788dbb69"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "terrorcore",
+        "artist": "Kalki9 & Xiko Terror",
+        "song": "Terrorcore to Watch the Sunset",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/bc/02/15bc02a6-157c-c57a-0ab0-1e3374c0cbc0/mzaf_16357195377445135121.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/f9/06/66f90600-c818-2523-c48e-c2977d32221c/5063778110543_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-06-30",
+        "duration_sec": "165.367",
+        "artist_genre": "terrorcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/terrorcore-to-watch-the-sunset/1822524044",
+        "source_url": "https://music.apple.com/us/album/terrorcore-to-watch-the-sunset/1822524044?i=1822524049&uo=4",
+        "recording_id": "apple_music:1822524049",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "terrorcore",
+        "artist": "Kalki9 & Xiko Terror",
+        "song": "Terrorcore to Watch the Sunset",
+        "recordingUrl": "https://music.apple.com/us/album/terrorcore-to-watch-the-sunset/1822524044?i=1822524049&uo=4",
+        "recordingId": "apple_music:1822524049",
+        "provider": "apple_music",
+        "appleTrackId": "1822524049",
+        "releaseTitle": "Terrorcore to Watch the Sunset - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/bc/02/15bc02a6-157c-c57a-0ab0-1e3374c0cbc0/mzaf_16357195377445135121.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/terrorcore-to-watch-the-sunset/1822524044",
+        "evidenceLabel": "Apple Music · Terrorcore to Watch the Sunset - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1822524044",
+        "appleArtistId": "1493641327",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/terrorcore-to-watch-the-sunset/1822524044",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kalki9 & Xiko Terror"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:05.107Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/bc/02/15bc02a6-157c-c57a-0ab0-1e3374c0cbc0/mzaf_16357195377445135121.plus.aac.p.m4a",
+          "sha256": "1183e2708d544cd94e4e285e23033bed88b5acdd5aa8ce3a09da15a9750dae4f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1948917269996175,
+          "checkedAt": "2026-12-15T01:03:05.107Z",
+          "recordingId": "apple_music:1822524049",
+          "artist": "Kalki9 & Xiko Terror",
+          "song": "Terrorcore to Watch the Sunset",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/bc/02/15bc02a6-157c-c57a-0ab0-1e3374c0cbc0/mzaf_16357195377445135121.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e9de8bd2c225a2b916dd4672665a81804bfad063a36f770603e272d1a8f63b5",
+          "approvedInputRecordSha256": "a29d8614eeefd27fca4912926e1909599ab83529d8c53f6a50fcc24d05402b1c"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -477,5 +969,16 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1622331402",
+      "apple_music:1683017396",
+      "apple_music:1779614649",
+      "apple_music:1787847392",
+      "apple_music:1825654790",
+      "apple_music:1822524049"
+    ],
+    "verifiedAt": "2026-12-15T01:03:05.107Z"
   }
 }

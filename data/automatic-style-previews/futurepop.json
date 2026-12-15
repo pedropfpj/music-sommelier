@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "futurepop",
-  "checkedAt": "2026-12-13T22:27:03.498Z",
+  "checkedAt": "2026-12-15T01:05:38.249Z",
   "records": [
     {
       "row": {
@@ -334,6 +334,662 @@
           "approvedInputRecordSha256": "6862575695e3ae894434bfccd3e3960e115df70da1b6cf757f402e6a18b640e7"
         }
       }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Super Stereo",
+        "song": "Life Passed Me By",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8d/7e/a4/8d7ea489-d05c-91fa-626c-4731c232c1e1/mzaf_13380198960148017128.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/28/5b/d1/mzi.oodljfyp.jpg/600x600bb.jpg",
+        "release_date": "2011-02-01",
+        "duration_sec": "198.853",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/life-passed-me-by/411081411",
+        "source_url": "https://music.apple.com/us/album/life-passed-me-by/411081411?i=411081414&uo=4",
+        "recording_id": "apple_music:411081414",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Super Stereo",
+        "song": "Life Passed Me By",
+        "recordingUrl": "https://music.apple.com/us/album/life-passed-me-by/411081411?i=411081414&uo=4",
+        "recordingId": "apple_music:411081414",
+        "provider": "apple_music",
+        "appleTrackId": "411081414",
+        "releaseTitle": "This Is Futurepop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8d/7e/a4/8d7ea489-d05c-91fa-626c-4731c232c1e1/mzaf_13380198960148017128.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/life-passed-me-by/411081411",
+        "evidenceLabel": "Apple Music · This Is Futurepop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "411081411",
+        "appleArtistId": "380449487",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/life-passed-me-by/411081411",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Super Stereo"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:01.862Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8d/7e/a4/8d7ea489-d05c-91fa-626c-4731c232c1e1/mzaf_13380198960148017128.plus.aac.p.m4a",
+          "sha256": "9dbb3b66bda602ceb04d10691c8f69b2fd5700be3fe91dee235595a09420c4df",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0859625263328474,
+          "checkedAt": "2026-12-15T01:01:01.862Z",
+          "recordingId": "apple_music:411081414",
+          "artist": "Super Stereo",
+          "song": "Life Passed Me By",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8d/7e/a4/8d7ea489-d05c-91fa-626c-4731c232c1e1/mzaf_13380198960148017128.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f49c6601b7e43224e5ecab250baec0d3e5e07b3194007c178bf19f7df15bce13",
+          "approvedInputRecordSha256": "12ad7fbff4155c1df7ddc5909a4e9f0c59a2b7bc9832822f41ff33cf1fd163ae"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "David Stoltzenberg",
+        "song": "Wanna Know You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b4/be/0f/b4be0fd8-45de-faea-b8ac-ea62e9b34d09/mzaf_8007475433638930775.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/a5/07/ee/a507ee33-bd73-a119-13a1-892fa3e5a6a6/192562171592.jpg/600x600bb.jpg",
+        "release_date": "2018-01-26",
+        "duration_sec": "152.647",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/wanna-know-you/1343347075",
+        "source_url": "https://music.apple.com/us/album/wanna-know-you/1343347075?i=1343347083&uo=4",
+        "recording_id": "apple_music:1343347083",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "David Stoltzenberg",
+        "song": "Wanna Know You",
+        "recordingUrl": "https://music.apple.com/us/album/wanna-know-you/1343347075?i=1343347083&uo=4",
+        "recordingId": "apple_music:1343347083",
+        "provider": "apple_music",
+        "appleTrackId": "1343347083",
+        "releaseTitle": "Future Pop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b4/be/0f/b4be0fd8-45de-faea-b8ac-ea62e9b34d09/mzaf_8007475433638930775.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/wanna-know-you/1343347075",
+        "evidenceLabel": "Apple Music · Future Pop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1343347075",
+        "appleArtistId": "461419780",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/wanna-know-you/1343347075",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "David Stoltzenberg"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:03.251Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b4/be/0f/b4be0fd8-45de-faea-b8ac-ea62e9b34d09/mzaf_8007475433638930775.plus.aac.p.m4a",
+          "sha256": "ed2ca896ec12b7bee56028f070d7cd5d9b229631a6f11900fbd77644fb1a991f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1939329889959085,
+          "checkedAt": "2026-12-15T01:01:03.251Z",
+          "recordingId": "apple_music:1343347083",
+          "artist": "David Stoltzenberg",
+          "song": "Wanna Know You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b4/be/0f/b4be0fd8-45de-faea-b8ac-ea62e9b34d09/mzaf_8007475433638930775.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e0f0ee8127797b5c2ae4070a23c18a908650a118a6950e5c4636370ea397f9a8",
+          "approvedInputRecordSha256": "e12f4816eb22189280f3f498d1dda50d54b1d1777d73b2741e1f870979ce51b7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Lawrence Wong",
+        "song": "Skyward",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/5a/04/4a5a04c2-948f-23ed-3505-b1f1b21f54fb/mzaf_17002707682577377671.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/a5/07/ee/a507ee33-bd73-a119-13a1-892fa3e5a6a6/192562171592.jpg/600x600bb.jpg",
+        "release_date": "2018-01-26",
+        "duration_sec": "122.892",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/skyward/1343347075",
+        "source_url": "https://music.apple.com/us/album/skyward/1343347075?i=1343347085&uo=4",
+        "recording_id": "apple_music:1343347085",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Lawrence Wong",
+        "song": "Skyward",
+        "recordingUrl": "https://music.apple.com/us/album/skyward/1343347075?i=1343347085&uo=4",
+        "recordingId": "apple_music:1343347085",
+        "provider": "apple_music",
+        "appleTrackId": "1343347085",
+        "releaseTitle": "Future Pop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/5a/04/4a5a04c2-948f-23ed-3505-b1f1b21f54fb/mzaf_17002707682577377671.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/skyward/1343347075",
+        "evidenceLabel": "Apple Music · Future Pop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1343347075",
+        "appleArtistId": "904916059",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/skyward/1343347075",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lawrence Wong"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:03.426Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/5a/04/4a5a04c2-948f-23ed-3505-b1f1b21f54fb/mzaf_17002707682577377671.plus.aac.p.m4a",
+          "sha256": "8ec59b0830cb3e162fffd0d2fa5e0fd09b21d18c4f591375d4716c360e1f10ec",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.030417378671156,
+          "checkedAt": "2026-12-15T01:01:03.426Z",
+          "recordingId": "apple_music:1343347085",
+          "artist": "Lawrence Wong",
+          "song": "Skyward",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/5a/04/4a5a04c2-948f-23ed-3505-b1f1b21f54fb/mzaf_17002707682577377671.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "901226123a844835513ea1360be1ecf56250a359dac1dbec944f0c36400309ae",
+          "approvedInputRecordSha256": "7e5b2311de082d2fdd1bf015487062581bd3a4d4564286441d32fb0dc430291f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Sacha Collisson",
+        "song": "Kuhula",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/8f/e9/508fe9ed-7b96-c12b-29b6-95665a796dd8/mzaf_2029441039660273187.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/a5/07/ee/a507ee33-bd73-a119-13a1-892fa3e5a6a6/192562171592.jpg/600x600bb.jpg",
+        "release_date": "2018-01-26",
+        "duration_sec": "129.001",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kuhula/1343347075",
+        "source_url": "https://music.apple.com/us/album/kuhula/1343347075?i=1343347087&uo=4",
+        "recording_id": "apple_music:1343347087",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Sacha Collisson",
+        "song": "Kuhula",
+        "recordingUrl": "https://music.apple.com/us/album/kuhula/1343347075?i=1343347087&uo=4",
+        "recordingId": "apple_music:1343347087",
+        "provider": "apple_music",
+        "appleTrackId": "1343347087",
+        "releaseTitle": "Future Pop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/8f/e9/508fe9ed-7b96-c12b-29b6-95665a796dd8/mzaf_2029441039660273187.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kuhula/1343347075",
+        "evidenceLabel": "Apple Music · Future Pop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1343347075",
+        "appleArtistId": "134284876",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/kuhula/1343347075",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sacha Collisson"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:04.242Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/8f/e9/508fe9ed-7b96-c12b-29b6-95665a796dd8/mzaf_2029441039660273187.plus.aac.p.m4a",
+          "sha256": "a59416ef71bc3da569d11e0ca8d7f186f3896170967af94bc230ba92844a104e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.163172304667347,
+          "checkedAt": "2026-12-15T01:01:04.242Z",
+          "recordingId": "apple_music:1343347087",
+          "artist": "Sacha Collisson",
+          "song": "Kuhula",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/8f/e9/508fe9ed-7b96-c12b-29b6-95665a796dd8/mzaf_2029441039660273187.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "43a1db415218663148a3d2d407f62a3976baf6967bf10b70ab138044140ff83a",
+          "approvedInputRecordSha256": "f80e06627d3f93336e7118640170f37e079dbb2f4581a86eecaa63aa10a81251"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Lewis Dransfield",
+        "song": "Something New",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/07/2f/d3072ff8-c520-dbbf-a3cd-5e637a4ea00d/mzaf_16934103161105543884.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/a5/07/ee/a507ee33-bd73-a119-13a1-892fa3e5a6a6/192562171592.jpg/600x600bb.jpg",
+        "release_date": "2018-01-26",
+        "duration_sec": "150.545",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/something-new/1343347075",
+        "source_url": "https://music.apple.com/us/album/something-new/1343347075?i=1343347089&uo=4",
+        "recording_id": "apple_music:1343347089",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Lewis Dransfield",
+        "song": "Something New",
+        "recordingUrl": "https://music.apple.com/us/album/something-new/1343347075?i=1343347089&uo=4",
+        "recordingId": "apple_music:1343347089",
+        "provider": "apple_music",
+        "appleTrackId": "1343347089",
+        "releaseTitle": "Future Pop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/07/2f/d3072ff8-c520-dbbf-a3cd-5e637a4ea00d/mzaf_16934103161105543884.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/something-new/1343347075",
+        "evidenceLabel": "Apple Music · Future Pop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1343347075",
+        "appleArtistId": "838362016",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/something-new/1343347075",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lewis Dransfield"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:04.370Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/07/2f/d3072ff8-c520-dbbf-a3cd-5e637a4ea00d/mzaf_16934103161105543884.plus.aac.p.m4a",
+          "sha256": "b072e5bf556ad0c151a26e44fa7e5f49db76762e5c3a9e1ca951bc0baf072d16",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2061685280041075,
+          "checkedAt": "2026-12-15T01:01:04.370Z",
+          "recordingId": "apple_music:1343347089",
+          "artist": "Lewis Dransfield",
+          "song": "Something New",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/07/2f/d3072ff8-c520-dbbf-a3cd-5e637a4ea00d/mzaf_16934103161105543884.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ce991b9a777d7dc59342aa2c1dd378872083fae9de8fd5e36f73e321dc31658",
+          "approvedInputRecordSha256": "c7e0c55bcce6a39a56727e72d739e868827502504e7cf9763a503e3b071b0d71"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Floorcycle",
+        "song": "Bossy Groove",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/2c/cb/0c2ccb97-42a7-5777-aace-2b64c5277ec3/mzaf_7633352410821552009.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/71/c9/66/71c966b0-6c64-8a19-b6a6-92f30ce2810e/00018737028280_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-10-13",
+        "duration_sec": "129.952",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bossy-groove/1489553770",
+        "source_url": "https://music.apple.com/us/album/bossy-groove/1489553770?i=1489553774&uo=4",
+        "recording_id": "apple_music:1489553774",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Floorcycle",
+        "song": "Bossy Groove",
+        "recordingUrl": "https://music.apple.com/us/album/bossy-groove/1489553770?i=1489553774&uo=4",
+        "recordingId": "apple_music:1489553774",
+        "provider": "apple_music",
+        "appleTrackId": "1489553774",
+        "releaseTitle": "Future Pop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/2c/cb/0c2ccb97-42a7-5777-aace-2b64c5277ec3/mzaf_7633352410821552009.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bossy-groove/1489553770",
+        "evidenceLabel": "Apple Music · Future Pop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1489553770",
+        "appleArtistId": "1181706212",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bossy-groove/1489553770",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Floorcycle"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:07.036Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/2c/cb/0c2ccb97-42a7-5777-aace-2b64c5277ec3/mzaf_7633352410821552009.plus.aac.p.m4a",
+          "sha256": "6aad90dce22bf94f1ee36ad43ee5154e31c93c37197cee39c322306c6d2436e2",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1411687133347703,
+          "checkedAt": "2026-12-15T01:01:07.036Z",
+          "recordingId": "apple_music:1489553774",
+          "artist": "Floorcycle",
+          "song": "Bossy Groove",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/2c/cb/0c2ccb97-42a7-5777-aace-2b64c5277ec3/mzaf_7633352410821552009.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77b025075344646729e8d5b7ec69f8a75feca4097cd07c7bfc411589b92f20b0",
+          "approvedInputRecordSha256": "27b9ef9950de4d88b96634b6684861bf1f4d029672b22fa71ef43c6928a94239"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Nick Battani",
+        "song": "Olympic Sized Heart",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/27/7e/08/277e08c2-bda4-3dba-1f19-385ada35b789/mzaf_15469621648456424574.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8b/0b/c0/8b0bc024-8aa7-9744-5369-0461bad8d3f1/024543018315_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-07-21",
+        "duration_sec": "157.455",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/olympic-sized-heart/1533766289",
+        "source_url": "https://music.apple.com/us/album/olympic-sized-heart/1533766289?i=1533766357&uo=4",
+        "recording_id": "apple_music:1533766357",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Nick Battani",
+        "song": "Olympic Sized Heart",
+        "recordingUrl": "https://music.apple.com/us/album/olympic-sized-heart/1533766289?i=1533766357&uo=4",
+        "recordingId": "apple_music:1533766357",
+        "provider": "apple_music",
+        "appleTrackId": "1533766357",
+        "releaseTitle": "Future Pop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/27/7e/08/277e08c2-bda4-3dba-1f19-385ada35b789/mzaf_15469621648456424574.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/olympic-sized-heart/1533766289",
+        "evidenceLabel": "Apple Music · Future Pop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533766289",
+        "appleArtistId": "1262326727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/olympic-sized-heart/1533766289",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nick Battani"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:25.155Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/27/7e/08/277e08c2-bda4-3dba-1f19-385ada35b789/mzaf_15469621648456424574.plus.aac.p.m4a",
+          "sha256": "99c97bbc1669b96934cdb8680731755be55babf5ac155232c4506a55365a1e0e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1946667963380135,
+          "checkedAt": "2026-12-15T01:05:25.155Z",
+          "recordingId": "apple_music:1533766357",
+          "artist": "Nick Battani",
+          "song": "Olympic Sized Heart",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/27/7e/08/277e08c2-bda4-3dba-1f19-385ada35b789/mzaf_15469621648456424574.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6148f52ec7fa5dd6e870ab5f0f9fddc9420c5351aa225d0df2607ad5cebe7efc",
+          "approvedInputRecordSha256": "737b59b2920bd8dda09950ba91279c1a839f961da1e90904d6c8d42deaf4b777"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "futurepop",
+        "artist": "Bastien Deshayes",
+        "song": "Phoenix",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bc/8d/09/bc8d09da-fd95-4184-51cb-2162d2a38bfc/mzaf_16913366048672800026.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/89/f7/e7/89f7e733-d1da-0079-b3cd-7ac7d4246ce2/3701421590114.png/600x600bb.jpg",
+        "release_date": "2018-01-26",
+        "duration_sec": "162.0",
+        "artist_genre": "futurepop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/phoenix/1548456713",
+        "source_url": "https://music.apple.com/us/album/phoenix/1548456713?i=1548456714&uo=4",
+        "recording_id": "apple_music:1548456714",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "futurepop",
+        "artist": "Bastien Deshayes",
+        "song": "Phoenix",
+        "recordingUrl": "https://music.apple.com/us/album/phoenix/1548456713?i=1548456714&uo=4",
+        "recordingId": "apple_music:1548456714",
+        "provider": "apple_music",
+        "appleTrackId": "1548456714",
+        "releaseTitle": "Future Pop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bc/8d/09/bc8d09da-fd95-4184-51cb-2162d2a38bfc/mzaf_16913366048672800026.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/phoenix/1548456713",
+        "evidenceLabel": "Apple Music · Future Pop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1548456713",
+        "appleArtistId": "1046983074",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/phoenix/1548456713",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bastien Deshayes"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:38.249Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bc/8d/09/bc8d09da-fd95-4184-51cb-2162d2a38bfc/mzaf_16913366048672800026.plus.aac.p.m4a",
+          "sha256": "3da58a45fb4c9f799c146b96554ff0bca52487ab53da9ace52cf5943df1a5528",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.229842202000547,
+          "checkedAt": "2026-12-15T01:05:38.249Z",
+          "recordingId": "apple_music:1548456714",
+          "artist": "Bastien Deshayes",
+          "song": "Phoenix",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bc/8d/09/bc8d09da-fd95-4184-51cb-2162d2a38bfc/mzaf_16913366048672800026.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2eac76381c5f77462673de45331d59dd9689276777e36c4a51c44b7c9afea469",
+          "approvedInputRecordSha256": "644fb9145cf2fa85ee14be9316c0c57a60f60000078b65bde656e9847b6bbba4"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -390,5 +1046,18 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:411081414",
+      "apple_music:1343347083",
+      "apple_music:1343347085",
+      "apple_music:1343347087",
+      "apple_music:1343347089",
+      "apple_music:1489553774",
+      "apple_music:1533766357",
+      "apple_music:1548456714"
+    ],
+    "verifiedAt": "2026-12-15T01:05:38.249Z"
   }
 }

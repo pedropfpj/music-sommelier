@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "deconstructed_club",
-  "checkedAt": "2026-12-13T22:26:40.361Z",
+  "checkedAt": "2026-12-15T01:02:39.631Z",
   "records": [
     {
       "row": {
@@ -251,6 +251,580 @@
           "approvedInputRecordSha256": "a7aa7dfa98b3e7f3901d26a1c0a39b236d0b579ec5282ac009fc7208e7b377f1"
         }
       }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Mary Arcane",
+        "song": "Doki Doki Deconstructed Club",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9f/72/92/9f729279-0348-609d-8d04-0079b6d5d2c0/mzaf_10076648406800618576.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/40/45/6940450d-3abb-c7b8-47fd-44d83af6e914/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-01-01",
+        "duration_sec": "144.98",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/doki-doki-deconstructed-club/1727895340",
+        "source_url": "https://music.apple.com/us/album/doki-doki-deconstructed-club/1727895340?i=1727895341&uo=4",
+        "recording_id": "apple_music:1727895341",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Mary Arcane",
+        "song": "Doki Doki Deconstructed Club",
+        "recordingUrl": "https://music.apple.com/us/album/doki-doki-deconstructed-club/1727895340?i=1727895341&uo=4",
+        "recordingId": "apple_music:1727895341",
+        "provider": "apple_music",
+        "appleTrackId": "1727895341",
+        "releaseTitle": "Doki Doki Deconstructed Club - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9f/72/92/9f729279-0348-609d-8d04-0079b6d5d2c0/mzaf_10076648406800618576.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/doki-doki-deconstructed-club/1727895340",
+        "evidenceLabel": "Apple Music · Doki Doki Deconstructed Club - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1727895340",
+        "appleArtistId": "1717733878",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/doki-doki-deconstructed-club/1727895340",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mary Arcane"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:46.859Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9f/72/92/9f729279-0348-609d-8d04-0079b6d5d2c0/mzaf_10076648406800618576.plus.aac.p.m4a",
+          "sha256": "e485ccb670928e59d2c06c79f737f9d6a5a85bf8fe8254e78cbdc4268a6f360a",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.015692,
+            "pcmBytes": 5298864
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1990892103338013,
+          "checkedAt": "2026-12-15T01:01:46.859Z",
+          "recordingId": "apple_music:1727895341",
+          "artist": "Mary Arcane",
+          "song": "Doki Doki Deconstructed Club",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9f/72/92/9f729279-0348-609d-8d04-0079b6d5d2c0/mzaf_10076648406800618576.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7af0bfe9db03d5f41a6db346ae21cd3a8336572a850cbb55f5d16050c1e85912",
+          "approvedInputRecordSha256": "2d826a4f6fa5f4cb4faf75900c26898b8dc19652c0ff1efe4b640a9ee7995280"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Kelela",
+        "song": "Cut 4 Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/28/4c/d5284c43-040d-248c-1751-09ca5a9f1fd4/mzaf_9165653930272584240.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/83/e4/0f83e4a7-3c0a-e6b1-727d-d51b08ed6b3e/5060384610528.png/600x600bb.jpg",
+        "release_date": "2012-04-28",
+        "duration_sec": "233.259",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://genrology.com/genres/deconstructed-club/",
+        "source_url": "https://music.apple.com/us/album/cut-4-me/993161423?i=993161432&uo=4",
+        "recording_id": "apple_music:993161432",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Kelela",
+        "song": "Cut 4 Me",
+        "recordingUrl": "https://music.apple.com/us/album/cut-4-me/993161423?i=993161432&uo=4",
+        "recordingId": "apple_music:993161432",
+        "provider": "apple_music",
+        "appleTrackId": "993161432",
+        "releaseTitle": "Cut 4 Me",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/28/4c/d5284c43-040d-248c-1751-09ca5a9f1fd4/mzaf_9165653930272584240.plus.aac.p.m4a",
+        "evidenceUrl": "https://genrology.com/genres/deconstructed-club/",
+        "evidenceLabel": "Genrology · Deconstructed club · Classical Curves, Bipp e Cut 4 Me",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "993161423",
+        "appleArtistId": "549186342",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cut-4-me/993161423",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kelela"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:20.788Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/28/4c/d5284c43-040d-248c-1751-09ca5a9f1fd4/mzaf_9165653930272584240.plus.aac.p.m4a",
+          "sha256": "816c8bcf31222bbfcce51e3de0557976b20b5f0a7496b291599b75e3fbf77532",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1620567456692203,
+          "checkedAt": "2026-12-15T01:02:20.788Z",
+          "recordingId": "apple_music:993161432",
+          "artist": "Kelela",
+          "song": "Cut 4 Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/28/4c/d5284c43-040d-248c-1751-09ca5a9f1fd4/mzaf_9165653930272584240.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d63089babfd06122eab1ded92b8cc7f83235d1e12f722b86f066553a91ec4cc",
+          "approvedInputRecordSha256": "e0fc5412f148ebaf1f5ee300f397b284d7f491b752b6b6aa52042dc39c877295"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Sega Bodega",
+        "song": "Salv Goes to Hollywood",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/ae/47/8dae4754-c025-3f01-bd1f-eb5759095983/mzaf_7007327028344136003.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/b1/36/b6b136a3-8810-9208-156f-388605ad7653/5060644130766.png/600x600bb.jpg",
+        "release_date": "2020-01-15",
+        "duration_sec": "182.0",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://skyofsound.com/genre/deconstructedclub/",
+        "source_url": "https://music.apple.com/us/album/salv-goes-to-hollywood/1494719541?i=1494719547&uo=4",
+        "recording_id": "apple_music:1494719547",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Sega Bodega",
+        "song": "Salv Goes to Hollywood",
+        "recordingUrl": "https://music.apple.com/us/album/salv-goes-to-hollywood/1494719541?i=1494719547&uo=4",
+        "recordingId": "apple_music:1494719547",
+        "provider": "apple_music",
+        "appleTrackId": "1494719547",
+        "releaseTitle": "Salvador",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/ae/47/8dae4754-c025-3f01-bd1f-eb5759095983/mzaf_7007327028344136003.plus.aac.p.m4a",
+        "evidenceUrl": "https://skyofsound.com/genre/deconstructedclub/",
+        "evidenceLabel": "Sky of Sound · Deconstructed club · Sega Bodega",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1494719541",
+        "appleArtistId": "573553866",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/salv-goes-to-hollywood/1494719541",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sega Bodega"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:27.035Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/ae/47/8dae4754-c025-3f01-bd1f-eb5759095983/mzaf_7007327028344136003.plus.aac.p.m4a",
+          "sha256": "aeba2f0d0a3757e00e7fc607c4815ee0d33cfb5906b6e7407ebda3a8430ff9c0",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.098121318661203,
+          "checkedAt": "2026-12-15T01:02:27.035Z",
+          "recordingId": "apple_music:1494719547",
+          "artist": "Sega Bodega",
+          "song": "Salv Goes to Hollywood",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/ae/47/8dae4754-c025-3f01-bd1f-eb5759095983/mzaf_7007327028344136003.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "596be8f8ed5fc12c5e1da6f0e7635ff05d046bc4775dad79863d8829a1ecdb55",
+          "approvedInputRecordSha256": "baeb5af6ce71ceebca240b62974e790a1607ccd5bdd124d93a7769ef0bed9bf8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "SOPHIE",
+        "song": "Bipp",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/8b/79/e48b7901-3b64-82d0-4dea-23efb1441c98/mzaf_18246878666814067599.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cb/83/d7/cb83d737-252f-8386-3cc5-2ebf826f039d/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-06-17",
+        "duration_sec": "180.582",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://genrology.com/genres/deconstructed-club/",
+        "source_url": "https://music.apple.com/us/album/bipp/1528287368?i=1528287369&uo=4",
+        "recording_id": "apple_music:1528287369",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "SOPHIE",
+        "song": "Bipp",
+        "recordingUrl": "https://music.apple.com/us/album/bipp/1528287368?i=1528287369&uo=4",
+        "recordingId": "apple_music:1528287369",
+        "provider": "apple_music",
+        "appleTrackId": "1528287369",
+        "releaseTitle": "Product",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/8b/79/e48b7901-3b64-82d0-4dea-23efb1441c98/mzaf_18246878666814067599.plus.aac.p.m4a",
+        "evidenceUrl": "https://genrology.com/genres/deconstructed-club/",
+        "evidenceLabel": "Genrology · Deconstructed club · Classical Curves, Bipp e Cut 4 Me",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1528287368",
+        "appleArtistId": "904687727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bipp/1528287368",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SOPHIE"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:27.459Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/8b/79/e48b7901-3b64-82d0-4dea-23efb1441c98/mzaf_18246878666814067599.plus.aac.p.m4a",
+          "sha256": "441cfa0ea1fb5bc299580d41400de33f5ad1e0e135ffc4411e67a7ec0e6e0467",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1788307313328215,
+          "checkedAt": "2026-12-15T01:02:27.459Z",
+          "recordingId": "apple_music:1528287369",
+          "artist": "SOPHIE",
+          "song": "Bipp",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/8b/79/e48b7901-3b64-82d0-4dea-23efb1441c98/mzaf_18246878666814067599.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45830e7259741d0c37eacee73c58102ee76052bb55db623ad08f1dc5f69035f9",
+          "approvedInputRecordSha256": "f611d4530d21eddfb034b6ddbd3b795b0cdb6c3cd8a6e025e6cc21ca2a22268d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Jam City",
+        "song": "The Courts",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c6/a5/a9/c6a5a979-d30a-fdcd-6b3a-4d315c74bef1/mzaf_10754359828623670320.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/26/5b/10/265b1019-73a2-c6e7-91d5-79d478b867ab/1988.jpg/600x600bb.jpg",
+        "release_date": "2012-05-28",
+        "duration_sec": "264.503",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://genrology.com/genres/deconstructed-club/",
+        "source_url": "https://music.apple.com/us/album/the-courts/1700027530?i=1700027533&uo=4",
+        "recording_id": "apple_music:1700027533",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Jam City",
+        "song": "The Courts",
+        "recordingUrl": "https://music.apple.com/us/album/the-courts/1700027530?i=1700027533&uo=4",
+        "recordingId": "apple_music:1700027533",
+        "provider": "apple_music",
+        "appleTrackId": "1700027533",
+        "releaseTitle": "Classical Curves",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c6/a5/a9/c6a5a979-d30a-fdcd-6b3a-4d315c74bef1/mzaf_10754359828623670320.plus.aac.p.m4a",
+        "evidenceUrl": "https://genrology.com/genres/deconstructed-club/",
+        "evidenceLabel": "Genrology · Deconstructed club · Classical Curves, Bipp e Cut 4 Me",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1700027530",
+        "appleArtistId": "4074687",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-courts/1700027530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jam City"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:30.461Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c6/a5/a9/c6a5a979-d30a-fdcd-6b3a-4d315c74bef1/mzaf_10754359828623670320.plus.aac.p.m4a",
+          "sha256": "0f5215e115b06913419966369ffffc7f000e915e16d633c433eb81824261803a",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.02590366167052,
+          "checkedAt": "2026-12-15T01:02:30.461Z",
+          "recordingId": "apple_music:1700027533",
+          "artist": "Jam City",
+          "song": "The Courts",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c6/a5/a9/c6a5a979-d30a-fdcd-6b3a-4d315c74bef1/mzaf_10754359828623670320.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2b77336b0a503c92c791b58792be2ce9ae4b08ae1e7fbdbe999d59ab60c4a2d",
+          "approvedInputRecordSha256": "691c4de96641f610f4ad0992ce0aaaab199c7ce6bc43d7584e55e0031aeac8b8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "Shygirl",
+        "song": "SLIME",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/44/2b/d8442b01-ec0d-6a43-b9e3-5ec03443b361/mzaf_17602121264932971065.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/53/fd/40/53fd405f-8275-1f06-9295-c938698b7f28/5060766765693_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-10-09",
+        "duration_sec": "159.0",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://wearevarious.com/butchpm/uranians-nov23/",
+        "source_url": "https://music.apple.com/us/album/slime/1531274819?i=1531275114&uo=4",
+        "recording_id": "apple_music:1531275114",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "Shygirl",
+        "song": "SLIME",
+        "recordingUrl": "https://music.apple.com/us/album/slime/1531274819?i=1531275114&uo=4",
+        "recordingId": "apple_music:1531275114",
+        "provider": "apple_music",
+        "appleTrackId": "1531275114",
+        "releaseTitle": "ALIAS",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/44/2b/d8442b01-ec0d-6a43-b9e3-5ec03443b361/mzaf_17602121264932971065.plus.aac.p.m4a",
+        "evidenceUrl": "https://wearevarious.com/butchpm/uranians-nov23/",
+        "evidenceLabel": "We Are Various · Deconstructed Club · Shygirl e LSDXOXO",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1531274819",
+        "appleArtistId": "456494592",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/slime/1531274819",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shygirl"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:31.772Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/44/2b/d8442b01-ec0d-6a43-b9e3-5ec03443b361/mzaf_17602121264932971065.plus.aac.p.m4a",
+          "sha256": "907e208f31f15fa97555dd1bb75231682b80b5e6f7945b910592d360e8a9516f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.015873,
+            "pcmBytes": 5298896
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2272735743338137,
+          "checkedAt": "2026-12-15T01:02:31.772Z",
+          "recordingId": "apple_music:1531275114",
+          "artist": "Shygirl",
+          "song": "SLIME",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/44/2b/d8442b01-ec0d-6a43-b9e3-5ec03443b361/mzaf_17602121264932971065.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c9f70c50ec9e531f40750e10b7ced89e3f7b38cac6a5842b38bc2e20ca155eb2",
+          "approvedInputRecordSha256": "f2d102c29aa5320956f0f4aad5b9f95c75f290b0946d422525ec395f6d453c78"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deconstructed_club",
+        "artist": "LSDXOXO",
+        "song": "Mutant Exotic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/cf/d8/bc/cfd8bca3-66ad-9707-2a5d-9ecada8e1b44/mzaf_4586917995971025863.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/9f/1c/5a9f1c39-a40b-2f9a-6df2-6a87f48c0309/191404111154.png/600x600bb.jpg",
+        "release_date": "2021-05-14",
+        "duration_sec": "231.36",
+        "artist_genre": "deconstructed club",
+        "confidence": "high",
+        "genre_evidence_url": "https://wearevarious.com/butchpm/uranians-nov23/",
+        "source_url": "https://music.apple.com/us/album/mutant-exotic/1558634549?i=1558634930&uo=4",
+        "recording_id": "apple_music:1558634930",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deconstructed_club",
+        "artist": "LSDXOXO",
+        "song": "Mutant Exotic",
+        "recordingUrl": "https://music.apple.com/us/album/mutant-exotic/1558634549?i=1558634930&uo=4",
+        "recordingId": "apple_music:1558634930",
+        "provider": "apple_music",
+        "appleTrackId": "1558634930",
+        "releaseTitle": "Dedicated 2 Disrespect EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/cf/d8/bc/cfd8bca3-66ad-9707-2a5d-9ecada8e1b44/mzaf_4586917995971025863.plus.aac.p.m4a",
+        "evidenceUrl": "https://wearevarious.com/butchpm/uranians-nov23/",
+        "evidenceLabel": "We Are Various · Deconstructed Club · Shygirl e LSDXOXO",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1558634549",
+        "appleArtistId": "1081585297",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/mutant-exotic/1558634549",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LSDXOXO"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:39.631Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/cf/d8/bc/cfd8bca3-66ad-9707-2a5d-9ecada8e1b44/mzaf_4586917995971025863.plus.aac.p.m4a",
+          "sha256": "e20bd5c2d3e7c6e61df9f7961fef49c548839056164c248db90c233f1eb111b2",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1494137370011996,
+          "checkedAt": "2026-12-15T01:02:39.631Z",
+          "recordingId": "apple_music:1558634930",
+          "artist": "LSDXOXO",
+          "song": "Mutant Exotic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/cf/d8/bc/cfd8bca3-66ad-9707-2a5d-9ecada8e1b44/mzaf_4586917995971025863.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e11d634d5531740a58dedc27c3bfe0b1bf65280f0f98421aeec5f02547474fdb",
+          "approvedInputRecordSha256": "dbf8f6146646ac929b028140a26ef7a517bf8accdf7494cd57108a10ff4ec1d3"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -298,5 +872,17 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1727895341",
+      "apple_music:993161432",
+      "apple_music:1494719547",
+      "apple_music:1528287369",
+      "apple_music:1700027533",
+      "apple_music:1531275114",
+      "apple_music:1558634930"
+    ],
+    "verifiedAt": "2026-12-15T01:02:39.631Z"
   }
 }

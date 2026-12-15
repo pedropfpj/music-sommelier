@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "afro_house",
-  "checkedAt": "2026-12-13T22:21:19.411Z",
+  "checkedAt": "2026-12-15T01:01:42.826Z",
   "records": [
     {
       "row": {
@@ -480,6 +480,334 @@
           "approvedInputRecordSha256": "82874848f39e7d6ef8888011ecbb0e4ca4e026b9b44e1c097cd603b9b914ba56"
         }
       }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Zakes Bantwini & Kasango",
+        "song": "Osama",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b7/f2/afb7f203-8510-a5fb-64d4-b5e44bbe74a0/mzaf_819254305789130.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/f6/0c/c8f60cd0-0120-e719-5d70-6209b26fc362/21UMGIM85003.rgb.jpg/600x600bb.jpg",
+        "release_date": "2021-09-10",
+        "duration_sec": "409.18",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/osama/1582664220?i=1582664469&uo=4",
+        "recording_id": "apple_music:1582664469",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Zakes Bantwini & Kasango",
+        "song": "Osama",
+        "recordingUrl": "https://music.apple.com/us/album/osama/1582664220?i=1582664469&uo=4",
+        "recordingId": "apple_music:1582664469",
+        "provider": "apple_music",
+        "appleTrackId": "1582664469",
+        "releaseTitle": "Ghetto King",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b7/f2/afb7f203-8510-a5fb-64d4-b5e44bbe74a0/mzaf_819254305789130.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Afro House Essentials - Playlist - Apple Music · Osama",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1582664220",
+        "appleArtistId": "307256925",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/osama/1582664220",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zakes Bantwini & Kasango"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:03.775Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b7/f2/afb7f203-8510-a5fb-64d4-b5e44bbe74a0/mzaf_819254305789130.plus.aac.p.m4a",
+          "sha256": "8d1f5718552c1571ebe342a56bf1cc53ebe460e636cedc6ea7605ea84b7e22e4",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.010884,
+            "pcmBytes": 5298016
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.101650023666935,
+          "checkedAt": "2026-12-15T00:59:03.775Z",
+          "recordingId": "apple_music:1582664469",
+          "artist": "Zakes Bantwini & Kasango",
+          "song": "Osama",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b7/f2/afb7f203-8510-a5fb-64d4-b5e44bbe74a0/mzaf_819254305789130.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e3eafe2dabce0b0310791d3623e2a9f74f0466f6da7a2296c9c1974586bed6b",
+          "approvedInputRecordSha256": "3b163b7a94d6b77bce3aafc298d53ef646ff49cd21f8c609df4fb7393741697b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Butiza",
+        "song": "S'momondiya",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/37/63/4b3763a2-23f9-f08f-62ec-67886fea7fd8/mzaf_8675334109869413782.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/95/69/93/956993e6-5307-9985-4b07-60da3266b0b8/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-02-01",
+        "duration_sec": "327.11",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/smomondiya/886121293?i=886121400&uo=4",
+        "recording_id": "apple_music:886121400",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Butiza",
+        "song": "S'momondiya",
+        "recordingUrl": "https://music.apple.com/us/album/smomondiya/886121293?i=886121400&uo=4",
+        "recordingId": "apple_music:886121400",
+        "provider": "apple_music",
+        "appleTrackId": "886121400",
+        "releaseTitle": "South African House Beats, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/37/63/4b3763a2-23f9-f08f-62ec-67886fea7fd8/mzaf_8675334109869413782.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Afro House Essentials - Playlist - Apple Music · S'momondiya",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "886121293",
+        "appleArtistId": "392261599",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/smomondiya/886121293",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Butiza"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:48.388Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/37/63/4b3763a2-23f9-f08f-62ec-67886fea7fd8/mzaf_8675334109869413782.plus.aac.p.m4a",
+          "sha256": "306665615dbd8030f60263028fd8c88f55acb3c82364ef24dd7d855486b2c309",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1703954743339566,
+          "checkedAt": "2026-12-15T00:59:48.388Z",
+          "recordingId": "apple_music:886121400",
+          "artist": "Butiza",
+          "song": "S'momondiya",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/37/63/4b3763a2-23f9-f08f-62ec-67886fea7fd8/mzaf_8675334109869413782.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b910830354bd788d9d7221eac7365e8b8f7d4fac8f5516dee0541a7fdc0d07e3",
+          "approvedInputRecordSha256": "8fb3e56d58e1d25434c5fe5879996d56c63c91deb1697ec4c5980fb3d728906d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Andyboi",
+        "song": "Emhlabeni",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/59/92/7c5992bf-dbd6-6344-995d-9110cc516464/mzaf_6275863242068705680.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/7c/ad/bf/7cadbf82-13a9-b288-9c91-7cf3f62485f6/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-03-19",
+        "duration_sec": "487.685",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/emhlabeni/886630776?i=886633939&uo=4",
+        "recording_id": "apple_music:886633939",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Andyboi",
+        "song": "Emhlabeni",
+        "recordingUrl": "https://music.apple.com/us/album/emhlabeni/886630776?i=886633939&uo=4",
+        "recordingId": "apple_music:886633939",
+        "provider": "apple_music",
+        "appleTrackId": "886633939",
+        "releaseTitle": "Trail Evolution",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/59/92/7c5992bf-dbd6-6344-995d-9110cc516464/mzaf_6275863242068705680.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Afro House Essentials - Playlist - Apple Music · Emhlabeni",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "886630776",
+        "appleArtistId": "452665796",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/emhlabeni/886630776",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andyboi"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:59:49.785Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/59/92/7c5992bf-dbd6-6344-995d-9110cc516464/mzaf_6275863242068705680.plus.aac.p.m4a",
+          "sha256": "948e3c389c6a068749bce065b530730f0a6a60676b4c69d3886d1865e8f377bb",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1950057623338983,
+          "checkedAt": "2026-12-15T00:59:49.785Z",
+          "recordingId": "apple_music:886633939",
+          "artist": "Andyboi",
+          "song": "Emhlabeni",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/59/92/7c5992bf-dbd6-6344-995d-9110cc516464/mzaf_6275863242068705680.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "67d446db2a1ff01cf34117cc9b60622e82e55f6ad9d1fb42aaf0e594ef0ae17c",
+          "approvedInputRecordSha256": "b6b6fbcd4c310ceb83f0fd348d8b6559b69e49b412f9b7a37bc97b9cdab0cf83"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Paso Doble",
+        "song": "Africa My Africa (Cuebur Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/9a/8c/379a8c40-71af-3a12-3939-d1c308f37874/mzaf_16884138173030048772.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/53/48/84/53488485-9386-db2a-f752-ade74495d55d/4050486080870_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-09-07",
+        "duration_sec": "572.442",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "source_url": "https://music.apple.com/us/album/africa-my-africa-cuebur-mix/550122864?i=550123081&uo=4",
+        "recording_id": "apple_music:550123081",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Paso Doble",
+        "song": "Africa My Africa (Cuebur Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/africa-my-africa-cuebur-mix/550122864?i=550123081&uo=4",
+        "recordingId": "apple_music:550123081",
+        "provider": "apple_music",
+        "appleTrackId": "550123081",
+        "releaseTitle": "Africa My Africa (feat. Andyboi)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/9a/8c/379a8c40-71af-3a12-3939-d1c308f37874/mzaf_16884138173030048772.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/afro-house-essentials/pl.b6092fa6766647b09b1a92961d1c12f2",
+        "evidenceLabel": "Afro House Essentials - Playlist - Apple Music · Africa My Africa (Cuebur Mix)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "550122864",
+        "appleArtistId": "208848741",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/africa-my-africa-cuebur-mix/550122864",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paso Doble"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:42.826Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/9a/8c/379a8c40-71af-3a12-3939-d1c308f37874/mzaf_16884138173030048772.plus.aac.p.m4a",
+          "sha256": "45b33dcb5e34bc3c2bf15a9b3bbb627f27886f3159527f4339b40e240abe2d80",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0884347403319468,
+          "checkedAt": "2026-12-15T01:01:42.826Z",
+          "recordingId": "apple_music:550123081",
+          "artist": "Paso Doble",
+          "song": "Africa My Africa (Cuebur Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/9a/8c/379a8c40-71af-3a12-3939-d1c308f37874/mzaf_16884138173030048772.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f03650f2d9fa51148534879b54989bd4434821308c648c83a178b5afe6242e02",
+          "approvedInputRecordSha256": "acd89c70849c28529484b9e7c1c472de0881266eb2c09a5669a0a0cdb15ee1ef"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -548,5 +876,14 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1582664469",
+      "apple_music:886121400",
+      "apple_music:886633939",
+      "apple_music:550123081"
+    ],
+    "verifiedAt": "2026-12-15T01:01:42.826Z"
   }
 }

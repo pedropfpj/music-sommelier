@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "outrun",
-  "checkedAt": "2026-12-13T22:27:43.680Z",
+  "checkedAt": "2026-12-15T01:09:34.703Z",
   "records": [
     {
       "row": {
@@ -414,6 +414,744 @@
           "approvedInputRecordSha256": "aa8b47bd833df0be6cb1044f876150510ba23be1bf37d28b4682ed2624641c59"
         }
       }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Kavinsky",
+        "song": "Blizzard",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/01/f0/1f01f06e-2e21-9b4b-ef53-6fe17e259cad/mzaf_12349409561115892394.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/c7/c4/0cc7c4a3-d3e9-239e-3ea6-ea93b9bc5577/00602537327133.rgb.jpg/600x600bb.jpg",
+        "release_date": "2013-01-01",
+        "duration_sec": "207.893",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/blizzard/1440873249",
+        "source_url": "https://music.apple.com/us/album/blizzard/1440873249?i=1440873357&uo=4",
+        "recording_id": "apple_music:1440873357",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Kavinsky",
+        "song": "Blizzard",
+        "recordingUrl": "https://music.apple.com/us/album/blizzard/1440873249?i=1440873357&uo=4",
+        "recordingId": "apple_music:1440873357",
+        "provider": "apple_music",
+        "appleTrackId": "1440873357",
+        "releaseTitle": "Outrun",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/01/f0/1f01f06e-2e21-9b4b-ef53-6fe17e259cad/mzaf_12349409561115892394.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/blizzard/1440873249",
+        "evidenceLabel": "Apple Music release: Outrun",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440873249",
+        "appleArtistId": "115429828",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/blizzard/1440873249",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kavinsky"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:55:57.451Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/01/f0/1f01f06e-2e21-9b4b-ef53-6fe17e259cad/mzaf_12349409561115892394.plus.aac.p.m4a",
+          "sha256": "5a092a09297422cbda14094dfe49073bf5bcbc650edb681a11a913b1af0729ef",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0548018070005147,
+          "checkedAt": "2026-12-15T00:55:57.451Z",
+          "recordingId": "apple_music:1440873357",
+          "artist": "Kavinsky",
+          "song": "Blizzard",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/01/f0/1f01f06e-2e21-9b4b-ef53-6fe17e259cad/mzaf_12349409561115892394.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ffdce179f15e31ce4b53ef9426d026264089306b93054c99bcf906dab3237638",
+          "approvedInputRecordSha256": "44db13d1e0a4f19a6e71aa2ab40276f45c009edb3957cc6ab232da38b473b344"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Desire",
+        "song": "Under Your Spell",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/33/80/04338074-4070-6475-324c-60fb92857641/mzaf_4786189134282691163.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/79/c6/30/79c630e2-c210-be8f-5760-433cd439af8e/desire_album.jpg/600x600bb.jpg",
+        "release_date": "2009-03-17",
+        "duration_sec": "296.4",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/retrowave-outrun-synthwave/pl.cb70083b86b5465baeabd9d2fcb3a212",
+        "source_url": "https://music.apple.com/us/album/under-your-spell/630366237?i=630366874&uo=4",
+        "recording_id": "apple_music:630366874",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Desire",
+        "song": "Under Your Spell",
+        "recordingUrl": "https://music.apple.com/us/album/under-your-spell/630366237?i=630366874&uo=4",
+        "recordingId": "apple_music:630366874",
+        "provider": "apple_music",
+        "appleTrackId": "630366874",
+        "releaseTitle": "Desire",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/33/80/04338074-4070-6475-324c-60fb92857641/mzaf_4786189134282691163.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/retrowave-outrun-synthwave/pl.cb70083b86b5465baeabd9d2fcb3a212",
+        "evidenceLabel": "Retrowave | Outrun | Synthwave by inSquamous - Apple Music · Under Your Spell",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "630366237",
+        "appleArtistId": "65513031",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/under-your-spell/630366237",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Desire"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:00:34.517Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/33/80/04338074-4070-6475-324c-60fb92857641/mzaf_4786189134282691163.plus.aac.p.m4a",
+          "sha256": "b7cb5ff5d9ed35c0c7e1eeb051470a13eb164b16131e6b7d252d8cdc6a22b6bd",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.021859,
+            "pcmBytes": 5299952
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2205464426712394,
+          "checkedAt": "2026-12-15T01:00:34.517Z",
+          "recordingId": "apple_music:630366874",
+          "artist": "Desire",
+          "song": "Under Your Spell",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/33/80/04338074-4070-6475-324c-60fb92857641/mzaf_4786189134282691163.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e48b5e6e958bc5ce5d1a5954828baf01ea394456826507823b32a85bbcee670e",
+          "approvedInputRecordSha256": "2fff812da62716054d15f94578fafbcd0f53e50fe960cd48d4a198d609c398c9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Ozimov",
+        "song": "Covert Ops",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/27/46/18/274618e4-dceb-fc67-5bcb-07ab9cfd39cc/mzaf_3696095612911292110.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-06-12",
+        "duration_sec": "531.333",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/covert-ops/1504543880",
+        "source_url": "https://music.apple.com/us/album/covert-ops/1504543880?i=1504543883&uo=4",
+        "recording_id": "apple_music:1504543883",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Ozimov",
+        "song": "Covert Ops",
+        "recordingUrl": "https://music.apple.com/us/album/covert-ops/1504543880?i=1504543883&uo=4",
+        "recordingId": "apple_music:1504543883",
+        "provider": "apple_music",
+        "appleTrackId": "1504543883",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/27/46/18/274618e4-dceb-fc67-5bcb-07ab9cfd39cc/mzaf_3696095612911292110.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/covert-ops/1504543880",
+        "evidenceLabel": "Apple Music · Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "1249958677",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/covert-ops/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ozimov"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:29.652Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/27/46/18/274618e4-dceb-fc67-5bcb-07ab9cfd39cc/mzaf_3696095612911292110.plus.aac.p.m4a",
+          "sha256": "eee13638a26c8a446f3b06b545492f383e9a13e6f6ac0151d59074c6d9a29e0a",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.142677897667332,
+          "checkedAt": "2026-12-15T01:09:29.652Z",
+          "recordingId": "apple_music:1504543883",
+          "artist": "Ozimov",
+          "song": "Covert Ops",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/27/46/18/274618e4-dceb-fc67-5bcb-07ab9cfd39cc/mzaf_3696095612911292110.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a5064cb5267185b41c544cb2b3fd63b62770f5220536bb485baa0f0c7a78a926",
+          "approvedInputRecordSha256": "1280b7a978cdac1bb355325f7d6feeeff8e4a78a6b608d266258c52de525d50e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Revenge Of The Neon Kids",
+        "song": "Unwanted Tale",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/37/10/de/3710dea6-ce3d-4789-e935-090ead259e31/mzaf_12824041911904596777.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-06-10",
+        "duration_sec": "225.68",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/unwanted-tale/1504543880",
+        "source_url": "https://music.apple.com/us/album/unwanted-tale/1504543880?i=1504543885&uo=4",
+        "recording_id": "apple_music:1504543885",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Revenge Of The Neon Kids",
+        "song": "Unwanted Tale",
+        "recordingUrl": "https://music.apple.com/us/album/unwanted-tale/1504543880?i=1504543885&uo=4",
+        "recordingId": "apple_music:1504543885",
+        "provider": "apple_music",
+        "appleTrackId": "1504543885",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/37/10/de/3710dea6-ce3d-4789-e935-090ead259e31/mzaf_12824041911904596777.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/unwanted-tale/1504543880",
+        "evidenceLabel": "Apple Music · Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "1467487839",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/unwanted-tale/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Revenge Of The Neon Kids"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:30.211Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/37/10/de/3710dea6-ce3d-4789-e935-090ead259e31/mzaf_12824041911904596777.plus.aac.p.m4a",
+          "sha256": "fbe2fb81dc51e102ad668e9a4531ef2ce8c4e4741b214df3d06db5c3573dcd8e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1075408369970448,
+          "checkedAt": "2026-12-15T01:09:30.211Z",
+          "recordingId": "apple_music:1504543885",
+          "artist": "Revenge Of The Neon Kids",
+          "song": "Unwanted Tale",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/37/10/de/3710dea6-ce3d-4789-e935-090ead259e31/mzaf_12824041911904596777.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d8c37bbbe57e2a8b827a8e2798b6ffb30306727fbeceae6936ec9f23d050d4c",
+          "approvedInputRecordSha256": "09137b2698ddcc01e2c8347025f08f0a4f79ff7ea8cffef6e8ce051f5aa0cba4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Masked",
+        "song": "Neo City Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d0/d2/5b/d0d25ba0-db43-3831-99c9-db47932d1ddb/mzaf_11578472768947859181.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-03-20",
+        "duration_sec": "418.913",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neo-city-night/1504543880",
+        "source_url": "https://music.apple.com/us/album/neo-city-night/1504543880?i=1504543887&uo=4",
+        "recording_id": "apple_music:1504543887",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Masked",
+        "song": "Neo City Night",
+        "recordingUrl": "https://music.apple.com/us/album/neo-city-night/1504543880?i=1504543887&uo=4",
+        "recordingId": "apple_music:1504543887",
+        "provider": "apple_music",
+        "appleTrackId": "1504543887",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d0/d2/5b/d0d25ba0-db43-3831-99c9-db47932d1ddb/mzaf_11578472768947859181.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neo-city-night/1504543880",
+        "evidenceLabel": "Apple Music · Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "577675243",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/neo-city-night/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Masked"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:31.020Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d0/d2/5b/d0d25ba0-db43-3831-99c9-db47932d1ddb/mzaf_11578472768947859181.plus.aac.p.m4a",
+          "sha256": "2176e9dd19bddee3c85f295b236e1b5872afbe97a694cf821c7e73092e9fbb2d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.232460098668953,
+          "checkedAt": "2026-12-15T01:09:31.020Z",
+          "recordingId": "apple_music:1504543887",
+          "artist": "Masked",
+          "song": "Neo City Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d0/d2/5b/d0d25ba0-db43-3831-99c9-db47932d1ddb/mzaf_11578472768947859181.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6161048fbbd10528558df1d1fae22142d9bdb3eb2c14a50a12c8a1a8b5fc0eaa",
+          "approvedInputRecordSha256": "4fb929c57060aa010d3d36e7a472dd99a88e1013c7a2ca7b69c2d3c4838bf156"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "The Affirmation",
+        "song": "Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/2a/92/7f/2a927fd6-a1d3-34ec-5959-0063e67f57e5/mzaf_10181674472834945673.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-01-10",
+        "duration_sec": "311.307",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/time/1504543880",
+        "source_url": "https://music.apple.com/us/album/time/1504543880?i=1504543890&uo=4",
+        "recording_id": "apple_music:1504543890",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "The Affirmation",
+        "song": "Time",
+        "recordingUrl": "https://music.apple.com/us/album/time/1504543880?i=1504543890&uo=4",
+        "recordingId": "apple_music:1504543890",
+        "provider": "apple_music",
+        "appleTrackId": "1504543890",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/2a/92/7f/2a927fd6-a1d3-34ec-5959-0063e67f57e5/mzaf_10181674472834945673.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/time/1504543880",
+        "evidenceLabel": "Apple Music · Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "1239507518",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/time/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Affirmation"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:32.110Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/2a/92/7f/2a927fd6-a1d3-34ec-5959-0063e67f57e5/mzaf_10181674472834945673.plus.aac.p.m4a",
+          "sha256": "0af83429a85ee45016be318d62801365f548276a23355ae574fd15024f076772",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0437363326709144,
+          "checkedAt": "2026-12-15T01:09:32.110Z",
+          "recordingId": "apple_music:1504543890",
+          "artist": "The Affirmation",
+          "song": "Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/2a/92/7f/2a927fd6-a1d3-34ec-5959-0063e67f57e5/mzaf_10181674472834945673.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "25eff9943d0de00fddeeaaaf6a325d0c3b946dad98382934478922c44985f908",
+          "approvedInputRecordSha256": "5e3ab4f9af206885240ae94356ee705a601bf421660d80e649306114076bf19a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "NINA",
+        "song": "Born to Live",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/32/68/fa3268fd-9e6c-8404-8701-aee4a6004928/mzaf_16190912274424936527.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-03-16",
+        "duration_sec": "251.165",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/born-to-live/1504543880",
+        "source_url": "https://music.apple.com/us/album/born-to-live/1504543880?i=1504543891&uo=4",
+        "recording_id": "apple_music:1504543891",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "NINA",
+        "song": "Born to Live",
+        "recordingUrl": "https://music.apple.com/us/album/born-to-live/1504543880?i=1504543891&uo=4",
+        "recordingId": "apple_music:1504543891",
+        "provider": "apple_music",
+        "appleTrackId": "1504543891",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/32/68/fa3268fd-9e6c-8404-8701-aee4a6004928/mzaf_16190912274424936527.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/born-to-live/1504543880",
+        "evidenceLabel": "Apple Music · Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "602788607",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/born-to-live/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NINA"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:31.322Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/32/68/fa3268fd-9e6c-8404-8701-aee4a6004928/mzaf_16190912274424936527.plus.aac.p.m4a",
+          "sha256": "53fde6a6d82fdcae68af0d15041c1290273f6cd4948b07cfbdde064f2fcdb444",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.023826826668944,
+          "checkedAt": "2026-12-15T01:09:31.322Z",
+          "recordingId": "apple_music:1504543891",
+          "artist": "NINA",
+          "song": "Born to Live",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/32/68/fa3268fd-9e6c-8404-8701-aee4a6004928/mzaf_16190912274424936527.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e28c6b927fa9ec8dbe5b30ee7434e416cfe31579171745ef37c8db45daf96745",
+          "approvedInputRecordSha256": "75ea690c08fa36d1d1af75df5b959a909c5f45c77801ef9c34c255ae1a37dbc8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Cristian Bergagna",
+        "song": "Macabre",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b2/f4/5d/b2f45d08-c0d8-ff66-39a7-482454b4167a/mzaf_4621588634785109889.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-10-31",
+        "duration_sec": "265.785",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/macabre/1504543880",
+        "source_url": "https://music.apple.com/us/album/macabre/1504543880?i=1504543894&uo=4",
+        "recording_id": "apple_music:1504543894",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Cristian Bergagna",
+        "song": "Macabre",
+        "recordingUrl": "https://music.apple.com/us/album/macabre/1504543880?i=1504543894&uo=4",
+        "recordingId": "apple_music:1504543894",
+        "provider": "apple_music",
+        "appleTrackId": "1504543894",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b2/f4/5d/b2f45d08-c0d8-ff66-39a7-482454b4167a/mzaf_4621588634785109889.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/macabre/1504543880",
+        "evidenceLabel": "Apple Music · Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "396032341",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/macabre/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cristian Bergagna"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:34.703Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b2/f4/5d/b2f45d08-c0d8-ff66-39a7-482454b4167a/mzaf_4621588634785109889.plus.aac.p.m4a",
+          "sha256": "740ddaf041723eaba5ae34dbd7d372da565270eefec5b6206bec152c31e29089",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.243042523000206,
+          "checkedAt": "2026-12-15T01:09:34.703Z",
+          "recordingId": "apple_music:1504543894",
+          "artist": "Cristian Bergagna",
+          "song": "Macabre",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b2/f4/5d/b2f45d08-c0d8-ff66-39a7-482454b4167a/mzaf_4621588634785109889.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7149db566ccbd0b04de69bf8c49802e4ef7002d4c9afb642c2926b366c3da162",
+          "approvedInputRecordSha256": "245a91fa11c7fefc36b7bf46a51ab8aa094bbae7f0e1de95af17977ceadaf476"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Sunesis",
+        "song": "Be Alone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b4/b7/9f/b4b79f37-bcde-5e9d-cb84-91f29f8b9dc2/mzaf_10693380055047818453.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-04-24",
+        "duration_sec": "202.148",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/be-alone/1504543880",
+        "source_url": "https://music.apple.com/us/album/be-alone/1504543880?i=1504544048&uo=4",
+        "recording_id": "apple_music:1504544048",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Sunesis",
+        "song": "Be Alone",
+        "recordingUrl": "https://music.apple.com/us/album/be-alone/1504543880?i=1504544048&uo=4",
+        "recordingId": "apple_music:1504544048",
+        "provider": "apple_music",
+        "appleTrackId": "1504544048",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b4/b7/9f/b4b79f37-bcde-5e9d-cb84-91f29f8b9dc2/mzaf_10693380055047818453.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/be-alone/1504543880",
+        "evidenceLabel": "Apple Music · Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "344261835",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/be-alone/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sunesis"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:33.395Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b4/b7/9f/b4b79f37-bcde-5e9d-cb84-91f29f8b9dc2/mzaf_10693380055047818453.plus.aac.p.m4a",
+          "sha256": "3ea3032569f202d61f7a68945822450e5d6658dbb6007f4bc9f67eb0a6ec9584",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.124382004332896,
+          "checkedAt": "2026-12-15T01:09:33.395Z",
+          "recordingId": "apple_music:1504544048",
+          "artist": "Sunesis",
+          "song": "Be Alone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b4/b7/9f/b4b79f37-bcde-5e9d-cb84-91f29f8b9dc2/mzaf_10693380055047818453.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e42e957347d65a7e2820b7f9ddd7561729f45a02c59d018adc4e0613bf285235",
+          "approvedInputRecordSha256": "322e54ed8e99fb6a027a85f7f61f691888017568858a6879cf207d686ad1c916"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -479,5 +1217,19 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1440873357",
+      "apple_music:630366874",
+      "apple_music:1504543883",
+      "apple_music:1504543885",
+      "apple_music:1504543887",
+      "apple_music:1504543890",
+      "apple_music:1504543891",
+      "apple_music:1504543894",
+      "apple_music:1504544048"
+    ],
+    "verifiedAt": "2026-12-15T01:09:34.703Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "brazilian_funk",
-  "checkedAt": "2026-12-10T18:54:14.077Z",
+  "checkedAt": "2026-12-15T01:04:42.251Z",
   "records": [
     {
       "row": {
@@ -1394,6 +1394,416 @@
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
       }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "NUDISC",
+        "song": "Depressivo Brazilian Funk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6f/63/cd/6f63cd30-5140-e87e-3eae-1aee756b56f2/mzaf_13002897566313328468.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/bf/58/f1bf581a-764c-8773-a084-cd97babd251c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-10-08",
+        "duration_sec": "92.423",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/depressivo-brazilian-funk/1710977665",
+        "source_url": "https://music.apple.com/us/album/depressivo-brazilian-funk/1710977665?i=1710977666&uo=4",
+        "recording_id": "apple_music:1710977666",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "NUDISC",
+        "song": "Depressivo Brazilian Funk",
+        "recordingUrl": "https://music.apple.com/us/album/depressivo-brazilian-funk/1710977665?i=1710977666&uo=4",
+        "recordingId": "apple_music:1710977666",
+        "provider": "apple_music",
+        "appleTrackId": "1710977666",
+        "releaseTitle": "Depressivo Brazilian Funk - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6f/63/cd/6f63cd30-5140-e87e-3eae-1aee756b56f2/mzaf_13002897566313328468.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/depressivo-brazilian-funk/1710977665",
+        "evidenceLabel": "Apple Music · Depressivo Brazilian Funk - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1710977665",
+        "appleArtistId": "1710372272",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/depressivo-brazilian-funk/1710977665",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NUDISC"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:55.291Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6f/63/cd/6f63cd30-5140-e87e-3eae-1aee756b56f2/mzaf_13002897566313328468.plus.aac.p.m4a",
+          "sha256": "8e8ba6c4f27f25d23506e31ce4fac19214e8c556331247771bf61df59c4c35d8",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.001814,
+            "pcmBytes": 5296416
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.209490733336285,
+          "checkedAt": "2026-12-15T00:57:55.291Z",
+          "recordingId": "apple_music:1710977666",
+          "artist": "NUDISC",
+          "song": "Depressivo Brazilian Funk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6f/63/cd/6f63cd30-5140-e87e-3eae-1aee756b56f2/mzaf_13002897566313328468.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "43a4aecb8071036ec7c2970cbca6c753ebad1da6ff258e2394d1abe2dc2ce5f3",
+          "approvedInputRecordSha256": "45c7ae61c757397360da9b537197a6540db20ddab3a3fe1cd678c1096b9f0021"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "Mateusao Music SP",
+        "song": "Mtg Just Dance (Brazilian Funk)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/89/47/718947a8-c37b-cbbe-ca27-ee887e543af2/mzaf_12705872523556844875.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/ca/0b/66ca0bec-c6a6-999d-6835-c3e98552a30c/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-08-01",
+        "duration_sec": "93.283",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mtg-just-dance-brazilian-funk/1760850993",
+        "source_url": "https://music.apple.com/us/album/mtg-just-dance-brazilian-funk/1760850993?i=1760850994&uo=4",
+        "recording_id": "apple_music:1760850994",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "Mateusao Music SP",
+        "song": "Mtg Just Dance (Brazilian Funk)",
+        "recordingUrl": "https://music.apple.com/us/album/mtg-just-dance-brazilian-funk/1760850993?i=1760850994&uo=4",
+        "recordingId": "apple_music:1760850994",
+        "provider": "apple_music",
+        "appleTrackId": "1760850994",
+        "releaseTitle": "Mtg Just Dance (Brazilian Funk) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/89/47/718947a8-c37b-cbbe-ca27-ee887e543af2/mzaf_12705872523556844875.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mtg-just-dance-brazilian-funk/1760850993",
+        "evidenceLabel": "Apple Music · Mtg Just Dance (Brazilian Funk) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1760850993",
+        "appleArtistId": "1756660979",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/mtg-just-dance-brazilian-funk/1760850993",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mateusao Music SP"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:23.886Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/89/47/718947a8-c37b-cbbe-ca27-ee887e543af2/mzaf_12705872523556844875.plus.aac.p.m4a",
+          "sha256": "6cca884113f8b72834f851f46e4ff42d3e9e680675e9186188dd7541e7bfe439",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2234735220060444,
+          "checkedAt": "2026-12-15T00:57:23.886Z",
+          "recordingId": "apple_music:1760850994",
+          "artist": "Mateusao Music SP",
+          "song": "Mtg Just Dance (Brazilian Funk)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/89/47/718947a8-c37b-cbbe-ca27-ee887e543af2/mzaf_12705872523556844875.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5d66b21d7ef1fa74f9940fc364b5783fd452b335f01f73d6e54e435c79facd30",
+          "approvedInputRecordSha256": "6e6658237f382593da94efbb7b775e784ebc921e7c10df8b02d19e5de789359a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "Valesca Popozuda",
+        "song": "Beijinho no Ombro",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/be/ca/42beca98-ff21-8182-e613-6c730fb9fd17/mzaf_102680931869914571.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/5d/d9/ef5dd9da-38a9-edc7-c67b-c3a359596410/0.jpg/600x600bb.jpg",
+        "release_date": "2013-08-01",
+        "duration_sec": "180.689",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/beijinho-no-ombro/683328497?i=683328878&uo=4",
+        "recording_id": "apple_music:683328878",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "Valesca Popozuda",
+        "song": "Beijinho no Ombro",
+        "recordingUrl": "https://music.apple.com/us/album/beijinho-no-ombro/683328497?i=683328878&uo=4",
+        "recordingId": "apple_music:683328878",
+        "provider": "apple_music",
+        "appleTrackId": "683328878",
+        "releaseTitle": "Beijinho no Ombro - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/be/ca/42beca98-ff21-8182-e613-6c730fb9fd17/mzaf_102680931869914571.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Apple Music, Baile Funk Essentials. Exact song ID 683328878 in the editorial selection. Apple labels the recording as Baile Funk.",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "683328497",
+        "appleArtistId": "674632285",
+        "applePrimaryGenre": "Baile Funk",
+        "metadataUrl": "https://music.apple.com/us/album/beijinho-no-ombro/683328497",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Valesca Popozuda"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:41.134Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/be/ca/42beca98-ff21-8182-e613-6c730fb9fd17/mzaf_102680931869914571.plus.aac.p.m4a",
+          "sha256": "29f58c753eca7a916d3fbbf0e562d46d2c9c4607c7668be61e1bd14853cc8c6b",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2037985203325623,
+          "checkedAt": "2026-12-15T01:04:41.134Z",
+          "recordingId": "apple_music:683328878",
+          "artist": "Valesca Popozuda",
+          "song": "Beijinho no Ombro",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/be/ca/42beca98-ff21-8182-e613-6c730fb9fd17/mzaf_102680931869914571.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9599fabe879b4af9bce65618b03b2babcfc53744531e3ecfa1838aecf103ca20",
+          "approvedInputRecordSha256": "ec8e781e17dcc974f299c407f16a495493a5f206f4337efeced9570a4ceb7b7c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "Sapão",
+        "song": "Vou Desafiar Você",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/e4/27/b9e42731-0afd-bd6d-6d93-dbca96514cd0/mzaf_660484874511013687.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/4b/a3/a84ba33f-9490-87de-4099-022addd9e22f/0.jpg/600x600bb.jpg",
+        "release_date": "2014-12-02",
+        "duration_sec": "242.0",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/vou-desafiar-voc%C3%AA/947413997?i=947414013&uo=4",
+        "recording_id": "apple_music:947414013",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "Sapão",
+        "song": "Vou Desafiar Você",
+        "recordingUrl": "https://music.apple.com/us/album/vou-desafiar-voc%C3%AA/947413997?i=947414013&uo=4",
+        "recordingId": "apple_music:947414013",
+        "provider": "apple_music",
+        "appleTrackId": "947414013",
+        "releaseTitle": "Vou Desafiar Você - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/e4/27/b9e42731-0afd-bd6d-6d93-dbca96514cd0/mzaf_660484874511013687.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Apple Music, Baile Funk Essentials. Exact song ID 947414013 in the editorial selection. Apple labels the recording as Baile Funk.",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "947413997",
+        "appleArtistId": "741996324",
+        "applePrimaryGenre": "Baile Funk",
+        "metadataUrl": "https://music.apple.com/us/album/vou-desafiar-voc%C3%AA/947413997",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sapão"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:41.894Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/e4/27/b9e42731-0afd-bd6d-6d93-dbca96514cd0/mzaf_660484874511013687.plus.aac.p.m4a",
+          "sha256": "e1a2688bb55f75a27d3a5409d4d38f51d714080e84b592b2e04b07ffee065727",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.197308277330966,
+          "checkedAt": "2026-12-15T01:04:41.894Z",
+          "recordingId": "apple_music:947414013",
+          "artist": "Sapão",
+          "song": "Vou Desafiar Você",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/e4/27/b9e42731-0afd-bd6d-6d93-dbca96514cd0/mzaf_660484874511013687.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d78ee3369143cd9b5d03606d727d13efce457f211f7f374e14a6a7aad1f45160",
+          "approvedInputRecordSha256": "c674802def79b10ef9ec053689660ccf7b92cc15d84e125cb872fb1007ff9a77"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "MC Guime",
+        "song": "Plaque de 100",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/64/3a/54643a7f-d091-fbf5-d4d6-eb2cbdc37906/mzaf_426260495394062245.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/4c/da/66/4cda66f5-417a-e439-af85-7cd992103b8a/0.jpg/600x600bb.jpg",
+        "release_date": "2012-10-09",
+        "duration_sec": "178.0",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/plaque-de-100/959696276?i=959696642&uo=4",
+        "recording_id": "apple_music:959696642",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "MC Guime",
+        "song": "Plaque de 100",
+        "recordingUrl": "https://music.apple.com/us/album/plaque-de-100/959696276?i=959696642&uo=4",
+        "recordingId": "apple_music:959696642",
+        "provider": "apple_music",
+        "appleTrackId": "959696642",
+        "releaseTitle": "Plaque de 100 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/64/3a/54643a7f-d091-fbf5-d4d6-eb2cbdc37906/mzaf_426260495394062245.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Apple Music, Baile Funk Essentials. Exact song ID 959696642 in the editorial selection. Apple labels the recording as Baile Funk.",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "959696276",
+        "appleArtistId": "604682430",
+        "applePrimaryGenre": "Baile Funk",
+        "metadataUrl": "https://music.apple.com/us/album/plaque-de-100/959696276",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MC Guime"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:42.251Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/64/3a/54643a7f-d091-fbf5-d4d6-eb2cbdc37906/mzaf_426260495394062245.plus.aac.p.m4a",
+          "sha256": "192ca6391f5e9c5587a70dfcb39e4f0a1b6d2c2c20f6cece9877a5194a2ab890",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1286063736642244,
+          "checkedAt": "2026-12-15T01:04:42.251Z",
+          "recordingId": "apple_music:959696642",
+          "artist": "MC Guime",
+          "song": "Plaque de 100",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/64/3a/54643a7f-d091-fbf5-d4d6-eb2cbdc37906/mzaf_426260495394062245.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7aeed84061329623baa21aafe0c9d15585528feaa85a8796325f45105ded63b7",
+          "approvedInputRecordSha256": "ef6a5710fd5aebb245e2f34bbcad421a8a5bb19a45d840269f8af3423096a3fc"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -1421,5 +1831,15 @@
     "noProviderEquivalenceInferred": true,
     "tempoUnknown": true,
     "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability."
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1710977666",
+      "apple_music:1760850994",
+      "apple_music:683328878",
+      "apple_music:947414013",
+      "apple_music:959696642"
+    ],
+    "verifiedAt": "2026-12-15T01:04:42.251Z"
   }
 }

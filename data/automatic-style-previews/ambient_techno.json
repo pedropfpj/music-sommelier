@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ambient_techno",
-  "checkedAt": "2026-12-13T22:22:40.392Z",
+  "checkedAt": "2026-12-15T01:05:15.280Z",
   "records": [
     {
       "row": {
@@ -442,6 +442,416 @@
           "approvedInputRecordSha256": "61cd48dd73d6a615871bf9538f888607f76157a6a42784ef02507897837d3c44"
         }
       }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Ashley John Long",
+        "song": "Streets of Danger",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3c/4f/c7/3c4fc7d8-4e46-c383-938e-f7a9de79fabf/mzaf_3288914504666221502.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/03/cb/8b03cb85-331d-26f7-9dd6-f839ff19cde0/018736932212_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-02-20",
+        "duration_sec": "127.848",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/streets-of-danger/1453908723",
+        "source_url": "https://music.apple.com/us/album/streets-of-danger/1453908723?i=1453908724&uo=4",
+        "recording_id": "apple_music:1453908724",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Ashley John Long",
+        "song": "Streets of Danger",
+        "recordingUrl": "https://music.apple.com/us/album/streets-of-danger/1453908723?i=1453908724&uo=4",
+        "recordingId": "apple_music:1453908724",
+        "provider": "apple_music",
+        "appleTrackId": "1453908724",
+        "releaseTitle": "Ambient Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3c/4f/c7/3c4fc7d8-4e46-c383-938e-f7a9de79fabf/mzaf_3288914504666221502.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/streets-of-danger/1453908723",
+        "evidenceLabel": "Apple Music · Ambient Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1453908723",
+        "appleArtistId": "982590358",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/streets-of-danger/1453908723",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ashley John Long"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:54.552Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3c/4f/c7/3c4fc7d8-4e46-c383-938e-f7a9de79fabf/mzaf_3288914504666221502.plus.aac.p.m4a",
+          "sha256": "36f807957dcfa4337649434a1e25a54b7583d2443b07fc93fe45a6be6c3fd868",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.034657712335734,
+          "checkedAt": "2026-12-15T01:03:54.552Z",
+          "recordingId": "apple_music:1453908724",
+          "artist": "Ashley John Long",
+          "song": "Streets of Danger",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/3c/4f/c7/3c4fc7d8-4e46-c383-938e-f7a9de79fabf/mzaf_3288914504666221502.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4d5744b2c0042d0a99fc8f161647f1c076e0e3648bb24906331a20ff4249660e",
+          "approvedInputRecordSha256": "e4ea20115339c06400dca56a4b9563889823e351253746baa30b262305b81fb2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Marla B. Bisches",
+        "song": "Trans Ethic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/de/c7/cedec7f2-52e4-dda1-d925-449faf71d178/mzaf_6627644616596185354.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6d/02/d3/6d02d326-02de-45d3-1381-c52824a7c333/cover_10289758.jpg/600x600bb.jpg",
+        "release_date": "2023-08-24",
+        "duration_sec": "241.007",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trans-ethic/1714842040",
+        "source_url": "https://music.apple.com/us/album/trans-ethic/1714842040?i=1714842167&uo=4",
+        "recording_id": "apple_music:1714842167",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Marla B. Bisches",
+        "song": "Trans Ethic",
+        "recordingUrl": "https://music.apple.com/us/album/trans-ethic/1714842040?i=1714842167&uo=4",
+        "recordingId": "apple_music:1714842167",
+        "provider": "apple_music",
+        "appleTrackId": "1714842167",
+        "releaseTitle": "Ambient Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/de/c7/cedec7f2-52e4-dda1-d925-449faf71d178/mzaf_6627644616596185354.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trans-ethic/1714842040",
+        "evidenceLabel": "Apple Music · Ambient Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714842040",
+        "appleArtistId": "960675004",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/trans-ethic/1714842040",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marla B. Bisches"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:55.964Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/de/c7/cedec7f2-52e4-dda1-d925-449faf71d178/mzaf_6627644616596185354.plus.aac.p.m4a",
+          "sha256": "3c7075199d0521c0dc966ddc580e5a39bf74494c9f3625e0fa09cd2276b18e3d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1641379883365777,
+          "checkedAt": "2026-12-15T01:03:55.964Z",
+          "recordingId": "apple_music:1714842167",
+          "artist": "Marla B. Bisches",
+          "song": "Trans Ethic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/de/c7/cedec7f2-52e4-dda1-d925-449faf71d178/mzaf_6627644616596185354.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "676da19c5d4a7b49ca96c6c270a3cbc36802b1b86fcbd5de1270512da0c8d292",
+          "approvedInputRecordSha256": "017f9cca9fc6eef01ffe04bc1c3b3d4475d4c50a8a5bf5ac1297db4594e9f3a6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "membran 66",
+        "song": "Mutations",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/2c/10/252c1062-c1d7-7ddf-3909-319e160b1690/mzaf_16687601224529705024.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6d/02/d3/6d02d326-02de-45d3-1381-c52824a7c333/cover_10289758.jpg/600x600bb.jpg",
+        "release_date": "2023-10-29",
+        "duration_sec": "376.615",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mutations/1714842040",
+        "source_url": "https://music.apple.com/us/album/mutations/1714842040?i=1714842174&uo=4",
+        "recording_id": "apple_music:1714842174",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "membran 66",
+        "song": "Mutations",
+        "recordingUrl": "https://music.apple.com/us/album/mutations/1714842040?i=1714842174&uo=4",
+        "recordingId": "apple_music:1714842174",
+        "provider": "apple_music",
+        "appleTrackId": "1714842174",
+        "releaseTitle": "Ambient Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/2c/10/252c1062-c1d7-7ddf-3909-319e160b1690/mzaf_16687601224529705024.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mutations/1714842040",
+        "evidenceLabel": "Apple Music · Ambient Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714842040",
+        "appleArtistId": "1311305858",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/mutations/1714842040",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "membran 66"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:55.135Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/2c/10/252c1062-c1d7-7ddf-3909-319e160b1690/mzaf_16687601224529705024.plus.aac.p.m4a",
+          "sha256": "2740e5cf127fcf99e92c1c258edacb55c017264da0a982b58b221472e89e4525",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1911873776693964,
+          "checkedAt": "2026-12-15T01:03:55.135Z",
+          "recordingId": "apple_music:1714842174",
+          "artist": "membran 66",
+          "song": "Mutations",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/2c/10/252c1062-c1d7-7ddf-3909-319e160b1690/mzaf_16687601224529705024.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "718293755cdf40413edac7566193f874f6cceb4daa8f9897971bbcdbcab55d1f",
+          "approvedInputRecordSha256": "50752395e3f56d5a55560fe44a05bf148bd86124113b89b75c0dc0e1bdbadf5e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "NILS POT",
+        "song": "But I Return - GP NIXI (FX HD Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/b8/88/f1b8888a-c641-59ac-695f-21634fda0f92/mzaf_1481712621303050864.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6d/02/d3/6d02d326-02de-45d3-1381-c52824a7c333/cover_10289758.jpg/600x600bb.jpg",
+        "release_date": "2023-10-05",
+        "duration_sec": "372.48",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/but-i-return-gp-nixi-fx-hd-remaster/1714842040",
+        "source_url": "https://music.apple.com/us/album/but-i-return-gp-nixi-fx-hd-remaster/1714842040?i=1714842175&uo=4",
+        "recording_id": "apple_music:1714842175",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "NILS POT",
+        "song": "But I Return - GP NIXI (FX HD Remaster)",
+        "recordingUrl": "https://music.apple.com/us/album/but-i-return-gp-nixi-fx-hd-remaster/1714842040?i=1714842175&uo=4",
+        "recordingId": "apple_music:1714842175",
+        "provider": "apple_music",
+        "appleTrackId": "1714842175",
+        "releaseTitle": "Ambient Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/b8/88/f1b8888a-c641-59ac-695f-21634fda0f92/mzaf_1481712621303050864.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/but-i-return-gp-nixi-fx-hd-remaster/1714842040",
+        "evidenceLabel": "Apple Music · Ambient Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714842040",
+        "appleArtistId": "1550123380",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/but-i-return-gp-nixi-fx-hd-remaster/1714842040",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NILS POT"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:56.992Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/b8/88/f1b8888a-c641-59ac-695f-21634fda0f92/mzaf_1481712621303050864.plus.aac.p.m4a",
+          "sha256": "a2ac9fbc988f3f48b9f0ab120206d1e7d9dce612a971282a1477b8ac6c125f71",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.253072852329473,
+          "checkedAt": "2026-12-15T01:03:56.992Z",
+          "recordingId": "apple_music:1714842175",
+          "artist": "NILS POT",
+          "song": "But I Return - GP NIXI (FX HD Remaster)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/b8/88/f1b8888a-c641-59ac-695f-21634fda0f92/mzaf_1481712621303050864.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1e8aa6e516f87cd4a6715a314cb54e07f2a56c5d025be5272a53b1a67bcf2f8e",
+          "approvedInputRecordSha256": "5e5a4c46c09d2ff265f08f709d7583e05a0fb8bfaccfa2a46ea898fd8e4e96cd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Pure Ambient Drone",
+        "song": "Ambient Malfunction",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/79/ac/62/79ac6285-80a6-282e-ccbd-9d86e92e0382/mzaf_4999127151437601777.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3a/68/23/3a68235c-5d2b-643f-91ba-77ccf172e1d5/191061245759.jpg/600x600bb.jpg",
+        "release_date": "2017-01-07",
+        "duration_sec": "458.971",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ambient-malfunction/1196612761",
+        "source_url": "https://music.apple.com/us/album/ambient-malfunction/1196612761?i=1196612763&uo=4",
+        "recording_id": "apple_music:1196612763",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Pure Ambient Drone",
+        "song": "Ambient Malfunction",
+        "recordingUrl": "https://music.apple.com/us/album/ambient-malfunction/1196612761?i=1196612763&uo=4",
+        "recordingId": "apple_music:1196612763",
+        "provider": "apple_music",
+        "appleTrackId": "1196612763",
+        "releaseTitle": "Ambient Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/79/ac/62/79ac6285-80a6-282e-ccbd-9d86e92e0382/mzaf_4999127151437601777.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ambient-malfunction/1196612761",
+        "evidenceLabel": "Apple Music · Ambient Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1196612761",
+        "appleArtistId": "996096953",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ambient-malfunction/1196612761",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pure Ambient Drone"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:15.280Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/79/ac/62/79ac6285-80a6-282e-ccbd-9d86e92e0382/mzaf_4999127151437601777.plus.aac.p.m4a",
+          "sha256": "763918dfe37c03a1822dc4a22b43611aa58c9b07a401b4904d152205370e2e19",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0788303693323407,
+          "checkedAt": "2026-12-15T01:05:15.280Z",
+          "recordingId": "apple_music:1196612763",
+          "artist": "Pure Ambient Drone",
+          "song": "Ambient Malfunction",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/79/ac/62/79ac6285-80a6-282e-ccbd-9d86e92e0382/mzaf_4999127151437601777.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cbd6fc8aa41d4ec027c41353136e2e8ce3e0a2a17012847cd2319f2f77babcae",
+          "approvedInputRecordSha256": "c345f12ab9c38341841cbb5719faf78cbb655d07be48536086a165c14805c8fe"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -507,5 +917,15 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1453908724",
+      "apple_music:1714842167",
+      "apple_music:1714842174",
+      "apple_music:1714842175",
+      "apple_music:1196612763"
+    ],
+    "verifiedAt": "2026-12-15T01:05:15.280Z"
   }
 }

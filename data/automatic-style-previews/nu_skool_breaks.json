@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "nu_skool_breaks",
-  "checkedAt": "2026-12-13T22:28:36.134Z",
+  "checkedAt": "2026-12-15T01:05:38.348Z",
   "records": [
     {
       "row": {
@@ -430,6 +430,592 @@
           "approvedInputRecordSha256": "c5fbfd0872b1da956f38941f159308c9d5b0361a556def2747850084ca38609c"
         }
       }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Chevy One, Sample Magic & David Felton",
+        "song": "Need for Speed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/40/30/6d4030f6-7703-8489-8123-a9e3aa6668ae/mzaf_17938699447176668949.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/d8/2f/a9d82fb1-39aa-043c-66ca-9220ee24cf81/5060189083596.png/600x600bb.jpg",
+        "release_date": "2012-03-01",
+        "duration_sec": "179.584",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/need-for-speed/1162131232",
+        "source_url": "https://music.apple.com/us/album/need-for-speed/1162131232?i=1162132626&uo=4",
+        "recording_id": "apple_music:1162132626",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Chevy One, Sample Magic & David Felton",
+        "song": "Need for Speed",
+        "recordingUrl": "https://music.apple.com/us/album/need-for-speed/1162131232?i=1162132626&uo=4",
+        "recordingId": "apple_music:1162132626",
+        "provider": "apple_music",
+        "appleTrackId": "1162132626",
+        "releaseTitle": "Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/40/30/6d4030f6-7703-8489-8123-a9e3aa6668ae/mzaf_17938699447176668949.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/need-for-speed/1162131232",
+        "evidenceLabel": "Apple Music · Nu Skool Breaks",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1162131232",
+        "appleArtistId": "285462004",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/need-for-speed/1162131232",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chevy One, Sample Magic & David Felton"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:25.311Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/40/30/6d4030f6-7703-8489-8123-a9e3aa6668ae/mzaf_17938699447176668949.plus.aac.p.m4a",
+          "sha256": "633d55d42df7e29ad770c3bf11f60796b9a4fdee67c3ee5fd344189597b0b6b2",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.171511987666692,
+          "checkedAt": "2026-12-15T01:03:25.311Z",
+          "recordingId": "apple_music:1162132626",
+          "artist": "Chevy One, Sample Magic & David Felton",
+          "song": "Need for Speed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/40/30/6d4030f6-7703-8489-8123-a9e3aa6668ae/mzaf_17938699447176668949.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0f8e99b6d7c05b40046e17547c2bc0850a60a126610e6d99c74808fa6d22f38d",
+          "approvedInputRecordSha256": "b5bf3248cb0beb36fea2d8e8aed1e74ce813bc550cf528a41a056ce4f16e6871"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Doc Trashz",
+        "song": "Rock Da Place",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/59/f4/28/59f4281a-e8ff-c776-2b2f-9bb12ef89cc9/mzaf_4366699826649564475.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/4e/60/4c/4e604ce0-519a-9055-7ec1-0be405f2d656/192650029446_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-06-01",
+        "duration_sec": "419.067",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/rock-da-place/1361914102",
+        "source_url": "https://music.apple.com/gb/album/rock-da-place/1361914102?i=1361914110&uo=4",
+        "recording_id": "apple_music:1361914110",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Doc Trashz",
+        "song": "Rock Da Place",
+        "recordingUrl": "https://music.apple.com/gb/album/rock-da-place/1361914102?i=1361914110&uo=4",
+        "recordingId": "apple_music:1361914110",
+        "provider": "apple_music",
+        "appleTrackId": "1361914110",
+        "releaseTitle": "Nu Skool Summer Breaks - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/59/f4/28/59f4281a-e8ff-c776-2b2f-9bb12ef89cc9/mzaf_4366699826649564475.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/rock-da-place/1361914102",
+        "evidenceLabel": "Apple Music · Nu Skool Summer Breaks - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1361914102",
+        "appleArtistId": "282765373",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/gb/album/rock-da-place/1361914102",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Doc Trashz"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:35.453Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/59/f4/28/59f4281a-e8ff-c776-2b2f-9bb12ef89cc9/mzaf_4366699826649564475.plus.aac.p.m4a",
+          "sha256": "3b064a73ae49a61877660b86dd46c56ea45883e86da0f4e9c3d934057bf962b1",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.218425337667073,
+          "checkedAt": "2026-12-15T01:03:35.453Z",
+          "recordingId": "apple_music:1361914110",
+          "artist": "Doc Trashz",
+          "song": "Rock Da Place",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/59/f4/28/59f4281a-e8ff-c776-2b2f-9bb12ef89cc9/mzaf_4366699826649564475.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c70bebb5b07ed4917232af6c518d14d2b376cb365ffa8c9eda4ac57147088b9e",
+          "approvedInputRecordSha256": "ba3d2dd3968e8f3e90e68502d1e54f272c6a4735545b8013d1375695a3e2e884"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Smoke Sign",
+        "song": "Come Out & Play (Somabytes Nu Skool Breaks Remix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/d1/be/10d1be69-6b43-08fc-849f-1e807438bbe8/mzaf_3708365813220772345.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/c3/07/34c30703-a14a-b0ab-e994-521fa9991a1c/887158904448_cover.jpg/600x600bb.jpg",
+        "release_date": "2014-07-25",
+        "duration_sec": "345.263",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/come-out-play-somabytes-nu-skool-breaks-remix/1764092074?i=1764092075&uo=4",
+        "source_url": "https://music.apple.com/us/album/come-out-play-somabytes-nu-skool-breaks-remix/1764092074?i=1764092075&uo=4",
+        "recording_id": "apple_music:1764092075",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Smoke Sign",
+        "song": "Come Out & Play (Somabytes Nu Skool Breaks Remix)",
+        "recordingUrl": "https://music.apple.com/us/album/come-out-play-somabytes-nu-skool-breaks-remix/1764092074?i=1764092075&uo=4",
+        "recordingId": "apple_music:1764092075",
+        "provider": "apple_music",
+        "appleTrackId": "1764092075",
+        "releaseTitle": "Come Out and Play Remixes",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/d1/be/10d1be69-6b43-08fc-849f-1e807438bbe8/mzaf_3708365813220772345.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/come-out-play-somabytes-nu-skool-breaks-remix/1764092074?i=1764092075&uo=4",
+        "evidenceLabel": "Apple Music · Come Out & Play (Somabytes Nu Skool Breaks Remix) · Breakbeat",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1764092074",
+        "appleArtistId": "396624392",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/come-out-play-somabytes-nu-skool-breaks-remix/1764092074",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Smoke Sign"
+          },
+          {
+            "field": "trackName",
+            "value": "Somabytes Nu Skool Breaks",
+            "substring": "(Somabytes Nu Skool Breaks Remix)",
+            "kind": "explicit_named_remixer_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:39.407Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/d1/be/10d1be69-6b43-08fc-849f-1e807438bbe8/mzaf_3708365813220772345.plus.aac.p.m4a",
+          "sha256": "f4f5712a7eee3cca1a75a77db4bdcf71e698462370954483ca67eef6950565be",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.165424377666789,
+          "checkedAt": "2026-12-15T01:03:39.407Z",
+          "recordingId": "apple_music:1764092075",
+          "artist": "Smoke Sign",
+          "song": "Come Out & Play (Somabytes Nu Skool Breaks Remix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/d1/be/10d1be69-6b43-08fc-849f-1e807438bbe8/mzaf_3708365813220772345.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "06d5242774e2affa0a07b63da015c7cd8c25a16b0b05791d1dd08b3ab22b0663",
+          "approvedInputRecordSha256": "721193e6eb75a1fe061e663af1cb1fa19bc68b89c0b39e5bcb85f06a7657dc79"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Phunk Sinatra & Basement Freaks",
+        "song": "Sound Like That (Basement Remix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a1/ac/02/a1ac02ef-d346-7cbe-fcba-f10ed72b41d5/mzaf_3264702610023559397.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/4e/60/4c/4e604ce0-519a-9055-7ec1-0be405f2d656/192650029446_cover.jpg/600x600bb.jpg",
+        "release_date": "2008-06-01",
+        "duration_sec": "254.213",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/sound-like-that-basement-remix/1361914102",
+        "source_url": "https://music.apple.com/gb/album/sound-like-that-basement-remix/1361914102?i=1361914109&uo=4",
+        "recording_id": "apple_music:1361914109",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Phunk Sinatra & Basement Freaks",
+        "song": "Sound Like That (Basement Remix)",
+        "recordingUrl": "https://music.apple.com/gb/album/sound-like-that-basement-remix/1361914102?i=1361914109&uo=4",
+        "recordingId": "apple_music:1361914109",
+        "provider": "apple_music",
+        "appleTrackId": "1361914109",
+        "releaseTitle": "Nu Skool Summer Breaks - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a1/ac/02/a1ac02ef-d346-7cbe-fcba-f10ed72b41d5/mzaf_3264702610023559397.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/sound-like-that-basement-remix/1361914102",
+        "evidenceLabel": "Apple Music · Nu Skool Summer Breaks - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1361914102",
+        "appleArtistId": "823359960",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/gb/album/sound-like-that-basement-remix/1361914102",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phunk Sinatra & Basement Freaks"
+          },
+          {
+            "field": "trackName",
+            "value": "Basement",
+            "substring": "(Basement Remix)",
+            "kind": "explicit_named_remixer_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:43.024Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a1/ac/02/a1ac02ef-d346-7cbe-fcba-f10ed72b41d5/mzaf_3264702610023559397.plus.aac.p.m4a",
+          "sha256": "7846cc35a0304bac9ed281170a866629aa112281d9e89b88f5e511054428e95d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.195882785003013,
+          "checkedAt": "2026-12-15T01:03:43.024Z",
+          "recordingId": "apple_music:1361914109",
+          "artist": "Phunk Sinatra & Basement Freaks",
+          "song": "Sound Like That (Basement Remix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/a1/ac/02/a1ac02ef-d346-7cbe-fcba-f10ed72b41d5/mzaf_3264702610023559397.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af20754c829a19e292727e2e240673603e56c2f7089451c5338e4d22483d2292",
+          "approvedInputRecordSha256": "4ccdcd747bafa41ad463ff1225faf6832c5da8f062b392e5a677cb9da8dc428d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "VALSTRIKE",
+        "song": "Black Rain (Nu-Skool Breaks Asian PowerFull)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/9e/b0/5a9eb090-bc90-bbbd-f69c-d55bf6707095/mzaf_1567173992281301502.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/fb/b5/c5fbb5fc-143a-54eb-dbe8-acee509d2f2e/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-10-13",
+        "duration_sec": "248.36",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/black-rain-nu-skool-breaks-asian-powerfull/6822135190",
+        "source_url": "https://music.apple.com/us/album/black-rain-nu-skool-breaks-asian-powerfull/6822135190?i=6822135196&uo=4",
+        "recording_id": "apple_music:6822135196",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "VALSTRIKE",
+        "song": "Black Rain (Nu-Skool Breaks Asian PowerFull)",
+        "recordingUrl": "https://music.apple.com/us/album/black-rain-nu-skool-breaks-asian-powerfull/6822135190?i=6822135196&uo=4",
+        "recordingId": "apple_music:6822135196",
+        "provider": "apple_music",
+        "appleTrackId": "6822135196",
+        "releaseTitle": "Black Rain (Nu-Skool Breaks Asian PowerFull) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/9e/b0/5a9eb090-bc90-bbbd-f69c-d55bf6707095/mzaf_1567173992281301502.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/black-rain-nu-skool-breaks-asian-powerfull/6822135190",
+        "evidenceLabel": "Apple Music · Black Rain (Nu-Skool Breaks Asian PowerFull) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6822135190",
+        "appleArtistId": "1839060727",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/black-rain-nu-skool-breaks-asian-powerfull/6822135190",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "VALSTRIKE"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:29.767Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/9e/b0/5a9eb090-bc90-bbbd-f69c-d55bf6707095/mzaf_1567173992281301502.plus.aac.p.m4a",
+          "sha256": "4743934af8734a641cac987a059d5c9df0191ce164b4dc6ee4f46a64e3f8222c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1958636919968604,
+          "checkedAt": "2026-12-15T01:05:29.767Z",
+          "recordingId": "apple_music:6822135196",
+          "artist": "VALSTRIKE",
+          "song": "Black Rain (Nu-Skool Breaks Asian PowerFull)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/9e/b0/5a9eb090-bc90-bbbd-f69c-d55bf6707095/mzaf_1567173992281301502.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fb72df3c925308f6b647fec707c9e5747da2c7a39dae81f1fe6d8c17dfb5af9d",
+          "approvedInputRecordSha256": "32e6aa7794a2d6c0cc2a92810ea24b7af4841a91999348594f730491546d6516"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "DJ Justin Johnson",
+        "song": "Go Back (Funky Nu Skool Breaks Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/fd/7f/89/fd7f899b-fe2f-0094-e20e-215eb49c0e8f/mzaf_15685567587429087712.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f9/da/00/f9da0088-e4ee-3a58-fc79-40b971cd9508/759952184374_cover.jpg/600x600bb.jpg",
+        "release_date": "2010-12-13",
+        "duration_sec": "363.75",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/go-back-funky-nu-skool-breaks-mix/1627945755",
+        "source_url": "https://music.apple.com/gb/album/go-back-funky-nu-skool-breaks-mix/1627945755?i=1627945758&uo=4",
+        "recording_id": "apple_music:1627945758",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "DJ Justin Johnson",
+        "song": "Go Back (Funky Nu Skool Breaks Mix)",
+        "recordingUrl": "https://music.apple.com/gb/album/go-back-funky-nu-skool-breaks-mix/1627945755?i=1627945758&uo=4",
+        "recordingId": "apple_music:1627945758",
+        "provider": "apple_music",
+        "appleTrackId": "1627945758",
+        "releaseTitle": "Go Back (Funky Nu Skool Breaks Mix) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/fd/7f/89/fd7f899b-fe2f-0094-e20e-215eb49c0e8f/mzaf_15685567587429087712.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/go-back-funky-nu-skool-breaks-mix/1627945755",
+        "evidenceLabel": "Apple Music · Go Back (Funky Nu Skool Breaks Mix) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1627945755",
+        "appleArtistId": "495247442",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/go-back-funky-nu-skool-breaks-mix/1627945755",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Justin Johnson"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:33.724Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/fd/7f/89/fd7f899b-fe2f-0094-e20e-215eb49c0e8f/mzaf_15685567587429087712.plus.aac.p.m4a",
+          "sha256": "b7950fc773f2942487d2603c2bfc93a8f9567b504f98efc96589a4b692951c76",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.046459270328528,
+          "checkedAt": "2026-12-15T01:05:33.724Z",
+          "recordingId": "apple_music:1627945758",
+          "artist": "DJ Justin Johnson",
+          "song": "Go Back (Funky Nu Skool Breaks Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/fd/7f/89/fd7f899b-fe2f-0094-e20e-215eb49c0e8f/mzaf_15685567587429087712.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "eab9793331c14e9e93aeb89a22285ab2d379b7e077dd33448eba4c3a522e69a3",
+          "approvedInputRecordSha256": "80e0babb2b76d0585aa2a6b5ade5236bc6201dbb519a3e57618674b3fd8ea254"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Joy Stick 64",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/7d/ca/e07dcadf-1e8a-b59e-1c1f-abc05809af8b/mzaf_7980828046375032042.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/f5/90/80f59051-63c2-7fab-ee56-96e7b1827eaa/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-07-31",
+        "duration_sec": "193.84",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joy-stick-64/6783169530",
+        "source_url": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "recording_id": "apple_music:6783169574",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Cyberw3r",
+        "song": "Joy Stick 64",
+        "recordingUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530?i=6783169574&uo=4",
+        "recordingId": "apple_music:6783169574",
+        "provider": "apple_music",
+        "appleTrackId": "6783169574",
+        "releaseTitle": "Its Nu Skool Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/7d/ca/e07dcadf-1e8a-b59e-1c1f-abc05809af8b/mzaf_7980828046375032042.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530",
+        "evidenceLabel": "Apple Music · Its Nu Skool Breaks",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6783169530",
+        "appleArtistId": "1892461754",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/joy-stick-64/6783169530",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyberw3r"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:38.348Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/7d/ca/e07dcadf-1e8a-b59e-1c1f-abc05809af8b/mzaf_7980828046375032042.plus.aac.p.m4a",
+          "sha256": "f12086a741703d910b6201919c3913f5e307d4a60f4d854541edf72532872669",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.01288,
+            "pcmBytes": 5298368
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.223681445665387,
+          "checkedAt": "2026-12-15T01:05:38.348Z",
+          "recordingId": "apple_music:6783169574",
+          "artist": "Cyberw3r",
+          "song": "Joy Stick 64",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/7d/ca/e07dcadf-1e8a-b59e-1c1f-abc05809af8b/mzaf_7980828046375032042.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1643acba22bc3a9b6a30b75e6593221854807c1ecf2ddf7d2fe6c57bf316885d",
+          "approvedInputRecordSha256": "9bf61846b7bcb8537dcfdf0ce5a974d24e52b21473b547d76fbf505fa634419d"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -475,6 +1061,22 @@
       "participants": [
         "Gresby Race Nash"
       ]
+    },
+    {
+      "artist": "Smoke Sign",
+      "song": "Come Out & Play (Somabytes Nu Skool Breaks Remix)",
+      "recordingId": "apple_music:1764092075",
+      "participants": [
+        "Somabytes Nu Skool Breaks"
+      ]
+    },
+    {
+      "artist": "Phunk Sinatra & Basement Freaks",
+      "song": "Sound Like That (Basement Remix)",
+      "recordingId": "apple_music:1361914109",
+      "participants": [
+        "Basement"
+      ]
     }
   ],
   "provenance": {
@@ -496,5 +1098,17 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1162132626",
+      "apple_music:1361914110",
+      "apple_music:1764092075",
+      "apple_music:1361914109",
+      "apple_music:6822135196",
+      "apple_music:1627945758",
+      "apple_music:6783169574"
+    ],
+    "verifiedAt": "2026-12-15T01:05:38.348Z"
   }
 }

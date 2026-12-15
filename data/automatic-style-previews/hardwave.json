@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardwave",
-  "checkedAt": "2026-12-13T22:19:27.023Z",
+  "checkedAt": "2026-12-15T00:56:22.452Z",
   "records": [
     {
       "row": {
@@ -456,6 +456,662 @@
           "approvedInputRecordSha256": "81507263963bd68f2b9ff7386db81f97dd39f01fb198fcfbc6f56e142fcf8f28"
         }
       }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "ZØMB",
+        "song": "Tenebra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/00/e7/39/00e7393a-a262-ea37-e736-1e5ac2bb283b/mzaf_2251525541443405134.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/fe/98/2cfe98ed-d494-2cc7-1dd6-346e3d9800aa/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-02",
+        "duration_sec": "213.854",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tenebra/1713243167",
+        "source_url": "https://music.apple.com/us/album/tenebra/1713243167?i=1713243178&uo=4",
+        "recording_id": "apple_music:1713243178",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "ZØMB",
+        "song": "Tenebra",
+        "recordingUrl": "https://music.apple.com/us/album/tenebra/1713243167?i=1713243178&uo=4",
+        "recordingId": "apple_music:1713243178",
+        "provider": "apple_music",
+        "appleTrackId": "1713243178",
+        "releaseTitle": "Hardwave: Chapter 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/00/e7/39/00e7393a-a262-ea37-e736-1e5ac2bb283b/mzaf_2251525541443405134.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tenebra/1713243167",
+        "evidenceLabel": "Apple Music release: Hardwave: Chapter 4",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713243167",
+        "appleArtistId": "1484555438",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tenebra/1713243167",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ZØMB"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:17.249Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/00/e7/39/00e7393a-a262-ea37-e736-1e5ac2bb283b/mzaf_2251525541443405134.plus.aac.p.m4a",
+          "sha256": "bbf895010cae4b93a89fa42550397e69dafef810da0860a1e83b6eafef80c87e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1455496503359908,
+          "checkedAt": "2026-12-15T00:56:17.249Z",
+          "recordingId": "apple_music:1713243178",
+          "artist": "ZØMB",
+          "song": "Tenebra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/00/e7/39/00e7393a-a262-ea37-e736-1e5ac2bb283b/mzaf_2251525541443405134.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "70ef5cbcc65e9b111e78c6763589b00cb49f19557aabd81a98103e708ee53b02",
+          "approvedInputRecordSha256": "2185338ddd688eba98d8fc615cc5c5a2010f55750b3071d67965674310e0800f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Flat Sprite",
+        "song": "Ghosts in Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/fb/0d/19fb0dcc-03a5-fd09-ed6a-e79788050dd5/mzaf_13170779685115012782.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/fe/98/2cfe98ed-d494-2cc7-1dd6-346e3d9800aa/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-02",
+        "duration_sec": "205.714",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ghosts-in-time/1713243167",
+        "source_url": "https://music.apple.com/us/album/ghosts-in-time/1713243167?i=1713243194&uo=4",
+        "recording_id": "apple_music:1713243194",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Flat Sprite",
+        "song": "Ghosts in Time",
+        "recordingUrl": "https://music.apple.com/us/album/ghosts-in-time/1713243167?i=1713243194&uo=4",
+        "recordingId": "apple_music:1713243194",
+        "provider": "apple_music",
+        "appleTrackId": "1713243194",
+        "releaseTitle": "Hardwave: Chapter 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/fb/0d/19fb0dcc-03a5-fd09-ed6a-e79788050dd5/mzaf_13170779685115012782.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ghosts-in-time/1713243167",
+        "evidenceLabel": "Apple Music release: Hardwave: Chapter 4",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713243167",
+        "appleArtistId": "1456485495",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ghosts-in-time/1713243167",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Flat Sprite"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:18.664Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/fb/0d/19fb0dcc-03a5-fd09-ed6a-e79788050dd5/mzaf_13170779685115012782.plus.aac.p.m4a",
+          "sha256": "8bd01bde4d76dc5985d64fc4ac88e424a180a646aae8ca9d616684ab26e5a5fe",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.190581210995637,
+          "checkedAt": "2026-12-15T00:56:18.664Z",
+          "recordingId": "apple_music:1713243194",
+          "artist": "Flat Sprite",
+          "song": "Ghosts in Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/19/fb/0d/19fb0dcc-03a5-fd09-ed6a-e79788050dd5/mzaf_13170779685115012782.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "455e35ab6bacdcbeee76c167ca4a331682b6964fbd4fe853a4ae70963e884c11",
+          "approvedInputRecordSha256": "d423f8b0242d90f3d03d52e1529003efb4882bf9c8ce1e4e51113afd2aef7315"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Antent",
+        "song": "Without You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/f5/43/18f54327-3d36-e601-18cd-0c6893713f8a/mzaf_10936090481235471451.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3d/90/51/3d9051be-4c68-747c-cd09-2852f71a6b16/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-11-16",
+        "duration_sec": "212.668",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/without-you/1713753535",
+        "source_url": "https://music.apple.com/us/album/without-you/1713753535?i=1713753536&uo=4",
+        "recording_id": "apple_music:1713753536",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Antent",
+        "song": "Without You",
+        "recordingUrl": "https://music.apple.com/us/album/without-you/1713753535?i=1713753536&uo=4",
+        "recordingId": "apple_music:1713753536",
+        "provider": "apple_music",
+        "appleTrackId": "1713753536",
+        "releaseTitle": "Hardwave: Chapter 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/f5/43/18f54327-3d36-e601-18cd-0c6893713f8a/mzaf_10936090481235471451.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/without-you/1713753535",
+        "evidenceLabel": "Apple Music release: Hardwave: Chapter 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713753535",
+        "appleArtistId": "651942154",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/without-you/1713753535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Antent"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:19.082Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/f5/43/18f54327-3d36-e601-18cd-0c6893713f8a/mzaf_10936090481235471451.plus.aac.p.m4a",
+          "sha256": "f567a2953d3913bc7583627a5eb74fedcf37a0bf20d673c96df22bfecb0136c8",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.18550141466271,
+          "checkedAt": "2026-12-15T00:56:19.082Z",
+          "recordingId": "apple_music:1713753536",
+          "artist": "Antent",
+          "song": "Without You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/18/f5/43/18f54327-3d36-e601-18cd-0c6893713f8a/mzaf_10936090481235471451.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3b667df09237b36f5794e0802b44a91f8bd385d1b5e617cb59d8245bab6a64e3",
+          "approvedInputRecordSha256": "47b44e194187536eef7a0ff5423d504b28df9c25e3249dc107fdb39036ec9681"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Artonoise",
+        "song": "Inevitable Ontology",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0e/cf/63/0ecf6351-a15c-1374-cd44-a7eb224e042a/mzaf_16663576539497657996.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3d/90/51/3d9051be-4c68-747c-cd09-2852f71a6b16/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-11-16",
+        "duration_sec": "454.0",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/inevitable-ontology/1713753535",
+        "source_url": "https://music.apple.com/us/album/inevitable-ontology/1713753535?i=1713753555&uo=4",
+        "recording_id": "apple_music:1713753555",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Artonoise",
+        "song": "Inevitable Ontology",
+        "recordingUrl": "https://music.apple.com/us/album/inevitable-ontology/1713753535?i=1713753555&uo=4",
+        "recordingId": "apple_music:1713753555",
+        "provider": "apple_music",
+        "appleTrackId": "1713753555",
+        "releaseTitle": "Hardwave: Chapter 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0e/cf/63/0ecf6351-a15c-1374-cd44-a7eb224e042a/mzaf_16663576539497657996.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/inevitable-ontology/1713753535",
+        "evidenceLabel": "Apple Music release: Hardwave: Chapter 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713753535",
+        "appleArtistId": "1398286865",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/inevitable-ontology/1713753535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Artonoise"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:19.714Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0e/cf/63/0ecf6351-a15c-1374-cd44-a7eb224e042a/mzaf_16663576539497657996.plus.aac.p.m4a",
+          "sha256": "d68a28fed0a1c734a4646605e4a22fbd4b7df87e8c49a325d91aae88cba54be2",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1336673403286106,
+          "checkedAt": "2026-12-15T00:56:19.714Z",
+          "recordingId": "apple_music:1713753555",
+          "artist": "Artonoise",
+          "song": "Inevitable Ontology",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0e/cf/63/0ecf6351-a15c-1374-cd44-a7eb224e042a/mzaf_16663576539497657996.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "261caacff7722f477b6cfdd19962056d7f9882f648b14ebd19113d835df3047c",
+          "approvedInputRecordSha256": "b1936846a590bdaa60fcaef37e9643eaf28aa52803ca66a8fa7a230d6068b5a6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "NIVEK FFORHS",
+        "song": "Ecstacy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/a7/25/4ea7251d-9164-0215-3e09-b295ad5e820d/mzaf_5077570505355246914.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/69/3d/19/693d19ab-dc75-5b59-a268-40764832cc13/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-08-19",
+        "duration_sec": "222.211",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ecstacy/1713754448",
+        "source_url": "https://music.apple.com/us/album/ecstacy/1713754448?i=1713754737&uo=4",
+        "recording_id": "apple_music:1713754737",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "NIVEK FFORHS",
+        "song": "Ecstacy",
+        "recordingUrl": "https://music.apple.com/us/album/ecstacy/1713754448?i=1713754737&uo=4",
+        "recordingId": "apple_music:1713754737",
+        "provider": "apple_music",
+        "appleTrackId": "1713754737",
+        "releaseTitle": "Hardwave: Chapter 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/a7/25/4ea7251d-9164-0215-3e09-b295ad5e820d/mzaf_5077570505355246914.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ecstacy/1713754448",
+        "evidenceLabel": "Apple Music release: Hardwave: Chapter 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713754448",
+        "appleArtistId": "1460584600",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/ecstacy/1713754448",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NIVEK FFORHS"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:20.432Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/a7/25/4ea7251d-9164-0215-3e09-b295ad5e820d/mzaf_5077570505355246914.plus.aac.p.m4a",
+          "sha256": "0e32997d5d163a88c10a6cad133b7f04df37219a762a9afb644b49795e083fe6",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1668169333399585,
+          "checkedAt": "2026-12-15T00:56:20.432Z",
+          "recordingId": "apple_music:1713754737",
+          "artist": "NIVEK FFORHS",
+          "song": "Ecstacy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/a7/25/4ea7251d-9164-0215-3e09-b295ad5e820d/mzaf_5077570505355246914.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aebd67fa0bd3e7de20f907ebabaae421752e8d7ecf0063ac9f99837ee7de8f54",
+          "approvedInputRecordSha256": "f9fc2959f00b0a7de8776401199c23a39b5e193a267d70a29b3fd17c2103f5d6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "TEARZ",
+        "song": "Going Under",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/a9/f6/4ba9f67d-8a83-c39d-52c2-bdb1b590d207/mzaf_10497971165113719425.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/25/27/b925275d-3ce3-d6a2-33fb-cf25859f6e4b/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-12",
+        "duration_sec": "170.065",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/going-under/1713806759",
+        "source_url": "https://music.apple.com/us/album/going-under/1713806759?i=1713806763&uo=4",
+        "recording_id": "apple_music:1713806763",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "TEARZ",
+        "song": "Going Under",
+        "recordingUrl": "https://music.apple.com/us/album/going-under/1713806759?i=1713806763&uo=4",
+        "recordingId": "apple_music:1713806763",
+        "provider": "apple_music",
+        "appleTrackId": "1713806763",
+        "releaseTitle": "Hardwave: Chapter 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/a9/f6/4ba9f67d-8a83-c39d-52c2-bdb1b590d207/mzaf_10497971165113719425.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/going-under/1713806759",
+        "evidenceLabel": "Apple Music release: Hardwave: Chapter 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713806759",
+        "appleArtistId": "1494338268",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/going-under/1713806759",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TEARZ"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:21.013Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/a9/f6/4ba9f67d-8a83-c39d-52c2-bdb1b590d207/mzaf_10497971165113719425.plus.aac.p.m4a",
+          "sha256": "fcb6a3683af4e540a93249b6680d539604a7b4e7dd7f1590f3928af324db3fad",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1542390086680823,
+          "checkedAt": "2026-12-15T00:56:21.013Z",
+          "recordingId": "apple_music:1713806763",
+          "artist": "TEARZ",
+          "song": "Going Under",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/a9/f6/4ba9f67d-8a83-c39d-52c2-bdb1b590d207/mzaf_10497971165113719425.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8bd8eb8838dfe03b22d334d4571cef3fcc8d214461e2026e4cb5220c38357392",
+          "approvedInputRecordSha256": "760a05b51cba125ede248c4a6ae455081d475766de2128aed366882800814770"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Tomkillsjerry",
+        "song": "Teleses",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0b/a3/b7/0ba3b701-e5ec-01cb-7128-47895dd1e5f9/mzaf_16500866450179436683.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/25/27/b925275d-3ce3-d6a2-33fb-cf25859f6e4b/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-12",
+        "duration_sec": "365.163",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/teleses/1713806759",
+        "source_url": "https://music.apple.com/us/album/teleses/1713806759?i=1713806768&uo=4",
+        "recording_id": "apple_music:1713806768",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Tomkillsjerry",
+        "song": "Teleses",
+        "recordingUrl": "https://music.apple.com/us/album/teleses/1713806759?i=1713806768&uo=4",
+        "recordingId": "apple_music:1713806768",
+        "provider": "apple_music",
+        "appleTrackId": "1713806768",
+        "releaseTitle": "Hardwave: Chapter 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0b/a3/b7/0ba3b701-e5ec-01cb-7128-47895dd1e5f9/mzaf_16500866450179436683.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/teleses/1713806759",
+        "evidenceLabel": "Apple Music release: Hardwave: Chapter 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713806759",
+        "appleArtistId": "1377358111",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/teleses/1713806759",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tomkillsjerry"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:21.599Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0b/a3/b7/0ba3b701-e5ec-01cb-7128-47895dd1e5f9/mzaf_16500866450179436683.plus.aac.p.m4a",
+          "sha256": "a046fdaf190a1ed84724c56466b06a9dfcb623672b19c9503897372e26e1506d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2299609909969806,
+          "checkedAt": "2026-12-15T00:56:21.599Z",
+          "recordingId": "apple_music:1713806768",
+          "artist": "Tomkillsjerry",
+          "song": "Teleses",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0b/a3/b7/0ba3b701-e5ec-01cb-7128-47895dd1e5f9/mzaf_16500866450179436683.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a476d9bb2525b6b74a47450b054630234d12a378b1d6b38b4394f8a0dd16957",
+          "approvedInputRecordSha256": "b28ff8daf6a7ce3f4d8b4c49e0a730b78965760f2fd3686e3c351cb244fee306"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Sudoverse",
+        "song": "Underground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/64/51/1e64510b-042c-7f14-8a97-4d73a968ddd5/mzaf_17485623163543931089.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/25/27/b925275d-3ce3-d6a2-33fb-cf25859f6e4b/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-12",
+        "duration_sec": "170.667",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/underground/1713806759",
+        "source_url": "https://music.apple.com/us/album/underground/1713806759?i=1713806775&uo=4",
+        "recording_id": "apple_music:1713806775",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Sudoverse",
+        "song": "Underground",
+        "recordingUrl": "https://music.apple.com/us/album/underground/1713806759?i=1713806775&uo=4",
+        "recordingId": "apple_music:1713806775",
+        "provider": "apple_music",
+        "appleTrackId": "1713806775",
+        "releaseTitle": "Hardwave: Chapter 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/64/51/1e64510b-042c-7f14-8a97-4d73a968ddd5/mzaf_17485623163543931089.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/underground/1713806759",
+        "evidenceLabel": "Apple Music release: Hardwave: Chapter 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713806759",
+        "appleArtistId": "1471060295",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/underground/1713806759",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sudoverse"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:22.452Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/64/51/1e64510b-042c-7f14-8a97-4d73a968ddd5/mzaf_17485623163543931089.plus.aac.p.m4a",
+          "sha256": "afb7af9349737b0b194f0b926747c726a338882bd0013855d80c17a2a1092b94",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2161452010006006,
+          "checkedAt": "2026-12-15T00:56:22.452Z",
+          "recordingId": "apple_music:1713806775",
+          "artist": "Sudoverse",
+          "song": "Underground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/64/51/1e64510b-042c-7f14-8a97-4d73a968ddd5/mzaf_17485623163543931089.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "65c3c16b5bc484a9f0b6f1ff5d06fe1b7554e5f98f601b37de5ab5fe7ad0b89d",
+          "approvedInputRecordSha256": "11d191addefb7af70701d26f9af56b5ddf20395c6071e5bcb876f03fb787f55b"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -521,5 +1177,18 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1713243178",
+      "apple_music:1713243194",
+      "apple_music:1713753536",
+      "apple_music:1713753555",
+      "apple_music:1713754737",
+      "apple_music:1713806763",
+      "apple_music:1713806768",
+      "apple_music:1713806775"
+    ],
+    "verifiedAt": "2026-12-15T00:56:22.452Z"
   }
 }

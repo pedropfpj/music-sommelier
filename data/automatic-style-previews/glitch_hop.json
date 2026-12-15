@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "glitch_hop",
-  "checkedAt": "2026-12-13T22:25:36.627Z",
+  "checkedAt": "2026-12-15T01:03:06.388Z",
   "records": [
     {
       "row": {
@@ -366,6 +366,668 @@
           "approvedInputRecordSha256": "cd794d9ad73a78695a2ba722f5327a842c00cbc41f3815139c844581b05d3d45"
         }
       }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "An-Ten-Nae",
+        "song": "Tripping On Banana Peels (Dub)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/80/8c/63/808c634b-74b1-e09c-f742-b260e7183afd/mzaf_3664121428376493785.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/02/c5/ba/02c5bac5-059d-8654-9465-27d946586760/635133946729.jpg/600x600bb.jpg",
+        "release_date": "2009-01-16",
+        "duration_sec": "260.2",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/tripping-on-banana-peels-dub/1290799605",
+        "source_url": "https://music.apple.com/gb/album/tripping-on-banana-peels-dub/1290799605?i=1290804769&uo=4",
+        "recording_id": "apple_music:1290804769",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "An-Ten-Nae",
+        "song": "Tripping On Banana Peels (Dub)",
+        "recordingUrl": "https://music.apple.com/gb/album/tripping-on-banana-peels-dub/1290799605?i=1290804769&uo=4",
+        "recordingId": "apple_music:1290804769",
+        "provider": "apple_music",
+        "appleTrackId": "1290804769",
+        "releaseTitle": "15 Years of Muti: Glitch Hop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/80/8c/63/808c634b-74b1-e09c-f742-b260e7183afd/mzaf_3664121428376493785.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/tripping-on-banana-peels-dub/1290799605",
+        "evidenceLabel": "Apple Music release: 15 Years of Muti: Glitch Hop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1290799605",
+        "appleArtistId": "129657369",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/tripping-on-banana-peels-dub/1290799605",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "An-Ten-Nae"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:55:53.497Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/80/8c/63/808c634b-74b1-e09c-f742-b260e7183afd/mzaf_3664121428376493785.plus.aac.p.m4a",
+          "sha256": "e69e560ff02892d1b2b115c778f92689aad26e16eb1d28dc4a41ec627d01783d",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2024497520012387,
+          "checkedAt": "2026-12-15T00:55:53.497Z",
+          "recordingId": "apple_music:1290804769",
+          "artist": "An-Ten-Nae",
+          "song": "Tripping On Banana Peels (Dub)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/80/8c/63/808c634b-74b1-e09c-f742-b260e7183afd/mzaf_3664121428376493785.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "06a1da268c195461a1c11597c24f6d62197270e2eec3bbeb4ab0978c22eb4d60",
+          "approvedInputRecordSha256": "c26de09127c29caf1e9ba3aa455ed36a6821b4c3c52e198f88061dac7fdd9869"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Moovin",
+        "song": "Let the Beat Control Your Body",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/60/ac/2d/60ac2d2c-7eff-29ca-bab9-199edc6b3bf8/mzaf_5606628886767493681.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c7/da/72/c7da7244-44fe-487a-7d49-b6a01c7a20fa/192650768611_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-07-23",
+        "duration_sec": "375.556",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/let-the-beat-control-your-body/1434781125",
+        "source_url": "https://music.apple.com/us/album/let-the-beat-control-your-body/1434781125?i=1434781158&uo=4",
+        "recording_id": "apple_music:1434781158",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Moovin",
+        "song": "Let the Beat Control Your Body",
+        "recordingUrl": "https://music.apple.com/us/album/let-the-beat-control-your-body/1434781125?i=1434781158&uo=4",
+        "recordingId": "apple_music:1434781158",
+        "provider": "apple_music",
+        "appleTrackId": "1434781158",
+        "releaseTitle": "Absolute Glitch Hop, Vol. 6",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/60/ac/2d/60ac2d2c-7eff-29ca-bab9-199edc6b3bf8/mzaf_5606628886767493681.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/let-the-beat-control-your-body/1434781125",
+        "evidenceLabel": "Apple Music release: Absolute Glitch Hop, Vol. 6",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1434781125",
+        "appleArtistId": "1114084117",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/let-the-beat-control-your-body/1434781125",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Moovin"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:55:57.815Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/60/ac/2d/60ac2d2c-7eff-29ca-bab9-199edc6b3bf8/mzaf_5606628886767493681.plus.aac.p.m4a",
+          "sha256": "b1299f2d7c518ce8d3ffee881d90a1c10d7df077c9017c79ab817ba4a87eee18",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1654510836643603,
+          "checkedAt": "2026-12-15T00:55:57.815Z",
+          "recordingId": "apple_music:1434781158",
+          "artist": "Moovin",
+          "song": "Let the Beat Control Your Body",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/60/ac/2d/60ac2d2c-7eff-29ca-bab9-199edc6b3bf8/mzaf_5606628886767493681.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a90c5c92716a702b90604d6950b2a4965054ce12ea17641a2a9b700ce29038e6",
+          "approvedInputRecordSha256": "5a336293099adc900adfbd4a8c26eaf714bc147bd2dd2e2b2344ba2fc21842ab"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Savant",
+        "song": "Sledgehammer (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/0e/c4/7d0ec4b0-7a51-de31-f84b-2e0003019153/mzaf_17102176440843785696.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/d7/48/36/d748366c-1954-c7df-2173-4b42cc4b8cb5/STUDIGI114.jpg/600x600bb.jpg",
+        "release_date": "2012-12-12",
+        "duration_sec": "233.708",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/sledgehammer-original-mix/615265094",
+        "source_url": "https://music.apple.com/gb/album/sledgehammer-original-mix/615265094?i=615265373&uo=4",
+        "recording_id": "apple_music:615265373",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Savant",
+        "song": "Sledgehammer (Original Mix)",
+        "recordingUrl": "https://music.apple.com/gb/album/sledgehammer-original-mix/615265094?i=615265373&uo=4",
+        "recordingId": "apple_music:615265373",
+        "provider": "apple_music",
+        "appleTrackId": "615265373",
+        "releaseTitle": "Straight Up Glitch Hop! Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/0e/c4/7d0ec4b0-7a51-de31-f84b-2e0003019153/mzaf_17102176440843785696.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/sledgehammer-original-mix/615265094",
+        "evidenceLabel": "Apple Music release: Straight Up Glitch Hop! Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "615265094",
+        "appleArtistId": "301490824",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/sledgehammer-original-mix/615265094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Savant"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:33.800Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/0e/c4/7d0ec4b0-7a51-de31-f84b-2e0003019153/mzaf_17102176440843785696.plus.aac.p.m4a",
+          "sha256": "8ed009bed9d80ca55fbff3cb5d4060ae4ab2e484b0f5e6bb59ec70ef44c7f28f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.228731090998172,
+          "checkedAt": "2026-12-15T00:56:33.800Z",
+          "recordingId": "apple_music:615265373",
+          "artist": "Savant",
+          "song": "Sledgehammer (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/0e/c4/7d0ec4b0-7a51-de31-f84b-2e0003019153/mzaf_17102176440843785696.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d99f3ec97a9b4e58dc01077653e55173c37ac6b4830efe0a478c159711cc83e1",
+          "approvedInputRecordSha256": "58a6252084b8c7e9cd4b818f8679858c8872c465a2af8f2f994570dc313cd4c1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Kitty Trigger",
+        "song": "2012 Called... They Want Their Glitch-Hop Back!!!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/e3/73/63e37342-fb9a-714e-02da-c3ee0ae85662/mzaf_7800270047070543107.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/ad/6c/b6ad6cec-3f43-5f75-5de9-a9d4eb20588b/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-04-30",
+        "duration_sec": "152.727",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/2012-called-they-want-their-glitch-hop-back/1743478210",
+        "source_url": "https://music.apple.com/us/album/2012-called-they-want-their-glitch-hop-back/1743478210?i=1743478212&uo=4",
+        "recording_id": "apple_music:1743478212",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Kitty Trigger",
+        "song": "2012 Called... They Want Their Glitch-Hop Back!!!",
+        "recordingUrl": "https://music.apple.com/us/album/2012-called-they-want-their-glitch-hop-back/1743478210?i=1743478212&uo=4",
+        "recordingId": "apple_music:1743478212",
+        "provider": "apple_music",
+        "appleTrackId": "1743478212",
+        "releaseTitle": "2012 Called... They Want Their Glitch-Hop Back!!! - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/e3/73/63e37342-fb9a-714e-02da-c3ee0ae85662/mzaf_7800270047070543107.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/2012-called-they-want-their-glitch-hop-back/1743478210",
+        "evidenceLabel": "Apple Music · 2012 Called... They Want Their Glitch-Hop Back!!! - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1743478210",
+        "appleArtistId": "1585039753",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/2012-called-they-want-their-glitch-hop-back/1743478210",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kitty Trigger"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:47.872Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/e3/73/63e37342-fb9a-714e-02da-c3ee0ae85662/mzaf_7800270047070543107.plus.aac.p.m4a",
+          "sha256": "0750559979d12573f1fd4429c33742a0edabb2daf13ee81574ab94e938a5e3c2",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.010998,
+            "pcmBytes": 5298036
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.18817212699848,
+          "checkedAt": "2026-12-15T01:01:47.872Z",
+          "recordingId": "apple_music:1743478212",
+          "artist": "Kitty Trigger",
+          "song": "2012 Called... They Want Their Glitch-Hop Back!!!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/e3/73/63e37342-fb9a-714e-02da-c3ee0ae85662/mzaf_7800270047070543107.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "26328ff4d7f041a2e3b2632e765dc5797647f121b584b981c1ade36d41f4bc20",
+          "approvedInputRecordSha256": "b981c802af623b53094af78f82a531da2a2cfb23235bc41a7fbd28ac1a322565"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Frost Raven",
+        "song": "Marching Monks (Glitch Hop Sexy Bass Music Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/12/3c/e3/123ce366-9c3b-54a4-cdca-8c9c7cd9015c/mzaf_7631604714875027925.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/47/50/3d/47503d60-97ea-1403-7765-1dbb6010ce77/mzm.xppyfnxo.jpg/600x600bb.jpg",
+        "release_date": "2013-11-22",
+        "duration_sec": "307.212",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/marching-monks-glitch-hop-sexy-bass-music-mix/1053786251",
+        "source_url": "https://music.apple.com/us/album/marching-monks-glitch-hop-sexy-bass-music-mix/1053786251?i=1053786261&uo=4",
+        "recording_id": "apple_music:1053786261",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Frost Raven",
+        "song": "Marching Monks (Glitch Hop Sexy Bass Music Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/marching-monks-glitch-hop-sexy-bass-music-mix/1053786251?i=1053786261&uo=4",
+        "recordingId": "apple_music:1053786261",
+        "provider": "apple_music",
+        "appleTrackId": "1053786261",
+        "releaseTitle": "Dubstep Top 100 & Glitch Hop Hits DJ Mix 2015 - Sexy Bass Music Bangers",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/12/3c/e3/123ce366-9c3b-54a4-cdca-8c9c7cd9015c/mzaf_7631604714875027925.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/marching-monks-glitch-hop-sexy-bass-music-mix/1053786251",
+        "evidenceLabel": "Apple Music · Dubstep Top 100 & Glitch Hop Hits DJ Mix 2015 - Sexy Bass Music Bangers",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1053786251",
+        "appleArtistId": "173558196",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/marching-monks-glitch-hop-sexy-bass-music-mix/1053786251",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Frost Raven"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:50.226Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/12/3c/e3/123ce366-9c3b-54a4-cdca-8c9c7cd9015c/mzaf_7631604714875027925.plus.aac.p.m4a",
+          "sha256": "ee58cdb432b05361444165176dc5e11f10e991430850d21f812660ba9fd9e1d4",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2376628926617874,
+          "checkedAt": "2026-12-15T01:01:50.226Z",
+          "recordingId": "apple_music:1053786261",
+          "artist": "Frost Raven",
+          "song": "Marching Monks (Glitch Hop Sexy Bass Music Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/12/3c/e3/123ce366-9c3b-54a4-cdca-8c9c7cd9015c/mzaf_7631604714875027925.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8a3c32cb7119935efc6a40fecf36fdef752e12cbe27bf0362a255bdc7e3c57cb",
+          "approvedInputRecordSha256": "6da7cb5ab320219fbb58356c63577a41a254bdbdae4a2ab179d45c7a68a4b916"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Enzymes",
+        "song": "Poor Boy Riddim (Grimey Glitch Hop Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/e7/b0/79e7b05a-02cd-32b1-408f-d86b2ddeb8d3/mzaf_9179528793059816016.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/47/50/3d/47503d60-97ea-1403-7765-1dbb6010ce77/mzm.xppyfnxo.jpg/600x600bb.jpg",
+        "release_date": "2013-02-21",
+        "duration_sec": "356.659",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/poor-boy-riddim-grimey-glitch-hop-mix/1053786251",
+        "source_url": "https://music.apple.com/us/album/poor-boy-riddim-grimey-glitch-hop-mix/1053786251?i=1053786811&uo=4",
+        "recording_id": "apple_music:1053786811",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Enzymes",
+        "song": "Poor Boy Riddim (Grimey Glitch Hop Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/poor-boy-riddim-grimey-glitch-hop-mix/1053786251?i=1053786811&uo=4",
+        "recordingId": "apple_music:1053786811",
+        "provider": "apple_music",
+        "appleTrackId": "1053786811",
+        "releaseTitle": "Dubstep Top 100 & Glitch Hop Hits DJ Mix 2015 - Sexy Bass Music Bangers",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/e7/b0/79e7b05a-02cd-32b1-408f-d86b2ddeb8d3/mzaf_9179528793059816016.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/poor-boy-riddim-grimey-glitch-hop-mix/1053786251",
+        "evidenceLabel": "Apple Music · Dubstep Top 100 & Glitch Hop Hits DJ Mix 2015 - Sexy Bass Music Bangers",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1053786251",
+        "appleArtistId": "604250323",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/poor-boy-riddim-grimey-glitch-hop-mix/1053786251",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Enzymes"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:50.256Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/e7/b0/79e7b05a-02cd-32b1-408f-d86b2ddeb8d3/mzaf_9179528793059816016.plus.aac.p.m4a",
+          "sha256": "dd6546a38b7fc99714170bec01480d1152e9ebd6422f44cb78cb56fa8fe91568",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1707021059974942,
+          "checkedAt": "2026-12-15T01:01:50.256Z",
+          "recordingId": "apple_music:1053786811",
+          "artist": "Enzymes",
+          "song": "Poor Boy Riddim (Grimey Glitch Hop Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/e7/b0/79e7b05a-02cd-32b1-408f-d86b2ddeb8d3/mzaf_9179528793059816016.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ad127e1012a51124edf65e95cd0abf6834539c77fc413c7299de60f891fc9ba3",
+          "approvedInputRecordSha256": "dcd047511f29612a43d3dbb155d35aacc4d5d1f7d36366513dbc459a77299061"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Energy Alchemist",
+        "song": "The Fan (Glitch Hop Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/a1/1e/f7a11e2d-62f5-a6d9-ad5e-6a18fdc26828/mzaf_14807140817144055202.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/47/50/3d/47503d60-97ea-1403-7765-1dbb6010ce77/mzm.xppyfnxo.jpg/600x600bb.jpg",
+        "release_date": "2012-06-12",
+        "duration_sec": "229.333",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-fan-glitch-hop-mix/1053786251",
+        "source_url": "https://music.apple.com/us/album/the-fan-glitch-hop-mix/1053786251?i=1053787405&uo=4",
+        "recording_id": "apple_music:1053787405",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Energy Alchemist",
+        "song": "The Fan (Glitch Hop Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/the-fan-glitch-hop-mix/1053786251?i=1053787405&uo=4",
+        "recordingId": "apple_music:1053787405",
+        "provider": "apple_music",
+        "appleTrackId": "1053787405",
+        "releaseTitle": "Dubstep Top 100 & Glitch Hop Hits DJ Mix 2015 - Sexy Bass Music Bangers",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/a1/1e/f7a11e2d-62f5-a6d9-ad5e-6a18fdc26828/mzaf_14807140817144055202.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-fan-glitch-hop-mix/1053786251",
+        "evidenceLabel": "Apple Music · Dubstep Top 100 & Glitch Hop Hits DJ Mix 2015 - Sexy Bass Music Bangers",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1053786251",
+        "appleArtistId": "416481785",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-fan-glitch-hop-mix/1053786251",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Energy Alchemist"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:51.163Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/a1/1e/f7a11e2d-62f5-a6d9-ad5e-6a18fdc26828/mzaf_14807140817144055202.plus.aac.p.m4a",
+          "sha256": "af84cab1bfd050f5b5e73b76d44c7f7026b18bdd1a1a07c97fc0fb1f820b9623",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1479814680028313,
+          "checkedAt": "2026-12-15T01:01:51.163Z",
+          "recordingId": "apple_music:1053787405",
+          "artist": "Energy Alchemist",
+          "song": "The Fan (Glitch Hop Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/a1/1e/f7a11e2d-62f5-a6d9-ad5e-6a18fdc26828/mzaf_14807140817144055202.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a44154d1fdf0cd09f99207f2723165054e48adda763591654e0d5c9548cca770",
+          "approvedInputRecordSha256": "2c469d2c50820b9840342890d0c4dbb583e1e9aacd2fce5c6338b1890cc91dd3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "David Ruffin, Jr.",
+        "song": "So Frustrated (Glitch Hop Remix) [feat. Chey De Los]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/64/19/cb/6419cb8d-5b0a-e48f-04c4-0c0059b8abdd/mzaf_16989635856937904430.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/98/bf/83/98bf8396-bba7-4b29-ca78-08799dd11117/190394907853.jpg/600x600bb.jpg",
+        "release_date": "2016-10-20",
+        "duration_sec": "249.897",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/so-frustrated-glitch-hop-remix-feat-chey-de-los/1160940853",
+        "source_url": "https://music.apple.com/us/album/so-frustrated-glitch-hop-remix-feat-chey-de-los/1160940853?i=1160940872&uo=4",
+        "recording_id": "apple_music:1160940872",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "David Ruffin, Jr.",
+        "song": "So Frustrated (Glitch Hop Remix) [feat. Chey De Los]",
+        "recordingUrl": "https://music.apple.com/us/album/so-frustrated-glitch-hop-remix-feat-chey-de-los/1160940853?i=1160940872&uo=4",
+        "recordingId": "apple_music:1160940872",
+        "provider": "apple_music",
+        "appleTrackId": "1160940872",
+        "releaseTitle": "So Frustrated (Glitch Hop Remix) [feat. Chey De Los] - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/64/19/cb/6419cb8d-5b0a-e48f-04c4-0c0059b8abdd/mzaf_16989635856937904430.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/so-frustrated-glitch-hop-remix-feat-chey-de-los/1160940853",
+        "evidenceLabel": "Apple Music · So Frustrated (Glitch Hop Remix) [feat. Chey De Los] - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1160940853",
+        "appleArtistId": "279903626",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/so-frustrated-glitch-hop-remix-feat-chey-de-los/1160940853",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "David Ruffin, Jr."
+          },
+          {
+            "field": "trackName",
+            "value": "Chey De Los",
+            "substring": "[feat. Chey De Los]",
+            "kind": "explicit_feature_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:06.388Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/64/19/cb/6419cb8d-5b0a-e48f-04c4-0c0059b8abdd/mzaf_16989635856937904430.plus.aac.p.m4a",
+          "sha256": "29320f8b1ade92ab636ae680194c4d3436b2ed977a6fde2d5c1af100d30d225c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.189061393667614,
+          "checkedAt": "2026-12-15T01:03:06.388Z",
+          "recordingId": "apple_music:1160940872",
+          "artist": "David Ruffin, Jr.",
+          "song": "So Frustrated (Glitch Hop Remix) [feat. Chey De Los]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/64/19/cb/6419cb8d-5b0a-e48f-04c4-0c0059b8abdd/mzaf_16989635856937904430.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d72322154eb157d1e741a4e41f34166ca15a48d48b1d4e7157482d7b5f5e66b1",
+          "approvedInputRecordSha256": "1377b54e6c2a8575c00db300da9cfa7ba74d9d568f5bdc9c04a6d9128509b023"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -402,6 +1064,14 @@
       "participants": [
         "Robosteel"
       ]
+    },
+    {
+      "artist": "David Ruffin, Jr.",
+      "song": "So Frustrated (Glitch Hop Remix) [feat. Chey De Los]",
+      "recordingId": "apple_music:1160940872",
+      "participants": [
+        "Chey De Los"
+      ]
     }
   ],
   "provenance": {
@@ -422,5 +1092,18 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1290804769",
+      "apple_music:1434781158",
+      "apple_music:615265373",
+      "apple_music:1743478212",
+      "apple_music:1053786261",
+      "apple_music:1053786811",
+      "apple_music:1053787405",
+      "apple_music:1160940872"
+    ],
+    "verifiedAt": "2026-12-15T01:03:06.388Z"
   }
 }

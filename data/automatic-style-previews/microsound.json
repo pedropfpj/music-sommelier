@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "microsound",
-  "checkedAt": "2026-12-13T22:27:08.363Z",
+  "checkedAt": "2026-12-15T01:01:40.541Z",
   "records": [
     {
       "row": {
@@ -251,6 +251,744 @@
           "approvedInputRecordSha256": "e6abb514a52762ae52ab658d558e4487e7a9935515d689c2ea84c338d4baae91"
         }
       }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Philip Jeck",
+        "song": "Wipe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/11/46/70114649-20ef-c0b4-b78d-461950f2db38/mzaf_13661155802515227254.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/b9/ad/d6/dj.lvowwuva.jpg/600x600bb.jpg",
+        "release_date": "2003-12-08",
+        "duration_sec": "256.44",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/microsound-ma0000012280/artists",
+        "source_url": "https://music.apple.com/us/album/wipe/137081892?i=137081898&uo=4",
+        "recording_id": "apple_music:137081898",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Philip Jeck",
+        "song": "Wipe",
+        "recordingUrl": "https://music.apple.com/us/album/wipe/137081892?i=137081898&uo=4",
+        "recordingId": "apple_music:137081898",
+        "provider": "apple_music",
+        "appleTrackId": "137081898",
+        "releaseTitle": "7",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/11/46/70114649-20ef-c0b4-b78d-461950f2db38/mzaf_13661155802515227254.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/microsound-ma0000012280/artists",
+        "evidenceLabel": "AllMusic · Microsound · Artist Highlights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "137081892",
+        "appleArtistId": "23594742",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/wipe/137081892",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Philip Jeck"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:16.520Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/11/46/70114649-20ef-c0b4-b78d-461950f2db38/mzaf_13661155802515227254.plus.aac.p.m4a",
+          "sha256": "1e659c82efeaf9a913fa495b37815661fd3cfeacedf9ea1c76d6c96b05cbf53c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1519809853296232,
+          "checkedAt": "2026-12-15T01:01:16.520Z",
+          "recordingId": "apple_music:137081898",
+          "artist": "Philip Jeck",
+          "song": "Wipe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/11/46/70114649-20ef-c0b4-b78d-461950f2db38/mzaf_13661155802515227254.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c6c81d64e6287a6b53df9a5016a3d947b153dcc3cefaaf09510907aaea746458",
+          "approvedInputRecordSha256": "f487fbf32527dd910b1f5fa3245c59995fa7288410505ea63c5cb6d7561c5918"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Scanner",
+        "song": "Qualia: Pas de Deux",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ef/8e/e9/ef8ee988-361b-594c-cba7-3ec93a5dd00c/mzaf_6608115187213879546.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/6b/04/e1/dj.lwhhtngj.jpg/600x600bb.jpg",
+        "release_date": "2006-06-13",
+        "duration_sec": "374.4",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/microsound-ma0000012280/artists",
+        "source_url": "https://music.apple.com/us/album/qualia-pas-de-deux/160221976?i=160221993&uo=4",
+        "recording_id": "apple_music:160221993",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Scanner",
+        "song": "Qualia: Pas de Deux",
+        "recordingUrl": "https://music.apple.com/us/album/qualia-pas-de-deux/160221976?i=160221993&uo=4",
+        "recordingId": "apple_music:160221993",
+        "provider": "apple_music",
+        "appleTrackId": "160221993",
+        "releaseTitle": "Qualia - Soundtrack for Royal Ballet London",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ef/8e/e9/ef8ee988-361b-594c-cba7-3ec93a5dd00c/mzaf_6608115187213879546.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/microsound-ma0000012280/artists",
+        "evidenceLabel": "AllMusic · Microsound · Artist Highlights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "160221976",
+        "appleArtistId": "27457403",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/qualia-pas-de-deux/160221976",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scanner"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:16.169Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ef/8e/e9/ef8ee988-361b-594c-cba7-3ec93a5dd00c/mzaf_6608115187213879546.plus.aac.p.m4a",
+          "sha256": "dbe330dd74d601a2f1ecb7b41aa2caeaa99bed82e552928782d5818cffd99841",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.228253080002281,
+          "checkedAt": "2026-12-15T01:01:16.169Z",
+          "recordingId": "apple_music:160221993",
+          "artist": "Scanner",
+          "song": "Qualia: Pas de Deux",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ef/8e/e9/ef8ee988-361b-594c-cba7-3ec93a5dd00c/mzaf_6608115187213879546.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "110e0bad2751593d9e1f9f80ffcbf7a0eb45f350064684881bb9daaeb162e477",
+          "approvedInputRecordSha256": "c610b56498cf9513d6c3df584dab8f8cb19df649c8f965d4e51bd5f36532d078"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Tim Hecker",
+        "song": "100 Years Ago",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/01/d8/db01d810-2923-12b1-9c23-f19d4f7b4c3a/mzaf_4935032782868409052.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/34/18/f4/3418f44d-41c5-3513-2447-21b65109c3c6/mzi.rnnqdwdj.jpg/600x600bb.jpg",
+        "release_date": "2009-03-09",
+        "duration_sec": "208.8",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "source_url": "https://music.apple.com/us/album/100-years-ago/301158188?i=301158189&uo=4",
+        "recording_id": "apple_music:301158189",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Tim Hecker",
+        "song": "100 Years Ago",
+        "recordingUrl": "https://music.apple.com/us/album/100-years-ago/301158188?i=301158189&uo=4",
+        "recordingId": "apple_music:301158189",
+        "provider": "apple_music",
+        "appleTrackId": "301158189",
+        "releaseTitle": "An Imaginary Country",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/01/d8/db01d810-2923-12b1-9c23-f19d4f7b4c3a/mzaf_4935032782868409052.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "evidenceLabel": "AllMusic · Microsound · Song Highlights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "301158188",
+        "appleArtistId": "3823891",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/100-years-ago/301158188",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tim Hecker"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:19.817Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/01/d8/db01d810-2923-12b1-9c23-f19d4f7b4c3a/mzaf_4935032782868409052.plus.aac.p.m4a",
+          "sha256": "d5b8b6b681cbe1cb694ac33027fa377a491a2c2de62ae82ab2836bc98f73d831",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.201560460335593,
+          "checkedAt": "2026-12-15T01:01:19.817Z",
+          "recordingId": "apple_music:301158189",
+          "artist": "Tim Hecker",
+          "song": "100 Years Ago",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/01/d8/db01d810-2923-12b1-9c23-f19d4f7b4c3a/mzaf_4935032782868409052.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e46d8bef1350848a8ff0b4555b4e7e7fcadae1d1903247aa2192ebc72025686",
+          "approvedInputRecordSha256": "34e1227efe2d7ff89a1e63ed04e827e96bf0fea23615786e3c53ee9ed0abbd1e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "William Basinski",
+        "song": "The Wheel of Fortune",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/21/1d/e2211d8f-07ed-1653-7711-3567514a48d8/mzaf_13321184966111539460.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/88/75/78/887578f9-ebf8-aca1-5f64-bdf13e180c06/656605334363.png/600x600bb.jpg",
+        "release_date": "2020-11-13",
+        "duration_sec": "200.013",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "source_url": "https://music.apple.com/us/album/the-wheel-of-fortune/1525812791?i=1525812794&uo=4",
+        "recording_id": "apple_music:1525812794",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "William Basinski",
+        "song": "The Wheel of Fortune",
+        "recordingUrl": "https://music.apple.com/us/album/the-wheel-of-fortune/1525812791?i=1525812794&uo=4",
+        "recordingId": "apple_music:1525812794",
+        "provider": "apple_music",
+        "appleTrackId": "1525812794",
+        "releaseTitle": "Lamentations",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/21/1d/e2211d8f-07ed-1653-7711-3567514a48d8/mzaf_13321184966111539460.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "evidenceLabel": "AllMusic · Microsound · Song Highlights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1525812791",
+        "appleArtistId": "14942177",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/the-wheel-of-fortune/1525812791",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "William Basinski"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:29.522Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/21/1d/e2211d8f-07ed-1653-7711-3567514a48d8/mzaf_13321184966111539460.plus.aac.p.m4a",
+          "sha256": "ba433f71bc12bc9d608b0e46ff7c43240382e24702ed2908aafad799c4a4690f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1797694163336554,
+          "checkedAt": "2026-12-15T01:01:29.522Z",
+          "recordingId": "apple_music:1525812794",
+          "artist": "William Basinski",
+          "song": "The Wheel of Fortune",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/21/1d/e2211d8f-07ed-1653-7711-3567514a48d8/mzaf_13321184966111539460.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3c4f43abd50766104799a01e6dc51f1334053d59e94af3fe62b287357686b34d",
+          "approvedInputRecordSha256": "9ce7cbb7558a8caf663ca80612da659c0dd439f1bbe8e8d5fc165b9dcc51399f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Vladislav Delay",
+        "song": "Isosusi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0a/fc/83/0afc8305-fe19-c47d-0433-aa67e7f5ff0e/mzaf_17954828268762026969.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/00/82/ea/0082eaf3-a01f-7eac-897f-29cd6da4fc72/12635.jpg/600x600bb.jpg",
+        "release_date": "2022-07-15",
+        "duration_sec": "211.0",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "source_url": "https://music.apple.com/us/album/isosusi/1621417867?i=1621417872&uo=4",
+        "recording_id": "apple_music:1621417872",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Vladislav Delay",
+        "song": "Isosusi",
+        "recordingUrl": "https://music.apple.com/us/album/isosusi/1621417867?i=1621417872&uo=4",
+        "recordingId": "apple_music:1621417872",
+        "provider": "apple_music",
+        "appleTrackId": "1621417872",
+        "releaseTitle": "Isoviha",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0a/fc/83/0afc8305-fe19-c47d-0433-aa67e7f5ff0e/mzaf_17954828268762026969.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "evidenceLabel": "AllMusic · Microsound · Song Highlights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1621417867",
+        "appleArtistId": "14822359",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/isosusi/1621417867",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vladislav Delay"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:36.050Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0a/fc/83/0afc8305-fe19-c47d-0433-aa67e7f5ff0e/mzaf_17954828268762026969.plus.aac.p.m4a",
+          "sha256": "b15731672c63756f328729fb4a7b807bcac13dc2a2a4a1766df79cc81357fe48",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0569226233382207,
+          "checkedAt": "2026-12-15T01:01:36.050Z",
+          "recordingId": "apple_music:1621417872",
+          "artist": "Vladislav Delay",
+          "song": "Isosusi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0a/fc/83/0afc8305-fe19-c47d-0433-aa67e7f5ff0e/mzaf_17954828268762026969.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6dd73e8ce96fe637a3abc8a9a250fa4b8867484beec81f24e1409bc7a20a2522",
+          "approvedInputRecordSha256": "0bbd0d376c04c80b88e72d7190a95a1541e865612b63d81cf60185fee3544a22"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Pole",
+        "song": "Grauer Sand",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e8/15/97/e81597b8-668e-dbff-1c68-71055877efe4/mzaf_3302509991796326068.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/03/96/3b/03963ba8-73e7-e98b-5481-fe050288923b/5400863078065.jpg/600x600bb.jpg",
+        "release_date": "2022-08-16",
+        "duration_sec": "246.368",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "source_url": "https://music.apple.com/us/album/grauer-sand/1636271245?i=1636271247&uo=4",
+        "recording_id": "apple_music:1636271247",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Pole",
+        "song": "Grauer Sand",
+        "recordingUrl": "https://music.apple.com/us/album/grauer-sand/1636271245?i=1636271247&uo=4",
+        "recordingId": "apple_music:1636271247",
+        "provider": "apple_music",
+        "appleTrackId": "1636271247",
+        "releaseTitle": "Tempus",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e8/15/97/e81597b8-668e-dbff-1c68-71055877efe4/mzaf_3302509991796326068.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "evidenceLabel": "AllMusic · Microsound · Song Highlights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1636271245",
+        "appleArtistId": "4526325",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/grauer-sand/1636271245",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pole"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:37.072Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e8/15/97/e81597b8-668e-dbff-1c68-71055877efe4/mzaf_3302509991796326068.plus.aac.p.m4a",
+          "sha256": "be3d55ca46888a92c0c9959e839de861852551cda0fbefaf48777ac43e46dabf",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1397727726657427,
+          "checkedAt": "2026-12-15T01:01:37.072Z",
+          "recordingId": "apple_music:1636271247",
+          "artist": "Pole",
+          "song": "Grauer Sand",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e8/15/97/e81597b8-668e-dbff-1c68-71055877efe4/mzaf_3302509991796326068.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cfae7f7ce6a4c1c0cae5c8a38e0b4824a8d102834bdf9cfa80d28d20879d03d3",
+          "approvedInputRecordSha256": "c5d7ed9df2e43a5f2b5345ff266033c036cfc982d093fd52982f09de0440da09"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Christopher Willits",
+        "song": "CLEAR",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/f7/0c/a4f70ccf-1b0d-41f9-24fa-6a76c4bec3fe/mzaf_16100406469665089262.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/fb/c0/6bfbc09e-293f-8350-d499-cd43979dd6e1/47767.jpg/600x600bb.jpg",
+        "release_date": "2024-09-04",
+        "duration_sec": "343.813",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "source_url": "https://music.apple.com/us/album/clear/1762456702?i=1762456848&uo=4",
+        "recording_id": "apple_music:1762456848",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Christopher Willits",
+        "song": "CLEAR",
+        "recordingUrl": "https://music.apple.com/us/album/clear/1762456702?i=1762456848&uo=4",
+        "recordingId": "apple_music:1762456848",
+        "provider": "apple_music",
+        "appleTrackId": "1762456848",
+        "releaseTitle": "OPENING (Immersive)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/f7/0c/a4f70ccf-1b0d-41f9-24fa-6a76c4bec3fe/mzaf_16100406469665089262.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "evidenceLabel": "AllMusic · Microsound · Song Highlights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1762456702",
+        "appleArtistId": "43560123",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/clear/1762456702",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Christopher Willits"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:39.049Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/f7/0c/a4f70ccf-1b0d-41f9-24fa-6a76c4bec3fe/mzaf_16100406469665089262.plus.aac.p.m4a",
+          "sha256": "cec68cfb9deede161efcc289df4b036976c9784eacecd6902b33733931a5681f",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0629667296704954,
+          "checkedAt": "2026-12-15T01:01:39.049Z",
+          "recordingId": "apple_music:1762456848",
+          "artist": "Christopher Willits",
+          "song": "CLEAR",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/f7/0c/a4f70ccf-1b0d-41f9-24fa-6a76c4bec3fe/mzaf_16100406469665089262.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ac1c5c93e8c5a02f7d5ba2ed8485cf14abc87f85aeeecf77cc3925127fbae033",
+          "approvedInputRecordSha256": "93f678a1edcea4274a537320e7c16ea58c0e75acca36a774216b9655081f3844"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Fennesz",
+        "song": "Heliconia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/2b/4a/712b4af0-9bf5-4db8-e4e7-6a752dd28fa3/mzaf_10178932506378263657.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/7e/00/fc7e008a-c8cc-0e68-8fb3-40e3c27c613f/5050580830158.png/600x600bb.jpg",
+        "release_date": "2024-12-04",
+        "duration_sec": "553.6",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "source_url": "https://music.apple.com/us/album/heliconia/1773986979?i=1773986980&uo=4",
+        "recording_id": "apple_music:1773986980",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Fennesz",
+        "song": "Heliconia",
+        "recordingUrl": "https://music.apple.com/us/album/heliconia/1773986979?i=1773986980&uo=4",
+        "recordingId": "apple_music:1773986980",
+        "provider": "apple_music",
+        "appleTrackId": "1773986980",
+        "releaseTitle": "Mosaic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/2b/4a/712b4af0-9bf5-4db8-e4e7-6a752dd28fa3/mzaf_10178932506378263657.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "evidenceLabel": "AllMusic · Microsound · Song Highlights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1773986979",
+        "appleArtistId": "250082101",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/heliconia/1773986979",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fennesz"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:39.716Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/2b/4a/712b4af0-9bf5-4db8-e4e7-6a752dd28fa3/mzaf_10178932506378263657.plus.aac.p.m4a",
+          "sha256": "2fd3bab27e37dcc004bfc66ec0fe4310759b04c4cf35825609aaea34df509be5",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.050359974668529,
+          "checkedAt": "2026-12-15T01:01:39.716Z",
+          "recordingId": "apple_music:1773986980",
+          "artist": "Fennesz",
+          "song": "Heliconia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/2b/4a/712b4af0-9bf5-4db8-e4e7-6a752dd28fa3/mzaf_10178932506378263657.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ea822e6ccca805e542935b0a345ecd36b8b749f9f361231528250d8283a998af",
+          "approvedInputRecordSha256": "1745053f0ff032115d31a092dfd12e9264f979b6bcb459e9a62f5c824c41301e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microsound",
+        "artist": "Oren Ambarchi",
+        "song": "Quixotism Part 2",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/56/fd/4156fd73-8f4f-3567-59b5-5ee976ad4134/mzaf_7582365097762887645.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/b9/ba/32b9ba71-bf3a-c9fb-c23d-16577fb35426/880918270128.jpg/600x600bb.jpg",
+        "release_date": "2014-10-24",
+        "duration_sec": "249.053",
+        "artist_genre": "microsound",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "source_url": "https://music.apple.com/us/album/quixotism-part-2/1799301566?i=1799301568&uo=4",
+        "recording_id": "apple_music:1799301568",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microsound",
+        "artist": "Oren Ambarchi",
+        "song": "Quixotism Part 2",
+        "recordingUrl": "https://music.apple.com/us/album/quixotism-part-2/1799301566?i=1799301568&uo=4",
+        "recordingId": "apple_music:1799301568",
+        "provider": "apple_music",
+        "appleTrackId": "1799301568",
+        "releaseTitle": "Quixotism",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/56/fd/4156fd73-8f4f-3567-59b5-5ee976ad4134/mzaf_7582365097762887645.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/style/microsound-ma0000012280/songs",
+        "evidenceLabel": "AllMusic · Microsound · Song Highlights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1799301566",
+        "appleArtistId": "35216835",
+        "applePrimaryGenre": "IDM/Experimental",
+        "metadataUrl": "https://music.apple.com/us/album/quixotism-part-2/1799301566",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Oren Ambarchi"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:01:40.541Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/56/fd/4156fd73-8f4f-3567-59b5-5ee976ad4134/mzaf_7582365097762887645.plus.aac.p.m4a",
+          "sha256": "3150bd975fcc47dcecd48e34206b6a1e82f21bba7dee2ddd7ac420708f693b46",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.011519,
+            "pcmBytes": 5298128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.018209086670428,
+          "checkedAt": "2026-12-15T01:01:40.541Z",
+          "recordingId": "apple_music:1799301568",
+          "artist": "Oren Ambarchi",
+          "song": "Quixotism Part 2",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/56/fd/4156fd73-8f4f-3567-59b5-5ee976ad4134/mzaf_7582365097762887645.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "69d8406fce41d140976f90617aa2be110c5d1ad4d6578371c71ccfe7acda6594",
+          "approvedInputRecordSha256": "366930bc27afe2d845d4e830717bde07ac67c272f7d7c89b1185ccd0f23414fc"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -298,5 +1036,19 @@
     "audioHarnesses": [
       "5b88f3fc37b0f8047b33732a69ce63e9710bcc1a0ebae0d1749349def4e9815e"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:137081898",
+      "apple_music:160221993",
+      "apple_music:301158189",
+      "apple_music:1525812794",
+      "apple_music:1621417872",
+      "apple_music:1636271247",
+      "apple_music:1762456848",
+      "apple_music:1773986980",
+      "apple_music:1799301568"
+    ],
+    "verifiedAt": "2026-12-15T01:01:40.541Z"
   }
 }

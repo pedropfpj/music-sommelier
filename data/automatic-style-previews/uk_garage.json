@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "uk_garage",
-  "checkedAt": "2026-12-13T22:20:20.690Z",
+  "checkedAt": "2026-12-15T01:09:38.872Z",
   "records": [
     {
       "row": {
@@ -470,6 +470,258 @@
           "approvedInputRecordSha256": "a42a8698b0ddd2d95c3a21b459013c32ffda1df2215b8505b44bb519b5a98463"
         }
       }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Begin Transmission",
+        "song": "Do You Really Like It ?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/40/cd/4a40cd5c-53de-b355-94ad-dc305a81cb6e/mzaf_17017208239477217170.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/14/9b/a8149b7a-08cb-c911-7ecf-db2ec11d11af/887396372733.tif/600x600bb.jpg",
+        "release_date": "2012-08-18",
+        "duration_sec": "205.787",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/do-you-really-like-it/554721895",
+        "source_url": "https://music.apple.com/us/album/do-you-really-like-it/554721895?i=554721961&uo=4",
+        "recording_id": "apple_music:554721961",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Begin Transmission",
+        "song": "Do You Really Like It ?",
+        "recordingUrl": "https://music.apple.com/us/album/do-you-really-like-it/554721895?i=554721961&uo=4",
+        "recordingId": "apple_music:554721961",
+        "provider": "apple_music",
+        "appleTrackId": "554721961",
+        "releaseTitle": "UK Garage Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/40/cd/4a40cd5c-53de-b355-94ad-dc305a81cb6e/mzaf_17017208239477217170.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/do-you-really-like-it/554721895",
+        "evidenceLabel": "Apple Music · UK Garage Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "554721895",
+        "appleArtistId": "326984434",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/do-you-really-like-it/554721895",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Begin Transmission"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:57:51.935Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/40/cd/4a40cd5c-53de-b355-94ad-dc305a81cb6e/mzaf_17017208239477217170.plus.aac.p.m4a",
+          "sha256": "1dff52081b41465c4c1af59ef0b3781f787f7ee7518b3d64d5181c0d6d171d7e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1978057693316884,
+          "checkedAt": "2026-12-15T00:57:51.935Z",
+          "recordingId": "apple_music:554721961",
+          "artist": "Begin Transmission",
+          "song": "Do You Really Like It ?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/40/cd/4a40cd5c-53de-b355-94ad-dc305a81cb6e/mzaf_17017208239477217170.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b98371349f31174eb916ab65afcb7cacb8b237e5dd77a7de33f927853e928a40",
+          "approvedInputRecordSha256": "6b330e7a21a77ddbad8a83460f8156684ef2c97da2a27720eeaf523d89cca482"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "Rough Copy",
+        "song": "UK (Dave Doyle UK Garage Radio Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/8b/d6/508bd656-4a39-e952-0350-63e043f508ee/mzaf_15586911975404685567.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/1e/49/8c1e49b3-eab0-e29b-c153-75810eb937a6/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2017-04-22",
+        "duration_sec": "190.787",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/uk-dave-doyle-uk-garage-radio-edit/1807971668",
+        "source_url": "https://music.apple.com/us/album/uk-dave-doyle-uk-garage-radio-edit/1807971668?i=1807971670&uo=4",
+        "recording_id": "apple_music:1807971670",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "Rough Copy",
+        "song": "UK (Dave Doyle UK Garage Radio Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/uk-dave-doyle-uk-garage-radio-edit/1807971668?i=1807971670&uo=4",
+        "recordingId": "apple_music:1807971670",
+        "provider": "apple_music",
+        "appleTrackId": "1807971670",
+        "releaseTitle": "UK (Dave Doyle UK Garage Remix) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/8b/d6/508bd656-4a39-e952-0350-63e043f508ee/mzaf_15586911975404685567.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/uk-dave-doyle-uk-garage-radio-edit/1807971668",
+        "evidenceLabel": "Apple Music · UK (Dave Doyle UK Garage Remix) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1807971668",
+        "appleArtistId": "654858735",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/uk-dave-doyle-uk-garage-radio-edit/1807971668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rough Copy"
+          },
+          {
+            "field": "trackName",
+            "value": "Dave Doyle UK Garage Radio",
+            "substring": "(Dave Doyle UK Garage Radio Edit)",
+            "kind": "explicit_named_version_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:07:42.326Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/8b/d6/508bd656-4a39-e952-0350-63e043f508ee/mzaf_15586911975404685567.plus.aac.p.m4a",
+          "sha256": "ffb715ce58a56706e1e8463863701b53d255766ccc38c3ac4f64c23ea3a31f60",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.183404428999962,
+          "checkedAt": "2026-12-15T01:07:42.326Z",
+          "recordingId": "apple_music:1807971670",
+          "artist": "Rough Copy",
+          "song": "UK (Dave Doyle UK Garage Radio Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/8b/d6/508bd656-4a39-e952-0350-63e043f508ee/mzaf_15586911975404685567.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "27300807170735cccb70c85b3fd1f8396ae9e1df844b43e74b19157b02eaf66c",
+          "approvedInputRecordSha256": "ffd56d1184d836396734e8acbf9cb73b0fb952bef8be71537e7e81cfb4769b1a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "STICKY",
+        "song": "Triplets",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/dc/6d/e0dc6db3-8bf4-6825-a15d-db439a3cb614/mzaf_4723983717155788331.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/15/9d/b6/159db6ff-0df7-076d-16d6-cb13b34f4e69/885686709115.jpg/600x600bb.jpg",
+        "release_date": "2011-03-27",
+        "duration_sec": "309.106",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/triplets/428265003",
+        "source_url": "https://music.apple.com/us/album/triplets/428265003?i=428265340&uo=4",
+        "recording_id": "apple_music:428265340",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "STICKY",
+        "song": "Triplets",
+        "recordingUrl": "https://music.apple.com/us/album/triplets/428265003?i=428265340&uo=4",
+        "recordingId": "apple_music:428265340",
+        "provider": "apple_music",
+        "appleTrackId": "428265340",
+        "releaseTitle": "UK Garage Beats V2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/dc/6d/e0dc6db3-8bf4-6825-a15d-db439a3cb614/mzaf_4723983717155788331.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/triplets/428265003",
+        "evidenceLabel": "Apple Music · UK Garage Beats V2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "428265003",
+        "appleArtistId": "2533903",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/triplets/428265003",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "STICKY"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:09:38.872Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/dc/6d/e0dc6db3-8bf4-6825-a15d-db439a3cb614/mzaf_4723983717155788331.plus.aac.p.m4a",
+          "sha256": "5fc4e10c39c52667bfa55a95d79f4f2ad9c58943a5c9d1fd34adc616ec32f34c",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.058251650002402,
+          "checkedAt": "2026-12-15T01:09:38.872Z",
+          "recordingId": "apple_music:428265340",
+          "artist": "STICKY",
+          "song": "Triplets",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/dc/6d/e0dc6db3-8bf4-6825-a15d-db439a3cb614/mzaf_4723983717155788331.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "58a3e82c3410e6307b6ecf7d3e380c2a32da207e035f2f6cac732138198bc3ec",
+          "approvedInputRecordSha256": "d3297418151b865ff324fa684826ed1f4ab84497427dcce460947801a9bca4d7"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -517,6 +769,14 @@
         "Sia",
         "Exemen"
       ]
+    },
+    {
+      "artist": "Rough Copy",
+      "song": "UK (Dave Doyle UK Garage Radio Edit)",
+      "recordingId": "apple_music:1807971670",
+      "participants": [
+        "Dave Doyle UK Garage Radio"
+      ]
     }
   ],
   "provenance": {
@@ -538,5 +798,13 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:554721961",
+      "apple_music:1807971670",
+      "apple_music:428265340"
+    ],
+    "verifiedAt": "2026-12-15T01:09:38.872Z"
   }
 }

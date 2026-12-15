@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "electronic_dance_pop",
-  "checkedAt": "2026-12-13T22:24:12.128Z",
+  "checkedAt": "2026-12-15T01:04:41.171Z",
   "records": [
     {
       "row": {
@@ -434,6 +434,498 @@
           "approvedInputRecordSha256": "958fb6ee6b2efcf7c4ffc5d8e92893ebfaf33d19ff82389e19eb8b76a5cf9d45"
         }
       }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Moda Makina",
+        "song": "The Promise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/03/ae/4d03ae35-9efd-0c85-1c6b-1586c91ad045/mzaf_15315413794609536857.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/74/de/e974dee6-0f43-75d8-e172-f6678a736dc4/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-03-07",
+        "duration_sec": "263.0",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/es/album/the-promise/1834091505",
+        "source_url": "https://music.apple.com/es/album/the-promise/1834091505?i=1834091509&uo=4",
+        "recording_id": "apple_music:1834091509",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Moda Makina",
+        "song": "The Promise",
+        "recordingUrl": "https://music.apple.com/es/album/the-promise/1834091505?i=1834091509&uo=4",
+        "recordingId": "apple_music:1834091509",
+        "provider": "apple_music",
+        "appleTrackId": "1834091509",
+        "releaseTitle": "Electropop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/03/ae/4d03ae35-9efd-0c85-1c6b-1586c91ad045/mzaf_15315413794609536857.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/es/album/the-promise/1834091505",
+        "evidenceLabel": "Apple Music · Electropop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1834091505",
+        "appleArtistId": "1535401632",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/es/album/the-promise/1834091505",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Moda Makina"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:20.117Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/03/ae/4d03ae35-9efd-0c85-1c6b-1586c91ad045/mzaf_15315413794609536857.plus.aac.p.m4a",
+          "sha256": "c0cdb13d5934401e66aadad4ed49c5742e8747dc71058d0037646f87e1c40f41",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.18240633366546,
+          "checkedAt": "2026-12-15T01:03:20.117Z",
+          "recordingId": "apple_music:1834091509",
+          "artist": "Moda Makina",
+          "song": "The Promise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/03/ae/4d03ae35-9efd-0c85-1c6b-1586c91ad045/mzaf_15315413794609536857.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9f922dd009f4fbf8d1c0b963c408b2606c910bcc24b4af4ea1b94b422d328abb",
+          "approvedInputRecordSha256": "c4515cb6ba17f896583851c8164612e94efbc34211015b982a96b210e4f83c43"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Madonna",
+        "song": "Ray of Light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/0f/e7/cf0fe78a-858f-cc56-9add-c8f5a5c2651d/mzaf_13940795924079920943.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dd/2b/8d/dd2b8d84-e032-94d2-473a-3f8efd18fe36/dj.rwfgroxa.jpg/600x600bb.jpg",
+        "release_date": "1998-02-22",
+        "duration_sec": "322.0",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/ray-of-light/952887?i=952576&uo=4",
+        "recording_id": "apple_music:952576",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Madonna",
+        "song": "Ray of Light",
+        "recordingUrl": "https://music.apple.com/us/album/ray-of-light/952887?i=952576&uo=4",
+        "recordingId": "apple_music:952576",
+        "provider": "apple_music",
+        "appleTrackId": "952576",
+        "releaseTitle": "Ray of Light",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/0f/e7/cf0fe78a-858f-cc56-9add-c8f5a5c2651d/mzaf_13940795924079920943.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Dance Pop Essentials - Playlist - Apple Music · Ray of Light",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "952887",
+        "appleArtistId": "20044",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/ray-of-light/952887",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Madonna"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:37.075Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/0f/e7/cf0fe78a-858f-cc56-9add-c8f5a5c2651d/mzaf_13940795924079920943.plus.aac.p.m4a",
+          "sha256": "5a950077085262eb528cc7fff002e1bf5e398c17dd6232a41956d7c22f7e6cc6",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.012971,
+            "pcmBytes": 5298384
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.040610860669137,
+          "checkedAt": "2026-12-15T01:04:37.075Z",
+          "recordingId": "apple_music:952576",
+          "artist": "Madonna",
+          "song": "Ray of Light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/0f/e7/cf0fe78a-858f-cc56-9add-c8f5a5c2651d/mzaf_13940795924079920943.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ea8d21eb4c813b17936bdb01ad5942528d54283d26f328728dcd125f69b9f3e0",
+          "approvedInputRecordSha256": "b7752ba40e9c76bfafac6e266813943000a4331c7d58a98bbf744ef41d80eb85"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Kylie Minogue",
+        "song": "Can't Get You Out of My Head",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/4d/37/614d37a5-4ee8-48aa-c302-3550a2abf0e0/mzaf_2068714512784676202.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/2d/27/f4/2d27f445-abf6-f360-f56a-683b65c9b842/dj.hhpuvuwv.jpg/600x600bb.jpg",
+        "release_date": "2001-09-08",
+        "duration_sec": "230.64",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/cant-get-you-out-of-my-head/726320287?i=726320692&uo=4",
+        "recording_id": "apple_music:726320692",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Kylie Minogue",
+        "song": "Can't Get You Out of My Head",
+        "recordingUrl": "https://music.apple.com/us/album/cant-get-you-out-of-my-head/726320287?i=726320692&uo=4",
+        "recordingId": "apple_music:726320692",
+        "provider": "apple_music",
+        "appleTrackId": "726320692",
+        "releaseTitle": "Fever (Deluxe Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/4d/37/614d37a5-4ee8-48aa-c302-3550a2abf0e0/mzaf_2068714512784676202.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Dance Pop Essentials - Playlist - Apple Music · Can't Get You Out of My Head",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "726320287",
+        "appleArtistId": "465031",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/cant-get-you-out-of-my-head/726320287",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kylie Minogue"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:37.051Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/4d/37/614d37a5-4ee8-48aa-c302-3550a2abf0e0/mzaf_2068714512784676202.plus.aac.p.m4a",
+          "sha256": "44c5a507445735246a4ce3fa7870402654fe5d0f0b26fcbc5eba6dddb608fa89",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1258325189989615,
+          "checkedAt": "2026-12-15T01:04:37.051Z",
+          "recordingId": "apple_music:726320692",
+          "artist": "Kylie Minogue",
+          "song": "Can't Get You Out of My Head",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/4d/37/614d37a5-4ee8-48aa-c302-3550a2abf0e0/mzaf_2068714512784676202.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6eea7706f8063cbdca5b72e4cdbdf4cb27312dc84b21013c260e31379fe550e2",
+          "approvedInputRecordSha256": "dc01b34732e85a3253ace8df83d07ef6543cebedb5795bb8fafe3df724fb3109"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Black Eyed Peas",
+        "song": "I Gotta Feeling",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/5e/6a/885e6adb-f307-d849-a3e0-47280088b5a4/mzaf_12588254824919596992.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/fc/47/42fc4794-3c69-8c00-e528-1c7e92b5ac93/09UMGIM13833.rgb.jpg/600x600bb.jpg",
+        "release_date": "2009-06-03",
+        "duration_sec": "289.133",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/i-gotta-feeling/1440768902?i=1440769310&uo=4",
+        "recording_id": "apple_music:1440769310",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Black Eyed Peas",
+        "song": "I Gotta Feeling",
+        "recordingUrl": "https://music.apple.com/us/album/i-gotta-feeling/1440768902?i=1440769310&uo=4",
+        "recordingId": "apple_music:1440769310",
+        "provider": "apple_music",
+        "appleTrackId": "1440769310",
+        "releaseTitle": "THE E.N.D. (THE ENERGY NEVER DIES)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/5e/6a/885e6adb-f307-d849-a3e0-47280088b5a4/mzaf_12588254824919596992.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Dance Pop Essentials - Playlist - Apple Music · I Gotta Feeling",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1440768902",
+        "appleArtistId": "360391",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/i-gotta-feeling/1440768902",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Black Eyed Peas"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:37.337Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/5e/6a/885e6adb-f307-d849-a3e0-47280088b5a4/mzaf_12588254824919596992.plus.aac.p.m4a",
+          "sha256": "c265609a0e4ce98dfcd7ad89d4d779c65266bcdea8b0ce4db32aca48545ff8a3",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.00381,
+            "pcmBytes": 5296768
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1633034513306386,
+          "checkedAt": "2026-12-15T01:04:37.337Z",
+          "recordingId": "apple_music:1440769310",
+          "artist": "Black Eyed Peas",
+          "song": "I Gotta Feeling",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/5e/6a/885e6adb-f307-d849-a3e0-47280088b5a4/mzaf_12588254824919596992.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "87fc055c9453e3d2d864d56e7896ebb0fd8b5353c5e2428b4bfbe444190c93de",
+          "approvedInputRecordSha256": "8ea19d1fa90a2d23c3791dde5c7e2536bc60b480ee997d9a410ce00fe5834bdf"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Doja Cat",
+        "song": "Say So",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/52/c3/da52c32d-5131-bdbb-1116-e00f904de7d2/mzaf_14227464637399290742.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5b/14/ea/5b14eabe-3fbd-4f00-273d-4760dfbb5aef/886447991824.jpg/600x600bb.jpg",
+        "release_date": "2019-11-07",
+        "duration_sec": "237.895",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/say-so/1486262969?i=1486263180&uo=4",
+        "recording_id": "apple_music:1486263180",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Doja Cat",
+        "song": "Say So",
+        "recordingUrl": "https://music.apple.com/us/album/say-so/1486262969?i=1486263180&uo=4",
+        "recordingId": "apple_music:1486263180",
+        "provider": "apple_music",
+        "appleTrackId": "1486263180",
+        "releaseTitle": "Hot Pink",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/52/c3/da52c32d-5131-bdbb-1116-e00f904de7d2/mzaf_14227464637399290742.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Dance Pop Essentials - Playlist - Apple Music · Say So",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1486262969",
+        "appleArtistId": "830588310",
+        "applePrimaryGenre": "R&B/Soul",
+        "metadataUrl": "https://music.apple.com/us/album/say-so/1486262969",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Doja Cat"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:40.883Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/52/c3/da52c32d-5131-bdbb-1116-e00f904de7d2/mzaf_14227464637399290742.plus.aac.p.m4a",
+          "sha256": "c8df30135c3c3619c422ab21ef6a6caeb4a72ef8e8c48c80fc1e0b2dd61d9e4e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.036055677332003,
+          "checkedAt": "2026-12-15T01:04:40.883Z",
+          "recordingId": "apple_music:1486263180",
+          "artist": "Doja Cat",
+          "song": "Say So",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/52/c3/da52c32d-5131-bdbb-1116-e00f904de7d2/mzaf_14227464637399290742.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fc4d8e2efd3d146d4c977781112f986b2dae49f88bd9f11fa1ac57f3885b3a09",
+          "approvedInputRecordSha256": "0820a5c8fe22befda385f0f237fab01f6e79656836be72aeea180c839a8e34fa"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Ace of Base",
+        "song": "All That She Wants",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/cb/dd/dfcbdda6-36f1-ae26-d865-2d144d97f730/mzaf_6455862464087792624.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/be/93/73/be9373d1-31eb-edd0-5818-beb2a7d51868/cover.jpg/600x600bb.jpg",
+        "release_date": "1992-01-01",
+        "duration_sec": "211.213",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/all-that-she-wants/512526412?i=512526688&uo=4",
+        "recording_id": "apple_music:512526688",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Ace of Base",
+        "song": "All That She Wants",
+        "recordingUrl": "https://music.apple.com/us/album/all-that-she-wants/512526412?i=512526688&uo=4",
+        "recordingId": "apple_music:512526688",
+        "provider": "apple_music",
+        "appleTrackId": "512526688",
+        "releaseTitle": "All That She Wants (The Remixes) - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/cb/dd/dfcbdda6-36f1-ae26-d865-2d144d97f730/mzaf_6455862464087792624.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Dance Pop Essentials - Playlist - Apple Music · All That She Wants",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "512526412",
+        "appleArtistId": "13874",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/all-that-she-wants/512526412",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ace of Base"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:41.171Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/cb/dd/dfcbdda6-36f1-ae26-d865-2d144d97f730/mzaf_6455862464087792624.plus.aac.p.m4a",
+          "sha256": "97f6ab5c24fd5b464152e47c5d37371e62679bb566db171b7d2e994e9c80ea22",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.157665860998278,
+          "checkedAt": "2026-12-15T01:04:41.171Z",
+          "recordingId": "apple_music:512526688",
+          "artist": "Ace of Base",
+          "song": "All That She Wants",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/cb/dd/dfcbdda6-36f1-ae26-d865-2d144d97f730/mzaf_6455862464087792624.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b70c812de5f0a643c329643d0d035590e61f0fe158bcf3fca125408986163afd",
+          "approvedInputRecordSha256": "75e0c7e0d997e57a19716cf22b3926e90b13b6cec8501ee92f8c779d550750a1"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -501,5 +993,16 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1834091509",
+      "apple_music:952576",
+      "apple_music:726320692",
+      "apple_music:1440769310",
+      "apple_music:1486263180",
+      "apple_music:512526688"
+    ],
+    "verifiedAt": "2026-12-15T01:04:41.171Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ballroom_vogue_beats",
-  "checkedAt": "2026-12-13T22:24:06.588Z",
+  "checkedAt": "2026-12-15T01:05:10.994Z",
   "records": [
     {
       "row": {
@@ -260,6 +260,689 @@
           "approvedInputRecordSha256": "1171a87ac162fe80e8daebeb989568b890840f20c191db559ae527af989ad55d"
         }
       }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "COME FROM BEHIND",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/35/7a/5f357a09-8ad8-0fe6-1a73-50e1c54abfdf/mzaf_15335003540516519987.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/71/5d/af715d22-7870-148b-c002-580497dad4d6/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-09",
+        "duration_sec": "274.84",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://pumpdabeat.bandcamp.com/album/culo",
+        "source_url": "https://music.apple.com/fr/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "recording_id": "apple_music:6769992970",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "PUMPDABEAT",
+        "song": "COME FROM BEHIND",
+        "recordingUrl": "https://music.apple.com/fr/album/come-from-behind/6769992779?i=6769992970&uo=4",
+        "recordingId": "apple_music:6769992970",
+        "provider": "apple_music",
+        "appleTrackId": "6769992970",
+        "releaseTitle": "BALLROOM IS DEAD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/35/7a/5f357a09-8ad8-0fe6-1a73-50e1c54abfdf/mzaf_15335003540516519987.plus.aac.p.m4a",
+        "evidenceUrl": "https://pumpdabeat.bandcamp.com/album/culo",
+        "evidenceLabel": "Prior reviewed ballroom_vogue_beats artist evidence and Apple release: BALLROOM IS DEAD",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6769992779",
+        "appleArtistId": "1462355303",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/fr/album/come-from-behind/6769992779",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "PUMPDABEAT"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:28.748Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/35/7a/5f357a09-8ad8-0fe6-1a73-50e1c54abfdf/mzaf_15335003540516519987.plus.aac.p.m4a",
+          "sha256": "6d53af492d9ca4e50c56d5d8c035113365dce37ce4e15edf8dd82f6a929a3826",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2111067826682675,
+          "checkedAt": "2026-12-15T00:56:28.748Z",
+          "recordingId": "apple_music:6769992970",
+          "artist": "PUMPDABEAT",
+          "song": "COME FROM BEHIND",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/35/7a/5f357a09-8ad8-0fe6-1a73-50e1c54abfdf/mzaf_15335003540516519987.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "496403ccbbf0f3c38f8f4ab1f397105436f6c512f525b5fa46639f8bae9ce689",
+          "approvedInputRecordSha256": "b43960184a2011beba11ab7d42b1ca46185b5bd6e447659431976d037562762a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Mike MFN Love",
+        "song": "Bah",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/c7/72/2ac772da-8f83-527b-6e72-cf11b982548a/mzaf_15295970423019104815.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/41/17/9e4117de-896a-a5b6-d4bc-659d588f7be4/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-03",
+        "duration_sec": "387.84",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bah/1822610784",
+        "source_url": "https://music.apple.com/us/album/bah/1822610784?i=1822610785&uo=4",
+        "recording_id": "apple_music:1822610785",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Mike MFN Love",
+        "song": "Bah",
+        "recordingUrl": "https://music.apple.com/us/album/bah/1822610784?i=1822610785&uo=4",
+        "recordingId": "apple_music:1822610785",
+        "provider": "apple_music",
+        "appleTrackId": "1822610785",
+        "releaseTitle": "Ballroom Beats, Vol. 1 - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/c7/72/2ac772da-8f83-527b-6e72-cf11b982548a/mzaf_15295970423019104815.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bah/1822610784",
+        "evidenceLabel": "Apple Music · Ballroom Beats, Vol. 1 - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1822610784",
+        "appleArtistId": "1672712998",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bah/1822610784",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mike MFN Love"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:03:24.102Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/c7/72/2ac772da-8f83-527b-6e72-cf11b982548a/mzaf_15295970423019104815.plus.aac.p.m4a",
+          "sha256": "325861d3d15b49467f7ea8f2afc5b2c8a446538922eba7ff638a0bb90529e98e",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2452263653283153,
+          "checkedAt": "2026-12-15T01:03:24.102Z",
+          "recordingId": "apple_music:1822610785",
+          "artist": "Mike MFN Love",
+          "song": "Bah",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/c7/72/2ac772da-8f83-527b-6e72-cf11b982548a/mzaf_15295970423019104815.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "34873bc817a12913f45b7f732a34dcf49d8a21847eb02631a2943a49e442ad8e",
+          "approvedInputRecordSha256": "b95d4d06aae4792450af98ad972e645e27357c980174f9d812a12cc211322d15"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Kingdom",
+        "song": "Stalker Ha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/cf/c2/d5cfc253-6333-d7bb-ebb1-2e742ed25c4b/mzaf_14059505262593520160.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/db/5d/b5/db5db568-fa59-927c-50ec-da2cdf435554/8718723081801.jpg/600x600bb.jpg",
+        "release_date": "2011-11-21",
+        "duration_sec": "229.982",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/stalker-ha/1194547111?i=1194547117&uo=4",
+        "recording_id": "apple_music:1194547117",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Kingdom",
+        "song": "Stalker Ha",
+        "recordingUrl": "https://music.apple.com/us/album/stalker-ha/1194547111?i=1194547117&uo=4",
+        "recordingId": "apple_music:1194547117",
+        "provider": "apple_music",
+        "appleTrackId": "1194547117",
+        "releaseTitle": "Dreama - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/cf/c2/d5cfc253-6333-d7bb-ebb1-2e742ed25c4b/mzaf_14059505262593520160.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "Apple Music, The Ball. Exact song ID 1194547117 in the editorial ballroom playlist. Pitchfork confirms the ballroom Ha Dance sample.",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1194547111",
+        "appleArtistId": "459783187",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/stalker-ha/1194547111",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kingdom"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:04:44.969Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/cf/c2/d5cfc253-6333-d7bb-ebb1-2e742ed25c4b/mzaf_14059505262593520160.plus.aac.p.m4a",
+          "sha256": "c68bc3f6984d3acfebb6820bff78b66d44e5a12a856110b599bdc4687151c407",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.105556812668411,
+          "checkedAt": "2026-12-15T01:04:44.969Z",
+          "recordingId": "apple_music:1194547117",
+          "artist": "Kingdom",
+          "song": "Stalker Ha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d5/cf/c2/d5cfc253-6333-d7bb-ebb1-2e742ed25c4b/mzaf_14059505262593520160.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0ec33ff861a5ab0766e052b9b48d126752c8d849004a360496d889fb403af62f",
+          "approvedInputRecordSha256": "c52608c9b85c50172d76ab1256e1619b83585f8bc06eda71c5752310e07a8a0f"
+        },
+        "corroborationUrl": "https://pitchfork.com/thepitch/1156-10-essential-tracks-from-must-hear-electronic-rb-producer-kingdom/"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Johnny Dynell",
+        "song": "Elements of Vogue (David Depino 1989 Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/f4/72/54f472b7-8cd9-3870-83d6-d2ed90ee75e3/mzaf_13384330474638787507.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/6c/d0/04/6cd004e8-1a09-036e-ed6b-bda7d63f2f1a/887396228993.tif/600x600bb.jpg",
+        "release_date": "2012-08-04",
+        "duration_sec": "455.832",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/elements-of-vogue-david-depino-1989-original-mix/549582616?i=549582981&uo=4",
+        "recording_id": "apple_music:549582981",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Johnny Dynell",
+        "song": "Elements of Vogue (David Depino 1989 Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/elements-of-vogue-david-depino-1989-original-mix/549582616?i=549582981&uo=4",
+        "recordingId": "apple_music:549582981",
+        "provider": "apple_music",
+        "appleTrackId": "549582981",
+        "releaseTitle": "Elements of Vogue (feat. David Ian Xtravaganza) [Remixes]",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/f4/72/54f472b7-8cd9-3870-83d6-d2ed90ee75e3/mzaf_13384330474638787507.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "Apple Music, The Ball. Exact song ID 549582981 in the editorial ballroom playlist. Johnny Dynell identifies the original recording as a voguing standard.",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "549582616",
+        "appleArtistId": "74070819",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/elements-of-vogue-david-depino-1989-original-mix/549582616",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Johnny Dynell"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:02.067Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/f4/72/54f472b7-8cd9-3870-83d6-d2ed90ee75e3/mzaf_13384330474638787507.plus.aac.p.m4a",
+          "sha256": "2abe4a64f7aaa6595c4c34092f2b5be6afef80232c71aff3fc2963ff27537b42",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.230245420335732,
+          "checkedAt": "2026-12-15T01:05:02.067Z",
+          "recordingId": "apple_music:549582981",
+          "artist": "Johnny Dynell",
+          "song": "Elements of Vogue (David Depino 1989 Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/f4/72/54f472b7-8cd9-3870-83d6-d2ed90ee75e3/mzaf_13384330474638787507.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22138c3275151876176ee8a55077ed7b0cb2799bc2688e69a22a0b9c4d639454",
+          "approvedInputRecordSha256": "2d43e4c469d5b520a77ff5b757b9c9b712c2b52b2788c1a6a892cfdf1731f8cd"
+        },
+        "corroborationUrl": "https://johnnydynell.com/history/"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "IAM2LIVE",
+        "song": "BABUSHKA (VOGUE EDIT)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/8e/d0/f78ed0ce-e46e-f9b8-f562-32047bf51c6c/mzaf_665620566646969570.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/fd/87/bbfd87cc-528c-9823-2375-3fd20ca9e7a2/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-01-01",
+        "duration_sec": "170.449",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/babushka-vogue-edit/1851756073?i=1851756076&uo=4",
+        "recording_id": "apple_music:1851756076",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "IAM2LIVE",
+        "song": "BABUSHKA (VOGUE EDIT)",
+        "recordingUrl": "https://music.apple.com/us/album/babushka-vogue-edit/1851756073?i=1851756076&uo=4",
+        "recordingId": "apple_music:1851756076",
+        "provider": "apple_music",
+        "appleTrackId": "1851756076",
+        "releaseTitle": "2LIVE VOGUE HITS (EXTENDED VERSION)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/8e/d0/f78ed0ce-e46e-f9b8-f562-32047bf51c6c/mzaf_665620566646969570.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "Apple Music, The Ball. Exact song ID 1851756076 in the editorial ballroom playlist. Vogue edit from 2LIVE VOGUE HITS.",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1851756073",
+        "appleArtistId": "1598853430",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/babushka-vogue-edit/1851756073",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "IAM2LIVE"
+          },
+          {
+            "field": "trackName",
+            "value": "VOGUE",
+            "substring": "(VOGUE EDIT)",
+            "kind": "explicit_named_version_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:05.887Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/8e/d0/f78ed0ce-e46e-f9b8-f562-32047bf51c6c/mzaf_665620566646969570.plus.aac.p.m4a",
+          "sha256": "bdafdda1c31c0bbde52be4f4b9a5bb88545c6b5d62ea2404400c12747905f923",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.014295972666748,
+          "checkedAt": "2026-12-15T01:05:05.887Z",
+          "recordingId": "apple_music:1851756076",
+          "artist": "IAM2LIVE",
+          "song": "BABUSHKA (VOGUE EDIT)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/8e/d0/f78ed0ce-e46e-f9b8-f562-32047bf51c6c/mzaf_665620566646969570.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3cd8604b96f7ab2fd50d0ac531501c6ff68eaa4cdabb2268309bd3288606c73a",
+          "approvedInputRecordSha256": "e7fdba022d26158d067b3a59146b3afcf517b54e3255234737ea743d87e038e0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Loffe Beats",
+        "song": "My House Name Is Ninja (feat. DJ CHIP CHOP & Willi Ninja)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5d/c6/d6/5dc6d69a-568e-42eb-1bd3-fe33c62c34e4/mzaf_8453833839636979390.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/46/06/b5460678-a871-249c-32af-ffcb1659f222/33DDBCFB-4EBA-478B-8D07-F2D02612AD56.png/600x600bb.jpg",
+        "release_date": "2020-10-30",
+        "duration_sec": "279.692",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/my-house-name-is-ninja-feat-dj-chip-chop-willi-ninja/1534993956?i=1534993957&uo=4",
+        "recording_id": "apple_music:1534993957",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Loffe Beats",
+        "song": "My House Name Is Ninja (feat. DJ CHIP CHOP & Willi Ninja)",
+        "recordingUrl": "https://music.apple.com/us/album/my-house-name-is-ninja-feat-dj-chip-chop-willi-ninja/1534993956?i=1534993957&uo=4",
+        "recordingId": "apple_music:1534993957",
+        "provider": "apple_music",
+        "appleTrackId": "1534993957",
+        "releaseTitle": "My House Name Is Ninja (feat. DJ CHIP CHOP & Willi Ninja) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5d/c6/d6/5dc6d69a-568e-42eb-1bd3-fe33c62c34e4/mzaf_8453833839636979390.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "Apple Music, The Ball. Exact song ID 1534993957 in the editorial ballroom playlist. Loffe’s mixtape tags explicitly list ballroom house.",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1534993956",
+        "appleArtistId": "1536465613",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/my-house-name-is-ninja-feat-dj-chip-chop-willi-ninja/1534993956",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Loffe Beats"
+          },
+          {
+            "field": "trackName",
+            "value": "DJ CHIP CHOP & Willi Ninja",
+            "substring": "(feat. DJ CHIP CHOP & Willi Ninja)",
+            "kind": "explicit_feature_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:10.525Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5d/c6/d6/5dc6d69a-568e-42eb-1bd3-fe33c62c34e4/mzaf_8453833839636979390.plus.aac.p.m4a",
+          "sha256": "36bd9d820cdf79328779a3f424e11f9bfceabfae0c076caa85f31fb8fb92cb83",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1027771119973004,
+          "checkedAt": "2026-12-15T01:05:10.525Z",
+          "recordingId": "apple_music:1534993957",
+          "artist": "Loffe Beats",
+          "song": "My House Name Is Ninja (feat. DJ CHIP CHOP & Willi Ninja)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5d/c6/d6/5dc6d69a-568e-42eb-1bd3-fe33c62c34e4/mzaf_8453833839636979390.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "59167722e087a8b34d0c1af03cea73cd88c01da280e26a2fdddd2f4a3ffdfeac",
+          "approvedInputRecordSha256": "53425489223a94d94691f4b37b4522248d6e053c425e07b2f16d5f16ed5b4503"
+        },
+        "corroborationUrl": "https://loffebeats.bandcamp.com/album/my-house-name-is-ninja-mixtape"
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Lazy Flow",
+        "song": "The Batucada Ha (feat. Kiddy Smile)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e6/71/20/e671201e-dca7-05e4-6e6c-c942637d4980/mzaf_729249415320064882.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/21/63/d8216385-43cb-1e13-5951-f037dc2ec9d0/3701421532831.png/600x600bb.jpg",
+        "release_date": "2018-09-21",
+        "duration_sec": "160.952",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/the-batucada-ha-feat-kiddy-smile/1735541017?i=1735541019&uo=4",
+        "recording_id": "apple_music:1735541019",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Lazy Flow",
+        "song": "The Batucada Ha (feat. Kiddy Smile)",
+        "recordingUrl": "https://music.apple.com/us/album/the-batucada-ha-feat-kiddy-smile/1735541017?i=1735541019&uo=4",
+        "recordingId": "apple_music:1735541019",
+        "provider": "apple_music",
+        "appleTrackId": "1735541019",
+        "releaseTitle": "Tropical Vogue Vol.1 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e6/71/20/e671201e-dca7-05e4-6e6c-c942637d4980/mzaf_729249415320064882.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "Apple Music, The Ball. Exact song ID 1735541019 in the editorial ballroom playlist. From Tropical Vogue Vol. 1.",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1735541017",
+        "appleArtistId": "308467593",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/the-batucada-ha-feat-kiddy-smile/1735541017",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lazy Flow"
+          },
+          {
+            "field": "trackName",
+            "value": "Kiddy Smile",
+            "substring": "(feat. Kiddy Smile)",
+            "kind": "explicit_feature_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:10.994Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e6/71/20/e671201e-dca7-05e4-6e6c-c942637d4980/mzaf_729249415320064882.plus.aac.p.m4a",
+          "sha256": "337c7d1303e0b6232ae3fa269103b0b759a506ccfd0a77c219acf8bab230a339",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.0898468703325728,
+          "checkedAt": "2026-12-15T01:05:10.994Z",
+          "recordingId": "apple_music:1735541019",
+          "artist": "Lazy Flow",
+          "song": "The Batucada Ha (feat. Kiddy Smile)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e6/71/20/e671201e-dca7-05e4-6e6c-c942637d4980/mzaf_729249415320064882.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e069eb541530385a33b8b78b937c5f0e5633547c79cf08d46cd8ad11bc98ec15",
+          "approvedInputRecordSha256": "c4b3e9387a1929571d4578772de874687c2139af04217139b990b498189179d2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Purple Crush",
+        "song": "Dramatic (feat. Enyce)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/95/84/aa958436-d9aa-1212-b280-8dd7d2a48a3c/mzaf_13010398243898355905.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/2b/7d/c0/2b7dc035-e265-0753-17e4-f5df6f90ca54/889326504542_Cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-08",
+        "duration_sec": "124.0",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/dramatic-feat-enyce/1070438917?i=1070439777&uo=4",
+        "recording_id": "apple_music:1070439777",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Purple Crush",
+        "song": "Dramatic (feat. Enyce)",
+        "recordingUrl": "https://music.apple.com/us/album/dramatic-feat-enyce/1070438917?i=1070439777&uo=4",
+        "recordingId": "apple_music:1070439777",
+        "provider": "apple_music",
+        "appleTrackId": "1070439777",
+        "releaseTitle": "Vogue Opera - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/95/84/aa958436-d9aa-1212-b280-8dd7d2a48a3c/mzaf_13010398243898355905.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "Apple Music, The Ball. Exact song ID 1070439777 in the editorial ballroom playlist. From Vogue Opera.",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1070438917",
+        "appleArtistId": "217944204",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dramatic-feat-enyce/1070438917",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Purple Crush"
+          },
+          {
+            "field": "trackName",
+            "value": "Enyce",
+            "substring": "(feat. Enyce)",
+            "kind": "explicit_feature_credit"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:05:10.490Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/95/84/aa958436-d9aa-1212-b280-8dd7d2a48a3c/mzaf_13010398243898355905.plus.aac.p.m4a",
+          "sha256": "d38edc1ffaa59e36893c5240511be3c20ad921b62ad27d7c7991aa487e59ac32",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.013531240335624,
+          "checkedAt": "2026-12-15T01:05:10.490Z",
+          "recordingId": "apple_music:1070439777",
+          "artist": "Purple Crush",
+          "song": "Dramatic (feat. Enyce)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/95/84/aa958436-d9aa-1212-b280-8dd7d2a48a3c/mzaf_13010398243898355905.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "54c514144d5299b11feb674471778021927f8b8184223fdc670ab77d515b49f4",
+          "approvedInputRecordSha256": "e6ca9b29cd281ade6e9b203fde994b5932621ff2a8786f05e9aadd4b672fa482"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -289,6 +972,38 @@
         "MikeQ",
         "Vjuan Allure"
       ]
+    },
+    {
+      "artist": "IAM2LIVE",
+      "song": "BABUSHKA (VOGUE EDIT)",
+      "recordingId": "apple_music:1851756076",
+      "participants": [
+        "VOGUE"
+      ]
+    },
+    {
+      "artist": "Loffe Beats",
+      "song": "My House Name Is Ninja (feat. DJ CHIP CHOP & Willi Ninja)",
+      "recordingId": "apple_music:1534993957",
+      "participants": [
+        "DJ CHIP CHOP & Willi Ninja"
+      ]
+    },
+    {
+      "artist": "Lazy Flow",
+      "song": "The Batucada Ha (feat. Kiddy Smile)",
+      "recordingId": "apple_music:1735541019",
+      "participants": [
+        "Kiddy Smile"
+      ]
+    },
+    {
+      "artist": "Purple Crush",
+      "song": "Dramatic (feat. Enyce)",
+      "recordingId": "apple_music:1070439777",
+      "participants": [
+        "Enyce"
+      ]
     }
   ],
   "provenance": {
@@ -308,5 +1023,18 @@
     "audioHarnesses": [
       "2fe0165a509944c630184574c1ed0a25f1ff9823e59e6465df691370a7d7e422"
     ]
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:6769992970",
+      "apple_music:1822610785",
+      "apple_music:1194547117",
+      "apple_music:549582981",
+      "apple_music:1851756076",
+      "apple_music:1534993957",
+      "apple_music:1735541019",
+      "apple_music:1070439777"
+    ],
+    "verifiedAt": "2026-12-15T01:05:10.994Z"
   }
 }

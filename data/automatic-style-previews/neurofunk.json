@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "neurofunk",
-  "checkedAt": "2026-12-10T19:53:35.679Z",
+  "checkedAt": "2026-12-15T01:02:51.484Z",
   "records": [
     {
       "row": {
@@ -1052,6 +1052,498 @@
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
       }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "MAD HUNTER",
+        "song": "Tierra Del Fuego",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/66/60/fa/6660fa24-3dd4-9005-d66a-156909567102/mzaf_8971576102576330762.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/e8/8b/eae88bdb-4554-707a-40c7-773d93cd1c8a/5057272122928_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-03-10",
+        "duration_sec": "194.571",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tierra-del-fuego/1729561678",
+        "source_url": "https://music.apple.com/us/album/tierra-del-fuego/1729561678?i=1729561679&uo=4",
+        "recording_id": "apple_music:1729561679",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "MAD HUNTER",
+        "song": "Tierra Del Fuego",
+        "recordingUrl": "https://music.apple.com/us/album/tierra-del-fuego/1729561678?i=1729561679&uo=4",
+        "recordingId": "apple_music:1729561679",
+        "provider": "apple_music",
+        "appleTrackId": "1729561679",
+        "releaseTitle": "Neurofunk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/66/60/fa/6660fa24-3dd4-9005-d66a-156909567102/mzaf_8971576102576330762.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tierra-del-fuego/1729561678",
+        "evidenceLabel": "Apple Music release: Neurofunk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729561678",
+        "appleArtistId": "1342101957",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/tierra-del-fuego/1729561678",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MAD HUNTER"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:23.233Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/66/60/fa/6660fa24-3dd4-9005-d66a-156909567102/mzaf_8971576102576330762.plus.aac.p.m4a",
+          "sha256": "5fd1d41e87e9380a0acdfbfad8bd93f03141bf2da0ad5fddbf2e0e8bd86f3efa",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.071784838670805,
+          "checkedAt": "2026-12-15T00:56:23.233Z",
+          "recordingId": "apple_music:1729561679",
+          "artist": "MAD HUNTER",
+          "song": "Tierra Del Fuego",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/66/60/fa/6660fa24-3dd4-9005-d66a-156909567102/mzaf_8971576102576330762.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "84f6f850d77a9c9794a5eaee3c0b6191bc73093b5ed84bf725a367caea89bacf",
+          "approvedInputRecordSha256": "6add347dd1e034c3900cd157915e80f8c8dad1135c146a23730dee2fa3336956"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "KEV",
+        "song": "Broken Skulls",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f1/f3/8a/f1f38a34-2a6a-4a67-6979-727e68a1612d/mzaf_4272413892981475159.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/e8/8b/eae88bdb-4554-707a-40c7-773d93cd1c8a/5057272122928_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-03-20",
+        "duration_sec": "310.759",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/broken-skulls/1729561678",
+        "source_url": "https://music.apple.com/us/album/broken-skulls/1729561678?i=1729561680&uo=4",
+        "recording_id": "apple_music:1729561680",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "KEV",
+        "song": "Broken Skulls",
+        "recordingUrl": "https://music.apple.com/us/album/broken-skulls/1729561678?i=1729561680&uo=4",
+        "recordingId": "apple_music:1729561680",
+        "provider": "apple_music",
+        "appleTrackId": "1729561680",
+        "releaseTitle": "Neurofunk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f1/f3/8a/f1f38a34-2a6a-4a67-6979-727e68a1612d/mzaf_4272413892981475159.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/broken-skulls/1729561678",
+        "evidenceLabel": "Apple Music release: Neurofunk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729561678",
+        "appleArtistId": "253816865",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/broken-skulls/1729561678",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KEV"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:24.559Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f1/f3/8a/f1f38a34-2a6a-4a67-6979-727e68a1612d/mzaf_4272413892981475159.plus.aac.p.m4a",
+          "sha256": "c385611aba2480204bf7cdff4e80a19a9af52cf991d6a78cb5633c3e66670dbd",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.114473088998669,
+          "checkedAt": "2026-12-15T00:56:24.559Z",
+          "recordingId": "apple_music:1729561680",
+          "artist": "KEV",
+          "song": "Broken Skulls",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f1/f3/8a/f1f38a34-2a6a-4a67-6979-727e68a1612d/mzaf_4272413892981475159.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "63d11da43cc86b2b362fc1e82a9cec1a15df9588700f6f7393e9e768f18f840f",
+          "approvedInputRecordSha256": "63044aa6724f646233d32d06d08cf3fb33badaab49643ccc923c6d7fc7fee2b9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Gewell Pro",
+        "song": "Chimera",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b3/fa/fe/b3fafe7a-2760-6b98-f554-ffdbda352824/mzaf_8914987946138826117.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/e8/8b/eae88bdb-4554-707a-40c7-773d93cd1c8a/5057272122928_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-03-27",
+        "duration_sec": "287.794",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chimera/1729561678",
+        "source_url": "https://music.apple.com/us/album/chimera/1729561678?i=1729561681&uo=4",
+        "recording_id": "apple_music:1729561681",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Gewell Pro",
+        "song": "Chimera",
+        "recordingUrl": "https://music.apple.com/us/album/chimera/1729561678?i=1729561681&uo=4",
+        "recordingId": "apple_music:1729561681",
+        "provider": "apple_music",
+        "appleTrackId": "1729561681",
+        "releaseTitle": "Neurofunk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b3/fa/fe/b3fafe7a-2760-6b98-f554-ffdbda352824/mzaf_8914987946138826117.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chimera/1729561678",
+        "evidenceLabel": "Apple Music release: Neurofunk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729561678",
+        "appleArtistId": "1202534340",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/chimera/1729561678",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gewell Pro"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:24.972Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b3/fa/fe/b3fafe7a-2760-6b98-f554-ffdbda352824/mzaf_8914987946138826117.plus.aac.p.m4a",
+          "sha256": "b427e5511b8a0515c1daa6de47c1407b6e497601c642eee9c8cd7a811d48acf0",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.189088625664725,
+          "checkedAt": "2026-12-15T00:56:24.972Z",
+          "recordingId": "apple_music:1729561681",
+          "artist": "Gewell Pro",
+          "song": "Chimera",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b3/fa/fe/b3fafe7a-2760-6b98-f554-ffdbda352824/mzaf_8914987946138826117.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "713e88711fb433c2b1d1743120785ec998ba3db9920efdb0ac4aebc688b2f369",
+          "approvedInputRecordSha256": "c2f5b259ad1e884aed1ca603ed4d413156db20e17226d57127ec37978175ad08"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Phame",
+        "song": "Unknown Qauntity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3d/a4/a6/3da4a6a4-9f93-8c18-5bb2-841275189e62/mzaf_3916599829931418022.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/e8/8b/eae88bdb-4554-707a-40c7-773d93cd1c8a/5057272122928_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-04-21",
+        "duration_sec": "337.685",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/unknown-qauntity/1729561678",
+        "source_url": "https://music.apple.com/us/album/unknown-qauntity/1729561678?i=1729561683&uo=4",
+        "recording_id": "apple_music:1729561683",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Phame",
+        "song": "Unknown Qauntity",
+        "recordingUrl": "https://music.apple.com/us/album/unknown-qauntity/1729561678?i=1729561683&uo=4",
+        "recordingId": "apple_music:1729561683",
+        "provider": "apple_music",
+        "appleTrackId": "1729561683",
+        "releaseTitle": "Neurofunk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3d/a4/a6/3da4a6a4-9f93-8c18-5bb2-841275189e62/mzaf_3916599829931418022.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/unknown-qauntity/1729561678",
+        "evidenceLabel": "Apple Music release: Neurofunk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729561678",
+        "appleArtistId": "49355897",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/unknown-qauntity/1729561678",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Phame"
+          }
+        ],
+        "checkedAt": "2026-12-15T00:56:25.368Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3d/a4/a6/3da4a6a4-9f93-8c18-5bb2-841275189e62/mzaf_3916599829931418022.plus.aac.p.m4a",
+          "sha256": "6d9a517257e118ddb9d72f9944f111e65e1373909f9f6d946a731d7bb8d837df",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.2455855176639226,
+          "checkedAt": "2026-12-15T00:56:25.368Z",
+          "recordingId": "apple_music:1729561683",
+          "artist": "Phame",
+          "song": "Unknown Qauntity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3d/a4/a6/3da4a6a4-9f93-8c18-5bb2-841275189e62/mzaf_3916599829931418022.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aba110ed99264b6931d6854e71f028040116ea5eb926b2f66cc9af3c6221bfd8",
+          "approvedInputRecordSha256": "63a96a850ea54dbe6b441c99c831bae7f355760e1e62d74321eea5cef3b9841f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Free Content Lab",
+        "song": "Dark Corners (Neurofunk DnB)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/ce/9c/e0ce9c94-a45e-7b9f-d82c-138645de5943/mzaf_86993546262553668.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/8a/49/418a4989-4411-5fb6-89fc-2b7871f765ae/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-07-05",
+        "duration_sec": "267.029",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dark-corners-neurofunk-dnb/1755962963",
+        "source_url": "https://music.apple.com/us/album/dark-corners-neurofunk-dnb/1755962963?i=1755962964&uo=4",
+        "recording_id": "apple_music:1755962964",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Free Content Lab",
+        "song": "Dark Corners (Neurofunk DnB)",
+        "recordingUrl": "https://music.apple.com/us/album/dark-corners-neurofunk-dnb/1755962963?i=1755962964&uo=4",
+        "recordingId": "apple_music:1755962964",
+        "provider": "apple_music",
+        "appleTrackId": "1755962964",
+        "releaseTitle": "Dark Corners (Neurofunk DnB) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/ce/9c/e0ce9c94-a45e-7b9f-d82c-138645de5943/mzaf_86993546262553668.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dark-corners-neurofunk-dnb/1755962963",
+        "evidenceLabel": "Apple Music · Dark Corners (Neurofunk DnB) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1755962963",
+        "appleArtistId": "1755597623",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/dark-corners-neurofunk-dnb/1755962963",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Free Content Lab"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:50.931Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/ce/9c/e0ce9c94-a45e-7b9f-d82c-138645de5943/mzaf_86993546262553668.plus.aac.p.m4a",
+          "sha256": "73929f477899a853915aec81d6d73d2cbba20210bf0b769753c3d9fe67831cfd",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.176947140998242,
+          "checkedAt": "2026-12-15T01:02:50.931Z",
+          "recordingId": "apple_music:1755962964",
+          "artist": "Free Content Lab",
+          "song": "Dark Corners (Neurofunk DnB)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/ce/9c/e0ce9c94-a45e-7b9f-d82c-138645de5943/mzaf_86993546262553668.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "84619b43c149a7dc9867dbf78035c33965f973a0f8e279f61bbaf2f0f6141483",
+          "approvedInputRecordSha256": "319f7e65f5b2c06ce0198fca447a9cabe1b1d9354499e0e2c535b465e9362c54"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Asana",
+        "song": "Neurofunk Soldier",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/ad/bf/01adbf67-0cbb-2f07-7a26-358bf4ed2851/mzaf_41117171673467876.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/c3/41/8bc341e4-78a0-dcb0-02a5-77fb28158aa2/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-25",
+        "duration_sec": "318.171",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neurofunk-soldier/1770197320",
+        "source_url": "https://music.apple.com/us/album/neurofunk-soldier/1770197320?i=1770197321&uo=4",
+        "recording_id": "apple_music:1770197321",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261214;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Asana",
+        "song": "Neurofunk Soldier",
+        "recordingUrl": "https://music.apple.com/us/album/neurofunk-soldier/1770197320?i=1770197321&uo=4",
+        "recordingId": "apple_music:1770197321",
+        "provider": "apple_music",
+        "appleTrackId": "1770197321",
+        "releaseTitle": "Neurofunk Soldier - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/ad/bf/01adbf67-0cbb-2f07-7a26-358bf4ed2851/mzaf_41117171673467876.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neurofunk-soldier/1770197320",
+        "evidenceLabel": "Apple Music · Neurofunk Soldier - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261214",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1770197320",
+        "appleArtistId": "1192108297",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/neurofunk-soldier/1770197320",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Asana"
+          }
+        ],
+        "checkedAt": "2026-12-15T01:02:51.484Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/ad/bf/01adbf67-0cbb-2f07-7a26-358bf4ed2851/mzaf_41117171673467876.plus.aac.p.m4a",
+          "sha256": "d85b945cbd997c4e4c776014b6b0db5b3f6c16e8f8aad46a3a5935b3a6e0b924",
+          "decode": {
+            "succeeded": true,
+            "durationSec": 30.01,
+            "pcmBytes": 5297860
+          },
+          "browserPlaybackVerified": true
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "iPhone emulation",
+          "scope": "Candidate preview playback. Swipe sequences checked separately.",
+          "minimumObservedSeconds": 3.1396689903305885,
+          "checkedAt": "2026-12-15T01:02:51.484Z",
+          "recordingId": "apple_music:1770197321",
+          "artist": "Asana",
+          "song": "Neurofunk Soldier",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/ad/bf/01adbf67-0cbb-2f07-7a26-358bf4ed2851/mzaf_41117171673467876.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": false,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ad97f55b811cf1a1925f2beb0b43e2d6a0832a033bf301e486f0d98179f022f1",
+          "approvedInputRecordSha256": "db72374c524946e5348661200da3e4f0aa345e79e58b9c1c3be56ba161cb2fd2"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -1132,5 +1624,16 @@
     "noProviderEquivalenceInferred": true,
     "tempoUnknown": true,
     "integratedSwipeAcceptance": "Separate release validation; this file records real candidate audio availability."
+  },
+  "varietyCheck": {
+    "addedIds": [
+      "apple_music:1729561679",
+      "apple_music:1729561680",
+      "apple_music:1729561681",
+      "apple_music:1729561683",
+      "apple_music:1755962964",
+      "apple_music:1770197321"
+    ],
+    "verifiedAt": "2026-12-15T01:02:51.484Z"
   }
 }
