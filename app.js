@@ -41313,12 +41313,15 @@ function artistInitials(name = "") {
 }
 
 const COUNTRY_CODE_BY_NAME = {
+  angola: "AO",
   argentina: "AR",
+  armenia: "AM",
   australia: "AU",
   austria: "AT",
   belgium: "BE",
   brazil: "BR",
   brasil: "BR",
+  bulgaria: "BG",
   canada: "CA",
   chile: "CL",
   colombia: "CO",
@@ -41329,9 +41332,12 @@ const COUNTRY_CODE_BY_NAME = {
   france: "FR",
   franca: "FR",
   "frança": "FR",
+  georgia: "GE",
   germany: "DE",
   alemanha: "DE",
   greece: "GR",
+  "hong kong": "HK",
+  hungary: "HU",
   india: "IN",
   iceland: "IS",
   islandia: "IS",
@@ -41343,6 +41349,8 @@ const COUNTRY_CODE_BY_NAME = {
   japan: "JP",
   japao: "JP",
   japón: "JP",
+  kazakhstan: "KZ",
+  lithuania: "LT",
   mexico: "MX",
   méxico: "MX",
   netherlands: "NL",
@@ -41379,11 +41387,14 @@ const COUNTRY_CODE_BY_NAME = {
   switzerland: "CH",
   suica: "CH",
   "suíça": "CH",
+  tanzania: "TZ",
   turkey: "TR",
+  venezuela: "VE",
   ukraine: "UA",
   "united kingdom": "GB",
   "reino unido": "GB",
   uk: "GB",
+  scotland: "GB",
   england: "GB",
   inglaterra: "GB",
   "united states": "US",
@@ -41435,9 +41446,12 @@ function countryNameToCode(countryName = "") {
   if (!raw) return "";
   if (/^[A-Za-z]{2}$/.test(raw)) return raw.toUpperCase();
   const key = normalize(raw);
+  // The catalog uses International when no country was supplied. A flag
+  // lookup for this placeholder can scan every region twice on each swipe.
+  if (!key || key === "international" || key === "internacional") return "";
   if (COUNTRY_CODE_BY_NAME[key]) return COUNTRY_CODE_BY_NAME[key];
   if (typeof Intl !== "undefined" && typeof Intl.DisplayNames === "function") {
-    const languages = [currentLanguage === "pt" ? "pt-BR" : currentLanguage || "en", "en", "pt-BR", "es"];
+    const languages = new Set([currentLanguage === "pt" ? "pt-BR" : currentLanguage || "en", "en", "pt-BR", "es"]);
     for (const language of languages) {
       try {
         const displayNames = new Intl.DisplayNames([language], { type: "region" });

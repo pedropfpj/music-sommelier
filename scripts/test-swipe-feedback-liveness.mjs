@@ -323,4 +323,22 @@ for (const superseded of [false, true]) {
   assert.equal(c.quizOriginSignalForArtist("Target"), null, "Conflicting country evidence remains ambiguous");
   cases++;
 }
+{
+  const { c } = context();
+  const lookups = [];
+  c.Intl = { DisplayNames: class {
+    of(code) { lookups.push(code); return code; }
+  }};
+  c.currentLanguage = "pt";
+  c.canonicalOriginForArtist = () => null;
+  c.catalog = [{ artist: "Fixture", artistCountry: "International" }];
+  // Cover both explicit metadata and a second track with the same artist.
+  c.updateArtistOriginFlags(c.catalog[0]);
+  c.updateArtistOriginFlags({ artist: "Fixture" });
+  assert.equal(c.countryNameToCode(" Internacional "), "");
+  assert.equal(c.countryNameToCode("Lithuania"), "LT");
+  assert.equal(c.countryNameToCode("Tanzania"), "TZ");
+  assert.equal(lookups.length, 0, "Known regions and catalog placeholders must not enumerate country codes");
+  cases++;
+}
 console.log(`Swipe feedback liveness passed: ${cases} offline fault/race/ownership cases; no provider audio or network.`);
