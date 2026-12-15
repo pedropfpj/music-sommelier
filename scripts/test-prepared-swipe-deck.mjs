@@ -92,6 +92,68 @@ test("first delivery can be prepared before lastPrefs, then resumed after a hidd
   assert.ok(pick());
 });
 
+test("four warm slots cover both votes without reordering the deck or committing a prediction", () => {
+  const { c, source, sameStyle, prepare, warmed } = fixture();
+  prepare();
+  const other = c.preparedSwipeTracks.filter(t => c.familyOf(t.style) !== c.familyOf(source.style)).slice(0, 5);
+  assert.equal(other.length, 5);
+  const retained = [...other, sameStyle];
+  c.preparedSwipeTracks = retained.slice();
+  warmed.length = 0;
+  let scored = 0;
+  c.getAdaptiveScore = track => {
+    scored++;
+    return track === sameStyle ? 0 : track === other[4] ? 5 : 3;
+  };
+  c.personalTasteScore = () => 0;
+  prepare();
+  assert.equal(scored, 8);
+  assert.deepEqual(Array.from(c.preparedSwipeTracks.slice(0, retained.length)), retained);
+  assert.equal(new Set(warmed).size, 4);
+  assert.equal(warmed.length, 4);
+  assert.ok(warmed.includes(sameStyle) && warmed.includes(other[4]));
+  assert.equal(c.pickPreparedSwipeTrack(source, true).track, sameStyle);
+  assert.equal(c.pickPreparedSwipeTrack(source, false, "taste_mismatch").track, other[4]);
+  c.getAdaptiveScore = track => track === other[0] ? 100 : 0;
+  assert.equal(c.pickPreparedSwipeTrack(source, true).track, other[0]);
+});
+
+test("a mixed batch keeps ready audio and artwork even when a miss precedes the oldest hit", () => {
+  const c = createAppRuntimeTestContext();
+  c.window.location.protocol = "http:";
+  c.document.documentElement.dataset.webAudience = "true";
+  c.refreshGlobalDiscoveryExposure = () => {};
+  let loads = 0;
+  c.Image = class {};
+  c.Audio = class {
+    listeners = {};
+    addEventListener(name, listener) { this.listeners[name] = listener; }
+    load() { if (this.src) loads++; }
+    removeAttribute() { this.src = ""; }
+  };
+  const tracks = c.catalog.filter(c.trackHasAutomaticDiscoveryPreview).slice(0, 9);
+  const keys = tracks.map(c.recommendationTrackKey);
+  assert.equal(new Set(keys).size, 9);
+  tracks.forEach((track, i) => {
+    track.coverArtUrl = track.coverUrl = "";
+    track.imageUrl = `https://is1-ssl.mzstatic.com/test/${i}/100x100bb.jpg`;
+  });
+  const cover = i => c.prewarmedSwipeCovers.get(c.topSwipeArtworkUrl(tracks[i].imageUrl));
+  c.prewarmPlaybackCandidates(tracks.slice(0, 8));
+  const audio = c.prewarmedSwipeAudioByTrack.get(keys[0]), art = cover(0);
+  assert.ok(art);
+  audio.listeners.canplay();
+  c.prewarmPlaybackCandidates([tracks[8], tracks[0]]);
+  assert.equal(loads, 9);
+  assert.equal(c.prewarmedSwipeAudioByTrack.size, 8);
+  assert.equal(c.prewarmedSwipeCovers.size, 8);
+  assert.equal(c.prewarmedSwipeAudioByTrack.get(keys[0]), audio);
+  assert.ok(c.prewarmedSwipeTrackKeys.has(keys[0]));
+  assert.equal(cover(0), art);
+  assert.equal(c.prewarmedSwipeAudioByTrack.has(keys[1]), false);
+  assert.equal(cover(1), undefined);
+});
+
 test("consecutive alternating decisions can consume retained cards without an idle gap", () => {
   const { c, prepare } = fixture();
   prepare();

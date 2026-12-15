@@ -35,3 +35,21 @@ As duas consultas resultaram no marcador “International”. A montagem da band
 Na primeira sessão após o ajuste, quatro trocas foram concluídas. No quinto toque, o Safari enviou um cancelamento antes de qualquer movimento. A faixa e a reprodução foram mantidas sem voto. Em nova sessão com toque inicial de 120 ms, quatro arrastos pela capa e dois pelo título completaram três curtidas e três passadas. O contador do áudio real avançou nas sete faixas de artistas distintos, sem outro toque no play. Os dois botões permaneceram ativos.
 
 Nessa última sequência, o primeiro quadro observado com a nova capa veio em 353, 317, 365, 337, 454 e 421 ms após a soltura, com mediana de 359 ms. A função de montagem da recomendação levou de 26 a 33 ms. Duas consultas do marcador internacional ficaram abaixo de 1 ms. Essa amostra do simulador, sob carga e com músicas diferentes, não é uma comparação controlada com os tempos do WebKit acima.
+
+## Carta e gesto na versão `20261215swipe26`
+
+O gesto horizontal começa com 7 px no cartão principal do web app. A decisão continua dependendo da posição e da velocidade na soltura. Voltar ao centro cancela o gesto. A saída com a prévia tocando usa 104 a 126 ms na rota de toque do iOS. A saída por transformação usa 130 a 150 ms. Esses intervalos são durações programadas de animação. A troca de faixa também depende do navegador, da carga do dispositivo e da rede.
+
+O app prepara até quatro opções entre as candidatas mais prováveis e conserva no cache as capas e os áudios que ainda podem ser usados. Cada voto continua a revalidar a escolha. A troca deixa a atualização das bandeiras e dos painéis para depois da animação, evita gravar o mesmo histórico duas vezes e sinaliza a espera no grupo de estilos.
+
+A capa é exibida inteira, sem contorno, sombra nem indicador de reprodução sobre a imagem. O indicador fica junto ao estilo. O cartão mantém o crédito do artista e mostra a estimativa de andamento com o sinal ≈. As informações completas de andamento continuam acessíveis no texto alternativo do indicador e nos detalhes.
+
+### Conferência local
+
+- `test-web-swipe-refresh.mjs` verifica a identidade e o enquadramento da capa, a resposta atrasada da música anterior e o uso da imagem original se a versão maior falhar.
+- `test-web-swipe-motion.mjs` usa áudio PCM silencioso com relógio de reprodução real. A suíte avalia animações, votos e passagem de uma gravação à próxima.
+- Em sessões de teste, silencie a saída externa do navegador ou do simulador. O aplicativo considera uma prévia silenciada no próprio player uma escuta não confirmada, o que altera o teste de aprendizado.
+- Em seis larguras entre 320 e 1.440 px, o WebKit apresentou seis imagens do catálogo vindas da Apple e do Bandcamp. Os testes de interface usaram essas capas e arquivos de áudio controlados em etapas separadas.
+- O simulador iniciou, mas a abertura do Safari excedeu o limite de tempo. A verificação adicional da rota iOS com seis gestos sintéticos no WebKit confirmou a troca de faixa e a continuidade da reprodução. A validação no Safari de um iPhone continua pendente.
+
+Em duas rodadas de oito arrastos por pacote no WebKit, a ordem dos pacotes foi invertida na segunda rodada. A mediana entre a soltura e o primeiro quadro com a nova faixa caiu de 177 para 115 ms. Para a carta completa, com título visível e sem a anterior, caiu de 293 para 195 ms. Sob carga variável do Mac, o maior tempo dessa segunda medida subiu de 397 para 609 ms. As 16 trocas na nova versão registraram uma decisão por gesto, sem repetição de gravação na mesma sequência. O teste usou áudio controlado e arrasto por mouse em janela móvel. A medição não estima o tempo real de rede de cada provedor.

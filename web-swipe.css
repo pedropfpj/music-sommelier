@@ -17,9 +17,20 @@ html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card:is(.is-touching
   will-change: transform;
   outline: none !important;
 }
-html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-returning { transition: transform 190ms cubic-bezier(.18,.88,.26,1); }
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-returning { transition: transform 150ms cubic-bezier(.18,.88,.26,1); }
 /* On touch in iOS, move the relative box so artwork and labels paint together.
    Its offsetLeft/Top also give the exit clone the exact release position. */
+@media (pointer: coarse) and (prefers-reduced-motion: no-preference) {
+  /* Keep the resting sleeve on the same 2D surface as the first touch.
+     A mouse or trackpad still takes the transform path on pointerdown. */
+  html.sonic-web-refresh.ios-swipe-surface #appContent #topSwipeCard.swipe-hero-card:not(.is-empty,.is-positioned-swipe,.is-touching,.is-dragging,.is-returning,.is-swipe-awaiting) {
+    transform: rotate(0deg) scale(1);
+    contain: none;
+    will-change: auto;
+    backface-visibility: visible;
+    -webkit-backface-visibility: visible;
+  }
+}
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-swipe {
   left: var(--swipe-x, 0px);
   top: var(--swipe-y, 0px);
@@ -31,10 +42,10 @@ html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-s
   transition: none;
 }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-swipe.is-returning {
-  transition: left 190ms cubic-bezier(.18,.88,.26,1), top 190ms cubic-bezier(.18,.88,.26,1), transform 190ms cubic-bezier(.18,.88,.26,1);
+  transition: left 150ms cubic-bezier(.18,.88,.26,1), top 150ms cubic-bezier(.18,.88,.26,1), transform 150ms cubic-bezier(.18,.88,.26,1);
 }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-gliding {
-  animation: swipe-glide-clear var(--swipe-glide-duration, 148ms) linear forwards;
+  animation: swipe-glide-clear var(--swipe-glide-duration, 126ms) linear forwards;
   pointer-events: none;
 }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-swipe-awaiting { opacity: 0; pointer-events: none; }
@@ -50,7 +61,90 @@ html.sonic-web-refresh.ios-swipe-surface #appContent #topSwipeCard:not(.is-glidi
 
 /* Intention belongs to the sleeve, with no frame around the music card.
    These two translated labels follow distance, never a timer or a vote. */
-html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-hero-art { border-radius: 22px; }
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost).swipe-hero-card:not(.is-empty) :is(.swipe-hero-art,.swipe-hero-image) {
+  border: 0; outline: 0; border-radius: 0; padding: 0; background: transparent;
+  box-shadow: none; filter: none; transform: none; opacity: 1;
+}
+html.sonic-web-refresh #appContent #topSwipeCard.has-cover-image .swipe-hero-image { object-fit: contain; }
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-hero-art::before,
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-hero-art::after,
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-preview-pulse {
+  display: none !important;
+}
+html.sonic-web-refresh #appContent #topSwipeCard:not(.has-swipe-image) .swipe-hero-fallback:not(.hidden) {
+  height: 100%; font-size: clamp(22px, 6vw, 34px); font-weight: 600; color: #102127;
+  background: radial-gradient(circle, #6de3d7 0 18%, transparent 18.5%),
+    repeating-radial-gradient(circle, #13252d 0 5px, #28434b 6px, #13252d 7px);
+  clip-path: circle(49%); text-shadow: none;
+}
+html.sonic-web-refresh #appContent #topSwipeCard:not(.is-empty) .swipe-hero-copy {
+  display: flex; flex-direction: column; align-self: center; justify-content: center;
+  min-height: 0; gap: 0; padding: 0; background: transparent;
+}
+html.sonic-web-refresh #appContent #topSwipeCard:not(.is-empty) #topSwipeTitle {
+  margin: 0; min-height: 0; text-wrap: balance; letter-spacing: -.035em;
+}
+html.sonic-web-refresh #appContent #topSwipeCard:not(.is-empty) #topSwipeMeta {
+  margin: 6px 0 0; line-height: 1.4; color: #c4d6dc; letter-spacing: 0;
+}
+html.sonic-web-refresh #appContent #topSwipeCard:not(.is-empty) .swipe-track-signals {
+  align-items: center; gap: 8px; margin: 12px 0 0;
+}
+html.sonic-web-refresh #appContent #topSwipeCard:not(.is-empty) .swipe-track-signals > span {
+  display: block; width: auto; min-width: 0; min-height: 0; border-radius: 0;
+  border: 0; background: transparent; box-shadow: none; color: #a1bac4;
+  padding: 0; font-size: 13px; font-weight: 400; line-height: 1.45;
+}
+html.sonic-web-refresh #appContent #topSwipeCard:not(.is-empty) #topSwipeStyleChip {
+  color: #70e4d7; font-weight: 500;
+}
+html.sonic-web-refresh #appContent #topSwipeCard:not(.is-empty) #topSwipeBpmChip { flex: none; }
+html.sonic-web-refresh #appContent #topSwipeCard #topSwipeStyleChip::before { display: none; }
+/* Playing marker lives beside the genre, leaving the entire recording visible. */
+html.sonic-web-refresh #appContent #topSwipeCard.is-preview-playing .swipe-track-signals::before {
+  content: ""; width: 15px; height: 14px; flex: none; color: #64e0d5;
+  background: linear-gradient(currentColor 0 0) left center/2px 46%,
+    linear-gradient(currentColor 0 0) 33% center/2px 100%,
+    linear-gradient(currentColor 0 0) 66% center/2px 68%,
+    linear-gradient(currentColor 0 0) right center/2px 38%;
+  background-repeat: no-repeat;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions :is(#topSwipePassBtn,#topSwipeLikeBtn) {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0;
+  font-size: 15px; font-weight: 600; letter-spacing: 0;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions #topSwipePassBtn {
+  color: #ffc1c8; background: #2a2029;
+}
+html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions :is(#topSwipePassBtn,#topSwipeLikeBtn)::before {
+  content: ""; width: 20px; height: 20px; background: currentColor; flex: none;
+  -webkit-mask: var(--swipe-intent-icon) center/contain no-repeat;
+  mask: var(--swipe-intent-icon) center/contain no-repeat;
+}
+@media (max-width: 760px) {
+  html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard:not(.is-empty)) { gap: 12px; }
+  html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card:not(.is-empty) {
+    gap: 8px; padding: 0;
+  }
+  html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card:not(.is-empty) .swipe-hero-art {
+    width: min(100%, 76vw, 328px, max(150px, 100svh - 425px - env(safe-area-inset-bottom) - env(safe-area-inset-top)));
+  }
+  html.sonic-web-refresh #appContent #topSwipeCard:not(.is-empty) .swipe-hero-copy {
+    min-height: 110px;
+  }
+  html.sonic-web-refresh #appContent #topSwipeCard:not(.is-empty) #topSwipeTitle {
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+    font-size: clamp(21px, 6vw, 25px);
+  }
+  html.sonic-web-refresh #appContent #topSwipeCard:not(.is-empty) .swipe-track-signals {
+    margin-top: 7px;
+  }
+  html.sonic-web-refresh #appContent #topSwipeCard:not(.is-empty) .swipe-track-signals > span { font-size: 12px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions { margin: 8px 0 0; gap: 6px 10px; }
+  html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard:not(.is-empty)) #discoverFiltersBtn {
+    border: 0; padding: 8px 0 8px 8px; color: #83dcd5; font-size: 13px;
+  }
+}
 html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-hero-art > .swipe-stamp {
   position: absolute; inset: 14px auto auto 14px; z-index: 40;
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -61,7 +155,8 @@ html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swi
   backdrop-filter: none; -webkit-backdrop-filter: none; pointer-events: none;
   opacity: var(--swipe-like-opacity,0);
   transform: translateY(calc((1 - var(--swipe-like-opacity,0)) * 6px));
-  transition: opacity 160ms ease, transform 160ms ease;
+  /* On cancellation the stamp clears before the sleeve reaches center. */
+  transition: opacity 58ms ease-out, transform 100ms ease-out;
 }
 html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-hero-art > .swipe-stamp-pass {
   inset: 14px 14px auto auto; background: #30252ced; color: #f3c5cf;
@@ -74,10 +169,12 @@ html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swi
   mask: var(--swipe-intent-icon) center/contain no-repeat;
 }
 html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-stamp-like,
+html.sonic-web-refresh #topSwipeLikeBtn,
 .web-swipe-glide-reaction.swipe-stamp-like {
   --swipe-intent-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round' d='M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z'/%3E%3C/svg%3E");
 }
 html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-stamp-pass,
+html.sonic-web-refresh #topSwipePassBtn,
 .web-swipe-glide-reaction.swipe-stamp-pass {
   --swipe-intent-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' d='m6 6 12 12M18 6 6 18'/%3E%3C/svg%3E");
 }
@@ -94,7 +191,7 @@ html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card::after 
 @media (prefers-reduced-motion: no-preference) {
   /* Reveal the incoming credit as soon as the two titles separate. */
   html.sonic-web-refresh #swipeStartPanel:has(.web-swipe-exit-ghost) #topSwipeCard .swipe-hero-copy {
-    animation: swipe-credit-in 100ms 62ms ease-out both;
+    animation: swipe-credit-in 88ms 40ms ease-out both;
   }
   @keyframes swipe-credit-in { from { opacity: 0; } to { opacity: 1; } }
 }

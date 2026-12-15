@@ -194,6 +194,29 @@ try {
     })))}`);
   }
   const currentCover = await page.locator("#topSwipeImage").getAttribute("src");
+  const artwork = await page.evaluate(() => {
+    const art = topSwipeCard.querySelector(".swipe-hero-art");
+    const box = node => {
+      const { x, y, width, height } = node.getBoundingClientRect();
+      return [x, y, width, height];
+    };
+    return {
+      owned: topSwipeArtworkRequest.track === currentRecommendation && topSwipeArtworkRequest.url === topSwipeImage.currentSrc,
+      unframed: [art, topSwipeImage].every(node => {
+        const style = getComputedStyle(node);
+        return style.borderWidth === "0px" && style.outlineWidth === "0px" &&
+          style.padding === "0px" && style.boxShadow === "none";
+      }),
+      art: box(art), image: box(topSwipeImage), fit: getComputedStyle(topSwipeImage).objectFit,
+      pulse: getComputedStyle(document.getElementById("topSwipePulse")).display
+    };
+  });
+  assert.ok(artwork.owned && artwork.unframed, "Show the current recording without a frame");
+  assert.ok(artwork.image[2] > 0 && artwork.image[3] > 0);
+  assert.deepEqual(artwork.image, artwork.art);
+  assert.equal(artwork.fit, "contain");
+  assert.equal(artwork.pulse, "none");
+  report.checks.push("unframed full artwork matches the active recording and stays clear of the player indicator");
   for (const release of pendingCovers.splice(0)) release();
   await page.evaluate(() => { renderTopSwipeArtwork(oldCoverTrack); topSwipeImage.dispatchEvent(new Event("error")); });
   await page.waitForTimeout(100);

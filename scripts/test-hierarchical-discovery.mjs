@@ -145,9 +145,11 @@ assert.match(
 const deliverySource = functionSource("registerRecommendationDelivery");
 assert.match(
   deliverySource,
-  /recommendationDecisionDiagnostics\(track,\s*prefs\)[\s\S]*markRecommendationPresented\(track\)/,
+  /recommendationDecisionDiagnostics\(track,\s*prefs\)[\s\S]*markRecommendationPresented\(track,\s*\{ persist: false \}\)/,
   "Decision diagnostics must capture novelty before the artist enters seen history"
 );
+assert.match(deliverySource, /registerServedArtist\([\s\S]*saveProgress\(\)/,
+  "The delivery must persist seen identities and served artists together");
 assert.match(
   deliverySource,
   /modelVersion|decisionDiagnostics/,
@@ -169,6 +171,8 @@ let exposureWrites = 0;
 const exposureContext = {
   ANONYMOUS_EXPOSURE_TRACK_LIMIT: anonymousTrackLimit,
   anonymousDiscoverySession: () => true,
+  isWebVisualRefreshEnabled: () => true,
+  reviewedCatalogArtistKeys: track => [track.artist, "Featured artist"],
   recommendationTrackKey: track => track.song,
   artistMatchKey: artist => artist,
   anonymousExposureRecordingKeys: () => [],
@@ -181,6 +185,7 @@ for (let index = 0; index < anonymousTrackLimit + 8; index += 1) {
   exposureContext.remember({ artist: `Artist ${index}`, song: `Track ${index}` });
 }
 assert.equal(exposureLedger.tracks.length, 96, "The ledger must retain 96 recordings after overflow");
+assert.deepEqual([...exposureLedger.artists.at(-1).participantKeys], ["Featured artist"]);
 assert.equal(exposureLedger.tracks[0].trackKey, "Track 8", "Only the oldest recording exposures may expire");
 assert.equal(exposureLedger.artists.length, 20, "The separate artist window must remain bounded to 20");
 assert.equal(exposureLedger.artists[0].artistKey, "Artist 84");

@@ -133,6 +133,29 @@ for (const sign of [1, -1]) {
     assert.ok(release.velocity > 1);
   });
 }
+await check("early-web-response-saturated-movement-and-reversal", async () => {
+  const f = setup();
+  f.c.isWebVisualRefreshEnabled = () => true;
+  f.begin();
+  f.move(5, 16);
+  assert.equal(f.c.swipeDragState.locked, false);
+  f.move(7, 32);
+  assert.equal(f.values.get("--swipe-x"), "7px");
+  f.move(98, 200);
+  assert.equal(f.values.get("--swipe-like-opacity"), "1");
+  const writes = [];
+  const set = f.element.style.setProperty;
+  f.element.style.setProperty = (key, value) => { writes.push(key); set(key, value); };
+  f.move(132, 240, 9);
+  assert.deepEqual(writes, ["--swipe-x", "--swipe-y"]);
+  f.move(-101, 510);
+  assert.equal(f.values.get("--swipe-like-opacity"), "0");
+  assert.equal(f.values.get("--swipe-pass-opacity"), "1");
+  f.move(0, 670);
+  assert.equal(f.values.get("--swipe-pass-opacity"), "0");
+  await f.release(0, 750);
+  verifyResult(f, "cancel");
+});
 await check("ios-position-follows-touch-through-reversal-and-return", async () => {
   const f = setup();
   f.c.isWebVisualRefreshEnabled = () => true;

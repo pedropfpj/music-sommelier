@@ -108,7 +108,8 @@ wav.write("RIFF"); wav.writeUInt32LE(wav.length - 8, 4); wav.write("WAVEfmt ", 8
 wav.writeUInt32LE(16, 16); wav.writeUInt16LE(1, 20); wav.writeUInt16LE(1, 22);
 wav.writeUInt32LE(rate, 24); wav.writeUInt32LE(rate * 2, 28); wav.writeUInt16LE(2, 32);
 wav.writeUInt16LE(16, 34); wav.write("data", 36); wav.writeUInt32LE(samples * 2, 40);
-for (let i = 0; i < samples; i++) wav.writeInt16LE(Math.round(90 * Math.sin(i * 2 * Math.PI * 180 / rate)), 44 + 2 * i);
+// Leave PCM zero-filled. The browser still decodes the stream and advances
+// its playback clock without sending a 180 Hz tone to the test machine.
 await page.route("**/*", async route => {
   const url = new URL(route.request().url());
   const previewRequest = previewRecordings.has(url.href) || route.request().resourceType() === "media" ||
@@ -930,7 +931,7 @@ try {
       }
       const exit = ghost.getAnimations()[0];
       const duration = exit.effect.getTiming().duration;
-      if (duration > 190) throw new Error("Exit must complete within 190ms");
+      if (duration > 150) throw new Error("Exit must complete within 150ms");
       exit.pause(); exit.currentTime = duration * .8;
       result.overflow = document.documentElement.scrollWidth - document.documentElement.clientWidth;
       clearSwipeVisualGhosts();

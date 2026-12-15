@@ -102,8 +102,8 @@ for (const direction of ["like", "pass"]) {
       const x = () => sign * parseFloat(values.get("--swipe-x"));
       assert.ok(x() > 125 && x() < 145, "The release task advances the sleeve immediately");
       const duration = parseFloat(values.get("--swipe-glide-duration"));
-      assert.ok(duration >= 105 && duration <= (scenario === "flick" ? 125 : 148));
-      if (scenario === "playing") assert.ok(duration > 130, "Slow releases must retain a smooth glide");
+      assert.ok(duration >= 104 && duration <= (scenario === "flick" ? 106 : 126));
+      if (scenario === "playing") assert.ok(duration >= 120, "Slow releases must retain a smooth glide");
       const initial = x();
       now = 16; frame();
       assert.ok(x() > initial && x() - initial < 30, "The first frame keeps moving");
