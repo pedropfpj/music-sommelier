@@ -922,8 +922,16 @@ try {
       result.hasDecodedCover = Boolean(cover && cover.width && cover.height && cover.getBoundingClientRect().width > 0);
       result.incomingTextDuringExit = copyOpacity(topSwipeCard);
       result.departingTextDuringExit = copyOpacity(ghost);
+      const credit = topSwipeCard.querySelector(".swipe-hero-copy").getAnimations().find(a => a.animationName === "swipe-credit-in");
+      if (credit) {
+        credit.pause();
+        credit.currentTime = 112;
+        result.creditMidExit = copyOpacity(topSwipeCard);
+      }
       const exit = ghost.getAnimations()[0];
-      exit.pause(); exit.currentTime = 215;
+      const duration = exit.effect.getTiming().duration;
+      if (duration > 190) throw new Error("Exit must complete within 190ms");
+      exit.pause(); exit.currentTime = duration * .8;
       result.overflow = document.documentElement.scrollWidth - document.documentElement.clientWidth;
       clearSwipeVisualGhosts();
       result.incomingTextAfterExit = copyOpacity(topSwipeCard);
@@ -934,6 +942,7 @@ try {
     assert.equal(geometry.hasDecodedCover, true, "Exit must retain the decoded sleeve without a new image request");
     assert.equal(geometry.incomingTextDuringExit, 0);
     assert.equal(geometry.departingTextDuringExit, 1);
+    assert.ok(geometry.creditMidExit > 0 && geometry.creditMidExit < 1, "Credits fade in before the outgoing sleeve disappears");
     assert.equal(geometry.incomingTextAfterExit, 1);
     assert.equal(geometry.overflow, 0, `${width}px exit must stay within the horizontal scrolling viewport`);
     for (const node of ["card", "art", "copy"]) for (const key of ["x", "y", "width", "height"]) {

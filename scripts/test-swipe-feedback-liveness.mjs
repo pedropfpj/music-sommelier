@@ -60,12 +60,15 @@ function released(c, buttons) {
 }
 let cases = 0;
 for (const direction of ["like", "pass"]) {
-  for (const scenario of ["playing", "paused", "unowned", "reduced", "stalled", "cancel", "replaced", "navigation"]) {
+  for (const scenario of ["playing", "flick", "composited", "composited-stalled", "paused", "unowned", "reduced", "stalled", "cancel", "replaced", "navigation"]) {
     const { c, buttons } = context();
     let now = 0, frame, deadline, stops = 0, clones = 0;
     const sign = direction === "like" ? 1 : -1, values = new Map();
     c.performance = { now: () => now };
-    c.topSwipeCard.classList.add("is-positioned-swipe");
+    c.isWebVisualRefreshEnabled = () => true;
+    const composited = scenario.startsWith("composited");
+    if (composited) c.topSwipeCard.animate = noop;
+    else c.topSwipeCard.classList.add("is-positioned-swipe");
     c.topSwipeCard.style.setProperty = (key, value) => values.set(key, value);
     c.animateTopSwipeExit = () => { clones++; return true; };
     c.trackPreview = { paused: scenario === "paused", ended: false, error: null };
@@ -78,16 +81,29 @@ for (const direction of ["like", "pass"]) {
     c.window.setTimeout = fn => { deadline = fn; return 2; };
     c.window.clearTimeout = () => { deadline = null; };
     c.stopPlaybackForFeedbackTransition = () => { stops++; };
-    const pending = c.completeSwipeFeedback(direction, c.topSwipeCard, { gesture: { dx: sign * 125, width: 366 } });
+    const pending = c.completeSwipeFeedback(direction, c.topSwipeCard, { gesture: { dx: sign * 125, width: 366, releaseVelocity: scenario === "flick" ? 2 : 0 } });
     assert.equal(c.likedTrackHistory.length + c.dislikedTrackHistory.length, 1);
     const immediate = ["paused", "unowned", "reduced"].includes(scenario);
-    assert.equal(clones, Number(immediate), "A live swipe continues on the original card");
+    assert.equal(clones, Number(immediate || composited), "Positioned gestures must use the original card");
     assert.equal(stops, Number(immediate), "The current music continues under the exit");
     assert.equal(c.nextCalls, Number(immediate), "Only a playing, owned player may defer its source change");
     assert.equal(await c.completeSwipeFeedback(direction, c.topSwipeCard), false);
-    if (!immediate) {
+    if (composited) {
+      assert.ok(c.topSwipeCard.classList.contains("is-swipe-awaiting"));
+      if (scenario === "composited") {
+        frame();
+        assert.equal(stops, 0, "No source switch in the first paint callback");
+      }
+      deadline();
+      assert.equal(frame, null);
+      assert.equal(deadline, null);
+      assert.equal(c.swipeVisualMotions.has(c.topSwipeCard), false);
+    } else if (!immediate) {
       const x = () => sign * parseFloat(values.get("--swipe-x"));
       assert.ok(x() > 125 && x() < 145, "The release task advances the sleeve immediately");
+      const duration = parseFloat(values.get("--swipe-glide-duration"));
+      assert.ok(duration >= 105 && duration <= (scenario === "flick" ? 125 : 148));
+      if (scenario === "playing") assert.ok(duration > 130, "Slow releases must retain a smooth glide");
       const initial = x();
       now = 16; frame();
       assert.ok(x() > initial && x() - initial < 30, "The first frame keeps moving");
@@ -103,6 +119,7 @@ for (const direction of ["like", "pass"]) {
         }
       }
       assert.equal(frame, null);
+      assert.ok(now <= duration + 16, "Handoff cannot wait for an extra frame");
       assert.equal(deadline, null);
       assert.equal(c.swipeVisualMotions.has(c.topSwipeCard), false);
     }

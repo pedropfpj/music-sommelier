@@ -161,13 +161,14 @@ await test("baseline-old-return-timer-clears-new-return", async () => {
   return { oldTimerRemovedNewReturnAtMs: f.now(), expectedNewReturnDeadlineMs: 620 };
 }, "baselineCounterproofs");
 
-await test("two-frames-start-once-native-finish-detaches", async () => {
+await test("first-frame-starts-once-native-finish-detaches", async () => {
   const f = setup(), a = f.c.animateSwipeAfterPaint(f.card, [], { duration: 230 }), done = observe(f.c.swipeMotionFinished(a));
   assert.equal(a.playState, "paused");
-  await f.frame(); assert.equal(a.plays, 0);
+  assert.equal(a.plays, 0);
   a.currentTime = 175; // Simulate a compositor clock advancing during a pending pause.
   await f.frame(); assert.equal(a.plays, 1);
   assert.equal(a.currentTime, 0, "Playback must not start partway through the outgoing animation");
+  assert.equal(f.frames.size, 0, "The first paint must not schedule a second start");
   a.resolveNative(); await flush(); assert.equal(done.settled, true); assert.equal(a.effect, null);
   await f.advance(1200); assert.equal(a.plays, 1); clean(f);
 });
@@ -178,6 +179,7 @@ await test("ios-exit-does-not-skip-frames-when-audio-blocks-the-clock", async ()
   f.card.offsetLeft = -125;
   f.c.animateTopSwipeExit("pass");
   const [exit, reaction] = f.animations;
+  assert.ok(exit.effect.timing.duration <= 190 && reaction.effect.timing.duration <= 250);
   assert.equal(f.host.children[2].style.left, "183px");
   const done = observe(f.c.swipeMotionFinished(exit));
   await f.advance(250); await f.frame();

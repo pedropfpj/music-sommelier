@@ -8,14 +8,16 @@ html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card {
   -webkit-touch-callout: none;
   transform: translate3d(var(--swipe-x, 0px), var(--swipe-y, 0px), 0) rotate(var(--swipe-rotate, 0deg)) scale(var(--swipe-scale, 1));
   transform-origin: 50% 50%;
-  transition: transform 210ms cubic-bezier(.2,.8,.3,1), opacity 150ms ease;
+  /* Reset instantly under the exiting sleeve. Only a canceled gesture
+     should animate from its released offset back to center. */
+  transition: none;
 }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-dragging { transition: none; cursor: grabbing; }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card:is(.is-touching,.is-dragging) {
   will-change: transform;
   outline: none !important;
 }
-html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-returning { transition: transform 280ms cubic-bezier(.18,.9,.25,1); }
+html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-returning { transition: transform 190ms cubic-bezier(.18,.88,.26,1); }
 /* On touch in iOS, move the relative box so artwork and labels paint together.
    Its offsetLeft/Top also give the exit clone the exact release position. */
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-swipe {
@@ -29,11 +31,10 @@ html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-s
   transition: none;
 }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-swipe.is-returning {
-  transition: left 280ms cubic-bezier(.18,.9,.25,1), top 280ms cubic-bezier(.18,.9,.25,1), transform 280ms cubic-bezier(.18,.9,.25,1);
+  transition: left 190ms cubic-bezier(.18,.88,.26,1), top 190ms cubic-bezier(.18,.88,.26,1), transform 190ms cubic-bezier(.18,.88,.26,1);
 }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-gliding {
-  opacity: var(--glide-opacity, 1);
-  animation: swipe-glide-clear 170ms linear forwards;
+  animation: swipe-glide-clear var(--swipe-glide-duration, 148ms) linear forwards;
   pointer-events: none;
 }
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-swipe-awaiting { opacity: 0; pointer-events: none; }
@@ -91,8 +92,11 @@ html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card::before
 html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card::after { display: none; }
 .web-swipe-exit-ghost { pointer-events: none !important; user-select: none; will-change: transform, opacity; }
 @media (prefers-reduced-motion: no-preference) {
-  /* Keep the departing title legible until its card clears the incoming one. */
-  html.sonic-web-refresh #swipeStartPanel:has(.web-swipe-exit-ghost) #topSwipeCard .swipe-hero-copy { opacity: 0; }
+  /* Reveal the incoming credit as soon as the two titles separate. */
+  html.sonic-web-refresh #swipeStartPanel:has(.web-swipe-exit-ghost) #topSwipeCard .swipe-hero-copy {
+    animation: swipe-credit-in 100ms 62ms ease-out both;
+  }
+  @keyframes swipe-credit-in { from { opacity: 0; } to { opacity: 1; } }
 }
 /* Confirm the decision in the space revealed by the moving cover. */
 .web-swipe-glide-reaction {
@@ -101,7 +105,7 @@ html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card::after 
   color: #84eddf; background: radial-gradient(circle, #17373b 40%, transparent 41%),
     repeating-radial-gradient(circle, #3c727755 0 1px, transparent 1px 7px);
   opacity: 0; transition: opacity 120ms ease-out;
-  animation: swipe-glide-confirm 900ms ease-out both;
+  animation: swipe-glide-confirm 560ms ease-out both;
 }
 /* A fixed fade can leave a hole when the player takes longer to switch.
    The adjacent sleeve stays in charge until the new card can be painted. */

@@ -357,6 +357,24 @@ function createPreviewHarness() {
   return { context, audio, playResolvers, listeners };
 }
 
+function testEmptyPreviewReset() {
+  const { context, audio } = createPreviewHarness();
+  Object.assign(audio, { paused: true, networkState: 0, source: "", currentSrc: "",
+    hasAttribute() { return Boolean(this.source); }, querySelector() { return null; } });
+  audio.dataset = { previewTrackKey: "old", previewRetryPosition: "11", previewRenderToken: "4" };
+  context.resetTrackPreviewElement(audio);
+  assert.deepEqual(audio.dataset, {});
+  assert.equal(audio.loadCalls, 0);
+  assert.equal(audio.pauseCalls, 0);
+  for (const active of [{ paused: false }, { networkState: 2 }, { source: "pending" },
+    { currentSrc: "previous" }, { srcObject: {} }, { querySelector: () => ({}) }]) {
+    const loads = audio.loadCalls;
+    const copy = { ...audio, ...active };
+    context.resetTrackPreviewElement(copy);
+    assert.equal(copy.loadCalls, loads + 1);
+  }
+}
+
 async function testPreparedDirectSourceIsRetained() {
   for (const scenario of ["prepared", "manual", "stale token", "wrong owner", "media error"]) {
     const { context, audio, playResolvers } = createPreviewHarness();
@@ -481,6 +499,7 @@ const tests = [
   ["all source transitions keep one active authority", testEveryTransitionKeepsOneAuthority],
   ["negative feedback invalidates rejected preview work", testNegativeFeedbackInvalidatesRejectedPreviewWork],
   ["automatic playback works and rapid requests stay singular", testAutomaticPlaybackAndRapidRequests],
+  ["empty previews discard ownership without redundant loads", testEmptyPreviewReset],
   ["automatic playback keeps its prepared source and manual retries reload it", testPreparedDirectSourceIsRetained],
   ["late direct play success cannot pause the current recording", testLateDirectPlayCannotPauseNewPlayback],
   ["stale SoundCloud READY callback cannot restart playback", testStaleSoundCloudReadyCannotPlay]

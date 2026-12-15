@@ -116,6 +116,23 @@ async function check(name, fn) {
   try { await fn(); results.push({ name, passed: true }); }
   catch (error) { results.push({ name, passed: false, error: error.message }); }
 }
+for (const sign of [1, -1]) {
+  await check("release-follows-final-coalesced-position-" + sign, async () => {
+    const f = setup();
+    let release;
+    f.c.glidePlayingSwipe = (_, direction, gesture) => {
+      release = { x: f.values.get("--swipe-x"), dx: gesture.dx, velocity: gesture.releaseVelocity };
+      return null;
+    };
+    f.begin();
+    f.move(sign * 60, 40);
+    await f.release(sign * 125, 70);
+    verifyResult(f, sign > 0 ? "like" : "pass");
+    assert.equal(release.x, sign * 125 + "px");
+    assert.equal(release.dx, sign * 125);
+    assert.ok(release.velocity > 1);
+  });
+}
 await check("ios-position-follows-touch-through-reversal-and-return", async () => {
   const f = setup();
   f.c.isWebVisualRefreshEnabled = () => true;

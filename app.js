@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261214artists15a";
+const SONIC_APP_BUILD_ID = "20261215swipe25";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -21036,6 +21036,10 @@ async function pickPlayableArtistPreviewFallback(audioEl, track, { forceLookup =
 function resetTrackPreviewElement(audioEl) {
   if (!audioEl) return;
   try {
+    // Feedback, preview setup and source commit can each reset this same
+    // player. Avoid starting another media load once it is genuinely empty.
+    if (audioEl.paused && audioEl.networkState === 0 && !audioEl.currentSrc &&
+        !audioEl.srcObject && !audioEl.hasAttribute("src") && !audioEl.querySelector("source")) return;
     audioEl.pause();
     try {
       audioEl.currentTime = 0;
@@ -58611,7 +58615,6 @@ function animateSwipeAfterPaint(element, frames, options, stepWithPaint = false)
   let settled = false;
   let started = false;
   let firstFrame = 0;
-  let secondFrame = 0;
   let startTimer = 0;
   let deadline = 0;
   let resolveFinished;
@@ -58622,7 +58625,6 @@ function animateSwipeAfterPaint(element, frames, options, stepWithPaint = false)
     window.clearTimeout(startTimer);
     window.clearTimeout(deadline);
     try { window.cancelAnimationFrame?.(firstFrame); } catch (_) {}
-    try { window.cancelAnimationFrame?.(secondFrame); } catch (_) {}
     try { motion.cancel(); } catch (_) {}
     // Detach even when the engine's cancel()/finished lifecycle is unreliable.
     // This affects only this effect, never a newer gesture or the audio player.
@@ -58636,7 +58638,6 @@ function animateSwipeAfterPaint(element, frames, options, stepWithPaint = false)
     started = true;
     window.clearTimeout(startTimer);
     try { window.cancelAnimationFrame?.(firstFrame); } catch (_) {}
-    try { window.cancelAnimationFrame?.(secondFrame); } catch (_) {}
     // Safari can advance a pending pause while the player is switching.
     // Always show the entire transition starting at the held position.
     try {
@@ -58672,9 +58673,9 @@ function animateSwipeAfterPaint(element, frames, options, stepWithPaint = false)
         return motion;
       }
       startTimer = window.setTimeout(start, 64);
-      firstFrame = window.requestAnimationFrame(() => {
-        if (!settled && !started) secondFrame = window.requestAnimationFrame(start);
-      });
+      // The release handler has yielded. Rewind on this paint, without
+      // holding the sleeve still for another refresh interval.
+      firstFrame = window.requestAnimationFrame(start);
     } catch (_) { finish(); }
   }
   return motion;
@@ -58689,9 +58690,9 @@ function animateTopSwipeEntry(track) {
   let motion;
   try {
     motion = animateSwipeAfterPaint(topSwipeCard, [
-      { transform: "translateY(12px) scale(.985)", opacity: 0.35 },
+      { transform: "translateY(6px) scale(.99)", opacity: 0.45 },
       { transform: "translateY(0) scale(1)", opacity: 1 }
-    ], { duration: 190, easing: "cubic-bezier(.2,.8,.3,1)" });
+    ], { duration: 148, easing: "cubic-bezier(.2,.72,.3,1)" });
   } catch (_) { return; }
   swipeVisualMotions.set(topSwipeCard, motion);
   swipeMotionFinished(motion).then(() => {
@@ -58699,27 +58700,39 @@ function animateTopSwipeEntry(track) {
   });
 }
 
-function animateTopSwipeExit(direction) {
+function animateTopSwipeExit(direction, speed = 0) {
   const element = topSwipeCard;
   if (!element || !isWebVisualRefreshEnabled()) return false;
   if (window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches || typeof element.animate !== "function") return true;
   clearSwipeVisualGhosts();
   const host = element.offsetParent || element.parentElement;
   if (!host) return true;
+  // Snapshot once, before inserting anything that invalidates layout.
+  const { offsetLeft, offsetTop, offsetWidth, offsetHeight } = element;
   const ghost = element.cloneNode(true);
   const originals = [element, ...element.querySelectorAll("*")];
   const copies = [ghost, ...ghost.querySelectorAll("*")];
   const properties = ["display", "position", "top", "right", "bottom", "left", "width", "height", "min-width", "max-width", "min-height", "max-height", "box-sizing", "grid-template-columns", "grid-template-rows", "grid-template-areas", "grid-area", "align-items", "align-content", "align-self", "justify-content", "justify-self", "flex-direction", "flex-wrap", "flex-grow", "flex-shrink", "gap", "padding", "margin", "border", "border-radius", "background", "box-shadow", "color", "font-family", "font-size", "font-weight", "line-height", "letter-spacing", "text-align", "white-space", "overflow", "object-fit", "object-position", "opacity", "transform", "transform-origin", "fill", "stroke", "stroke-width"];
+  const hidden = new Set();
   for (let index = 0; index < originals.length; index += 1) {
-    const computed = window.getComputedStyle(originals[index]);
-    for (const property of properties) copies[index].style.setProperty(property, computed.getPropertyValue(property));
-    copies[index].removeAttribute("id");
-    copies[index].removeAttribute("tabindex");
     const image = originals[index];
-    if (image.tagName !== "IMG" || !image.currentSrc || computed.display === "none") continue;
+    const copy = copies[index];
+    copy.removeAttribute("id");
+    copy.removeAttribute("tabindex");
+    // A hidden subtree needs no computed styles. Pulse bars share their
+    // parent's stylesheet and keep their original inline animation indices.
+    if (hidden.has(image.parentElement)) { hidden.add(image); continue; }
+    if (image.parentElement?.classList.contains("swipe-preview-pulse")) continue;
+    const computed = window.getComputedStyle(image);
+    if (computed.display === "none") {
+      hidden.add(image);
+      copy.style.display = "none";
+      continue;
+    }
+    for (const property of properties) copy.style.setProperty(property, computed.getPropertyValue(property));
+    if (image.tagName !== "IMG" || !image.currentSrc) continue;
     // A lazy cloned image may not decode before the card has left Safari's
     // viewport. Keep the already decoded artwork for the lifetime of the exit.
-    const copy = copies[index];
     copy.loading = "eager";
     copy.decoding = "sync";
     if (!image.complete || !image.naturalWidth || !image.naturalHeight) continue;
@@ -58740,8 +58753,8 @@ function animateTopSwipeExit(direction) {
   ghost.setAttribute("aria-hidden", "true");
   ghost.inert = true;
   Object.assign(ghost.style, {
-    position: "absolute", left: `${element.offsetLeft}px`, top: `${element.offsetTop}px`,
-    width: `${element.offsetWidth}px`, height: `${element.offsetHeight}px`, margin: "0",
+    position: "absolute", left: `${offsetLeft}px`, top: `${offsetTop}px`,
+    width: `${offsetWidth}px`, height: `${offsetHeight}px`, margin: "0",
     pointerEvents: "none", transition: "none", zIndex: "30"
   });
   host.appendChild(ghost);
@@ -58749,8 +58762,8 @@ function animateTopSwipeExit(direction) {
   const positioned = element.classList.contains("is-positioned-swipe");
   const heldX = positioned ? parseFloat(element.style.getPropertyValue("--swipe-x")) || 0 : 0;
   const heldY = positioned ? parseFloat(element.style.getPropertyValue("--swipe-y")) || 0 : 0;
-  const originX = element.offsetLeft - heldX;
-  const originY = element.offsetTop - heldY;
+  const originX = offsetLeft - heldX;
+  const originY = offsetTop - heldY;
   let animation;
   try {
     // Continue in the same coordinate system as the drag. Only the outgoing
@@ -58758,13 +58771,13 @@ function animateTopSwipeExit(direction) {
     if (positioned) ghost.style.willChange = "auto";
     const exitFrames = positioned ? [
       { left: ghost.style.left, opacity: 1 },
-      { left: `${originX + sign * Math.max(element.offsetWidth * .95, Math.abs(heldX) + 120)}px`, opacity: 0 }
+      { left: `${originX + sign * Math.max(offsetWidth * .95, Math.abs(heldX) + 120)}px`, opacity: 0 }
     ] : [
       { transform: ghost.style.transform || "none", opacity: 1 },
-      { transform: `translateX(${sign * Math.max(element.offsetWidth + 64, 320)}px) rotate(${sign * 7}deg) scale(.98)`, opacity: 0 }
+      { transform: `translateX(${sign * Math.max(offsetWidth + 64, 320)}px) rotate(${sign * 7}deg) scale(.98)`, opacity: 0 }
     ];
     animation = animateSwipeAfterPaint(ghost, exitFrames,
-      { duration: 280, easing: "cubic-bezier(.28,.1,.55,.85)", fill: "both" }, positioned);
+      { duration: Math.round(182 - 22 * speed), easing: "cubic-bezier(.22,.24,.46,1)", fill: "both" }, positioned);
   } catch (error) {
     // A node appended before WAAPI rejects is not yet in the cleanup registry.
     ghost.remove();
@@ -58776,8 +58789,8 @@ function animateTopSwipeExit(direction) {
   const reaction = document.createElement("span");
   reaction.className = `web-swipe-reaction ${direction === "like" ? "is-like" : "is-pass"}`;
   reaction.setAttribute("aria-hidden", "true");
-  reaction.style.left = `${originX + element.offsetWidth / 2}px`;
-  reaction.style.top = `${originY + element.offsetHeight / 2}px`;
+  reaction.style.left = `${originX + offsetWidth / 2}px`;
+  reaction.style.top = `${originY + offsetHeight / 2}px`;
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   svg.setAttribute("viewBox", "0 0 24 24");
   const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
@@ -58789,7 +58802,7 @@ function animateTopSwipeExit(direction) {
       { opacity: 0, transform: "translate(-50%,-35%) scale(.7)" },
       { opacity: 1, transform: "translate(-50%,-50%) scale(1)", offset: 0.35 },
       { opacity: 0, transform: "translate(-50%,-70%) scale(.94)" }
-    ], { duration: 360, easing: "ease-out" });
+    ], { duration: 246, easing: "ease-out" });
   } catch (error) {
     reaction.remove(); removeSwipeVisualGhost(context);
     finishSwipeVisualMotion(animation);
@@ -59302,9 +59315,9 @@ function setSwipeDragVisual(dx = 0, element = swipeDragState?.element || swipeTr
   if (!element) return;
   const { release } = swipeThresholds(element);
   const progress = Math.max(-1, Math.min(1, dx / release));
-  const decision = swipeGestureDecision(element, dx, dy);
-  const intensity = Math.min(1, Math.abs(progress));
-  const reducedMotion = typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  const intensity = Math.abs(progress);
+  const reducedMotion = typeof swipeMotionPreference !== "undefined" ? swipeMotionPreference?.matches :
+    typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
   const verticalDrift = reducedMotion ? 0 : Math.max(-18, Math.min(18, dy * 0.14));
   element.style.setProperty("--swipe-x", `${dx}px`);
   element.style.setProperty("--swipe-y", `${verticalDrift}px`);
@@ -59313,12 +59326,12 @@ function setSwipeDragVisual(dx = 0, element = swipeDragState?.element || swipeTr
     ? 1.008 - intensity * 0.008
     : 1 - intensity * 0.018;
   element.style.setProperty("--swipe-scale", String(reducedMotion ? 1 : scale));
-  element.style.setProperty("--swipe-progress", String(decision.readiness));
+  element.style.setProperty("--swipe-progress", String(intensity));
   element.style.setProperty("--swipe-like-opacity", String(Math.max(0, progress)));
   element.style.setProperty("--swipe-pass-opacity", String(Math.max(0, -progress)));
   element.classList.toggle("is-like", progress > 0.16);
   element.classList.toggle("is-pass", progress < -0.16);
-  element.classList.toggle("is-ready", decision.readiness >= 1);
+  element.classList.toggle("is-ready", intensity >= 1);
 }
 
 function swipeAdaptiveNextMessage(plan, finalStyle = "", fallbackMessage = "") {
@@ -60896,22 +60909,22 @@ function showSwipeGlideReaction(element, direction, gesture) {
   element.before(reaction);
 }
 
-// Continue moving the actual touch surface, without cloning, reading layout
-// or resetting the player on the release frame. Only use this handoff when
-// the same unlocked direct player can continue playing through the exit.
+// Only a playing, unlocked preview may switch sources after the release
+// task. Paused players and buttons keep the original user activation.
 function glidePlayingSwipe(element, direction, gesture) {
-  if (!gesture || element !== topSwipeCard || !element.classList.contains("is-positioned-swipe") ||
+  if (!gesture || element !== topSwipeCard || !isWebVisualRefreshEnabled() ||
       !window.requestAnimationFrame || window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches ||
       !trackPreview || trackPreview.paused || trackPreview.ended || trackPreview.error ||
       !activePlaybackMatches({ type: "preview", player: trackPreview }) ||
       !trackPreviewElementMatchesTrack(currentRecommendation) || !previewAutoplayRequested()) return null;
 
-  clearSwipeVisualGhosts();
-  const sign = direction === "like" ? 1 : -1;
-  const start = gesture.dx;
-  const travel = Math.max(96, gesture.width * .86 - sign * start);
-  const duration = 170;
-  const started = performance.now();
+  const speed = Math.min(1, (gesture.releaseVelocity || 0) / 1.8);
+  const positioned = element.classList.contains("is-positioned-swipe");
+  if (positioned) clearSwipeVisualGhosts();
+  else {
+    if (typeof element.animate !== "function" || !animateTopSwipeExit(direction, speed)) return null;
+    element.classList.add("is-swipe-awaiting");
+  }
   let frame, deadline, resolve;
   const finished = new Promise(done => { resolve = done; });
   const finish = () => {
@@ -60923,17 +60936,41 @@ function glidePlayingSwipe(element, direction, gesture) {
   };
   const motion = { finished, cancel: finish };
   swipeVisualMotions.set(element, motion);
+  if (!positioned) {
+    // Let the compositor take the exit before play() can block the main
+    // thread. Keep the current song audible until that first paint, with a
+    // bounded fallback for backgrounded tabs and interrupted frame callbacks.
+    deadline = window.setTimeout(finish, 46);
+    frame = window.requestAnimationFrame(() => {
+      if (swipeVisualMotions.get(element) !== motion) return;
+      window.clearTimeout(deadline);
+      deadline = window.setTimeout(finish, 0);
+    });
+    return finished;
+  }
+
+  // On iOS keep the original sleeve in its drag coordinate system. This
+  // path cannot rely on an accelerated transform during touch capture.
+  const sign = direction === "like" ? 1 : -1;
+  const start = gesture.dx;
+  const travel = Math.max(96, gesture.width * .86 - sign * start);
+  // Preserve the outward momentum without letting a fast flick skip the
+  // exit. A slow release eases into motion and a short remaining path ends sooner.
+  const duration = Math.round(Math.max(108, Math.min(148, travel / 1.35) - speed * 24));
+  const initialSlope = .65 + speed * .5;
+  const started = performance.now();
+  element.style.setProperty("--swipe-glide-duration", duration + "ms");
   element.classList.add("is-gliding");
   const paint = () => {
     if (swipeVisualMotions.get(element) !== motion) return;
-    const progress = Math.min(1, (performance.now() - started + 10) / duration);
-    element.style.setProperty("--swipe-x", `${start + sign * travel * progress}px`);
-    element.style.setProperty("--glide-opacity", String(Math.min(1, (1 - progress) * 1.6)));
+    const progress = Math.min(1, (performance.now() - started + 7) / duration);
+    const distance = progress * (initialSlope + (1 - initialSlope) * progress);
+    element.style.setProperty("--swipe-x", `${start + sign * travel * distance}px`);
     if (progress >= 1) finish();
     else frame = window.requestAnimationFrame(paint);
   };
   // A backgrounded or interrupted tab must not keep ownership of a vote.
-  deadline = window.setTimeout(finish, 215);
+  deadline = window.setTimeout(finish, duration + 45);
   paint();
   runSwipeFeedbackUiEffect(() => showSwipeGlideReaction(element, direction, gesture));
   return finished;
@@ -61191,12 +61228,20 @@ function finishSwipePointer(event, canceled = false) {
   const elapsedMs = Math.max(1, now - startedAt);
   // Once horizontal intent is acquired, a curved thumb path stays a drag.
   // Only the final horizontal position/velocity decides; cancellation still wins.
+  state.releaseVelocity = swipePointerReleaseVelocity(state);
   const decision = swipeGestureDecision(element, dx, state.locked ? 0 : dy, elapsedMs,
-    !state.suppressFlick, swipePointerReleaseVelocity(state));
+    !state.suppressFlick, state.releaseVelocity);
   // A fast gesture can deliver its first usable displacement on pointerup.
   // Without a locked move require the full distance, never a velocity-only vote.
   const horizontalRelease = event?.type === "pointerup" && Math.abs(dx) >= swipeThresholds(element).release &&
     Math.abs(dx) > Math.abs(dy) * 1.15;
+  // Some browsers coalesce the last part of a drag into pointerup. Continue
+  // where the finger lifted. A release with no drag still starts at rest.
+  if (!canceled && state.locked && decision.shouldCommit && (state.dx !== dx || state.dy !== dy)) {
+    state.dx = dx;
+    state.dy = dy;
+    setSwipeDragVisual(dx, element, dy);
+  }
   releaseSwipePointerState();
   const stillCurrent = state.track === currentRecommendation && recommendationSessionIsCurrent(state.generation) &&
     state.tab === currentActiveAppTabName();
