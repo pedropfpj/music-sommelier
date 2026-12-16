@@ -122,6 +122,29 @@ for (const kind of ["no-owner", "other-card", "replaced-recording", "stale-gener
     }
   });
 }
+await check("ios-claims-before-layout-recovers-from-early-cancel-and-ignores-stale-touch", () => {
+  const f = setup(); f.install();
+  const card = f.cards[0];
+  f.c.window.CSS = { supports: () => true };
+  f.c.swipeTouchGeometry = { width: 366, artCenter: { x: 100, y: 100 } };
+  Object.defineProperty(card, "offsetWidth", { get() { throw Error("layout read during contact"); } });
+  let claimed = 0;
+  f.begin(card, { ...f.pointer, cancelable: true, preventDefault() { claimed++; } });
+  assert.equal(claimed, 1);
+  assert.equal(f.c.swipeDragState.width, 366);
+  assert.equal(card.hasPointerCapture(), true);
+  f.send("touchstart", f.touch("touchstart", { touches: [{ identifier: 9 }] }));
+  const cancel = f.touch("touchcancel", { touches: [], changedTouches: [{ identifier: 9 }] });
+  f.send("touchcancel", cancel);
+  assert.equal(f.c.swipeDragState, null); assert.equal(card.hasPointerCapture(), false);
+  assert.equal(f.c.returns, 0); assert.equal(f.c.commits.length, 0);
+  f.c.finishSwipePointer({ ...f.pointer, type: "pointerup", clientX: 330 });
+  assert.equal(f.c.commits.length, 0);
+  f.begin(); f.send("touchstart", f.touch("touchstart", { touches: [{ identifier: 10 }] }));
+  f.send("touchcancel", cancel); f.move(-126);
+  f.c.finishSwipePointer({ ...f.pointer, type: "pointerup", clientX: 75, buttons: 0 });
+  assert.deepEqual(f.c.commits, ["pass"]);
+});
 await check("interactive-pointerdown-never-acquires-touch-ownership", () => {
   const f = setup(); f.install(); f.begin(f.cards[0], { ...f.pointer, target: target(true) });
   assert.equal(f.c.swipeDragState, null);

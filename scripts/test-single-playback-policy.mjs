@@ -362,6 +362,21 @@ function createPreviewHarness() {
   return { context, audio, playResolvers, listeners };
 }
 
+{
+  const { context, audio } = createPreviewHarness();
+  const pending = [];
+  context.queueMicrotask = fn => pending.push(fn);
+  context.resetTrackPreviewElement(audio, true);
+  assert.ok(audio.paused);
+  assert.equal(audio.loadCalls, 0);
+  audio.src = "https://audio.example/next.m4a";
+  pending.shift()();
+  assert.equal(audio.loadCalls, 0, "an immediate successor must not be reloaded");
+  context.resetTrackPreviewElement(audio, true);
+  pending.shift()();
+  assert.equal(audio.loadCalls, 1, "clear the stopped player if no successor claimed it");
+}
+
 function testEmptyPreviewReset() {
   const { context, audio } = createPreviewHarness();
   Object.assign(audio, { paused: true, networkState: 0, source: "", currentSrc: "",

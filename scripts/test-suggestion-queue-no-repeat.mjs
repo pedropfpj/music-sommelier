@@ -90,7 +90,7 @@ await check("Refreshing the queue immediately supersedes a pending refresh for t
   assert.equal(builds, 1);
 });
 
-function deferredWebQueue() {
+function deferredWebQueue(duringVote = true) {
   const ctx = createAppRuntimeTestContext();
   ctx.isWebVisualRefreshEnabled = () => true;
   ctx.Math = Object.assign(Object.create(Math), { random: () => 0.5 });
@@ -108,11 +108,20 @@ function deferredWebQueue() {
   ctx.prewarmSuggestionQueue = track => warmed.push(track);
   const score = ctx.recommendationScore;
   ctx.recommendationScore = (track, prefs) => { scored.push(track); return score(track, prefs); };
-  ctx.swipeFeedbackBusy = true;
+  ctx.swipeFeedbackBusy = duringVote;
   ctx.scheduleSuggestionQueueRefresh(ctx.lastPrefs, anchor);
   ctx.swipeFeedbackBusy = false;
   return { ctx, anchor, prepared, jobs, renders, warmed, scored };
 }
+
+await check("First play also uses the prepared deck without a full rerank", () => {
+  const { anchor, prepared, jobs, renders, scored } = deferredWebQueue(false);
+  jobs.shift()();
+  assert.equal(renders.length, 1);
+  assert.equal(renders[0][0], anchor);
+  assert.ok(scored.length > 0 && scored.length <= 16);
+  assert.ok(scored.every(track => prepared.slice(0, 16).includes(track)));
+});
 
 await check("A deferred web swipe ranks a bounded deck with current exclusions and catalog membership", () => {
   const { ctx, anchor, prepared, jobs, renders, warmed, scored } = deferredWebQueue();

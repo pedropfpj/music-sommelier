@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261216swipe30";
+const SONIC_APP_BUILD_ID = "20261216swipe31";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10858,6 +10858,7 @@ const swipeVisualLifecycles = new WeakMap();
 const swipeReturnTimers = new WeakMap();
 let topSwipeArtworkRequestToken = 0;
 let topSwipeArtworkRequest = null;
+let swipeTouchGeometry = null;
 let currentDjRecommendation = null;
 let currentDjRecommendationSource = "manual";
 let currentDjIntent = null;
@@ -21087,7 +21088,7 @@ async function pickPlayableArtistPreviewFallback(audioEl, track, { forceLookup =
   return null;
 }
 
-function resetTrackPreviewElement(audioEl) {
+function resetTrackPreviewElement(audioEl, deferEmptyLoad = false) {
   if (!audioEl) return;
   try {
     // Feedback, preview setup and source commit can each reset this same
@@ -21098,7 +21099,18 @@ function resetTrackPreviewElement(audioEl) {
     // load() with the source removed already resets the playback position.
     // Seeking the departing stream first adds a WebKit media-process round trip.
     audioEl.removeAttribute("src");
-    audioEl.load();
+    if (deferEmptyLoad && typeof queueMicrotask === "function") {
+      // The next preview can claim this player synchronously in the
+      // same trusted gesture. Do not interrupt it with an empty reload.
+      queueMicrotask(() => {
+        try {
+          if (!audioEl.hasAttribute("src") && !audioEl.srcObject && !audioEl.querySelector("source") &&
+              !audioEl.dataset.previewTrackKey && audioEl.networkState !== 0) audioEl.load();
+        } catch (_) {}
+      });
+    } else {
+      audioEl.load();
+    }
   } catch (_err) {
     // ignore preview reset failures
   } finally {
@@ -38332,6 +38344,7 @@ function setActiveAppTab(tabName = "discover", options = {}) {
     renderLibrarySyncStatus();
   }
   if (safeTab === "profile") {
+    scheduleStorySharePrewarm(profileStoryFallbackImageUrl(), "", 900);
     renderProfileArtistRecommendations();
     renderWeeklyHighlights();
     void refreshWeeklyHighlightsReminder();
@@ -42221,7 +42234,9 @@ function stopAllActivePlayback({ reason = "", preserve = "" } = {}) {
 
   if (preserve !== "preview") {
     try {
-      resetTrackPreviewElement(trackPreview);
+      const handoff = (reason === "swipe_like" || reason === "swipe_pass") &&
+        previousPlayback?.type === "preview" && isWebVisualRefreshEnabled();
+      resetTrackPreviewElement(trackPreview, handoff);
     } catch (_err) {}
   }
   if (preserve !== "soundcloud") {
@@ -58170,7 +58185,8 @@ function scheduleSuggestionQueueRefresh(prefs = lastPrefs, anchorTrack = current
   const anchorKey = recommendationTrackKey(anchorTrack);
   const token = ++fastSuggestionQueueRefreshToken;
   const generation = recommendationSessionGeneration;
-  const webSwipe = swipeFeedbackBusy && isWebVisualRefreshEnabled();
+  // The first preview can use the same bounded pool as later votes.
+  const webSwipe = isWebVisualRefreshEnabled();
   const refresh = () => {
     if (token !== fastSuggestionQueueRefreshToken || !recommendationSessionIsCurrent(generation)) return;
     if (!lastPrefs || recommendationContextKey(lastPrefs) !== contextKey) return;
@@ -58965,6 +58981,22 @@ function prepareSwipeExitArtwork(request) {
   }
 }
 
+function buildSwipeExitGhost(element, surface = null) {
+  const ghost = element.cloneNode(true);
+  ghost.removeAttribute("id");
+  ghost.removeAttribute("tabindex");
+  ghost.querySelectorAll("audio,video,iframe,.swipe-preview-pulse,.swipe-kicker,.swipe-status-badges,.recommendation-trust-panel,.swipe-card-reason").forEach(node => node.remove());
+  for (const node of ghost.querySelectorAll("[id]")) {
+    node.setAttribute("data-swipe-part", node.id);
+    node.removeAttribute("id");
+    if (node.tagName === "IMG" && node.classList.contains("swipe-hero-image")) {
+      if (surface) node.replaceWith(surface);
+      else node.loading = "eager";
+    }
+  }
+  return ghost;
+}
+
 function animateTopSwipeExit(direction, speed = 0, gesture = null) {
   const element = topSwipeCard;
   if (!element || !isWebVisualRefreshEnabled()) return false;
@@ -58978,27 +59010,25 @@ function animateTopSwipeExit(direction, speed = 0, gesture = null) {
   const host = held?.host || element.offsetParent || element.parentElement;
   if (!host) return true;
   const { offsetLeft, offsetTop, offsetWidth, offsetHeight } = held || element;
-  const ghost = element.cloneNode(true);
-  // Share the sleeve's CSS instead of reading and copying every computed
-  // property on every child. Reuse the decoded cover prepared while idle.
-  // The copy keeps the exact drag transform, but never a live ID or player.
+  // A ready sleeve belongs to just one image request. Keep the live
+  // drag pose, never the pose at preparation time. If preparation has
+  // not run (e.g. a first tap), retain the already decoded cover too.
+  const request = topSwipeArtworkRequest;
+  const prepared = request?.exitGhost && topSwipeArtworkRequestIsCurrent(request) &&
+    request.status === "loaded" && request.exitLanguage === document.documentElement.lang &&
+    request.url === topSwipeImage.getAttribute("src") && request.exitGhost;
+  const ghost = prepared || buildSwipeExitGhost(element, request && prepareSwipeExitArtwork(request));
+  // A cold fallback may have reclaimed the canvas from a stale copy.
+  if (request) request.exitGhost = null;
+  if (prepared) {
+    ghost.className = element.className;
+    ghost.style.cssText = element.style.cssText;
+  }
   if (held) {
     const value = (key, fallback) => element.style.getPropertyValue("--swipe-" + key) || fallback;
     ghost.style.transform = `translate3d(${value("x", "0px")}, ${value("y", "0px")}, 0) rotate(${value("rotate", "0deg")}) scale(${value("scale", "1")})`;
   } else {
     ghost.style.transform = window.getComputedStyle(element).getPropertyValue("transform");
-  }
-  ghost.removeAttribute("id");
-  ghost.removeAttribute("tabindex");
-  ghost.querySelectorAll("audio,video,iframe,.swipe-preview-pulse,.swipe-kicker,.swipe-status-badges,.recommendation-trust-panel,.swipe-card-reason").forEach(node => node.remove());
-  for (const node of ghost.querySelectorAll("[id]")) {
-    node.setAttribute("data-swipe-part", node.id);
-    node.removeAttribute("id");
-    if (node.tagName === "IMG" && node.classList.contains("swipe-hero-image")) {
-      const surface = prepareSwipeExitArtwork(topSwipeArtworkRequest);
-      if (surface) node.replaceWith(surface);
-      else node.loading = "eager";
-    }
   }
   ghost.classList.remove("is-dragging", "is-positioned-swipe", "is-returning", "is-accepted", "is-rejected");
   ghost.classList.add("web-swipe-exit-ghost");
@@ -59936,7 +59966,7 @@ function presentInstantSwipeRecommendation({
   // The prepared deck already owns the next swipe. Give it the first idle
   // slices and coalesce secondary queue work across bursts of votes.
   scheduleSuggestionQueueRefresh(finalPrefs, track, {
-    delayMs: swipeFeedbackBusy && isWebVisualRefreshEnabled() ? 440 : 120
+    delayMs: isWebVisualRefreshEnabled() ? 440 : 120
   });
 
   if (rerollBtn) rerollBtn.disabled = false;
@@ -60674,7 +60704,7 @@ function presentFastNegativeFeedbackRecommendation({ track, prefs, message = "" 
     suggestionQueueContextKey = recommendationContextKey(finalPrefs);
     renderSuggestionQueue(finalPrefs);
   }
-  scheduleSuggestionQueueRefresh(finalPrefs, track, { delayMs: 120 });
+  scheduleSuggestionQueueRefresh(finalPrefs, track, { delayMs: isWebVisualRefreshEnabled() ? 440 : 120 });
 
   if (rerollBtn) rerollBtn.disabled = false;
   if (eventsPanel) eventsPanel.classList.add("hidden");
@@ -61328,9 +61358,10 @@ async function likeCurrentTrackFromSwipe(triggerEl = swipeLikeBtn, handoff = nul
   };
   runSwipeFeedbackUiEffect(() => { followupOptions.celebrate = shouldCelebrateSpiritUnlockOnSongs(); });
   pendingQuickKnownAdvance = null;
-  runSwipeFeedbackUiEffect(() => syncQuickKnownDecision(null));
+  if (!isWebVisualRefreshEnabled()) runSwipeFeedbackUiEffect(() => syncQuickKnownDecision(null));
   const generated = await advanceAfterSwipeFeedback(afterTouchGlide ? { ...pendingSwipeAdvance, afterTouchGlide } : pendingSwipeAdvance, stoppedGeneration);
   if (!recommendationSessionIsCurrent(feedbackGeneration)) return false;
+  if (!generated && isWebVisualRefreshEnabled()) runSwipeFeedbackUiEffect(() => syncQuickKnownDecision(null));
   if (isWebVisualRefreshEnabled()) runSwipeFeedbackUiEffect(() => playSwipeReaction("like", feedbackGeneration));
   runSwipeFeedbackUiEffect(() => scheduleSwipeUiUpdate(() => {
     if (!recommendationSessionIsCurrent(feedbackGeneration)) return;
@@ -61568,6 +61599,13 @@ function finishSwipePointer(event, canceled = false) {
           state.dx * outward < swipeThresholds(element).release) canceled = true;
     }
   }
+  // WebKit can interrupt before the first move. There is no displaced
+  // sleeve to recoil and the very next contact must be ready immediately.
+  if (canceled && state.pointerType === "touch" && !state.locked && !state.dx && !state.dy) {
+    releaseSwipePointerState();
+    resetSwipeElementPosition(element);
+    return;
+  }
   const dx = event ? event.clientX - startX : Number(swipeDragState.dx || 0);
   const dy = event ? event.clientY - startY : Number(swipeDragState.dy || 0);
   const now = typeof performance !== "undefined" ? performance.now() : Date.now();
@@ -61635,7 +61673,11 @@ function handleSwipePointerMove(event) {
     if (Math.hypot(dx, dy) < slop || Math.abs(dx) <= Math.abs(dy) * 1.15) return;
     swipeDragState.locked = true;
     swipeDragState.element.classList.add("is-dragging");
-    try { swipeDragState.element.setPointerCapture?.(event.pointerId); } catch (_) {}
+    try {
+      if (!swipeDragState.element.hasPointerCapture?.(event.pointerId)) {
+        swipeDragState.element.setPointerCapture?.(event.pointerId);
+      }
+    } catch (_) {}
   }
   if (event.cancelable) event.preventDefault();
   setSwipeDragVisual(dx, swipeDragState.element, dy);
@@ -61674,6 +61716,9 @@ function retainSwipeTouchOwnership(event, element) {
   // Safari can cancel an already captured PointerEvent stream to start its
   // native gesture. Claim only this accepted single-touch card interaction.
   // A genuine pointercancel still cancels; only pointerup can commit a vote.
+  if (event.type === "touchstart" && state.pointerType === "touch") {
+    state.touchIdentifier = event.touches[0].identifier;
+  }
   event.preventDefault();
 }
 
@@ -61683,20 +61728,22 @@ function beginSwipePointer(event, element) {
   if (event.isPrimary === false) return;
   if (typeof event.button === "number" && event.button > 0) return;
   if (shouldIgnoreSwipePointerStart(event)) return;
-  // Read the static geometry before changing any classes on the sleeve.
+  const positioned = element === topSwipeCard && event.pointerType === "touch" && isWebVisualRefreshEnabled() &&
+    window.CSS?.supports?.("-webkit-touch-callout", "none");
+  // Claim an accepted contact before any layout work. WebKit may have
+  // implicitly captured this pointer on the sleeve already.
+  if (positioned && event.cancelable) event.preventDefault();
+  try {
+    if (!element.hasPointerCapture?.(event.pointerId)) element.setPointerCapture?.(event.pointerId);
+  } catch (_) {}
+  const measured = positioned && typeof swipeTouchGeometry !== "undefined" && swipeTouchGeometry;
+  const artCenter = measured?.artCenter || null;
   const webMouse = event.pointerType === "mouse" && element === topSwipeCard && isWebVisualRefreshEnabled();
-  const width = Math.max(1, element.offsetWidth || 320);
+  const width = Math.max(1, measured?.width || element.offsetWidth || 320);
   const exitBox = webMouse ? {
     host: element.offsetParent || element.parentElement, parent: element.parentElement,
     offsetLeft: element.offsetLeft, offsetTop: element.offsetTop, offsetWidth: width, offsetHeight: element.offsetHeight,
     viewportWidth: window.innerWidth, viewportHeight: window.innerHeight
-  } : null;
-  const positioned = element === topSwipeCard && event.pointerType === "touch" && isWebVisualRefreshEnabled() &&
-    window.CSS?.supports?.("-webkit-touch-callout", "none");
-  const art = positioned && element.querySelector?.(".swipe-hero-art");
-  const artCenter = art && art.offsetParent === element ? {
-    x: element.offsetLeft + art.offsetLeft + art.offsetWidth / 2,
-    y: element.offsetTop + art.offsetTop + art.offsetHeight / 2
   } : null;
   clearSwipeReturnTimer(element);
   cancelSwipeVisualMotion(element);
@@ -61724,9 +61771,6 @@ function beginSwipePointer(event, element) {
     dx: 0,
     dy: 0
   };
-  // Keep fast edge drags and cover/title touches on one owner from the start.
-  // Pointer capture does not suppress native vertical scrolling/pointercancel.
-  try { element.setPointerCapture?.(event.pointerId); } catch (_) {}
   if (element === topSwipeCard && isWebVisualRefreshEnabled()) {
     // Mobile WebKit can keep the cover's accelerated transform frozen while
     // the finger is down. Keep the same coordinate system through recoil.
@@ -68785,7 +68829,7 @@ function updateStats() {
   scheduleMusicalSpiritRefresh();
   applyGenreVibeTheme();
   scheduleQuizChallengeEvaluation();
-  scheduleStorySharePrewarm(profileStoryFallbackImageUrl(), "", 900);
+  if (currentActiveAppTabName() === "profile") scheduleStorySharePrewarm(profileStoryFallbackImageUrl(), "", 900);
   saveProgress();
 }
 
@@ -70975,7 +71019,12 @@ bind(topSwipeImage, "load", () => {
       window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) return;
   const request = topSwipeArtworkRequest;
   scheduleSwipeUiUpdate(() => {
-    if (request === topSwipeArtworkRequest) prepareSwipeExitArtwork(request);
+    if (request !== topSwipeArtworkRequest || request?.exitGhost) return;
+    const surface = prepareSwipeExitArtwork(request);
+    if (surface) {
+      request.exitGhost = buildSwipeExitGhost(topSwipeCard, surface);
+      request.exitLanguage = document.documentElement.lang;
+    }
   });
 });
 bind(topSwipeImage, "error", () => {
@@ -72528,6 +72577,23 @@ bind(socialCommentsList, "click", async (event) => {
   if (value) await reactSocialComment(commentId, value);
 });
 
+// ResizeObserver runs after layout. Cache the idle sleeve geometry so
+// a touch need not synchronously reflow the page to position the reaction.
+if (topSwipeCard && window.ResizeObserver && window.CSS?.supports?.("-webkit-touch-callout", "none")) {
+  const art = topSwipeCard.querySelector(".swipe-hero-art");
+  const geometryObserver = new window.ResizeObserver(() => {
+    const element = topSwipeCard;
+    const width = element.offsetWidth;
+    const artCenter = width && art && art.offsetParent === element ? {
+      x: element.offsetLeft + art.offsetLeft + art.offsetWidth / 2,
+      y: element.offsetTop + art.offsetTop + art.offsetHeight / 2
+    } : null;
+    swipeTouchGeometry = width ? { width, artCenter } : null;
+  });
+  geometryObserver.observe(topSwipeCard);
+  if (art) geometryObserver.observe(art);
+}
+
 bind(topSwipeCard, "pointerdown", (event) => {
   beginSwipePointer(event, topSwipeCard);
 });
@@ -72578,6 +72644,15 @@ for (const card of [topSwipeCard, swipeTrackCard, primaryTrackCard].filter(Boole
   bind(card, "lostpointercapture", event => finishSwipePointer(event, true));
   card.addEventListener("touchstart", event => retainSwipeTouchOwnership(event, card), { passive: false });
   card.addEventListener("touchmove", event => retainSwipeTouchOwnership(event, card), { passive: false });
+  // A touch interruption can arrive without its pointer counterpart. A
+  // delayed cancel for a different finger must not discard the new swipe.
+  card.addEventListener("touchcancel", event => {
+    const state = swipeDragState;
+    if (state?.element !== card || state.pointerType !== "touch" || state.touchIdentifier == null) return;
+    if (Array.from(event.changedTouches || []).some(t => t.identifier === state.touchIdentifier)) {
+      finishSwipePointer(null, true);
+    }
+  }, { passive: true });
 }
 bind(window, "pointerdown", event => {
   if (swipeDragState && swipeDragState.pointerId !== event.pointerId) finishSwipePointer(null, true);

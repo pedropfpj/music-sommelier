@@ -17,7 +17,7 @@ const baseline = execFileSync("git", ["show", `${baseCommit}:app.js`], { cwd: ro
 const sha = value => createHash("sha256").update(value).digest("hex");
 const helpers = ["cancelSwipeVisualMotion", "finishSwipeVisualMotion", "swipeMotionFinished", "swipeAnimationCompletions",
   "clearSwipeVisualGhosts", "removeSwipeVisualGhost", "clearSwipeVisuals", "releaseSwipePointerState",
-  "animateSwipeAfterPaint", "animateTopSwipeEntry", "animateTopSwipeExit", "resetSwipeElementPosition",
+  "animateSwipeAfterPaint", "animateTopSwipeEntry", "buildSwipeExitGhost", "animateTopSwipeExit", "resetSwipeElementPosition",
   "clearSwipeReturnTimer", "returnSwipeElementToCenter", "swipeThresholds", "swipeGestureDecision",
   "shouldCancelSwipeForVerticalGesture", "setSwipeDragVisual", "updateSwipePointerIntent", "swipePointerReleaseVelocity", "finishSwipePointer", "handleSwipePointerMove",
   "shouldIgnoreSwipePointerStart", "beginSwipePointer"];
@@ -101,7 +101,7 @@ function setup(text = source, names = helpers, faults = {}) {
     getComputedStyle: node => ({ getPropertyValue: key => node.style.getPropertyValue(key) || (key === "transform" ? "none" : "") }) };
   const c = vm.createContext({ console, Promise, Map, Set, WeakMap, Math, Number, Boolean, String,
     window, document, performance: { now: () => now }, setTimeout, clearTimeout,
-    topSwipeCard: card, swipeTrackCard: null, primaryTrackCard: null,
+    topSwipeArtworkRequest: null, topSwipeCard: card, swipeTrackCard: null, primaryTrackCard: null,
     swipeVisualMotions: new WeakMap(), swipeVisualLifecycles: new WeakMap(), swipeReturnTimers: new WeakMap(), swipeVisualGhosts: new Set(),
     swipeDragState: null, currentRecommendation: { artist: "Synthetic lifecycle fixture", song: "No media" },
     recommendationSessionGeneration: 1, swipeFeedbackBusy: false, recommendationRunBusy: false, firstRecommendationBusy: false,
@@ -187,6 +187,23 @@ await test("mouse-release-does-not-flush-the-held-layout", async () => {
   const ghost = f.host.children.find(node => node.classList.contains("web-swipe-exit-ghost"));
   assert.ok(ghost.style.transform.includes("110px"));
   assert.equal(ghost.style.width, "366px");
+  f.c.clearSwipeVisuals();
+  await flush();
+  clean(f);
+});
+await test("warm-exit-uses-the-current-gesture-without-cloning-on-release", async () => {
+  const f = setup();
+  f.c.document.documentElement = { lang: "pt" };
+  f.c.topSwipeImage = { getAttribute: () => "current.jpg" };
+  f.c.topSwipeArtworkRequestIsCurrent = () => true;
+  const ghost = f.c.buildSwipeExitGhost(f.card);
+  f.c.topSwipeArtworkRequest = { exitGhost: ghost, status: "loaded", exitLanguage: "pt", url: "current.jpg" };
+  f.card.cloneNode = () => { throw Error("Cloned at release"); };
+  f.pointer.pointerType = "mouse"; f.begin(); f.move(-115);
+  assert.equal(f.c.animateTopSwipeExit("pass", 0, f.c.swipeDragState), true);
+  assert.equal(f.c.topSwipeArtworkRequest.exitGhost, null);
+  assert.ok(f.host.children.includes(ghost));
+  assert.ok(ghost.style.transform.includes("-115px"));
   f.c.clearSwipeVisuals();
   await flush();
   clean(f);
