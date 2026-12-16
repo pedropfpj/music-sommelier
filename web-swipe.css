@@ -179,6 +179,16 @@ html.sonic-web-refresh #topSwipePassBtn,
   --swipe-intent-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' d='m6 6 12 12M18 6 6 18'/%3E%3C/svg%3E");
 }
 html.sonic-web-refresh #appContent #topSwipeCard:not(.is-returning) .swipe-hero-art > .swipe-stamp { transition: none; }
+/* On desktop, the symbol previews the direction. Show the verdict only
+   once even a slow release will count. Keep the stamp clear of the pointer. */
+@media (pointer: fine) {
+  html.sonic-web-refresh #appContent #topSwipeCard.is-dragging:not(.is-ready) .swipe-hero-art > .swipe-stamp {
+    font-size: 0; gap: 0; padding-inline: 12px;
+  }
+}
+html.sonic-web-refresh #audioToggleBtn .web-nav-icon { width: 19px; height: 19px; flex: none; }
+html.sonic-web-refresh #audioToggleBtn[aria-pressed="true"] .web-nav-icon path:last-child,
+html.sonic-web-refresh #audioToggleBtn:not([aria-pressed="true"]) .web-nav-icon path:nth-child(2) { display: none; }
 html.sonic-web-refresh #appContent #topSwipeCard.is-empty .swipe-stamp { display: none; }
 html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card {
   background: transparent !important;

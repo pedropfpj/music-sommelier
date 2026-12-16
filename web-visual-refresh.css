@@ -1,3 +1,25 @@
+/* The first paint must work before the application script and fonts arrive. */
+#introScreen.web-opening { background: #11191e; }
+#introScreen.web-opening .intro-card {
+  min-width: 0; width: min(100%, 300px); padding: 0; justify-items: center;
+  border: 0; background: transparent; box-shadow: none; gap: 16px;
+}
+#introScreen.web-opening :is(.intro-card,.intro-logo-wrap)::before,
+#introScreen.web-opening :is(.intro-symbol-cloud,.intro-eq,.intro-logo-system > span) { display: none; }
+#introScreen.web-opening :is(.intro-grid,.intro-visual,.intro-logo-system,.intro-logo-wrap) {
+  width: 100%; min-height: 0; aspect-ratio: auto; gap: 0; transform: none;
+  opacity: 1; animation: none; box-shadow: none;
+}
+#introScreen.web-opening .intro-logo-mark { width: min(62vw, 220px); height: 76px; filter: none; transform: none; animation: none; }
+.web-opening-status {
+  display: flex; align-items: center; gap: 10px;
+  font: 500 14px/1.5 system-ui, sans-serif; color: #c1d7df;
+}
+.web-opening-status + button {
+  padding: 12px 20px; color: #46dcd2; font: 500 14px/1.5 system-ui, sans-serif; border: 0; background: transparent;
+  text-decoration: underline; text-underline-offset: 4px;
+}
+
 /* Approved graphite/turquoise web design. Native runtimes never mount this class. */
 html.sonic-web-refresh,
 html.sonic-web-refresh body {
@@ -244,7 +266,7 @@ html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty)
 /* The first visit is a listening entrance, with a visible path into the catalog. */
 html.sonic-web-refresh #appContent > .hero { margin-bottom: 24px; }
 html.sonic-web-refresh #appContent > .hero .hero-help-btn,
-html.sonic-web-refresh #appContent > .hero .audio-toggle { border-radius: 50% !important; }
+html.sonic-web-refresh #appContent > .hero .audio-toggle { border-radius: 99px !important; }
 html.sonic-web-refresh #appContent #swipeHeroTitle > span { display: block; }
 html.sonic-web-refresh #appContent .discover-signal-art { display: none; }
 html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard.is-empty) { grid-template-columns: minmax(0,1fr); gap: 18px; }
@@ -285,6 +307,22 @@ html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard.is-empty + .sw
   border: 0; border-radius: 0; background: currentColor; box-shadow: none; transform: none;
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m9 5 11 7-11 7Z' fill='none' stroke='black' stroke-width='1.7' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m9 5 11 7-11 7Z' fill='none' stroke='black' stroke-width='1.7' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.web-opening-status::before,
+html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard.is-empty + .swipe-hero-actions #topSwipeSurpriseBtn:disabled::after,
+html.sonic-web-refresh #appContent #webStylePicker[aria-busy="true"] button[aria-pressed="true"]::after {
+  content: ""; box-sizing: border-box; width: 16px; height: 16px; flex: none;
+  background: transparent; -webkit-mask: none; mask: none;
+  border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%;
+  transform: none; animation: web-opening-spin .8s linear infinite;
+}
+.web-opening-status::before { color: #46dcd2; }
+html.sonic-web-refresh #appContent #webStylePicker[aria-busy="true"] button[aria-pressed="true"]::after { margin-top: -8px; }
+@keyframes web-opening-spin { to { transform: rotate(1turn); } }
+@media (prefers-reduced-motion: reduce) {
+  .web-opening-status::before,
+  html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeSurpriseBtn:disabled::after,
+  html.sonic-web-refresh #appContent #webStylePicker[aria-busy="true"] button[aria-pressed="true"]::after { animation: none !important; }
 }
 html.sonic-web-refresh #appContent .swipe-start-stage:has(#topSwipeCard.is-empty) :is(.listening-platforms,.discovery-utilities,.track-data-review) { display: none; }
 html.sonic-web-refresh #appContent .swipe-start-stage:has(#topSwipeCard.is-empty) #discoveryFilterSummary:not(:has(#discoveryFilterChips:not([hidden]))) { display: none; }

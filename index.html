@@ -151,8 +151,8 @@
       @media (max-width:760px){.swipe-preview-pulse{inset:auto 14% 9% 14%;height:28px}.swipe-status-badge{font-size:.66rem}}
     </style>
     <link rel="stylesheet" href="web-style-picker.css?v=20261209graphite3" />
-    <link rel="stylesheet" href="web-visual-refresh.css?v=20261214iphone3" />
-    <link rel="stylesheet" href="web-swipe.css?v=20261215swipe27" />
+    <link rel="stylesheet" href="web-visual-refresh.css?v=20261216opening1" />
+    <link rel="stylesheet" href="web-swipe.css?v=20261216swipe28" />
     <link rel="stylesheet" href="dj-visual-refresh.css?v=20261209mobile4" />
     <link rel="stylesheet" href="news-visual-refresh.css?v=20261209mobile4" />
   </head>
@@ -454,6 +454,42 @@
       </div>
     </section>
 
+    <script>
+      // Render inside the existing intro, before the deferred application loads.
+      // Its normal exit dismisses this status without an extra splash or delay.
+      (() => {
+        const { webAudience, sonicNativeApp } = document.documentElement.dataset;
+        if (webAudience !== "true" || sonicNativeApp === "true" || !/^https?:$/.test(location.protocol)) return;
+        const intro = document.getElementById("introScreen");
+        const status = document.createElement("div");
+        status.className = "web-opening-status";
+        status.setAttribute("role", "status");
+        let saved;
+        try { saved = localStorage.getItem("neonpulse:language:v1"); } catch (_) {}
+        const language = [new URLSearchParams(location.search).get("lang"), saved, navigator.language]
+          .map(value => String(value || "").slice(0, 2).toLowerCase())
+          .find(code => ["pt", "es", "en"].includes(code)) || "en";
+        const [loading, retry] = {
+          pt: ["Carregando o Sonic Search…", "Recarregar"],
+          en: ["Loading Sonic Search…", "Reload"],
+          es: ["Cargando Sonic Search…", "Volver a cargar"]
+        }[language];
+        status.lang = language;
+        status.textContent = loading;
+        intro.classList.add("web-opening");
+        intro.querySelector(".intro-card").append(status);
+        // If the bundle never arrives, preserve the current URL for a manual retry.
+        window.setTimeout(() => {
+          if (intro.classList.contains("hidden")) return;
+          const button = document.createElement("button");
+          button.type = "button";
+          button.textContent = retry;
+          button.lang = language;
+          button.addEventListener("click", () => location.reload());
+          status.after(button);
+        }, 12000);
+      })();
+    </script>
     <section id="languageScreen" class="welcome-screen hidden">
       <div class="welcome-card language-card">
         <div class="brand-wrap">
@@ -1361,7 +1397,7 @@
           </article>
           <div class="swipe-hero-actions">
             <button id="topSwipePassBtn" class="swipe-action-btn pass" type="button" disabled>Não curti</button>
-            <button id="topSwipeSurpriseBtn" class="primary swipe-hero-surprise" type="button">Ouvir uma faixa</button>
+            <button id="topSwipeSurpriseBtn" class="primary swipe-hero-surprise" type="button" aria-live="polite" aria-atomic="true">Ouvir uma faixa</button>
             <div class="swipe-like-count-wrap">
               <button id="topSwipeLikeBtn" class="swipe-action-btn like" type="button" disabled>Curti</button>
             </div>
@@ -3551,7 +3587,7 @@
     <script defer src="user-profile.js?v=20261109weekly3"></script>
     <script defer src="privacy-requests.js?v=20260922privacy1"></script>
     <script defer src="web-genres.js?v=20261209genredepth3"></script>
-    <script defer src="catalog-runtime.min.js?v=20261215swipe27"></script>
+    <script defer src="catalog-runtime.min.js?v=20261216swipe28"></script>
     <script defer src="daily-djs.js?v=20260911sonicstart1"></script>
     <script defer src="daily-djs-ui.js?v=20260911sonicstart1"></script>
     <script defer src="daily-radar.js?v=20260911sonicstart1"></script>
@@ -3559,9 +3595,9 @@
     <script defer src="friend-messages.js?v=20261207review1"></script>
     <script defer src="friends.js?v=20261201messages1"></script>
     <script defer src="weekly-recommends.js?v=20261116weekly4"></script>
-    <script defer src="web-visual-refresh.js?v=20261214swipe24"></script>
+    <script defer src="web-visual-refresh.js?v=20261216swipe28"></script>
     <script defer src="web-style-picker.js?v=20261209genres1"></script>
     <script defer src="discovery-experience.js?v=20261209mobile4"></script>
-    <script defer src="app.min.js?v=20261215swipe27"></script>
+    <script defer src="app.min.js?v=20261216swipe28"></script>
   </body>
 </html>

@@ -172,6 +172,21 @@ await test("first-frame-starts-once-native-finish-detaches", async () => {
   a.resolveNative(); await flush(); assert.equal(done.settled, true); assert.equal(a.effect, null);
   await f.advance(1200); assert.equal(a.plays, 1); clean(f);
 });
+await test("cloned-exit-and-incoming-card-start-on-the-same-paint", async () => {
+  const f = setup();
+  assert.equal(f.c.animateTopSwipeExit("pass"), true);
+  f.c.animateTopSwipeEntry(f.c.currentRecommendation);
+  const entry = f.c.swipeVisualMotions.get(f.card);
+  assert.equal(entry.playState, "paused");
+  await f.frame();
+  for (const effect of f.animations) {
+    assert.equal(effect.plays, 1);
+    assert.equal(effect.currentTime, 0);
+  }
+  f.c.clearSwipeVisuals();
+  await flush();
+  clean(f);
+});
 await test("incoming-card-keeps-running-if-next-frame-is-late", async () => {
   const f = setup();
   f.c.animateTopSwipeEntry(f.c.currentRecommendation);

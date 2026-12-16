@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261215swipe27";
+const SONIC_APP_BUILD_ID = "20261216swipe28";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -11178,7 +11178,8 @@ let audioEnabled = true;
 let audioVolume = 0.8;
 let audioVolumePanelCloseTimer = 0;
 let audioUnlockPromise = null;
-let audioGlobalUnlockAt = 0;
+let lastAudibleVolume = 0.8;
+let appliedPreviewVolume = null;
 let openingStingPlayed = false;
 let openingStingPending = false;
 let searchAudioPulseTimer = 0;
@@ -27369,7 +27370,10 @@ const I18N = {
     audioOff: "Som desligado",
     audioStart: "Ativar som",
     audioUnavailable: "Som indisponível",
-    audioActivateHint: "Toque na tela para liberar audio no navegador.",
+    audioActivateHint: "Ativar som",
+    audioMuteHint: "Silenciar o app",
+    previewSoundOff: "Som desligado. Ative o som no topo para ouvir.",
+    previewPermission: "O navegador pediu um toque. Selecione Tentar novamente para ouvir.",
     volumeLabel: "Volume",
     langKicker: "Antes de começar",
     langTitle: "Escolha seu idioma",
@@ -28313,7 +28317,10 @@ const I18N = {
     audioOff: "Sound off",
     audioStart: "Start audio",
     audioUnavailable: "Audio unavailable",
-    audioActivateHint: "Tap the screen once to unlock browser audio.",
+    audioActivateHint: "Turn sound on",
+    audioMuteHint: "Mute app",
+    previewSoundOff: "Sound is off. Turn it on at the top to listen.",
+    previewPermission: "Your browser needs a tap. Select Try again to listen.",
     volumeLabel: "Volume",
     langKicker: "Before you start",
     langTitle: "Choose your language",
@@ -29257,7 +29264,10 @@ const I18N = {
     audioOff: "Sonido inactivo",
     audioStart: "Activar sonido",
     audioUnavailable: "Sonido no disponible",
-    audioActivateHint: "Toca la pantalla una vez para habilitar audio en el navegador.",
+    audioActivateHint: "Activar sonido",
+    audioMuteHint: "Silenciar la aplicación",
+    previewSoundOff: "Sonido desactivado. Actívalo arriba para escuchar.",
+    previewPermission: "El navegador requiere un toque. Pulsa Intentar de nuevo para escuchar.",
     volumeLabel: "Volumen",
     langKicker: "Antes de empezar",
     langTitle: "Elige tu idioma",
@@ -35196,10 +35206,32 @@ function audioVolumePercent() {
 function syncPreviewAudioState() {
   const shouldMute = !audioEnabled || audioUnavailable || audioVolume <= 0.001;
   if (!trackPreview) return;
-  trackPreview.muted = shouldMute;
-  if (!shouldMute) {
-    trackPreview.volume = Math.max(0, Math.min(1, audioVolume));
-  }
+  // Native volumechange events arrive asynchronously, sometimes after a
+  // source switch. Compare with what the player actually accepted (iOS
+  // can keep a fixed volume), not the value requested by the slider.
+  if (!shouldMute && trackPreview.volume !== audioVolume) trackPreview.volume = audioVolume;
+  if (trackPreview.muted !== shouldMute) trackPreview.muted = shouldMute;
+  appliedPreviewVolume = { muted: trackPreview.muted, volume: trackPreview.volume };
+}
+
+function adoptNativePreviewVolume() {
+  if (!appliedPreviewVolume || audioUnavailable || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
+  const { muted, volume } = trackPreview;
+  const previous = appliedPreviewVolume;
+  if (muted === previous.muted && volume === previous.volume) return;
+  // Mirror the native media controls for the session without persisting
+  // browser-imposed output changes across visits.
+  const wasSilent = !audioEnabled || audioVolume <= 0.001;
+  const raisedFromZero = previous.volume <= 0.001 && volume > 0.001 && audioVolume <= 0.001;
+  if (volume !== previous.volume && Number.isFinite(volume)) audioVolume = Math.max(0, Math.min(1, volume));
+  if (!muted && previous.muted && audioVolume <= 0.001) audioVolume = volume > 0.001 ? volume : lastAudibleVolume;
+  audioEnabled = !muted || raisedFromZero;
+  if (audioVolume > 0.001) lastAudibleVolume = audioVolume;
+  const audible = audioEnabled && audioVolume > 0.001;
+  if (audible && wasSilent) primeAudioFromUserGesture();
+  updateAudioToggleUi();
+  applyAudioMasterVolume();
+  if (audible && wasSilent) resumeCurrentPreviewFromUserGesture();
 }
 
 function prepareExplicitPreviewAudio() {
@@ -35453,27 +35485,29 @@ function scheduleAudioVolumePanelClose(delay = 700) {
 }
 
 function updateAudioToggleUi() {
-  const pendingUnlock = Boolean(audioEnabled && !audioUnlocked && !audioUnavailable);
-  const active = Boolean(audioEnabled && audioUnlocked && !audioUnavailable);
+  const audible = audioEnabled && audioVolume > 0.001 && !audioUnavailable;
+  const pendingUnlock = audible && !audioUnlocked;
+  const active = audible && audioUnlocked;
   const label = audioUnavailable
     ? t("audioUnavailable")
     : pendingUnlock
       ? t("audioStart")
-      : audioEnabled
+      : active
         ? t("audioOn")
         : t("audioOff");
   if (audioToggleBtn) {
-    audioToggleBtn.classList.toggle("muted", !audioEnabled || audioUnavailable);
+    audioToggleBtn.classList.toggle("muted", !audible);
     audioToggleBtn.classList.toggle("needs-unlock", pendingUnlock);
     audioToggleBtn.setAttribute("aria-pressed", active ? "true" : "false");
     audioToggleBtn.dataset.audioState = audioUnavailable
       ? "unavailable"
       : pendingUnlock
         ? "needs-unlock"
-        : audioEnabled
+        : active
           ? "on"
           : "off";
-    audioToggleBtn.title = pendingUnlock ? t("audioActivateHint") : label;
+    audioToggleBtn.title = audioUnavailable ? label : active ? t("audioMuteHint") : t("audioActivateHint");
+    audioToggleBtn.setAttribute("aria-label", audioToggleBtn.title);
   }
   if (audioToggleLabel) {
     audioToggleLabel.textContent = label;
@@ -35483,16 +35517,19 @@ function updateAudioToggleUi() {
 }
 
 function setAudioVolume(nextVolume, { persist = true, fromUser = false } = {}) {
+  const wasSilent = !audioEnabled || audioVolume <= 0.001;
   const normalizedVolume = Number(nextVolume);
   audioVolume = Math.max(0, Math.min(1, Number.isFinite(normalizedVolume) ? normalizedVolume : 0.8));
   if (persist) persistAudioVolume(audioVolume);
-  updateAudioVolumeUi();
-  syncPreviewAudioState();
-  if (fromUser && audioEnabled && audioVolume > 0.001) {
-    primeAudioFromUserGesture();
+  if (audioVolume > 0.001) lastAudibleVolume = audioVolume;
+  if (fromUser && audioVolume > 0.001 && !audioUnavailable) {
+    if (!audioEnabled) setAudioEnabled(true, { persist, fromUser: true });
+    else if (!audioUnlocked) primeAudioFromUserGesture();
   }
+  updateAudioToggleUi();
   if (audioEnabled && audioVolume > 0.001) ensureAudioReady();
   applyAudioMasterVolume({ immediate: false });
+  if (fromUser && wasSilent && audioVolume > 0.001) resumeCurrentPreviewFromUserGesture();
 }
 
 function preAppScreensVisible() {
@@ -35582,9 +35619,8 @@ function ensureAudioReady() {
   }
 }
 
-function primeAudioFromUserGesture({ fromGlobal = false } = {}) {
+function primeAudioFromUserGesture() {
   if (!audioEnabled || audioUnavailable) return false;
-  if (fromGlobal) audioGlobalUnlockAt = performance.now();
   audioUnlocked = true;
   if (!initAudioEngine() || !audioContext) {
     updateAudioToggleUi();
@@ -36267,7 +36303,7 @@ function unlockAudioFromGesture(event) {
     if (!key) return;
   }
   if (audioEnabled) {
-    primeAudioFromUserGesture({ fromGlobal: true });
+    primeAudioFromUserGesture();
     refreshAmbientForUiState({ immediate: false });
     if (openingStingPending || preAppScreensVisible()) requestOpeningSting();
   }
@@ -36285,6 +36321,7 @@ function registerAudioUnlockGestures() {
 function bootstrapAudio() {
   audioEnabled = readStoredAudioPreference();
   audioVolume = readStoredAudioVolume();
+  if (audioVolume > 0.001) lastAudibleVolume = audioVolume;
   updateAudioToggleUi();
   registerAudioUnlockGestures();
   if (audioEnabled && initAudioEngine() && audioContext) {
@@ -36299,7 +36336,7 @@ function bootstrapAudio() {
 
 function primeAudioForDiscoveryGesture() {
   if (!audioEnabled || audioUnavailable) return false;
-  const primed = primeAudioFromUserGesture({ fromGlobal: true });
+  const primed = primeAudioFromUserGesture();
   syncPreviewAudioState();
   return primed;
 }
@@ -37272,6 +37309,9 @@ function firstRecommendationRetryLabel() {
 }
 
 function primaryRecommendationActionLabel({ hasTrack = Boolean(currentRecommendation), isBusy = false } = {}) {
+  if (!hasTrack && (isBusy || firstRecommendationBusy || recommendationRunBusy) && isWebVisualRefreshEnabled()) {
+    return sonicTinyCopy("Buscando sua faixa…", "Finding your track…", "Buscando tu pista…");
+  }
   if (isBusy) return t("swipeStartBusy");
   if (hasTrack) return t("swipeNextButton");
   if (firstRecommendationRetryAvailable) return firstRecommendationRetryLabel();
@@ -42122,7 +42162,7 @@ function setPreviewPrimaryPlaybackState(state = "ready") {
         ? sonicTinyCopy("Tentar novamente", "Try again", "Intentar de nuevo")
         : sonicTinyCopy("Ouvir faixa", "Listen to track", "Escuchar tema");
   if (normalized === "retry") {
-    const retryStatus = { buffer: "previewBufferTimedOut", automatic: "automaticPreviewRetry" };
+    const retryStatus = { buffer: "previewBufferTimedOut", automatic: "automaticPreviewRetry", permission: "previewPermission" };
     updateDirectPreviewStatus(retryStatus[previewPlayBtn.dataset.retryReason] || "previewStartTimedOut");
   } else delete previewPlayBtn.dataset.retryReason;
   if (normalized === "loading" && activePlayback?.state === "buffering") updateDirectPreviewStatus("previewBuffering");
@@ -42702,6 +42742,9 @@ function startPreferredEmbeddedPreviewAutoplay(track) {
 function resumeCurrentPreviewFromUserGesture() {
   const track = currentRecommendation;
   if (!track || !previewAutoplayRequested()) return false;
+  // Unmuting must never reload a running preview or undo an intentional pause.
+  if (trackPreviewElementMatchesTrack(track) && (!trackPreview.paused || trackPreview.ended ||
+      trackPreview.currentTime > 0 || activePlaybackMatches({ type: "preview", player: trackPreview }))) return false;
   const previewSource = normalizePreviewUrl(
     ownedTrackPreviewSource(track, trackPreview) ||
     track?.previewUrl ||
@@ -42847,6 +42890,7 @@ async function attemptRenderedPreviewAutoplay(track, { hasDirectPreview = false,
   }
 
   setPreviewPrimaryPlaybackState("loading");
+  updateDirectPreviewStatus("previewStarting");
   try {
     trackRecommendationEvent("preview_play_attempted", track, lastPrefs || {}, {
       source: "audio_preview_autoplay",
@@ -42878,7 +42922,10 @@ async function attemptRenderedPreviewAutoplay(track, { hasDirectPreview = false,
     restorePreviewSourceActions(track);
     setTrackPreviewVisualState("ready");
     setPreviewPrimaryPlaybackState("ready");
-    updateDirectPreviewStatus(error?.name === "NotAllowedError" ? "previewReady" : "previewPlayFailed");
+    if (error?.name === "NotAllowedError" && requireAutomaticPlayback && previewPlayBtn) {
+      previewPlayBtn.dataset.retryReason = "permission";
+      setPreviewPrimaryPlaybackState("retry");
+    } else updateDirectPreviewStatus(error?.name === "NotAllowedError" ? "previewReady" : "previewPlayFailed");
     return false;
   }
 }
@@ -58710,6 +58757,7 @@ function releaseSwipePointerState() {
   const state = swipeDragState;
   swipeDragState = null;
   if (!state?.element) return;
+  if (state.releaseGuard != null) window.clearTimeout(state.releaseGuard);
   state.element.classList.remove("is-dragging", "is-touching");
   try { state.element.releasePointerCapture?.(state.pointerId); } catch (_) {}
 }
@@ -58797,10 +58845,15 @@ function animateTopSwipeEntry(track) {
       typeof topSwipeCard.animate !== "function") return;
   let motion;
   try {
+    // With a cloned outgoing sleeve both effects must start on the same
+    // paint. Otherwise a busy release task can consume the entire entry
+    // while the outgoing sleeve is still at its held position. The direct
+    // touch glide and first card have no clone and can start immediately.
+    const alignWithExit = swipeVisualGhosts.size > 0;
     motion = animateSwipeAfterPaint(topSwipeCard, [
       { transform: "translateY(3px) scale(.995)", opacity: 0.68 },
       { transform: "translateY(0) scale(1)", opacity: 1 }
-    ], { duration: 96, easing: "cubic-bezier(.2,.72,.3,1)", fill: "backwards" }, false, true);
+    ], { duration: 96, easing: "cubic-bezier(.2,.72,.3,1)", fill: "backwards" }, false, !alignWithExit);
   } catch (_) { return; }
   swipeVisualMotions.set(topSwipeCard, motion);
   swipeMotionFinished(motion).then(() => {
@@ -59397,11 +59450,15 @@ function clearFailedRecommendationSurface({ fallbackSnapshot = null, restartFall
 function swipeThresholds(element) {
   // Rotation changes the visual bounds. Keep the same physical reference
   // throughout a held/reversed gesture, without layout reads on every move.
-  const heldWidth = swipeDragState?.element === element ? swipeDragState.width : 0;
-  const width = Math.max(1, heldWidth || element?.offsetWidth || 320);
+  const held = typeof swipeDragState !== "undefined" && swipeDragState?.element === element ? swipeDragState : null;
+  const width = Math.max(1, held?.width || element?.offsetWidth || 320);
+  // On desktop the width includes the title column. A mouse drag on a
+  // 280px cover should never have to cross half of it to become ready.
+  const desktopMouse = held ? held.desktopMouse : typeof topSwipeCard !== "undefined" &&
+    element === topSwipeCard && isWebVisualRefreshEnabled() && window.matchMedia?.("(pointer: fine)")?.matches;
   return {
     width,
-    release: Math.min(168, Math.max(72, width * 0.24)),
+    release: desktopMouse ? 64 : Math.min(168, Math.max(72, width * 0.24)),
     commit: Math.min(260, Math.max(150, width * 0.48))
   };
 }
@@ -61051,6 +61108,10 @@ function glidePlayingSwipe(element, direction, gesture) {
       !activePlaybackMatches({ type: "preview", player: trackPreview }) ||
       !trackPreviewElementMatchesTrack(currentRecommendation) || !previewAutoplayRequested()) return null;
 
+  // Desktop Safari can deny play() after a frame + timer, even if the
+  // previous recording was playing. Keep mouse releases on the same
+  // synchronous path as a button, with an independent outgoing ghost.
+  if (gesture.pointerType === "mouse") return null;
   const speed = Math.min(1, (gesture.releaseVelocity || 0) / 1.8);
   const positioned = element.classList.contains("is-positioned-swipe");
   if (positioned) clearSwipeVisualGhosts();
@@ -61356,6 +61417,27 @@ function finishSwipePointer(event, canceled = false) {
   // Transferring capture to the card emits a bubbling loss from that child;
   // the card still owns the pointer, so this is not a canceled swipe.
   if (event?.type === "lostpointercapture" && event.target !== element && element.hasPointerCapture?.(pointerId)) return;
+  if (state.webMouse) {
+    // Capture can be lost before WebKit delivers the release, or the last
+    // mouse move can already have buttons=0. Neither is a vote. Allow the
+    // window's pointerup/mouseup to supply the real final coordinates.
+    if (event?.type === "lostpointercapture" || (event?.type === "pointermove" && event.buttons === 0)) {
+      if (!(event.buttons & 1) && state.releaseGuard == null) {
+        state.releaseGuard = window.setTimeout(() => {
+          if (swipeDragState === state) finishSwipePointer(null, true);
+        }, 120);
+      }
+      return;
+    }
+    if (event && (event.clientY < 0 || event.clientY >= window.innerHeight)) canceled = true;
+    if (event && (event.clientX < 0 || event.clientX >= window.innerWidth)) {
+      // WebKit can deliver a captured pointerup beyond the left edge of a
+      // narrow window. Only finish an already confirmed outward drag.
+      const outward = event.clientX < 0 ? -1 : 1;
+      if (event.target !== element || !state.locked ||
+          state.dx * outward < swipeThresholds(element).release) canceled = true;
+    }
+  }
   const dx = event ? event.clientX - startX : Number(swipeDragState.dx || 0);
   const dy = event ? event.clientY - startY : Number(swipeDragState.dy || 0);
   const now = typeof performance !== "undefined" ? performance.now() : Date.now();
@@ -61390,9 +61472,17 @@ function finishSwipePointer(event, canceled = false) {
 function handleSwipePointerMove(event) {
   if (!swipeDragState || swipeDragState.pointerId !== event.pointerId) return;
   if (swipeDragState.track !== currentRecommendation || !recommendationSessionIsCurrent(swipeDragState.generation) ||
-      swipeDragState.tab !== currentActiveAppTabName() || (event.pointerType === "mouse" && event.buttons === 0)) {
+      swipeDragState.tab !== currentActiveAppTabName()) {
+    finishSwipePointer(null, true);
+    return;
+  }
+  if (event.pointerType === "mouse" && event.buttons === 0) {
     finishSwipePointer(event, true);
     return;
+  }
+  if (swipeDragState.releaseGuard != null) {
+    window.clearTimeout(swipeDragState.releaseGuard);
+    swipeDragState.releaseGuard = null;
   }
   const dx = event.clientX - swipeDragState.startX;
   const dy = event.clientY - swipeDragState.startY;
@@ -61460,9 +61550,13 @@ function beginSwipePointer(event, element) {
   cancelSwipeVisualMotion(element);
   element.classList.remove("is-returning", "is-accepted", "is-rejected");
   const now = typeof performance !== "undefined" ? performance.now() : Date.now();
+  const webMouse = event.pointerType === "mouse" && element === topSwipeCard && isWebVisualRefreshEnabled();
   swipeDragState = {
     element,
     pointerId: event.pointerId,
+    pointerType: event.pointerType,
+    webMouse,
+    desktopMouse: webMouse && window.matchMedia?.("(pointer: fine)")?.matches,
     track: currentRecommendation,
     generation: recommendationSessionGeneration,
     tab: currentActiveAppTabName(),
@@ -61737,7 +61831,7 @@ async function renderPreview(track, options = {}) {
     listeningPrompt.classList.remove("hidden");
     setPreviewPrimaryPlaybackState("ready");
     setTrackPreviewVisualState("ready");
-    previewStatus.textContent = t("previewReady");
+    updateDirectPreviewStatus("previewReady");
     watchAuthorizedPreviewExpiry(track, renderToken);
     const shouldAutoplay = autoplayStillRequested();
     const started = shouldAutoplay
@@ -61766,7 +61860,7 @@ async function renderPreview(track, options = {}) {
     listeningPrompt.classList.remove("hidden");
     setPreviewPrimaryPlaybackState("ready");
     setTrackPreviewVisualState("ready");
-    previewStatus.textContent = t("previewReady");
+    updateDirectPreviewStatus("previewReady");
     const shouldAutoplay = autoplayStillRequested();
     const started = shouldAutoplay
       ? await attemptRenderedPreviewAutoplay(track, { hasDirectPreview: true, requireAutomaticPlayback: true })
@@ -70539,21 +70633,11 @@ function bindPreferenceAutosave() {
 }
 
 bind(audioToggleBtn, "click", () => {
-  const visibleAudioState = audioToggleBtn?.dataset.audioState || "";
-  const recentlyUnlockedByGlobalTap = audioGlobalUnlockAt > 0 && performance.now() - audioGlobalUnlockAt < 900;
-  const needsActivation = !audioUnavailable && (
-    visibleAudioState === "needs-unlock" ||
-    visibleAudioState === "off" ||
-    !audioEnabled ||
-    !audioUnlocked ||
-    audioContext?.state === "suspended" ||
-    recentlyUnlockedByGlobalTap
-  );
-  if (recentlyUnlockedByGlobalTap) audioGlobalUnlockAt = 0;
+  if (audioUnavailable) return;
+  const needsActivation = !audioEnabled || audioVolume <= 0.001 || !audioUnlocked;
+  if (needsActivation && audioVolume <= 0.001) setAudioVolume(lastAudibleVolume);
   setAudioEnabled(needsActivation, { persist: true, fromUser: true });
-  if (needsActivation && audioEnabled && currentRecommendation) {
-    resumeCurrentPreviewFromUserGesture();
-  }
+  if (needsActivation && currentRecommendation) resumeCurrentPreviewFromUserGesture();
   setAudioVolumePanelOpen(true);
   scheduleAudioVolumePanelClose(2200);
 });
@@ -71098,7 +71182,7 @@ function updateDirectPreviewStatus(status) {
   if (!previewStatus) return;
   const track = currentRecommendation;
   const fallback = track?.artistPreviewFallback;
-  const message = t(status);
+  const message = t(status === "previewReady" && (!audioEnabled || audioVolume <= 0.001) ? "previewSoundOff" : status);
   const text = fallback && !["previewPlayFailed", "previewStartTimedOut", "previewBufferTimedOut"].includes(status)
     ? `${message} ${t("previewArtistFallbackLoaded", {
       song: fallback.song,
@@ -71188,6 +71272,7 @@ bind(trackPreview, "seeking", () => {
 bind(trackPreview, "seeked", handleDirectPreviewBuffering);
 bind(trackPreview, "volumechange", () => {
   resetDirectPreviewListeningInterval();
+  adoptNativePreviewVolume();
   if (trackPreview?.paused || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
   if (activePlaybackMatches({ type: "preview", player: trackPreview }) && activePlayback.state === "playing") {
     sampleDirectPreviewListening();
@@ -72249,22 +72334,6 @@ bind(primaryTrackCard, "pointerdown", (event) => {
   beginSwipePointer(event, primaryTrackCard);
 });
 
-bind(topSwipeCard, "pointerup", (event) => {
-  finishSwipePointer(event);
-});
-
-bind(topSwipeCard, "pointercancel", (event) => {
-  finishSwipePointer(event, true);
-});
-
-bind(swipeTrackCard, "pointerup", (event) => {
-  finishSwipePointer(event);
-});
-
-bind(swipeTrackCard, "pointercancel", (event) => {
-  finishSwipePointer(event, true);
-});
-
 // A fast mouse/pen can leave the card before its first horizontal move.
 // Observe the active pointer once, even when capture is unavailable.
 bind(window, "pointermove", (event) => {
@@ -72283,21 +72352,21 @@ bind(primaryTrackCard, "keydown", (event) => {
   handleSwipeKeyboard(event, primaryTrackCard);
 });
 
-bind(primaryTrackCard, "pointerup", (event) => {
-  finishSwipePointer(event);
-});
-
-bind(primaryTrackCard, "pointercancel", (event) => {
-  finishSwipePointer(event, true);
-});
-
-bind(window, "pointerup", (event) => {
-  finishSwipePointer(event);
-});
-
-bind(window, "pointercancel", (event) => {
-  finishSwipePointer(event, true);
-});
+// Capture before another control can stop propagation outside the sleeve.
+// The first release clears ownership synchronously, so the compatibility
+// mouseup can only finish a mouse gesture whose pointerup was missed.
+window.addEventListener("pointerup", event => finishSwipePointer(event), true);
+window.addEventListener("pointercancel", event => finishSwipePointer(event, true), true);
+window.addEventListener("mouseup", event => {
+  const state = swipeDragState;
+  if (!state?.webMouse || event.button !== 0) return;
+  finishSwipePointer({
+    type: "pointerup", pointerId: state.pointerId, clientX: event.clientX, clientY: event.clientY
+  });
+}, true);
+window.addEventListener("mouseout", event => {
+  if (swipeDragState?.webMouse && !event.relatedTarget) finishSwipePointer(null, true);
+}, true);
 
 for (const card of [topSwipeCard, swipeTrackCard, primaryTrackCard].filter(Boolean)) {
   bind(card, "lostpointercapture", event => finishSwipePointer(event, true));

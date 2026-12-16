@@ -324,6 +324,7 @@ function createPreviewHarness() {
     audioEnabled: false,
     audioUnavailable: false,
     audioVolume: 0.35,
+    appliedPreviewVolume: null,
     setAudioEnabled(enabled) { context.audioEnabled = enabled; },
     primeAudioFromUserGesture() {},
     trackPreview: audio

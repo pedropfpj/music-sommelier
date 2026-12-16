@@ -22,7 +22,8 @@
     djs: ["M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z", "M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM6 9l2 1m8 4 2 1"],
     news: ["M5 3h14v18H5zM8 7h8M8 11h3M8 15h8M8 18h8M14 10h2v3h-2z"],
     profile: ["M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM4 21v-2a8 8 0 0 1 16 0v2"],
-    volume: ["M3 9v6h4l5 4V5L7 9H3ZM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"],
+    speaker: ["M3 9v6h4l5 4V5L7 9H3Z", "M16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14", "m16 10 5 5m0-5-5 5"],
+    volume: ["M3 7h3m5 0h10M3 17h10m5 0h3", "M11 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0ZM18 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z"],
     arrow: ["M5 19 19 5M5 5h14v14"]
   };
   function navIcon(name) {
@@ -64,7 +65,10 @@
       if (el) el.textContent = text;
     }
     const volume = doc.querySelector(".web-volume-menu > summary");
-    if (volume) volume.setAttribute("aria-label", doc.getElementById("audioVolumeLabel")?.textContent || "Volume");
+    if (volume) {
+      volume.title = ({ pt: "Ajustar volume", en: "Adjust volume", es: "Ajustar volumen" })[lang] || "Volume";
+      volume.setAttribute("aria-label", volume.title);
+    }
     refreshHome();
   }
   function refreshHome() {
@@ -208,6 +212,7 @@
     hero.insertBefore(nav, actions || null);
     const volumeControl = doc.getElementById("audioVolumeControl");
     if (actions && volumeControl) {
+      doc.querySelector("#audioToggleBtn .audio-toggle-bars")?.replaceWith(navIcon("speaker"));
       const menu = doc.createElement("details");
       menu.className = "web-volume-menu";
       const summary = doc.createElement("summary");
