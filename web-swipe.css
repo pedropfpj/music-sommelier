@@ -1,3 +1,10 @@
+/* Only the sleeve moves. Keep its coordinates out of the inherited
+   styles of the artwork, text and controls on every pointer move. */
+@property --swipe-x { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --swipe-y { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --swipe-rotate { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@property --swipe-scale { syntax: "<number>"; inherits: false; initial-value: 1; }
+
 /* Real card gestures. Decorative exits never own audio or feedback state. */
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card {
   /* The sleeve owns one-finger discovery gestures. The surrounding page

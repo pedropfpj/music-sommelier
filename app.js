@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261216swipe32";
+const SONIC_APP_BUILD_ID = "20261216swipe33";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10055,6 +10055,7 @@ const discoverRockShortcuts = document.getElementById("discoverRockShortcuts");
 const discoverStyleShortcuts = document.getElementById("discoverStyleShortcuts");
 const discoverStyleBrowse = document.getElementById("discoverStyleBrowse");
 const discoverShortcutOptions = new Map();
+let discoverShortcutState = null;
 const discoverShortcutGroupLabels = new Map();
 const adminAnalyticsTabBtn = document.getElementById("adminAnalyticsTabBtn");
 const adminAnalyticsPanel = document.getElementById("adminAnalyticsPanel");
@@ -11340,6 +11341,7 @@ let currentLanguage = DEFAULT_LANGUAGE;
 let premiumPromoStorageScope = "";
 let premiumPromoCollapsedMemory = false;
 let progressStorageReady = false;
+let pendingSwipeProgress = null;
 let spiritStoryPreparedAsset = null;
 let spiritStoryPreparedKey = "";
 let spiritStoryPreparePromise = null;
@@ -21117,6 +21119,7 @@ function resetTrackPreviewElement(audioEl, deferEmptyLoad = false) {
   } catch (_err) {
     // ignore preview reset failures
   } finally {
+    if (audioEl === trackPreview && audioEl.preload === "auto") audioEl.preload = "none";
     delete audioEl.dataset.previewTrackKey;
     delete audioEl.dataset.previewRenderToken;
     delete audioEl.dataset.previewRetryPosition;
@@ -21132,7 +21135,7 @@ function createTrackPreviewProbeElement() {
   return probe;
 }
 
-function commitTrackPreviewSource(track, previewUrl = "", renderToken = 0, stoppedGeneration) {
+function commitTrackPreviewSource(track, previewUrl = "", renderToken = 0, stoppedGeneration, startOnSwipe = false) {
   if (!trackPreview || !track || !previewUrl) return false;
   if (track.source === AUTHORIZED_PREVIEW_SOURCE && authorizedPreviewUrl(track) !== previewUrl) return false;
   if (isReviewedCatalogSource(track.source) && !previewCandidatesForTrack(track).includes(normalizePreviewUrl(previewUrl))) return false;
@@ -21152,6 +21155,9 @@ function commitTrackPreviewSource(track, previewUrl = "", renderToken = 0, stopp
     activePlayback?.generation === playbackGeneration && activePlayback.type === "none" && activePlayback.state === "stopped" &&
     trackPreview.paused && !trackPreview.hasAttribute("src") && !trackPreview.srcObject && !trackPreview.querySelector?.("source");
   if (!alreadyReset) resetTrackPreviewElement(trackPreview);
+  // iOS may postpone loading until play() when preload is "none". Start
+  // the exact verified source during the incoming sleeve's first paint.
+  if (alreadyReset && startOnSwipe) trackPreview.preload = "auto";
   trackPreview.dataset.previewTrackKey = trackKey;
   trackPreview.dataset.previewRenderToken = String(renderToken);
   trackPreview.src = previewUrl;
@@ -21897,8 +21903,8 @@ function artistCreditComponents(nameLike = "") {
     const parts = credit.split(/\s*&\s*|\s+and\s+/i);
     const result = [];
     for (let index = 0; index < parts.length; index++) {
-      const joint = canonicalArtistIdentity(parts.slice(index, index + 2).join(" & "));
-      if (index + 1 < parts.length && jointName.test(joint)) {
+      const joint = index + 1 < parts.length && canonicalArtistIdentity(parts[index] + " & " + parts[index + 1]);
+      if (joint && jointName.test(joint)) {
         result.push(joint); index++;
       } else result.push(canonicalArtistIdentity(parts[index]));
     }
@@ -21968,15 +21974,21 @@ function artistsShareIdentity(firstArtist = "", secondArtist = "") {
 }
 
 function sanitizeRecentPresentedArtists(values = []) {
-  const sanitized = [];
-  (Array.isArray(values) ? values : []).forEach((artistLike) => {
-    const artist = String(artistLike || "").trim();
-    if (!artist) return;
-    const duplicateIndex = sanitized.findIndex((knownArtist) => artistsShareIdentity(knownArtist, artist));
-    if (duplicateIndex >= 0) sanitized.splice(duplicateIndex, 1);
-    sanitized.push(artist);
-  });
-  return sanitized.slice(-RECENT_PRESENTED_ARTIST_LIMIT);
+  // A collaboration can overlap more than one prior credit. Keep the
+  // original first-match policy, but parse each credit just once.
+  const recent = [];
+  for (const value of Array.isArray(values) ? values : []) {
+    const artist = String(value || "").trim();
+    if (!artist) continue;
+    const keys = artistMatchingKeys(artist);
+    const duplicate = recent.findIndex(entry => {
+      for (const key of keys) if (entry.keys.has(key)) return true;
+      return false;
+    });
+    if (duplicate >= 0) recent.splice(duplicate, 1);
+    recent.push({ artist, keys });
+  }
+  return recent.slice(-RECENT_PRESENTED_ARTIST_LIMIT).map(entry => entry.artist);
 }
 
 function rememberRecentlyPresentedArtist(artistName = "") {
@@ -22661,18 +22673,26 @@ function tempoAffinityExactBpm(track) {
   return bpm;
 }
 
-function recentTempoAffinityScore(track) {
+function recentTempoAffinityScore(track, temposByStyle = null) {
   const bpm = tempoAffinityExactBpm(track);
   if (!bpm) return 0;
-  const recent = likedTrackHistory
-    .filter(entry => entry.style === track.style && tempoAffinityExactBpm(entry) > 0)
-    .slice(0, 8);
+  let recent = temposByStyle?.get(track.style);
+  if (!recent) {
+    recent = [];
+    for (const entry of likedTrackHistory) {
+      if (entry.style !== track.style) continue;
+      const exact = tempoAffinityExactBpm(entry);
+      if (exact > 0) recent.push(exact);
+      if (recent.length === 8) break;
+    }
+    temposByStyle?.set(track.style, recent);
+  }
   if (recent.length < 2) return 0;
   let totalWeight = 0;
   let affinity = 0;
-  recent.forEach((entry, index) => {
+  recent.forEach((tempo, index) => {
     const weight = 1 / (1 + index * 0.2);
-    affinity += Math.max(0, 1 - Math.abs(bpm - tempoAffinityExactBpm(entry)) / 6) * weight;
+    affinity += Math.max(0, 1 - Math.abs(bpm - tempo) / 6) * weight;
     totalWeight += weight;
   });
   // Exact tempo is a bounded tie-breaker within the same subgenre. It never
@@ -22680,7 +22700,7 @@ function recentTempoAffinityScore(track) {
   return affinity / totalWeight * Math.min(2, recent.length * 0.5);
 }
 
-function getAdaptiveScore(track) {
+function getAdaptiveScore(track, temposByStyle = null) {
   const styleKey = normalize(track.style);
   const artistKeys = artistMatchingKeys(track.artist);
   const energyKey = normalize(track.energy);
@@ -22701,7 +22721,7 @@ function getAdaptiveScore(track) {
     artistDislike * 2 +
     (adaptiveModel.dislikedEnergies.get(energyKey) || 0) * 0.9;
 
-  return (like - dislike) * adaptiveLearningMultiplier() + recentTempoAffinityScore(track);
+  return (like - dislike) * adaptiveLearningMultiplier() + recentTempoAffinityScore(track, temposByStyle);
 }
 
 function registerTrackPreferenceSignal(track, delta = 0) {
@@ -26659,6 +26679,9 @@ function clearDiscoverGenreSearch({ focus = false } = {}) {
 }
 
 function updateDiscoverStyleShortcuts(selectedStyle, busy) {
+  if (discoverShortcutState?.style === selectedStyle && discoverShortcutState?.busy === busy &&
+      discoverShortcutState?.size === discoverShortcutOptions.size) return;
+  discoverShortcutState = { style: selectedStyle, busy, size: discoverShortcutOptions.size };
   for (const [option, button] of discoverShortcutOptions) {
     const pressed = String(option.value === selectedStyle);
     if (button.getAttribute("aria-pressed") !== pressed) button.setAttribute("aria-pressed", pressed);
@@ -26687,6 +26710,7 @@ async function handleDiscoverStyleShortcut(event) {
 }
 
 function mountDiscoverStyleShortcuts() {
+  discoverShortcutState = null;
   const available = new Map(Array.from(styleEl.options).filter(option => option.value).map(option => [option.value, option]));
   const appendShortcut = (style, target) => {
     const option = available.get(style);
@@ -32545,6 +32569,7 @@ function startNativeReviewMilestones() {
 function trackRecommendationEvent(eventName = "", track = null, prefs = {}, extra = {}) {
   if (!track) return;
   recordNativeReviewMilestone(eventName, track);
+  if (!analyticsCollectionAllowed()) return;
   if (eventName === "preview_played") trackBetaEventOnce("first_preview_played", "first_preview_played", recommendationBetaPayload(track, prefs, extra), { source: "activation" });
   trackBetaEvent(eventName, recommendationBetaPayload(track, prefs, extra), {
     source: extra.source || "recommendation"
@@ -34029,10 +34054,7 @@ function renderDailyLikeQuota() {
 }
 
 function consumeDailyLike() {
-  if (!DAILY_LIKE_LIMIT_ENABLED) {
-    renderDailyLikeQuota();
-    return true;
-  }
+  if (!DAILY_LIKE_LIMIT_ENABLED) return true;
   const state = readDailyLikeState();
   if (state.count >= DAILY_LIKE_LIMIT) {
     const message = dailyLikeLimitMessage();
@@ -34412,6 +34434,7 @@ function resetSessionUiState() {
 }
 
 function activateUserSession(session) {
+  flushSwipeProgress();
   const normalizedSession = normalizeUserSession(session);
   if (isOnlineSocialMode(normalizedSession.mode)) {
     capturePendingLocalLibraryTransfer();
@@ -38573,7 +38596,25 @@ function buildProgressSnapshot() {
   };
 }
 
+function flushSwipeProgress() {
+  const pending = pendingSwipeProgress;
+  if (!pending) return;
+  pendingSwipeProgress = null;
+  if (recommendationSessionIsCurrent(pending.session) && currentAuthUser === pending.user) saveProgress();
+}
+
+function scheduleSwipeProgress() {
+  if (!progressStorageReady || pendingSwipeProgress) return;
+  const pending = { session: recommendationSessionGeneration, user: currentAuthUser };
+  pendingSwipeProgress = pending;
+  scheduleSwipeUiUpdate(() => {
+    if (pendingSwipeProgress === pending) flushSwipeProgress();
+  });
+}
+
 function saveProgress() {
+  // A feedback or explicit save already includes the latest delivery.
+  pendingSwipeProgress = null;
   if (!progressStorageReady) return;
   const progressKey = storageKeyForSession(PROGRESS_STORAGE_KEY);
   if (!progressKey) {
@@ -42959,6 +43000,8 @@ async function attemptRenderedPreviewAutoplay(track, {
 
   setPreviewPrimaryPlaybackState("loading");
   updateDirectPreviewStatus("previewStarting");
+  const playbackAttempt = startTrackPreviewPlayback(trackPreview, { automatic: true, stoppedGeneration });
+  const attemptGeneration = playbackGeneration;
   try {
     trackRecommendationEvent("preview_play_attempted", track, lastPrefs || {}, {
       source: "audio_preview_autoplay",
@@ -42967,8 +43010,6 @@ async function attemptRenderedPreviewAutoplay(track, {
     });
   } catch (_err) {}
 
-  const playbackAttempt = startTrackPreviewPlayback(trackPreview, { automatic: true, stoppedGeneration });
-  const attemptGeneration = playbackGeneration;
   const isStillCurrentAttempt = () => isStillCurrentTrack() && attemptGeneration === playbackGeneration;
   try {
     const playback = await playbackAttempt;
@@ -58074,8 +58115,8 @@ function preparedSwipeAllowed(track, prefs, source, constraints) {
     (Boolean(prefs.style) || trackMatchesRequestedSubgenreEvidence(track, { ...prefs, style: track.style }));
 }
 
-function preparedSwipeScore(track, prefs, reaction = 0) {
-  return getAdaptiveScore(track) + personalTasteScore(track, prefs) + reaction +
+function preparedSwipeScore(track, prefs, reaction = 0, temposByStyle = null) {
+  return getAdaptiveScore(track, temposByStyle) + personalTasteScore(track, prefs) + reaction +
     (prewarmedSwipeTrackKeys.has(recommendationTrackKey(track)) ? 1 : 0) - recentLabelDiversityPenalty(track, prefs) * 0.25;
 }
 
@@ -58180,6 +58221,9 @@ function pickPreparedSwipeTrack(source, positive, feedbackReason, avoidArtistNam
   // score order. Usually only one track needs the expensive source, credit
   // and history checks. Never reorder the deck or commit a prediction.
   const ranked = [];
+  // Scope tempo reuse to this synchronous vote. The very next like
+  // must influence all candidates, including ones already warmed.
+  const temposByStyle = new Map();
   let cursor = 0;
   while (cursor < preparedSwipeTracks.length && ranked.length < 8) {
     const track = preparedSwipeTracks[cursor++];
@@ -58187,7 +58231,7 @@ function pickPreparedSwipeTrack(source, positive, feedbackReason, avoidArtistNam
     if (explore && familyOf(track.style) === familyOf(source.style)) continue;
     const sameStyle = track.style === source.style;
     const reaction = positive ? (sameStyle ? 8 : 0) : feedbackReason === "taste_mismatch" && sameStyle ? -4 : 0;
-    ranked.push({ track, score: preparedSwipeScore(track, prefs, reaction) });
+    ranked.push({ track, score: preparedSwipeScore(track, prefs, reaction, temposByStyle) });
   }
   ranked.sort((a, b) => b.score - a.score);
   const eligible = track => preparedSwipeAllowed(track, prefs, source, constraints);
@@ -58273,24 +58317,26 @@ function registerRecommendationDelivery(track, prefs) {
   if (!track || !prefs || !isTrackEligibleForRecommendation(track)) return;
   schedulePreparedSwipeDeck();
   if (!swipeFeedbackBusy) pendingSwipeAdvance = null;
-  const decisionDiagnostics = recommendationDecisionDiagnostics(track, prefs);
+  const decisionDiagnostics = analyticsCollectionAllowed() ? recommendationDecisionDiagnostics(track, prefs) : null;
   recordDailyMusicAction(track, "discovery");
   // Persist once, with both the recording identity and the updated history.
   markRecommendationPresented(track, { persist: false });
   rememberAnonymousExposure(track);
   rememberAnonymousOpeningTrack(track);
   registerSwipeStyleExposure(track.style);
-  trackRecommendationEvent("discovery_started", track, prefs, {
-    source: "recommendation_delivery",
-    ...decisionDiagnostics
-  });
-  trackRecommendationEvent("recommendation_generated", track, prefs, {
-    source: "recommendation_delivery",
-    ...decisionDiagnostics
-  });
-  trackBetaEventOnce("first_recommendation", "first_recommendation", recommendationBetaPayload(track, prefs, {
-    source: "recommendation_delivery"
-  }), { source: "activation" });
+  if (decisionDiagnostics) {
+    trackRecommendationEvent("discovery_started", track, prefs, {
+      source: "recommendation_delivery",
+      ...decisionDiagnostics
+    });
+    trackRecommendationEvent("recommendation_generated", track, prefs, {
+      source: "recommendation_delivery",
+      ...decisionDiagnostics
+    });
+    trackBetaEventOnce("first_recommendation", "first_recommendation", recommendationBetaPayload(track, prefs, {
+      source: "recommendation_delivery"
+    }), { source: "activation" });
+  }
   const trackKey = `${track.artist}::${track.song}`;
   registerGlobalRecommendation(trackKey);
   if (prefs.style && track?.style === prefs.style) {
@@ -58306,7 +58352,10 @@ function registerRecommendationDelivery(track, prefs) {
     registerRecentTrack(prefs.style, trackKey, stylePoolSize);
     registerServedArtist(prefs.style, track.artist, styleArtistPoolSize || stylePoolSize);
   }
-  saveProgress();
+  // Seen recordings, artists and anonymous exposure are already current.
+  // Keep the full profile snapshot off the gesture and media startup path.
+  if (swipeFeedbackBusy && isWebVisualRefreshEnabled()) scheduleSwipeProgress();
+  else saveProgress();
 }
 
 function supportsTrackInsightApi() {
@@ -58896,7 +58945,7 @@ function releaseSwipePointerState() {
   try { state.element.releasePointerCapture?.(state.pointerId); } catch (_) {}
 }
 
-function animateSwipeAfterPaint(element, frames, options, stepWithPaint = false, startImmediately = false) {
+function animateSwipeAfterPaint(element, frames, options, clock = "auto") {
   const motion = element.animate(frames, options);
   let settled = false;
   let started = false;
@@ -58940,7 +58989,7 @@ function animateSwipeAfterPaint(element, frames, options, stepWithPaint = false,
     window.clearTimeout(startTimer);
     try { window.cancelAnimationFrame?.(firstFrame); } catch (_) {}
     const delay = performance.now() - queuedAt;
-    if (options.duration > 0 && delay >= 48) {
+    if (clock !== "compositor" && options.duration > 0 && delay >= 48) {
       // The 64ms timer can beat the first frame on a saturated device.
       // Starting the compositor then could consume the whole exit offscreen.
       // Keep this effect paced by paints, with the same absolute deadline.
@@ -58961,16 +59010,20 @@ function animateSwipeAfterPaint(element, frames, options, stepWithPaint = false,
   // The incoming sleeve has no held drag position to preserve. Let its
   // compositor clock run through an audio source change instead of pausing
   // and rewinding on a potentially late main-thread callback.
-  if (startImmediately) return motion;
+  if (clock === "immediate") return motion;
   if (window.requestAnimationFrame) {
     try {
       motion.pause();
       motion.currentTime = 0;
-      if (stepWithPaint) {
+      if (clock === "frames") {
         firstFrame = window.requestAnimationFrame(paint);
         return motion;
       }
-      startTimer = window.setTimeout(start, 64);
+      // On a mouse drag, only a real first paint should start the three
+      // transform/opacity effects. A timer that wins before that paint
+      // would spend the exit offscreen. Once started, WebKit can run the
+      // effects even if the media process delays the next JS callback.
+      if (clock !== "compositor") startTimer = window.setTimeout(start, 64);
       // The release handler has yielded. Rewind on this paint, without
       // holding the sleeve still for another refresh interval.
       firstFrame = window.requestAnimationFrame(start);
@@ -58991,11 +59044,11 @@ function animateTopSwipeEntry(track) {
     // paint. Otherwise a busy release task can consume the entire entry
     // while the outgoing sleeve is still at its held position. The direct
     // touch glide and first card have no clone and can start immediately.
-    const alignWithExit = swipeVisualGhosts.size > 0;
+    const clock = swipeVisualGhosts.size ? swipeVisualGhosts.values().next().value.clock : "immediate";
     motion = animateSwipeAfterPaint(topSwipeCard, [
       { transform: "translateY(3px) scale(.995)", opacity: 0.68 },
       { transform: "translateY(0) scale(1)", opacity: 1 }
-    ], { duration: 96, easing: "cubic-bezier(.2,.72,.3,1)", fill: "backwards" }, false, !alignWithExit);
+    ], { duration: 96, easing: "cubic-bezier(.2,.72,.3,1)", fill: "backwards" }, clock);
   } catch (_) { return; }
   swipeVisualMotions.set(topSwipeCard, motion);
   swipeMotionFinished(motion).then(() => {
@@ -59047,8 +59100,9 @@ function animateTopSwipeExit(direction, speed = 0, gesture = null) {
   // A mouse drag only transforms the sleeve. Its layout box stays where
   // it was at pointerdown. Avoid flushing layout after the last pointermove.
   const box = gesture?.exitBox;
-  const held = box?.host?.isConnected && box.parent === element.parentElement &&
-    box.viewportWidth === window.innerWidth && box.viewportHeight === window.innerHeight ? box : null;
+  // finishSwipePointer already validated the viewport before the commit
+  // styles changed. Reading innerWidth here can flush all pending layout.
+  const held = box?.host?.isConnected && box.parent === element.parentElement ? box : null;
   const host = held?.host || element.offsetParent || element.parentElement;
   if (!host) return true;
   const { offsetLeft, offsetTop, offsetWidth, offsetHeight } = held || element;
@@ -59088,6 +59142,7 @@ function animateTopSwipeExit(direction, speed = 0, gesture = null) {
   const heldY = positioned ? parseFloat(element.style.getPropertyValue("--swipe-y")) || 0 : 0;
   const originX = offsetLeft - heldX;
   const originY = offsetTop - heldY;
+  const clock = !positioned && gesture?.pointerType === "mouse" ? "compositor" : "auto";
   let animation;
   try {
     // Continue in the same coordinate system as the drag. Only the outgoing
@@ -59101,13 +59156,13 @@ function animateTopSwipeExit(direction, speed = 0, gesture = null) {
       { transform: `translateX(${sign * Math.max(offsetWidth + 64, 320)}px) rotate(${sign * 7}deg) scale(.98)`, opacity: 0 }
     ];
     animation = animateSwipeAfterPaint(ghost, exitFrames,
-      { duration: Math.round(138 - 16 * speed), easing: "cubic-bezier(.22,.24,.46,1)", fill: "both" }, positioned);
+      { duration: Math.round(138 - 16 * speed), easing: "cubic-bezier(.22,.24,.46,1)", fill: "both" }, positioned ? "frames" : clock);
   } catch (error) {
     // A node appended before WAAPI rejects is not yet in the cleanup registry.
     ghost.remove();
     throw error;
   }
-  const context = { node: ghost, animation };
+  const context = { node: ghost, animation, clock };
   swipeVisualGhosts.add(context);
   swipeMotionFinished(animation).then(() => removeSwipeVisualGhost(context));
   const reaction = document.createElement("span");
@@ -59126,13 +59181,13 @@ function animateTopSwipeExit(direction, speed = 0, gesture = null) {
       { opacity: 0, transform: "translate(-50%,-35%) scale(.7)" },
       { opacity: 1, transform: "translate(-50%,-50%) scale(1)", offset: 0.35 },
       { opacity: 0, transform: "translate(-50%,-70%) scale(.94)" }
-    ], { duration: 196, easing: "ease-out" });
+    ], { duration: 196, easing: "ease-out" }, clock);
   } catch (error) {
     reaction.remove(); removeSwipeVisualGhost(context);
     finishSwipeVisualMotion(animation);
     throw error;
   }
-  const rewardContext = { node: reaction, animation: reward };
+  const rewardContext = { node: reaction, animation: reward, clock };
   swipeVisualGhosts.add(rewardContext);
   swipeMotionFinished(reward).then(() => removeSwipeVisualGhost(rewardContext));
   return true;
@@ -61309,16 +61364,14 @@ function showSwipeGlideReaction(element, direction, gesture) {
 // Only a playing, unlocked preview may switch sources after the release
 // task. Paused players and buttons keep the original user activation.
 function glidePlayingSwipe(element, direction, gesture) {
-  if (!gesture || element !== topSwipeCard || !isWebVisualRefreshEnabled() ||
+  // Desktop Safari needs synchronous play(). Skip all media-process
+  // queries for a mouse release, which can never use a touch glide.
+  if (!gesture || gesture.pointerType === "mouse" || element !== topSwipeCard || !isWebVisualRefreshEnabled() ||
       !window.requestAnimationFrame || window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches ||
       !trackPreview || trackPreview.paused || trackPreview.ended || trackPreview.error ||
       !activePlaybackMatches({ type: "preview", player: trackPreview }) ||
       !trackPreviewElementMatchesTrack(currentRecommendation) || !previewAutoplayRequested()) return null;
 
-  // Desktop Safari can deny play() after a frame + timer, even if the
-  // previous recording was playing. Keep mouse releases on the same
-  // synchronous path as a button, with an independent outgoing ghost.
-  if (gesture.pointerType === "mouse") return null;
   const speed = Math.min(1, (gesture.releaseVelocity || 0) / 1.8);
   const positioned = element.classList.contains("is-positioned-swipe");
   if (positioned) clearSwipeVisualGhosts();
@@ -61390,7 +61443,8 @@ function playSwipeReaction(type, generation) {
   const started = performance.now();
   window.requestAnimationFrame(() => window.setTimeout(() => {
     if (currentRecommendation !== track || !recommendationSessionIsCurrent(generation) ||
-        document.hidden || currentActiveAppTabName() !== "discover" || performance.now() - started > 160) return;
+        document.hidden || currentActiveAppTabName() !== "discover" || performance.now() - started > 160 ||
+        (performance.now() - started > 48 && swipePreviewStarting())) return;
     runSwipeFeedbackUiEffect(() => playUiSfx(type));
   }, 0));
 }
@@ -61662,8 +61716,10 @@ function finishSwipePointer(event, canceled = false) {
       }
       return;
     }
-    if (event && (event.clientY < 0 || event.clientY >= window.innerHeight)) canceled = true;
-    if (event && (event.clientX < 0 || event.clientX >= window.innerWidth)) {
+    const width = window.innerWidth, height = window.innerHeight;
+    if (state.exitBox && (state.exitBox.viewportWidth !== width || state.exitBox.viewportHeight !== height)) state.exitBox = null;
+    if (event && (event.clientY < 0 || event.clientY >= height)) canceled = true;
+    if (event && (event.clientX < 0 || event.clientX >= width)) {
       // WebKit can deliver a captured pointerup beyond the left edge of a
       // narrow window. Only finish an already confirmed outward drag.
       const outward = event.clientX < 0 ? -1 : 1;
@@ -62130,15 +62186,15 @@ async function renderPreview(track, options = {}) {
     // Discovery continues only with the selected recording's prepared direct
     // source. Commit and start it before any async metadata, probe or embed work.
     const preview = automaticDiscoveryPlaybackSource(track);
+    const shouldAutoplay = autoplayStillRequested();
     if (!preview || currentRecommendation !== track ||
-        !commitTrackPreviewSource(track, preview, renderToken, stoppedGeneration)) {
+        !commitTrackPreviewSource(track, preview, renderToken, stoppedGeneration, stoppedForSwipe && shouldAutoplay)) {
       showAutomaticDiscoveryPreviewFailure(track);
       return false;
     }
     trackPreview.classList.remove("hidden");
     previewPlayBtn?.classList.remove("hidden");
     listeningPrompt.classList.remove("hidden");
-    const shouldAutoplay = autoplayStillRequested();
     // Let the current recording win the connection and decoder first.
     // Never starve deferred work if the media server stalls.
     swipePreviewPriorityUntil = shouldAutoplay && isWebVisualRefreshEnabled() ? performance.now() + 1200 : 0;
@@ -72759,10 +72815,10 @@ bind(window, "keydown", event => {
 });
 bind(window, "blur", () => { finishSwipePointer(null, true); clearSwipeVisuals(); });
 bind(document, "visibilitychange", () => {
-  if (document.hidden) { finishSwipePointer(null, true); clearSwipeVisuals(); }
+  if (document.hidden) { finishSwipePointer(null, true); clearSwipeVisuals(); flushSwipeProgress(); }
   else if (preparedSwipeJob?.suspended) schedulePreparedSwipeDeck();
 });
-bind(window, "pagehide", () => { finishSwipePointer(null, true); clearSwipeVisuals(); });
+bind(window, "pagehide", () => { finishSwipePointer(null, true); clearSwipeVisuals(); flushSwipeProgress(); });
 bind(window, "sonic:online-session-changed", () => {
   finishSwipePointer(null, true);
   clearSwipeVisuals();

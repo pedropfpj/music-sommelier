@@ -379,4 +379,54 @@ for (const superseded of [false, true]) {
   assert.equal(lookups.length, 0, "Known regions and catalog placeholders must not enumerate country codes");
   cases++;
 }
+{
+  const { c } = context();
+  c.trackPreview = { get paused() { throw Error("Mouse must not query touch glide eligibility"); } };
+  assert.equal(c.glidePlayingSwipe(c.topSwipeCard, "like", { pointerType: "mouse" }), null);
+  cases++;
+}
+{
+  const { c } = context();
+  const jobs = [], writes = [];
+  c.scheduleSwipeUiUpdate = job => jobs.push(job);
+  c.progressStorageReady = true;
+  c.saveProgress = () => writes.push(c.currentAuthUser);
+  const initial = c.currentAuthUser;
+  c.scheduleSwipeProgress();
+  c.scheduleSwipeProgress();
+  assert.equal(jobs.length, 1);
+  assert.equal(writes.length, 0);
+  c.flushSwipeProgress();
+  assert.deepEqual(writes, [initial]);
+  c.scheduleSwipeProgress();
+  jobs.shift()();
+  assert.equal(writes.length, 1, "Previous idle callback cannot flush a later vote");
+  c.recommendationSessionGeneration++;
+  jobs.shift()();
+  assert.equal(writes.length, 1, "An obsolete vote cannot save in another session");
+  c.scheduleSwipeProgress();
+  c.currentAuthUser = { mode: "login", username: "other" };
+  jobs.shift()();
+  assert.equal(writes.length, 1, "The account must also match");
+  c.scheduleSwipeProgress();
+  jobs.shift()();
+  assert.equal(writes.length, 2);
+  cases++;
+}
+{
+  const { c } = context();
+  let reads = 0;
+  const states = new Map();
+  c.discoverShortcutOptions = new Map([[{ value: "house" }, {
+    getAttribute(k) { reads++; return states.get(k); },
+    setAttribute(k, v) { states.set(k, v); }
+  }]]);
+  c.updateDiscoverStyleShortcuts("house", false);
+  c.updateDiscoverStyleShortcuts("house", false);
+  assert.equal(reads, 2);
+  c.updateDiscoverStyleShortcuts("techno", true);
+  assert.equal(states.get("aria-pressed"), "false");
+  assert.equal(states.get("aria-disabled"), "true");
+  cases++;
+}
 console.log(`Swipe feedback liveness passed: ${cases} offline fault/race/ownership cases; no provider audio or network.`);

@@ -440,3 +440,33 @@ test("plain paths bypass expiry parsing but direct and encoded expirations remai
   assert.equal(c.normalizePreviewUrl(base + "?hdnea=foo%7Eexp%3D1000000000%7Ebar"), "");
   assert.equal(c.normalizePreviewUrl(base + "~exp=1000000000"), "");
 });
+
+test("compute recent tempo once per vote and use only eight valid recordings", () => {
+  const { c } = fixture();
+  const tempo = { style: "house", bpmExact: 124 };
+  const cache = new Map();
+  const invalid = { ...tempo, bpmExact: 999 };
+  const older = { ...tempo, get bpmExact() { assert.fail("Do not scan past eight valid tempos"); } };
+  c.likedTrackHistory = [invalid, ...Array(8).fill(tempo), older];
+  assert.equal(c.recentTempoAffinityScore(tempo, cache), 2);
+  c.likedTrackHistory = [older];
+  assert.equal(c.recentTempoAffinityScore(tempo, cache), 2);
+  c.likedTrackHistory = [tempo];
+  assert.equal(c.recentTempoAffinityScore(tempo, new Map()), 0);
+});
+
+test("credit deduplication preserves the first overlapping entry and parses each name once", () => {
+  const { c } = fixture();
+  const names = ["Sol", "Lua", "Sol feat. Lua", "Camo & Krooked", "Camo", "Lua"];
+  const reference = [];
+  for (const name of names) {
+    const first = reference.findIndex(item => c.artistsShareIdentity(item, name));
+    if (first !== -1) reference.splice(first, 1);
+    reference.push(name);
+  }
+  const keys = c.artistMatchingKeys;
+  let calls = 0;
+  c.artistMatchingKeys = name => { calls++; return keys(name); };
+  assert.deepEqual(Array.from(c.sanitizeRecentPresentedArtists(names)), reference);
+  assert.equal(calls, names.length);
+});

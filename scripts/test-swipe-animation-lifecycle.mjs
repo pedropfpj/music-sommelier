@@ -183,6 +183,7 @@ await test("mouse-release-does-not-flush-the-held-layout", async () => {
     Object.defineProperty(f.card, field, { get: noLayout });
   }
   f.c.window.getComputedStyle = noLayout;
+  for (const key of ["innerWidth", "innerHeight"]) Object.defineProperty(f.c.window, key, { get: noLayout });
   assert.equal(f.c.animateTopSwipeExit("like", 0, drag), true);
   const ghost = f.host.children.find(node => node.classList.contains("web-swipe-exit-ghost"));
   assert.ok(ghost.style.transform.includes("110px"));
@@ -206,6 +207,27 @@ await test("warm-exit-uses-the-current-gesture-without-cloning-on-release", asyn
   assert.ok(ghost.style.transform.includes("-115px"));
   f.c.clearSwipeVisuals();
   await flush();
+  clean(f);
+});
+for (const delay of [50, 499]) await test("mouse-compositor-after-real-paint-" + delay, async () => {
+  const f = setup(source, helpers, { nativeNeverSettles: true });
+  f.pointer.pointerType = "mouse"; f.begin(); f.move(-112);
+  f.c.animateTopSwipeExit("pass", 0, f.c.swipeDragState);
+  f.c.animateTopSwipeEntry(f.c.currentRecommendation);
+  assert.equal(f.animations.length, 3);
+  await f.advance(delay);
+  for (const a of f.animations) assert.equal(a.plays, 0, "No motion before the first paint");
+  await f.frame();
+  for (const a of f.animations) {
+    assert.equal(a.plays, 1);
+    assert.equal(a.currentTime, 0);
+    a.currentTime = 87;
+  }
+  assert.equal(f.frames.size, 0, "The compositor owns subsequent frames");
+  await f.advance(210); await f.frame();
+  for (const a of f.animations) assert.equal(a.currentTime, 87, "Do not rewind on the next callback");
+  await f.advance(900);
+  assert.deepEqual(f.host.children, [f.card]);
   clean(f);
 });
 await test("late-first-paint-preserves-fade-even-when-next-frame-is-stalled", async () => {

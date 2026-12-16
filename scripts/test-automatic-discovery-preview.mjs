@@ -106,6 +106,23 @@ await check('a prepared swipe starts exactly once between card commit and second
  assert.equal(await c.automaticDiscoveryPreviewAttempts.get(track),true);
  assert.equal(boundaries.commits.length,1);
 });
+await check('only a requested swipe preloads the exact clip on the visible player, then resets',async()=>{
+ for(const requested of [true,false]){
+  const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
+  c.isWebVisualRefreshEnabled=()=>true;
+  c.currentRecommendation=track;c.swipeFeedbackBusy=true;
+  c.playbackGeneration=7;c.activePlayback={type:'none',generation:7,state:'stopped'};
+  const audio=c.trackPreview,loads=[];
+  audio.hasAttribute=()=>Boolean(audio.src);audio.querySelector=()=>null;
+  audio.preload='none';audio.load=()=>loads.push([audio.preload,audio.src]);
+  const ok=await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true,stoppedGeneration:7,autoplay:requested});
+  assert.equal(ok,true);
+  assert.deepEqual(loads,[[requested?'auto':'none',track.previewUrl]]);
+  assert.equal(boundaries.direct.length,Number(requested));
+  c.resetTrackPreviewElement(audio);
+  assert.equal(audio.preload,'none');
+ }
+});
 await check('a playing iOS glide commits the recording before paint and only the current owner starts after it',async()=>{
  for(const variant of ['paint','no-frame','next-card','tab-hidden','new-source','other-player','session-ended']) {
   const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
