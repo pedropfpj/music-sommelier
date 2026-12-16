@@ -298,6 +298,8 @@ function createPreviewHarness() {
     playCalls: 0,
     pauseCalls: 0,
     getAttribute() { return this.src; },
+    hasAttribute(name) { return name === "src" && Boolean(this.source); },
+    querySelector() { return null; },
     addEventListener(type, listener) {
       if (!listeners.has(type)) listeners.set(type, new Set());
       listeners.get(type).add(listener);
@@ -305,7 +307,7 @@ function createPreviewHarness() {
     removeEventListener(type, listener) { listeners.get(type)?.delete(listener); },
     removeAttribute(name) { if (name === "src") this.source = ""; },
     load() { this.loadCalls += 1; },
-    pause() { this.pauseCalls += 1; },
+    pause() { this.pauseCalls += 1; this.paused = true; },
     play() {
       this.playCalls += 1;
       return new Promise((resolve, reject) => playResolvers.push({ resolve, reject }));
@@ -346,7 +348,9 @@ function createPreviewHarness() {
     ${extractFunction("prepareExplicitPreviewAudio")}
     ${extractFunction("resetTrackPreviewElement")}
     ${extractFunction("commitTrackPreviewSource")}
+    var stopCalls = 0;
     function stopAllActivePlayback({ preserve } = {}) {
+      stopCalls += 1;
       cancelDirectPreviewStartWatch();
       if (preserve !== "preview") resetTrackPreviewElement(trackPreview);
       playbackGeneration += 1;
@@ -402,6 +406,55 @@ async function testPreparedDirectSourceIsRetained() {
     assert.equal(audio.playCalls, 1);
     playResolvers[0].resolve();
     assert.equal((await attempt).ok, true);
+  }
+}
+
+function testSwipeSourceCommitGuards() {
+  for (const scenario of ["stopped", "stale", "other player", "playing", "src", "srcObject", "source child"]) {
+    const { context, audio } = createPreviewHarness();
+    const track = context.currentRecommendation;
+    const stopped = context.stopAllActivePlayback();
+    // Safari can retain the previous currentSrc after the stop removed src.
+    assert.equal(audio.src, "");
+    assert.ok(audio.currentSrc);
+    if (scenario === "other player") context.setActivePlayback({ type: "dj", generation: stopped, state: "playing" });
+    if (scenario === "playing") audio.paused = false;
+    if (scenario === "src") audio.src = "https://audio.example/pending.m4a";
+    if (scenario === "srcObject") audio.srcObject = {};
+    if (scenario === "source child") audio.querySelector = name => name === "source" ? {} : null;
+    const generation = scenario === "stale" ? stopped - 1 : stopped;
+    const loads = audio.loadCalls, pauses = audio.pauseCalls;
+    assert.equal(context.commitTrackPreviewSource(track, track.previewUrl, context.recommendationPreviewRenderToken, generation), true);
+    const resets = scenario === "stopped" ? 0 : 1;
+    assert.equal(audio.pauseCalls - pauses, resets, scenario);
+    assert.equal(audio.loadCalls - loads, resets + 1, scenario);
+    assert.equal(audio.src, track.previewUrl, scenario);
+  }
+}
+
+async function testSwipePlaybackStopReuse() {
+  for (const scenario of ["stopped", "stale", "other player", "wrong owner", "stale token", "manual", "retry"]) {
+    const { context, audio, playResolvers } = createPreviewHarness();
+    const track = context.currentRecommendation;
+    const stopped = context.stopAllActivePlayback();
+    assert.equal(context.commitTrackPreviewSource(track, track.previewUrl, context.recommendationPreviewRenderToken, stopped), true);
+    if (scenario === "other player") context.setActivePlayback({ type: "radio", generation: stopped, state: "playing" });
+    if (scenario === "wrong owner") audio.dataset.previewTrackKey = "previous::card";
+    if (scenario === "stale token") audio.dataset.previewRenderToken = "0";
+    const manual = scenario === "manual";
+    const attempt = context.startTrackPreviewPlayback(audio, {
+      automatic: !manual, userInitiated: manual,
+      stoppedGeneration: scenario === "retry" ? undefined : scenario === "stale" ? stopped - 1 : stopped
+    });
+    assert.equal(audio.playCalls, 1, scenario + ": play must start inside the gesture");
+    assert.equal(context.stopCalls, scenario === "stopped" ? 1 : 2, scenario);
+    assert.equal(context.playbackGeneration, stopped + 1, scenario);
+    assert.equal(context.activePlayback.generation, stopped + 1, scenario);
+    assert.equal(context.activePlayback.state, "loading", scenario);
+    assert.equal(audio.src, track.previewUrl, scenario);
+    assert.equal(audio.muted, !manual, scenario);
+    playResolvers[0].resolve();
+    assert.equal((await attempt).ok, true, scenario);
   }
 }
 
@@ -502,6 +555,8 @@ const tests = [
   ["automatic playback works and rapid requests stay singular", testAutomaticPlaybackAndRapidRequests],
   ["empty previews discard ownership without redundant loads", testEmptyPreviewReset],
   ["automatic playback keeps its prepared source and manual retries reload it", testPreparedDirectSourceIsRetained],
+  ["a stopped swipe player loads once unless another source or owner intervened", testSwipeSourceCommitGuards],
+  ["only a current automatic swipe can skip the global stop and still acquire a new generation", testSwipePlaybackStopReuse],
   ["late direct play success cannot pause the current recording", testLateDirectPlayCannotPauseNewPlayback],
   ["stale SoundCloud READY callback cannot restart playback", testStaleSoundCloudReadyCannotPlay]
 ];

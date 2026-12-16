@@ -101,7 +101,9 @@ html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost):not(
 html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost):not(.is-empty) :is(#topSwipeBpmChip,[data-swipe-part="topSwipeBpmChip"]) { flex: none; }
 html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) :is(#topSwipeStyleChip,[data-swipe-part="topSwipeStyleChip"])::before { display: none; }
 /* Playing marker lives beside the genre, leaving the entire recording visible. */
-html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost).is-preview-playing .swipe-track-signals::before {
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost).is-preview-playing .swipe-track-signals::before { opacity: 1; }
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost):not(.is-preview-playing) .swipe-track-signals::before { opacity: 0; }
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost) .swipe-track-signals::before {
   content: ""; width: 15px; height: 14px; flex: none; color: #64e0d5;
   background: linear-gradient(currentColor 0 0) left center/2px 46%,
     linear-gradient(currentColor 0 0) 33% center/2px 100%,

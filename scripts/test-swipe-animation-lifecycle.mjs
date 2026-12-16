@@ -172,6 +172,25 @@ await test("first-frame-starts-once-native-finish-detaches", async () => {
   a.resolveNative(); await flush(); assert.equal(done.settled, true); assert.equal(a.effect, null);
   await f.advance(1200); assert.equal(a.plays, 1); clean(f);
 });
+await test("mouse-release-does-not-flush-the-held-layout", async () => {
+  const f = setup();
+  f.pointer.pointerType = "mouse";
+  f.begin();
+  f.move(110);
+  const drag = f.c.swipeDragState;
+  const noLayout = () => { throw Error("Layout read on mouse release"); };
+  for (const field of ["offsetParent", "offsetLeft", "offsetTop", "offsetWidth", "offsetHeight"]) {
+    Object.defineProperty(f.card, field, { get: noLayout });
+  }
+  f.c.window.getComputedStyle = noLayout;
+  assert.equal(f.c.animateTopSwipeExit("like", 0, drag), true);
+  const ghost = f.host.children.find(node => node.classList.contains("web-swipe-exit-ghost"));
+  assert.ok(ghost.style.transform.includes("110px"));
+  assert.equal(ghost.style.width, "366px");
+  f.c.clearSwipeVisuals();
+  await flush();
+  clean(f);
+});
 await test("cloned-exit-and-incoming-card-start-on-the-same-paint", async () => {
   const f = setup();
   assert.equal(f.c.animateTopSwipeExit("pass"), true);

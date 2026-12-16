@@ -221,9 +221,10 @@ await check("mouse-edge-leap-uses-single-window-route-and-down-capture",async()=
 });
 // Exercise the actual capture-phase listeners with a mouse, including a
 // release retargeted to a different element and a missing pointerup.
-function desktopFixture() {
+function desktopFixture({ zeroButtons = false } = {}) {
   const f = setup("mouse");
   const { c, element, start } = f;
+  if (zeroButtons) start.buttons = 0;
   element.offsetWidth = 800; // The web layout includes a second text column.
   c.isWebVisualRefreshEnabled = () => true;
   Object.assign(c.window, {
@@ -253,6 +254,38 @@ function desktopFixture() {
   return { ...f, send, expire: () => [...timers.values()].forEach(fn => fn()) };
 }
 for (const sign of [-1, 1]) {
+  for (const destination of ["commit", "recenter", "reverse", "vertical", "cancel", "lost"]) {
+    await check("desktop-captured-zero-buttons-" + sign + "-" + destination, async () => {
+      const f = desktopFixture({ zeroButtons: true });
+      const move = (dx, dy = 0) => f.c.handleSwipePointerMove({
+        ...f.start, type: "pointermove", clientX: 200 + dx, clientY: 300 + dy, cancelable: true, preventDefault() {}
+      });
+      f.setNow(15);
+      move(0);
+      f.setNow(260);
+      f.expire();
+      if (destination === "vertical") move(2, 55);
+      move(sign * 100);
+      if (destination !== "vertical") {
+        assert.ok(f.element.classList.contains("is-ready"), "Keep tracking an owned primary drag across the old 120 ms guard");
+        assert.equal(f.c.selectionCalls, 0);
+      }
+      if (destination === "cancel") f.send("pointercancel", sign * 100);
+      if (destination === "lost") {
+        f.element.releasePointerCapture(7);
+        f.c.finishSwipePointer({ ...f.start, type: "lostpointercapture", target: f.element }, true);
+        move(sign * 140);
+        f.expire();
+      }
+      const end = destination === "recenter" ? 0 : destination === "reverse" ? -sign * 105 : sign * 105;
+      f.setNow(1250);
+      move(end);
+      f.send("pointerup", end);
+      f.send("mouseup", end);
+      await new Promise(resolve => setImmediate(resolve));
+      verifyResult(f, ["commit", "reverse"].includes(destination) ? end > 0 ? "like" : "pass" : "cancel");
+    });
+  }
   await check("desktop-label-and-outside-release-" + sign, async () => {
     const f = desktopFixture();
     f.move(sign * 63, 250);

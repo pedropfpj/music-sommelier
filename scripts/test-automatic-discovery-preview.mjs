@@ -62,22 +62,67 @@ await check('a formerly manual Bandcamp title can play its own verified Apple pr
  assert.equal(boundaries.direct[0].source,row.preview_url);
 });
 await check('only the synchronous web handoff reuses its own playback stop',async()=>{
- for (const variant of ['stopped','stale','other-player','other-src','retry']) {
+ for (const variant of ['stopped','stale','other-player','other-src','src-object','source-child','playing','retry','outside-swipe']) {
   const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
   c.currentRecommendation=track;
   c.isWebVisualRefreshEnabled=()=>true;
-  c.swipeFeedbackBusy=true;
+  c.swipeFeedbackBusy=variant!=='outside-swipe';
   c.playbackGeneration=7;
   c.activePlayback={type:variant==='other-player'?'dj':'none',generation:7,state:'stopped'};
-  c.trackPreview.paused=true;
+  c.trackPreview.paused=variant!=='playing';
   c.trackPreview.hasAttribute=()=>variant==='other-src';
+  c.trackPreview.srcObject=variant==='src-object'?{}:null;
+  c.trackPreview.querySelector=name=>name==='source'&&variant==='source-child'?{}:null;
   const stop=c.stopAllActivePlayback;
   let renders=0;
   c.stopAllActivePlayback=options=>{if(options?.reason==='render_preview')renders++;return stop(options);};
   const stoppedGeneration=variant==='retry'?undefined:variant==='stale'?6:7;
-  assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true,stoppedGeneration}),true,variant);
+  const attempt=c.renderPreview(track,{fast:true,requireAutomaticPlayback:true,stoppedGeneration});
+  assert.equal(boundaries.direct.length,1,variant+': autoplay must be requested before yielding the gesture');
+  assert.equal(await attempt,true,variant);
   assert.equal(renders,variant==='stopped'?0:1,variant);
   assert.equal(boundaries.direct.length,1,variant);
+  assert.equal(boundaries.commits.length,1,variant);
+  const expected=variant==='stopped'?7:undefined;
+  assert.equal(boundaries.commits[0][3],expected,variant+': commit must receive only a reusable stop');
+  assert.equal(boundaries.direct[0].options.stoppedGeneration,expected,variant+': play must receive only a reusable stop');
+  assert.equal(boundaries.direct[0].options.automatic,true,variant);
+ }
+});
+await check('a playing iOS glide commits the recording before paint and only the current owner starts after it',async()=>{
+ for(const variant of ['paint','no-frame','next-card','tab-hidden','new-source','other-player','session-ended']) {
+  const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
+  c.isWebVisualRefreshEnabled=()=>true;
+  c.swipeFeedbackBusy=true;
+  c.currentRecommendation=track;
+  c.playbackGeneration=7;
+  c.activePlayback={type:'none',generation:7,state:'stopped'};
+  c.trackPreview.hasAttribute=()=>false;
+  let paint, expire, delay;
+  c.window.requestAnimationFrame=fn=>{paint=fn;return 1;};
+  c.window.cancelAnimationFrame=noop;
+  c.window.setTimeout=(fn,ms)=>{expire=fn;delay=ms;return 2;};
+  const attempt=c.renderPreview(track,{fast:true,requireAutomaticPlayback:true,stoppedGeneration:7,afterTouchGlide:true});
+  assert.equal(boundaries.commits.length,1);
+  assert.equal(c.trackPreview.src,track.previewUrl);
+  assert.equal(boundaries.direct.length,0);
+  assert.ok(delay>0&&delay<100);
+  if(variant!=='no-frame'){
+   paint();
+   await Promise.resolve();
+   assert.equal(boundaries.direct.length,0);
+   assert.equal(delay,0);
+  }
+  if(variant==='next-card')c.currentRecommendation=null;
+  if(variant==='tab-hidden')c.previewAutoplayRequested=()=>false;
+  if(variant==='new-source')c.trackPreview.src='https://example.invalid/new';
+  if(variant==='other-player')c.activePlayback={type:'radio',generation:7,state:'playing'};
+  if(variant==='session-ended')c.recommendationSessionGeneration++;
+  expire();
+  const current=['paint','no-frame'].includes(variant);
+  assert.equal(await attempt,current||variant==='tab-hidden',variant);
+  paint();expire();
+  assert.equal(boundaries.direct.length,Number(current),variant);
  }
 });
 await check('real Bandcamp-only recording cannot satisfy automatic render by opening an iframe',async()=>{

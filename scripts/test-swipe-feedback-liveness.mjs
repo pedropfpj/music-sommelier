@@ -62,7 +62,7 @@ let cases = 0;
 for (const direction of ["like", "pass"]) {
   for (const scenario of ["playing", "flick", "composited", "composited-stalled", "paused", "unowned", "reduced", "stalled", "cancel", "replaced", "navigation"]) {
     const { c, buttons } = context();
-    let now = 0, frame, deadline, stops = 0, clones = 0;
+    let now = 0, frame, deadline, delay, stops = 0, clones = 0;
     const sign = direction === "like" ? 1 : -1, values = new Map();
     c.performance = { now: () => now };
     c.isWebVisualRefreshEnabled = () => true;
@@ -78,7 +78,7 @@ for (const direction of ["like", "pass"]) {
     c.window.matchMedia = () => ({ matches: scenario === "reduced" });
     c.window.requestAnimationFrame = fn => { frame = fn; return 1; };
     c.window.cancelAnimationFrame = () => { frame = null; };
-    c.window.setTimeout = fn => { deadline = fn; return 2; };
+    c.window.setTimeout = (fn, ms) => { deadline = fn; delay = ms; return 2; };
     c.window.clearTimeout = () => { deadline = null; };
     c.stopPlaybackForFeedbackTransition = () => { stops++; };
     const pending = c.completeSwipeFeedback(direction, c.topSwipeCard, { gesture: { dx: sign * 125, width: 366, releaseVelocity: scenario === "flick" ? 2 : 0 } });
@@ -114,9 +114,18 @@ for (const direction of ["like", "pass"]) {
       else {
         for (let i = 0; frame && i < 15; i++) {
           const last = x();
-          now += 16; frame();
+          // A browser consumes a frame request before calling its handler.
+          const paint = frame;
+          frame = null;
+          now += 16; paint();
           assert.ok(x() > last && x() - last < 30);
         }
+        assert.equal(frame, null);
+        await Promise.resolve();
+        assert.equal(stops, 0, "The final glide frame cannot synchronously switch players");
+        assert.equal(delay, 0, "Handoff uses the next task without an extra frame or fixed delay");
+        assert.equal(c.swipeVisualMotions.has(c.topSwipeCard), true);
+        deadline();
       }
       assert.equal(frame, null);
       assert.ok(now <= duration + 16, "Handoff cannot wait for an extra frame");

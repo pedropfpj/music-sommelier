@@ -92,6 +92,27 @@ test("first delivery can be prepared before lastPrefs, then resumed after a hidd
   assert.ok(pick());
 });
 
+test("release validates only until a playable winner and can use the reserves", () => {
+  const { c, source, prepare } = fixture();
+  prepare();
+  const order = Array.from(c.preparedSwipeTracks);
+  assert.ok(order.length > 8);
+  c.crossFamilyExplorationDue = () => false;
+  c.preparedSwipeScore = track => order.indexOf(track);
+  const check = c.preparedSwipeAllowed;
+  for (const blocked of [0, 2, 8, order.length]) {
+    const tested = [];
+    c.preparedSwipeAllowed = (track, ...args) => {
+      tested.push(track);
+      return tested.length > blocked && check(track, ...args);
+    };
+    const choice = c.pickPreparedSwipeTrack(source, true);
+    assert.equal(choice?.track, blocked < 8 ? order[7 - blocked] : order[blocked]);
+    assert.equal(tested.length, Math.min(order.length, blocked + 1));
+    assert.deepEqual(Array.from(c.preparedSwipeTracks), order);
+  }
+});
+
 test("four warm slots cover both votes without reordering the deck or committing a prediction", () => {
   const { c, source, sameStyle, prepare, warmed } = fixture();
   prepare();
