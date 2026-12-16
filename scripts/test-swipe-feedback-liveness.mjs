@@ -59,6 +59,33 @@ function released(c, buttons) {
   assert.equal(c.topSwipeCard.classList.contains("is-rejected"), false);
 }
 let cases = 0;
+for (const before of [0, 9, 10, 19]) {
+  const { c, buttons } = context();
+  const jobs = [], followups = [];
+  c.isWebVisualRefreshEnabled = () => true;
+  c.userStats.likedSongs = before;
+  c.spiritLastReviewedSongLikes = before >= 10 ? 10 : 0;
+  c.scheduleSwipeUiUpdate = fn => jobs.push(fn);
+  c.runPositiveFeedbackFollowups = async () => { followups.push(c.userStats.likedSongs); };
+  c.registerTrackFeedback = noop;
+  for (const name of ["applyCloudLikedTrackSignals", "recalculateRatingStats", "pruneInvalidArtistSignals",
+    "updateSpiritProgressText", "scheduleMusicalSpiritRefresh", "applyGenreVibeTheme",
+    "scheduleQuizChallengeEvaluation", "saveProgress"]) c[name] = noop;
+  let profiles = 0;
+  c.renderProfileStatsSummary = () => { profiles++; };
+  assert.equal(await c.completeSwipeFeedback("like", c.topSwipeCard), true);
+  released(c, buttons);
+  assert.equal(jobs.length, 1);
+  jobs[0]();
+  assert.equal(c.swipeProfileStatsPending, true);
+  assert.equal(profiles, 0);
+  assert.deepEqual(followups, before % 10 === 9 ? [before + 1] : []);
+  c.activeTab = "profile";
+  c.scheduleStorySharePrewarm = c.profileStoryFallbackImageUrl = noop;
+  c.updateStats({ fromSwipe: true });
+  assert.equal(profiles, 1);
+  cases++;
+}
 for (const direction of ["like", "pass"]) {
   for (const scenario of ["playing", "flick", "composited", "composited-stalled", "paused", "unowned", "reduced", "stalled", "cancel", "replaced", "navigation"]) {
     const { c, buttons } = context();
@@ -307,7 +334,8 @@ for (const superseded of [false, true]) {
     "renderArtistVisualFallback", "hydrateArtistVisual", "resetRadioBrowserPanel", "revealListeningNarrative",
     "applyGenreVibeTheme", "renderSwipeStyleRail", "renderArtistHub", "pulseLine", "renderRecentListeners",
     "renderTopListeners", "renderTrackInsightPanel"]) c[name] = () => calls.push(name);
-  c.scheduleRecommendationDetailRender(original, c.lastPrefs, true);
+  c.renderRecordingDetails = track => { assert.equal(track, original); calls.push("recordingDetails"); };
+  c.scheduleRecommendationDetailRender(original, c.lastPrefs, true, { signals: {}, displayLabel: "Label" });
   assert.deepEqual(calls, ["hydrateTrackCoverArt"], "Missing artwork starts while the card is entering");
   finishExit();
   await new Promise(resolve => setImmediate(resolve));
@@ -317,6 +345,7 @@ for (const superseded of [false, true]) {
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(scheduled.length, 1, "Cancellation also releases the detail renderer");
   scheduled[0]();
+  assert.equal(calls.includes("recordingDetails"), !superseded, "A late detail task must never overwrite a newer release");
   assert.equal(calls.includes("renderTrackInsightPanel"), !superseded, "Only the current recording can update its panels");
   assert.equal(calls.filter(name => name === "hydrateTrackCoverArt").length, 1);
   cases++;

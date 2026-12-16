@@ -146,6 +146,23 @@ await check("A deferred web swipe ranks a bounded deck with current exclusions a
   assert.equal(ctx.suggestionQueueContextKey, ctx.recommendationContextKey(ctx.lastPrefs));
 });
 
+await check("A full ranking yields once to the preview and a newer track can cancel it", () => {
+  for (const replace of [false, true]) {
+    const { ctx, anchor, prepared, jobs } = deferredWebQueue();
+    ctx.preparedSwipeTracks = [];
+    ctx.trackPreview = { paused: false, currentTime: 0.28, dataset: { previewTrackKey: ctx.recommendationTrackKey(anchor) } };
+    let fullBuilds = 0;
+    ctx.refreshSuggestionQueue = () => fullBuilds++;
+    jobs.shift()();
+    assert.equal(fullBuilds, 0);
+    assert.equal(jobs.length, 1);
+    if (replace) ctx.currentRecommendation = prepared[0];
+    jobs.shift()();
+    assert.equal(fullBuilds, replace ? 0 : 1);
+    assert.equal(jobs.length, 0);
+  }
+});
+
 await check("A scarce or mismatched deck falls back to the full queue, a changed profile cancels it", () => {
   const { ctx, anchor, prepared, jobs, renders } = deferredWebQueue();
   let fullBuilds = 0;

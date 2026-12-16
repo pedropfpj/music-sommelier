@@ -208,6 +208,24 @@ await test("warm-exit-uses-the-current-gesture-without-cloning-on-release", asyn
   await flush();
   clean(f);
 });
+await test("late-first-paint-preserves-fade-even-when-next-frame-is-stalled", async () => {
+  const f = setup(source, helpers, { nativeNeverSettles: true });
+  f.c.animateTopSwipeExit("pass");
+  f.c.animateTopSwipeEntry(f.c.currentRecommendation);
+  const exit = f.animations[0];
+  const entry = f.c.swipeVisualMotions.get(f.card);
+  await f.advance(40); await f.frame();
+  for (const effect of [exit, entry]) {
+    assert.equal(effect.plays, 0);
+    assert.equal(effect.currentTime, 0);
+  }
+  await f.advance(210); await f.frame();
+  for (const effect of [exit, entry]) assert.equal(effect.currentTime, 32);
+  for (let i = 0; i < 14; i++) await f.frame();
+  assert.equal(exit.effect, null);
+  assert.equal(entry.effect, null);
+  clean(f);
+});
 await test("cloned-exit-and-incoming-card-start-on-the-same-paint", async () => {
   const f = setup();
   assert.equal(f.c.animateTopSwipeExit("pass"), true);
@@ -262,6 +280,20 @@ await test("ios-exit-does-not-skip-frames-when-audio-blocks-the-clock", async ()
 await test("native-rejection-settles-owned-promise", async () => {
   const f = setup(), a = f.c.animateSwipeAfterPaint(f.card, [], {}), done = observe(f.c.swipeMotionFinished(a));
   a.rejectNative(); await flush(); assert.equal(done.settled, true); assert.equal(a.effect, null); clean(f);
+});
+await test("timer-before-a-delayed-first-paint-preserves-the-outgoing-sleeve", async () => {
+  const f = setup(source, helpers, { nativeNeverSettles: true });
+  const a = f.c.animateSwipeAfterPaint(f.card, [], { duration: 138 });
+  const done = observe(f.c.swipeMotionFinished(a));
+  await f.advance(499);
+  assert.equal(a.plays, 0);
+  assert.equal(a.currentTime, 0);
+  await f.frame();
+  assert.equal(a.currentTime, 32);
+  assert.equal(done.settled, false);
+  for (let i = 0; i < 8; i++) await f.frame();
+  assert.equal(done.settled, true);
+  clean(f);
 });
 await test("blocked-rAF-fallback64-watchdog900-independent-of-native", async () => {
   const f = setup(source, helpers, { nativeNeverSettles: true }), a = f.c.animateSwipeAfterPaint(f.card, [], {}), done = observe(f.c.swipeMotionFinished(a));

@@ -89,6 +89,23 @@ await check('only the synchronous web handoff reuses its own playback stop',asyn
   assert.equal(boundaries.direct[0].options.automatic,true,variant);
  }
 });
+await check('a prepared swipe starts exactly once between card commit and secondary rendering',async()=>{
+ const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
+ c.isWebVisualRefreshEnabled=()=>true;c.swipeFeedbackBusy=true;
+ c.playbackGeneration=7;c.activePlayback={type:'none',generation:7,state:'stopped'};
+ c.trackPreview.hasAttribute=()=>false;c.trackPreview.querySelector=()=>null;
+ const paint=c.renderRecommendation;
+ c.renderRecommendation=(shown,prefs,options)=>{
+  paint(shown,prefs);
+  options.onSwipeCardReady();
+  boundaries.events.push({kind:'details'});
+ };
+ assert.equal(c.presentInstantSwipeRecommendation({track,prefs:c.lastPrefs,stoppedGeneration:7}),true);
+ assert.deepEqual(boundaries.events.map(e=>e.kind),['paint','audio-start','details']);
+ assert.equal(boundaries.direct[0].track,track);
+ assert.equal(await c.automaticDiscoveryPreviewAttempts.get(track),true);
+ assert.equal(boundaries.commits.length,1);
+});
 await check('a playing iOS glide commits the recording before paint and only the current owner starts after it',async()=>{
  for(const variant of ['paint','no-frame','next-card','tab-hidden','new-source','other-player','session-ended']) {
   const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
@@ -169,6 +186,28 @@ await check('a failed automatic start offers a manual retry only for the same ow
  c.trackPreview.dataset.previewRenderToken='stale-render';c.showAutomaticDiscoveryPreviewFailure(track,true);
  assert.equal(c.previewPlayBtn.classList.contains('hidden'),true,'A stale rendered source must not offer a retry');
  assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.artistFallbacks,0);
+});
+await check('late playing event cannot time out a running preview or validate a seek or stale source',async()=>{
+ for(const scenario of ['advancing','seeking','replaced','at-resume-point','paused']){
+  const {c}=renderer([directRow]),track=c.catalog[0],audio=c.trackPreview;
+  c.currentRecommendation=track;
+  assert.ok(c.commitTrackPreviewSource(track,directRow.preview_url,c.recommendationPreviewRenderToken));
+  const generation=c.playbackGeneration;
+  c.activePlayback={type:'preview',trackKey:c.recommendationTrackKey(track),player:audio,generation,state:'loading'};
+  let deadline;
+  c.window.setTimeout=fn=>{deadline=fn;return 1;};
+  audio.addEventListener=audio.removeEventListener=()=>{};
+  c.updatePlayingDirectPreviewStatus=()=>{};
+  Object.assign(audio,{readyState:4,currentTime:0,paused:false});
+  const watch=c.watchDirectPreviewStart(audio,generation,{resumeAt:2,allowLoadGrace:true});
+  audio.currentTime=scenario==='at-resume-point'?2:2.4;
+  audio.paused=scenario==='paused';
+  audio.seeking=scenario==='seeking';
+  if(scenario==='replaced')c.recommendationPreviewRenderToken++;
+  deadline();
+  assert.equal((await watch.promise).ok,scenario==='advancing',scenario);
+  if(scenario==='advancing')assert.equal(c.activePlayback.state,'playing');
+ }
 });
 await check('automatic previews with newly loaded data get one bounded startup extension',async()=>{
  for (const scenario of ['no-progress','fetching','paused-fetch','failed-fetch','starts-in-extension','stalls-in-extension']) {

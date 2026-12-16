@@ -399,3 +399,44 @@ test("the full catalog timers wait while the active deck is low and resume outsi
   assert.equal(maintenance, 1);
   assert.equal(tasks.length, 0);
 });
+
+test("warm the first scoring window once, before filling the reserve", () => {
+  const { c, step, finish, warmed } = fixture();
+  let now = 0;
+  c.performance = { now: () => now += 5 };
+  c.schedulePreparedSwipeDeck();
+  for (let i = 0; !warmed.length && i < 500; i++) step();
+  assert.equal(warmed.length, 4);
+  assert.equal(c.preparedSwipeTracks.length, 8);
+  finish();
+  assert.ok(c.preparedSwipeTracks.length > 8 && c.preparedSwipeTracks.length <= 16);
+  assert.equal(warmed.length, 4);
+});
+
+for (const outcome of ["canplay", "timeout", "superseded"]) {
+  test("prioritize the active decoder during preparation until " + outcome, () => {
+    const { c, step, finish, warmed, source, other } = fixture();
+    let now = 0;
+    c.performance = { now: () => now };
+    c.trackPreview = { dataset: { previewTrackKey: c.recommendationTrackKey(source) }, readyState: 1 };
+    c.swipePreviewPriorityUntil = 1200;
+    c.schedulePreparedSwipeDeck();
+    for (let i = 0; i < 20; i++) step();
+    assert.ok(c.preparedSwipeTracks.length >= 8);
+    assert.equal(warmed.length, 0);
+    if (outcome === "canplay") c.trackPreview.readyState = 3;
+    if (outcome === "timeout") now = 1201;
+    if (outcome === "superseded") c.currentRecommendation = other;
+    finish();
+    assert.equal(warmed.length, outcome === "superseded" ? 0 : 4);
+  });
+}
+
+test("plain paths bypass expiry parsing but direct and encoded expirations remain binding", () => {
+  const { c } = fixture();
+  const base = "https://example.invalid/preview.m4a";
+  assert.equal(c.normalizePreviewUrl(base), base);
+  assert.equal(c.normalizePreviewUrl(base + "?exp=1000000000"), "");
+  assert.equal(c.normalizePreviewUrl(base + "?hdnea=foo%7Eexp%3D1000000000%7Ebar"), "");
+  assert.equal(c.normalizePreviewUrl(base + "~exp=1000000000"), "");
+});
