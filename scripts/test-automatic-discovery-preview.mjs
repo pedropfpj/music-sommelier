@@ -61,6 +61,25 @@ await check('a formerly manual Bandcamp title can play its own verified Apple pr
  assert.equal(boundaries.embeds.length,0);
  assert.equal(boundaries.direct[0].source,row.preview_url);
 });
+await check('only the synchronous web handoff reuses its own playback stop',async()=>{
+ for (const variant of ['stopped','stale','other-player','other-src','retry']) {
+  const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
+  c.currentRecommendation=track;
+  c.isWebVisualRefreshEnabled=()=>true;
+  c.swipeFeedbackBusy=true;
+  c.playbackGeneration=7;
+  c.activePlayback={type:variant==='other-player'?'dj':'none',generation:7,state:'stopped'};
+  c.trackPreview.paused=true;
+  c.trackPreview.hasAttribute=()=>variant==='other-src';
+  const stop=c.stopAllActivePlayback;
+  let renders=0;
+  c.stopAllActivePlayback=options=>{if(options?.reason==='render_preview')renders++;return stop(options);};
+  const stoppedGeneration=variant==='retry'?undefined:variant==='stale'?6:7;
+  assert.equal(await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true,stoppedGeneration}),true,variant);
+  assert.equal(renders,variant==='stopped'?0:1,variant);
+  assert.equal(boundaries.direct.length,1,variant);
+ }
+});
 await check('real Bandcamp-only recording cannot satisfy automatic render by opening an iframe',async()=>{
  for(const row of manualRows){const {c,boundaries}=renderer([row]),track=c.catalog.find(t=>t.artist===row.artist&&t.song===row.song);assert.ok(track);
   c.currentRecommendation=track;assert.equal(c.trackHasEmbeddableBandcampTrack(track),true);
@@ -107,7 +126,7 @@ await check('a failed automatic start offers a manual retry only for the same ow
  assert.equal(boundaries.embeds.length,0);assert.equal(boundaries.artistFallbacks,0);
 });
 await check('automatic previews with newly loaded data get one bounded startup extension',async()=>{
- for (const scenario of ['no-progress','starts-in-extension','stalls-in-extension']) {
+ for (const scenario of ['no-progress','fetching','paused-fetch','failed-fetch','starts-in-extension','stalls-in-extension']) {
   const {c}=renderer([directRow]),track=c.catalog[0],audio=c.trackPreview;
   c.currentRecommendation=track;audio.readyState=0;
   assert.ok(c.commitTrackPreviewSource(track,directRow.preview_url,c.recommendationPreviewRenderToken));
@@ -118,12 +137,17 @@ await check('automatic previews with newly loaded data get one bounded startup e
   audio.addEventListener=(type,fn)=>events.set(type,fn);audio.removeEventListener=type=>events.delete(type);
   const watch=c.watchDirectPreviewStart(audio,generation,{allowLoadGrace:true});
   assert.equal(deadlines[0].ms,8000);
-  if(scenario!=='no-progress')audio.readyState=1;
+  if(scenario.includes('extension')) audio.readyState=1;
+  if(scenario.includes('fetch')) {
+   audio.networkState=2; audio.paused=scenario==='paused-fetch';
+   if(scenario==='failed-fetch') audio.error={code:2};
+  }
   deadlines[0].callback();
-  if(scenario==='no-progress'){assert.equal((await watch.promise).ok,false);assert.equal(deadlines.length,1);continue;}
+  if(['no-progress','paused-fetch','failed-fetch'].includes(scenario)){assert.equal((await watch.promise).ok,false);assert.equal(deadlines.length,1);continue;}
   assert.equal(deadlines[1].ms,4000);assert.equal(c.activePlayback.player,audio);
-  if(scenario==='starts-in-extension')events.get('playing')();else deadlines[1].callback();
-  assert.equal((await watch.promise).ok,scenario==='starts-in-extension');
+  const starts=['starts-in-extension','fetching'].includes(scenario);
+  if(starts)events.get('playing')();else deadlines[1].callback();
+  assert.equal((await watch.promise).ok,starts);
   assert.equal(deadlines.length,2,'A stalled transfer cannot keep extending the deadline');
  }
 });

@@ -134,6 +134,26 @@ async function check(name, run) {
   console.log(`PASS ${name}`);
 }
 
+await check("the six-second boot job yields to an active web deck and runs once after leaving it", async () => {
+  const ctx = fresh("early-swipe");
+  const jobs = [];
+  ctx.isWebVisualRefreshEnabled = () => true;
+  ctx.currentActiveAppTabName = () => "discover";
+  ctx.schedulePostBootIdleTask = run => jobs.push(run);
+  let runs = 0;
+  ctx.startLocalBootCatalogHydration = async () => { runs++; };
+  ctx.scheduleLocalBootCatalogHydration();
+  ctx.currentRecommendation = { artist: "Playing", song: "Current" };
+  jobs.shift()();
+  assert.equal(runs, 0);
+  ctx.scheduleLocalBootCatalogHydration();
+  assert.equal(jobs.length, 1);
+  ctx.currentActiveAppTabName = () => "library";
+  jobs.shift()();
+  assert.equal(runs, 1);
+  assert.equal(jobs.length, 0);
+});
+
 await check("ready recordings form the rotation deck before slot selection", () => {
   const ctx = fresh("new-listener", 0);
   const cohort = observeCohort(ctx);

@@ -46,6 +46,7 @@ await page.addInitScript(() => {
   window.testPlays = [];
   window.testRelease = 0;
   window.addEventListener("pointerup", () => {
+    window.onExitRelease?.();
     const marker = ++window.testRelease;
     setTimeout(() => { if (window.testRelease === marker) window.testRelease = 0; }, 0);
   }, true);
@@ -104,6 +105,31 @@ try {
   await page.waitForTimeout(350);
   const center = await read();
   for (const k of ["key", "likes", "passes", "count"]) assert.equal(center[k], first[k]);
+  // Assert actual surface identity, not just the presence of a canvas. An
+  // already decoded sleeve must survive the handoff without a release-time
+  // redraw. Capture phase starts the clock before the app handles pointerup.
+  await page.waitForFunction(() => topSwipeArtworkRequest?.surface?.width > 0);
+  await page.evaluate(() => {
+    window.exitSamples = [];
+    window.onExitRelease = () => {
+      const surface = topSwipeArtworkRequest?.surface;
+      const at = performance.now();
+      let previous = at;
+      const sample = { warm: Boolean(surface), reused: false, maxGap: 0, frames: 0 };
+      window.exitSamples.push(sample);
+      const paint = () => {
+        const now = performance.now();
+        sample.maxGap = Math.max(sample.maxGap, now - previous);
+        previous = now;
+        const ghost = document.querySelector(".web-swipe-exit-ghost");
+        if (!ghost) { sample.done = true; return; }
+        sample.reused ||= Boolean(surface && ghost.contains(surface));
+        sample.frames++;
+        if (now - at < 1200) requestAnimationFrame(paint);
+      };
+      requestAnimationFrame(paint);
+    };
+  });
   const artists = new Set(), songs = new Set();
   for (const dx of [72, -76, 190, engine === "webkit" ? -202 : -160, 91, -100, 121]) {
     const before = await read();
@@ -122,6 +148,17 @@ try {
     assert.equal(after.style, "techno");
     assert(!artists.has(after.artist) && !songs.has(after.key), "Duplicate artist or song");
   }
+  await page.waitForFunction(() => window.exitSamples.at(-1)?.done);
+  const exits = await page.evaluate(() => {
+    delete window.onExitRelease;
+    return window.exitSamples;
+  });
+  assert.equal(exits.length, 7);
+  assert(exits[0].warm && exits.every(sample => !sample.warm || sample.reused),
+    "A warm outgoing cover must use the already decoded surface " + JSON.stringify(exits));
+  // Event-loop latency depends on host load. Report actual intervals and
+  // check deterministic ownership separately from performance measurements.
+  console.log("Release to exit, largest frame gaps (ms)", exits.map(sample => Math.round(sample.maxGap)));
   const before = await read();
   await page.evaluate(() => { trackPreview.muted = true; });
   await page.waitForFunction(() => audioToggleBtn.dataset.audioState === "off");

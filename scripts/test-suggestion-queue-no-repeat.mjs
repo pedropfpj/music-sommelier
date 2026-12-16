@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { createAppRuntimeTestContext } from "./app-runtime-test-harness.mjs";
 
 const failures = [];
@@ -87,6 +88,75 @@ await check("Refreshing the queue immediately supersedes a pending refresh for t
   ctx.refreshSuggestionQueue(ctx.lastPrefs, first);
   jobs.shift()();
   assert.equal(builds, 1);
+});
+
+function deferredWebQueue() {
+  const ctx = createAppRuntimeTestContext();
+  ctx.isWebVisualRefreshEnabled = () => true;
+  ctx.Math = Object.assign(Object.create(Math), { random: () => 0.5 });
+  const rows = JSON.parse(readFileSync(new URL("../data/runtime-catalog-v1/styles/techno.json", import.meta.url)));
+  ctx.mergeExternalDatasetRows(rows, "dataset_local_runtime_techno");
+  const [anchor, ...prepared] = ctx.catalogTracksForStyle("techno").filter(ctx.trackHasAutomaticDiscoveryPreview);
+  const jobs = [], renders = [], warmed = [], scored = [];
+  ctx.lastPrefs = { style: "techno" };
+  ctx.currentRecommendation = anchor;
+  ctx.preparedSwipeTracks = prepared;
+  ctx.preparedSwipePreferences = () => ctx.lastPrefs;
+  ctx.preparedSwipeContext = ctx.recommendationSessionGeneration + "|" + ctx.recommendationContextKey(ctx.lastPrefs);
+  ctx.schedulePostBootIdleTask = fn => jobs.push(fn);
+  ctx.renderSuggestionQueue = () => renders.push(ctx.suggestionQueueTracks);
+  ctx.prewarmSuggestionQueue = track => warmed.push(track);
+  const score = ctx.recommendationScore;
+  ctx.recommendationScore = (track, prefs) => { scored.push(track); return score(track, prefs); };
+  ctx.swipeFeedbackBusy = true;
+  ctx.scheduleSuggestionQueueRefresh(ctx.lastPrefs, anchor);
+  ctx.swipeFeedbackBusy = false;
+  return { ctx, anchor, prepared, jobs, renders, warmed, scored };
+}
+
+await check("A deferred web swipe ranks a bounded deck with current exclusions and catalog membership", () => {
+  const { ctx, anchor, prepared, jobs, renders, warmed, scored } = deferredWebQueue();
+  const [heard, known, original] = prepared;
+  ctx.seenTrackKeysMemory.add(ctx.recommendationTrackKey(heard));
+  ctx.registerSeenArtist(known.artist);
+  prepared[2] = { ...original }; // Same key, no longer a current catalog object.
+  ctx.topSwipeCard = {};
+  ctx.swipeReturnTimers.set(ctx.topSwipeCard, {});
+  jobs.shift()();
+  assert.equal(scored.length, 0);
+  ctx.swipeReturnTimers.delete(ctx.topSwipeCard);
+  jobs.shift()();
+  const [queue] = renders;
+  assert.equal(renders.length, 1);
+  assert.equal(queue[0], anchor);
+  assert.ok(queue.length >= 5);
+  assert.ok(scored.length <= 16 && scored.length > 0);
+  assert.ok(scored.every(track => prepared.slice(0, 16).includes(track)));
+  assert.ok(!queue.includes(heard) && !queue.includes(known) && !queue.includes(prepared[2]));
+  assert.deepEqual(warmed, [anchor]);
+  assert.equal(ctx.suggestionQueueContextKey, ctx.recommendationContextKey(ctx.lastPrefs));
+});
+
+await check("A scarce or mismatched deck falls back to the full queue, a changed profile cancels it", () => {
+  const { ctx, anchor, prepared, jobs, renders } = deferredWebQueue();
+  let fullBuilds = 0;
+  ctx.refreshSuggestionQueue = (prefs, track) => { assert.equal(track, anchor); fullBuilds++; };
+  ctx.preparedSwipeTracks = prepared.slice(0, 4);
+  ctx.registerSeenArtist(prepared[0].artist);
+  jobs.shift()();
+  assert.equal(fullBuilds, 1);
+  ctx.swipeFeedbackBusy = true;
+  ctx.scheduleSuggestionQueueRefresh(ctx.lastPrefs, anchor);
+  ctx.swipeFeedbackBusy = false;
+  ctx.preparedSwipeTracks = prepared;
+  ctx.preparedSwipeContext = "other-style";
+  jobs.shift()();
+  assert.equal(fullBuilds, 2);
+  ctx.scheduleSuggestionQueueRefresh(ctx.lastPrefs, anchor);
+  ctx.recommendationSessionGeneration++;
+  jobs.shift()();
+  assert.equal(fullBuilds, 2);
+  assert.equal(renders.length, 0);
 });
 
 await check("A scarce queue keeps its anchor without recycling heard recordings", () => {
