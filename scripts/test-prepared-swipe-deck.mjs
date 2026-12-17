@@ -534,3 +534,109 @@ test("one artist lookup per prepared score, using the latest feedback on every v
   assert.ok(c.preparedSwipeScore(track, prefs, 3) < expected);
   assert.equal(calls, 2);
 });
+
+test("recent changes in either direction beat a longer prior without training on silent passes", () => {
+  const { c, sameStyle, other } = fixture();
+  const now = Date.UTC(2026, 11, 17);
+  const at = n => new Date(now - n * 1000).toISOString();
+  for (const [old, fresh] of [[sameStyle, other], [other, sameStyle]]) {
+    c.adaptiveModel.likedStyles = new Map([[old.style, 40], [fresh.style, 4]]);
+    c.likedTrackHistory = Array.from({ length: 12 }, (_, i) => ({
+      style: i < 4 ? fresh.style : old.style, likedAt: at(i)
+    }));
+    c.dislikedTrackHistory = [];
+    const score = track => c.preparedSwipeScore(track, {});
+    assert.ok(score(fresh) > score(old), "four recent likes shift the ranking");
+    const before = score(fresh);
+    c.dislikedTrackHistory = ["unheard_pass", "preview_issue", "preview_issue_button"].map((source, i) =>
+      ({ style: fresh.style, likedAt: at(-3 + i), source }));
+    assert.equal(score(fresh), before);
+    c.dislikedTrackHistory = c.dislikedTrackHistory.map(entry => ({ ...entry, source: "swipe_pass" }));
+    assert.ok(score(fresh) < score(old), "heard rejections count in chronological order");
+    c.likedTrackHistory = [{ style: fresh.style, likedAt: "" }];
+    c.dislikedTrackHistory = [];
+    assert.equal(c.recentSwipeTaste({}).styles.size, 0, "undated imports are not recent votes");
+  }
+});
+
+test("requested mood, energy and vocals guide the ready deck without rewarding unknown metadata", () => {
+  const { c, sameStyle } = fixture();
+  const track = { ...sameStyle, context: [], vocals: "unknown", energy: "unknown" };
+  const rank = (fields, prefs) => c.preparedSwipeScore({ ...track, ...fields }, { style: track.style, ...prefs });
+  const baseline = rank({}, {});
+  c.adaptiveModel.likedEnergies.set("unknown", 500);
+  assert.equal(rank({}, {}), baseline);
+  c.adaptiveModel.likedEnergies.set("low", 80);
+  assert.ok(rank({ energy: "high" }, { energy: "high" }) > rank({}, { energy: "high" }));
+  assert.ok(rank({}, { energy: "high" }) > rank({ energy: "low" }, { energy: "high" }));
+  assert.ok(rank({ vocals: "instrumental" }, { vocals: "instrumental" }) >
+    rank({ vocals: "vocal" }, { vocals: "instrumental" }));
+  assert.ok(rank({ context: ["treino"] }, { context: "treino" }) > rank({}, { context: "treino" }));
+});
+
+test("a like still has a related candidate when the retained queue has no matching style", () => {
+  const { c, source, sameStyle, prepare } = fixture();
+  prepare();
+  const previous = c.preparedSwipeTracks.filter(t => t.style !== source.style);
+  assert.ok(previous.length > 8);
+  c.preparedSwipeTracks = previous;
+  prepare();
+  assert.deepEqual(Array.from(c.preparedSwipeTracks.slice(0, 6)), Array.from(previous.slice(0, 6)));
+  assert.ok(c.preparedSwipeTracks.slice(0, 8).includes(sameStyle));
+  assert.equal(c.pickPreparedSwipeTrack(source, true).track, sameStyle);
+  const neighbor = c.catalog.find(t => t.style === "deep_house" && c.trackHasAutomaticDiscoveryPreview(t));
+  assert.ok(neighbor);
+  c.preparedSwipeTracks = [c.catalog.find(t => t.style === "melodic_techno" && c.trackHasAutomaticDiscoveryPreview(t)), neighbor];
+  assert.equal(c.pickPreparedSwipeTrack(source, true).track, neighbor);
+  c.recentSwipeStyles = [source.style, source.style];
+  c.adaptiveModel.likedStyles.set(source.style, 100);
+  c.preparedSwipeTracks = [sameStyle, neighbor];
+  assert.equal(c.pickPreparedSwipeTrack(source, true).track, neighbor);
+  c.swipeUserAnchoredStyle = source.style;
+  prepare();
+  assert.equal(c.pickPreparedSwipeTrack(source, true).track, sameStyle);
+});
+
+test("a vote that triggers cross-family exploration already has audio warming", () => {
+  const { c, source, prepare, warmed } = fixture();
+  c.userStats.swipeTrainingSignals = 5;
+  prepare();
+  assert.equal(warmed.length, 4);
+  c.userStats.swipeTrainingSignals++;
+  const next = c.pickPreparedSwipeTrack(source, true).track;
+  assert.notEqual(c.familyOf(next.style), c.familyOf(source.style));
+  assert.ok(warmed.includes(next));
+});
+
+test("web genres without a curated neighbor list can seed siblings from the loaded catalog", () => {
+  const { c } = fixture();
+  c.document.createElement = () => ({ dataset: {}, children: [], append(item) { this.children.push(item); } });
+  c.styleEl = { value: "", options: [], querySelector: () => null, append() {} };
+  c.configureWebGenreDiscovery();
+  const sibling = { style: "rap_brasileiro" };
+  c.catalog = [{ style: "reggae" }, sibling, { style: "techno" }];
+  const candidates = Array.from(c.preparedSwipeSeeds("hip_hop", c.recentSwipeTaste({}), new Map()));
+  assert.deepEqual(candidates, [sibling]);
+  c.adaptiveModel.dislikedStyles.set(sibling.style, 4);
+  assert.deepEqual(Array.from(c.preparedSwipeSeeds("hip_hop", c.recentSwipeTaste({}), new Map())), []);
+});
+
+test("preparation covers the silent skip and heard vote windows at the same exploration boundary", () => {
+  const { c, source, prepare, warmed } = fixture();
+  prepare();
+  const outside = t => c.familyOf(t.style) !== c.familyOf(source.style);
+  const ranked = c.preparedSwipeTracks;
+  const reserve = ranked.slice(8).find(outside);
+  assert.ok(reserve, "a different family must be available beyond the ordinary window");
+  c.userStats.swipeTrainingSignals = 6;
+  c.preparedSwipeScore = t => t === reserve ? 10 : outside(t) ? 0 : 15;
+  warmed.length = 0;
+  prepare();
+  assert.equal(warmed.length, 4);
+  const neutral = c.pickPreparedSwipeTrack(source, false, "unheard_pass");
+  assert.equal(neutral.track, reserve);
+  assert.ok(warmed.includes(neutral.track));
+  c.userStats.swipeTrainingSignals++;
+  const liked = c.pickPreparedSwipeTrack(source, true);
+  assert.ok(!outside(liked.track) && warmed.includes(liked.track));
+});

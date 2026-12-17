@@ -95,6 +95,8 @@ vm.runInContext(`
   var currentAuthUser = null;
   var ephemeralProfileMode = false;
   var recommendationSessionGeneration = 0;
+  var webFeedbackSelections = new Set();
+  var recentSwipeStyles = [];
   var activeRecommendationSessionIdentity = "";
   var firstRecommendationPromise = { pending: true };
   var firstRecommendationCompleted = true;
@@ -199,7 +201,11 @@ assert.equal(context.openingRotationGeneration, firstOpeningGeneration, "The sam
 assert.equal(context.openingRotationSlot, 91);
 
 context.previewRecoveryBusy = true;
+context.webFeedbackSelections.add("old");
+context.recentSwipeStyles = ["house", "house"];
 context.beginRecommendationSession(googleB);
+assert.equal(context.webFeedbackSelections.size, 0);
+assert.equal(context.recentSwipeStyles.length, 0, "A style streak must not affect the next account");
 assert.equal(context.activeRecommendationSessionIdentity, "google:user-b");
 assert.equal(context.previewRecoveryBusy, false, "Changing accounts must release the previous preview recovery");
 assert.equal(context.openingRotationGeneration, firstOpeningGeneration + 1);

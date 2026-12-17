@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261217swipe35";
+const SONIC_APP_BUILD_ID = "20261217taste36";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10922,6 +10922,7 @@ const prewarmedSwipeTrackKeys = new Set();
 const FAST_PREWARM_AUDIO_CACHE_LIMIT = 8;
 let swipeUserAnchoredStyle = "";
 let swipeStyleExposureCounts = new Map();
+let recentSwipeStyles = [];
 let curationUserSeed = "";
 let curationUserSeedStorageKey = "";
 let curationVisitId = "";
@@ -22809,20 +22810,26 @@ function artistFeedbackSignals(artist) {
   return { artistLike, artistDislike };
 }
 
-function getAdaptiveScore(track, temposByStyle = null, feedback = artistFeedbackSignals(track.artist)) {
+function getAdaptiveScore(track, temposByStyle = null, feedback = artistFeedbackSignals(track.artist), swipe = null) {
   const styleKey = normalize(track.style);
-  const energyKey = normalize(track.energy);
-  const { artistLike, artistDislike } = feedback;
-  const like =
-    (adaptiveModel.likedStyles.get(styleKey) || 0) * 1.2 +
-    artistLike * 1.6 +
-    (adaptiveModel.likedEnergies.get(energyKey) || 0) * 0.8;
-  const dislike =
-    (adaptiveModel.dislikedStyles.get(styleKey) || 0) * 1.4 +
-    artistDislike * 2 +
-    (adaptiveModel.dislikedEnergies.get(energyKey) || 0) * 0.9;
-
-  return (like - dislike) * adaptiveLearningMultiplier() + recentTempoAffinityScore(track, temposByStyle);
+  const energyKey = normalize(track.energy || "");
+  const learning = adaptiveLearningMultiplier();
+  const artist = (feedback.artistLike * 1.6 - feedback.artistDislike * 2) * learning;
+  let style = ((adaptiveModel.likedStyles.get(styleKey) || 0) * 1.2 -
+    (adaptiveModel.dislikedStyles.get(styleKey) || 0) * 1.4) * learning;
+  // Missing metadata is not a shared musical characteristic, including
+  // when older profiles already have votes stored against "unknown".
+  let energy = VALID_ENERGY_VALUES.has(energyKey)
+    ? ((adaptiveModel.likedEnergies.get(energyKey) || 0) * 0.8 -
+      (adaptiveModel.dislikedEnergies.get(energyKey) || 0) * 0.9) * learning : 0;
+  if (swipe) {
+    // Lifetime counts are a prior, not a permanent lock on the winning style.
+    style = clampScore(style, -3, 3) + clampScore((swipe.styles.get(styleKey) || 0) * 1.7, -4, 4);
+    if (swipe.rotate) style = Math.min(swipe.rotate === styleKey ? 0 : 1, style);
+    energy = swipe.explicitEnergy ? 0 : clampScore(energy, -1, 1) +
+      clampScore((swipe.energies.get(energyKey) || 0) * 0.6, -1, 1);
+  }
+  return style + energy + artist + recentTempoAffinityScore(track, temposByStyle);
 }
 
 function registerTrackPreferenceSignal(track, delta = 0) {
@@ -23323,7 +23330,7 @@ function registerTrackFeedback(track, liked, options = {}) {
   if (liked) {
     boost(adaptiveModel.likedStyles, track.style, 1);
     boost(adaptiveModel.likedArtists, track.artist, 1);
-    boost(adaptiveModel.likedEnergies, track.energy, 0.6);
+    if (VALID_ENERGY_VALUES.has(track.energy)) boost(adaptiveModel.likedEnergies, track.energy, 0.6);
     registerTrackPreferenceSignal(track, 1.15);
     removeArtistIdentityFromSet(rejectedArtists, track.artist);
     if (heard) {
@@ -23334,7 +23341,7 @@ function registerTrackFeedback(track, liked, options = {}) {
   } else if (reason === "taste_mismatch") {
     boost(adaptiveModel.dislikedStyles, track.style, 1.35);
     boost(adaptiveModel.dislikedArtists, track.artist, 1.72);
-    boost(adaptiveModel.dislikedEnergies, track.energy, 0.86);
+    if (VALID_ENERGY_VALUES.has(track.energy)) boost(adaptiveModel.dislikedEnergies, track.energy, 0.86);
     registerTrackPreferenceSignal(track, -1.02);
     if (options.avoidRepeatArtist !== false) addArtistIdentityToSet(rejectedArtists, track.artist);
     if (heard) {
@@ -23427,14 +23434,14 @@ function applyRatingSignal(track, signalDelta = 0) {
   if (signalDelta > 0) {
     boost(adaptiveModel.likedStyles, track.style, amount * 1.05);
     boost(adaptiveModel.likedArtists, track.artist, amount * 1.2);
-    boost(adaptiveModel.likedEnergies, track.energy, amount * 0.7);
+    if (VALID_ENERGY_VALUES.has(track.energy)) boost(adaptiveModel.likedEnergies, track.energy, amount * 0.7);
     registerSpiritSignal(track.style, amount * 0.85);
     return;
   }
 
   boost(adaptiveModel.dislikedStyles, track.style, amount * 1.05);
   boost(adaptiveModel.dislikedArtists, track.artist, amount * 1.2);
-  boost(adaptiveModel.dislikedEnergies, track.energy, amount * 0.75);
+  if (VALID_ENERGY_VALUES.has(track.energy)) boost(adaptiveModel.dislikedEnergies, track.energy, amount * 0.75);
   registerSpiritSignal(track.style, -amount * 0.65);
 }
 
@@ -23779,15 +23786,19 @@ function stylePoolStats(style) {
   };
 }
 
+function indexCatalogStyles(index, rows, start, end) {
+  for (let i = start; i < end; i++) {
+    const track = rows[i];
+    const style = String(track?.style || "").trim();
+    if (!style) continue;
+    if (!index.has(style)) index.set(style, []);
+    index.get(style).push(track);
+  }
+}
+
 function rebuildCatalogStyleIndex() {
   catalogTracksByStyle = new Map();
-  catalog.forEach((track) => {
-    const style = String(track?.style || "").trim();
-    if (!style) return;
-    const list = catalogTracksByStyle.get(style) || [];
-    list.push(track);
-    catalogTracksByStyle.set(style, list);
-  });
+  indexCatalogStyles(catalogTracksByStyle, catalog, 0, catalog.length);
   catalogIndexLength = catalog.length;
 }
 
@@ -33410,6 +33421,7 @@ function beginRecommendationSession(session) {
   preparedSwipeTracks = [];
   preparedSwipeContext = "";
   preparedSwipeJob = null;
+  recentSwipeStyles = [];
   clearRecommendationRecovery();
 
   firstRecommendationPromise = null;
@@ -34359,6 +34371,7 @@ function resetSessionStateInMemory() {
   servedTrackCycleByStyle = new Map();
   servedArtistCycleByStyle = new Map();
   swipeStyleExposureCounts = new Map();
+  recentSwipeStyles = [];
   lastRejectedTrackKey = "";
   recommendationBlockedByKnown = false;
   recommendationStyleFallbackInfo = null;
@@ -39457,8 +39470,7 @@ function hierarchicalStyleAffinityScore(style = "", prefs = {}) {
   return score;
 }
 
-function crossFamilyExplorationDue() {
-  const signals = swipeTrainingSignalCount();
+function crossFamilyExplorationDue(signals = swipeTrainingSignalCount()) {
   if (signals < SWIPE_CROSS_FAMILY_EXPLORATION_MIN_SIGNALS) return false;
   return (
     (signals - SWIPE_CROSS_FAMILY_EXPLORATION_MIN_SIGNALS) %
@@ -39587,6 +39599,7 @@ function explicitSwipeAnchorStyle() {
 function registerSwipeStyleExposure(style = "") {
   const styleKey = selectableSwipeStyle(style);
   if (!styleKey) return;
+  recentSwipeStyles = [...recentSwipeStyles.slice(-1), styleKey];
   swipeStyleExposureCounts.set(styleKey, Number(swipeStyleExposureCounts.get(styleKey) || 0) + 1);
   hierarchicalStyleScoreCache.clear();
   if (swipeStyleExposureCounts.size > SWIPE_FULL_STYLE_COVERAGE_LIMIT + 12) {
@@ -54591,7 +54604,7 @@ function explicitProfilePreferenceScore(track, prefs = {}) {
   return Array.isArray(profile.musical_preferences) && profile.musical_preferences.includes(track?.style) ? 2 : 0;
 }
 
-function personalTasteScore(track, prefs = {}, feedback = null) {
+function personalTasteScore(track, prefs = {}, feedback = null, swipe = null) {
   if (!track) return 0;
   const trackKey = recommendationTrackKey(track);
   const styleKey = normalize(track.style || "");
@@ -54604,7 +54617,13 @@ function personalTasteScore(track, prefs = {}, feedback = null) {
   score += trackSignal * 1.3 * learning;
   score += artistLike * 0.72 * learning;
   score -= artistDislike * 1.05 * learning;
-  score += familyPreferenceSignal(track.style) * 0.85 * Math.min(1.55, learning);
+  const family = familyPreferenceSignal(track.style) * 0.85 * Math.min(1.55, learning);
+  if (swipe) {
+    const recent = swipe.families.get(familyOf(track.style)) || 0;
+    score += clampScore(family, -1.5, 1.5) + clampScore(recent * 1.5, -4, 4);
+  } else {
+    score += family;
+  }
   if (prefs.style && track.style === prefs.style) {
     const selectedSignal = Number(adaptiveModel.likedStyles.get(styleKey) || 0) - Number(adaptiveModel.dislikedStyles.get(styleKey) || 0);
     score += Math.max(-2.2, Math.min(2.2, selectedSignal * 0.24));
@@ -58267,12 +58286,116 @@ function preparedSwipeAllowed(track, prefs, source, constraints) {
     (Boolean(prefs.style) || trackMatchesRequestedSubgenreEvidence(track, { ...prefs, style: track.style }));
 }
 
-function preparedSwipeScore(track, prefs, reaction = 0, temposByStyle = null) {
+// A cheap, per-vote snapshot. Both histories store newest-first ISO dates in
+// likedAt. Merge them so a burst of skips cannot masquerade as a change of
+// taste, and never carry a previous listener's snapshot into another session.
+function recentSwipeTaste(prefs) {
+  const styles = new Map(), families = new Map(), energies = new Map();
+  let likeIndex = 0, passIndex = 0, weight = 1;
+  for (let n = 0; n < 12; n++) {
+    // Legacy undated library imports still contribute to the lifetime prior.
+    while (likeIndex < likedTrackHistory.length && !likedTrackHistory[likeIndex].likedAt) likeIndex++;
+    while (passIndex < dislikedTrackHistory.length &&
+      (!dislikedTrackHistory[passIndex].likedAt || !isTasteDislike(dislikedTrackHistory[passIndex]))) passIndex++;
+    const like = likedTrackHistory[likeIndex], pass = dislikedTrackHistory[passIndex];
+    if (!like && !pass) break;
+    const positive = !pass || (like && (like.likedAt || "") >= (pass.likedAt || ""));
+    const entry = positive ? likedTrackHistory[likeIndex++] : dislikedTrackHistory[passIndex++];
+    const style = entry.style;
+    const delta = positive ? weight : -weight;
+    if (style && STYLE_BPM_RULES[style]) {
+      styles.set(style, (styles.get(style) || 0) + delta);
+      const family = familyOf(style);
+      if (family !== "outros") families.set(family, (families.get(family) || 0) + delta);
+    }
+    if (VALID_ENERGY_VALUES.has(entry.energy)) {
+      energies.set(entry.energy, (energies.get(entry.energy) || 0) + delta);
+    }
+    weight *= 0.73;
+  }
+  // After two cards of one style, let a close relative compete on its
+  // family and mood. A deliberate style selection always takes precedence.
+  const rotate = !prefs.style && recentSwipeStyles.length === 2 && recentSwipeStyles[0] === recentSwipeStyles[1]
+    ? recentSwipeStyles[0] : "";
+  return { styles, families, energies, rotate, explicitEnergy: Boolean(prefs.energy) };
+}
+
+function preparedSwipeReaction(style, sourceStyle, positive, reason, taste, explore) {
+  if (style === sourceStyle) {
+    if (!positive) return reason === "taste_mismatch" ? -4 : 0;
+    return taste.rotate ? 0 : 8;
+  }
+  const family = familyOf(sourceStyle);
+  let related = 0;
+  if (positive) {
+    if (STYLE_SIMILAR_FALLBACKS[sourceStyle]?.includes(style)) related = 3;
+    else if (family !== "outros" && familyOf(style) === family) related = 1.5;
+  }
+  // Explore an untried relative before bouncing between two familiar styles.
+  const exploreStyle = explore || (related && taste.rotate);
+  return related + (exploreStyle ? 5 / (1 + (swipeStyleExposureCounts.get(style) || 0)) : 0);
+}
+
+function preparedSwipeScore(track, prefs, reaction = 0, temposByStyle = null, taste = recentSwipeTaste(prefs)) {
   // Share this candidate's identity lookup only within this score. A
   // subsequent vote must see the user's updated artist preferences.
   const feedback = artistFeedbackSignals(track.artist);
-  return getAdaptiveScore(track, temposByStyle, feedback) + personalTasteScore(track, prefs, feedback) + reaction +
-    (prewarmedSwipeTrackKeys.has(recommendationTrackKey(track)) ? 1 : 0) - recentLabelDiversityPenalty(track, prefs) * 0.25;
+  let intent = prefs.context ? contextAffinityScore(track, prefs) : 0;
+  if (prefs.energy && VALID_ENERGY_VALUES.has(track.energy)) {
+    intent += 3 - energyDistance(track.energy, prefs.energy) * 3;
+  }
+  if (prefs.vocals && VALID_VOCAL_VALUES.has(track.vocals)) {
+    intent += track.vocals === prefs.vocals ? 3 : -1.5;
+  }
+  return getAdaptiveScore(track, temposByStyle, feedback, taste) + personalTasteScore(track, prefs, feedback, taste) +
+    reaction + intent + (prewarmedSwipeTrackKeys.has(recommendationTrackKey(track)) ? 0.5 : 0) -
+    recentLabelDiversityPenalty(track, prefs) * 0.25;
+}
+
+// Reserve at most two of the eight slots for continuity and recent taste.
+// Yield individual attempts to the regular sliced, duplicate-safe selector.
+// A sparse style must not hold up the rest of the deck.
+function* preparedSwipeSeeds(sourceStyle, taste, styles) {
+  if (catalogIndexLength !== catalog.length) {
+    // Never rebuild a large index in one task, or publish a partial index.
+    const rows = catalog, length = rows.length, index = new Map();
+    for (let i = 0; i < length; i += 512) {
+      indexCatalogStyles(index, rows, i, Math.min(length, i + 512));
+      if (i + 512 < length) yield null;
+      if (rows !== catalog || length !== rows.length) return;
+    }
+    catalogTracksByStyle = index;
+    catalogIndexLength = length;
+  }
+  let favorite = "", best = 0;
+  for (const [style, score] of taste.styles) {
+    if (style !== sourceStyle && score > best) {
+      favorite = style;
+      best = score;
+    }
+  }
+  // Some web genres have family membership but no curated adjacency list.
+  // Sample loaded siblings only. Never group unrelated "outros" styles.
+  const family = familyOf(sourceStyle);
+  const neighbors = STYLE_SIMILAR_FALLBACKS[sourceStyle] || (family === "outros" ? [] :
+    Array.from(catalogTracksByStyle.keys()).filter(style => style !== sourceStyle && familyOf(style) === family));
+  const offset = Math.floor(Math.random() * neighbors.length);
+  const adjacent = [...neighbors.slice(offset), ...neighbors.slice(0, offset)].slice(0, 8);
+  if (taste.rotate) adjacent.sort((a, b) => (swipeStyleExposureCounts.get(a) || 0) - (swipeStyleExposureCounts.get(b) || 0));
+  const alternatives = taste.rotate ? [...adjacent, favorite] : [favorite, ...adjacent];
+  for (const targets of [[sourceStyle], alternatives]) {
+    for (const style of targets) {
+      if (!style || (taste.styles.get(style) || 0) < -0.5 || styleStronglyDisliked(style)) continue;
+      if (styles.has(style)) break;
+      const rows = catalogTracksByStyle.get(style);
+      if (!rows?.length) continue;
+      const start = Math.floor(Math.random() * rows.length);
+      for (let i = 0; i < Math.min(12, rows.length) && !styles.has(style); i++) {
+        yield rows[(start + i) % rows.length];
+      }
+      if (styles.has(style)) break;
+    }
+  }
 }
 
 function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
@@ -58291,8 +58414,12 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
   const nextDeck = [];
   const styles = new Map(), families = new Map(), warmRanks = [];
   let warmed = false;
-  const explore = !prefs.style && crossFamilyExplorationDue();
-  let pool, constraints, cursor = 0, start = 0, stride = 1;
+  const temposByStyle = new Map();
+  const signals = swipeTrainingSignalCount();
+  const exploreSkip = !prefs.style && crossFamilyExplorationDue(signals);
+  const exploreVote = !prefs.style && crossFamilyExplorationDue(signals + 1);
+  const explorationRanks = [];
+  let pool, constraints, taste, seeds, cursor = 0, start = 0, stride = 1;
   const add = track => {
     const style = track?.style;
     if (!style || (!prefs.style && (styles.get(style) >= 2 || families.get(familyOf(style)) >= 4))) return;
@@ -58306,10 +58433,13 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
     const family = familyOf(style);
     families.set(family, (families.get(family) || 0) + 1);
     nextDeck.push(track);
-    // Predict only within the selector's eight-track window, under the same
-    // time budget as deck preparation. Release still rechecks every signal.
-    if (warmRanks.length < 8 && (!explore || family !== familyOf(source.style))) {
-      warmRanks.push({ track, score: preparedSwipeScore(track, prefs) });
+    // Around an exploration boundary the eight eligible tracks can differ
+    // for a vote and a silent skip. Score their union once, in idle slices.
+    const outside = (exploreSkip || exploreVote) && explorationRanks.length < 8 && family !== familyOf(source.style);
+    if (warmRanks.length < 8 || outside) {
+      const row = { track, score: preparedSwipeScore(track, prefs, 0, temposByStyle, taste) };
+      if (warmRanks.length < 8) warmRanks.push(row);
+      if (outside) explorationRanks.push(row);
     }
   };
   const run = () => {
@@ -58327,28 +58457,55 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
     const started = performance.now();
     if (!pool) {
       constraints = preparedSwipeConstraints(source);
+      taste = recentSwipeTaste(prefs);
       pool = prefs.style ? catalogTracksForStyle(prefs.style) : catalog;
+      if (!prefs.style) seeds = preparedSwipeSeeds(source.style, taste, styles);
       start = Math.floor(Math.random() * pool.length);
       // Visit all rows once, interleaving style clusters without shuffling the catalog.
       stride = pool.length % 31 === 0 ? 1 : 31;
     }
     const limit = retained.length + pool.length;
     for (let n = 0; n < 40 && cursor < limit && nextDeck.length < 16; n++) {
-      const i = cursor++ - retained.length;
-      add(i < 0 ? retained[i + retained.length] : pool[(start + i * stride) % pool.length]);
+      // Keep six general slots. The rest of the retained deck still serves
+      // as the immediate reserve, even if no personalized seed qualifies.
+      const seed = seeds && nextDeck.length >= 6 && nextDeck.length < 8 ? seeds.next() : null;
+      if (seed && !seed.done) {
+        add(seed.value);
+      } else {
+        if (seed?.done) seeds = null;
+        const i = cursor++ - retained.length;
+        add(i < 0 ? retained[i + retained.length] : pool[(start + i * stride) % pool.length]);
+      }
       if (performance.now() - started >= 4) break;
     }
     const complete = cursor >= limit || nextDeck.length >= 16;
     if (complete || nextDeck.length >= Math.min(8, preparedSwipeTracks.length)) preparedSwipeTracks = nextDeck;
     // Rank as soon as the selector window is full. Keep building the reserve
     // during playback startup, but don't compete for audio until canplay.
-    if (!warmed && (warmRanks.length === 8 || complete) && !swipePreviewStarting()) {
+    const ready = (exploreSkip || exploreVote ? explorationRanks : warmRanks).length === 8;
+    if (!warmed && (ready || complete) && !swipePreviewStarting()) {
       warmed = true;
-      // A vote changes the relative score of the current style. Cover the
-      // best entry on either side without reordering the actual deck.
-      const ranked = warmRanks.sort((a, b) => b.score - a.score).map(row => row.track);
-      const alternate = ranked.find(track => (track.style === source.style) !== (ranked[0].style === source.style));
-      const priority = alternate ? [ranked[0], alternate, ...ranked] : ranked;
+      // Heard votes advance the exploration counter before selection.
+      // A neutral skip does not. Predict all three without mutating feedback.
+      const predict = (positive, reason, explore) => {
+        let best, high = -Infinity;
+        for (const row of explore ? explorationRanks : warmRanks) {
+          const style = row.track.style;
+          // A heard pass will also lower the recent family score.
+          const correction = reason === "taste_mismatch" && familyOf(style) === familyOf(source.style) ? 1.5 : 0;
+          const score = row.score + preparedSwipeReaction(style, source.style, positive, reason, taste, explore) - correction;
+          if (score > high) { high = score; best = row.track; }
+        }
+        return best;
+      };
+      const ranked = warmRanks.slice().sort((a, b) => b.score - a.score);
+      const priority = [
+        predict(true, "", exploreVote), predict(false, "taste_mismatch", exploreVote),
+        predict(false, "unheard_pass", exploreSkip),
+        ranked.find(row => row.track.style === source.style)?.track,
+        ranked.find(row => familyOf(row.track.style) !== familyOf(source.style))?.track,
+        ...ranked.map(row => row.track)
+      ].filter(Boolean);
       // Only the vote-aware queue owns the two control slots. Background
       // warming of the suggestion list must not keep remounting players.
       prewarmPlaybackCandidates([...new Set([...priority, ...preparedSwipeTracks])].slice(0, 4), { stageControls: true });
@@ -58384,14 +58541,14 @@ function pickPreparedSwipeTrack(source, positive, feedbackReason, avoidArtistNam
   // Scope tempo reuse to this synchronous vote. The very next like
   // must influence all candidates, including ones already warmed.
   const temposByStyle = new Map();
+  const taste = recentSwipeTaste(prefs);
   let cursor = 0;
   while (cursor < preparedSwipeTracks.length && ranked.length < 8) {
     const track = preparedSwipeTracks[cursor++];
     if (!track || track === source || (prefs.style && track.style !== prefs.style)) continue;
     if (explore && familyOf(track.style) === familyOf(source.style)) continue;
-    const sameStyle = track.style === source.style;
-    const reaction = positive ? (sameStyle ? 8 : 0) : feedbackReason === "taste_mismatch" && sameStyle ? -4 : 0;
-    ranked.push({ track, score: preparedSwipeScore(track, prefs, reaction, temposByStyle) });
+    const reaction = preparedSwipeReaction(track.style, source.style, positive, feedbackReason, taste, explore);
+    ranked.push({ track, score: preparedSwipeScore(track, prefs, reaction, temposByStyle, taste) });
   }
   ranked.sort((a, b) => b.score - a.score);
   const eligible = track => preparedSwipeAllowed(track, prefs, source, constraints);
