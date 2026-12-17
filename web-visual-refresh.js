@@ -106,6 +106,80 @@
       button.setAttribute("aria-pressed", String(category?.value === button.dataset.quickGenre));
     });
   }
+  // Use the local calendar date, including days with clock changes. The
+  // stable id order keeps the same pick across translations and devices.
+  function dailySubgenre(values, date = new Date()) {
+    const ids = Array.from(new Set(values.filter(Boolean))).sort();
+    if (!ids.length) return "";
+    const day = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000;
+    // Step between families. A coprime stride visits every id exactly once.
+    const gcd = (a, b) => b ? gcd(b, a % b) : a;
+    let stride = Math.max(1, Math.round(ids.length * 0.382));
+    while (gcd(ids.length, stride) !== 1) stride++;
+    return ids[((day * stride) % ids.length + ids.length) % ids.length];
+  }
+
+  function mountDailySubgenre(section, category) {
+    const select = doc.getElementById("style");
+    if (!select || typeof root.chooseWebDiscoveryStyle !== "function") return;
+    const button = doc.createElement("button");
+    button.id = "dailySubgenre";
+    button.type = "button";
+    button.setAttribute("aria-controls", "topSwipeCard");
+    button.innerHTML = '<span class="daily-grooves" aria-hidden="true"></span><span class="daily-copy"><small></small><strong></strong></span><span class="daily-listen"></span>';
+    const label = button.querySelector("small");
+    const title = button.querySelector("strong");
+    const listen = button.querySelector(".daily-listen");
+    const copy = {
+      pt: ["Sugestão do dia", "Ouvir"],
+      en: ["Today’s pick", "Listen"],
+      es: ["Sugerencia del día", "Escuchar"]
+    };
+    let timer;
+    function update() {
+      const now = new Date();
+      const options = Array.from(select.options).filter(o => o.value && !o.disabled && !o.parentElement?.disabled);
+      const id = dailySubgenre(options.map(o => o.value), now);
+      const option = options.find(o => o.value === id);
+      button.hidden = !option;
+      if (option) {
+        const [name, action] = copy[doc.documentElement.lang.slice(0, 2)] || copy.pt;
+        button.dataset.dailyStyle = id;
+        label.textContent = name;
+        title.textContent = option.textContent.trim();
+        listen.textContent = action;
+      }
+      root.clearTimeout(timer);
+      const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+      timer = root.setTimeout(update, midnight - now + 50);
+    }
+    button.addEventListener("click", async () => {
+      if (button.disabled || !enabled() || root.discoveryActionBusy?.()) return;
+      const id = button.dataset.dailyStyle;
+      const card = doc.getElementById("topSwipeCard");
+      button.disabled = true;
+      try {
+        if (category.value) {
+          category.value = "";
+          category.dispatchEvent(new root.Event("change", { bubbles: true }));
+        }
+        const chosen = await root.chooseWebDiscoveryStyle(id);
+        if (chosen && select.value === id && card?.getClientRects().length &&
+            [button, doc.body, card].includes(doc.activeElement)) {
+          card.focus({ preventScroll: true });
+          card.scrollIntoView({ block: "nearest", behavior: "instant" });
+        }
+      } finally {
+        button.disabled = false;
+      }
+    });
+    section.append(button);
+    root.addEventListener("pageshow", update);
+    root.addEventListener("sonic:language-changed", () => root.queueMicrotask(update));
+    doc.addEventListener("visibilitychange", () => { if (!doc.hidden) update(); });
+    update();
+  }
+
   function mountDiscoveryHome() {
     if (!enabled()) return;
     const panel = doc.getElementById("swipeStartPanel");
@@ -151,6 +225,7 @@
       });
       choices.append(button);
     }
+    mountDailySubgenre(section, category);
     section.append(title, choices);
     const phone = root.matchMedia?.("(max-width: 760px)");
     const browser = doc.getElementById("discoverGenreBrowser");
@@ -234,5 +309,5 @@
     refreshCopy();
     return true;
   }
-  root.SonicWebRefresh = { enabled, mount, refreshCopy, mountDiscoveryHome };
+  root.SonicWebRefresh = { enabled, mount, refreshCopy, mountDiscoveryHome, dailySubgenre };
 })(typeof window !== "undefined" ? window : globalThis);

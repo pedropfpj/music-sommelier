@@ -327,6 +327,27 @@ html.sonic-web-refresh #appContent #webStylePicker[aria-busy="true"] button[aria
 html.sonic-web-refresh #appContent .swipe-start-stage:has(#topSwipeCard.is-empty) :is(.listening-platforms,.discovery-utilities,.track-data-review) { display: none; }
 html.sonic-web-refresh #appContent .swipe-start-stage:has(#topSwipeCard.is-empty) #discoveryFilterSummary:not(:has(#discoveryFilterChips:not([hidden]))) { display: none; }
 html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard.is-empty) > #discoverExplore { grid-column: 1 / -1; grid-row: auto; border: 0; padding: 22px 0 0; }
+html.sonic-web-refresh #appContent #dailySubgenre:not([hidden]) {
+  display: flex; align-items: center; gap: 14px; width: 100%; min-height: 68px; margin: 0 0 20px;
+  text-align: left; padding: 12px 15px 12px 12px; border: 0; border-radius: 14px; box-shadow: none;
+  color: #f0faff; background: linear-gradient(110deg,#18374a,#123139 75%,#173d43);
+}
+html.sonic-web-refresh #appContent #dailySubgenre:focus-visible { outline: 2px solid #64ede0; outline-offset: 3px; }
+html.sonic-web-refresh #appContent #dailySubgenre:hover { background-color: #1a454d; filter: brightness(1.08); }
+#dailySubgenre .daily-grooves {
+  flex: 0 0 42px; height: 42px; border-radius: 50%;
+  background: radial-gradient(circle,#0c2432 1px,#65e1d4 2px 7px,transparent 8px),
+    repeating-radial-gradient(circle,#3a6876 0 1px,transparent 1px 3px),
+    conic-gradient(from 45deg,#091e29,#28617c 15%,#091e29 30% 50%,#28617c 65%,#091e29 80%);
+}
+#dailySubgenre .daily-copy { flex: 1; min-width: 0; display: grid; gap: 4px; }
+#dailySubgenre small { font: 600 10px/1.25 "Public Sans",sans-serif; letter-spacing: .09em; text-transform: uppercase; color: #85ddd9; }
+#dailySubgenre strong { font: 600 16px/1.25 "Sora",sans-serif; letter-spacing: -.02em; overflow-wrap: anywhere; }
+#dailySubgenre .daily-listen { display: flex; align-items: center; gap: 8px; font: 600 14px/1 "Public Sans",sans-serif; color: #76eee1; }
+#dailySubgenre .daily-listen::before {
+  content: ""; width: 10px; height: 12px; clip-path: polygon(0 0,100% 50%,0 100%); background: currentColor;
+}
+
 html.sonic-web-refresh #appContent #discoverQuickGenres { margin: 0 0 30px; padding: 0; border: 0; background: transparent; }
 html.sonic-web-refresh #appContent #discoverQuickGenresTitle { margin: 0 0 14px; color: #c9dfe6; font: 500 17px/1.4 "Sora",sans-serif; letter-spacing: -.035em; }
 html.sonic-web-refresh #appContent .discover-genre-tiles { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; }

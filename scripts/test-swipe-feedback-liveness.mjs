@@ -429,4 +429,28 @@ for (const superseded of [false, true]) {
   assert.equal(states.get("aria-disabled"), "true");
   cases++;
 }
+for (const outcome of ["ready", "late", "track", "hidden", "session"]) {
+  const { c } = context();
+  let now = 0, starting = true;
+  const jobs = [], effects = [];
+  c.performance = { now: () => now };
+  c.isWebVisualRefreshEnabled = () => true;
+  c.window.requestAnimationFrame = fn => jobs.push(fn);
+  c.window.setTimeout = fn => jobs.push(fn);
+  c.swipePreviewStarting = () => starting;
+  c.playUiSfx = type => effects.push(type);
+  c.playSwipeReaction("like", c.recommendationSessionGeneration);
+  jobs.shift()(); jobs.shift()();
+  assert.deepEqual(effects, [], "The decoder gets priority");
+  assert.equal(jobs.length, 1);
+  now = outcome === "late" ? 185 : 40;
+  starting = false;
+  if (outcome === "track") c.currentRecommendation = replacement;
+  if (outcome === "hidden") c.document.hidden = true;
+  if (outcome === "session") c.recommendationSessionGeneration++;
+  jobs.shift()();
+  assert.deepEqual(effects, outcome === "ready" ? ["like"] : []);
+  assert.equal(jobs.length, 0);
+  cases++;
+}
 console.log(`Swipe feedback liveness passed: ${cases} offline fault/race/ownership cases; no provider audio or network.`);

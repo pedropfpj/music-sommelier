@@ -373,9 +373,9 @@ async function installPausedNativeMotionFixture() {
   await page.evaluate(() => {
     if (window.motionPausedNativeFixture) throw new Error("Paused motion fixture is already installed");
     const fixture = window.motionPausedNativeFixture = { original: Element.prototype.animate, records: [], playEvents: [] };
-    fixture.onPlay = () => fixture.playEvents.push({ at: performance.now(), key: recommendationTrackKey(currentRecommendation),
+    fixture.onPlay = event => event.target === trackPreview && fixture.playEvents.push({ at: performance.now(), key: recommendationTrackKey(currentRecommendation),
       source: trackPreview.currentSrc, owned: ownedTrackPreviewSource(currentRecommendation, trackPreview) });
-    trackPreview.addEventListener("play", fixture.onPlay);
+    document.addEventListener("play", fixture.onPlay, true);
     Element.prototype.animate = function(...args) {
       const motion = fixture.original.apply(this, args);
       if (this !== topSwipeCard && !this.classList.contains("web-swipe-exit-ghost") && !this.classList.contains("web-swipe-reaction")) return motion;
@@ -417,7 +417,7 @@ async function restorePausedNativeMotionFixture() {
     const fixture = window.motionPausedNativeFixture;
     if (!fixture) return;
     Element.prototype.animate = fixture.original;
-    trackPreview.removeEventListener("play", fixture.onPlay);
+    document.removeEventListener("play", fixture.onPlay, true);
     delete window.motionPausedNativeFixture;
   });
 }
@@ -589,9 +589,9 @@ async function verifyNaturalTrustedTouchFlow() {
       document.addEventListener(type, listener, { capture: true, passive: true });
       window.__naturalListeners.push([type, listener]);
     }
-    window.__naturalOnPlay = () => window.__naturalPlays.push({ at: performance.now(), key: recommendationTrackKey(currentRecommendation),
+    window.__naturalOnPlay = event => event.target === trackPreview && window.__naturalPlays.push({ at: performance.now(), key: recommendationTrackKey(currentRecommendation),
       source: trackPreview.currentSrc, owned: ownedTrackPreviewSource(currentRecommendation, trackPreview) });
-    trackPreview.addEventListener("play", window.__naturalOnPlay);
+    document.addEventListener("play", window.__naturalOnPlay, true);
   });
   try {
     const initialKey = await present(10);
@@ -807,7 +807,7 @@ async function verifyNaturalTrustedTouchFlow() {
     await page.evaluate(() => {
       window.__naturalObserveOutsideTouch = false;
       for (const [type, listener] of window.__naturalListeners || []) document.removeEventListener(type, listener, true);
-      trackPreview.removeEventListener("play", window.__naturalOnPlay);
+      document.removeEventListener("play", window.__naturalOnPlay, true);
     }).catch(() => null);
     await cdp.detach();
   }

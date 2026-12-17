@@ -53,8 +53,7 @@ await page.addInitScript(() => {
   HTMLMediaElement.prototype.play = function (...args) {
     if (this.id === "trackPreview") {
       window.testPlays.push({ owner: this.dataset.previewTrackKey, released: window.testRelease > 0 });
-      if (window.blockOnce) {
-        window.blockOnce = false;
+      if (window.denyAutoplay) {
         return Promise.reject(new DOMException("gesture", "NotAllowedError"));
       }
     }
@@ -182,11 +181,17 @@ try {
   await started(before.key);
   const on = await read();
   assert(Math.abs(on.volume - 0.43) < 0.001 && !on.muted);
-  await page.evaluate(() => { window.blockOnce = true; });
+  // The prepared player can be denied while the previously unlocked
+  // element can still play. Block both to exercise the manual retry UI.
+  await page.evaluate(() => { window.denyAutoplay = true; });
   await page.locator("#topSwipeLikeBtn").click();
   await page.waitForFunction(() => previewPlayBtn.dataset.playbackState === "retry");
   const denied = await read();
   assert(denied.status.includes("navegador"));
+  const attempts = await page.evaluate(start => window.testPlays.slice(start), on.count);
+  assert(attempts.length >= 1 && attempts.length <= 2);
+  assert(attempts.every(attempt => attempt.owner === denied.key));
+  await page.evaluate(() => { window.denyAutoplay = false; });
   await page.locator("#previewPlayBtn").click();
   await started(on.key);
   assert.equal((await read()).key, denied.key);

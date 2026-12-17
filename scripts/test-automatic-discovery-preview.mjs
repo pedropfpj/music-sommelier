@@ -46,6 +46,7 @@ function renderer(importRows=[]){
  c.stopAllActivePlayback=()=>{c.playbackGeneration+=1;c.activePlayback={type:'none',trackKey:'',generation:c.playbackGeneration,state:'idle',player:null};return c.playbackGeneration;};
  c.resolveYouTubeVideoFromApi=async()=>false;c.resolveSoundCloudEmbedForTrack=async()=>false;c.resolvePreviewForTrack=async()=>null;
  c.startEmbeddedPreviewPlaybackFromUserGesture=(track,source)=>{boundaries.embeds.push({track,source});return true;};
+ boundaries.nativeStart=c.startTrackPreviewPlayback;
  c.startTrackPreviewPlayback=async(audio,options)=>{boundaries.events.push({kind:'audio-start',track:c.currentRecommendation,source:audio.src});boundaries.direct.push({source:audio.src,track:c.currentRecommendation,options});const generation=++c.playbackGeneration;c.activePlayback={type:'preview',trackKey:c.recommendationTrackKey(c.currentRecommendation),generation,state:'playing',player:audio};return{ok:true,generation};};
  c.pickPlayableArtistPreviewFallback=async()=>{boundaries.artistFallbacks+=1;return{artist:'Different fixture recording',song:'Must never replace the requested recording',previewUrl:directRow.preview_url};};
  const commit=c.commitTrackPreviewSource;c.commitTrackPreviewSource=(...args)=>{boundaries.commits.push(args);return commit(...args);};
@@ -123,6 +124,115 @@ await check('only a requested swipe preloads the exact clip on the visible playe
   assert.equal(audio.preload,'none');
  }
 });
+await check('only an exact buffered touch preview bypasses the paint wait, on the same player',async()=>{
+ for(const variant of ['ready','metadata','stale','redirect','error','hidden']){
+  const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
+  c.isWebVisualRefreshEnabled=()=>true;c.swipeFeedbackBusy=true;c.currentRecommendation=track;
+  c.playbackGeneration=7;c.activePlayback={type:'none',generation:7,state:'stopped'};
+  const audio=c.trackPreview;audio.hasAttribute=()=>false;audio.querySelector=()=>null;
+  const url=track.previewUrl,other='https://example.invalid/stale';
+  c.prewarmedSwipeAudioByTrack.set(c.recommendationTrackKey(track),{
+   readyState:variant==='metadata'?1:3,error:variant==='error'?{code:2}:null,
+   currentSrc:variant==='stale'?other:url,src:variant==='redirect'?other:url,
+   play(){assert.fail('Detached players must never play');}
+  });
+  c.previewAutoplayRequested=()=>variant!=='hidden';
+  let expire;
+  c.window.requestAnimationFrame=()=>1;c.window.cancelAnimationFrame=noop;
+  c.window.setTimeout=fn=>{expire=fn;return 2;};
+  const attempt=c.renderPreview(track,{fast:true,requireAutomaticPlayback:true,stoppedGeneration:7,afterTouchGlide:true});
+  assert.equal(boundaries.direct.length,Number(variant==='ready'),variant);
+  if(!['ready','hidden'].includes(variant))expire();
+  assert.equal(await attempt,true,variant);
+  assert.equal(c.trackPreview,audio);
+  assert.equal(boundaries.direct.length,Number(variant!=='hidden'),variant);
+  if(variant!=='hidden')assert.equal(c.activePlayback.player,audio);
+ }
+});
+await check('web opening caps speculative players and yields when a visitor starts choosing',async()=>{
+ for(const busy of [false,true]) {
+  const {c}=renderer([directRow]),batches=[];
+  c.currentRecommendation=null;c.isWebVisualRefreshEnabled=()=>true;
+  c.catalog=Array.from({length:10},(_,i)=>({artist:'a'+i,song:'t'+i,style:'techno'}));
+  c.isTrackEligibleForRecommendation=c.trackAllowedForFriendlyFirstImpression=c.trackHasReliableAudioPreview=()=>true;
+  c.trackBlockedByKnownSignals=()=>false;c.FRIENDLY_FIRST_IMPRESSION_STYLE_SET=new Set(['techno']);
+  c.prewarmPlaybackCandidates=tracks=>batches.push(tracks.length);
+  c.pickOpeningSurpriseTrack=()=>c.catalog[9];
+  c.buildGlobalTrackExclusionSet=()=>({});c.buildGlobalArtistExclusionSet=()=>new Set();
+  c.ensureOpeningRotationSlot=async()=>{c.recommendationRunBusy=busy;};
+  await c.prewarmFriendlyOpeningTrack();
+  assert.deepEqual(batches,busy?[2]:[2,1]);
+  c.currentRecommendation=c.catalog[4];
+  await c.prewarmFriendlyOpeningTrack();
+  assert.equal(batches.length,busy?1:2);
+ }
+});
+await check('only the exact fresh player is removed from standby and promoted without another load',async()=>{
+ const {c}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
+ const key=c.recommendationTrackKey(track),url=track.previewUrl;
+ c.trackPreview.isConnected=true;
+ const make=()=>{const a=node();a.src=url;return a;};
+ for(const overrides of [{paused:false},{ended:true},{seeking:true},{currentTime:1},{srcObject:{}},
+   {isConnected:true},{parentNode:{}},{readyState:2},{error:{}},{src:url+'?changed'},{querySelector:()=>({})}]){
+  const warm=Object.assign(make(),overrides);
+  c.prewarmedSwipeAudioByTrack.set(key,warm);
+  assert.equal(c.takePreparedSwipePlayer(track,key,url),null);
+  assert.equal(c.prewarmedSwipeAudioByTrack.get(key),warm);
+ }
+ const redirect=make();Object.defineProperty(redirect,'currentSrc',{value:url+'?redirect'});
+ c.prewarmedSwipeAudioByTrack.set(key,redirect);
+ assert.equal(c.takePreparedSwipePlayer(track,key,url),null);
+ c.prewarmedSwipeAudioByTrack.set(key,make());
+ c.document.activeElement=c.trackPreview;
+ assert.equal(c.takePreparedSwipePlayer(track,key,url),null);
+});
+await check('a warm player starts once and a blocked promotion can retry only on its own unlocked predecessor',async()=>{
+ for(const variant of ['play','blocked','both-blocked','later-vote','stale-session','hidden','other-owner','changed-source']){
+  const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
+  c.isWebVisualRefreshEnabled=()=>true;c.currentRecommendation=track;c.swipeFeedbackBusy=true;
+  c.playbackGeneration=7;c.activePlayback={type:'none',generation:7,state:'stopped'};
+  c.startTrackPreviewPlayback=boundaries.nativeStart;
+  c.watchDirectPreviewStart=()=>null;c.syncPreviewAudioState=noop;
+  c.restorePreviewSourceActions=noop;c.updateDirectPreviewStatus=noop;
+  const key=c.recommendationTrackKey(track),old=c.trackPreview,warm=node(),calls=[],events={};
+  for(const player of [old,warm]){
+   player.isConnected=player===old;
+   player.hasAttribute=k=>Boolean(player.getAttribute(k));
+   player.replaceWith=other=>{assert.ok(player.isConnected&&!other.isConnected);other.isConnected=true;player.isConnected=false;};
+   player.play=async()=>{
+    assert.equal(player,c.trackPreview);assert.ok(player.isConnected);assert.equal(player.src,track.previewUrl);
+    calls.push(player===old?'old':'warm');
+    if(variant==='play'||(player===old&&variant!=='both-blocked')){player.paused=false;return;}
+    if(variant==='later-vote')c.recommendationPreviewRenderToken++;
+    if(variant==='stale-session')c.recommendationSessionGeneration++;
+    if(variant==='hidden')c.previewAutoplayRequested=()=>false;
+    if(variant==='other-owner')c.activePlayback={type:'dj',generation:++c.playbackGeneration};
+    if(variant==='changed-source')player.src=track.previewUrl+'?changed';
+    throw Object.assign(new Error('blocked'),{name:'NotAllowedError'});
+   };
+   player.load=()=>{if(player===warm&&player.src)assert.fail('reloaded buffered media');};
+  }
+  warm.addEventListener=(name,fn)=>{events[name]=fn;};
+  warm.src=track.previewUrl;
+  c.prewarmedSwipeAudioByTrack.set(key,warm);c.prewarmedSwipeTrackKeys.add(key);
+  const ok=await c.renderPreview(track,{fast:true,requireAutomaticPlayback:true,stoppedGeneration:7,afterTouchGlide:true});
+  const retry=['blocked','both-blocked'].includes(variant);
+  assert.equal(ok,['play','blocked'].includes(variant),variant);
+  assert.deepEqual(calls,retry?['warm','old']:['warm'],variant);
+  assert.ok(!c.prewarmedSwipeAudioByTrack.has(key)&&!c.prewarmedSwipeTrackKeys.has(key));
+  if(retry){
+   assert.equal(c.trackPreview,old);assert.equal(c.reusePreparedSwipeAudio,false);
+   assert.equal(old.src,track.previewUrl);
+   const owner=c.activePlayback;
+   await events.pause({target:warm});await events.play({target:warm});
+   assert.equal(c.activePlayback,owner);
+  }
+  if(ok)assert.equal(c.activePlayback.player,c.trackPreview);
+  if(variant==='both-blocked')assert.equal(c.previewPlayBtn.dataset.retryReason,'permission');
+  if(variant==='other-owner')assert.equal(c.activePlayback.type,'dj');
+ }
+});
+
 await check('a playing iOS glide commits the recording before paint and only the current owner starts after it',async()=>{
  for(const variant of ['paint','no-frame','next-card','tab-hidden','new-source','other-player','session-ended']) {
   const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));

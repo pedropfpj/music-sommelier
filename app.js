@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261216swipe33";
+const SONIC_APP_BUILD_ID = "20261216swipe34";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10328,7 +10328,7 @@ const noveltyNotYetBtn = document.getElementById("noveltyNotYetBtn");
 const blockArtistBtn = document.getElementById("blockArtistBtn");
 const previewPanel = document.getElementById("previewPanel");
 const previewStatus = document.getElementById("previewStatus");
-const trackPreview = document.getElementById("trackPreview");
+let trackPreview = document.getElementById("trackPreview");
 const previewPlayBtn = document.getElementById("previewPlayBtn");
 const soundcloudPreviewWrap = document.getElementById("soundcloudPreviewWrap");
 let soundcloudPreviewFrame = document.getElementById("soundcloudPreviewFrame");
@@ -10885,6 +10885,7 @@ let suggestionQueueTracks = [];
 let suggestionQueueArtistStyleMatches = null;
 let suggestionQueueContextKey = "";
 const prewarmedSwipeAudioByTrack = new Map();
+let reusePreparedSwipeAudio = true;
 const prewarmedSwipeCovers = new Map();
 const prewarmedSwipeTrackKeys = new Set();
 const FAST_PREWARM_AUDIO_CACHE_LIMIT = 8;
@@ -21135,6 +21136,28 @@ function createTrackPreviewProbeElement() {
   return probe;
 }
 
+// A prepared player already has the recording buffered and decoded. Only
+// consume it for a verified swipe, after the outgoing player has stopped.
+function takePreparedSwipePlayer(track, key, url) {
+  if (!reusePreparedSwipeAudio || track.source === AUTHORIZED_PREVIEW_SOURCE || url !== track.previewUrl ||
+      !trackPreview.isConnected || document.activeElement === trackPreview) return null;
+  const audio = prewarmedSwipeAudioByTrack.get(key);
+  if (!audio || audio.isConnected || audio.parentNode || !audio.paused || audio.ended || audio.error ||
+      audio.seeking || audio.currentTime !== 0 || audio.srcObject || audio.querySelector?.("source") ||
+      !(audio.readyState >= 3) || normalizePreviewUrl(audio.currentSrc) !== url ||
+      normalizePreviewUrl(declaredMediaElementSource(audio)) !== url) return null;
+
+  // Cache eviction must never reset the active player.
+  prewarmedSwipeAudioByTrack.delete(key);
+  prewarmedSwipeTrackKeys.delete(key);
+  audio.id = trackPreview.id;
+  audio.className = trackPreview.className;
+  audio.controls = trackPreview.controls;
+  audio.setAttribute("aria-label", trackPreview.getAttribute("aria-label") || "");
+  bindDirectPreviewPlayer(audio);
+  return audio;
+}
+
 function commitTrackPreviewSource(track, previewUrl = "", renderToken = 0, stoppedGeneration, startOnSwipe = false) {
   if (!trackPreview || !track || !previewUrl) return false;
   if (track.source === AUTHORIZED_PREVIEW_SOURCE && authorizedPreviewUrl(track) !== previewUrl) return false;
@@ -21157,7 +21180,17 @@ function commitTrackPreviewSource(track, previewUrl = "", renderToken = 0, stopp
   if (!alreadyReset) resetTrackPreviewElement(trackPreview);
   // iOS may postpone loading until play() when preload is "none". Start
   // the exact verified source during the incoming sleeve's first paint.
-  if (alreadyReset && startOnSwipe) trackPreview.preload = "auto";
+  if (alreadyReset && startOnSwipe) {
+    const prepared = takePreparedSwipePlayer(track, trackKey, previewUrl);
+    if (prepared) {
+      trackPreview.replaceWith(prepared);
+      trackPreview = prepared;
+      trackPreview.dataset.previewTrackKey = trackKey;
+      trackPreview.dataset.previewRenderToken = String(renderToken);
+      return true;
+    }
+    trackPreview.preload = "auto";
+  }
   trackPreview.dataset.previewTrackKey = trackKey;
   trackPreview.dataset.previewRenderToken = String(renderToken);
   trackPreview.src = previewUrl;
@@ -22700,18 +22733,21 @@ function recentTempoAffinityScore(track, temposByStyle = null) {
   return affinity / totalWeight * Math.min(2, recent.length * 0.5);
 }
 
-function getAdaptiveScore(track, temposByStyle = null) {
+function artistFeedbackSignals(artist) {
+  let artistLike = 0, artistDislike = 0;
+  if (artist && (adaptiveModel.likedArtists.size || adaptiveModel.dislikedArtists.size)) {
+    for (const key of artistMatchingKeys(artist)) {
+      artistLike = Math.max(artistLike, Number(adaptiveModel.likedArtists.get(key) || 0));
+      artistDislike = Math.max(artistDislike, Number(adaptiveModel.dislikedArtists.get(key) || 0));
+    }
+  }
+  return { artistLike, artistDislike };
+}
+
+function getAdaptiveScore(track, temposByStyle = null, feedback = artistFeedbackSignals(track.artist)) {
   const styleKey = normalize(track.style);
-  const artistKeys = artistMatchingKeys(track.artist);
   const energyKey = normalize(track.energy);
-  const artistLike = Math.max(
-    0,
-    ...Array.from(artistKeys).map((key) => Number(adaptiveModel.likedArtists.get(key) || 0))
-  );
-  const artistDislike = Math.max(
-    0,
-    ...Array.from(artistKeys).map((key) => Number(adaptiveModel.dislikedArtists.get(key) || 0))
-  );
+  const { artistLike, artistDislike } = feedback;
   const like =
     (adaptiveModel.likedStyles.get(styleKey) || 0) * 1.2 +
     artistLike * 1.6 +
@@ -35426,7 +35462,8 @@ async function startTrackPreviewPlayback(audioEl = trackPreview, {
   userInitiated = false,
   automatic = false,
   resumeAt = 0,
-  stoppedGeneration
+  stoppedGeneration,
+  preparedSwipe = false
 } = {}) {
   if (!audioEl || (!userInitiated && !automatic)) {
     return { ok: false, reason: "playback_not_requested" };
@@ -35506,6 +35543,8 @@ async function startTrackPreviewPlayback(audioEl = trackPreview, {
     const stillCurrent = activePlaybackMatches({ type: "preview", generation, player: audioEl });
     if (stillCurrent) {
       clearActivePlayback(generation);
+      // The caller retains the last unlocked player for one guarded retry.
+      if (preparedSwipe) throw error;
       try {
         audioEl.src = previewSource;
         if (audioEl === trackPreview && playbackTrackKey) {
@@ -42255,17 +42294,22 @@ function trackPlaybackLifecycleEvent(eventName = "", source = "", extra = {}) {
 function setPreviewPrimaryPlaybackState(state = "ready") {
   if (!previewPlayBtn) return;
   const normalized = ["ready", "loading", "playing", "retry"].includes(state) ? state : "ready";
-  if (previewPanel) previewPanel.dataset.directAudio = String(Boolean(ownedTrackPreviewSource(currentRecommendation, trackPreview)));
-  previewPlayBtn.dataset.playbackState = normalized;
-  previewPlayBtn.disabled = normalized === "loading";
-  previewPlayBtn.setAttribute("aria-busy", String(normalized === "loading"));
-  previewPlayBtn.textContent = normalized === "playing"
+  if (previewPanel) {
+    const direct = String(Boolean(ownedTrackPreviewSource(currentRecommendation, trackPreview)));
+    if (previewPanel.dataset.directAudio !== direct) previewPanel.dataset.directAudio = direct;
+  }
+  const busy = normalized === "loading";
+  if (previewPlayBtn.dataset.playbackState !== normalized) previewPlayBtn.dataset.playbackState = normalized;
+  if (previewPlayBtn.disabled !== busy) previewPlayBtn.disabled = busy;
+  if (previewPlayBtn.getAttribute?.("aria-busy") !== String(busy)) previewPlayBtn.setAttribute("aria-busy", String(busy));
+  const label = normalized === "playing"
     ? sonicTinyCopy("Parar", "Stop", "Parar")
     : normalized === "loading"
       ? sonicTinyCopy("Iniciando...", "Starting...", "Iniciando...")
       : normalized === "retry"
         ? sonicTinyCopy("Tentar novamente", "Try again", "Intentar de nuevo")
         : sonicTinyCopy("Ouvir faixa", "Listen to track", "Escuchar tema");
+  if (previewPlayBtn.textContent !== label) previewPlayBtn.textContent = label;
   if (normalized === "retry") {
     const retryStatus = { buffer: "previewBufferTimedOut", automatic: "automaticPreviewRetry", permission: "previewPermission" };
     updateDirectPreviewStatus(retryStatus[previewPlayBtn.dataset.retryReason] || "previewStartTimedOut");
@@ -42982,7 +43026,7 @@ function startEmbeddedPreviewPlaybackFromUserGesture(track, preferredSource = ""
 }
 
 async function attemptRenderedPreviewAutoplay(track, {
-  hasDirectPreview = false, requireAutomaticPlayback = automaticDiscoveryPreviewRequired(track), stoppedGeneration
+  hasDirectPreview = false, requireAutomaticPlayback = automaticDiscoveryPreviewRequired(track), stoppedGeneration, fallbackPlayer = null
 } = {}) {
   if (!track || !previewAutoplayRequested()) return false;
   const trackKey = recommendationTrackKey(track);
@@ -43000,7 +43044,10 @@ async function attemptRenderedPreviewAutoplay(track, {
 
   setPreviewPrimaryPlaybackState("loading");
   updateDirectPreviewStatus("previewStarting");
-  const playbackAttempt = startTrackPreviewPlayback(trackPreview, { automatic: true, stoppedGeneration });
+  const player = trackPreview;
+  const session = recommendationSessionGeneration;
+  const recovery = previewRecoveryToken;
+  const playbackAttempt = startTrackPreviewPlayback(player, { automatic: true, stoppedGeneration, preparedSwipe: Boolean(fallbackPlayer) });
   const attemptGeneration = playbackGeneration;
   try {
     trackRecommendationEvent("preview_play_attempted", track, lastPrefs || {}, {
@@ -43021,6 +43068,25 @@ async function attemptRenderedPreviewAutoplay(track, {
     return true;
   } catch (error) {
     if (!isStillCurrentAttempt()) return false;
+    if (fallbackPlayer) {
+      // Safari can grant permission per element. Reuse the previously
+      // unlocked one for this exact track and subsequent swipes. Never
+      // retry across a pause, another owner, a tab change or a later vote.
+      if (player !== trackPreview || currentRecommendation !== track || !recommendationSessionIsCurrent(session) ||
+          previewRecoveryToken !== recovery || !previewAutoplayRequested() || !player.paused ||
+          !activePlaybackMatches({ type: "none", generation: attemptGeneration }) ||
+          !player.isConnected || fallbackPlayer.isConnected || !fallbackPlayer.paused ||
+          fallbackPlayer.hasAttribute("src") || fallbackPlayer.srcObject || fallbackPlayer.querySelector?.("source")) return false;
+      const url = automaticDiscoveryPlaybackSource(track);
+      if (!url || url !== track.previewUrl || normalizePreviewUrl(ownedTrackPreviewSource(track, player)) !== url) return false;
+      reusePreparedSwipeAudio = false;
+      player.replaceWith(fallbackPlayer);
+      trackPreview = fallbackPlayer;
+      resetTrackPreviewElement(player);
+      if (!commitTrackPreviewSource(track, url, renderToken, attemptGeneration, true)) return false;
+      trackPreview.classList.remove("hidden");
+      return attemptRenderedPreviewAutoplay(track, { hasDirectPreview, requireAutomaticPlayback, stoppedGeneration: attemptGeneration });
+    }
     trackPlaybackLifecycleEvent("preview_play_failed", "audio_preview_autoplay", {
       previewKind: "direct_audio",
       automatic: true,
@@ -54459,12 +54525,11 @@ function explicitProfilePreferenceScore(track, prefs = {}) {
   return Array.isArray(profile.musical_preferences) && profile.musical_preferences.includes(track?.style) ? 2 : 0;
 }
 
-function personalTasteScore(track, prefs = {}) {
+function personalTasteScore(track, prefs = {}, feedback = null) {
   if (!track) return 0;
   const trackKey = recommendationTrackKey(track);
   const styleKey = normalize(track.style || "");
-  const artistLike = adaptiveArtistSignal(adaptiveModel.likedArtists, track.artist);
-  const artistDislike = adaptiveArtistSignal(adaptiveModel.dislikedArtists, track.artist);
+  const { artistLike, artistDislike } = feedback || artistFeedbackSignals(track.artist);
   const trackSignal = Number(trackPreferenceSignals.get(trackKey) || 0);
   let score = 0;
 
@@ -58043,21 +58108,31 @@ function prewarmPlaybackCandidates(candidates = []) {
 
 async function prewarmFriendlyOpeningTrack() {
   try {
-    const immediateDirectCandidates = catalog.filter((track) => (
-      track &&
-      isTrackEligibleForRecommendation(track) &&
-      trackAllowedForFriendlyFirstImpression(track) &&
-      FRIENDLY_FIRST_IMPRESSION_STYLE_SET.has(selectableSwipeStyle(track.style || "")) &&
-      trackHasReliableAudioPreview(track) &&
-      !trackBlockedByKnownSignals(track)
-    ));
-    prewarmPlaybackCandidates(
-      [
-        ...immediateDirectCandidates,
-        ...CURATED_FRIENDLY_OPENING_TRACKS.filter((track) => !trackBlockedByKnownSignals(track))
-      ]
-    );
+    // Avoid opening eight media pipelines while the visitor is choosing a
+    // genre. The actual selection and its swipe queue take priority over
+    // guesses about the first song. Keep the rotation pool unchanged.
+    const web = isWebVisualRefreshEnabled();
+    const busy = () => web && (currentRecommendation || discoveryActionBusy());
+    if (busy()) return;
+    const limit = web ? 2 : FAST_PREWARM_AUDIO_CACHE_LIMIT;
+    const immediateDirectCandidates = [];
+    for (const track of catalog) {
+      if (track && isTrackEligibleForRecommendation(track) && trackAllowedForFriendlyFirstImpression(track) &&
+          FRIENDLY_FIRST_IMPRESSION_STYLE_SET.has(selectableSwipeStyle(track.style || "")) &&
+          trackHasReliableAudioPreview(track) && !trackBlockedByKnownSignals(track)) {
+        immediateDirectCandidates.push(track);
+        if (immediateDirectCandidates.length === limit) break;
+      }
+    }
+    if (immediateDirectCandidates.length < limit) {
+      for (const track of CURATED_FRIENDLY_OPENING_TRACKS) {
+        if (!trackBlockedByKnownSignals(track)) immediateDirectCandidates.push(track);
+        if (immediateDirectCandidates.length === limit) break;
+      }
+    }
+    prewarmPlaybackCandidates(immediateDirectCandidates);
     await ensureOpeningRotationSlot();
+    if (busy()) return;
     const knownTrackSignals = buildGlobalTrackExclusionSet([...recommendationMemory]);
     const blockedArtists = buildGlobalArtistExclusionSet();
     const openingTrack = pickOpeningSurpriseTrack({
@@ -58065,6 +58140,10 @@ async function prewarmFriendlyOpeningTrack() {
       blockedTrackKeys: knownTrackSignals.keys,
       blockedTrackTitles: knownTrackSignals.titles
     });
+    if (web) {
+      if (openingTrack) prewarmPlaybackCandidates([openingTrack]);
+      return;
+    }
     const friendlyBackups = [
       ...CURATED_FRIENDLY_OPENING_TRACKS,
       ...catalog.filter((track) => (
@@ -58116,7 +58195,10 @@ function preparedSwipeAllowed(track, prefs, source, constraints) {
 }
 
 function preparedSwipeScore(track, prefs, reaction = 0, temposByStyle = null) {
-  return getAdaptiveScore(track, temposByStyle) + personalTasteScore(track, prefs) + reaction +
+  // Share this candidate's identity lookup only within this score. A
+  // subsequent vote must see the user's updated artist preferences.
+  const feedback = artistFeedbackSignals(track.artist);
+  return getAdaptiveScore(track, temposByStyle, feedback) + personalTasteScore(track, prefs, feedback) + reaction +
     (prewarmedSwipeTrackKeys.has(recommendationTrackKey(track)) ? 1 : 0) - recentLabelDiversityPenalty(track, prefs) * 0.25;
 }
 
@@ -61441,12 +61523,18 @@ function playSwipeReaction(type, generation) {
   // first paint. A rapid subsequent vote supersedes this short effect.
   const track = currentRecommendation;
   const started = performance.now();
-  window.requestAnimationFrame(() => window.setTimeout(() => {
+  const react = () => {
     if (currentRecommendation !== track || !recommendationSessionIsCurrent(generation) ||
-        document.hidden || currentActiveAppTabName() !== "discover" || performance.now() - started > 160 ||
-        (performance.now() - started > 48 && swipePreviewStarting())) return;
+        document.hidden || currentActiveAppTabName() !== "discover" || performance.now() - started > 160) return;
+    // Avoid constructing oscillators while WebKit attaches the decoder.
+    // Drop stale effects instead of queuing them behind a slow preview.
+    if (swipePreviewStarting()) {
+      window.setTimeout(react, 32);
+      return;
+    }
     runSwipeFeedbackUiEffect(() => playUiSfx(type));
-  }, 0));
+  };
+  window.requestAnimationFrame(() => window.setTimeout(react, 0));
 }
 
 async function likeCurrentTrackFromSwipe(triggerEl = swipeLikeBtn, handoff = null) {
@@ -62186,6 +62274,7 @@ async function renderPreview(track, options = {}) {
     // Discovery continues only with the selected recording's prepared direct
     // source. Commit and start it before any async metadata, probe or embed work.
     const preview = automaticDiscoveryPlaybackSource(track);
+    const previousPlayer = trackPreview;
     const shouldAutoplay = autoplayStillRequested();
     if (!preview || currentRecommendation !== track ||
         !commitTrackPreviewSource(track, preview, renderToken, stoppedGeneration, stoppedForSwipe && shouldAutoplay)) {
@@ -62198,12 +62287,19 @@ async function renderPreview(track, options = {}) {
     // Let the current recording win the connection and decoder first.
     // Never starve deferred work if the media server stalls.
     swipePreviewPriorityUntil = shouldAutoplay && isWebVisualRefreshEnabled() ? performance.now() + 1200 : 0;
-    setTrackPreviewVisualState("ready");
+    setTrackPreviewVisualState(stoppedForSwipe && shouldAutoplay ? "searching" : "ready");
     if (!stoppedForSwipe || !shouldAutoplay) {
       setPreviewPrimaryPlaybackState("ready");
       updateDirectPreviewStatus("previewReady");
     }
-    if (shouldAutoplay && stoppedForSwipe && options.afterTouchGlide && window.requestAnimationFrame) {
+    // Start a prepared player at handoff. If it could not be moved (for
+    // example while a native control has focus), reuse the original one.
+    const fallbackPlayer = previousPlayer === trackPreview ? null : previousPlayer;
+    const touchStart = shouldAutoplay && stoppedForSwipe && options.afterTouchGlide;
+    const warm = touchStart && prewarmedSwipeAudioByTrack.get(recommendationTrackKey(track));
+    const ready = warm && !warm.error && warm.readyState >= 3 && preview === track.previewUrl &&
+      normalizePreviewUrl(warm.currentSrc) === preview && normalizePreviewUrl(warm.src) === preview;
+    if (touchStart && !fallbackPlayer && !ready && window.requestAnimationFrame) {
       // iOS can block inside play() while attaching a new media pipeline.
       // Give the incoming cover a paint first, without delaying fetch/load.
       // Mouse, paused playback, buttons and first play must retain activation.
@@ -62234,13 +62330,14 @@ async function renderPreview(track, options = {}) {
           !trackPreviewElementMatchesTrack(track) || trackPreview.dataset.previewRenderToken !== String(renderToken) ||
           normalizePreviewUrl(declaredMediaElementSource(trackPreview)) !== preview) return false;
       if (!autoplayStillRequested()) {
+        setTrackPreviewVisualState("ready");
         setPreviewPrimaryPlaybackState("ready");
         updateDirectPreviewStatus("previewReady");
         return true;
       }
     }
     const started = shouldAutoplay
-      ? await attemptRenderedPreviewAutoplay(track, { hasDirectPreview: true, requireAutomaticPlayback: true, stoppedGeneration })
+      ? await attemptRenderedPreviewAutoplay(track, { hasDirectPreview: true, requireAutomaticPlayback: true, stoppedGeneration, fallbackPlayer })
       : false;
     const stillCurrent = currentRecommendation === track && renderToken === recommendationPreviewRenderToken &&
       automaticInteractionToken === previewRecoveryToken;
@@ -65225,21 +65322,22 @@ async function prepareWeeklyEditionTracks(items = [], context = {}) {
 
 function waitForWeeklyPreviewMedia(track, isCurrent, timeoutMs = 5000) {
   return new Promise(resolve => {
+    const player = trackPreview;
     let settled = false;
     const events = ["loadeddata", "canplay", "error", "abort", "emptied"];
     const finish = ready => {
       if (settled) return;
       settled = true;
       window.clearTimeout(timer);
-      for (const event of events) trackPreview?.removeEventListener(event, check);
+      for (const event of events) player?.removeEventListener(event, check);
       resolve(ready);
     };
     const check = () => {
-      if (!isCurrent() || !trackPreviewElementMatchesTrack(track) || trackPreview?.error) return finish(false);
+      if (player !== trackPreview || !isCurrent() || !trackPreviewElementMatchesTrack(track) || trackPreview?.error) return finish(false);
       if (Number(trackPreview.readyState) >= 2 && Number(trackPreview.duration) > 0) finish(true);
     };
     const timer = window.setTimeout(() => finish(false), timeoutMs);
-    for (const event of events) trackPreview?.addEventListener(event, check);
+    for (const event of events) player?.addEventListener(event, check);
     check();
   });
 }
@@ -71604,108 +71702,117 @@ function updatePlayingDirectPreviewStatus() {
     : "previewLoaded");
 }
 
-bind(trackPreview, "error", () => {
-  if (!trackPreview?.error || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
-  updateDirectPreviewStatus("previewPlayFailed");
-  void recoverCurrentPreviewAfterPlaybackIssue("error");
-});
-
-bind(trackPreview, "play", () => {
-  if (!trackPreview || !trackPreviewElementMatchesTrack(currentRecommendation)) {
-    resetTrackPreviewElement(trackPreview);
-    return;
-  }
-  if (currentRecommendation.source === AUTHORIZED_PREVIEW_SOURCE && !authorizedPreviewUrl(currentRecommendation)) {
-    markAuthorizedPreviewUnavailable(currentRecommendation, "authorization_ended");
-    return;
-  }
-  let generation = activePlaybackMatches({ type: "preview", player: trackPreview })
-    ? activePlayback.generation
-    : 0;
-  if (!generation) {
-    // Programmatic starts already register their playback generation. A play
-    // directly on the native controls is an explicit request to hear the track.
-    prepareExplicitPreviewAudio();
-    generation = stopAllActivePlayback({ reason: "native_preview_play", preserve: "preview" });
-  }
-  setActivePlayback({
-    type: "preview",
-    trackKey: recommendationTrackKey(currentRecommendation),
-    generation,
-    player: trackPreview,
-    state: "loading"
+function bindDirectPreviewPlayer(player) {
+  // Queued pause, error and volume events from a detached player must
+  // not affect the next recording or the user's sound controls.
+  const on = (type, handler) => bind(player, type, event => {
+    if (player === trackPreview) return handler(event);
   });
-  watchDirectPreviewStart(trackPreview, generation);
-  setPreviewPrimaryPlaybackState("loading");
-  setTrackPreviewVisualState("searching");
-  updateDirectPreviewStatus("previewStarting");
-  listeningPrompt?.classList.remove("hidden");
-});
+  on("error", () => {
+    if (!trackPreview?.error || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
+    updateDirectPreviewStatus("previewPlayFailed");
+    void recoverCurrentPreviewAfterPlaybackIssue("error");
+  });
 
-bind(trackPreview, "playing", () => {
-  if (trackPreview?.paused || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
-  if (!activePlaybackMatches({ type: "preview", player: trackPreview })) return;
-  setActivePlayback({ ...activePlayback, state: "playing" });
-  resetDirectPreviewListeningInterval();
-  sampleDirectPreviewListening();
-  setPreviewPrimaryPlaybackState("playing");
-  setTrackPreviewVisualState("playing");
-  updatePlayingDirectPreviewStatus();
-  try {
-    trackRecommendationEvent("preview_played", currentRecommendation, lastPrefs || {}, {
-      source: "audio_preview",
-      previewKind: "direct_audio"
-    });
-  } catch (_err) {}
-});
-
-bind(trackPreview, "timeupdate", () => {
-  if (currentRecommendation?.source === AUTHORIZED_PREVIEW_SOURCE && trackPreviewElementMatchesTrack(currentRecommendation) &&
-      !authorizedPreviewUrl(currentRecommendation)) {
-    markAuthorizedPreviewUnavailable(currentRecommendation, "authorization_ended");
-    return;
-  }
-  directPreviewStartWatch?.checkProgress?.();
-  sampleDirectPreviewListening();
-});
-bind(trackPreview, "waiting", handleDirectPreviewBuffering);
-bind(trackPreview, "stalled", handleDirectPreviewBuffering);
-bind(trackPreview, "seeking", () => {
-  if (directPreviewStartWatch?.kind === "buffer") cancelDirectPreviewStartWatch();
-  resetDirectPreviewListeningInterval();
-});
-bind(trackPreview, "seeked", handleDirectPreviewBuffering);
-bind(trackPreview, "volumechange", () => {
-  resetDirectPreviewListeningInterval();
-  adoptNativePreviewVolume();
-  if (trackPreview?.paused || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
-  if (activePlaybackMatches({ type: "preview", player: trackPreview }) && activePlayback.state === "playing") {
-    sampleDirectPreviewListening();
-    updatePlayingDirectPreviewStatus();
-  }
-});
-
-const finishDirectPreviewPlayback = () => {
-  resetDirectPreviewListeningInterval();
-  if (!trackPreview?.paused || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
-  if (!activePlaybackMatches({ type: "preview", player: trackPreview })) return;
-  clearActivePlayback(activePlayback.generation);
-  setPreviewPrimaryPlaybackState("ready");
-  setTrackPreviewVisualState("ready");
-  updateDirectPreviewStatus(trackPreview.ended ? "previewEnded" : "previewPaused");
-};
-bind(trackPreview, "pause", finishDirectPreviewPlayback);
-bind(trackPreview, "ended", finishDirectPreviewPlayback);
-bind(trackPreview, "ended", () => {
-  if (!isNativeIosRuntime() || urlRequestsScreenshotMode() || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
-  let seconds = 0;
-  try {
-    for (let index = 0; index < trackPreview.played.length; index += 1) {
-      seconds += trackPreview.played.end(index) - trackPreview.played.start(index);
+  on("play", () => {
+    if (!trackPreview || !trackPreviewElementMatchesTrack(currentRecommendation)) {
+      resetTrackPreviewElement(trackPreview);
+      return;
     }
-  } catch (_) { return; }
-  if (seconds >= 20) void capacitorPlugin("SonicReviews")?.completedListening({ seconds }).catch(() => null);
-});
+    if (currentRecommendation.source === AUTHORIZED_PREVIEW_SOURCE && !authorizedPreviewUrl(currentRecommendation)) {
+      markAuthorizedPreviewUnavailable(currentRecommendation, "authorization_ended");
+      return;
+    }
+    let generation = activePlaybackMatches({ type: "preview", player: trackPreview })
+      ? activePlayback.generation
+      : 0;
+    if (!generation) {
+      // Programmatic starts already register their playback generation. A play
+      // directly on the native controls is an explicit request to hear the track.
+      prepareExplicitPreviewAudio();
+      generation = stopAllActivePlayback({ reason: "native_preview_play", preserve: "preview" });
+    }
+    setActivePlayback({
+      type: "preview",
+      trackKey: recommendationTrackKey(currentRecommendation),
+      generation,
+      player: trackPreview,
+      state: "loading"
+    });
+    watchDirectPreviewStart(trackPreview, generation);
+    setPreviewPrimaryPlaybackState("loading");
+    setTrackPreviewVisualState("searching");
+    updateDirectPreviewStatus("previewStarting");
+    listeningPrompt?.classList.remove("hidden");
+  });
+
+  on("playing", () => {
+    if (trackPreview?.paused || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
+    if (!activePlaybackMatches({ type: "preview", player: trackPreview })) return;
+    setActivePlayback({ ...activePlayback, state: "playing" });
+    resetDirectPreviewListeningInterval();
+    sampleDirectPreviewListening();
+    setPreviewPrimaryPlaybackState("playing");
+    setTrackPreviewVisualState("playing");
+    updatePlayingDirectPreviewStatus();
+    try {
+      trackRecommendationEvent("preview_played", currentRecommendation, lastPrefs || {}, {
+        source: "audio_preview",
+        previewKind: "direct_audio"
+      });
+    } catch (_err) {}
+  });
+
+  on("timeupdate", () => {
+    if (currentRecommendation?.source === AUTHORIZED_PREVIEW_SOURCE && trackPreviewElementMatchesTrack(currentRecommendation) &&
+        !authorizedPreviewUrl(currentRecommendation)) {
+      markAuthorizedPreviewUnavailable(currentRecommendation, "authorization_ended");
+      return;
+    }
+    directPreviewStartWatch?.checkProgress?.();
+    sampleDirectPreviewListening();
+  });
+  on("waiting", handleDirectPreviewBuffering);
+  on("stalled", handleDirectPreviewBuffering);
+  on("seeking", () => {
+    if (directPreviewStartWatch?.kind === "buffer") cancelDirectPreviewStartWatch();
+    resetDirectPreviewListeningInterval();
+  });
+  on("seeked", handleDirectPreviewBuffering);
+  on("volumechange", () => {
+    resetDirectPreviewListeningInterval();
+    adoptNativePreviewVolume();
+    if (trackPreview?.paused || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
+    if (activePlaybackMatches({ type: "preview", player: trackPreview }) && activePlayback.state === "playing") {
+      sampleDirectPreviewListening();
+      updatePlayingDirectPreviewStatus();
+    }
+  });
+
+  const finishDirectPreviewPlayback = () => {
+    resetDirectPreviewListeningInterval();
+    if (!trackPreview?.paused || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
+    if (!activePlaybackMatches({ type: "preview", player: trackPreview })) return;
+    clearActivePlayback(activePlayback.generation);
+    setPreviewPrimaryPlaybackState("ready");
+    setTrackPreviewVisualState("ready");
+    updateDirectPreviewStatus(trackPreview.ended ? "previewEnded" : "previewPaused");
+  };
+  on("pause", finishDirectPreviewPlayback);
+  on("ended", finishDirectPreviewPlayback);
+  on("ended", () => {
+    if (!isNativeIosRuntime() || urlRequestsScreenshotMode() || !trackPreviewElementMatchesTrack(currentRecommendation)) return;
+    let seconds = 0;
+    try {
+      for (let index = 0; index < trackPreview.played.length; index += 1) {
+        seconds += trackPreview.played.end(index) - trackPreview.played.start(index);
+      }
+    } catch (_) { return; }
+    if (seconds >= 20) void capacitorPlugin("SonicReviews")?.completedListening({ seconds }).catch(() => null);
+  });
+}
+
+bindDirectPreviewPlayer(trackPreview);
 
 bind(previewPlayBtn, "click", async () => {
   if (!trackPreview || previewPlayBtn?.disabled || !currentRecommendation) return;

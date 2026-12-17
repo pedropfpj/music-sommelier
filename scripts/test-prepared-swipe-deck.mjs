@@ -470,3 +470,27 @@ test("credit deduplication preserves the first overlapping entry and parses each
   assert.deepEqual(Array.from(c.sanitizeRecentPresentedArtists(names)), reference);
   assert.equal(calls, names.length);
 });
+
+test("one artist lookup per prepared score, using the latest feedback on every vote", () => {
+  const { c, sameStyle } = fixture();
+  const track = { ...sameStyle, artist: "First Credit feat. Second Credit" };
+  const keys = c.artistMatchingKeys;
+  const ids = [...keys(track.artist)];
+  assert.ok(ids.length > 1);
+  c.adaptiveModel.likedArtists.set(ids[0], 1);
+  c.adaptiveModel.likedArtists.set(ids[1], 4);
+  c.adaptiveModel.dislikedArtists.set(ids[0], 2);
+  const positive = c.adaptiveArtistSignal(c.adaptiveModel.likedArtists, track.artist);
+  const negative = c.adaptiveArtistSignal(c.adaptiveModel.dislikedArtists, track.artist);
+  assert.deepEqual({ ...c.artistFeedbackSignals(track.artist) }, { artistLike: positive, artistDislike: negative });
+  const prefs = { style: track.style };
+  c.recentLabelDiversityPenalty = () => 0;
+  const expected = c.getAdaptiveScore(track) + c.personalTasteScore(track, prefs) + 3;
+  let calls = 0;
+  c.artistMatchingKeys = name => { calls++; return keys(name); };
+  assert.equal(c.preparedSwipeScore(track, prefs, 3), expected);
+  assert.equal(calls, 1);
+  c.adaptiveModel.likedArtists.clear();
+  assert.ok(c.preparedSwipeScore(track, prefs, 3) < expected);
+  assert.equal(calls, 2);
+});
