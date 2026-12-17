@@ -158,7 +158,7 @@
     <link rel="stylesheet" href="web-visual-refresh.css?v=20261217cbk42" />
     <link rel="stylesheet" href="web-swipe.css?v=20261217pulse40" />
     <link rel="stylesheet" href="dj-visual-refresh.css?v=20261209mobile4" />
-    <link rel="stylesheet" href="news-visual-refresh.css?v=20261209mobile4" />
+    <link rel="stylesheet" href="news-visual-refresh.css?v=20261217journal44" />
   </head>
   <body>
     <a class="skip-link" href="#appContent">Pular para o conteúdo principal</a>
@@ -1820,6 +1820,13 @@
       </section>
 
       <dialog id="sonicNewsReader" class="sonic-news-reader" aria-labelledby="sonicNewsReaderTitle">
+        <div id="sonicNewsReaderTools" hidden>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.3" aria-hidden="true">
+            <path d="M3 10v4m4.5-8v12M12 2v20m4.5-15v10M21 10v4"/>
+          </svg>
+          <span id="sonicNewsReaderName">Jornal Sonic</span>
+          <button id="sonicNewsReaderSize" type="button" aria-pressed="false" aria-label="Aumentar texto"><span aria-hidden="true">a</span><span aria-hidden="true">A</span></button>
+        </div>
         <div class="sonic-news-reader-sheet">
           <button id="sonicNewsReaderClose" class="sonic-news-reader-close" type="button" aria-label="Fechar matéria">×</button>
           <div id="sonicNewsReaderHero" class="sonic-news-reader-hero hidden">

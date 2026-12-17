@@ -349,6 +349,8 @@ const SONIC_NEWS_I18N = {
   pt: {
     headingKicker: "EDIÇÃO DIGITAL · CURADORIA INDEPENDENTE",
     headingTitle: "Jornal Sonic",
+    listenBandcamp: "Ouvir no Bandcamp",
+    readerLarge: "Texto ampliado",
     headingIntro: "A notícia mais recente abre a edição. Todo o histórico continua disponível no Arquivo Sonic.",
     guideAria: "Como as matérias estão organizadas",
     guideNowLabel: "AGORA",
@@ -434,6 +436,8 @@ const SONIC_NEWS_I18N = {
   en: {
     headingKicker: "DIGITAL EDITION · INDEPENDENT CURATION",
     headingTitle: "Sonic Journal",
+    listenBandcamp: "Listen on Bandcamp",
+    readerLarge: "Large text",
     headingIntro: "The latest story leads the edition. The full history remains available in the Sonic Archive.",
     guideAria: "How the stories are organized",
     guideNowLabel: "NOW",
@@ -519,6 +523,8 @@ const SONIC_NEWS_I18N = {
   es: {
     headingKicker: "EDICIÓN DIGITAL · CURADURÍA INDEPENDIENTE",
     headingTitle: "Periódico Sonic",
+    listenBandcamp: "Escuchar en Bandcamp",
+    readerLarge: "Texto ampliado",
     headingIntro: "La noticia más reciente abre la edición. Todo el historial sigue disponible en el Archivo Sonic.",
     guideAria: "Cómo están organizadas las noticias",
     guideNowLabel: "AHORA",
@@ -45590,6 +45596,96 @@ function createSonicNewsMediaFigure(media = {}) {
   return figure;
 }
 
+// Keep the published body intact. Format a listening guide as chapters and
+// releases in the web reader, while preserving original media positions.
+function renderSonicReaderBody(body, article, web) {
+  const links = new Set();
+  if (!body) return links;
+  body.replaceChildren();
+  const media = sonicArticleMedia(article);
+  const inserted = new Set();
+  const blocks = String(article.body || "").split(/\r?\n(?:[ \t]*\r?\n)+/).map(s => s.trim()).filter(Boolean);
+  const flat = value => String(value || "").trim().replace(/\s+/g, " ");
+  const dateLabel = iso => sonicNewsDate(new Date(iso + "T12:00:00Z"), {
+    day: "numeric", month: "short", year: "numeric", timeZone: "UTC"
+  }) || iso;
+  let paragraph = 0, group = body, release = "";
+  const add = (tag, text, className = "", parent = group) => {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    element.textContent = text;
+    parent.appendChild(element);
+    return element;
+  };
+  const renderParagraph = (block, index) => {
+    if (web && index === 0 && flat(block) === flat(article.excerpt)) return;
+    if (web) {
+      const link = block.match(/^(Ouvir|Listen|Escuchar|Fonte|Source|Fuente)\s*:\s*(https?:\/\/\S+)$/i);
+      const url = link && safeExternalUrl(link[2]);
+      if (url) {
+        if (links.has(url)) return;
+        links.add(url);
+        const listening = /^(Ouvir|Listen|Escuchar)$/i.test(link[1]);
+        const bandcamp = /(^|\.)bandcamp\.com$/i.test(new URL(url).hostname);
+        const label = listening && bandcamp ? sonicNewsCopy("listenBandcamp") : link[1];
+        const anchor = add("a", label, listening ? "reader-listen" : "reader-source");
+        anchor.href = url;
+        anchor.rel = "noopener noreferrer";
+        anchor.target = "_blank";
+        if (release) anchor.setAttribute("aria-label", label + " · " + release);
+        return;
+      }
+      const meta = block.match(/^(.+?)\s+·\s+(?:Lançado em|Released on|Publicado el)\s+(\d{4}-\d{2}-\d{2})$/i);
+      if (meta) {
+        const line = add("p", meta[1] + " · ", "reader-release-info");
+        add("time", dateLabel(meta[2]), "", line).dateTime = meta[2];
+        return;
+      }
+      const range = block.match(/^(\d{4}-\d{2}-\d{2})\s+—\s+(\d{4}-\d{2}-\d{2})\s+·\s+(.+)$/s);
+      if (range) {
+        group = body;
+        const note = add("p", "", "reader-edition-note");
+        add("strong", dateLabel(range[1]) + " — " + dateLabel(range[2]), "", note);
+        note.append(range[3]);
+        return;
+      }
+    }
+    add("p", block);
+  };
+  blocks.forEach((block, index) => {
+    const heading = block.match(/^##\s+(.+)$/s);
+    if (heading) {
+      const title = flat(heading[1]);
+      const item = web && title.match(/^(\d+)\.\s+(.+?)\s+—\s+(.+)$/);
+      if (item) {
+        group = add("section", "", "reader-release", body);
+        release = item[2] + " — " + item[3];
+        const h = add("h4", "");
+        add("span", item[1].padStart(2, "0"), "reader-index", h);
+        add("span", item[2], "reader-artist", h);
+        add("span", item[3], "reader-album", h);
+      } else {
+        group = body;
+        release = "";
+        add("h3", title);
+      }
+      return;
+    }
+    paragraph++;
+    renderParagraph(block, index);
+    for (const entry of media) {
+      if (entry.afterParagraph !== paragraph) continue;
+      group.appendChild(createSonicNewsMediaFigure(entry));
+      inserted.add(entry.id);
+    }
+  });
+  for (const entry of media) {
+    if (!inserted.has(entry.id)) body.appendChild(createSonicNewsMediaFigure(entry));
+  }
+  return links;
+}
+
+
 function openSonicNewsReader(article = {}) {
   if (!sonicNewsReader || !article?.id) return;
   sonicEditorialState.activeArticleId = String(article.id || "");
@@ -45609,8 +45705,30 @@ function openSonicNewsReader(article = {}) {
     const element = document.getElementById(id);
     if (element) element.textContent = String(value || "");
   };
-  setText("sonicNewsReaderCategory", article.category || sonicNewsCopy("headingTitle"));
-  setText("sonicNewsReaderTitle", article.title || sonicNewsCopy("articleFallback"));
+  const webReader = isWebVisualRefreshEnabled();
+  const tools = document.getElementById("sonicNewsReaderTools");
+  const sheet = sonicNewsReader.querySelector(".sonic-news-reader-sheet");
+  if (tools && sheet && sonicNewsReaderClose) {
+    tools.hidden = !webReader;
+    if (webReader) {
+      tools.appendChild(sonicNewsReaderClose);
+      setText("sonicNewsReaderName", sonicNewsCopy("headingTitle"));
+      const size = document.getElementById("sonicNewsReaderSize");
+      size.setAttribute("aria-label", sonicNewsCopy("readerLarge"));
+      size.title = sonicNewsCopy("readerLarge");
+      sheet.tabIndex = 0;
+    } else {
+      sheet.prepend(sonicNewsReaderClose);
+    }
+  }
+  const title = article.title || sonicNewsCopy("articleFallback");
+  const weekly = webReader && /^##\s+\d+\.\s+/m.test(article.body || "");
+  const headline = weekly ? title.replace(/\s+[·-]\s+\d{4}-\d{2}-\d{2}$/, "") : title;
+  const category = article.category || sonicNewsCopy("headingTitle");
+  const brand = sonicNewsReader.querySelector(".sonic-news-reader-brand");
+  if (brand) brand.hidden = webReader && (headline === category || category === sonicNewsCopy("headingTitle"));
+  setText("sonicNewsReaderCategory", category);
+  setText("sonicNewsReaderTitle", headline);
   setText("sonicNewsReaderExcerpt", article.excerpt || "");
   setText("sonicNewsReaderByline", sonicNewsCopy("byline", {
     author: article.authorName || sonicNewsCopy("authorFallback")
@@ -45639,36 +45757,10 @@ function openSonicNewsReader(article = {}) {
   if (disclosure) {
     disclosure.textContent = article.disclosure || (article.isSponsored ? sonicNewsCopy("partnershipDisclosure") : "");
     disclosure.classList.toggle("hidden", !disclosure.textContent);
+    disclosure.classList.toggle("reader-curation-note", weekly && !article.isSponsored);
   }
 
-  const body = document.getElementById("sonicNewsReaderBody");
-  if (body) {
-    body.innerHTML = "";
-    const blocks = String(article.body || "").split(/\n{2,}/).map((paragraph) => paragraph.trim()).filter(Boolean);
-    const media = sonicArticleMedia(article);
-    const insertedMedia = new Set();
-    let paragraphNumber = 0;
-    blocks.forEach((block) => {
-      const headingMatch = block.match(/^##\s+(.+)$/s);
-      if (headingMatch) {
-        const heading = document.createElement("h3");
-        heading.textContent = headingMatch[1].replace(/\s+/g, " ").trim();
-        body.appendChild(heading);
-        return;
-      }
-      paragraphNumber += 1;
-      const node = document.createElement("p");
-      node.textContent = block;
-      body.appendChild(node);
-      media.filter((entry) => entry.afterParagraph === paragraphNumber).forEach((entry) => {
-        body.appendChild(createSonicNewsMediaFigure(entry));
-        insertedMedia.add(entry.id);
-      });
-    });
-    media.filter((entry) => !insertedMedia.has(entry.id)).forEach((entry) => {
-      body.appendChild(createSonicNewsMediaFigure(entry));
-    });
-  }
+  const inlineLinks = renderSonicReaderBody(document.getElementById("sonicNewsReaderBody"), article, webReader);
 
   const lineupSection = document.getElementById("sonicNewsReaderLineupSection");
   const lineupList = document.getElementById("sonicNewsReaderLineup");
@@ -45729,6 +45821,7 @@ function openSonicNewsReader(article = {}) {
       }))
     ].filter((item, index, input) => item.url && item.label && input.findIndex((candidate) => candidate.url === item.url) === index);
     links.forEach((item) => {
+      if (inlineLinks.has(item.url)) return;
       const anchor = document.createElement("a");
       anchor.href = item.url;
       anchor.target = "_blank";
@@ -45741,6 +45834,8 @@ function openSonicNewsReader(article = {}) {
   document.body.classList.add("sonic-news-reader-open");
   if (!sonicNewsReader.open && typeof sonicNewsReader.showModal === "function") sonicNewsReader.showModal();
   else sonicNewsReader.setAttribute("open", "");
+  if (sheet) sheet.scrollTop = 0;
+  if (webReader) sonicNewsReaderClose?.focus({ preventScroll: true });
 }
 
 function newsFormElement(id) {
@@ -74010,6 +74105,10 @@ bind(sonicEditorialArchiveFilter, "input", () => {
 });
 bind(sonicEditorialArchiveMore, "click", () => {
   void loadMoreSonicEditorialArticles();
+});
+bind(document.getElementById("sonicNewsReaderSize"), "click", event => {
+  const enlarged = sonicNewsReader.classList.toggle("reader-large");
+  event.currentTarget.setAttribute("aria-pressed", String(enlarged));
 });
 bind(sonicNewsReaderClose, "click", closeSonicNewsReader);
 bind(sonicNewsReader, "click", (event) => {
