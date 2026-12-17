@@ -711,3 +711,25 @@ test("projected likes and heard passes match committed rankings without touching
     assert.deepEqual(score(actual), expected);
   }
 });
+
+test("repeated family likes open up a fresh sibling without bypassing live artist and recording exclusions", () => {
+  const { c, source, sameStyle, prepare, pick, warmed } = fixture();
+  const neighbor = c.catalog.find(t => t.style === "deep_house" && c.trackHasAutomaticDiscoveryPreview(t));
+  assert.ok(neighbor);
+  c.registerSwipeStyleExposure(source.style);
+  const rank = (track, taste) => c.preparedSwipeVoteScore(track, {}, source, true, "", taste);
+  const first = c.recentSwipeTaste({}, source, true);
+  assert.ok(rank(sameStyle, first) > rank(neighbor, first), "a first like still supports continuity");
+  c.likedTrackHistory = [{ style: "progressive_house", likedAt: "2026-12-17T12:00:00Z", source: "swipe_like" }];
+  const second = c.recentSwipeTaste({}, source, true);
+  assert.ok(rank(neighbor, second) > rank(sameStyle, second));
+  prepare([sameStyle, neighbor]);
+  assert.ok(warmed.includes(neighbor));
+  c.likedTrackHistory.unshift({ style: source.style, likedAt: "2026-12-17T12:00:02Z", source: "swipe_like" });
+  assert.equal(pick(), neighbor);
+  c.blockedArtistsMemory.add(neighbor.artist);
+  assert.equal(pick(), sameStyle, "late artist block defeats a warmed favorite");
+  c.blockedArtistsMemory.clear();
+  c.markRecommendationPresented(neighbor, { persist: false });
+  assert.equal(pick(), sameStyle, "an already heard recording cannot win either");
+});

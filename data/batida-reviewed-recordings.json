@@ -4707,6 +4707,426 @@
           "approvedInputRecordSha256": "5100a3fb5294cd56d31293c03c0249291f8e88541bf18d4f0a8e8bbfc02f5425"
         }
       }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Nervoso",
+        "song": "27aca",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/be/f6/8fbef601-8c67-56c1-b367-62a48bc338ac/mzaf_9779244919282831929.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0e/f1/6e/0ef16e91-df98-8397-6178-ed2051f2393a/8445162409544.jpg/600x600bb.jpg",
+        "release_date": "2016-10-28",
+        "duration_sec": "249",
+        "artist_genre": "Batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/dj-nervoso",
+        "source_url": "https://music.apple.com/us/album/27aca/1596155510?i=1596155766&uo=4",
+        "recording_id": "apple_music:1596155766",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Nervoso",
+        "song": "27aca",
+        "recordingUrl": "https://music.apple.com/us/album/27aca/1596155510?i=1596155766&uo=4",
+        "recordingId": "apple_music:1596155766",
+        "provider": "apple_music",
+        "appleTrackId": "1596155766",
+        "releaseTitle": "DJ Nervoso - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/be/f6/8fbef601-8c67-56c1-b367-62a48bc338ac/mzaf_9779244919282831929.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/dj-nervoso",
+        "evidenceLabel": "Príncipe quotes the Resident Advisor review of this batida EP. Bandcamp Daily places DJ Nervoso among the core producers of the genre.",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "batida;Batida;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820;itunes_verified",
+        "priorRowSha256": "3414322be689d136c5feb799b8d086c34a06ece8a7e0c8fd015e254a921bd4f6",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1596155510",
+        "metadataUrl": "https://music.apple.com/us/album/27aca/1596155510",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Nervoso"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:34.741Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/be/f6/8fbef601-8c67-56c1-b367-62a48bc338ac/mzaf_9779244919282831929.plus.aac.p.m4a",
+          "sha256": "1426f00ec8dea54111ba2685294793b4d874f7ee6366096f1dd0cf9c213c4bc0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f6fb6fa5425d8700c7b70f5bfa18e92e4d311296f98c811d13ee254b632530b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1388500290014067,
+          "checkedAt": "2026-12-17T22:05:34.741Z",
+          "recordingId": "apple_music:1596155766",
+          "artist": "DJ Nervoso",
+          "song": "27aca",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/be/f6/8fbef601-8c67-56c1-b367-62a48bc338ac/mzaf_9779244919282831929.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "72b2bf14b71f1facab67998b8510d5b63863c6431495260bf8e4d0710f66559f"
+        },
+        "corroborationUrl": "https://daily.bandcamp.com/lists/batida-kuduro-artists-guide",
+        "appleArtistId": "722855931",
+        "applePrimaryGenre": "Dance",
+        "releaseEvidence": {
+          "kind": "reviewed_release_context",
+          "anchorRecordingId": "apple_music:1348710964",
+          "anchorAlbumId": "1348710954",
+          "reviewedReleaseTrackId": "1348710963",
+          "trackNumber": 4,
+          "trackTimeMillis": 248552,
+          "releaseDate": "2016-10-28",
+          "trackCount": 6,
+          "artistId": "722855931",
+          "appleLookupReceiptSha256": "c451daf2faeadc6514ccd65b1a337ddd85141092401f271a2b975ab3e1833b63",
+          "referenceAlbumReceiptSha256": "03f3d1f0ab2b9509fc8419c85964ec975e26814f40fdf0963d9629671e9a293e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Nervoso",
+        "song": "Ah Ah",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/a1/08/b2a108bc-99f6-fada-af40-59d1827a65fb/mzaf_6031770285600356110.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0e/f1/6e/0ef16e91-df98-8397-6178-ed2051f2393a/8445162409544.jpg/600x600bb.jpg",
+        "release_date": "2016-10-28",
+        "duration_sec": "183",
+        "artist_genre": "Batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/dj-nervoso",
+        "source_url": "https://music.apple.com/us/album/ah-ah/1596155510?i=1596155518&uo=4",
+        "recording_id": "apple_music:1596155518",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Nervoso",
+        "song": "Ah Ah",
+        "recordingUrl": "https://music.apple.com/us/album/ah-ah/1596155510?i=1596155518&uo=4",
+        "recordingId": "apple_music:1596155518",
+        "provider": "apple_music",
+        "appleTrackId": "1596155518",
+        "releaseTitle": "DJ Nervoso - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/a1/08/b2a108bc-99f6-fada-af40-59d1827a65fb/mzaf_6031770285600356110.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/dj-nervoso",
+        "evidenceLabel": "Príncipe quotes the Resident Advisor review of this batida EP. Bandcamp Daily places DJ Nervoso among the core producers of the genre.",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "batida;Batida;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820;itunes_verified",
+        "priorRowSha256": "a5deaf56e0da0e3d457bb28e79fc35fe4fee6c55128dd2e3e10578a7791327b3",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1596155510",
+        "metadataUrl": "https://music.apple.com/us/album/ah-ah/1596155510",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Nervoso"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:34.623Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/a1/08/b2a108bc-99f6-fada-af40-59d1827a65fb/mzaf_6031770285600356110.plus.aac.p.m4a",
+          "sha256": "358b5e9b1be166848246022c6ddbfc4751334a505b2b189b5cc5cda0690ebeeb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f6fb6fa5425d8700c7b70f5bfa18e92e4d311296f98c811d13ee254b632530b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1914925126619402,
+          "checkedAt": "2026-12-17T22:05:34.623Z",
+          "recordingId": "apple_music:1596155518",
+          "artist": "DJ Nervoso",
+          "song": "Ah Ah",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/a1/08/b2a108bc-99f6-fada-af40-59d1827a65fb/mzaf_6031770285600356110.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d305151070421a242aa146fa1669505869faca782ea2548ad5394273a4e6dbf5"
+        },
+        "corroborationUrl": "https://daily.bandcamp.com/lists/batida-kuduro-artists-guide",
+        "appleArtistId": "722855931",
+        "applePrimaryGenre": "Dance",
+        "releaseEvidence": {
+          "kind": "reviewed_release_context",
+          "anchorRecordingId": "apple_music:1348710964",
+          "anchorAlbumId": "1348710954",
+          "reviewedReleaseTrackId": "1348710961",
+          "trackNumber": 2,
+          "trackTimeMillis": 182883,
+          "releaseDate": "2016-10-28",
+          "trackCount": 6,
+          "artistId": "722855931",
+          "appleLookupReceiptSha256": "c451daf2faeadc6514ccd65b1a337ddd85141092401f271a2b975ab3e1833b63",
+          "referenceAlbumReceiptSha256": "03f3d1f0ab2b9509fc8419c85964ec975e26814f40fdf0963d9629671e9a293e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Nervoso",
+        "song": "Avacs",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/6f/3b/1a6f3b1a-af5c-717c-7440-8081e78a378f/mzaf_7554519566700100422.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0e/f1/6e/0ef16e91-df98-8397-6178-ed2051f2393a/8445162409544.jpg/600x600bb.jpg",
+        "release_date": "2016-10-28",
+        "duration_sec": "123",
+        "artist_genre": "Batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/dj-nervoso",
+        "source_url": "https://music.apple.com/us/album/avacs/1596155510?i=1596155523&uo=4",
+        "recording_id": "apple_music:1596155523",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Nervoso",
+        "song": "Avacs",
+        "recordingUrl": "https://music.apple.com/us/album/avacs/1596155510?i=1596155523&uo=4",
+        "recordingId": "apple_music:1596155523",
+        "provider": "apple_music",
+        "appleTrackId": "1596155523",
+        "releaseTitle": "DJ Nervoso - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/6f/3b/1a6f3b1a-af5c-717c-7440-8081e78a378f/mzaf_7554519566700100422.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/dj-nervoso",
+        "evidenceLabel": "Príncipe quotes the Resident Advisor review of this batida EP. Bandcamp Daily places DJ Nervoso among the core producers of the genre.",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "batida;Batida;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820;itunes_verified",
+        "priorRowSha256": "fc4e322b806c5c799d96751c7ac2ac0203f53428082453cc7b08f5345c360628",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1596155510",
+        "metadataUrl": "https://music.apple.com/us/album/avacs/1596155510",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Nervoso"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:35.526Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/6f/3b/1a6f3b1a-af5c-717c-7440-8081e78a378f/mzaf_7554519566700100422.plus.aac.p.m4a",
+          "sha256": "98974dc740722cae5cef242224b5e6ef3cc78f0fbab84167380ef01e13984dbc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f6fb6fa5425d8700c7b70f5bfa18e92e4d311296f98c811d13ee254b632530b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1543105553370943,
+          "checkedAt": "2026-12-17T22:05:35.526Z",
+          "recordingId": "apple_music:1596155523",
+          "artist": "DJ Nervoso",
+          "song": "Avacs",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/6f/3b/1a6f3b1a-af5c-717c-7440-8081e78a378f/mzaf_7554519566700100422.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cfee51ac43bdb617a0c5958fcd9fdb7fe1b9c7e5c7047915d17474894c27f7d1"
+        },
+        "corroborationUrl": "https://daily.bandcamp.com/lists/batida-kuduro-artists-guide",
+        "appleArtistId": "722855931",
+        "applePrimaryGenre": "Dance",
+        "releaseEvidence": {
+          "kind": "reviewed_release_context",
+          "anchorRecordingId": "apple_music:1348710964",
+          "anchorAlbumId": "1348710954",
+          "reviewedReleaseTrackId": "1348710962",
+          "trackNumber": 3,
+          "trackTimeMillis": 123481,
+          "releaseDate": "2016-10-28",
+          "trackCount": 6,
+          "artistId": "722855931",
+          "appleLookupReceiptSha256": "c451daf2faeadc6514ccd65b1a337ddd85141092401f271a2b975ab3e1833b63",
+          "referenceAlbumReceiptSha256": "03f3d1f0ab2b9509fc8419c85964ec975e26814f40fdf0963d9629671e9a293e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "batida",
+        "artist": "DJ Nervoso",
+        "song": "Vuto",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/23/31/ea2331f9-cffe-99be-f161-88a4e02346f2/mzaf_3200073887860926368.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0e/f1/6e/0ef16e91-df98-8397-6178-ed2051f2393a/8445162409544.jpg/600x600bb.jpg",
+        "release_date": "2016-10-28",
+        "duration_sec": "200",
+        "artist_genre": "Batida",
+        "confidence": "high",
+        "genre_evidence_url": "https://principediscos.bandcamp.com/album/dj-nervoso",
+        "source_url": "https://music.apple.com/us/album/vuto/1596155510?i=1596155513&uo=4",
+        "recording_id": "apple_music:1596155513",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "batida",
+        "artist": "DJ Nervoso",
+        "song": "Vuto",
+        "recordingUrl": "https://music.apple.com/us/album/vuto/1596155510?i=1596155513&uo=4",
+        "recordingId": "apple_music:1596155513",
+        "provider": "apple_music",
+        "appleTrackId": "1596155513",
+        "releaseTitle": "DJ Nervoso - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/23/31/ea2331f9-cffe-99be-f161-88a4e02346f2/mzaf_3200073887860926368.plus.aac.p.m4a",
+        "evidenceUrl": "https://principediscos.bandcamp.com/album/dj-nervoso",
+        "evidenceLabel": "Príncipe quotes the Resident Advisor review of this batida EP. Bandcamp Daily places DJ Nervoso among the core producers of the genre.",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "batida;Batida;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820;itunes_verified",
+        "priorRowSha256": "c43a731118dc4a9721d2f22a99141fb460ec9bf347ec4c2de1ea9513a189eb36",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1596155510",
+        "metadataUrl": "https://music.apple.com/us/album/vuto/1596155510",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Nervoso"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:36.484Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/23/31/ea2331f9-cffe-99be-f161-88a4e02346f2/mzaf_3200073887860926368.plus.aac.p.m4a",
+          "sha256": "8e7872bbd95ddd404eb50b1d84cc88ee8a0d8267816fc50a8fff00712f9bf05c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f6fb6fa5425d8700c7b70f5bfa18e92e4d311296f98c811d13ee254b632530b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1739001746655364,
+          "checkedAt": "2026-12-17T22:05:36.484Z",
+          "recordingId": "apple_music:1596155513",
+          "artist": "DJ Nervoso",
+          "song": "Vuto",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/23/31/ea2331f9-cffe-99be-f161-88a4e02346f2/mzaf_3200073887860926368.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "31b2ee2f08bfc2a2e6e05d85a030967ad97f906b3f1d5e0f753f54d0a01c441a"
+        },
+        "corroborationUrl": "https://daily.bandcamp.com/lists/batida-kuduro-artists-guide",
+        "appleArtistId": "722855931",
+        "applePrimaryGenre": "Dance",
+        "releaseEvidence": {
+          "kind": "reviewed_release_context",
+          "anchorRecordingId": "apple_music:1348710964",
+          "anchorAlbumId": "1348710954",
+          "reviewedReleaseTrackId": "1348710955",
+          "trackNumber": 1,
+          "trackTimeMillis": 199993,
+          "releaseDate": "2016-10-28",
+          "trackCount": 6,
+          "artistId": "722855931",
+          "appleLookupReceiptSha256": "c451daf2faeadc6514ccd65b1a337ddd85141092401f271a2b975ab3e1833b63",
+          "referenceAlbumReceiptSha256": "03f3d1f0ab2b9509fc8419c85964ec975e26814f40fdf0963d9629671e9a293e"
+        }
+      }
     }
   ],
   "identityAliases": [
@@ -5064,7 +5484,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-15T01:04:57.395Z",
+  "checkedAt": "2026-12-17T22:05:36.484Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1441629856",

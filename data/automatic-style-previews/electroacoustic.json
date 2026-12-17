@@ -985,12 +985,279 @@
           "approvedInputRecordSha256": "75091b78520a1b3a3221e82d90cb81f54b4587cf2c2d655e3be5f906346766df"
         }
       }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Hildegard Westerkamp",
+        "song": "Talking Rain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/93/a9/9a/93a99a75-e574-dd7b-fcd4-4e6354c4e9ff/mzaf_8070861148769659041.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/61/e9/83/61e98391-4c34-23ee-978e-7e80d3f177bd/ES-98001.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "1051",
+        "artist_genre": "Electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/talking-rain/589024074?i=589024085&uo=4",
+        "source_url": "https://music.apple.com/us/album/talking-rain/589024074?i=589024085&uo=4",
+        "recording_id": "apple_music:589024085",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Hildegard Westerkamp",
+        "song": "Talking Rain",
+        "recordingUrl": "https://music.apple.com/us/album/talking-rain/589024074?i=589024085&uo=4",
+        "recordingId": "apple_music:589024085",
+        "provider": "apple_music",
+        "appleTrackId": "589024085",
+        "releaseTitle": "Harangue I",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/93/a9/9a/93a99a75-e574-dd7b-fcd4-4e6354c4e9ff/mzaf_8070861148769659041.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/talking-rain/589024074?i=589024085&uo=4",
+        "evidenceLabel": "Sonic Search · electroacoustic · underrepresented_subgenre_expansion_v18_20260820 · Harangue I",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "electroacoustic;Electroacoustic;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820",
+        "priorRowSha256": "bf5620c98b306f7217e236f008abf9841a6836b8de97114f5c9a7946d9613938",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "589024074",
+        "metadataUrl": "https://music.apple.com/us/album/talking-rain/589024074",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hildegard Westerkamp"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:40.906Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/93/a9/9a/93a99a75-e574-dd7b-fcd4-4e6354c4e9ff/mzaf_8070861148769659041.plus.aac.p.m4a",
+          "sha256": "a529c7775ccff3bbe43043a8a1fa230bd58490ec7c9b7233396da0dc527daea5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "42a64f8e08dea4747706faff84ea30384dc89b4706c6b0a409792cffd43de463",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.15310875266473,
+          "checkedAt": "2026-12-17T22:05:40.906Z",
+          "recordingId": "apple_music:589024085",
+          "artist": "Hildegard Westerkamp",
+          "song": "Talking Rain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/93/a9/9a/93a99a75-e574-dd7b-fcd4-4e6354c4e9ff/mzaf_8070861148769659041.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5621f9a099fb65a7ab262c6e2bf327e1d2afe692e7119c9d72cb54f5d2ed80ba"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Luc Ferrari",
+        "song": "Presque rien avec files",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/84/74/4b847425-8ae4-6d14-d7a5-09591a6aa154/mzaf_3956699507643732391.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bf/82/e0/bf82e0d2-8e77-70ef-4e52-79fbf300cfec/786497543724.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "848",
+        "artist_genre": "Electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/presque-rien-avec-files/835112441?i=835112542&uo=4",
+        "source_url": "https://music.apple.com/us/album/presque-rien-avec-files/835112441?i=835112542&uo=4",
+        "recording_id": "apple_music:835112542",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Luc Ferrari",
+        "song": "Presque rien avec files",
+        "recordingUrl": "https://music.apple.com/us/album/presque-rien-avec-files/835112441?i=835112542&uo=4",
+        "recordingId": "apple_music:835112542",
+        "provider": "apple_music",
+        "appleTrackId": "835112542",
+        "releaseTitle": "Acousmatrix - The History of Electronic Music III",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/84/74/4b847425-8ae4-6d14-d7a5-09591a6aa154/mzaf_3956699507643732391.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/presque-rien-avec-files/835112441?i=835112542&uo=4",
+        "evidenceLabel": "Sonic Search · electroacoustic · underrepresented_subgenre_expansion_v18_20260820 · Acousmatrix - The History of Electronic Music III",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "electroacoustic;Electroacoustic;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820",
+        "priorRowSha256": "865a516bfcbf740f72c7fea57fe90052d0958d94efa15a380df46772924dfc41",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "835112441",
+        "metadataUrl": "https://music.apple.com/us/album/presque-rien-avec-files/835112441",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luc Ferrari"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:44.006Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/84/74/4b847425-8ae4-6d14-d7a5-09591a6aa154/mzaf_3956699507643732391.plus.aac.p.m4a",
+          "sha256": "fcb18ae0ae8a70f217fe85481b3856bc59a87a286d148ec3775739921ae51021",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2457db78f08d127cb80a8d6c1840482688c386aa3425737faea53b56808173ce",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1881637039951194,
+          "checkedAt": "2026-12-17T22:05:44.006Z",
+          "recordingId": "apple_music:835112542",
+          "artist": "Luc Ferrari",
+          "song": "Presque rien avec files",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/84/74/4b847425-8ae4-6d14-d7a5-09591a6aa154/mzaf_3956699507643732391.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0c18116ef3af5b8e8e4f20dc6a9a97b712c8a88e0e03c58db37ebfd4fbf41a29"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electroacoustic",
+        "artist": "Trevor Wishart",
+        "song": "Arrival",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5e/ec/fd/5eecfdee-b639-7653-9b55-178eeb053fd7/mzaf_807569033334739455.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a0/86/3b/a0863b61-800d-1c2c-1b60-6bc5d72c5c32/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-06-07",
+        "duration_sec": "1100",
+        "artist_genre": "Electroacoustic",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/arrival/1418156565?i=1418156574&uo=4",
+        "source_url": "https://music.apple.com/us/album/arrival/1418156565?i=1418156574&uo=4",
+        "recording_id": "apple_music:1418156574",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electroacoustic",
+        "artist": "Trevor Wishart",
+        "song": "Arrival",
+        "recordingUrl": "https://music.apple.com/us/album/arrival/1418156565?i=1418156574&uo=4",
+        "recordingId": "apple_music:1418156574",
+        "provider": "apple_music",
+        "appleTrackId": "1418156574",
+        "releaseTitle": "Arrival - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5e/ec/fd/5eecfdee-b639-7653-9b55-178eeb053fd7/mzaf_807569033334739455.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/arrival/1418156565?i=1418156574&uo=4",
+        "evidenceLabel": "Sonic Search · electroacoustic · underrepresented_subgenre_expansion_v18_20260820 · Arrival - EP",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "electroacoustic;Electroacoustic;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820",
+        "priorRowSha256": "108d8f2b812f871eb22e6eaa346ba321146a0c0f5383e195fee20c09df38269a",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1418156565",
+        "metadataUrl": "https://music.apple.com/us/album/arrival/1418156565",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Trevor Wishart"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:42.345Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5e/ec/fd/5eecfdee-b639-7653-9b55-178eeb053fd7/mzaf_807569033334739455.plus.aac.p.m4a",
+          "sha256": "ec2e0db5cdaca9bf81447ca7797473d0f40b77d8215423141fe92e4f93bb5a01",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c2854f733b0de087a5fa0f7dc284aef98b459bf9c2a197800ea2a71ab4907ba3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148342479995199,
+          "checkedAt": "2026-12-17T22:05:42.345Z",
+          "recordingId": "apple_music:1418156574",
+          "artist": "Trevor Wishart",
+          "song": "Arrival",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/5e/ec/fd/5eecfdee-b639-7653-9b55-178eeb053fd7/mzaf_807569033334739455.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "abb75be3abda8797488f0c8fa06a03e58291a414e1825669909d55a860709a32"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:05:33.949Z",
+  "checkedAt": "2026-12-17T22:05:44.006Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1589249397",

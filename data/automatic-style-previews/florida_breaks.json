@@ -827,6 +827,95 @@
           "approvedInputRecordSha256": "c2db8524194c556d59e9a0f4c9be9f0a97c2f16832b983d217db85f9ced70b29"
         }
       }
+    },
+    {
+      "row": {
+        "style": "florida_breaks",
+        "artist": "Sharaz",
+        "song": "Shake Dat Thang (Radio Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/e1/c9/97e1c9b2-d0d1-4c60-7dd5-909fc3f523c9/mzaf_15256555210656895623.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5e/e2/45/5ee245c2-7238-f30f-cbda-14da369f239e/889211105274.jpg/600x600bb.jpg",
+        "release_date": "2014-10-31",
+        "duration_sec": "198",
+        "artist_genre": "Florida Breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/shake-dat-thang-radio-edit/929619432?i=929619437&uo=4",
+        "source_url": "https://music.apple.com/us/album/shake-dat-thang-radio-edit/929619432?i=929619437&uo=4",
+        "recording_id": "apple_music:929619437",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "florida_breaks",
+        "artist": "Sharaz",
+        "song": "Shake Dat Thang (Radio Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/shake-dat-thang-radio-edit/929619432?i=929619437&uo=4",
+        "recordingId": "apple_music:929619437",
+        "provider": "apple_music",
+        "appleTrackId": "929619437",
+        "releaseTitle": "The Boogie Monster",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/e1/c9/97e1c9b2-d0d1-4c60-7dd5-909fc3f523c9/mzaf_15256555210656895623.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/shake-dat-thang-radio-edit/929619432?i=929619437&uo=4",
+        "evidenceLabel": "Sonic Search · florida breaks · underrepresented_subgenre_expansion_v18_20260820 · The Boogie Monster",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "florida_breaks;Florida Breaks;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820",
+        "priorRowSha256": "761719fa92dbdc853ccf4c9d83e2499fe71c2e1e80e4bd03a2c9e9de7357c77a",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "929619432",
+        "metadataUrl": "https://music.apple.com/us/album/shake-dat-thang-radio-edit/929619432",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sharaz"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:47.549Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/e1/c9/97e1c9b2-d0d1-4c60-7dd5-909fc3f523c9/mzaf_15256555210656895623.plus.aac.p.m4a",
+          "sha256": "36ec9cae0af4ff0cf115c95f7f96a83d6493dd82d4624d67c0716ec0e399b4a3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f9a94331f573b0ff242c389e246479fd2e025e76cc15365f6f62629cda8d7a2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.14109337466127,
+          "checkedAt": "2026-12-17T22:05:47.549Z",
+          "recordingId": "apple_music:929619437",
+          "artist": "Sharaz",
+          "song": "Shake Dat Thang (Radio Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/e1/c9/97e1c9b2-d0d1-4c60-7dd5-909fc3f523c9/mzaf_15256555210656895623.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d5114dae607dfe151c678a8edd722894a82cebd84d6cfd91130ef6e8c3d043db"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -841,7 +930,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-15T01:05:29.531Z",
+  "checkedAt": "2026-12-17T22:05:47.549Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1775595613",

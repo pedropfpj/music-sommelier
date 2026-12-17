@@ -5013,7 +5013,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261217discovery43";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261217previews45";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
@@ -5111,7 +5111,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261217discovery43";
+const SONIC_APP_BUILD_ID = "20261217previews45";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -58819,22 +58819,29 @@ function recentSwipeTaste(prefs, pending = null, liked = false) {
   };
 }
 
+// One vote contributes at most 1. Two recent likes contribute 1 + 0.73,
+// while intervening heard rejections reduce confidence in this family.
+const SWIPE_FAMILY_CONFIDENCE = 1.5;
+
 function preparedSwipeReaction(style, sourceStyle, positive, reason, taste, explore) {
+  // Don't return a twice-presented style immediately after a skip.
+  if (taste.rotate === style) return -5;
   const exposures = swipeStyleExposureCounts.get(style) || 0;
   const same = style === sourceStyle;
-  const family = familyOf(sourceStyle);
-  const neighbor = STYLE_SIMILAR_FALLBACKS[sourceStyle]?.includes(style);
-  const sibling = family !== "outros" && familyOf(style) === family;
-  // Prefer less exposed styles among comparable candidates. A first like
-  // can continue the style. Returning to it opens up adjacent subgenres.
-  const novelty = (explore ? 5 : 3) / (1 + exposures);
-  // A well-liked but isolated style can otherwise win on both style and
-  // family after a skip, even when it just occupied two cards in a row.
-  if (taste.rotate === style) return -5;
+  // A silent pass can vary the queue without teaching a dislike.
+  const novelty = (explore || !positive ? 6 : 3) / (1 + exposures);
   if (!positive) return novelty - (reason === "taste_mismatch" && same ? 4 : 0);
-  if (same) return novelty + (exposures > 1 ? 1 : 8);
-  if (!neighbor && !sibling) return novelty;
-  const branch = taste.rotate || swipeStyleExposureCounts.get(sourceStyle) > 1;
+
+  // A single like favors continuity. Once the listener has confirmed a
+  // family, reward fresh siblings rather than drifting across families.
+  const family = familyOf(sourceStyle);
+  const spread = taste.families.get(family) >= SWIPE_FAMILY_CONFIDENCE;
+  if (same) return novelty + (spread || exposures > 1 ? 1 : 8 / (1 + exposures));
+  const sibling = family !== "outros" && familyOf(style) === family;
+  if (spread && !sibling) return novelty;
+  const neighbor = STYLE_SIMILAR_FALLBACKS[sourceStyle]?.includes(style);
+  if (!sibling && !neighbor) return novelty;
+  const branch = spread || taste.rotate || swipeStyleExposureCounts.get(sourceStyle) > 1;
   return novelty + (neighbor ? 3 : 1.5) + (branch ? 5 / (1 + exposures) : 0);
 }
 
@@ -58900,7 +58907,8 @@ function preparedSwipeBranches(sourceStyle, taste, styles, favorite, best) {
     const related = style => close.includes(style) || STYLE_SIMILAR_FALLBACKS[style]?.includes(anchor) ? 1 : 0;
     rotated.sort((a, b) => related(b) - related(a));
   }
-  return rotated.slice(0, 3);
+  const confident = exploreFamily && taste.families.get(family) >= SWIPE_FAMILY_CONFIDENCE;
+  return rotated.slice(0, confident ? 6 : 3);
 }
 
 // Reserve at most two of the eight slots for continuity and recent taste.
@@ -58935,7 +58943,18 @@ function* preparedSwipeSeeds(sourceStyle, taste, styles) {
   const branch = taste.rotate || swipeStyleExposureCounts.get(sourceStyle) > 1;
   if (branch) adjacent.sort((a, b) => (swipeStyleExposureCounts.get(a) || 0) - (swipeStyleExposureCounts.get(b) || 0));
   const branches = preparedSwipeBranches(sourceStyle, taste, styles, favorite, best);
-  const alternatives = branch ? [...branches, ...adjacent, favorite] : [...branches, favorite, ...adjacent];
+  // If a sparse favorite runs out of unseen artists, try up to two
+  // other recent likes within that family before falling back.
+  const favorites = [favorite];
+  const favoriteFamily = favorite && familyOf(favorite);
+  if (favorite && taste.families.get(favoriteFamily) >= SWIPE_FAMILY_CONFIDENCE) {
+    for (const [style, score] of taste.styles) {
+      if (score <= 0 || style === sourceStyle || style === favorite || familyOf(style) !== favoriteFamily) continue;
+      favorites.push(style);
+      if (favorites.length === 3) break;
+    }
+  }
+  const alternatives = branch ? [...branches, ...adjacent, ...favorites] : [...branches, ...favorites, ...adjacent];
   // Keep the original ceiling of nine alternative styles, with no extra
   // ranking or catalog work on release. Try each alternative at most once.
   for (const targets of [[sourceStyle], [...new Set(alternatives)].slice(0, 9)]) {

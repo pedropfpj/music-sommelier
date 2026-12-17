@@ -821,12 +821,101 @@
           "approvedInputRecordSha256": "b77e3023db69cbb74d74d7497011f547c17dd3a973d34bd8b6bab36b0df11d1a"
         }
       }
+    },
+    {
+      "row": {
+        "style": "makina",
+        "artist": "Sistema 3",
+        "song": "Galguén (Radio Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/e7/87/b0e78713-7500-92a7-25a9-5cbef01c0e7e/mzaf_14920264590177334361.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/ce/7f/09ce7f35-fae6-84df-b19c-cdbde6082f0c/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-02-25",
+        "duration_sec": "229",
+        "artist_genre": "Makina",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/galgu%C3%A9n-radio-edit/1791225782?i=1791225785&uo=4",
+        "source_url": "https://music.apple.com/us/album/galgu%C3%A9n-radio-edit/1791225782?i=1791225785&uo=4",
+        "recording_id": "apple_music:1791225785",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "makina",
+        "artist": "Sistema 3",
+        "song": "Galguén (Radio Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/galgu%C3%A9n-radio-edit/1791225782?i=1791225785&uo=4",
+        "recordingId": "apple_music:1791225785",
+        "provider": "apple_music",
+        "appleTrackId": "1791225785",
+        "releaseTitle": "Sistema 3 Mania - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/e7/87/b0e78713-7500-92a7-25a9-5cbef01c0e7e/mzaf_14920264590177334361.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/galgu%C3%A9n-radio-edit/1791225782?i=1791225785&uo=4",
+        "evidenceLabel": "Sonic Search · makina · underrepresented_subgenre_expansion_v18_20260820 · Sistema 3 Mania - Single",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "makina;Makina;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820",
+        "priorRowSha256": "c7c1b365306d2a1a571246c3563ef027b0d0a624e94e6307ea27718e664e5174",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1791225782",
+        "metadataUrl": "https://music.apple.com/us/album/galgu%C3%A9n-radio-edit/1791225782",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sistema 3"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:31.377Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/e7/87/b0e78713-7500-92a7-25a9-5cbef01c0e7e/mzaf_14920264590177334361.plus.aac.p.m4a",
+          "sha256": "ca123f6634fd7611416b3b1daf21d3e912ce1ac4486c1838f093362cbff9b763",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "647b2212ab5b0b83c84586d85f0871e70ad4dfe6ba2f26a43d6323d8ff628c85",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1008386890000157,
+          "checkedAt": "2026-12-17T22:05:31.377Z",
+          "recordingId": "apple_music:1791225785",
+          "artist": "Sistema 3",
+          "song": "Galguén (Radio Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/e7/87/b0e78713-7500-92a7-25a9-5cbef01c0e7e/mzaf_14920264590177334361.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "67477c16993e98a58a6bd0133d64d26e726cc244b9b432be077ead66cb60a0ed"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:03:39.250Z",
+  "checkedAt": "2026-12-17T22:05:31.377Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1861772195",

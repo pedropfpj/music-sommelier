@@ -30,11 +30,13 @@ async function verifyReceipts() {
   const ids = new Set(), urls = new Set(), audio = new Set();
   const packs = [...AUTOMATIC_REVIEWED_STYLE_SOURCES, ['data/batida-reviewed-recordings.json', 'batida']];
   let legacy = 0;
+  const recovered = new Set();
   const added = new Set(), addedArtists = new Set(), addedStyles = new Set();
   for (const [file, style] of packs) {
     const pack = await read(file);
     for (const {row, proof} of pack.records) {
-      if (!proof.requiredTags?.includes('automatic_variety_20261217')) continue;
+      const existingTitle = proof.requiredTags?.includes('catalog_single_review_20261217');
+      if (!existingTitle && !proof.requiredTags?.includes('automatic_variety_20261217')) continue;
       assert.equal(row.style, style);
       assert.ok(app.reviewedCatalogRowMatches(row, proof), row.recording_id);
       assert.equal(new URL(proof.evidenceUrl).protocol, 'https:');
@@ -50,11 +52,29 @@ async function verifyReceipts() {
       assert.ok(cover.httpStatus === 200 && cover.width >= 300 && cover.height >= 300);
       assert.match(cover.sha256, /^[a-f0-9]{64}$/);
       assert.match(check.sha256, /^[a-f0-9]{64}$/);
-      unique(added, [row.recording_id], 'New recording');
+      if (existingTitle) {
+        // These are original titles with an Apple URL that was previously
+        // filtered out. They must remain bound to the original catalog row.
+        const rows = await read('data/runtime-catalog-v1/' + manifest.styles[style]);
+        const original = rows.find(item => item.source === proof.priorStyleSource &&
+          item.artist === row.artist && item.song === row.song);
+        assert.ok(original, row.recording_id);
+        assert.equal(proof.evidenceKind, 'existing_curated_style_recording');
+        assert.equal(createHash('sha256').update(JSON.stringify(original)).digest('hex'), proof.priorRowSha256);
+        assert.ok(original.source_tags.split(';').includes('curated_artist'));
+        assert.ok(original.source_tags.split(';').includes(style));
+        assert.equal(original.source_url, row.source_url);
+        assert.equal(original.preview_url, row.preview_url);
+        assert.equal(original.duration_sec, row.duration_sec);
+        assert.match(playback.receiptSha256, /^[a-f0-9]{64}$/);
+        unique(recovered, [row.recording_id], 'Recovered recording');
+      } else {
+        unique(added, [row.recording_id], 'New recording');
+        addedArtists.add(proof.appleArtistId);
+        addedStyles.add(style);
+      }
       unique(urls, [row.preview_url], 'New preview URL');
       unique(audio, [check.sha256], 'New audio');
-      addedArtists.add(proof.appleArtistId);
-      addedStyles.add(style);
     }
     if (!pack.varietyCheck) continue;
     const artists = new Set();
@@ -93,6 +113,8 @@ async function verifyReceipts() {
   }
   assert.equal(legacy, 27);
   assert.equal(ids.size, 890);
+  assert.equal(recovered.size, 41);
+  for (const id of recovered) assert.ok(!ids.has(id) && !added.has(id), 'Reused recording ' + id);
   assert.equal(added.size, 403);
   assert.equal(addedArtists.size, 401);
   assert.equal(addedStyles.size, 89);

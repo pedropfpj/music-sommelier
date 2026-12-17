@@ -1519,12 +1519,101 @@
           "receiptSha256": "db0a642827ac7c5d7b2c22cbc860b27600b5e6992d0d1e508a4a354d73b028e8"
         }
       }
+    },
+    {
+      "row": {
+        "style": "italo_disco",
+        "artist": "Gazebo",
+        "song": "I Like Chopin 2020 (Radio Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/9a/7f/989a7fdc-7441-c015-9c9e-22f16cd72325/mzaf_13568020819077175744.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b4/7b/86/b47b86bb-4f40-1454-fad6-3d237033bc65/195081730691.jpg/600x600bb.jpg",
+        "release_date": "2020-05-25",
+        "duration_sec": "241",
+        "artist_genre": "Italo Disco",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/i-like-chopin-2020-radio-edit/1516819771?i=1516820086&uo=4",
+        "source_url": "https://music.apple.com/us/album/i-like-chopin-2020-radio-edit/1516819771?i=1516820086&uo=4",
+        "recording_id": "apple_music:1516820086",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "italo_disco",
+        "artist": "Gazebo",
+        "song": "I Like Chopin 2020 (Radio Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/i-like-chopin-2020-radio-edit/1516819771?i=1516820086&uo=4",
+        "recordingId": "apple_music:1516820086",
+        "provider": "apple_music",
+        "appleTrackId": "1516820086",
+        "releaseTitle": "I Like Chopin 2020 (Radio Coronaversion) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/9a/7f/989a7fdc-7441-c015-9c9e-22f16cd72325/mzaf_13568020819077175744.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/i-like-chopin-2020-radio-edit/1516819771?i=1516820086&uo=4",
+        "evidenceLabel": "Sonic Search · italo disco · underrepresented_subgenre_expansion_v18_20260820 · I Like Chopin 2020 (Radio Coronaversion) - Single",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "italo_disco;Italo Disco;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820;itunes_verified;deezer_verified",
+        "priorRowSha256": "b4ba6f48f19962179ebbdca743828a1d4f07c0234649da28b595da916f1eac9f",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1516819771",
+        "metadataUrl": "https://music.apple.com/us/album/i-like-chopin-2020-radio-edit/1516819771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gazebo"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:06:15.519Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/9a/7f/989a7fdc-7441-c015-9c9e-22f16cd72325/mzaf_13568020819077175744.plus.aac.p.m4a",
+          "sha256": "6546948c26cccdf31a3c841fc4e967bdff30b9a2be5b1a49ba672340bf37deed",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64194d8e37cda3d830d2cdbdf4bbd4c9fd6567375f2906f1d0be46d7cf529618",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1883171770017142,
+          "checkedAt": "2026-12-17T22:06:15.519Z",
+          "recordingId": "apple_music:1516820086",
+          "artist": "Gazebo",
+          "song": "I Like Chopin 2020 (Radio Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/98/9a/7f/989a7fdc-7441-c015-9c9e-22f16cd72325/mzaf_13568020819077175744.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f07ad6b28964e4c3eb4d7812580d9a29cca0a532d28cd187e7137f73fb90a41d"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:07:28.358Z",
+  "checkedAt": "2026-12-17T22:06:15.519Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:364584609",

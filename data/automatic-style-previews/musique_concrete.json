@@ -821,12 +821,190 @@
           "approvedInputRecordSha256": "3548070bdd9b16fa0d5edc35e96eede84d5160d9cc86ed4a42eda027cbf11d79"
         }
       }
+    },
+    {
+      "row": {
+        "style": "musique_concrete",
+        "artist": "Beatriz Ferreyra",
+        "song": "Huellas Entreveradas",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/b8/7a/4cb87a8a-f1b1-31be-4e39-bd4c468508ff/mzaf_5750917727915637139.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ad/c1/fa/adc1fa1f-f103-08ce-d5fa-25c83d1ff26b/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-05-05",
+        "duration_sec": "875",
+        "artist_genre": "Musique Concrete",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/huellas-entreveradas/1501607922?i=1501607924&uo=4",
+        "source_url": "https://music.apple.com/us/album/huellas-entreveradas/1501607922?i=1501607924&uo=4",
+        "recording_id": "apple_music:1501607924",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "musique_concrete",
+        "artist": "Beatriz Ferreyra",
+        "song": "Huellas Entreveradas",
+        "recordingUrl": "https://music.apple.com/us/album/huellas-entreveradas/1501607922?i=1501607924&uo=4",
+        "recordingId": "apple_music:1501607924",
+        "provider": "apple_music",
+        "appleTrackId": "1501607924",
+        "releaseTitle": "Huellas Entreveradas - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/b8/7a/4cb87a8a-f1b1-31be-4e39-bd4c468508ff/mzaf_5750917727915637139.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/huellas-entreveradas/1501607922?i=1501607924&uo=4",
+        "evidenceLabel": "Sonic Search · musique concrete · underrepresented_subgenre_expansion_v18_20260820 · Huellas Entreveradas - EP",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "musique_concrete;Musique Concrete;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820",
+        "priorRowSha256": "29489eb20879c25066ce99a5e254b5601005009f92e9564b499f457df85964e9",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1501607922",
+        "metadataUrl": "https://music.apple.com/us/album/huellas-entreveradas/1501607922",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Beatriz Ferreyra"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:28.973Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/b8/7a/4cb87a8a-f1b1-31be-4e39-bd4c468508ff/mzaf_5750917727915637139.plus.aac.p.m4a",
+          "sha256": "fd3d1f945d9e691ad4c2791fdb5d012edd50f9d5d8a836a624ec2d83a1dbf50e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f0131a0932c80c5cc27d64702994323ef2101ba690aef1df8544d3c38b930164",
+          "width": 600,
+          "height": 599,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1661535676634713,
+          "checkedAt": "2026-12-17T22:05:28.973Z",
+          "recordingId": "apple_music:1501607924",
+          "artist": "Beatriz Ferreyra",
+          "song": "Huellas Entreveradas",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/b8/7a/4cb87a8a-f1b1-31be-4e39-bd4c468508ff/mzaf_5750917727915637139.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "122f6150452ea0a586c885969aed9a8f09ef8246e01c292821e38b9c842e00c1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "musique_concrete",
+        "artist": "Beatriz Ferreyra",
+        "song": "L'autre ... Ou Le Chant Des Marecages",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/01/ce/0b/01ce0bbc-545b-c690-877b-dd626291ede5/mzaf_16928707760496645281.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/fa/ce/ad/facead84-d4ee-4418-7bd2-cbd4a4a2002c/194491877316.jpg/600x600bb.jpg",
+        "release_date": "2020-03-20",
+        "duration_sec": "754",
+        "artist_genre": "Musique Concrete",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lautre-ou-le-chant-des-marecages/1495301906?i=1495301911&uo=4",
+        "source_url": "https://music.apple.com/us/album/lautre-ou-le-chant-des-marecages/1495301906?i=1495301911&uo=4",
+        "recording_id": "apple_music:1495301911",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "musique_concrete",
+        "artist": "Beatriz Ferreyra",
+        "song": "L'autre ... Ou Le Chant Des Marecages",
+        "recordingUrl": "https://music.apple.com/us/album/lautre-ou-le-chant-des-marecages/1495301906?i=1495301911&uo=4",
+        "recordingId": "apple_music:1495301911",
+        "provider": "apple_music",
+        "appleTrackId": "1495301911",
+        "releaseTitle": "Echos+",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/01/ce/0b/01ce0bbc-545b-c690-877b-dd626291ede5/mzaf_16928707760496645281.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lautre-ou-le-chant-des-marecages/1495301906?i=1495301911&uo=4",
+        "evidenceLabel": "Sonic Search · musique concrete · underrepresented_subgenre_expansion_v18_20260820 · Echos+",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "musique_concrete;Musique Concrete;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820",
+        "priorRowSha256": "506a1ed2504713ecf39384517eed5498a9e8cc3fe48bde709417fc225484d4de",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1495301906",
+        "metadataUrl": "https://music.apple.com/us/album/lautre-ou-le-chant-des-marecages/1495301906",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Beatriz Ferreyra"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:28.988Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/01/ce/0b/01ce0bbc-545b-c690-877b-dd626291ede5/mzaf_16928707760496645281.plus.aac.p.m4a",
+          "sha256": "5fa9cfebe4682b3b492772ba2c99ca0d4ba5746c4c89f7a39fa4cba47a5a2561",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c3e49493016a5b3f8028f4e08122602bf345a877024caeeb19fb77a46e99cedc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1768456673326546,
+          "checkedAt": "2026-12-17T22:05:28.988Z",
+          "recordingId": "apple_music:1495301911",
+          "artist": "Beatriz Ferreyra",
+          "song": "L'autre ... Ou Le Chant Des Marecages",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/01/ce/0b/01ce0bbc-545b-c690-877b-dd626291ede5/mzaf_16928707760496645281.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4fc6ce4230490e90bdba9c3bb786fe5ab509473ed014a3c4f271671227afe99f"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:05:20.367Z",
+  "checkedAt": "2026-12-17T22:05:28.988Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:622642586",

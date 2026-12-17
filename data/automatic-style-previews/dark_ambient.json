@@ -1173,12 +1173,101 @@
           "receiptSha256": "be5ee534d92eb73657a07a86f400e7b9aa0b39f91addc48e216ff476964f4d80"
         }
       }
+    },
+    {
+      "row": {
+        "style": "dark_ambient",
+        "artist": "Northaunt",
+        "song": "Night Came to Us",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/d1/16/79d116d4-3a95-c4e4-9d24-9a380f9a4602/mzaf_13171245811655015172.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/56/c9/5b/mzi.mmqtncng.jpg/600x600bb.jpg",
+        "release_date": "2006-03-17",
+        "duration_sec": "857",
+        "artist_genre": "Dark Ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/night-came-to-us/218202532?i=218202649&uo=4",
+        "source_url": "https://music.apple.com/us/album/night-came-to-us/218202532?i=218202649&uo=4",
+        "recording_id": "apple_music:218202649",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_ambient",
+        "artist": "Northaunt",
+        "song": "Night Came to Us",
+        "recordingUrl": "https://music.apple.com/us/album/night-came-to-us/218202532?i=218202649&uo=4",
+        "recordingId": "apple_music:218202649",
+        "provider": "apple_music",
+        "appleTrackId": "218202649",
+        "releaseTitle": "Horizons",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/d1/16/79d116d4-3a95-c4e4-9d24-9a380f9a4602/mzaf_13171245811655015172.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/night-came-to-us/218202532?i=218202649&uo=4",
+        "evidenceLabel": "Sonic Search · dark ambient · underrepresented_subgenre_expansion_v18_20260820 · Horizons",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "dark_ambient;Dark Ambient;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820",
+        "priorRowSha256": "ec7ff4714239f14c982016298906a281314025a44c1802fa0d06ef8f6cb5bf7f",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "218202532",
+        "metadataUrl": "https://music.apple.com/us/album/night-came-to-us/218202532",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Northaunt"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:53.258Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/d1/16/79d116d4-3a95-c4e4-9d24-9a380f9a4602/mzaf_13171245811655015172.plus.aac.p.m4a",
+          "sha256": "2494cc788db437f527b8b442e96fbcfc1f5ed6a5df7190005c3a9f8047556b14",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5463cb92d218b412943d86da77e23aa883de58f8a0583e447aab9fc638fc174f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.138361265001306,
+          "checkedAt": "2026-12-17T22:05:53.258Z",
+          "recordingId": "apple_music:218202649",
+          "artist": "Northaunt",
+          "song": "Night Came to Us",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/d1/16/79d116d4-3a95-c4e4-9d24-9a380f9a4602/mzaf_13171245811655015172.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e942dae32d44549be986fcd4d20a2512798496cc63fbbaa7ebfe25a66c5f1c8c"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:06:08.591Z",
+  "checkedAt": "2026-12-17T22:05:53.258Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1180663371",

@@ -821,12 +821,368 @@
           "approvedInputRecordSha256": "6c2b12064564434887b475e3ad10f3a76abaa091be9e63a06ee50be2c614f268"
         }
       }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Dub Trees",
+        "song": "A Way Of Being Free 'Are You Sitting Comfortably Very Smooth, Very Peaceful Mix' (2024 Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/60/2c/00602c09-79f7-f8c1-1a70-f4c39b061244/mzaf_5798826898457722525.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/d5/2e/c4d52ee6-4cde-0266-dd4f-1c449cfa1a01/5053760141921_cover.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "333",
+        "artist_genre": "Ambient Dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-way-of-being-free-are-you-sitting-comfortably/1861854748?i=1861855056&uo=4",
+        "source_url": "https://music.apple.com/us/album/a-way-of-being-free-are-you-sitting-comfortably/1861854748?i=1861855056&uo=4",
+        "recording_id": "apple_music:1861855056",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Dub Trees",
+        "song": "A Way Of Being Free 'Are You Sitting Comfortably Very Smooth, Very Peaceful Mix' (2024 Remaster)",
+        "recordingUrl": "https://music.apple.com/us/album/a-way-of-being-free-are-you-sitting-comfortably/1861854748?i=1861855056&uo=4",
+        "recordingId": "apple_music:1861855056",
+        "provider": "apple_music",
+        "appleTrackId": "1861855056",
+        "releaseTitle": "Nature Never Did Betray The Heart That Loved Her (2024 Remastered Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/60/2c/00602c09-79f7-f8c1-1a70-f4c39b061244/mzaf_5798826898457722525.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-way-of-being-free-are-you-sitting-comfortably/1861854748?i=1861855056&uo=4",
+        "evidenceLabel": "Sonic Search · ambient dub · low_coverage_subgenre_expansion_v21_20260820 · Nature Never Did Betray The Heart That Loved Her (2024 Remastered Edition)",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "low_coverage_subgenre_expansion_v21_20260820",
+        "priorStyleTags": "ambient_dub;Ambient Dub;curated_artist;playable_depth;low_coverage_subgenre_expansion_v21_20260820",
+        "priorRowSha256": "ff8a5e4a851007bcdf287edae76ff0dc9cb7a248b239c240404fc0683bb98164",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861854748",
+        "metadataUrl": "https://music.apple.com/us/album/a-way-of-being-free-are-you-sitting-comfortably/1861854748",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dub Trees"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:44.984Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/60/2c/00602c09-79f7-f8c1-1a70-f4c39b061244/mzaf_5798826898457722525.plus.aac.p.m4a",
+          "sha256": "666b357dd6d56cd217b38bb9a5834453a212e7189d072c6023f3737ee2169c6a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38bd5db959b9e81f51ea26e58c9cc09db70f12ab2c64d4199e550b1ad9a8f658",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1422785746662116,
+          "checkedAt": "2026-12-17T22:05:44.984Z",
+          "recordingId": "apple_music:1861855056",
+          "artist": "Dub Trees",
+          "song": "A Way Of Being Free 'Are You Sitting Comfortably Very Smooth, Very Peaceful Mix' (2024 Remaster)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/60/2c/00602c09-79f7-f8c1-1a70-f4c39b061244/mzaf_5798826898457722525.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "56d6de0630e2cae5ecbefbcf54a9df3bc292b158aa8562e6edc6888ea892cf7a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Dub Trees",
+        "song": "Buffalo 'Utterly Incredible Too Long Ago Sometimes Mix' (2024 Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/ed/60/f9ed6048-4c65-f1ea-68c3-ad371c040304/mzaf_5957113642855174322.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/d5/2e/c4d52ee6-4cde-0266-dd4f-1c449cfa1a01/5053760141921_cover.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "636",
+        "artist_genre": "Ambient Dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/buffalo-utterly-incredible-too-long-ago-sometimes-mix/1861854748?i=1861854766&uo=4",
+        "source_url": "https://music.apple.com/us/album/buffalo-utterly-incredible-too-long-ago-sometimes-mix/1861854748?i=1861854766&uo=4",
+        "recording_id": "apple_music:1861854766",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Dub Trees",
+        "song": "Buffalo 'Utterly Incredible Too Long Ago Sometimes Mix' (2024 Remaster)",
+        "recordingUrl": "https://music.apple.com/us/album/buffalo-utterly-incredible-too-long-ago-sometimes-mix/1861854748?i=1861854766&uo=4",
+        "recordingId": "apple_music:1861854766",
+        "provider": "apple_music",
+        "appleTrackId": "1861854766",
+        "releaseTitle": "Nature Never Did Betray The Heart That Loved Her (2024 Remastered Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/ed/60/f9ed6048-4c65-f1ea-68c3-ad371c040304/mzaf_5957113642855174322.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/buffalo-utterly-incredible-too-long-ago-sometimes-mix/1861854748?i=1861854766&uo=4",
+        "evidenceLabel": "Sonic Search · ambient dub · low_coverage_subgenre_expansion_v21_20260820 · Nature Never Did Betray The Heart That Loved Her (2024 Remastered Edition)",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "low_coverage_subgenre_expansion_v21_20260820",
+        "priorStyleTags": "ambient_dub;Ambient Dub;curated_artist;playable_depth;low_coverage_subgenre_expansion_v21_20260820",
+        "priorRowSha256": "79d631458b0ad45d3b12743696dce105eca15818930912ec55309bc80040a74b",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861854748",
+        "metadataUrl": "https://music.apple.com/us/album/buffalo-utterly-incredible-too-long-ago-sometimes-mix/1861854748",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dub Trees"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:42.306Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/ed/60/f9ed6048-4c65-f1ea-68c3-ad371c040304/mzaf_5957113642855174322.plus.aac.p.m4a",
+          "sha256": "8bb4fda2919d06f982b301fecb2d4f456677bc2da93147dccc8b610996763e5a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38bd5db959b9e81f51ea26e58c9cc09db70f12ab2c64d4199e550b1ad9a8f658",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1948581766660245,
+          "checkedAt": "2026-12-17T22:05:42.306Z",
+          "recordingId": "apple_music:1861854766",
+          "artist": "Dub Trees",
+          "song": "Buffalo 'Utterly Incredible Too Long Ago Sometimes Mix' (2024 Remaster)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/ed/60/f9ed6048-4c65-f1ea-68c3-ad371c040304/mzaf_5957113642855174322.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9f113116da47e958ab7f7341f5ad8c6a934ddde390f81f7c5165eca717fa866c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Dub Trees",
+        "song": "Cobalt Waterfall 'Opalescent Dawn Mix' (2024 Remaster)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/1a/9d/d91a9dc3-bb45-b428-ff6e-40dd992a7c52/mzaf_1443189043924834496.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/d5/2e/c4d52ee6-4cde-0266-dd4f-1c449cfa1a01/5053760141921_cover.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "150",
+        "artist_genre": "Ambient Dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cobalt-waterfall-opalescent-dawn-mix-2024-remaster/1861854748?i=1861854775&uo=4",
+        "source_url": "https://music.apple.com/us/album/cobalt-waterfall-opalescent-dawn-mix-2024-remaster/1861854748?i=1861854775&uo=4",
+        "recording_id": "apple_music:1861854775",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Dub Trees",
+        "song": "Cobalt Waterfall 'Opalescent Dawn Mix' (2024 Remaster)",
+        "recordingUrl": "https://music.apple.com/us/album/cobalt-waterfall-opalescent-dawn-mix-2024-remaster/1861854748?i=1861854775&uo=4",
+        "recordingId": "apple_music:1861854775",
+        "provider": "apple_music",
+        "appleTrackId": "1861854775",
+        "releaseTitle": "Nature Never Did Betray The Heart That Loved Her (2024 Remastered Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/1a/9d/d91a9dc3-bb45-b428-ff6e-40dd992a7c52/mzaf_1443189043924834496.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cobalt-waterfall-opalescent-dawn-mix-2024-remaster/1861854748?i=1861854775&uo=4",
+        "evidenceLabel": "Sonic Search · ambient dub · low_coverage_subgenre_expansion_v21_20260820 · Nature Never Did Betray The Heart That Loved Her (2024 Remastered Edition)",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "low_coverage_subgenre_expansion_v21_20260820",
+        "priorStyleTags": "ambient_dub;Ambient Dub;curated_artist;playable_depth;low_coverage_subgenre_expansion_v21_20260820",
+        "priorRowSha256": "cf74a51b5aeb1501260999c3d012bd2213e6e1f46eacd7886fec0bd010e61c25",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1861854748",
+        "metadataUrl": "https://music.apple.com/us/album/cobalt-waterfall-opalescent-dawn-mix-2024-remaster/1861854748",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dub Trees"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:43.775Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/1a/9d/d91a9dc3-bb45-b428-ff6e-40dd992a7c52/mzaf_1443189043924834496.plus.aac.p.m4a",
+          "sha256": "eb6f4cc57ce7708988c30fdecff5396ebd9a3850960f900b877c1e6c159d1d90",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38bd5db959b9e81f51ea26e58c9cc09db70f12ab2c64d4199e550b1ad9a8f658",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.128362228335909,
+          "checkedAt": "2026-12-17T22:05:43.775Z",
+          "recordingId": "apple_music:1861854775",
+          "artist": "Dub Trees",
+          "song": "Cobalt Waterfall 'Opalescent Dawn Mix' (2024 Remaster)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/1a/9d/d91a9dc3-bb45-b428-ff6e-40dd992a7c52/mzaf_1443189043924834496.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0e094e8235505ca4f0dd8c0972effb251c44f0ce2863ffe80802b27ee8882a4d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_dub",
+        "artist": "Woob",
+        "song": "Odonna",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a3/45/ea/a345ea06-274c-ddf3-435f-6428f1c44388/mzaf_12035761906346013124.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/92/99/3a/92993aab-e9d1-c974-8928-104ea34ea1b5/859702444847_cover.jpg/600x600bb.jpg",
+        "release_date": "1994-07-01",
+        "duration_sec": "803",
+        "artist_genre": "Ambient Dub",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/odonna/340957820?i=340957927&uo=4",
+        "source_url": "https://music.apple.com/us/album/odonna/340957820?i=340957927&uo=4",
+        "recording_id": "apple_music:340957927",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_dub",
+        "artist": "Woob",
+        "song": "Odonna",
+        "recordingUrl": "https://music.apple.com/us/album/odonna/340957820?i=340957927&uo=4",
+        "recordingId": "apple_music:340957927",
+        "provider": "apple_music",
+        "appleTrackId": "340957927",
+        "releaseTitle": "Woob 1194",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a3/45/ea/a345ea06-274c-ddf3-435f-6428f1c44388/mzaf_12035761906346013124.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/odonna/340957820?i=340957927&uo=4",
+        "evidenceLabel": "Sonic Search · ambient dub · low_coverage_subgenre_expansion_v21_20260820 · Woob 1194",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "low_coverage_subgenre_expansion_v21_20260820",
+        "priorStyleTags": "ambient_dub;Ambient Dub;curated_artist;playable_depth;low_coverage_subgenre_expansion_v21_20260820",
+        "priorRowSha256": "adc51c6517c38a6f27d333b08f11bea6b53c68bccfcabd1459437f79b462c2c4",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "340957820",
+        "metadataUrl": "https://music.apple.com/us/album/odonna/340957820",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Woob"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:05:45.208Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a3/45/ea/a345ea06-274c-ddf3-435f-6428f1c44388/mzaf_12035761906346013124.plus.aac.p.m4a",
+          "sha256": "a6caa2a0c0eeb51eb3a06aea20214debe2c0eb7dc49f4bfbf3816950942ab7b5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d494029a7b0fdd9e6da3091783162a63c74f8e08bb5515b26ba21ab181ca0dc6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1959431806666627,
+          "checkedAt": "2026-12-17T22:05:45.208Z",
+          "recordingId": "apple_music:340957927",
+          "artist": "Woob",
+          "song": "Odonna",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a3/45/ea/a345ea06-274c-ddf3-435f-6428f1c44388/mzaf_12035761906346013124.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5b5f8f247902229cdd60460954dc25590d2ec73ad55c131f9b9168aa9c2bd947"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:06:18.306Z",
+  "checkedAt": "2026-12-17T22:05:45.208Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1784299476",

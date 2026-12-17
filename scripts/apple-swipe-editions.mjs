@@ -82,15 +82,15 @@ export function matchRelease(row, track) {
 // Dance tag alone does not establish the style: the original row must still
 // pass the runtime's independent style and tempo policies.
 const jointStyles = new Map([
-  ['Dance', 'afro_house ballroom_vogue_beats bass_house bassline big_room_house breakbeat chicago_house detroit_techno disco_house dream_trance drumstep edm_trap electro_house electronic_dance_pop euphoric_hardstyle eurodance frenchcore future_bass future_house gabber garage_house ghetto_house goa_trance halftime_bass hard_techno hardcore hardstyle house jersey_club jump_up jungle liquid_dnb melodic_dubstep melodic_house melodic_techno neurohop progressive_edm progressive_house progressive_psy progressive_trance psy_comercial ragga_jungle rawstyle reverse_bass slap_house tech_trance techno trap tribal_house tropical_house uk_garage'],
-  ['Electronic', 'afro_house ambient big_room_techno breakbeat dark_psy detroit_techno drumstep electro_house experimental_bass freeform funky_house future_bass future_garage gabber glitch_hop hardstyle hardwave idm jersey_club latin_house melodic_techno neurohop organic_house outrun post_dubstep psycore riddim sambass techno trap wave wonky'],
-  ['House', 'bass_house disco_house funky_house jackin_house melodic_techno organic_house progressive_house soulful_house tech_house'],
-  ['Hardcore', 'frenchcore gabber hardcore terrorcore'],
-  ['Techno', 'big_room_techno detroit_techno dub_techno hard_dance mainstage_techno melodic_techno techno'],
-  ['Trance', 'balearic_trance dark_psy freeform progressive_psy psy_comercial psycore psytrance tech_trance trance_uplifting vocal_trance'],
+  ['Dance', 'afro_house ballroom_vogue_beats bass_house bassline big_room_house breakbeat chicago_house detroit_techno disco_house dream_trance drumstep edm_trap electro_house electronic_dance_pop euphoric_hardstyle eurodance forest_psy frenchcore future_bass future_house gabber garage_house ghetto_house goa_trance halftime_bass hard_techno hardcore hardstyle hi_tech house jersey_club jump_up jungle liquid_dnb melodic_dubstep melodic_house melodic_techno neurofunk neurohop organic_house progressive_edm progressive_house progressive_psy progressive_trance psy_comercial ragga_jungle rawstyle reverse_bass slap_house speedcore tech_trance techno trap tribal_house tropical_house uk_garage'],
+  ['Electronic', 'afro_house ambient big_room_techno breakbeat dark_psy detroit_techno drum_and_bass drumstep electro_house experimental_bass freeform funky_house future_bass future_garage gabber glitch_hop halftime_bass hard_techno hardstyle hardwave idm jackin_house jersey_club latin_house liquid_dnb melodic_house melodic_techno neurofunk neurohop organic_house outrun post_dubstep psycore riddim sambass techno trap uk_garage wave witch_house wonky'],
+  ['House', 'bass_house disco_house funky_house jackin_house melodic_techno organic_house progressive_house soulful_house tech_house uk_garage'],
+  ['Hardcore', 'frenchcore gabber hardcore hardstyle rawstyle terrorcore'],
+  ['Techno', 'big_room_techno detroit_techno dub_techno hard_dance hard_techno mainstage_techno melodic_techno techno'],
+  ['Trance', 'balearic_trance dark_psy forest_psy freeform full_on full_on_morning full_on_night hi_tech progressive_psy psy_comercial psybreaks psycore psytrance tech_trance trance_uplifting twilight_psy vocal_trance'],
   ['Ambient', 'ambient'], ['Downtempo', 'psybient'], ['Baile Funk', 'brazilian_funk'], ['Disco', 'disco_house'],
   ['Dubstep', 'brostep experimental_bass'], ['Electronica', 'experimental_bass future_garage hardwave melodic_techno'],
-  ["Jungle/Drum'n'bass", 'jump_up liquid_dnb neurofunk ragga_jungle']
+  ["Jungle/Drum'n'bass", 'drum_and_bass jump_up liquid_dnb neurofunk ragga_jungle']
 ].map(([genre, styles]) => [genre, new Set(styles.split(' '))]));
 
 function jointRelease(row, track) {
@@ -115,6 +115,14 @@ function jointRelease(row, track) {
 // from arbitrary artist names, song titles, guest lists or version names.
 // [style, artist, song, Apple artist, Apple title, artist ID, song ID, album ID]
 const spellingReviews = [
+  ["industrial_dance", "Front 242", "Masterhit, Pt. 1 & 2", "Front 242", "Masterhit, Pts. 1 & 2", 484849, 139886441, 139885347],
+  ["ghettotech", "Mr. De'", "Sex On The Beach 2000", "Mr. Dé", "Sex On the Beach 2000", 212911371, 313437748, 313437685],
+  ["speedcore", "Passenger of Shit", "Ate Her Pussy Clean", "Passenger of Shit", "Ate Her P***y Clean", 262642524, 1648536214, 1648535988],
+  ["tech_house", "Prok and Fitch", "Indiance", "Prok & Fitch", "Indiance", 272778656, 1516970637, 1516970635],
+  ["hi_tech", "Maramba", "Passageiro", "Marambá", "Passageiro", 931851331, 6794662446, 6794662445],
+  ["hi_tech", "Maramba", "Terrafunda -180-", "Marambá", "Terrafunda -180-", 931851331, 1375234319, 1375234318],
+  ["breakcore", "Venetian Snares", "Winnipeg Is A Frozen Shithole", "Venetian Snares", "Winnipeg Is A Frozen S******e", 27156818, 482452690, 482452689],
+  ["forest_psy", "Pantomiman", "Cosmic Pussy", "Pantomiman", "Cosmic P***y", 374106071, 1234341120, 1234340708],
   ["atmospheric_jungle", "PFM", "The Mystics", "P.F.M.", "The Mystics", 137165306, 595861938, 595861771],
   ["ballroom_vogue_beats", "Byrell The Great", "Bubble Drip (feat. Kassandra Ebony, WARREN B., Princess Precious)", "Byrell The Great", "Bubble Drip (feat. Kassandra Ebony, WARREN B. & Princess Precious)", 975500894, 1128555942, 1128555728],
   ["dub_techno", "Basic Channel", "Q1.1/I", "Basic Channel", "Q1.1 I", 47295960, 276507497, 276507487],

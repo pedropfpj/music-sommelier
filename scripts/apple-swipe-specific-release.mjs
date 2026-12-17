@@ -15,6 +15,15 @@ const v15 = 'data/electronic_subgenre_expansion_v15_20260621.csv';
 const v5 = 'data/verified_track_expansion_v5.csv';
 const bridge = 'data/uk_garage_mattik_bridge_v1_20260704.csv';
 for (const [csv, csvLine, trackId, artistId, collectionId, release, genre, day, ms, explicit, trackNumber, trackCount, discNumber, discCount, alternatives, details] of [
+  ["data/verified_track_expansion_v7.csv", 220, 1439727202, 166678876, 1439727200, "Baphomet Engine", "Trance", "2006-04-02", 439560, "notExplicit", 2, 9, 1, 1, [1716352402]],
+  ["data/verified_track_expansion_v10.csv", 513, 1547966527, 1506740265, 1547966526, "Alice - Single", "Techno", "2021-01-15", 418000, "notExplicit", 1, 1, 1, 1, [1742004524, 1542989026, 1742002395]],
+  ["data/verified_track_expansion_v10.csv", 515, 1506740269, 1506740265, 1506740263, "Born To Be Slytherin - EP", "Techno", "2020-04-24", 371290, "notExplicit", 2, 4, 1, 1, [1741992996]],
+  ["data/verified_track_expansion_v10.csv", 516, 1506740270, 1506740265, 1506740263, "Born To Be Slytherin - EP", "Techno", "2020-04-24", 347225, "notExplicit", 3, 4, 1, 1, [1741993219]],
+  ["data/catalog_playable_focus_club_v17_20260622.csv", 257, 1560519341, 944559211, 1560519340, "Please Stop - Single", "House", "2017-06-09", 421943, "notExplicit", 1, 3, 1, 1, [1359898007]],
+  ["data/verified_track_expansion_v8.csv", 107, 1571484671, 4870521, 1571484155, "Biokinetics", "Techno", "1996-01-01", 320347, "notExplicit", 3, 8, 1, 1, [496491082]],
+  ["data/verified_track_expansion_v10.csv", 327, 1760560685, 284737648, 1760560672, "Invasion", "Dance", "2017-02-08", 242526, "notExplicit", 13, 15, 1, 1, [1199478385]],
+  ["data/verified_track_expansion_v8.csv", 744, 472796492, 313962807, 472796408, "Right Back to You - Single", "Dance", "2011-10-11", 261200, "notExplicit", 1, 1, 1, 1, [474476067]],
+  ["data/catalog_playable_depth_v16_20260622.csv", 418, 1554060141, 273591101, 1554060138, "Planetarium - Single", "Trance", "2021-02-19", 418000, "notExplicit", 1, 1, 1, 1, [6840146283]],
   [v15, 226, 978477609, 16509807, 978477083, "Freedom - EP", "Electronic", "2015-03-18", 362683, "notExplicit"],
   [v15, 175, 1649005919, 268115002, 1649005918, "Heute Nacht - Single", "Techno", "2022-10-14", 204444, "notExplicit"],
   [bridge, 22, 1658771254, 1129806758, 1658771019, "So U Kno - Single", "Electronic", "2021-06-16", 343506, "notExplicit"],

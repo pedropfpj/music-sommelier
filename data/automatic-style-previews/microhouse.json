@@ -1437,12 +1437,368 @@
           "receiptSha256": "25a6207bf3c4d0b19c6faf0c60f40f7d6982203e5a7ecaffba2d591c6af9c3e8"
         }
       }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Farben",
+        "song": "Live At The Sahara Tahoe, 1973 (Textstar Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/95/69/a995694f-6279-8cb8-18c9-15369a873aeb/mzaf_4249374324317596849.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ed/07/21/mzi.lywulbjn.jpg/600x600bb.jpg",
+        "release_date": "1999-05-01",
+        "duration_sec": "433",
+        "artist_genre": "Microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/live-at-the-sahara-tahoe-1973-textstar-version/415839413?i=415839414&uo=4",
+        "source_url": "https://music.apple.com/us/album/live-at-the-sahara-tahoe-1973-textstar-version/415839413?i=415839414&uo=4",
+        "recording_id": "apple_music:415839414",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Farben",
+        "song": "Live At The Sahara Tahoe, 1973 (Textstar Version)",
+        "recordingUrl": "https://music.apple.com/us/album/live-at-the-sahara-tahoe-1973-textstar-version/415839413?i=415839414&uo=4",
+        "recordingId": "apple_music:415839414",
+        "provider": "apple_music",
+        "appleTrackId": "415839414",
+        "releaseTitle": "Textstar",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/95/69/a995694f-6279-8cb8-18c9-15369a873aeb/mzaf_4249374324317596849.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/live-at-the-sahara-tahoe-1973-textstar-version/415839413?i=415839414&uo=4",
+        "evidenceLabel": "Sonic Search · microhouse · underrepresented_subgenre_expansion_v18_20260820 · Textstar",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "microhouse;Microhouse;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820",
+        "priorRowSha256": "b8d62d037d49f519748a4ed23951d58f2c7bfcebffca2a6e3136df4a2e114b5a",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "415839413",
+        "metadataUrl": "https://music.apple.com/us/album/live-at-the-sahara-tahoe-1973-textstar-version/415839413",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Farben"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:06:16.219Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/95/69/a995694f-6279-8cb8-18c9-15369a873aeb/mzaf_4249374324317596849.plus.aac.p.m4a",
+          "sha256": "5bea4dfe1e0bb665009ae98ce2b4f3afb30ed8f0dc906a550c52c8c8cfa7071a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4518752a74cd1bd63afd29042e317fba91a7aef67db782d08489619909b0ee3b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1988005683330885,
+          "checkedAt": "2026-12-17T22:06:16.219Z",
+          "recordingId": "apple_music:415839414",
+          "artist": "Farben",
+          "song": "Live At The Sahara Tahoe, 1973 (Textstar Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/95/69/a995694f-6279-8cb8-18c9-15369a873aeb/mzaf_4249374324317596849.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a319c8bda6605ab65722631c7298c7c495eb2f8f67d189aa29c0296807314424"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Luomo",
+        "song": "Class (Remastered)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/ae/42/2aae4289-b458-d74e-faff-a83acbc77283/mzaf_1812784557393417118.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/39/5e/d2/395ed232-da0d-9373-c7fb-3bcd0e15c31a/5060165486069.jpg/600x600bb.jpg",
+        "release_date": "2020-04-03",
+        "duration_sec": "753",
+        "artist_genre": "Microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/class-remastered/1504901214?i=1504901216&uo=4",
+        "source_url": "https://music.apple.com/us/album/class-remastered/1504901214?i=1504901216&uo=4",
+        "recording_id": "apple_music:1504901216",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Luomo",
+        "song": "Class (Remastered)",
+        "recordingUrl": "https://music.apple.com/us/album/class-remastered/1504901214?i=1504901216&uo=4",
+        "recordingId": "apple_music:1504901216",
+        "provider": "apple_music",
+        "appleTrackId": "1504901216",
+        "releaseTitle": "Vocalcity (20th Anniversary Re-Master)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/ae/42/2aae4289-b458-d74e-faff-a83acbc77283/mzaf_1812784557393417118.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/class-remastered/1504901214?i=1504901216&uo=4",
+        "evidenceLabel": "Sonic Search · microhouse · underrepresented_subgenre_expansion_v18_20260820 · Vocalcity (20th Anniversary Re-Master)",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "microhouse;Microhouse;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820;itunes_verified",
+        "priorRowSha256": "e9a87dbefe22dff533127a3b2889b705bf38e53dd4b85e1494b14fc1dbe3a453",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504901214",
+        "metadataUrl": "https://music.apple.com/us/album/class-remastered/1504901214",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Luomo"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:06:16.969Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/ae/42/2aae4289-b458-d74e-faff-a83acbc77283/mzaf_1812784557393417118.plus.aac.p.m4a",
+          "sha256": "caa9593bdf9f6785822df8a1affa1c4be488c41392017a1a2aa5b0aff82cb46e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0edea0d12829a64208da784d08ceb91fad7dc6f3cb092ddc041cd060fb3b6d8a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1843594783354936,
+          "checkedAt": "2026-12-17T22:06:16.969Z",
+          "recordingId": "apple_music:1504901216",
+          "artist": "Luomo",
+          "song": "Class (Remastered)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2a/ae/42/2aae4289-b458-d74e-faff-a83acbc77283/mzaf_1812784557393417118.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "983d19348e155d926069b44e43526a0fed39c109103619409f37403d9ade4e33"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Ricardo Villalobos",
+        "song": "Humusweg",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/31/1a/5b311ae3-13b6-5850-1da7-c1979260c352/mzaf_10430138943784351278.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/77/a6/d7/77a6d7fc-eda2-84ff-a441-0641a8dc8fac/cover.jpg/600x600bb.jpg",
+        "release_date": "2010-06-14",
+        "duration_sec": "750",
+        "artist_genre": "Microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/humusweg/669179948?i=669180861&uo=4",
+        "source_url": "https://music.apple.com/us/album/humusweg/669179948?i=669180861&uo=4",
+        "recording_id": "apple_music:669180861",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Ricardo Villalobos",
+        "song": "Humusweg",
+        "recordingUrl": "https://music.apple.com/us/album/humusweg/669179948?i=669180861&uo=4",
+        "recordingId": "apple_music:669180861",
+        "provider": "apple_music",
+        "appleTrackId": "669180861",
+        "releaseTitle": "Cocoon Compilation J",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/31/1a/5b311ae3-13b6-5850-1da7-c1979260c352/mzaf_10430138943784351278.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/humusweg/669179948?i=669180861&uo=4",
+        "evidenceLabel": "Sonic Search · microhouse · underrepresented_subgenre_expansion_v18_20260820 · Cocoon Compilation J",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "microhouse;Microhouse;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820",
+        "priorRowSha256": "dfbcf7e78ad09d8399783d60f1dba6581a640f88bd060e377c85d03b5fc49b12",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "669179948",
+        "metadataUrl": "https://music.apple.com/us/album/humusweg/669179948",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ricardo Villalobos"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:06:17.841Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/31/1a/5b311ae3-13b6-5850-1da7-c1979260c352/mzaf_10430138943784351278.plus.aac.p.m4a",
+          "sha256": "b0a5877695155b7527532391e014d157921ffa555f73e627820ffdda3b52340d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6ee6475f5a6191093e248773e49c0e85afc3031937a91fb51c48aaa1a0044b95",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1216646633337803,
+          "checkedAt": "2026-12-17T22:06:17.841Z",
+          "recordingId": "apple_music:669180861",
+          "artist": "Ricardo Villalobos",
+          "song": "Humusweg",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/31/1a/5b311ae3-13b6-5850-1da7-c1979260c352/mzaf_10430138943784351278.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f2114d21a1eb57906aff0b5fac5a467711eea769b8918cd00461d1c11a30e97b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Ricardo Villalobos",
+        "song": "Que bel Epoque",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/28/89/1f28893b-fd66-b541-ce19-6f04fab75529/mzaf_11655012482752214230.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/70/cf/2b/mzi.gxszsajf.jpg/600x600bb.jpg",
+        "release_date": "2004-10-02",
+        "duration_sec": "736",
+        "artist_genre": "Microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/que-bel-epoque/354644832?i=354645276&uo=4",
+        "source_url": "https://music.apple.com/us/album/que-bel-epoque/354644832?i=354645276&uo=4",
+        "recording_id": "apple_music:354645276",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Ricardo Villalobos",
+        "song": "Que bel Epoque",
+        "recordingUrl": "https://music.apple.com/us/album/que-bel-epoque/354644832?i=354645276&uo=4",
+        "recordingId": "apple_music:354645276",
+        "provider": "apple_music",
+        "appleTrackId": "354645276",
+        "releaseTitle": "Crusing Level",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/28/89/1f28893b-fd66-b541-ce19-6f04fab75529/mzaf_11655012482752214230.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/que-bel-epoque/354644832?i=354645276&uo=4",
+        "evidenceLabel": "Sonic Search · microhouse · underrepresented_subgenre_expansion_v18_20260820 · Crusing Level",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "underrepresented_subgenre_expansion_v18_20260820",
+        "priorStyleTags": "microhouse;Microhouse;curated_artist;playable_depth;underrepresented_subgenre_expansion_v18_20260820",
+        "priorRowSha256": "7f9bdda975742f3fc2dd64e02bd7a55af3e07ce4cadcaa71955fa9a20797a553",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "354644832",
+        "metadataUrl": "https://music.apple.com/us/album/que-bel-epoque/354644832",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ricardo Villalobos"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:06:19.379Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/28/89/1f28893b-fd66-b541-ce19-6f04fab75529/mzaf_11655012482752214230.plus.aac.p.m4a",
+          "sha256": "492bd0ed4378992f6b12a2cb2bf1b284118a3a2dcaedfbc3d1b70da2846c2570",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "139fc3c422cbdc2ff8f8f79ee8c6de8d634ac916003d6887831855b35c2f9b1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1246562939945353,
+          "checkedAt": "2026-12-17T22:06:19.379Z",
+          "recordingId": "apple_music:354645276",
+          "artist": "Ricardo Villalobos",
+          "song": "Que bel Epoque",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/28/89/1f28893b-fd66-b541-ce19-6f04fab75529/mzaf_11655012482752214230.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "746f2ce0f60f34ce489b57804da629542560ac2811b81af3b84769d87f621f4a"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-17T20:07:19.359Z",
+  "checkedAt": "2026-12-17T22:06:19.379Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:265970365",

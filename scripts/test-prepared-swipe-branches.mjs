@@ -49,3 +49,17 @@ test("only the current account's explicit preferences seed cold sessions", () =>
   c.socialState.session = null;
   assert.ok(!seeds().includes("idm"));
 });
+
+test("if the strongest style has no eligible recording, another recently liked sibling can fill its slot", () => {
+  const { c, at, seeds } = fixture();
+  c.catalog = [{ style: "house" }, { style: "deep_house" }];
+  c.swipeStyleExposureCounts.set("deep_house", 1);
+  c.likedTrackHistory = [
+    { style: "house", likedAt: at(2), source: "swipe_like" },
+    { style: "deep_house", likedAt: at(1), source: "swipe_like" }
+  ];
+  // Leave the seeds unclaimed, as if every artist in the first style was blocked.
+  assert.deepEqual(seeds([]), ["house", "deep_house"]);
+  c.adaptiveModel.dislikedStyles.set("deep_house", 4);
+  assert.deepEqual(seeds([]), ["house"]);
+});

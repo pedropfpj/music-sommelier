@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "eurodance",
-  "checkedAt": "2026-12-17T20:08:14.550Z",
+  "checkedAt": "2026-12-17T22:06:07.452Z",
   "records": [
     {
       "row": {
@@ -1438,6 +1438,95 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "01f9b88f0dbff77a4f3b9c1feb89b38e9054a8f7ebf9a4b556900117cf3b0de6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Haddaway",
+        "song": "What Is Love (7\" Mix) [Remastered 2025]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/33/49/8033498d-9235-21e1-c6a6-e537375ac5d8/mzaf_11927793719761268844.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/09/9e/55099e56-bd67-7605-3136-112b7107468f/4099964147483.jpg/600x600bb.jpg",
+        "release_date": "1993-05-07",
+        "duration_sec": "269",
+        "artist_genre": "Eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/what-is-love-7-mix-remastered-2025/1791045986?i=1791045987&uo=4",
+        "source_url": "https://music.apple.com/us/album/what-is-love-7-mix-remastered-2025/1791045986?i=1791045987&uo=4",
+        "recording_id": "apple_music:1791045987",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Haddaway",
+        "song": "What Is Love (7\" Mix) [Remastered 2025]",
+        "recordingUrl": "https://music.apple.com/us/album/what-is-love-7-mix-remastered-2025/1791045986?i=1791045987&uo=4",
+        "recordingId": "apple_music:1791045987",
+        "provider": "apple_music",
+        "appleTrackId": "1791045987",
+        "releaseTitle": "The Album (Remastered 2025)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/33/49/8033498d-9235-21e1-c6a6-e537375ac5d8/mzaf_11927793719761268844.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/what-is-love-7-mix-remastered-2025/1791045986?i=1791045987&uo=4",
+        "evidenceLabel": "Sonic Search · eurodance · low_coverage_subgenre_expansion_v21_20260820 · The Album (Remastered 2025)",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "low_coverage_subgenre_expansion_v21_20260820",
+        "priorStyleTags": "eurodance;Eurodance;curated_artist;playable_depth;low_coverage_subgenre_expansion_v21_20260820;itunes_verified;deezer_verified",
+        "priorRowSha256": "ee748082ee00187545bfb7cb8225eb0ca2e9567f944358a134b8e25f7ff07c62",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1791045986",
+        "metadataUrl": "https://music.apple.com/us/album/what-is-love-7-mix-remastered-2025/1791045986",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Haddaway"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:06:07.452Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/33/49/8033498d-9235-21e1-c6a6-e537375ac5d8/mzaf_11927793719761268844.plus.aac.p.m4a",
+          "sha256": "934f7be08eb78e17fcb424cd1b2b644583bc786fa17ae8b59dcd666e82c0e677",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b6d72c5705b0afa5793aa3c05596a07a262bad2704ccd0d678698189ca0f1cb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.146178504670549,
+          "checkedAt": "2026-12-17T22:06:07.452Z",
+          "recordingId": "apple_music:1791045987",
+          "artist": "Haddaway",
+          "song": "What Is Love (7\" Mix) [Remastered 2025]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/33/49/8033498d-9235-21e1-c6a6-e537375ac5d8/mzaf_11927793719761268844.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7bb0051a55ad93da796f0d7c9e8d72da20f364f3b9c7389bf6f13fc4fd0b04c7"
         }
       }
     }

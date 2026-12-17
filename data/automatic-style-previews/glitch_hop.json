@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "glitch_hop",
-  "checkedAt": "2026-12-17T20:08:01.801Z",
+  "checkedAt": "2026-12-17T22:06:19.057Z",
   "records": [
     {
       "row": {
@@ -1642,6 +1642,95 @@
           "muted": true,
           "extraPlayCalls": 0,
           "receiptSha256": "f9e3b00bb2477ac614c0444a00de134be5916835fe6ab221f1ec1f1d350972c5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Haywyre",
+        "song": "Dichotomy (Soft Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/44/6d/f7446d79-fbfb-77a4-4947-e5b66e174cc7/mzaf_15935260194311879357.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/47/9a/8e479afe-8101-651e-cd9b-6841ddcb425c/735119883069.jpg/600x600bb.jpg",
+        "release_date": "2014-03-31",
+        "duration_sec": "276",
+        "artist_genre": "Glitch Hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dichotomy-soft-mix/1560754323?i=1560754729&uo=4",
+        "source_url": "https://music.apple.com/us/album/dichotomy-soft-mix/1560754323?i=1560754729&uo=4",
+        "recording_id": "apple_music:1560754729",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;catalog_single_review_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Haywyre",
+        "song": "Dichotomy (Soft Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/dichotomy-soft-mix/1560754323?i=1560754729&uo=4",
+        "recordingId": "apple_music:1560754729",
+        "provider": "apple_music",
+        "appleTrackId": "1560754729",
+        "releaseTitle": "Two Fold Pt. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/44/6d/f7446d79-fbfb-77a4-4947-e5b66e174cc7/mzaf_15935260194311879357.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dichotomy-soft-mix/1560754323?i=1560754729&uo=4",
+        "evidenceLabel": "Sonic Search · glitch hop · low_coverage_subgenre_expansion_v21_20260820 · Two Fold Pt. 1",
+        "evidenceKind": "existing_curated_style_recording",
+        "priorStyleSource": "low_coverage_subgenre_expansion_v21_20260820",
+        "priorStyleTags": "glitch_hop;Glitch Hop;curated_artist;playable_depth;low_coverage_subgenre_expansion_v21_20260820;itunes_verified;deezer_verified",
+        "priorRowSha256": "dc933ca12498b827c09ca3b53ae29cd4d8ab4fc9e395f5e3dbad5f6ebc3848c2",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "catalog_single_review_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1560754323",
+        "metadataUrl": "https://music.apple.com/us/album/dichotomy-soft-mix/1560754323",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Haywyre"
+          }
+        ],
+        "checkedAt": "2026-12-17T22:06:19.057Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/44/6d/f7446d79-fbfb-77a4-4947-e5b66e174cc7/mzaf_15935260194311879357.plus.aac.p.m4a",
+          "sha256": "8b0c7e9c3374a81bdb56c56b3166521236e6e5677dfcfbbac9421fe57fa852ba",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "85084ffdd4a2280ba33990168fecd0431731ba1e4bd325cbf013ca04b8933697",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1383966310007176,
+          "checkedAt": "2026-12-17T22:06:19.057Z",
+          "recordingId": "apple_music:1560754729",
+          "artist": "Haywyre",
+          "song": "Dichotomy (Soft Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/44/6d/f7446d79-fbfb-77a4-4947-e5b66e174cc7/mzaf_15935260194311879357.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "30b9bc6d28039760bd858834727dcbe951e136f3c8d149eb7310794bb3e1638b"
         }
       }
     }

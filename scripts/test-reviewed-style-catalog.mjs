@@ -83,7 +83,11 @@ async function verifyReviewedStyle(style, { providers, artistsWithDepth }) {
   const fixture = { reviewedPath, bundled };
   const expectedArtists = 101;
   const expectedCount = expectedArtists + artistsWithDepth;
-  assert.equal(bundled.records.length, expectedCount);
+  // This VM tests the original catalog without the web-only preview packs.
+  // The web scenario and its additional playback receipts run in test-artist-depth.
+  const webExtras = bundled.records.filter(({ row }) => row.source === 'style_depth_reviewed_20261210');
+  assert.equal(webExtras.length, style === 'batida' ? 15 : 0);
+  assert.equal(bundled.records.length, expectedCount + webExtras.length);
 
   const { app, requests } = makeApp(fixture, { failure: "unavailable" });
   assert.ok((await app.loadExternalDatasetRuntimeRows()).length > 0);
