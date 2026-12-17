@@ -161,6 +161,15 @@ test("four warm slots cover both votes without reordering the deck or committing
   const retained = [...other, sameStyle];
   c.preparedSwipeTracks = retained.slice();
   warmed.length = 0;
+  // Three projections share one candidate extraction. Release is still
+  // independently bounded by the eight-candidate test above.
+  const features = c.preparedSwipeFeatures;
+  const extracted = new Set();
+  c.preparedSwipeFeatures = (...args) => {
+    assert.ok(!extracted.has(args[0]));
+    extracted.add(args[0]);
+    return features(...args);
+  };
   let scored = 0;
   c.getAdaptiveScore = track => {
     scored++;
@@ -168,7 +177,9 @@ test("four warm slots cover both votes without reordering the deck or committing
   };
   c.personalTasteScore = () => 0;
   prepare();
-  assert.equal(scored, 8);
+  assert.equal(extracted.size, 8);
+  assert.equal(scored, 3 * 8);
+  c.preparedSwipeFeatures = features;
   assert.deepEqual(Array.from(c.preparedSwipeTracks.slice(0, retained.length)), retained);
   assert.equal(new Set(warmed).size, 4);
   assert.equal(warmed.length, 4);
@@ -203,6 +214,11 @@ test("a mixed batch keeps ready audio and artwork even when a miss precedes the 
   c.prewarmPlaybackCandidates(tracks.slice(0, 8));
   const audio = c.prewarmedSwipeAudioByTrack.get(keys[0]), art = cover(0);
   assert.ok(art);
+  audio.currentSrc = audio.src;
+  audio.readyState = 2;
+  audio.listeners.loadeddata();
+  assert.ok(!c.prewarmedSwipeTrackKeys.has(keys[0]), "one frame is not enough for player reuse");
+  audio.readyState = 3;
   audio.listeners.canplay();
   c.prewarmPlaybackCandidates([tracks[8], tracks[0]]);
   assert.equal(loads, 9);
@@ -639,4 +655,59 @@ test("preparation covers the silent skip and heard vote windows at the same expl
   c.userStats.swipeTrainingSignals++;
   const liked = c.pickPreparedSwipeTrack(source, true);
   assert.ok(!outside(liked.track) && warmed.includes(liked.track));
+});
+
+test("background preloads keep the four vote predictions and stage the first two usable players", () => {
+  const c = createAppRuntimeTestContext();
+  c.window.location.protocol = "http:";
+  c.document.documentElement.dataset.webAudience = "true";
+  c.refreshGlobalDiscoveryExposure = () => {};
+  c.trackPreview = { isConnected: true, controls: true, after() {} };
+  c.Audio = class {
+    paused = true;
+    addEventListener() {}
+    setAttribute() {}
+    removeAttribute() {}
+    load() {}
+    remove() {}
+  };
+  const tracks = c.catalog.filter(c.trackHasAutomaticDiscoveryPreview).slice(0, 12);
+  const audio = track => c.prewarmedSwipeAudioByTrack.get(c.recommendationTrackKey(track));
+  c.prewarmPlaybackCandidates(tracks.slice(0, 4), { stageControls: true });
+  const protectedPlayers = tracks.slice(0, 4).map(audio);
+  assert.ok(protectedPlayers.every(Boolean));
+  protectedPlayers[0].ended = true;
+  c.stageSwipePlayers(tracks.slice(0, 4).map(track => ({ track, knownPreview: track.previewUrl })));
+  assert.equal(c.stagedSwipePlayers.size, 2);
+  assert.ok(c.stagedSwipePlayers.has(protectedPlayers[1]));
+  assert.ok(c.stagedSwipePlayers.has(protectedPlayers[2]));
+  c.prewarmPlaybackCandidates(tracks.slice(4));
+  assert.equal(c.prewarmedSwipeAudioByTrack.size, 8);
+  protectedPlayers.forEach((player, i) => assert.equal(audio(tracks[i]), player));
+});
+
+test("projected likes and heard passes match committed rankings without touching history", () => {
+  for (const liked of [true, false]) {
+    const { c, source, sameStyle, other } = fixture();
+    c.userStats.swipeTrainingSignals = 9;
+    c.adaptiveModel.likedStyles.set(source.style, 2);
+    c.likedTrackHistory = [{ style: source.style, bpmExact: 123, likedAt: "2025-12-01T12:00:00Z" }];
+    const prefs = c.preparedSwipePreferences();
+    const projected = c.recentSwipeTaste(prefs, source, liked);
+    const score = taste => [sameStyle, other].map(track =>
+      c.preparedSwipeVoteScore(track, prefs, source, liked, liked ? "" : "taste_mismatch", taste));
+    const expected = score(projected);
+    assert.equal(c.likedTrackHistory.length, 1);
+    assert.equal(c.dislikedTrackHistory.length, 0);
+    assert.equal(c.swipeTrainingSignalCount(), 9);
+    assert.equal(c.adaptiveModel.likedStyles.get(source.style), 2);
+    assert.equal(c.adaptiveModel.dislikedStyles.size, 0);
+    c.schedulePostBootIdleTask = () => {};
+    c.registerTrackFeedback(source, liked, { source: liked ? "swipe_like" : "swipe_pass",
+      reason: liked ? "" : "taste_mismatch", heard: true, deferEffects: true });
+    const actual = c.recentSwipeTaste(prefs);
+    assert.equal(actual.explore, true);
+    assert.equal(actual.explore, projected.explore);
+    assert.deepEqual(score(actual), expected);
+  }
 });
