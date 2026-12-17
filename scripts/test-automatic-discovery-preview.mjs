@@ -278,6 +278,43 @@ await check('a warm player starts once and a blocked promotion can retry only on
  }
 });
 
+await check('a promoted touch player yields a paint and cannot outlive a superseding player',async()=>{
+ for(const replacePlayer of [false,true]){
+  const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
+  c.isWebVisualRefreshEnabled=()=>true;c.swipeFeedbackBusy=true;c.currentRecommendation=track;
+  c.playbackGeneration=7;c.activePlayback={type:'none',generation:7,state:'stopped'};
+  const old=c.trackPreview,warm=node();
+  old.isConnected=true;old.hasAttribute=()=>false;old.querySelector=()=>null;
+  old.replaceWith=player=>{old.isConnected=false;player.isConnected=true;};
+  warm.isConnected=false;warm.src=track.previewUrl;warm.addEventListener=noop;
+  c.prewarmedSwipeAudioByTrack.set(c.recommendationTrackKey(track),warm);
+  // Simulate a fixed-volume output silenced by the test environment.
+  // A delayed native notification belongs to this element, not a new mute.
+  c.audioEnabled=true;c.audioUnavailable=false;c.audioVolume=.8;
+  c.appliedPreviewVolume={muted:false,volume:.8};
+  c.applyAudioMasterVolume=noop;c.updateAudioToggleUi=noop;
+  Object.defineProperties(warm,{
+   muted:{get:()=>true,set:noop},volume:{get:()=>1,set:noop}
+  });
+  let paint,expire,delay;
+  c.window.requestAnimationFrame=fn=>{paint=fn;return 1;};c.window.cancelAnimationFrame=noop;
+  c.window.setTimeout=(fn,ms)=>{expire=fn;delay=ms;return 2;};
+  const attempt=c.renderPreview(track,{fast:true,requireAutomaticPlayback:true,stoppedGeneration:7,afterTouchGlide:true});
+  assert.equal(c.trackPreview,warm);
+  assert.equal(boundaries.direct.length,0);
+  c.adoptNativePreviewVolume();
+  assert.equal(c.audioEnabled,true,'a queued volume event must not cancel autoplay during paint');
+  assert.deepEqual(plain(c.appliedPreviewVolume),{muted:true,volume:1});
+  assert.ok(delay>0&&delay<=18);
+  paint();await Promise.resolve();
+  assert.equal(delay,0);
+  assert.equal(boundaries.direct.length,0);
+  if(replacePlayer)c.trackPreview={...warm};
+  expire();
+  assert.equal(await attempt,!replacePlayer);
+  assert.equal(boundaries.direct.length,Number(!replacePlayer));
+ }
+});
 await check('a playing iOS glide commits the recording before paint and only the current owner starts after it',async()=>{
  for(const variant of ['paint','no-frame','next-card','tab-hidden','new-source','other-player','session-ended']) {
   const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));

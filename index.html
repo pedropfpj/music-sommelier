@@ -152,7 +152,7 @@
     </style>
     <link rel="stylesheet" href="web-style-picker.css?v=20261217art1" />
     <link rel="stylesheet" href="web-visual-refresh.css?v=20261217art1" />
-    <link rel="stylesheet" href="web-swipe.css?v=20261217flow39" />
+    <link rel="stylesheet" href="web-swipe.css?v=20261217pulse40" />
     <link rel="stylesheet" href="dj-visual-refresh.css?v=20261209mobile4" />
     <link rel="stylesheet" href="news-visual-refresh.css?v=20261209mobile4" />
   </head>
@@ -1251,6 +1251,38 @@
           </article>
         </div>
 
+        <section class="admin-operations-board" aria-labelledby="adminDiscoveryTitleLabel">
+          <header class="admin-operations-heading">
+            <div>
+              <p id="adminDiscoveryKickerLabel">RETENÇÃO NA WEB · 30 DIAS</p>
+              <h4 id="adminDiscoveryTitleLabel">Retorno e descoberta</h4>
+              <p id="adminDiscoveryNoteLabel" class="muted">Contamos retornos em dias completos (UTC) após a primeira sessão de cada navegador. Entre sessões com ao menos uma prévia, contamos faixas distintas iniciadas. Só entram dados com consentimento.</p>
+            </div>
+          </header>
+          <div class="admin-signal-grid">
+            <div>
+              <span id="adminDiscoveryDay1Label">Volta no dia seguinte</span>
+              <strong id="adminDiscoveryDay1">—</strong>
+              <small id="adminDiscoveryDay1Base" class="muted"></small>
+            </div>
+            <div>
+              <span id="adminDiscoveryDay7Label">Volta no 7º dia</span>
+              <strong id="adminDiscoveryDay7">—</strong>
+              <small id="adminDiscoveryDay7Base" class="muted"></small>
+            </div>
+            <div>
+              <span id="adminDiscoveryFiveLabel">5 ou mais prévias</span>
+              <strong id="adminDiscoveryFive">—</strong>
+              <small id="adminDiscoveryFiveBase" class="muted"></small>
+            </div>
+            <div>
+              <span id="adminDiscoveryTenLabel">10 ou mais prévias</span>
+              <strong id="adminDiscoveryTen">—</strong>
+              <small id="adminDiscoveryTenBase" class="muted"></small>
+            </div>
+          </div>
+        </section>
+
         <section class="admin-operations-board" aria-labelledby="adminOperationsTitle">
           <header class="admin-operations-heading">
             <div>
@@ -1402,6 +1434,10 @@
               <button id="topSwipeLikeBtn" class="swipe-action-btn like" type="button" disabled>Curti</button>
             </div>
           </div>
+          <button id="resumeDiscoveryBtn" type="button" aria-controls="topSwipeCard" hidden>
+            <strong></strong><small></small>
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
           <div id="previewPanel" class="preview-panel hidden">
             <p id="previewStatus" class="muted" role="status" aria-live="polite" aria-atomic="true">Procurando um preview tocável...</p>
             <audio id="trackPreview" class="auto-audio" controls preload="none" aria-label="Prévia da faixa"></audio>
@@ -3587,7 +3623,7 @@
     <script defer src="user-profile.js?v=20261109weekly3"></script>
     <script defer src="privacy-requests.js?v=20260922privacy1"></script>
     <script defer src="web-genres.js?v=20261209genredepth3"></script>
-    <script defer src="catalog-runtime.min.js?v=20261217flow39"></script>
+    <script defer src="catalog-runtime.min.js?v=20261217pulse40"></script>
     <script defer src="daily-djs.js?v=20260911sonicstart1"></script>
     <script defer src="daily-djs-ui.js?v=20260911sonicstart1"></script>
     <script defer src="daily-radar.js?v=20260911sonicstart1"></script>
@@ -3599,6 +3635,6 @@
     <script defer src="web-visual-refresh.js?v=20261217art1"></script>
     <script defer src="web-style-picker.js?v=20261217art1"></script>
     <script defer src="discovery-experience.js?v=20261209mobile4"></script>
-    <script defer src="app.min.js?v=20261217flow39"></script>
+    <script defer src="app.min.js?v=20261217pulse40"></script>
   </body>
 </html>

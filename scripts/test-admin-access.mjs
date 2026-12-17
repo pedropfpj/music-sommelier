@@ -155,6 +155,48 @@ async function main() {
   assert.equal(measured.issues.byReason.preview_issue, 1);
   assert.equal(measured.measurement.preciseRate, 100);
 
+  // Exact UTC calendar days. Day 7 is still open for C and day 1 for D.
+  const consent = { consent_version: "2026-09-22" };
+  const visit = (browser, day, first = false) => ({
+    event_name: "app_session_started", anonymous_id: browser, session_id: browser + day,
+    platform: "web", environment: "production", schema_version: 2,
+    occurred_at: "2026-07-" + day + "T10:00:00Z",
+    payload: { ...consent, is_first_session: first }
+  });
+  const visits = [
+    visit("A", 11), visit("A", 10, true), visit("A", 17), visit("A", 17),
+    visit("B", 12, true), visit("B", 14), visit("C", 14, true), visit("C", 21),
+    visit("D", 20, true), visit("D", 21), visit("E", 13),
+    { ...visit("F", 11, true), environment: "preview" },
+    { ...visit("G", 11, true), payload: { is_first_session: true } },
+    { ...visit("H", 11, true), anonymous_id: null },
+    { ...visit("I", 11, true), platform: "ios" },
+    { ...visit("J", 11, true), occurred_at: "2026-06-11T10:00:00Z" }
+  ];
+  const preview = (session, trackKey) => ({
+    ...session, event_name: "preview_played", schema_version: 1, payload: { ...consent, trackKey }
+  });
+  const tracks = (session, count) => Array.from({ length: count }, (_, index) => preview(session, "song" + index));
+  const previews = [
+    ...tracks(visits[0], 10), ...tracks(visits[1], 5), ...tracks(visits[4], 4),
+    ...tracks(visits[4], 4), preview(visits[4], " "), preview(visit("absent", 12), "other"),
+    { ...preview(visits[4], "extra"), anonymous_id: "E" },
+    { ...preview(visits[4], "extra"), payload: { trackKey: "extra" } },
+    { ...preview(visits[4], "extra"), occurred_at: "2026-07-11T10:00:00Z" },
+    { ...preview(visits[4], "extra"), occurred_at: "2026-07-22T10:00:00Z" }
+  ];
+  const discovery = analyticsPrivate.aggregateAnalytics(visits, previews, { now }).discovery;
+  assert.deepEqual(discovery, {
+    day1: { count: 1, total: 3, rate: 33.3 }, day7: { count: 1, total: 2, rate: 50 },
+    five: { count: 2, total: 3, rate: 66.7 }, ten: { count: 1, total: 3, rate: 33.3 }
+  });
+  assert.equal(measured.discovery.day1.rate, null, "Legacy or missing cohorts must not display as 0%");
+  assert.equal(analyticsPrivate.aggregateAnalytics([visits[4]], [], { now }).discovery.day1.rate, 0);
+  assert.equal(analyticsPrivate.aggregateAnalytics(visits, previews, { now, sessionsTruncated: true }).discovery, null);
+  const incomplete = analyticsPrivate.aggregateAnalytics(visits, previews, { now, activityTruncated: true });
+  assert.equal(incomplete.partial, true);
+  assert.deepEqual(incomplete.discovery, { day1: discovery.day1, day7: discovery.day7 });
+
   const appSource = fs.readFileSync(path.join(rootDir, "app.js"), "utf8");
   const indexSource = fs.readFileSync(path.join(rootDir, "index.html"), "utf8");
   const vercelConfig = JSON.parse(fs.readFileSync(path.join(rootDir, "vercel.json"), "utf8"));
@@ -163,6 +205,11 @@ async function main() {
   assert.match(appSource, /function loadAdminOperations\(options = \{\}\)/);
   assert.doesNotMatch(appSource, /data-admin-delete-post/);
   assert.match(indexSource, /data-more-tab-target="admin"/);
+  assert.match(appSource, /renderAdminDiscovery\(data\.discovery\)/);
+  for (const metric of ["Day1", "Day7", "Five", "Ten"]) {
+    assert.ok(indexSource.includes('id="adminDiscovery' + metric + '"'));
+    assert.ok(indexSource.includes('id="adminDiscovery' + metric + 'Base"'));
+  }
   assert.match(indexSource, /id="adminFunnelList"/);
   assert.match(indexSource, /id="adminHealthGrid"/);
   assert.doesNotMatch(indexSource, /id="adminModerationList"/);

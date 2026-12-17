@@ -92,6 +92,13 @@ const context = vm.createContext({
 });
 
 vm.runInContext(`
+  var resumeDiscoveryOffer = { like: { artist: 'Previous account' } };
+  var resumeDiscoveryBtn = {
+    hidden: false,
+    labels: {strong: {textContent: 'Previous style'}, small: {textContent: 'Previous artist'}},
+    querySelector(which) { return this.labels[which]; }
+  };
+  ${extractFunction("clearResumeDiscovery")}
   var currentAuthUser = null;
   var ephemeralProfileMode = false;
   var recommendationSessionGeneration = 0;
@@ -186,6 +193,10 @@ assert.notEqual(
 );
 
 context.beginRecommendationSession(googleA);
+assert.equal(context.resumeDiscoveryOffer, null);
+assert.equal(context.resumeDiscoveryBtn.hidden, true);
+assert.equal(context.resumeDiscoveryBtn.labels.strong.textContent, "");
+assert.equal(context.resumeDiscoveryBtn.labels.small.textContent, "");
 const firstGeneration = context.recommendationSessionGeneration;
 const firstOpeningGeneration = context.openingRotationGeneration;
 assert.equal(context.activeRecommendationSessionIdentity, "google:user-a");

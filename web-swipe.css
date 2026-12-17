@@ -57,6 +57,21 @@ html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-s
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-swipe.is-returning {
   transition: left 150ms cubic-bezier(.18,.88,.26,1), top 150ms cubic-bezier(.18,.88,.26,1), transform 150ms cubic-bezier(.18,.88,.26,1);
 }
+/* Keep the iOS drag on a flat 2D surface. Moving left/top on every touch
+   invalidates layout. The glide animates the independent translate property
+   on top of this held transform. A paused release still uses the positioned
+   box for its fallback clone after the contact classes have been removed. */
+@supports (translate: 1px) {
+  html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-swipe:is(.is-touching,.is-dragging,.is-gliding,.is-returning) {
+    left: 0;
+    top: 0;
+    transform: translate(var(--swipe-x),var(--swipe-y)) rotate(var(--swipe-rotate)) scale(var(--swipe-scale));
+    transition: none;
+  }
+  html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-positioned-swipe.is-returning {
+    transition: transform 150ms cubic-bezier(.18,.88,.26,1);
+  }
+}
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card.is-gliding {
   animation: swipe-glide-clear var(--swipe-glide-duration, 126ms) linear forwards;
   pointer-events: none;
@@ -321,4 +336,20 @@ html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card::after 
   pointer-events: none;
   width: min(300px, 100%);
   height: 32px;
+}
+
+/* The return shortcut is never part of the active swipe layout. */
+html.sonic-web-refresh #appContent #swipeStartPanel #resumeDiscoveryBtn { display: none; }
+html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard.is-empty ~ #resumeDiscoveryBtn:not([hidden]) {
+  display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center;
+  gap: 2px 14px; width: min(100%,300px); margin: 10px 0 0; padding: 11px 15px;
+  border: 0; border-radius: 14px; background: #183038; color: #ecf9fa;
+  text-align: left; text-transform: none; letter-spacing: 0; box-shadow: none;
+}
+#resumeDiscoveryBtn strong { font: 600 14px/1.4 "Public Sans",sans-serif; overflow-wrap: anywhere; }
+#resumeDiscoveryBtn small { grid-column: 1; font: 400 13px/1.4 "Public Sans",sans-serif; color: #b6cdd4; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+#resumeDiscoveryBtn svg { grid-area: 1 / 2 / 3; width: 22px; height: 22px; color: #72ebdf; }
+#resumeDiscoveryBtn:focus-visible { outline: 2px solid #72ebdf; outline-offset: 3px; }
+@media (max-width:760px) {
+  html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard.is-empty ~ #resumeDiscoveryBtn:not([hidden]) { width: 100%; }
 }

@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261217flow39";
+const SONIC_APP_BUILD_ID = "20261217pulse40";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10886,6 +10886,7 @@ let suggestionQueueArtistStyleMatches = null;
 let suggestionQueueContextKey = "";
 const prewarmedSwipeAudioByTrack = new Map();
 let reusePreparedSwipeAudio = true;
+let swipeControlMountTicket = 0;
 const stagedSwipePlayers = new Set();
 
 function unstageSwipePlayer(audio) {
@@ -10925,11 +10926,12 @@ function stageSwipePlayers(batch) {
   if (pending.length < 2) return;
   // Two native WebKit control trees can exceed one frame together. The
   // second player can already buffer without being attached to the DOM.
-  const second = pending[1];
+  const second = pending[1], ticket = swipeControlMountTicket;
   if (!window.requestAnimationFrame || !second.ownerDocument) { mount(second); return; }
   const owner = trackPreview, session = recommendationSessionGeneration, anchor = currentRecommendation;
   schedulePostBootIdleTask(() => {
-    if (session !== recommendationSessionGeneration || anchor !== currentRecommendation || owner !== trackPreview ||
+    if (ticket !== swipeControlMountTicket || session !== recommendationSessionGeneration ||
+        anchor !== currentRecommendation || owner !== trackPreview ||
         !owner.isConnected || !owner.controls || !reusePreparedSwipeAudio || document.hidden ||
         swipeDragState || swipeFeedbackBusy || swipePreviewStarting() ||
         !stagedSwipePlayers.has(pending[0]) || stagedSwipePlayers.size !== 1 ||
@@ -26481,6 +26483,110 @@ async function chooseWebDiscoveryStyle(style = "") {
   return runPrimaryRecommendationAction({ source: "web_style_picker", preferReadyStylePreview: true });
 }
 
+// A second way into discovery for someone who already liked a track.
+// Scoped to the empty home screen. Neither a visit nor a preload is a vote.
+const resumeDiscoveryBtn = document.getElementById("resumeDiscoveryBtn");
+let resumeDiscoveryOffer = null;
+
+function clearResumeDiscovery() {
+  resumeDiscoveryOffer = null;
+  if (!resumeDiscoveryBtn || resumeDiscoveryBtn.hidden) return;
+  resumeDiscoveryBtn.hidden = true;
+  resumeDiscoveryBtn.querySelector("strong").textContent = "";
+  resumeDiscoveryBtn.querySelector("small").textContent = "";
+}
+
+function resumeDiscoveryAvailable(offer) {
+  if (!offer || resumeDiscoveryOffer !== offer || !recommendationSessionIsCurrent(offer.generation) ||
+      !currentAuthUser || !isWebVisualRefreshEnabled() || currentRecommendation || discoveryActionBusy() ||
+      currentActiveAppTabName() !== "discover" || document.hidden || !likedTrackHistory.includes(offer.like)) return false;
+  const { style } = offer.like;
+  const prefs = prefsFromManualControls();
+  if (prefs.style && prefs.style !== style) return false;
+  const range = parseBpmRangeValue(prefs.bpm);
+  if (range && !webRockWaveSelectionLacksBpm(style) && !bpmRangesOverlap(STYLE_BPM_RULES[style], range)) return false;
+  return Array.from(styleEl?.options || []).some(o => o.value === style && !o.disabled && !o.parentElement?.disabled);
+}
+
+function resumeDiscoveryCandidate(like, rows = []) {
+  const prefs = { ...prefsFromManualControls(), style: like.style };
+  const constraints = preparedSwipeConstraints(like);
+  const ready = catalogTracksForStyle(like.style).find(track =>
+    preparedSwipeAllowed(track, prefs, like, constraints)
+  );
+  if (ready || externalDatasetImportedStyles.has(like.style)) return ready;
+  // Before a style is imported, inspect its cached metadata only. No full
+  // catalog merge, invented playback flags or extra players on the home page.
+  // The picker still verifies the actual recording and approvals on click.
+  return rows.find(row => {
+    if (row?.style !== like.style || !row.artist || !row.song || !row.preview_url ||
+        !trackAppleRecordingId(row) || !appleMusicRecordingLink(row)) return false;
+    if (hasReviewedStyleCatalog(like.style)) {
+      const proof = reviewedStyleCatalogs.get(like.style)?.records.get(row.recording_id);
+      if (!proof || !reviewedCatalogRowMatches(row, proof)) return false;
+    }
+    const candidate = { artist: row.artist, song: row.song, style: row.style, recordingId: row.recording_id,
+      previewUrl: row.preview_url, bpmExact: Number(row.bpm) || 0, catalogMetadata: row };
+    return automaticDiscoveryPreviewCandidates(candidate).includes(row.preview_url) &&
+      !artistSetHasTrackMatch(constraints.blockedArtists, candidate) &&
+      !trackBlockedByKnownSignals(candidate, constraints.excludedTrackKeys, constraints.excludedTrackTitles) &&
+      (!prefs.bpm || trackMatchesBpmPreference(candidate, prefs.bpm));
+  });
+}
+
+function scheduleResumeDiscovery() {
+  if (!resumeDiscoveryBtn || currentRecommendation) return;
+  clearResumeDiscovery();
+  if (!likedTrackHistory.length || !isWebVisualRefreshEnabled()) return;
+  const like = likedTrackHistory.find(row => row.artist && row.song && STYLE_BPM_RULES[row.style] &&
+    (!styleEl?.value || row.style === styleEl.value) &&
+    (row.source === "liked" || row.source?.endsWith("_like")));
+  if (!like) return;
+  const offer = resumeDiscoveryOffer = { like, generation: recommendationSessionGeneration };
+  const style = like.style;
+  const show = async () => {
+    if (!resumeDiscoveryAvailable(offer) || !resumeDiscoveryCandidate(like, offer.rows)) return;
+    const name = styleLabelByValue(style);
+    resumeDiscoveryBtn.querySelector("strong").textContent = sonicTinyCopy(
+      `Continuar em ${name}`, `Continue with ${name}`, `Seguir con ${name}`
+    );
+    resumeDiscoveryBtn.querySelector("small").textContent = sonicTinyCopy(
+      `Você curtiu ${like.artist}`, `You liked ${like.artist}`, `Te gustó ${like.artist}`
+    );
+    resumeDiscoveryBtn.hidden = false;
+  };
+  const idle = fn => schedulePostBootIdleTask(() => { void fn().catch(() => {}); }, { delayMs: 120, timeoutMs: 900 });
+  idle(async () => {
+    if (!resumeDiscoveryAvailable(offer)) return;
+    if (!externalDatasetImportedStyles.has(style)) {
+      // Fetch at most one style and recheck ownership before checking it.
+      if (navigator.connection?.saveData || !window.SonicCatalogRuntime?.loadStyle) return;
+      offer.rows = await loadExternalDatasetRuntimeRows(style);
+      if (resumeDiscoveryAvailable(offer)) idle(show);
+    } else await show();
+  });
+}
+
+async function resumeDiscovery() {
+  const offer = resumeDiscoveryOffer;
+  if (!resumeDiscoveryBtn || resumeDiscoveryBtn.hidden || resumeDiscoveryBtn.disabled ||
+      !resumeDiscoveryAvailable(offer)) return;
+  if (!resumeDiscoveryCandidate(offer.like, offer.rows)) return clearResumeDiscovery();
+  resumeDiscoveryBtn.disabled = true;
+  try {
+    // Stay in the initiating gesture for Safari's first play.
+    const chosen = await chooseWebDiscoveryStyle(offer.like.style);
+    if (chosen && styleEl.value === offer.like.style && recommendationSessionIsCurrent(offer.generation) &&
+        currentActiveAppTabName() === "discover" &&
+        [resumeDiscoveryBtn, document.body, topSwipeCard].includes(document.activeElement)) {
+      topSwipeCard?.focus({ preventScroll: true });
+      topSwipeCard?.scrollIntoView({ block: "nearest", behavior: "instant" });
+    }
+  } finally {
+    resumeDiscoveryBtn.disabled = false;
+  }
+}
+
 const DISCOVER_TRENDS_COPY = {
   pt: {
     title: "Tendências do momento", periodsLabel: "Período do ranking",
@@ -26962,8 +27068,9 @@ function renderDiscoveryFilterSummary() {
   // picker's mutation observer for every style twice in the release frame.
   const lockingSwipe = swipeFeedbackBusy && isWebVisualRefreshEnabled();
   for (const group of [discoverStyleShortcuts, discoverGenreResults]) {
-    if (lockingSwipe) group?.setAttribute("aria-busy", "true");
-    else if (group?.hasAttribute("aria-busy")) group.removeAttribute("aria-busy");
+    if (lockingSwipe) {
+      if (group?.getAttribute("aria-busy") !== "true") group?.setAttribute("aria-busy", "true");
+    } else if (group?.hasAttribute("aria-busy")) group.removeAttribute("aria-busy");
   }
   if (!lockingSwipe && (!swipeFeedbackBusy || !discoverStyleShortcuts?.hidden)) {
     updateDiscoverStyleShortcuts(styleEl?.value || "", busy);
@@ -30691,7 +30798,69 @@ function recommendationRecoveryCopy() {
     kept: automatic[currentLanguage] || automatic.pt, exhaustedHint: automatic[currentLanguage] || automatic.pt };
 }
 
+// Only an exhausted, explicitly selected style can offer this detour. A normal
+// swipe does no additional catalog work and never changes the listener's style.
+function recoveryStyleStillCurrent(state) {
+  return recommendationRecoveryState === state && recommendationSessionIsCurrent(state.generation) &&
+    state.profileKey === sessionProfileKey() && state.source === currentRecommendation &&
+    state.context === recommendationContextKey(prefsFromManualControls()) &&
+    isWebVisualRefreshEnabled() && !document.hidden && !recommendationRecoveryRetryBusy &&
+    !discoveryActionBusy() && !webFeedbackSelections.has(state);
+}
+
+function recoveryStyleHasPreview(style, source, prefs, constraints) {
+  const target = { ...prefs, style };
+  return catalogTracksForStyle(style).some(track => preparedSwipeAllowed(track, target, source, constraints));
+}
+
+async function findRecoveryStyle(state) {
+  if (!recoveryStyleStillCurrent(state)) return;
+  const prefs = prefsFromManualControls();
+  const constraints = preparedSwipeConstraints(state.source);
+  // Artist exhaustion can come before recording exhaustion, especially when
+  // several tracks have the same producer. Do not treat audio errors as either.
+  if (recoveryStyleHasPreview(state.style, state.source, prefs, constraints)) return;
+  const tempo = parseBpmRangeValue(prefs.bpm);
+  const neighbors = similarFallbackStylesFor(state.style).filter(style =>
+    !styleStronglyDisliked(style) && (!tempo || bpmRangesOverlap(STYLE_BPM_RULES[style], tempo))
+  ).slice(0, 4);
+  const next = neighbors.find(style => externalDatasetImportedStyles.has(style) &&
+    recoveryStyleHasPreview(style, state.source, prefs, constraints)) ||
+    neighbors.find(style => !externalDatasetImportedStyles.has(style));
+  if (!next) return;
+  // At most one additional, shared style pack. Loading before an explicit tap
+  // keeps the actual player handoff inside Safari's user activation.
+  if (!externalDatasetImportedStyles.has(next)) await hydrateExternalDatasetPackInBackground({ style: next });
+  if (!recoveryStyleStillCurrent(state) || !externalDatasetImportedStyles.has(next) ||
+      !recoveryStyleHasPreview(next, state.source, prefs, preparedSwipeConstraints(state.source))) return;
+  state.nextStyle = next;
+  renderRecommendationRecovery();
+}
+
+async function continueInRecoveryStyle(state) {
+  if (!state?.nextStyle || !recoveryStyleStillCurrent(state)) return false;
+  const style = state.nextStyle;
+  if (!recoveryStyleHasPreview(style, state.source, prefsFromManualControls(), preparedSwipeConstraints(state.source))) {
+    state.nextStyle = "";
+    renderRecommendationRecovery();
+    return false;
+  }
+  // This is still a discovery session. Do not enable the catalog browsing
+  // fallback that allows a second track by an artist previously heard.
+  webFeedbackSelections.add(state);
+  try {
+    return await chooseWebDiscoveryStyle(style);
+  } catch (_) {
+    // A failed style selection must leave the regular recovery controls usable.
+    if (recommendationRecoveryState === state) presentRecommendationFailure({ generation: state.generation });
+    return false;
+  } finally {
+    webFeedbackSelections.delete(state);
+  }
+}
+
 function clearRecommendationRecovery() {
+  recommendationRecoveryState?.button?.remove();
   recommendationRecoveryState = null;
   recommendationRecoveryRetryBusy = false;
   recommendationRecoveryRetryToken++;
@@ -30719,6 +30888,25 @@ function renderRecommendationRecovery() {
   const retry = document.getElementById("recommendationRecoveryRetry");
   retry.textContent = busy ? copy.trying : copy.retry;
   retry.disabled = Boolean(busy);
+  if (state.nextStyle) {
+    if (!state.button) {
+      state.button = document.createElement("button");
+      state.button.type = "button";
+      state.button.id = "recommendationRecoveryNextStyle";
+      state.button.className = "primary";
+      state.button.addEventListener("click", () => void continueInRecoveryStyle(state));
+      document.getElementById("recommendationRecoveryFilters").after(state.button);
+    }
+    state.button.disabled = Boolean(busy);
+    state.button.textContent = sonicTinyCopy("Continuar com ", "Continue with ", "Seguir con ") + styleLabelByValue(state.nextStyle);
+    document.getElementById("recommendationRecoveryText").textContent = sonicTinyCopy(
+      "Descubra um novo artista em um estilo próximo.", "Discover a new artist in a related style.", "Descubre un nuevo artista en un estilo cercano."
+    );
+  } else if (state.button) {
+    state.button.remove();
+    state.button = null;
+  }
+  retry.className = state.nextStyle ? "secondary" : "primary";
   const filters = document.getElementById("recommendationRecoveryFilters");
   filters.textContent = copy.filters;
   filters.disabled = Boolean(busy);
@@ -30742,7 +30930,15 @@ function presentRecommendationFailure({ message = recommendationFailureMessage()
     trackPreview?.classList.add("hidden");
     if (previewStatus) previewStatus.textContent = recommendationRecoveryCopy().empty;
   }
-  recommendationRecoveryState = { generation, profileKey: sessionProfileKey(), style: styleEl?.value || "", exhausted: Boolean(recommendationBlockedByKnown && firstRecommendationCompleted) };
+  recommendationRecoveryState?.button?.remove();
+  const state = { generation, profileKey: sessionProfileKey(), style: styleEl?.value || "", exhausted: Boolean(recommendationBlockedByKnown && firstRecommendationCompleted) };
+  recommendationRecoveryState = state;
+  if (state.style && state.style === currentRecommendation?.style && isWebVisualRefreshEnabled() &&
+      (state.exhausted || pendingSwipeAdvance?.likedTrack === currentRecommendation)) {
+    state.source = currentRecommendation;
+    state.context = recommendationContextKey(prefsFromManualControls());
+    schedulePostBootIdleTask(() => void findRecoveryStyle(state).catch(() => {}), { timeoutMs: 350 });
+  }
   renderRecommendationRecovery();
   setActiveAppTab("discover");
   window.requestAnimationFrame(() => {
@@ -33492,6 +33688,7 @@ function beginRecommendationSession(session) {
   const identityChanged = nextIdentity !== activeRecommendationSessionIdentity;
   activeRecommendationSessionIdentity = nextIdentity;
   recommendationSessionGeneration += 1;
+  clearResumeDiscovery();
   preparedSwipeTracks = [];
   preparedSwipeContext = "";
   preparedSwipeJob = null;
@@ -38566,6 +38763,7 @@ function setActiveAppTab(tabName = "discover", options = {}) {
   scrollActiveAppTabIntoView(activeTabButton);
   if (focusPanel) scrollActiveAppPanelIntoView(safeTab);
   updateSignatureBarForTab(safeTab);
+  if (safeTab === "discover" && !currentRecommendation) scheduleResumeDiscovery();
   if (safeTab === "discover" && preparedSwipeJob?.suspended) schedulePreparedSwipeDeck();
   if (safeTab === "library") {
     renderLikedTrackHistory();
@@ -48968,6 +49166,13 @@ function renderAdminAnalyticsCopy() {
     ["adminSignalLikesLabel", "artistas curtidos", "artists liked", "artistas con like"],
     ["adminSignalDiscoveriesLabel", "novos artistas", "new artists", "nuevos artistas"],
     ["adminSignalSharesLabel", "compartilhamentos", "shares", "compartidos"],
+    ["adminDiscoveryKickerLabel", "RETENÇÃO NA WEB · 30 DIAS", "WEB RETENTION · 30 DAYS", "RETENCIÓN WEB · 30 DÍAS"],
+    ["adminDiscoveryTitleLabel", "Retorno e descoberta", "Return visits and discovery", "Regreso y descubrimiento"],
+    ["adminDiscoveryNoteLabel", "Contamos retornos em dias completos (UTC) após a primeira sessão de cada navegador. Entre sessões com ao menos uma prévia, contamos faixas distintas iniciadas. Só entram dados com consentimento.", "We count returns on completed UTC days after each browser’s first session. For sessions with a preview, we count distinct tracks started. Only consented data is included.", "Contamos los regresos en días completos (UTC) tras la primera sesión de cada navegador. En sesiones con una vista previa contamos las pistas distintas iniciadas. Solo usamos datos con consentimiento."],
+    ["adminDiscoveryDay1Label", "Volta no dia seguinte", "Next-day return", "Regreso al día siguiente"],
+    ["adminDiscoveryDay7Label", "Volta no 7º dia", "Day 7 return", "Regreso al séptimo día"],
+    ["adminDiscoveryFiveLabel", "5 ou mais prévias", "5 or more previews", "5 o más vistas previas"],
+    ["adminDiscoveryTenLabel", "10 ou mais prévias", "10 or more previews", "10 o más vistas previas"],
     ["adminOperationsKicker", "OPERAÇÃO · 30 DIAS", "OPERATIONS · 30 DAYS", "OPERACIÓN · 30 DÍAS"],
     ["adminOperationsTitle", "Do uso à ação", "From use to action", "Del uso a la acción"],
     ["adminOperationsIntro", "Funil, qualidade musical e integrações em uma leitura operacional.", "Funnel, music quality, and integrations in one operational view.", "Embudo, calidad musical e integraciones en una vista operativa."],
@@ -49284,6 +49489,21 @@ function loadAdminOperations(options = {}) {
   return loadAdminIntegrationHealth(options);
 }
 
+function renderAdminDiscovery(discovery) {
+  for (const key of ["day1", "day7", "five", "ten"]) {
+    const id = "adminDiscovery" + key[0].toUpperCase() + key.slice(1);
+    const rate = document.getElementById(id);
+    const base = document.getElementById(id + "Base");
+    if (!rate || !base) continue;
+    const value = discovery?.[key];
+    rate.textContent = value?.total && Number.isFinite(value.rate) ? adminAnalyticsNumber(value.rate) + "%" : "—";
+    base.textContent = value?.total
+      ? adminAnalyticsNumber(value.count) + " / " + adminAnalyticsNumber(value.total)
+      : value ? sonicTinyCopy("Sem amostra", "No sample", "Sin muestra")
+              : sonicTinyCopy("Indisponível", "Unavailable", "No disponible");
+  }
+}
+
 function renderAdminAnalyticsData(data = {}) {
   if (!data || typeof data !== "object") return;
   const periods = data.periods || {};
@@ -49336,6 +49556,7 @@ function renderAdminAnalyticsData(data = {}) {
     if (element) element.textContent = adminAnalyticsNumber(value);
   });
 
+  renderAdminDiscovery(data.discovery);
   renderAdminMeasurement(data.measurement || {});
   renderAdminFunnel(data.funnel || {});
   renderAdminIssues(data.issues || {});
@@ -58320,7 +58541,24 @@ function prewarmPlaybackCandidates(candidates = [], { stageControls = false } = 
       .then(() => warmResolvedPreview())
       .catch(() => {});
   });
-  if (web && stageControls) stageSwipePlayers(batch);
+  if (web && stageControls) {
+    // Start the downloads immediately, but do not build a native control
+    // tree in the same task as up to four decoder allocations. A newer
+    // ranking (even for the same song) supersedes the whole mount.
+    const owner = trackPreview;
+    if (!owner?.ownerDocument || !window.requestAnimationFrame) {
+      stageSwipePlayers(batch);
+      return;
+    }
+    const anchor = currentRecommendation, session = recommendationSessionGeneration;
+    const ticket = ++swipeControlMountTicket;
+    schedulePostBootIdleTask(() => {
+      if (ticket !== swipeControlMountTicket || currentRecommendation !== anchor ||
+          owner !== trackPreview || !recommendationSessionIsCurrent(session) || document.hidden ||
+          currentActiveAppTabName() !== "discover") return;
+      stageSwipePlayers(batch);
+    }, { delayMs: 16, timeoutMs: 250 });
+  }
 }
 
 async function prewarmFriendlyOpeningTrack() {
@@ -60055,19 +60293,22 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   // A vote already disabled all four controls. Its finally block owns re-enabling them.
   if (!swipeFeedbackBusy) syncSwipeFeedbackControls(track);
   const shareButton = document.getElementById("shareTrackBtn");
-  if (shareButton) shareButton.disabled = !hasTrack || chartPreview;
+  const disabled = !hasTrack || chartPreview;
+  if (shareButton && shareButton.disabled !== disabled) shareButton.disabled = disabled;
   const directShare = document.getElementById("sendTrackToFriendBtn");
   if (directShare) {
-    directShare.disabled = !hasTrack || chartPreview;
-    directShare.hidden = !hasTrack || chartPreview || window.SonicReleaseFlags?.friendMessages !== true || isNativeAppRuntime() || isAppStoreRuntimeMode();
+    if (directShare.disabled !== disabled) directShare.disabled = disabled;
+    const hidden = disabled || window.SonicReleaseFlags?.friendMessages !== true || isNativeAppRuntime() || isAppStoreRuntimeMode();
+    if (directShare.hidden !== hidden) directShare.hidden = hidden;
   }
   const friendsShare = document.getElementById("shareTrackWithFriendsBtn");
   if (friendsShare) {
-    friendsShare.disabled = !hasTrack || chartPreview;
-    friendsShare.hidden = !hasTrack || chartPreview || isNativeAppRuntime() || isAppStoreRuntimeMode();
+    if (friendsShare.disabled !== disabled) friendsShare.disabled = disabled;
+    const hidden = disabled || isNativeAppRuntime() || isAppStoreRuntimeMode();
+    if (friendsShare.hidden !== hidden) friendsShare.hidden = hidden;
   }
   const shareStatus = document.getElementById("sharedTrackStatus");
-  if (shareStatus) shareStatus.hidden = true;
+  if (shareStatus && !shareStatus.hidden) shareStatus.hidden = true;
   const unknownTrackText = currentLanguage === "en" ? "Untitled track" : currentLanguage === "es" ? "Pista sin titulo" : "Faixa sem titulo";
   const unknownArtistText = currentLanguage === "en" ? "Unknown artist" : currentLanguage === "es" ? "Artista desconocido" : "Artista desconhecido";
   if (swipeFeedbackDeck) swipeFeedbackDeck.classList.toggle("is-empty", !hasTrack);
@@ -60128,16 +60369,16 @@ function updateSwipeFeedbackCard(track, prefs = lastPrefs) {
   if (topSwipeBpmChip) {
     const shortTempo = tempo.ambiguous ? `${tempo.exact} / ${tempo.perceived} BPM`
       : tempo.exact ? `${tempo.exact} BPM` : tempo.range ? `≈ ${tempo.range} BPM` : bpm;
-    topSwipeBpmChip.textContent = compact ? shortTempo : bpm;
-    topSwipeBpmChip.title = bpm;
-    topSwipeBpmChip.setAttribute("aria-label", bpm);
+    syncLabel(topSwipeBpmChip, compact ? shortTempo : bpm);
+    if (topSwipeBpmChip.title !== bpm) topSwipeBpmChip.title = bpm;
+    if (topSwipeBpmChip.getAttribute("aria-label") !== bpm) topSwipeBpmChip.setAttribute("aria-label", bpm);
   }
-  if (topSwipeEnergyChip) topSwipeEnergyChip.textContent = `${t("energyPrefix")} ${energy}`;
+  syncLabel(topSwipeEnergyChip, `${t("energyPrefix")} ${energy}`);
   if (swipeTrackTitle) swipeTrackTitle.textContent = displayTitle;
   if (swipeTrackMeta) swipeTrackMeta.textContent = fullCredit;
   setGenreSignalChip(swipeStyleChip, track, signals);
-  if (swipeBpmChip) swipeBpmChip.textContent = bpm;
-  if (swipeEnergyChip) swipeEnergyChip.textContent = `${t("energyPrefix")} ${energy}`;
+  syncLabel(swipeBpmChip, bpm);
+  syncLabel(swipeEnergyChip, `${t("energyPrefix")} ${energy}`);
   // The post-swipe detail pass already refreshes these hidden badges.
   if (!swipeFeedbackBusy || !isWebVisualRefreshEnabled()) renderTrackCardSignals(track, prefs);
   syncQuickKnownDecision(track);
@@ -62682,7 +62923,6 @@ async function renderPreview(track, options = {}) {
   );
   previewPanel.classList.remove("hidden");
   previewPanel.classList.remove("has-fixed-embeds");
-  listeningPrompt.classList.add("hidden");
   // A prepared swipe just stopped every player synchronously. Reuse that
   // stop only on this exact handoff, never for retries or a new media owner.
   const stoppedForSwipe = deferSwipeSignals && Number.isInteger(options.stoppedGeneration) &&
@@ -62690,6 +62930,7 @@ async function renderPreview(track, options = {}) {
     activePlayback.type === "none" && activePlayback.state === "stopped" && trackPreview.paused &&
     !trackPreview.hasAttribute("src") && !trackPreview.srcObject && !trackPreview.querySelector?.("source");
   const stoppedGeneration = stoppedForSwipe ? options.stoppedGeneration : undefined;
+  if (!stoppedForSwipe || !requireAutomaticPlayback) listeningPrompt.classList.add("hidden");
   // A prepared direct preview will reach loading (or a specific failure)
   // immediately. Avoid flashing disabled, searching and ready in one JS turn.
   if (!stoppedForSwipe || !requireAutomaticPlayback) {
@@ -62775,16 +63016,25 @@ async function renderPreview(track, options = {}) {
     // example while a native control has focus), reuse the original one.
     const fallbackPlayer = previousPlayer === trackPreview ? null : previousPlayer;
     const touchStart = shouldAutoplay && stoppedForSwipe && options.afterTouchGlide;
-    const warm = touchStart && prewarmedSwipeAudioByTrack.get(recommendationTrackKey(track));
+    // A promoted player has the right bytes already, but starting WebKit's
+    // decoder can still block its first paint. Keep mouse and first play
+    // synchronous. A touch glide already handed off its user activation.
+    const warm = touchStart && !fallbackPlayer && prewarmedSwipeAudioByTrack.get(recommendationTrackKey(track));
     const ready = warm && !warm.error && warm.readyState >= 3 && preview === track.previewUrl &&
       normalizePreviewUrl(warm.currentSrc) === preview && normalizePreviewUrl(warm.src) === preview;
-    if (touchStart && !fallbackPlayer && !ready && window.requestAnimationFrame) {
+    if (touchStart && !ready && window.requestAnimationFrame) {
       // iOS can block inside play() while attaching a new media pipeline.
       // Give the incoming cover a paint first, without delaying fetch/load.
       // Mouse, paused playback, buttons and first play must retain activation.
       setPreviewPrimaryPlaybackState("loading");
       updateDirectPreviewStatus("previewStarting");
       const session = recommendationSessionGeneration;
+      const committedPlayer = trackPreview;
+      // A standby element may have a different native volume, including
+      // fixed-volume iOS. Apply the listener's preference and snapshot what
+      // this element accepted before a queued volumechange can be mistaken
+      // for a manual mute during the paint. Real later changes still win.
+      if (fallbackPlayer) syncPreviewAudioState();
       await new Promise(resolve => {
         let frame, timer, settled = false;
         const finish = () => {
@@ -62794,7 +63044,7 @@ async function renderPreview(track, options = {}) {
           window.cancelAnimationFrame?.(frame);
           resolve();
         };
-        timer = window.setTimeout(finish, 64);
+        timer = window.setTimeout(finish, fallbackPlayer ? 18 : 64);
         frame = window.requestAnimationFrame(() => {
           if (settled) return;
           window.clearTimeout(timer);
@@ -62802,7 +63052,7 @@ async function renderPreview(track, options = {}) {
         });
       });
       // A quick second vote or another media owner supersedes this start.
-      if (!recommendationSessionIsCurrent(session) || currentRecommendation !== track ||
+      if (trackPreview !== committedPlayer || !recommendationSessionIsCurrent(session) || currentRecommendation !== track ||
           renderToken !== recommendationPreviewRenderToken || automaticInteractionToken !== previewRecoveryToken ||
           playbackGeneration !== renderPlaybackGeneration || activePlayback?.generation !== renderPlaybackGeneration ||
           activePlayback?.type !== "none" || activePlayback.state !== "stopped" ||
@@ -67514,6 +67764,7 @@ function mergeCloudLibraryEntries(entries = [], sentiment = "liked") {
   }
   likedTrackHistory = sanitizeLikedTrackHistory(likedTrackHistory.sort((a, b) => date(b) - date(a)));
   dislikedTrackHistory = sanitizeLikedTrackHistory(dislikedTrackHistory.sort((a, b) => date(b) - date(a)));
+  if (imported.length && !currentRecommendation) scheduleResumeDiscovery();
   return imported;
 }
 
@@ -73188,6 +73439,13 @@ for (const [button, direction, trigger] of [
       button.focus({ preventScroll: true });
     }
   });
+}
+
+if (resumeDiscoveryBtn) {
+  bind(resumeDiscoveryBtn, "click", resumeDiscovery);
+  bind(window, "sonic:language-changed", scheduleResumeDiscovery);
+  bind(document, "visibilitychange", () => { if (!document.hidden) scheduleResumeDiscovery(); });
+  for (const control of [styleEl, bpmEl, knownArtistsEl]) bind(control, "change", scheduleResumeDiscovery);
 }
 
 bind(topSwipeSurpriseBtn, "click", async () => {

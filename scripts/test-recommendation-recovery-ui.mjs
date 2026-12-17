@@ -18,6 +18,9 @@ try {
     if (url.pathname.startsWith('/api/')) return route.fulfill({ json: { ok: true, enabled: false, items: [], tracks: [], count: 0 } });
     if (url.pathname === '/app.min.js') return route.fulfill({ contentType: 'application/javascript', body: app });
     if (url.pathname === '/styles.min.css') return route.fulfill({ contentType: 'text/css', body: css });
+    // Keep the empty-pool fixture empty even if the independent preview
+    // recovery path fetches a reviewed style pack after selection.
+    if (url.pathname.startsWith('/data/automatic-style-previews/')) return route.fulfill({ json: { version: 1, style: 'big_beat', records: [] } });
     if (url.pathname.startsWith('/data/runtime-catalog-v1/styles/')) return route.fulfill({ json: [] });
     return route.continue();
   });
@@ -56,10 +59,13 @@ try {
     runPrimaryRecommendationAction = options => { recoveryRetryCalls++; return original(options); };
     document.getElementById('recommendationRecoveryRetry').click();
     document.getElementById('recommendationRecoveryRetry').click();
+    // Observe the lock in the double-click task, before an empty local
+    // result can settle between separate Playwright round trips.
+    window.recoveryLock = [recommendationRecoveryRetryBusy,
+      document.getElementById('recommendationRecoveryRetry').disabled,
+      document.getElementById('recommendationRecoveryFilters').disabled];
   });
-  await page.waitForFunction(() => recommendationRecoveryRetryBusy);
-  assert.equal(await page.locator('#recommendationRecoveryRetry').isDisabled(), true);
-  assert.equal(await page.locator('#recommendationRecoveryFilters').isDisabled(), true);
+  assert.deepEqual(await page.evaluate(() => window.recoveryLock), [true, true, true]);
   await page.waitForFunction(() => !recommendationRecoveryRetryBusy && !recommendationRunBusy, null, { timeout: 30000 });
   assert.equal(await page.evaluate(() => recoveryRetryCalls), 1, 'A double click starts only one real recommendation retry');
   await page.locator('#searchOverlay').waitFor({ state: 'hidden' });
@@ -111,7 +117,9 @@ try {
   assert.equal(await panel.isVisible(), false, 'An old account failure or retry completion cannot show recovery for account B');
   assert.equal(await page.evaluate(() => styleEl.value), 'big_beat');
   await page.evaluate(() => presentRecommendationFailure());
-  assert.ok((await page.locator('#recommendationRecoveryText').textContent()).includes('Não encontrei uma faixa disponível'), 'A first-use empty result does not claim there is an existing track to keep');
+  assert.equal(await page.evaluate(() => currentRecommendation == null), true);
+  assert.equal(await page.locator('#recommendationRecoveryNextStyle').count(), 0);
+  assert.equal(await page.locator('#recommendationRecoveryText').textContent(), 'Não há novas prévias automáticas para estes filtros. Escolha outro estilo ou ajuste os filtros para continuar ouvindo.', 'A first-use empty result does not claim there is an existing track to keep');
   assert.deepEqual(errors, []);
   await fs.writeFile(`${output}/report.json`, JSON.stringify({ passed: true, network: 'all music providers offline; local catalog fixtures', viewports: [375, 1440], realEmptyPipeline: true, cardFiltersHistoryPreserved: true, explicitFilterNavigation: true, retryLock: true, languages: ['pt', 'en', 'es'], staleAccountIsolation: true, errors }, null, 2) + '\n');
   console.log('PASS real empty recommendation pipeline, preserved card/history/filters, explicit recovery navigation, retry lock, later presentation cleanup, PT/EN/ES, 375/1440 and stale account cancellation. Providers offline; no production writes.');
