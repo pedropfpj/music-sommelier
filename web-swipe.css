@@ -168,7 +168,18 @@ html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty)
     margin-top: 7px;
   }
   html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost):not(.is-empty) .swipe-track-signals > span { font-size: 12px; }
-  html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions { margin: 8px 0 0; gap: 6px 10px; }
+  /* Keep all three actions above the bottom navigation on short phones. */
+  html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions {
+    margin: 8px 0 0; gap: 6px; align-items: center;
+    grid-template-columns: minmax(0,1fr) clamp(76px,24vw,108px) minmax(0,1fr);
+    grid-template-areas: "pass surprise like"; grid-template-rows: auto;
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions :is(#topSwipePassBtn,#topSwipeLikeBtn) {
+    min-width: 0; min-height: 44px; padding-inline: 4px; gap: 4px; font-size: clamp(13px,3.65vw,15px);
+  }
+  html.sonic-web-refresh #appContent #swipeStartPanel #topSwipeCard:not(.is-empty) + .swipe-hero-actions #topSwipeSurpriseBtn {
+    width: 100%; min-height: 44px; padding: 4px 2px; line-height: 1.15; white-space: normal;
+  }
   html.sonic-web-refresh #appContent #swipeStartPanel:has(#topSwipeCard:not(.is-empty)) #discoverFiltersBtn {
     border: 0; padding: 8px 0 8px 8px; color: #83dcd5; font-size: 13px;
   }

@@ -83,6 +83,23 @@ try {
   assert.equal(await page.locator("#topSwipeCard").evaluate(el => getComputedStyle(el).touchAction), "none",
     "The active web sleeve owns its gesture through release");
 
+  if (report.viewport.width <= 760) {
+    const actions = await page.evaluate(() => {
+      const buttons = ["topSwipePassBtn", "topSwipeSurpriseBtn", "topSwipeLikeBtn"];
+      return buttons.map(id => {
+        const button = document.getElementById(id);
+        const { x, y, width, height } = button.getBoundingClientRect();
+        return { id, x, y, width, height, visible: button.contains(document.elementFromPoint(x + width / 2, y + height / 2)) };
+      });
+    });
+    for (const [i, action] of actions.entries()) {
+      assert.ok(action.visible && action.height >= 44, action.id + " must remain reachable above navigation");
+      assert.ok(Math.abs(action.y - actions[0].y) < 1, action.id + " must stay on the decision row");
+      if (i) assert.ok(actions[i - 1].x + actions[i - 1].width <= action.x, action.id + " must not overlap");
+    }
+    report.checks.push("all three mobile actions remain accessible in a single row");
+  }
+
   await pointer("pointerdown", 11, 90, 250);
   assert.equal(await page.evaluate(() => swipeDragState.locked), false);
   assert.equal(await pointer("pointermove", 11, 95, 340), false, "Vertical intent must not lock a horizontal swipe");

@@ -344,8 +344,12 @@ for (const superseded of [false, true]) {
   cancelEntry(new Error("New interaction"));
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(scheduled.length, 1, "Cancellation also releases the detail renderer");
-  scheduled[0]();
+  scheduled.shift()();
   assert.equal(calls.includes("recordingDetails"), !superseded, "A late detail task must never overwrite a newer release");
+  assert.equal(calls.includes("renderTrackInsightPanel"), false, "Secondary panels must yield after recording details");
+  assert.equal(scheduled.length, Number(!superseded), "Obsolete releases must not enqueue panels");
+  for (let i = 0; scheduled.length && i < 6; i++) scheduled.shift()();
+  assert.equal(scheduled.length, 0, "Deferred panels must finish");
   assert.equal(calls.includes("renderTrackInsightPanel"), !superseded, "Only the current recording can update its panels");
   assert.equal(calls.filter(name => name === "hydrateTrackCoverArt").length, 1);
   cases++;
