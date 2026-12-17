@@ -98,7 +98,7 @@ test("protect four forecasts in eight slots and share an in-flight image across 
   c.prewarmSwipeCovers([4,5,6,7,8,9,10,11].map(key));
   assert.equal(c.prewarmedSwipeCovers.size, 8);
   for (let i = 0; i < 4; i++) assert.equal(c.prewarmedSwipeCovers.get(key(i)), images[i]);
-  const classList = { add() {}, remove() {}, toggle() {} };
+  const classList = { add() {}, remove() {}, toggle() {}, contains() { return false; } };
   c.topSwipeCard = { classList };
   c.topSwipeImage = { dataset: {}, classList, removeAttribute() {} };
   c.topSwipeFallback = null;
@@ -172,4 +172,87 @@ test("a newer vote supersedes all remaining panels even if the same recording re
   for (let i = 0; jobs.length && i < 8; i++) jobs.shift()();
   assert.equal(effects.filter(name => name === "renderTrackInsightPanel").length, 1);
   assert.equal(jobs.length, 0);
+});
+
+test("long histories validate each new row once and never trust an edit or an imported entry", () => {
+  const c = setup(), cache = new WeakMap();
+  const baseline = c.likedTrackHistoryEntry;
+  const rows = Array.from({ length: 75 }, (_, i) => baseline({
+    artist: "Artist " + i, song: "Recording " + i, style: "techno"
+  }, "swipe_like", "2026-12-01"));
+  let validations = 0;
+  c.likedTrackHistoryEntry = (...args) => { validations++; return baseline(...args); };
+  const snapshot = () => c.sanitizeLikedTrackHistory(rows, cache);
+  const initial = snapshot();
+  assert.equal(initial.length, rows.length);
+  initial[0].song = "changed snapshot";
+  for (let i = 0; i < 20; i++) assert.equal(snapshot()[0].song, "Recording 0");
+  assert.equal(validations, 75);
+  rows[0].song = "new edition";
+  rows[1].spotifyUrl = "javascript:alert(0)";
+  const result = snapshot();
+  assert.equal(validations, 77);
+  assert.equal(result[0].song, rows[0].song);
+  assert.notEqual(result[1].spotifyUrl, rows[1].spotifyUrl);
+  assert.deepEqual(result, c.sanitizeLikedTrackHistory(rows));
+  assert.equal(validations, 152);
+});
+
+test("an unlimited session never rewrites the quota ledger and configured limits still debit once", () => {
+  const c = setup();
+  let count = 0;
+  const usage = { musicActions: 0, musicTrackKeys: {} };
+  c.readDailyProductUsage = () => { count++; return usage; };
+  c.saveDailyProductUsage = () => {};
+  const track = { artist: "A", song: "S" };
+  c.dailyFreeDiscoveryLimit = () => 0;
+  c.recordDailyMusicAction(track);
+  assert.equal(count, 0);
+  c.dailyFreeDiscoveryLimit = () => 5;
+  c.recordDailyMusicAction(track);
+  c.recordDailyMusicAction(track, "like");
+  assert.equal(usage.musicActions, 1);
+});
+
+test("genre suggestions leave bandwidth to the active deck only while its filter matches", () => {
+  const c = setup(), anchor = c.catalog[0], prefs = { style: "" };
+  c.currentRecommendation = anchor;
+  c.preparedSwipePreferences = () => prefs;
+  c.preparedSwipeContext = c.recommendationSessionGeneration + "|" + c.recommendationContextKey(prefs);
+  c.preparedSwipeTracks = c.catalog.slice(1, 5);
+  c.prioritySwipeAudioKeys.add("live");
+  c.suggestionQueueTracks = [anchor, ...c.catalog.slice(5, 9)];
+  let calls = 0;
+  c.prewarmPlaybackCandidates = () => calls++;
+  c.prewarmSuggestionQueue(anchor);
+  assert.equal(calls, 0);
+  prefs.style = "techno";
+  c.prewarmSuggestionQueue(anchor);
+  assert.equal(calls, 1);
+});
+
+test("a delayed second control cannot attach after a new gesture or a change of session", () => {
+  for (const action of ["normal", "vote", "gesture", "session", "eviction"]) {
+    const c = setup(), jobs = [], mounted = [];
+    c.schedulePostBootIdleTask = fn => jobs.push(fn);
+    c.window.requestAnimationFrame = () => {};
+    c.swipePreviewStarting = () => false;
+    c.trackPreview = { controls: true, isConnected: true, after: el => mounted.push(el) };
+    const tracks = c.catalog.filter(c.trackHasAutomaticDiscoveryPreview).slice(0, 2);
+    const batch = tracks.map(track => {
+      const key = c.recommendationTrackKey(track);
+      const player = { ownerDocument: c.document, paused: true, setAttribute() {} };
+      c.prioritySwipeAudioKeys.add(key);
+      c.prewarmedSwipeAudioByTrack.set(key, player);
+      return { track, knownPreview: track.previewUrl };
+    });
+    c.stageSwipePlayers(batch);
+    assert.equal(mounted.length, 1);
+    if (action === "vote") c.currentRecommendation = tracks[0];
+    if (action === "gesture") c.swipeDragState = {};
+    if (action === "session") c.recommendationSessionGeneration++;
+    if (action === "eviction") c.prewarmedSwipeAudioByTrack.clear();
+    jobs.shift()();
+    assert.equal(mounted.length, action === "normal" ? 2 : 1);
+  }
 });

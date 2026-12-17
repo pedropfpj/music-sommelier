@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261217glide38";
+const SONIC_APP_BUILD_ID = "20261217flow39";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10911,14 +10911,33 @@ function stageSwipePlayers(batch) {
   for (const player of stagedSwipePlayers) {
     if (!priority.includes(player)) unstageSwipePlayer(player);
   }
-  for (const player of priority) {
-    if (stagedSwipePlayers.has(player)) continue;
+  const mount = player => {
+    if (!player.controls) player.controls = true;
     player.className = "swipe-standby";
     player.inert = true;
     player.setAttribute("aria-hidden", "true");
     trackPreview.after(player);
     stagedSwipePlayers.add(player);
-  }
+  };
+  const pending = priority.filter(player => !stagedSwipePlayers.has(player));
+  if (!pending.length) return;
+  mount(pending[0]);
+  if (pending.length < 2) return;
+  // Two native WebKit control trees can exceed one frame together. The
+  // second player can already buffer without being attached to the DOM.
+  const second = pending[1];
+  if (!window.requestAnimationFrame || !second.ownerDocument) { mount(second); return; }
+  const owner = trackPreview, session = recommendationSessionGeneration, anchor = currentRecommendation;
+  schedulePostBootIdleTask(() => {
+    if (session !== recommendationSessionGeneration || anchor !== currentRecommendation || owner !== trackPreview ||
+        !owner.isConnected || !owner.controls || !reusePreparedSwipeAudio || document.hidden ||
+        swipeDragState || swipeFeedbackBusy || swipePreviewStarting() ||
+        !stagedSwipePlayers.has(pending[0]) || stagedSwipePlayers.size !== 1 ||
+        second.parentNode || second.srcObject || !second.paused || second.error || second.ended) return;
+    for (const key of prioritySwipeAudioKeys) {
+      if (prewarmedSwipeAudioByTrack.get(key) === second) { mount(second); break; }
+    }
+  }, { delayMs: 34, timeoutMs: 450 });
 }
 const prewarmedSwipeCovers = new Map();
 const prewarmedSwipeTrackKeys = new Set();
@@ -21194,9 +21213,13 @@ function takePreparedSwipePlayer(track, key, url) {
   const staged = stagedSwipePlayers.has(audio);
   if (staged && (!audio.isConnected || !audio.inert || audio.parentNode !== trackPreview.parentNode ||
       audio.className !== "swipe-standby")) return null;
+  // A congested connection may have delivered only metadata or the first
+  // sample. Promote that same in-flight request, never a suspended, empty
+  // or redirected source. All ownership checks below still apply.
+  const buffering = audio?.networkState === 2 && (audio.readyState === 1 || audio.readyState === 2);
   if (!audio || (!staged && (audio.isConnected || audio.parentNode)) || !audio.paused || audio.ended || audio.error ||
       audio.seeking || audio.currentTime !== 0 || audio.srcObject || audio.querySelector?.("source") ||
-      !(audio.readyState >= 3) || normalizePreviewUrl(audio.currentSrc) !== url ||
+      !(audio.readyState >= 3 || buffering) || normalizePreviewUrl(audio.currentSrc) !== url ||
       normalizePreviewUrl(declaredMediaElementSource(audio)) !== url) return null;
 
   // Cache eviction must never reset the active player.
@@ -22037,7 +22060,10 @@ function artistMatchingKeys(nameLike = "") {
 
 function addArtistKeysToSet(setRef, nameLike = "") {
   if (!setRef) return;
-  artistMatchingKeys(nameLike).forEach((key) => setRef.add(key));
+  // Copy the keys directly. The artist exclusion union can contain hundreds
+  // of previous votes, none of which needs its own temporary Set here.
+  const keys = artistMatchingKeys.cache?.get(String(nameLike || "")) || artistMatchingKeys(nameLike);
+  for (const key of keys) setRef.add(key);
 }
 
 function addArtistIdentityToSet(setRef, nameLike = "") {
@@ -22925,9 +22951,11 @@ function renderTrackDataReview(track = currentRecommendation) {
   if (!trackDataReview) return;
   const copy = trackDataReviewCopy();
   const identity = track ? trackDataIssueIdentity(track) : "";
-  if (trackDataReview.dataset.recordingKey !== identity) trackDataReview.open = false;
-  trackDataReview.dataset.recordingKey = identity;
-  trackDataReview.hidden = !track;
+  if (trackDataReview.dataset.recordingKey !== identity) {
+    if (trackDataReview.open) trackDataReview.open = false;
+    trackDataReview.dataset.recordingKey = identity;
+  }
+  if (trackDataReview.hidden !== !track) trackDataReview.hidden = !track;
   const summary = document.getElementById("trackDataReviewSummary");
   const hint = document.getElementById("trackDataReviewHint");
   if (summary && summary.textContent !== copy.title) summary.textContent = copy.title;
@@ -23551,11 +23579,14 @@ function renderTrackRating(track = currentRecommendation) {
   const key = recommendationTrackKey(track);
   const hasTrack = Boolean(track && key);
   starButtons.forEach((button, index) => {
-    button.disabled = !hasTrack;
-    button.setAttribute("aria-label", starAriaLabel(index + 1));
+    if (button.disabled !== !hasTrack) button.disabled = !hasTrack;
+    const label = starAriaLabel(index + 1);
+    if (button.getAttribute("aria-label") !== label) button.setAttribute("aria-label", label);
   });
 
-  if (starRating) starRating.setAttribute("aria-label", t("ratingAriaGroup"));
+  if (starRating && starRating.getAttribute("aria-label") !== t("ratingAriaGroup")) {
+    starRating.setAttribute("aria-label", t("ratingAriaGroup"));
+  }
   if (!hasTrack) {
     setRatingStars(0);
     if (ratingHint) ratingHint.textContent = t("ratingHint");
@@ -31966,7 +31997,9 @@ function applyLanguage() {
   setText("#trackAiTitle", t("trackAiTitle"));
   setText("#trackAiRefreshBtn", t("trackAiRefreshBtn"));
   setText("#artistHubIntro", t("artistHubIntro"));
-  if (starRating) starRating.setAttribute("aria-label", t("ratingAriaGroup"));
+  if (starRating && starRating.getAttribute("aria-label") !== t("ratingAriaGroup")) {
+    starRating.setAttribute("aria-label", t("ratingAriaGroup"));
+  }
   starButtons.forEach((button, index) => {
     button.setAttribute("aria-label", starAriaLabel(index + 1));
   });
@@ -38741,8 +38774,8 @@ function buildProgressSnapshot() {
     trackRatings: mapEntriesForStorage(trackRatings),
     trackRatingSignals: mapEntriesForStorage(trackRatingSignals),
     trackPreferenceSignals: mapEntriesForStorage(trackPreferenceSignals),
-    likedTrackHistory: sanitizeLikedTrackHistory(likedTrackHistory),
-    dislikedTrackHistory: sanitizeLikedTrackHistory(dislikedTrackHistory),
+    likedTrackHistory: sanitizeLikedTrackHistory(likedTrackHistory, snapshotHistoryRows),
+    dislikedTrackHistory: sanitizeLikedTrackHistory(dislikedTrackHistory, snapshotHistoryRows),
     libraryRemovedTrackHistory,
     trackPreviewIssueSignals: mapEntriesForStorage(trackPreviewIssueSignals),
     trackRecommendationIssueSignals: mapEntriesForStorage(trackRecommendationIssueSignals),
@@ -50412,6 +50445,9 @@ function canUseMusicDiscovery() {
 }
 
 function recordDailyMusicAction(track, source = "discovery") {
+  // Unlimited discovery has no quota to debit. Do not read and rewrite
+  // every song ever counted on the synchronous path to the next sleeve.
+  if (!dailyFreeDiscoveryLimit()) return;
   const usage = readDailyProductUsage();
   const trackKey = recommendationTrackKey(track) || normalize(`${track?.artist || ""}::${track?.song || track?.title || ""}`);
   if (trackKey) {
@@ -58141,6 +58177,11 @@ function refreshSuggestionQueue(prefs = lastPrefs, anchorTrack = currentRecommen
 }
 
 function prewarmSuggestionQueue(anchorTrack = currentRecommendation) {
+  // The visible queue may follow the current genre while the swipe deck
+  // is exploring across genres. Don't open four competing media streams.
+  if (isWebVisualRefreshEnabled() && currentRecommendation === anchorTrack &&
+      preparedSwipeContext === recommendationSessionGeneration + "|" + recommendationContextKey(preparedSwipePreferences()) &&
+      (preparedSwipeJob || (prioritySwipeAudioKeys.size && preparedSwipeTracks.length))) return;
   const anchorKey = recommendationTrackKey(anchorTrack);
   const candidates = suggestionQueueTracks
     .filter((track) => recommendationTrackKey(track) !== anchorKey)
@@ -58232,9 +58273,8 @@ function prewarmPlaybackCandidates(candidates = [], { stageControls = false } = 
       }
       const audio = new Audio();
       audio.preload = "auto";
-      if (web && reusePreparedSwipeAudio && trackPreview?.controls && track.source !== AUTHORIZED_PREVIEW_SOURCE) {
-        audio.controls = true;
-      }
+      // Only the two players staged in the DOM need WebKit's native
+      // control tree. Other predictions only need the media pipeline.
       const markReady = () => {
         if (prewarmedSwipeAudioByTrack.get(trackKey) === audio && !audio.error &&
             (!web || (audio.readyState >= 3 && normalizePreviewUrl(audio.currentSrc) === previewUrl))) {
@@ -59752,6 +59792,7 @@ function loadNextTopSwipeArtwork(request) {
   if (!candidate) {
     request.status = "unavailable";
     request.failedAt = Date.now();
+    if (topSwipeFallback) topSwipeFallback.textContent = artistInitials(request.track.artist || "") || "SS";
     showTopSwipeArtworkFallback();
     // Only fall back to the style after every cover and artist photo has failed.
     if (topSwipeFallback && isWebVisualRefreshEnabled()) {
@@ -59767,9 +59808,9 @@ function loadNextTopSwipeArtwork(request) {
     topSwipeImage.dataset.artworkToken = String(request.token);
     topSwipeImage.src = candidate.url;
     topSwipeImage.alt = topSwipeArtworkDescription(request.track, candidate.artistImage);
-    topSwipeImage.classList.remove("hidden");
-    topSwipeFallback?.classList.add("hidden");
-    topSwipeCard.classList.add("has-swipe-image");
+    if (topSwipeImage.classList.contains("hidden")) topSwipeImage.classList.remove("hidden");
+    if (topSwipeFallback && !topSwipeFallback.classList.contains("hidden")) topSwipeFallback.classList.add("hidden");
+    if (!topSwipeCard.classList.contains("has-swipe-image")) topSwipeCard.classList.add("has-swipe-image");
     topSwipeCard.classList.toggle("has-artist-image", candidate.artistImage);
     topSwipeCard.classList.toggle("has-cover-image", !candidate.artistImage);
   };
@@ -59833,19 +59874,22 @@ function renderTopSwipeArtwork(track) {
     }
     return;
   }
-  if (topSwipeFallback) topSwipeFallback.textContent = artist ? artistInitials(artist) : "SS";
   topSwipeArtworkRequest?.cancel?.();
   const request = { token: ++topSwipeArtworkRequestToken, track, signature, candidates, index: 0, status: "loading" };
   topSwipeArtworkRequest = request;
   // A warm cover commits synchronously. Removing the previous src first
   // briefly exposes the placeholder and invalidates the sleeve twice.
   const cached = prewarmedSwipeCovers.get(candidates[0]?.url);
-  if (!track || !topSwipeImage || !cached?.complete || !cached.naturalWidth) showTopSwipeArtworkFallback();
+  if (!track || !topSwipeImage || !cached?.complete || !cached.naturalWidth) {
+    if (topSwipeFallback) topSwipeFallback.textContent = artist ? artistInitials(artist) : "SS";
+    showTopSwipeArtworkFallback();
+  }
   if (!track || !topSwipeImage) return;
-  topSwipeImage.loading = "eager";
-  topSwipeImage.fetchPriority = "high";
-  topSwipeImage.decoding = "async";
-  topSwipeImage.draggable = false;
+  // Reassigning reflected properties invalidates the live image in WebKit.
+  if (topSwipeImage.loading !== "eager") topSwipeImage.loading = "eager";
+  if (topSwipeImage.fetchPriority !== "high") topSwipeImage.fetchPriority = "high";
+  if (topSwipeImage.decoding !== "async") topSwipeImage.decoding = "async";
+  if (topSwipeImage.draggable) topSwipeImage.draggable = false;
   loadNextTopSwipeArtwork(request);
 }
 
@@ -60491,10 +60535,10 @@ function presentInstantSwipeRecommendation({
   });
 
   syncInferredStyleControl(finalPrefs.style);
-  if (contextEl) contextEl.value = finalPrefs.context || "";
-  if (energyEl) energyEl.value = finalPrefs.energy || "";
-  if (bpmEl) bpmEl.value = finalPrefs.bpm || "";
-  if (vocalsEl) vocalsEl.value = finalPrefs.vocals || "";
+  if (contextEl && contextEl.value !== finalPrefs.context) contextEl.value = finalPrefs.context || "";
+  if (energyEl && energyEl.value !== finalPrefs.energy) energyEl.value = finalPrefs.energy || "";
+  if (bpmEl && bpmEl.value !== finalPrefs.bpm) bpmEl.value = finalPrefs.bpm || "";
+  if (vocalsEl && vocalsEl.value !== finalPrefs.vocals) vocalsEl.value = finalPrefs.vocals || "";
   styleInfoDismissed = false;
   if (!swipeFeedbackBusy || !isWebVisualRefreshEnabled()) {
     renderStyleInfoBubble(styleEl?.value || "", { reveal: Boolean(styleEl?.value) });
@@ -64931,17 +64975,32 @@ function likedTrackHistoryEntry(track, source = "liked", likedAt = new Date().to
   };
 }
 
-function sanitizeLikedTrackHistory(values = []) {
+// Only outgoing snapshots reuse sanitized rows. Imported histories always
+// take the full validation path. Cache by object identity, never by track
+// key: different accounts or editions can share a key and different links.
+const snapshotHistoryRows = new WeakMap();
+
+function sanitizeLikedTrackHistory(values = [], cache = null) {
   if (!Array.isArray(values)) return [];
   const result = [];
   const seen = new Set();
-  values.forEach((item) => {
-    const entry = likedTrackHistoryEntry(item, item?.source || "liked", item?.likedAt || "");
-    if (!entry || seen.has(entry.key)) return;
+  for (const item of values) {
+    const keys = cache && item?.key && item.artist && item.song ? Object.keys(item) : null;
+    const prior = keys && cache.get(item);
+    const unchanged = prior && keys.length === prior.size &&
+      keys.every(key => Object.hasOwn(prior.row, key) && prior.row[key] === item[key]);
+    const entry = unchanged ? { ...prior.entry } :
+      likedTrackHistoryEntry(item, item?.source || "liked", item?.likedAt || "");
+    if (!entry || seen.has(entry.key)) continue;
+    if (keys && !unchanged && keys.every(key => item[key] == null ||
+        ["string", "number", "boolean"].includes(typeof item[key]))) {
+      cache.set(item, { size: keys.length, row: { ...item }, entry: { ...entry } });
+    }
     seen.add(entry.key);
     result.push(entry);
-  });
-  return result.slice(0, LIKED_TRACK_HISTORY_LIMIT);
+    if (result.length >= LIKED_TRACK_HISTORY_LIMIT) break;
+  }
+  return result;
 }
 
 function backfillLikedTrackHistoryFromSignals(limit = LIKED_TRACK_HISTORY_LIMIT) {

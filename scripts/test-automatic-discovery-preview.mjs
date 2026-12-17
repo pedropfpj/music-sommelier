@@ -186,6 +186,19 @@ await check('only the exact fresh player is removed from standby and promoted wi
  c.document.activeElement=c.trackPreview;
  assert.equal(c.takePreparedSwipePlayer(track,key,url),null);
 });
+await check('only exact players still fetching at readyState 1 or 2 can continue a slow request',()=>{
+ for (const [state,network,accept] of [[0,2,false],[1,1,false],[1,2,true],[2,1,false],[2,2,true]]) {
+  const {c}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
+  const key=c.recommendationTrackKey(track),warm=node();
+  warm.readyState=state;warm.networkState=network;warm.src=track.previewUrl;
+  warm.load=()=>assert.fail('must not restart an in-flight preload');
+  c.trackPreview.isConnected=true;
+  c.prewarmedSwipeAudioByTrack.set(key,warm);
+  assert.equal(c.takePreparedSwipePlayer(track,key,track.previewUrl),accept?warm:null);
+  assert.equal(c.prewarmedSwipeAudioByTrack.has(key),!accept);
+ }
+});
+
 await check('staged media has no active identity, never displaces a playing source and cannot outlive promotion',()=>{
  const {c}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
  const old=c.trackPreview,warm=node(),key=c.recommendationTrackKey(track);
