@@ -71,6 +71,7 @@
     </script>
     <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Syne:wght@500;700;800&family=Public+Sans:wght@400;500;600&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
     <style>
+      html:not(.sonic-web-refresh) .sonic-credit { display: none; }
       #quizChallengeBubble,
       #quizOverlay,
       #quizHubCard,
@@ -154,7 +155,7 @@
       @media (max-width:760px){.swipe-preview-pulse{inset:auto 14% 9% 14%;height:28px}.swipe-status-badge{font-size:.66rem}}
     </style>
     <link rel="stylesheet" href="web-style-picker.css?v=20261217art1" />
-    <link rel="stylesheet" href="web-visual-refresh.css?v=20261217cbk41" />
+    <link rel="stylesheet" href="web-visual-refresh.css?v=20261217cbk42" />
     <link rel="stylesheet" href="web-swipe.css?v=20261217pulse40" />
     <link rel="stylesheet" href="dj-visual-refresh.css?v=20261209mobile4" />
     <link rel="stylesheet" href="news-visual-refresh.css?v=20261209mobile4" />
@@ -3328,15 +3329,12 @@
 
       <footer class="instagram-page-footer sonic-credits">
         <a class="sonic-credit" href="https://cbk-labs.com/" target="_blank" rel="noopener noreferrer">
-          <svg class="sonic-credit-wave" viewBox="0 0 30 26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true" focusable="false">
-            <path d="M2 12v2m4.3-7v11m4.3-15v20m4.4-14v8m4.4-12v16m4.3-13v10M28 12v2"/>
-          </svg>
           <span class="sonic-credit-copy">
             <span lang="pt">Um produto da</span>
             <span lang="en">A product of</span>
             <span lang="es">Un producto de</span>
-            <strong>CBK Labs</strong>
           </span>
+          <img class="sonic-credit-logo" src="assets/image-bank/png/logos/cbk-labs.png" width="440" height="179" alt="CBK Labs" loading="lazy" decoding="async" />
           <svg class="sonic-credit-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
             <path d="M3.5 12.5l9-9m-7 0h7v7"/>
           </svg>

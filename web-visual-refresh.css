@@ -551,7 +551,6 @@ html.sonic-web-refresh #appContent #discoverExplore .web-style-picker__group > s
 }
 
 /* Web credits share the app's gutters and the safe area above the phone tabs. */
-.sonic-credit { display: none; }
 html.sonic-web-refresh .sonic-credits {
   width: 100%;
   margin: 30px 0 0;
@@ -573,25 +572,30 @@ html.sonic-web-refresh .sonic-credits a {
   font: 400 13px/1.5 "Public Sans", sans-serif;
   gap: 8px;
 }
-.sonic-credit-wave { width: 26px; height: 24px; margin-right: 4px; color: #46dcd2; }
+html.sonic-web-refresh .sonic-credits .sonic-credit {
+  gap: 12px;
+  isolation: isolate;
+  background: var(--room-bg, #11191e);
+}
+.sonic-credit-logo {
+  /* The official artwork uses black for the background. Blend it into the dark footer. */
+  mix-blend-mode: screen;
+  width: clamp(86px, 11vw, 106px);
+  height: auto;
+  display: block;
+  flex: none;
+}
 .sonic-credit-copy > span { display: none; }
 html:lang(pt) .sonic-credit-copy [lang="pt"],
 html:lang(es) .sonic-credit-copy [lang="es"],
 html:not(:lang(pt)):not(:lang(es)) .sonic-credit-copy [lang="en"] { display: inline; }
-.sonic-credit strong {
-  color: #effafb;
-  font: 750 16px/1.2 "Manrope", "Public Sans", sans-serif;
-  letter-spacing: -0.035em;
-  white-space: nowrap;
-}
 .sonic-credit-arrow { width: 14px; height: 14px; margin-left: -4px; color: #46dcd2; }
 html.sonic-web-refresh .sonic-credits a:focus-visible {
   outline: 2px solid #46dcd2;
   outline-offset: 3px;
   border-radius: 6px;
 }
-html.sonic-web-refresh .sonic-credits a:is(:hover,:focus-visible),
-.sonic-credit:is(:hover,:focus-visible) strong { color: #79eee4; }
+html.sonic-web-refresh .sonic-credits a:is(:hover,:focus-visible) { color: #79eee4; }
 @media (prefers-reduced-motion: no-preference) {
   .sonic-credit-arrow { transition: transform 160ms ease-out; }
   .sonic-credit:is(:hover,:focus-visible) .sonic-credit-arrow { transform: translate(2px,-2px); }
