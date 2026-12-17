@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "freeform",
-  "checkedAt": "2026-12-15T01:07:41.190Z",
+  "checkedAt": "2026-12-17T20:07:07.444Z",
   "records": [
     {
       "row": {
@@ -661,6 +661,710 @@
           "extraPlayCalls": 0,
           "receiptSha256": "f6db430bc0032b6c6a71386c3820e1c6cb1aa630fb3f931926e8bade526ff221",
           "approvedInputRecordSha256": "6b64c0797bab7788beeadcfd4897211a392c699a203ae79eb894760ad5d183a8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Sonic Bandits",
+        "song": "Riding High",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/9a/2e/e39a2e42-e47f-0177-e4d2-a04ea4bdef7a/mzaf_5797479868717854389.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/f8/cd/85f8cd3e-7305-f2bb-02e5-fcd82c285ccc/9008798317097_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-02-02",
+        "duration_sec": "339.2",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/riding-high/1496922444",
+        "source_url": "https://music.apple.com/us/album/riding-high/1496922444?i=1496922677&uo=4",
+        "recording_id": "apple_music:1496922677",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Sonic Bandits",
+        "song": "Riding High",
+        "recordingUrl": "https://music.apple.com/us/album/riding-high/1496922444?i=1496922677&uo=4",
+        "recordingId": "apple_music:1496922677",
+        "provider": "apple_music",
+        "appleTrackId": "1496922677",
+        "releaseTitle": "Suomisaundi 7.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/9a/2e/e39a2e42-e47f-0177-e4d2-a04ea4bdef7a/mzaf_5797479868717854389.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/riding-high/1496922444",
+        "evidenceLabel": "Apple Music · Suomisaundi 7.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496922444",
+        "appleArtistId": "992895447",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/riding-high/1496922444",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sonic Bandits"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:03:11.033Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/9a/2e/e39a2e42-e47f-0177-e4d2-a04ea4bdef7a/mzaf_5797479868717854389.plus.aac.p.m4a",
+          "sha256": "ee969c228bed962d36d6bd27ec80a307a4ca7d64d11547e3271af09bc3af1d73",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae0d1bb645e0a2a6c1ac95b07cbce9a2dbca9560856e388aaffa2689ce4a0d59",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137266199664493,
+          "checkedAt": "2026-12-17T20:03:11.033Z",
+          "recordingId": "apple_music:1496922677",
+          "artist": "Sonic Bandits",
+          "song": "Riding High",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/9a/2e/e39a2e42-e47f-0177-e4d2-a04ea4bdef7a/mzaf_5797479868717854389.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5e9da2588996a0feaa5ee2b47bae8b1a867ddf10974654bbdb18e205c09dc0b1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Adu",
+        "song": "Hevosvalas",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/b8/06/35b806cf-fb40-0ba6-4564-ad8b58da1d26/mzaf_5521056095675164957.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/f8/cd/85f8cd3e-7305-f2bb-02e5-fcd82c285ccc/9008798317097_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-02-02",
+        "duration_sec": "368.627",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hevosvalas/1496922444",
+        "source_url": "https://music.apple.com/us/album/hevosvalas/1496922444?i=1496922681&uo=4",
+        "recording_id": "apple_music:1496922681",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Adu",
+        "song": "Hevosvalas",
+        "recordingUrl": "https://music.apple.com/us/album/hevosvalas/1496922444?i=1496922681&uo=4",
+        "recordingId": "apple_music:1496922681",
+        "provider": "apple_music",
+        "appleTrackId": "1496922681",
+        "releaseTitle": "Suomisaundi 7.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/b8/06/35b806cf-fb40-0ba6-4564-ad8b58da1d26/mzaf_5521056095675164957.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hevosvalas/1496922444",
+        "evidenceLabel": "Apple Music · Suomisaundi 7.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496922444",
+        "appleArtistId": "475595",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/hevosvalas/1496922444",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Adu"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:03:07.043Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/b8/06/35b806cf-fb40-0ba6-4564-ad8b58da1d26/mzaf_5521056095675164957.plus.aac.p.m4a",
+          "sha256": "ad90b6774494c58ebc6be0fc0d381fa8b382a5880cebe1ccf1ba6eaaf5a7600e",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae0d1bb645e0a2a6c1ac95b07cbce9a2dbca9560856e388aaffa2689ce4a0d59",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1801274730026785,
+          "checkedAt": "2026-12-17T20:03:07.043Z",
+          "recordingId": "apple_music:1496922681",
+          "artist": "Adu",
+          "song": "Hevosvalas",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/b8/06/35b806cf-fb40-0ba6-4564-ad8b58da1d26/mzaf_5521056095675164957.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5f5d9068360cd4f405c017dfef0bac04fb002e0ee55b579bd3b88d0f9c1429af"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Scum Scraper",
+        "song": "Blue Sunday",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/58/82/46588295-8706-8cbf-c936-2a152bda4cdd/mzaf_14192315683287543589.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/f8/cd/85f8cd3e-7305-f2bb-02e5-fcd82c285ccc/9008798317097_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-02-02",
+        "duration_sec": "389.02",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/blue-sunday/1496922444",
+        "source_url": "https://music.apple.com/us/album/blue-sunday/1496922444?i=1496922688&uo=4",
+        "recording_id": "apple_music:1496922688",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Scum Scraper",
+        "song": "Blue Sunday",
+        "recordingUrl": "https://music.apple.com/us/album/blue-sunday/1496922444?i=1496922688&uo=4",
+        "recordingId": "apple_music:1496922688",
+        "provider": "apple_music",
+        "appleTrackId": "1496922688",
+        "releaseTitle": "Suomisaundi 7.0",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/58/82/46588295-8706-8cbf-c936-2a152bda4cdd/mzaf_14192315683287543589.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/blue-sunday/1496922444",
+        "evidenceLabel": "Apple Music · Suomisaundi 7.0",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1496922444",
+        "appleArtistId": "1496922689",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/blue-sunday/1496922444",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Scum Scraper"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:03:13.365Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/58/82/46588295-8706-8cbf-c936-2a152bda4cdd/mzaf_14192315683287543589.plus.aac.p.m4a",
+          "sha256": "9af0d1d751f024dbf59d369db8c470d1be66eb7067b8bbf0dbd22eb94de58a9c",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae0d1bb645e0a2a6c1ac95b07cbce9a2dbca9560856e388aaffa2689ce4a0d59",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.205575128667268,
+          "checkedAt": "2026-12-17T20:03:13.365Z",
+          "recordingId": "apple_music:1496922688",
+          "artist": "Scum Scraper",
+          "song": "Blue Sunday",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/58/82/46588295-8706-8cbf-c936-2a152bda4cdd/mzaf_14192315683287543589.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "389d5c9a50068ad9dd094f3c85b9feb4e627ce90bf1bde5c601bde3325b8795a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Squaremeat",
+        "song": "Tukkapölly",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/f3/2e/1df32e7b-c16a-2eb0-187e-27b6d6716799/mzaf_8847799627618789015.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/78/c6/bb78c68c-0625-48d5-ba6e-345a89efaa57/1058327.jpg/600x600bb.jpg",
+        "release_date": "2026-04-26",
+        "duration_sec": "689.732",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://zerarecords.bandcamp.com/album/suomisaundi-saved-my-life-vol-1",
+        "source_url": "https://music.apple.com/us/album/tukkap%C3%B6lly/1895308919?i=6763426137&uo=4",
+        "recording_id": "apple_music:6763426137",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Squaremeat",
+        "song": "Tukkapölly",
+        "recordingUrl": "https://music.apple.com/us/album/tukkap%C3%B6lly/1895308919?i=6763426137&uo=4",
+        "recordingId": "apple_music:6763426137",
+        "provider": "apple_music",
+        "appleTrackId": "6763426137",
+        "releaseTitle": "Suomisaundi Saved My Life Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/f3/2e/1df32e7b-c16a-2eb0-187e-27b6d6716799/mzaf_8847799627618789015.plus.aac.p.m4a",
+        "evidenceUrl": "https://zerarecords.bandcamp.com/album/suomisaundi-saved-my-life-vol-1",
+        "evidenceLabel": "Zera Records · Suomisaundi Saved My Life Vol. 1 · freeform psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895308919",
+        "appleArtistId": "200905235",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/tukkap%C3%B6lly/1895308919",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Squaremeat"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:19.182Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/f3/2e/1df32e7b-c16a-2eb0-187e-27b6d6716799/mzaf_8847799627618789015.plus.aac.p.m4a",
+          "sha256": "8009e3dcb6695a94ee58ea01ac639c74991c13e36b973451a6208611e836897a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6d6249d68dccdfb608086edb66832019870be8853d68a44f28fb43e29f11f80",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.131333538332774,
+          "checkedAt": "2026-12-17T20:06:19.182Z",
+          "recordingId": "apple_music:6763426137",
+          "artist": "Squaremeat",
+          "song": "Tukkapölly",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/f3/2e/1df32e7b-c16a-2eb0-187e-27b6d6716799/mzaf_8847799627618789015.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7d5ddc471b21c3924550a0045923f02480b9c4d8dbbb83498a7d1540ffc42c1d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Club Kooma",
+        "song": "New Heights",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/57/96/aa579641-2b3b-aefa-b3dc-222a26f2e20f/mzaf_12109467804838455543.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/78/c6/bb78c68c-0625-48d5-ba6e-345a89efaa57/1058327.jpg/600x600bb.jpg",
+        "release_date": "2026-04-26",
+        "duration_sec": "418.519",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://zerarecords.bandcamp.com/album/suomisaundi-saved-my-life-vol-1",
+        "source_url": "https://music.apple.com/us/album/new-heights/1895308919?i=6763426138&uo=4",
+        "recording_id": "apple_music:6763426138",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Club Kooma",
+        "song": "New Heights",
+        "recordingUrl": "https://music.apple.com/us/album/new-heights/1895308919?i=6763426138&uo=4",
+        "recordingId": "apple_music:6763426138",
+        "provider": "apple_music",
+        "appleTrackId": "6763426138",
+        "releaseTitle": "Suomisaundi Saved My Life Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/57/96/aa579641-2b3b-aefa-b3dc-222a26f2e20f/mzaf_12109467804838455543.plus.aac.p.m4a",
+        "evidenceUrl": "https://zerarecords.bandcamp.com/album/suomisaundi-saved-my-life-vol-1",
+        "evidenceLabel": "Zera Records · Suomisaundi Saved My Life Vol. 1 · freeform psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895308919",
+        "appleArtistId": "397686650",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/new-heights/1895308919",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Club Kooma"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:21.755Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/57/96/aa579641-2b3b-aefa-b3dc-222a26f2e20f/mzaf_12109467804838455543.plus.aac.p.m4a",
+          "sha256": "e15bbfb01b0a69ce8f34ebfc42fd16c6e495a2162dfcff64a9d7971bdadf2d1d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6d6249d68dccdfb608086edb66832019870be8853d68a44f28fb43e29f11f80",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1055267823333454,
+          "checkedAt": "2026-12-17T20:06:21.755Z",
+          "recordingId": "apple_music:6763426138",
+          "artist": "Club Kooma",
+          "song": "New Heights",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/57/96/aa579641-2b3b-aefa-b3dc-222a26f2e20f/mzaf_12109467804838455543.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ba4aae39b74b6d248923a10261a72a2ff49a4cc530917084ffbd1dce7dde4d4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Sattel Battle",
+        "song": "Red Dragon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/f8/6c/fbf86c4e-b766-4831-5546-3df32ad5c340/mzaf_3521068312923567422.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/78/c6/bb78c68c-0625-48d5-ba6e-345a89efaa57/1058327.jpg/600x600bb.jpg",
+        "release_date": "2026-04-26",
+        "duration_sec": "360.086",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://zerarecords.bandcamp.com/album/suomisaundi-saved-my-life-vol-1",
+        "source_url": "https://music.apple.com/us/album/red-dragon/1895308919?i=6763426142&uo=4",
+        "recording_id": "apple_music:6763426142",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Sattel Battle",
+        "song": "Red Dragon",
+        "recordingUrl": "https://music.apple.com/us/album/red-dragon/1895308919?i=6763426142&uo=4",
+        "recordingId": "apple_music:6763426142",
+        "provider": "apple_music",
+        "appleTrackId": "6763426142",
+        "releaseTitle": "Suomisaundi Saved My Life Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/f8/6c/fbf86c4e-b766-4831-5546-3df32ad5c340/mzaf_3521068312923567422.plus.aac.p.m4a",
+        "evidenceUrl": "https://zerarecords.bandcamp.com/album/suomisaundi-saved-my-life-vol-1",
+        "evidenceLabel": "Zera Records · Suomisaundi Saved My Life Vol. 1 · freeform psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895308919",
+        "appleArtistId": "283573478",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/red-dragon/1895308919",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sattel Battle"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:07.444Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/f8/6c/fbf86c4e-b766-4831-5546-3df32ad5c340/mzaf_3521068312923567422.plus.aac.p.m4a",
+          "sha256": "8d283a2d4b30d930b3ce4c30dc517aabae1305529e70bcc651b26647fd571c05",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6d6249d68dccdfb608086edb66832019870be8853d68a44f28fb43e29f11f80",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.171797963997113,
+          "checkedAt": "2026-12-17T20:07:07.444Z",
+          "recordingId": "apple_music:6763426142",
+          "artist": "Sattel Battle",
+          "song": "Red Dragon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/f8/6c/fbf86c4e-b766-4831-5546-3df32ad5c340/mzaf_3521068312923567422.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6d28bf417d4bb557b27e2d4881c83549a3f2beaddd60da663a923db43747af08"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Omitomi",
+        "song": "Leaves",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/9f/e6/ad9fe6b2-e529-1e50-76b7-97e5b8fc4ffa/mzaf_16949439466729295967.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/78/c6/bb78c68c-0625-48d5-ba6e-345a89efaa57/1058327.jpg/600x600bb.jpg",
+        "release_date": "2026-04-26",
+        "duration_sec": "323.941",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://zerarecords.bandcamp.com/album/suomisaundi-saved-my-life-vol-1",
+        "source_url": "https://music.apple.com/us/album/leaves/1895308919?i=6763426144&uo=4",
+        "recording_id": "apple_music:6763426144",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Omitomi",
+        "song": "Leaves",
+        "recordingUrl": "https://music.apple.com/us/album/leaves/1895308919?i=6763426144&uo=4",
+        "recordingId": "apple_music:6763426144",
+        "provider": "apple_music",
+        "appleTrackId": "6763426144",
+        "releaseTitle": "Suomisaundi Saved My Life Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/9f/e6/ad9fe6b2-e529-1e50-76b7-97e5b8fc4ffa/mzaf_16949439466729295967.plus.aac.p.m4a",
+        "evidenceUrl": "https://zerarecords.bandcamp.com/album/suomisaundi-saved-my-life-vol-1",
+        "evidenceLabel": "Zera Records · Suomisaundi Saved My Life Vol. 1 · freeform psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895308919",
+        "appleArtistId": "1303116748",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/leaves/1895308919",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Omitomi"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:13.537Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/9f/e6/ad9fe6b2-e529-1e50-76b7-97e5b8fc4ffa/mzaf_16949439466729295967.plus.aac.p.m4a",
+          "sha256": "8f9314405ed599101b884fa39a413ad376a4853d88928481c2b7a77d39adef3b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6d6249d68dccdfb608086edb66832019870be8853d68a44f28fb43e29f11f80",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.173713613337589,
+          "checkedAt": "2026-12-17T20:05:13.537Z",
+          "recordingId": "apple_music:6763426144",
+          "artist": "Omitomi",
+          "song": "Leaves",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/9f/e6/ad9fe6b2-e529-1e50-76b7-97e5b8fc4ffa/mzaf_16949439466729295967.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "689d6c6e6f0f978b382b06bb548118af618f7ca44d417d762713222c99de594d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "freeform",
+        "artist": "Solty Bros",
+        "song": "Red Planet",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/e7/eb/1ce7eb00-3f66-b1dd-bda8-75e8a082b71e/mzaf_6369682837214049124.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/78/c6/bb78c68c-0625-48d5-ba6e-345a89efaa57/1058327.jpg/600x600bb.jpg",
+        "release_date": "2026-04-26",
+        "duration_sec": "396.211",
+        "artist_genre": "freeform",
+        "confidence": "high",
+        "genre_evidence_url": "https://zerarecords.bandcamp.com/album/suomisaundi-saved-my-life-vol-1",
+        "source_url": "https://music.apple.com/us/album/red-planet/1895308919?i=6763426154&uo=4",
+        "recording_id": "apple_music:6763426154",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "freeform",
+        "artist": "Solty Bros",
+        "song": "Red Planet",
+        "recordingUrl": "https://music.apple.com/us/album/red-planet/1895308919?i=6763426154&uo=4",
+        "recordingId": "apple_music:6763426154",
+        "provider": "apple_music",
+        "appleTrackId": "6763426154",
+        "releaseTitle": "Suomisaundi Saved My Life Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/e7/eb/1ce7eb00-3f66-b1dd-bda8-75e8a082b71e/mzaf_6369682837214049124.plus.aac.p.m4a",
+        "evidenceUrl": "https://zerarecords.bandcamp.com/album/suomisaundi-saved-my-life-vol-1",
+        "evidenceLabel": "Zera Records · Suomisaundi Saved My Life Vol. 1 · freeform psytrance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1895308919",
+        "appleArtistId": "1895309287",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/red-planet/1895308919",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Solty Bros"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:21.761Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/e7/eb/1ce7eb00-3f66-b1dd-bda8-75e8a082b71e/mzaf_6369682837214049124.plus.aac.p.m4a",
+          "sha256": "446d1d4b805db09477d71c2cc0128d8380d5f17f70bfb3196bfb608539f02bbb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a6d6249d68dccdfb608086edb66832019870be8853d68a44f28fb43e29f11f80",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1908396860052104,
+          "checkedAt": "2026-12-17T20:06:21.761Z",
+          "recordingId": "apple_music:6763426154",
+          "artist": "Solty Bros",
+          "song": "Red Planet",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/e7/eb/1ce7eb00-3f66-b1dd-bda8-75e8a082b71e/mzaf_6369682837214049124.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e7aca6df7ec692ba74ce64e43b2a4773b1c0db816f9470bd99f9cae20c4bb7c9"
         }
       }
     }

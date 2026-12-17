@@ -821,12 +821,188 @@
           "approvedInputRecordSha256": "b57d35c1f1c2763a98406d1c4378b99767912b28e201a92fb727a269a3407b9a"
         }
       }
+    },
+    {
+      "row": {
+        "style": "latin_house",
+        "artist": "F-Freaka",
+        "song": "Tamba Baby (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/6c/2c/8f6c2c15-ee89-71d3-8db7-260b581ed52d/mzaf_6596519632049197813.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/cc/34/6e/mzi.caevetep.jpg/600x600bb.jpg",
+        "release_date": "2006-08-14",
+        "duration_sec": "386.0",
+        "artist_genre": "latin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tamba-baby-original-mix/261639283",
+        "source_url": "https://music.apple.com/us/album/tamba-baby-original-mix/261639283?i=261641478&uo=4",
+        "recording_id": "apple_music:261641478",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "latin_house",
+        "artist": "F-Freaka",
+        "song": "Tamba Baby (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/tamba-baby-original-mix/261639283?i=261641478&uo=4",
+        "recordingId": "apple_music:261641478",
+        "provider": "apple_music",
+        "appleTrackId": "261641478",
+        "releaseTitle": "Latin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/6c/2c/8f6c2c15-ee89-71d3-8db7-260b581ed52d/mzaf_6596519632049197813.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tamba-baby-original-mix/261639283",
+        "evidenceLabel": "Apple Music · Latin House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "261639283",
+        "appleArtistId": "182591870",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/tamba-baby-original-mix/261639283",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "F-Freaka"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:57.056Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/6c/2c/8f6c2c15-ee89-71d3-8db7-260b581ed52d/mzaf_6596519632049197813.plus.aac.p.m4a",
+          "sha256": "74f2bbf603ae67ea8e09af7ace344cad57f31aabf8e9b017f56880594f95f840",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab26ebf3b935a4af807e2eeaf99e7268482e3ed0891bc79d4fc0be942f73a653",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152896112663012,
+          "checkedAt": "2026-12-17T20:05:57.056Z",
+          "recordingId": "apple_music:261641478",
+          "artist": "F-Freaka",
+          "song": "Tamba Baby (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/6c/2c/8f6c2c15-ee89-71d3-8db7-260b581ed52d/mzaf_6596519632049197813.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "48eec013f6617d74c3bf1a29369d1c5df6759cccc4313cf1951ff25abc574af4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "latin_house",
+        "artist": "D-Rashid & Rishi Bass",
+        "song": "Dirty Merengue (Original Long Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/97/b5/ba/97b5ba62-d988-af7a-5b95-29487d4c32c9/mzaf_268030001434320471.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/cc/34/6e/mzi.caevetep.jpg/600x600bb.jpg",
+        "release_date": "2007-07-27",
+        "duration_sec": "379.24",
+        "artist_genre": "latin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dirty-merengue-original-long-version/261639283",
+        "source_url": "https://music.apple.com/us/album/dirty-merengue-original-long-version/261639283?i=261641862&uo=4",
+        "recording_id": "apple_music:261641862",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "latin_house",
+        "artist": "D-Rashid & Rishi Bass",
+        "song": "Dirty Merengue (Original Long Version)",
+        "recordingUrl": "https://music.apple.com/us/album/dirty-merengue-original-long-version/261639283?i=261641862&uo=4",
+        "recordingId": "apple_music:261641862",
+        "provider": "apple_music",
+        "appleTrackId": "261641862",
+        "releaseTitle": "Latin House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/97/b5/ba/97b5ba62-d988-af7a-5b95-29487d4c32c9/mzaf_268030001434320471.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dirty-merengue-original-long-version/261639283",
+        "evidenceLabel": "Apple Music · Latin House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "261639283",
+        "appleArtistId": "260926979",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dirty-merengue-original-long-version/261639283",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "D-Rashid & Rishi Bass"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:08.004Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/97/b5/ba/97b5ba62-d988-af7a-5b95-29487d4c32c9/mzaf_268030001434320471.plus.aac.p.m4a",
+          "sha256": "3060e180b8445fd4612b8de04ff94ce0939062eba195c73c4dea284cadc6aac2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab26ebf3b935a4af807e2eeaf99e7268482e3ed0891bc79d4fc0be942f73a653",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.13942618099904,
+          "checkedAt": "2026-12-17T20:08:08.004Z",
+          "recordingId": "apple_music:261641862",
+          "artist": "D-Rashid & Rishi Bass",
+          "song": "Dirty Merengue (Original Long Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/97/b5/ba/97b5ba62-d988-af7a-5b95-29487d4c32c9/mzaf_268030001434320471.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c4a4f0cf015adabef74a2b2c90505567945f9a637ac4c5322a939e1c81de2965"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T00:59:28.915Z",
+  "checkedAt": "2026-12-17T20:08:08.004Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:261639290",

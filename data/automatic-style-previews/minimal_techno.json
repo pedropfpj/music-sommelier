@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "minimal_techno",
-  "checkedAt": "2026-12-13T22:26:29.095Z",
+  "checkedAt": "2026-12-17T20:08:58.991Z",
   "records": [
     {
       "row": {
@@ -440,6 +440,182 @@
           "extraPlayCalls": 0,
           "receiptSha256": "96ad29e24579cb0d0728028da53967d401ee0115cf16314b684618fd82e87fce",
           "approvedInputRecordSha256": "0b64d3203dd6834e561302eef23025321332dd80f5ceaf37644ac2c73d367bc1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "DJ 5L45H",
+        "song": "Tech Step",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/59/f5/de/59f5de6f-83b0-002e-c781-a61079451718/mzaf_5170566542658250044.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/09/2d/9a/092d9aa6-07ac-6783-5420-405923d852c0/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-09-01",
+        "duration_sec": "382.264",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/tech-step/1180773386",
+        "source_url": "https://music.apple.com/gb/album/tech-step/1180773386?i=1180773653&uo=4",
+        "recording_id": "apple_music:1180773653",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "DJ 5L45H",
+        "song": "Tech Step",
+        "recordingUrl": "https://music.apple.com/gb/album/tech-step/1180773386?i=1180773653&uo=4",
+        "recordingId": "apple_music:1180773653",
+        "provider": "apple_music",
+        "appleTrackId": "1180773653",
+        "releaseTitle": "Minimal Techno Season 2017",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/59/f5/de/59f5de6f-83b0-002e-c781-a61079451718/mzaf_5170566542658250044.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/tech-step/1180773386",
+        "evidenceLabel": "Apple Music · Minimal Techno Season 2017",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1180773386",
+        "appleArtistId": "917093288",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/gb/album/tech-step/1180773386",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ 5L45H"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:58.991Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/59/f5/de/59f5de6f-83b0-002e-c781-a61079451718/mzaf_5170566542658250044.plus.aac.p.m4a",
+          "sha256": "fa21be6623200968f56757eae2b5e53ca41d1c57c27f61cafe5d0527c38ba0c4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "46d3d686a43d86e2069c4a27ec74a0e52ceba51666539e6f932d4a01f83a5d9a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1888967980041674,
+          "checkedAt": "2026-12-17T20:08:58.991Z",
+          "recordingId": "apple_music:1180773653",
+          "artist": "DJ 5L45H",
+          "song": "Tech Step",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/59/f5/de/59f5de6f-83b0-002e-c781-a61079451718/mzaf_5170566542658250044.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4f46ddd69aa0d186c54ff185b069c54a3c2a444a45219a4303e52ccbc7c458d7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "minimal_techno",
+        "artist": "Domshe",
+        "song": "Black Wave",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/6d/c3/ec6dc30e-2f37-3836-b0a9-193c5483c123/mzaf_2529600282663080083.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fe/c7/e6/fec7e6c4-0138-46b4-18bb-81e9bcf6fac1/4059473193449_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-12-31",
+        "duration_sec": "464.7",
+        "artist_genre": "minimal techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/black-wave/1462747759",
+        "source_url": "https://music.apple.com/us/album/black-wave/1462747759?i=1462747862&uo=4",
+        "recording_id": "apple_music:1462747862",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "minimal_techno",
+        "artist": "Domshe",
+        "song": "Black Wave",
+        "recordingUrl": "https://music.apple.com/us/album/black-wave/1462747759?i=1462747862&uo=4",
+        "recordingId": "apple_music:1462747862",
+        "provider": "apple_music",
+        "appleTrackId": "1462747862",
+        "releaseTitle": "Minimal Techno, Vol.2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/6d/c3/ec6dc30e-2f37-3836-b0a9-193c5483c123/mzaf_2529600282663080083.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/black-wave/1462747759",
+        "evidenceLabel": "Apple Music · Minimal Techno, Vol.2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1462747759",
+        "appleArtistId": "359461761",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/black-wave/1462747759",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Domshe"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:41.660Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/6d/c3/ec6dc30e-2f37-3836-b0a9-193c5483c123/mzaf_2529600282663080083.plus.aac.p.m4a",
+          "sha256": "6e464fbdda16e1956292c0772f3ed4103431d565f87fa43dc8aeb490f236191c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c4b882539cd4ea118870e00d9fcd3f6e2c5e6332c794619cb2175fa0ab1dadb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.157993154336347,
+          "checkedAt": "2026-12-17T20:08:41.660Z",
+          "recordingId": "apple_music:1462747862",
+          "artist": "Domshe",
+          "song": "Black Wave",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ec/6d/c3/ec6dc30e-2f37-3836-b0a9-193c5483c123/mzaf_2529600282663080083.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6ecd68a602732a6d2ed24863b97fd87b37d0db8352dd097c265bc52b24d8cf9d"
         }
       }
     }

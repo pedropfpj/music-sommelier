@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "funky_house",
-  "checkedAt": "2026-12-15T01:02:08.689Z",
+  "checkedAt": "2026-12-17T20:07:03.751Z",
   "records": [
     {
       "row": {
@@ -1022,6 +1022,94 @@
           "extraPlayCalls": 0,
           "receiptSha256": "28be89d12dda42053b37303d43ba6f6183800204262f72dc123bfd5010d8ffcd",
           "approvedInputRecordSha256": "eaae6890fd8524272cd62b0c7597ab61d2f443530829a32a2a60cf6ff55dab83"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "funky_house",
+        "artist": "Paul Parsons",
+        "song": "Makes Your Body Groove",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/0f/25/f5/0f25f5b7-a5ac-523d-99af-f15b9f47b5b7/mzaf_5351543651351280523.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/30/69/be/3069be24-c491-d9dd-0ee2-65c710c50378/4065328139319.png/600x600bb.jpg",
+        "release_date": "2020-11-27",
+        "duration_sec": "336.774",
+        "artist_genre": "funky house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/makes-your-body-groove/1653072466",
+        "source_url": "https://music.apple.com/us/album/makes-your-body-groove/1653072466?i=1653072471&uo=4",
+        "recording_id": "apple_music:1653072471",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "funky_house",
+        "artist": "Paul Parsons",
+        "song": "Makes Your Body Groove",
+        "recordingUrl": "https://music.apple.com/us/album/makes-your-body-groove/1653072466?i=1653072471&uo=4",
+        "recordingId": "apple_music:1653072471",
+        "provider": "apple_music",
+        "appleTrackId": "1653072471",
+        "releaseTitle": "Fresh Funky House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/0f/25/f5/0f25f5b7-a5ac-523d-99af-f15b9f47b5b7/mzaf_5351543651351280523.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/makes-your-body-groove/1653072466",
+        "evidenceLabel": "Apple Music · Fresh Funky House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1653072466",
+        "appleArtistId": "1448079376",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/makes-your-body-groove/1653072466",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Paul Parsons"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:03.751Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/0f/25/f5/0f25f5b7-a5ac-523d-99af-f15b9f47b5b7/mzaf_5351543651351280523.plus.aac.p.m4a",
+          "sha256": "9b96b30509f29f3912ed6fcf757c374a329f4d8bb44ab116190c14ade380114f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "38b1adb8679e4d061abf5aa25af21f960c70f67c355f728bc65ecfcc882ea0de",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1697654516660405,
+          "checkedAt": "2026-12-17T20:07:03.751Z",
+          "recordingId": "apple_music:1653072471",
+          "artist": "Paul Parsons",
+          "song": "Makes Your Body Groove",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/0f/25/f5/0f25f5b7-a5ac-523d-99af-f15b9f47b5b7/mzaf_5351543651351280523.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a3ecc8fa3b253fd399ba3025f76c9d7126b3fa9fc769ebf058dcab191a642bdc"
         }
       }
     }

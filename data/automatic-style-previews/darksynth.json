@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "darksynth",
-  "checkedAt": "2026-12-15T01:06:18.582Z",
+  "checkedAt": "2026-12-17T20:09:51.055Z",
   "records": [
     {
       "row": {
@@ -822,6 +822,446 @@
           "extraPlayCalls": 0,
           "receiptSha256": "da263e756a41a947e641c3e45342c6a43cfb3d81d643e487c7281d8db8bb4af9",
           "approvedInputRecordSha256": "24136681e5551dd1baa2ee0830ba0a3d473b4c96de57d85b34b24124f7b2819b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Karl Casey",
+        "song": "Eternal Night",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/c4/8a/65c48a50-57f2-53f9-4696-0f62b37caa13/mzaf_4453031676403049192.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/49/03/9b/49039b4f-b968-4c4b-c949-4d12a21c4735/artwork.jpg/600x600bb.jpg",
+        "release_date": "2020-04-01",
+        "duration_sec": "223.636",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/eternal-night/1505089366",
+        "source_url": "https://music.apple.com/gb/album/eternal-night/1505089366?i=1505089381&uo=4",
+        "recording_id": "apple_music:1505089381",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Karl Casey",
+        "song": "Eternal Night",
+        "recordingUrl": "https://music.apple.com/gb/album/eternal-night/1505089366?i=1505089381&uo=4",
+        "recordingId": "apple_music:1505089381",
+        "provider": "apple_music",
+        "appleTrackId": "1505089381",
+        "releaseTitle": "White Bat: Dark Synthwave Collection Volume 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/c4/8a/65c48a50-57f2-53f9-4696-0f62b37caa13/mzaf_4453031676403049192.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/eternal-night/1505089366",
+        "evidenceLabel": "Apple Music · White Bat: Dark Synthwave Collection Volume 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1505089366",
+        "appleArtistId": "1445068842",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/eternal-night/1505089366",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Karl Casey"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:28.589Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/c4/8a/65c48a50-57f2-53f9-4696-0f62b37caa13/mzaf_4453031676403049192.plus.aac.p.m4a",
+          "sha256": "9c5dee2b071f55478fcafe45aa6902ee6ed19f31d074a55761f369f666ea7719",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "731563f517f7c2b36a080e0d6745b04554682fdab2d36bbbb98e8fbc5045c164",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1753743833380637,
+          "checkedAt": "2026-12-17T20:06:28.589Z",
+          "recordingId": "apple_music:1505089381",
+          "artist": "Karl Casey",
+          "song": "Eternal Night",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/c4/8a/65c48a50-57f2-53f9-4696-0f62b37caa13/mzaf_4453031676403049192.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af01fc94cbe4abf92d77f09a6aa14d4f84215407505bd3dbdcc0fc2a5da064a9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "DreamStream",
+        "song": "I Won",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/55/ed/ad55ed5d-b713-8e85-e25b-4b1ef69de6b0/mzaf_5802529178775225036.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/23/a6/d3/23a6d303-2569-1c7d-68e5-a6fe34acbc9f/artwork.jpg/600x600bb.jpg",
+        "release_date": "2021-07-05",
+        "duration_sec": "155.088",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/i-won/1573841393",
+        "source_url": "https://music.apple.com/us/album/i-won/1573841393?i=1573841710&uo=4",
+        "recording_id": "apple_music:1573841710",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "DreamStream",
+        "song": "I Won",
+        "recordingUrl": "https://music.apple.com/us/album/i-won/1573841393?i=1573841710&uo=4",
+        "recordingId": "apple_music:1573841710",
+        "provider": "apple_music",
+        "appleTrackId": "1573841710",
+        "releaseTitle": "Dark Synthwave, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/55/ed/ad55ed5d-b713-8e85-e25b-4b1ef69de6b0/mzaf_5802529178775225036.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/i-won/1573841393",
+        "evidenceLabel": "Apple Music · Dark Synthwave, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1573841393",
+        "appleArtistId": "1573827565",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/i-won/1573841393",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DreamStream"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:31.422Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/55/ed/ad55ed5d-b713-8e85-e25b-4b1ef69de6b0/mzaf_5802529178775225036.plus.aac.p.m4a",
+          "sha256": "ef2b34892a9434607f3f6a4de5b5bd9f0ef491c3ce1d5514a5e3cc54c7aa1dbd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "134a3241be8ebe983010ac24dbd58e7a389f84c6a710b28768f1407fb2d8cd35",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1436751170028683,
+          "checkedAt": "2026-12-17T20:09:31.422Z",
+          "recordingId": "apple_music:1573841710",
+          "artist": "DreamStream",
+          "song": "I Won",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/55/ed/ad55ed5d-b713-8e85-e25b-4b1ef69de6b0/mzaf_5802529178775225036.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8b5aa335864c1b2a42f27d4c5af2b768b3dd276c7a9f0c58979dc7c74370bfaf"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "THE RUNAWAY WILD",
+        "song": "Wake Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/00/ef/66/00ef6630-e1c2-82d1-f21a-b9aa3bd2e377/mzaf_4088387451093196337.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/95/9a/2d/959a2d1f-3cbd-a1d6-dcef-b3a4ec5b83a9/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-06-16",
+        "duration_sec": "194.308",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://therunawaywild.bandcamp.com/album/wake-up",
+        "source_url": "https://music.apple.com/us/album/wake-up/1653993751?i=1653993753&uo=4",
+        "recording_id": "apple_music:1653993753",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "THE RUNAWAY WILD",
+        "song": "Wake Up",
+        "recordingUrl": "https://music.apple.com/us/album/wake-up/1653993751?i=1653993753&uo=4",
+        "recordingId": "apple_music:1653993753",
+        "provider": "apple_music",
+        "appleTrackId": "1653993753",
+        "releaseTitle": "THE RUNAWAY WILD",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/00/ef/66/00ef6630-e1c2-82d1-f21a-b9aa3bd2e377/mzaf_4088387451093196337.plus.aac.p.m4a",
+        "evidenceUrl": "https://therunawaywild.bandcamp.com/album/wake-up",
+        "evidenceLabel": "The Runaway Wild · Wake Up · darksynth",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1653993751",
+        "appleArtistId": "1554726205",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/wake-up/1653993751",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "THE RUNAWAY WILD"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:36.721Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/00/ef/66/00ef6630-e1c2-82d1-f21a-b9aa3bd2e377/mzaf_4088387451093196337.plus.aac.p.m4a",
+          "sha256": "8b69117ac98a66dc0e27ed1c9dbdeba02ee326fe4bbf822eac00a6828e360558",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d0813bf4ae028e94e392964f15560314433a39d1af66a6580ceca1cfdec15f33",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176292806337484,
+          "checkedAt": "2026-12-17T20:07:36.721Z",
+          "recordingId": "apple_music:1653993753",
+          "artist": "THE RUNAWAY WILD",
+          "song": "Wake Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/00/ef/66/00ef6630-e1c2-82d1-f21a-b9aa3bd2e377/mzaf_4088387451093196337.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77a8748bf99bf66e80b9082104f6cb68181cb9a69906767d704c19c08f303d69"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "Blinq",
+        "song": "Throb Job",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/89/aa/af/89aaaf68-c403-5d42-4045-5f69ea5bf1cc/mzaf_16123751009764385583.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2e/e6/a3/2ee6a3be-f9df-5d36-11f4-5b25e66b84a0/1963621052096_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-11-25",
+        "duration_sec": "138.762",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/throb-job/1655463788",
+        "source_url": "https://music.apple.com/us/album/throb-job/1655463788?i=1655463789&uo=4",
+        "recording_id": "apple_music:1655463789",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "Blinq",
+        "song": "Throb Job",
+        "recordingUrl": "https://music.apple.com/us/album/throb-job/1655463788?i=1655463789&uo=4",
+        "recordingId": "apple_music:1655463789",
+        "provider": "apple_music",
+        "appleTrackId": "1655463789",
+        "releaseTitle": "Dark Synthwave",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/89/aa/af/89aaaf68-c403-5d42-4045-5f69ea5bf1cc/mzaf_16123751009764385583.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/throb-job/1655463788",
+        "evidenceLabel": "Apple Music · Dark Synthwave",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1655463788",
+        "appleArtistId": "685760284",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/throb-job/1655463788",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Blinq"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:33.095Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/89/aa/af/89aaaf68-c403-5d42-4045-5f69ea5bf1cc/mzaf_16123751009764385583.plus.aac.p.m4a",
+          "sha256": "0de364a5045e728f3ec5f27edee997b010ea5248800bef417de38266b690c8aa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "87161d6ce7d44681a5a041adf4070883918a0eb5c3a47074f90065b83b81811d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1837233026673424,
+          "checkedAt": "2026-12-17T20:08:33.095Z",
+          "recordingId": "apple_music:1655463789",
+          "artist": "Blinq",
+          "song": "Throb Job",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/89/aa/af/89aaaf68-c403-5d42-4045-5f69ea5bf1cc/mzaf_16123751009764385583.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64081e65426ff7f56bc7a5257aaf7ecfb3c06c5d176403c66ed5d565623db5b9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "darksynth",
+        "artist": "MusicIaRecord",
+        "song": "Dark Energy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/8f/da/af8fda76-1038-796d-775e-cd1ef48f6a78/mzaf_15274446232800486506.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/88/b3/ca88b37f-66ab-0b2e-73fa-701a97108239/artwork.jpg/600x600bb.jpg",
+        "release_date": "2024-09-19",
+        "duration_sec": "195.213",
+        "artist_genre": "darksynth",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dark-energy/1767980072",
+        "source_url": "https://music.apple.com/us/album/dark-energy/1767980072?i=1767980073&uo=4",
+        "recording_id": "apple_music:1767980073",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "darksynth",
+        "artist": "MusicIaRecord",
+        "song": "Dark Energy",
+        "recordingUrl": "https://music.apple.com/us/album/dark-energy/1767980072?i=1767980073&uo=4",
+        "recordingId": "apple_music:1767980073",
+        "provider": "apple_music",
+        "appleTrackId": "1767980073",
+        "releaseTitle": "Dark Synthwave",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/8f/da/af8fda76-1038-796d-775e-cd1ef48f6a78/mzaf_15274446232800486506.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dark-energy/1767980072",
+        "evidenceLabel": "Apple Music · Dark Synthwave",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1767980072",
+        "appleArtistId": "1752102791",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/dark-energy/1767980072",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MusicIaRecord"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:51.055Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/8f/da/af8fda76-1038-796d-775e-cd1ef48f6a78/mzaf_15274446232800486506.plus.aac.p.m4a",
+          "sha256": "f9393d91bb9608183af3b758daf9ad799b9968b9276ce6288fcc07653eb0d173",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0bb07cbe9d6dc2091fa2c9dd0a13c9509eaa41b921863ef51af2bcec10fd289",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.183022218001104,
+          "checkedAt": "2026-12-17T20:09:51.055Z",
+          "recordingId": "apple_music:1767980073",
+          "artist": "MusicIaRecord",
+          "song": "Dark Energy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/8f/da/af8fda76-1038-796d-775e-cd1ef48f6a78/mzaf_15274446232800486506.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dd12b0feb21bd841c066e498670c55b9ef95437b8d0e9c2352ee61b7af049343"
         }
       }
     }

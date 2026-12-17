@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardgroove_techno",
-  "checkedAt": "2026-12-15T00:55:39.980Z",
+  "checkedAt": "2026-12-17T20:09:36.274Z",
   "records": [
     {
       "row": {
@@ -1223,6 +1223,622 @@
           "extraPlayCalls": 0,
           "receiptSha256": "c8a31a249a8c775545b2ebde4036363c1d2f164a8cee50f35ccbd4f1f2fa2ff7",
           "approvedInputRecordSha256": "c85fc90be9348bd034e6586a7831763e7f3b80008dde0156ad54574dd7c094b1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Almir Ljusa",
+        "song": "Cumbia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b7/2c/ff/b72cffad-e1d8-82bd-ae18-f54adff8f85b/mzaf_4799881541292148411.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/4a/17/824a17ee-3078-d6d1-0d7d-aad0bd8e87c7/195729620148_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-05-13",
+        "duration_sec": "466.087",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cumbia/1619793668",
+        "source_url": "https://music.apple.com/us/album/cumbia/1619793668?i=1619793670&uo=4",
+        "recording_id": "apple_music:1619793670",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Almir Ljusa",
+        "song": "Cumbia",
+        "recordingUrl": "https://music.apple.com/us/album/cumbia/1619793668?i=1619793670&uo=4",
+        "recordingId": "apple_music:1619793670",
+        "provider": "apple_music",
+        "appleTrackId": "1619793670",
+        "releaseTitle": "Hardgroove Techno Essentials - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b7/2c/ff/b72cffad-e1d8-82bd-ae18-f54adff8f85b/mzaf_4799881541292148411.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cumbia/1619793668",
+        "evidenceLabel": "Apple Music · Hardgroove Techno Essentials - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1619793668",
+        "appleArtistId": "422763169",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/cumbia/1619793668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Almir Ljusa"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:36.274Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b7/2c/ff/b72cffad-e1d8-82bd-ae18-f54adff8f85b/mzaf_4799881541292148411.plus.aac.p.m4a",
+          "sha256": "5029df6b1891bfbabc4e3f2dfc23b5175e6a641db1e1dd8f5b806cec6339f815",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c22f181dc671273fea9eea7200231c1e762feb6d50bd062ac1f34e7b9b26aec",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176418503997989,
+          "checkedAt": "2026-12-17T20:09:36.274Z",
+          "recordingId": "apple_music:1619793670",
+          "artist": "Almir Ljusa",
+          "song": "Cumbia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b7/2c/ff/b72cffad-e1d8-82bd-ae18-f54adff8f85b/mzaf_4799881541292148411.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8b228c20565d99cc4b5c5bd9f158ddc87f01ac01f7e09af588de37817b62cc89"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Ivan Deveró",
+        "song": "Muchatrucha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/6c/e3/24/6ce324d7-0c24-2ef4-02dc-9f18bb0278ed/mzaf_8546724288399585163.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/95/90/ce/mzi.mgblxevv.jpg/600x600bb.jpg",
+        "release_date": "2009-09-28",
+        "duration_sec": "428.774",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/muchatrucha/365381578",
+        "source_url": "https://music.apple.com/us/album/muchatrucha/365381578?i=365383009&uo=4",
+        "recording_id": "apple_music:365383009",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Ivan Deveró",
+        "song": "Muchatrucha",
+        "recordingUrl": "https://music.apple.com/us/album/muchatrucha/365381578?i=365383009&uo=4",
+        "recordingId": "apple_music:365383009",
+        "provider": "apple_music",
+        "appleTrackId": "365383009",
+        "releaseTitle": "Hardgroove Techno Fever vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/6c/e3/24/6ce324d7-0c24-2ef4-02dc-9f18bb0278ed/mzaf_8546724288399585163.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/muchatrucha/365381578",
+        "evidenceLabel": "Apple Music · Hardgroove Techno Fever vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "365381578",
+        "appleArtistId": "266830917",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/muchatrucha/365381578",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ivan Deveró"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:42.444Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/6c/e3/24/6ce324d7-0c24-2ef4-02dc-9f18bb0278ed/mzaf_8546724288399585163.plus.aac.p.m4a",
+          "sha256": "d0e29bf6f56ff9d8a7f218c859a1b3dd2c0b0565aee51fcd3d4923aadb415970",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7112f172f4e3a8c2a9b505ac56652c2321f2312a70154a4e718df8baf4960b2f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.102546745665011,
+          "checkedAt": "2026-12-17T20:06:42.444Z",
+          "recordingId": "apple_music:365383009",
+          "artist": "Ivan Deveró",
+          "song": "Muchatrucha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/6c/e3/24/6ce324d7-0c24-2ef4-02dc-9f18bb0278ed/mzaf_8546724288399585163.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c5d0fe704be55ca4cb82685e977ddadf723bc31f9c7b4deeeda6487489ed7e06"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Miche & Mirzinho",
+        "song": "Protactinium",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/6e/18/f5/6e18f5f9-b14b-f4f2-c1a9-27774b8a3eb1/mzaf_5893448994372583945.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/95/90/ce/mzi.mgblxevv.jpg/600x600bb.jpg",
+        "release_date": "2010-03-14",
+        "duration_sec": "361.991",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/protactinium/365381578",
+        "source_url": "https://music.apple.com/us/album/protactinium/365381578?i=365383168&uo=4",
+        "recording_id": "apple_music:365383168",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Miche & Mirzinho",
+        "song": "Protactinium",
+        "recordingUrl": "https://music.apple.com/us/album/protactinium/365381578?i=365383168&uo=4",
+        "recordingId": "apple_music:365383168",
+        "provider": "apple_music",
+        "appleTrackId": "365383168",
+        "releaseTitle": "Hardgroove Techno Fever vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/6e/18/f5/6e18f5f9-b14b-f4f2-c1a9-27774b8a3eb1/mzaf_5893448994372583945.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/protactinium/365381578",
+        "evidenceLabel": "Apple Music · Hardgroove Techno Fever vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "365381578",
+        "appleArtistId": "262300679",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/protactinium/365381578",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miche & Mirzinho"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:44.602Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/6e/18/f5/6e18f5f9-b14b-f4f2-c1a9-27774b8a3eb1/mzaf_5893448994372583945.plus.aac.p.m4a",
+          "sha256": "206fc207d581ac1aca63cbec54a59e1dcbf1b116faa2663c05d34d97862b0873",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7112f172f4e3a8c2a9b505ac56652c2321f2312a70154a4e718df8baf4960b2f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1386874106694025,
+          "checkedAt": "2026-12-17T20:07:44.602Z",
+          "recordingId": "apple_music:365383168",
+          "artist": "Miche & Mirzinho",
+          "song": "Protactinium",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/6e/18/f5/6e18f5f9-b14b-f4f2-c1a9-27774b8a3eb1/mzaf_5893448994372583945.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8401f0cc131a45cb77b895f7b5ec536e95b5213e98b4fbb63e65aa5d0be88a63"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Fer BR",
+        "song": "Hierro Harina",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/33/bb/2233bb2e-6fcf-cee8-9399-41ef538fab52/mzaf_9248012337491767485.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/95/90/ce/mzi.mgblxevv.jpg/600x600bb.jpg",
+        "release_date": "2008-06-02",
+        "duration_sec": "367.674",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hierro-harina/365381578",
+        "source_url": "https://music.apple.com/us/album/hierro-harina/365381578?i=365383404&uo=4",
+        "recording_id": "apple_music:365383404",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Fer BR",
+        "song": "Hierro Harina",
+        "recordingUrl": "https://music.apple.com/us/album/hierro-harina/365381578?i=365383404&uo=4",
+        "recordingId": "apple_music:365383404",
+        "provider": "apple_music",
+        "appleTrackId": "365383404",
+        "releaseTitle": "Hardgroove Techno Fever vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/33/bb/2233bb2e-6fcf-cee8-9399-41ef538fab52/mzaf_9248012337491767485.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hierro-harina/365381578",
+        "evidenceLabel": "Apple Music · Hardgroove Techno Fever vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "365381578",
+        "appleArtistId": "268996950",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hierro-harina/365381578",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fer BR"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:13.638Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/33/bb/2233bb2e-6fcf-cee8-9399-41ef538fab52/mzaf_9248012337491767485.plus.aac.p.m4a",
+          "sha256": "3016756e9e880e02060feab8450a0e11a20ddca489d37739d0909556df66b9c6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7112f172f4e3a8c2a9b505ac56652c2321f2312a70154a4e718df8baf4960b2f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1164240403378334,
+          "checkedAt": "2026-12-17T20:05:13.638Z",
+          "recordingId": "apple_music:365383404",
+          "artist": "Fer BR",
+          "song": "Hierro Harina",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/33/bb/2233bb2e-6fcf-cee8-9399-41ef538fab52/mzaf_9248012337491767485.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c5cf344844cefaf31dfe66f495fee4b32474f2d3e3c4b6d46689b4f456dfb1c1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Aitor Ronda",
+        "song": "Insomnio",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f2/f2/82/f2f2826b-de69-0879-92d2-d5564e922d43/mzaf_3953833233084093595.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/95/90/ce/mzi.mgblxevv.jpg/600x600bb.jpg",
+        "release_date": "2008-08-04",
+        "duration_sec": "338.821",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/insomnio/365381578",
+        "source_url": "https://music.apple.com/us/album/insomnio/365381578?i=365383507&uo=4",
+        "recording_id": "apple_music:365383507",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Aitor Ronda",
+        "song": "Insomnio",
+        "recordingUrl": "https://music.apple.com/us/album/insomnio/365381578?i=365383507&uo=4",
+        "recordingId": "apple_music:365383507",
+        "provider": "apple_music",
+        "appleTrackId": "365383507",
+        "releaseTitle": "Hardgroove Techno Fever vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f2/f2/82/f2f2826b-de69-0879-92d2-d5564e922d43/mzaf_3953833233084093595.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/insomnio/365381578",
+        "evidenceLabel": "Apple Music · Hardgroove Techno Fever vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "365381578",
+        "appleArtistId": "256555405",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/insomnio/365381578",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aitor Ronda"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:41.195Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f2/f2/82/f2f2826b-de69-0879-92d2-d5564e922d43/mzaf_3953833233084093595.plus.aac.p.m4a",
+          "sha256": "55935a74c2982eb640e753389fab988340eaf3c37c65ae763df15777848f7571",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7112f172f4e3a8c2a9b505ac56652c2321f2312a70154a4e718df8baf4960b2f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142672999331552,
+          "checkedAt": "2026-12-17T20:06:41.195Z",
+          "recordingId": "apple_music:365383507",
+          "artist": "Aitor Ronda",
+          "song": "Insomnio",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f2/f2/82/f2f2826b-de69-0879-92d2-d5564e922d43/mzaf_3953833233084093595.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae953058cece7ffca7356281366bcdaec6aaf9d308fcbf30fa1136356f22fb78"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Hristian Stojanowski",
+        "song": "Glamour",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/34/f7/90/34f7905d-f53a-a9a2-351f-b0a662c01a57/mzaf_1895638095611923768.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/eb/14/b2/mzi.acxosgqd.jpg/600x600bb.jpg",
+        "release_date": "2010-03-13",
+        "duration_sec": "373.29",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/glamour/366879616",
+        "source_url": "https://music.apple.com/us/album/glamour/366879616?i=366879685&uo=4",
+        "recording_id": "apple_music:366879685",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Hristian Stojanowski",
+        "song": "Glamour",
+        "recordingUrl": "https://music.apple.com/us/album/glamour/366879616?i=366879685&uo=4",
+        "recordingId": "apple_music:366879685",
+        "provider": "apple_music",
+        "appleTrackId": "366879685",
+        "releaseTitle": "Hardgroove Techno Fever Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/34/f7/90/34f7905d-f53a-a9a2-351f-b0a662c01a57/mzaf_1895638095611923768.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/glamour/366879616",
+        "evidenceLabel": "Apple Music · Hardgroove Techno Fever Vol. 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "366879616",
+        "appleArtistId": "288270561",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/glamour/366879616",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hristian Stojanowski"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:01.681Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/34/f7/90/34f7905d-f53a-a9a2-351f-b0a662c01a57/mzaf_1895638095611923768.plus.aac.p.m4a",
+          "sha256": "a999bf4342bc0e87ae92043ff76fa730993658efa8d16143025e522177d27fc8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15840a74f8465940949c548d3b7a35d8e08ef049e49d091e8dd01f018f6dab80",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151461256335191,
+          "checkedAt": "2026-12-17T20:08:01.681Z",
+          "recordingId": "apple_music:366879685",
+          "artist": "Hristian Stojanowski",
+          "song": "Glamour",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/34/f7/90/34f7905d-f53a-a9a2-351f-b0a662c01a57/mzaf_1895638095611923768.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3e3a9150f9efd4d1def15c6fa4709b56711842ce6dd1540e6276765ac3de7981"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardgroove_techno",
+        "artist": "Jesus Soblechero",
+        "song": "Weekend Movies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/6d/b5/0a/6db50ae9-a09a-b757-bcb3-53235f7ec4c8/mzaf_5096318277118249091.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/eb/14/b2/mzi.acxosgqd.jpg/600x600bb.jpg",
+        "release_date": "2010-03-08",
+        "duration_sec": "367.755",
+        "artist_genre": "hardgroove techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/weekend-movies/366879616",
+        "source_url": "https://music.apple.com/us/album/weekend-movies/366879616?i=366879734&uo=4",
+        "recording_id": "apple_music:366879734",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardgroove_techno",
+        "artist": "Jesus Soblechero",
+        "song": "Weekend Movies",
+        "recordingUrl": "https://music.apple.com/us/album/weekend-movies/366879616?i=366879734&uo=4",
+        "recordingId": "apple_music:366879734",
+        "provider": "apple_music",
+        "appleTrackId": "366879734",
+        "releaseTitle": "Hardgroove Techno Fever Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/6d/b5/0a/6db50ae9-a09a-b757-bcb3-53235f7ec4c8/mzaf_5096318277118249091.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/weekend-movies/366879616",
+        "evidenceLabel": "Apple Music · Hardgroove Techno Fever Vol. 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "366879616",
+        "appleArtistId": "315201321",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/weekend-movies/366879616",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jesus Soblechero"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:46.217Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/6d/b5/0a/6db50ae9-a09a-b757-bcb3-53235f7ec4c8/mzaf_5096318277118249091.plus.aac.p.m4a",
+          "sha256": "36bbaa165132fd496fad8dcb1f07c77ce5ed3d7114492bee1224e544a0af18c2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "15840a74f8465940949c548d3b7a35d8e08ef049e49d091e8dd01f018f6dab80",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1632108873390323,
+          "checkedAt": "2026-12-17T20:07:46.217Z",
+          "recordingId": "apple_music:366879734",
+          "artist": "Jesus Soblechero",
+          "song": "Weekend Movies",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/6d/b5/0a/6db50ae9-a09a-b757-bcb3-53235f7ec4c8/mzaf_5096318277118249091.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6bb2ede03bc47393f63294d3d597264c6cb73ecfc9c5ee5fe4224fa7af8040cb"
         }
       }
     }

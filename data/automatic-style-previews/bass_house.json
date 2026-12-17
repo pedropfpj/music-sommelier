@@ -739,12 +739,628 @@
           "approvedInputRecordSha256": "c03c822d0bd2077e0c00c54ce91b4dd86935e9d28536a5978ac9e6a469a06c04"
         }
       }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Dirtyphonics",
+        "song": "Holy Sh!t",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/c5/85/c0c5850c-913b-8aa6-2732-5040d6a64212/mzaf_2393755889580675292.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/01/58/1d/01581d01-d581-9f1d-8472-b83dfc937653/812339023656.png/600x600bb.jpg",
+        "release_date": "2016-05-09",
+        "duration_sec": "217.5",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.cbc9adb824fe46cea59a16a5bf0b5f9b",
+        "source_url": "https://music.apple.com/us/album/holy-sh-t/1439633508?i=1439633509&uo=4",
+        "recording_id": "apple_music:1439633509",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Dirtyphonics",
+        "song": "Holy Sh!t",
+        "recordingUrl": "https://music.apple.com/us/album/holy-sh-t/1439633508?i=1439633509&uo=4",
+        "recordingId": "apple_music:1439633509",
+        "provider": "apple_music",
+        "appleTrackId": "1439633509",
+        "releaseTitle": "Holy Sh!t - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/c5/85/c0c5850c-913b-8aa6-2732-5040d6a64212/mzaf_2393755889580675292.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.cbc9adb824fe46cea59a16a5bf0b5f9b",
+        "evidenceLabel": "Bass House by DIM MAK - Apple Music · Holy Sh!t",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1439633508",
+        "appleArtistId": "310927602",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/holy-sh-t/1439633508",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dirtyphonics"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:57.087Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/c5/85/c0c5850c-913b-8aa6-2732-5040d6a64212/mzaf_2393755889580675292.plus.aac.p.m4a",
+          "sha256": "1c959a40263e6750718947ecf58930a2efd80fe611431f2d2338a8a5f89adaf7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7ddd0c1149037555fda5ff1b322d75f527d9330d502f83051bf64722a3eef19c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.196759608671376,
+          "checkedAt": "2026-12-17T20:06:57.087Z",
+          "recordingId": "apple_music:1439633509",
+          "artist": "Dirtyphonics",
+          "song": "Holy Sh!t",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/c5/85/c0c5850c-913b-8aa6-2732-5040d6a64212/mzaf_2393755889580675292.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e66dd0ba6949780784a071eac8ba773c51c65b9d86a0d93027315538b42f3008"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Autoerotique",
+        "song": "AUH",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/95/b6/b695b61e-3457-16e1-3787-51bdd4841f14/mzaf_9924298671847400387.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fe/26/ad/fe26adfc-5d04-a185-4d38-49c1215b28bd/812339023465.png/600x600bb.jpg",
+        "release_date": "2016-02-12",
+        "duration_sec": "191.102",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.cbc9adb824fe46cea59a16a5bf0b5f9b",
+        "source_url": "https://music.apple.com/us/album/auh/1439633760?i=1439633761&uo=4",
+        "recording_id": "apple_music:1439633761",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Autoerotique",
+        "song": "AUH",
+        "recordingUrl": "https://music.apple.com/us/album/auh/1439633760?i=1439633761&uo=4",
+        "recordingId": "apple_music:1439633761",
+        "provider": "apple_music",
+        "appleTrackId": "1439633761",
+        "releaseTitle": "Kids Don't Care - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/95/b6/b695b61e-3457-16e1-3787-51bdd4841f14/mzaf_9924298671847400387.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.cbc9adb824fe46cea59a16a5bf0b5f9b",
+        "evidenceLabel": "Bass House by DIM MAK - Apple Music · AUH",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1439633760",
+        "appleArtistId": "328150038",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/auh/1439633760",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Autoerotique"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:51.792Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/95/b6/b695b61e-3457-16e1-3787-51bdd4841f14/mzaf_9924298671847400387.plus.aac.p.m4a",
+          "sha256": "46b7fe4e930d704129c399469f7152e9fa76825d04be3feb0750b4f19a86a9ab",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4a531fece8de0bedf3fb3280c1ea8ea3a36154998056febdf01f337fac77f65c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148195419334835,
+          "checkedAt": "2026-12-17T20:06:51.792Z",
+          "recordingId": "apple_music:1439633761",
+          "artist": "Autoerotique",
+          "song": "AUH",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/95/b6/b695b61e-3457-16e1-3787-51bdd4841f14/mzaf_9924298671847400387.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "464db51b6f91d6f73622c246ad539adaeda1575dc122d3e3ef4062795e4f747c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Rain Man",
+        "song": "Dope",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/07/89/14078917-422b-1ecb-2b4f-f35ba35b8789/mzaf_8077677659166006377.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5c/16/87/5c168708-792c-83cb-0271-bd64ef69918b/812339023298.png/600x600bb.jpg",
+        "release_date": "2016-01-22",
+        "duration_sec": "211.368",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.cbc9adb824fe46cea59a16a5bf0b5f9b",
+        "source_url": "https://music.apple.com/us/album/dope/1439653774?i=1439653775&uo=4",
+        "recording_id": "apple_music:1439653775",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Rain Man",
+        "song": "Dope",
+        "recordingUrl": "https://music.apple.com/us/album/dope/1439653774?i=1439653775&uo=4",
+        "recordingId": "apple_music:1439653775",
+        "provider": "apple_music",
+        "appleTrackId": "1439653775",
+        "releaseTitle": "Dope - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/07/89/14078917-422b-1ecb-2b4f-f35ba35b8789/mzaf_8077677659166006377.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.cbc9adb824fe46cea59a16a5bf0b5f9b",
+        "evidenceLabel": "Bass House by DIM MAK - Apple Music · Dope",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1439653774",
+        "appleArtistId": "1074478854",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/dope/1439653774",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rain Man"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:39.884Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/07/89/14078917-422b-1ecb-2b4f-f35ba35b8789/mzaf_8077677659166006377.plus.aac.p.m4a",
+          "sha256": "5a15594f916d445d18ca7db00965a6710ff097d334bde0b9f76c587766d91780",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4cd705cc9812d6ffb061d9635f554a50da048b275e7572c10aa86f0fd052ed94",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1364521126668055,
+          "checkedAt": "2026-12-17T20:05:39.884Z",
+          "recordingId": "apple_music:1439653775",
+          "artist": "Rain Man",
+          "song": "Dope",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/07/89/14078917-422b-1ecb-2b4f-f35ba35b8789/mzaf_8077677659166006377.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "89948d8b8749791cef2b2e83bbd90dcc8cefdd2d57af09a5d276c19f2d7ea0da"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "My Nu Leng & FineArt",
+        "song": "Set It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a1/0d/7e/a10d7ed6-4cb2-356c-4cb7-0b114443b56c/mzaf_8945505550614915912.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0a/a7/90/0aa790e0-707b-537b-3950-c8f08d724ef3/00602547442635.rgb.jpg/600x600bb.jpg",
+        "release_date": "2015-07-05",
+        "duration_sec": "366.992",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.cbc9adb824fe46cea59a16a5bf0b5f9b",
+        "source_url": "https://music.apple.com/gb/album/set-it/1444856623?i=1444856629&uo=4",
+        "recording_id": "apple_music:1444856629",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "My Nu Leng & FineArt",
+        "song": "Set It",
+        "recordingUrl": "https://music.apple.com/gb/album/set-it/1444856623?i=1444856629&uo=4",
+        "recordingId": "apple_music:1444856629",
+        "provider": "apple_music",
+        "appleTrackId": "1444856629",
+        "releaseTitle": "Horizons - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a1/0d/7e/a10d7ed6-4cb2-356c-4cb7-0b114443b56c/mzaf_8945505550614915912.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.cbc9adb824fe46cea59a16a5bf0b5f9b",
+        "evidenceLabel": "Bass House by DIM MAK - Apple Music · Set It",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444856623",
+        "appleArtistId": "451006566",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/set-it/1444856623",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "My Nu Leng & FineArt"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:03.541Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a1/0d/7e/a10d7ed6-4cb2-356c-4cb7-0b114443b56c/mzaf_8945505550614915912.plus.aac.p.m4a",
+          "sha256": "e34b2f7b30ab533dd75900eca52aad8e612fdc243f145d31193ec0894326677b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "394f9742c0c72a516de1b70e65ae2df9152240d552429975f327a949c5398b19",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1524654389996702,
+          "checkedAt": "2026-12-17T20:08:03.541Z",
+          "recordingId": "apple_music:1444856629",
+          "artist": "My Nu Leng & FineArt",
+          "song": "Set It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a1/0d/7e/a10d7ed6-4cb2-356c-4cb7-0b114443b56c/mzaf_8945505550614915912.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4beb70d38c860a0dc0de9577519029f9bb7acd5c89ead0ba29d6ad25053154cd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "NOVKA",
+        "song": "Dat Vibe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c7/6f/b7/c76fb7ee-cdfb-233e-f158-935affc70b68/mzaf_18373836250805327314.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a3/1d/bf/a31dbf7e-ff33-aabc-4cb8-acf82557afdf/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-10-26",
+        "duration_sec": "279.373",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.cbc9adb824fe46cea59a16a5bf0b5f9b",
+        "source_url": "https://music.apple.com/us/album/dat-vibe/1732089917?i=1732089918&uo=4",
+        "recording_id": "apple_music:1732089918",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "NOVKA",
+        "song": "Dat Vibe",
+        "recordingUrl": "https://music.apple.com/us/album/dat-vibe/1732089917?i=1732089918&uo=4",
+        "recordingId": "apple_music:1732089918",
+        "provider": "apple_music",
+        "appleTrackId": "1732089918",
+        "releaseTitle": "Dat Vibe - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c7/6f/b7/c76fb7ee-cdfb-233e-f158-935affc70b68/mzaf_18373836250805327314.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.cbc9adb824fe46cea59a16a5bf0b5f9b",
+        "evidenceLabel": "Bass House by DIM MAK - Apple Music · Dat Vibe",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732089917",
+        "appleArtistId": "1091725810",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/dat-vibe/1732089917",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NOVKA"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:45.808Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c7/6f/b7/c76fb7ee-cdfb-233e-f158-935affc70b68/mzaf_18373836250805327314.plus.aac.p.m4a",
+          "sha256": "908b47141209ab77f024c1abbbd8857f27502d1ff08f4fb6b8fbc3241c410150",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1745b40fb12d1854967d9cb305805352ee6cc629211db41c3c347efdff5a6b1f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.127699327328826,
+          "checkedAt": "2026-12-17T20:04:45.808Z",
+          "recordingId": "apple_music:1732089918",
+          "artist": "NOVKA",
+          "song": "Dat Vibe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c7/6f/b7/c76fb7ee-cdfb-233e-f158-935affc70b68/mzaf_18373836250805327314.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b04b8ee57e48b04ec587a9fb566ba973e467bb82d7b9b5420d5e4d3553583da4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "Mau P",
+        "song": "Merther",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/fd/c7/a6fdc798-a071-46e7-bbde-788b1f3fe0dd/mzaf_6412434176849056652.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/61/54/0e6154d8-8843-56cf-a0f7-49d3ceb3faa3/826194681692.png/600x600bb.jpg",
+        "release_date": "2024-10-18",
+        "duration_sec": "189.405",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.008984c6ebc5497d892930801ccdd90b",
+        "source_url": "https://music.apple.com/us/album/merther/1784012080?i=1784012082&uo=4",
+        "recording_id": "apple_music:1784012082",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "Mau P",
+        "song": "Merther",
+        "recordingUrl": "https://music.apple.com/us/album/merther/1784012080?i=1784012082&uo=4",
+        "recordingId": "apple_music:1784012082",
+        "provider": "apple_music",
+        "appleTrackId": "1784012082",
+        "releaseTitle": "Merther - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/fd/c7/a6fdc798-a071-46e7-bbde-788b1f3fe0dd/mzaf_6412434176849056652.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.008984c6ebc5497d892930801ccdd90b",
+        "evidenceLabel": "Bass House by UKF - Apple Music · Merther",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1784012080",
+        "appleArtistId": "1636676418",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/merther/1784012080",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mau P"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:48.703Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/fd/c7/a6fdc798-a071-46e7-bbde-788b1f3fe0dd/mzaf_6412434176849056652.plus.aac.p.m4a",
+          "sha256": "d614fe1e141a1996690bee51fd45fcb4e295f3138767467e722b24325d9d634d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.011791,
+            "pcmBytes": 5298176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7765586565d33621c2406f182e5f5b0733bbae389b838404046fbee6f55eb5e9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1567905593365473,
+          "checkedAt": "2026-12-17T20:04:48.703Z",
+          "recordingId": "apple_music:1784012082",
+          "artist": "Mau P",
+          "song": "Merther",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/fd/c7/a6fdc798-a071-46e7-bbde-788b1f3fe0dd/mzaf_6412434176849056652.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e4c3db0b5a5e7440b09c652d1b923d91810fa6afb3ea07557009e468ef1dc91f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "bass_house",
+        "artist": "borne",
+        "song": "Go Again",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/db/88/34db8816-596c-9720-828e-3cf7180041f7/mzaf_16812276285280071443.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/0d/02/5e0d0238-5281-b7da-1165-7aae3e50bc1d/663918184516.jpg/600x600bb.jpg",
+        "release_date": "2025-05-09",
+        "duration_sec": "130.674",
+        "artist_genre": "bass house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/bass-house/pl.008984c6ebc5497d892930801ccdd90b",
+        "source_url": "https://music.apple.com/us/album/go-again/1807897565?i=1807897566&uo=4",
+        "recording_id": "apple_music:1807897566",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "bass_house",
+        "artist": "borne",
+        "song": "Go Again",
+        "recordingUrl": "https://music.apple.com/us/album/go-again/1807897565?i=1807897566&uo=4",
+        "recordingId": "apple_music:1807897566",
+        "provider": "apple_music",
+        "appleTrackId": "1807897566",
+        "releaseTitle": "Go Again - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/db/88/34db8816-596c-9720-828e-3cf7180041f7/mzaf_16812276285280071443.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/bass-house/pl.008984c6ebc5497d892930801ccdd90b",
+        "evidenceLabel": "Bass House by UKF - Apple Music · Go Again",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1807897565",
+        "appleArtistId": "1614258187",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/go-again/1807897565",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "borne"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:47.108Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/db/88/34db8816-596c-9720-828e-3cf7180041f7/mzaf_16812276285280071443.plus.aac.p.m4a",
+          "sha256": "fee0fd9bb86430baeb5c270ba5c3e60e262a60949218df772386cf1cc71b61ef",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "67951cca26ba7ffc0054b628d186d5d97f8eea04cbeb654174c2a74164682acd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1524927333382227,
+          "checkedAt": "2026-12-17T20:04:47.108Z",
+          "recordingId": "apple_music:1807897566",
+          "artist": "borne",
+          "song": "Go Again",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/db/88/34db8816-596c-9720-828e-3cf7180041f7/mzaf_16812276285280071443.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d0325d49eb03715438501f5887359646316004c084f7cecf8153e2e8e58681f5"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:00:01.754Z",
+  "checkedAt": "2026-12-17T20:08:03.541Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1032868264",

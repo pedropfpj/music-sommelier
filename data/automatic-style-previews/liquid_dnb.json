@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "liquid_dnb",
-  "checkedAt": "2026-12-15T01:00:53.009Z",
+  "checkedAt": "2026-12-17T20:08:13.008Z",
   "records": [
     {
       "row": {
@@ -864,6 +864,270 @@
           "extraPlayCalls": 0,
           "receiptSha256": "c268e8c4d98cc5cb04fb1988ed62f6198a2636d97fecbea75f55884e1ed68dad",
           "approvedInputRecordSha256": "a867800ed1747dd316e1d61f4c5a52d6a73824faf9eb7e96e2c40a848b4e9d7d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Ephyra",
+        "song": "Can't Forget Your Face",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/a9/df/f6a9dfb5-c018-f909-88d5-80b68b36fddf/mzaf_16119712107043313448.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/36/1e/d3/361ed3e7-76ec-2e65-5cff-4c90c51b76ed/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-16",
+        "duration_sec": "270.345",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/liquid-drum-and-bass/pl.2b57961926fc45f7b586230a96fa7cae",
+        "source_url": "https://music.apple.com/us/album/cant-forget-your-face/1608925325?i=1608925510&uo=4",
+        "recording_id": "apple_music:1608925510",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Ephyra",
+        "song": "Can't Forget Your Face",
+        "recordingUrl": "https://music.apple.com/us/album/cant-forget-your-face/1608925325?i=1608925510&uo=4",
+        "recordingId": "apple_music:1608925510",
+        "provider": "apple_music",
+        "appleTrackId": "1608925510",
+        "releaseTitle": "Seeing You / Can't Forget Your Face - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/a9/df/f6a9dfb5-c018-f909-88d5-80b68b36fddf/mzaf_16119712107043313448.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/liquid-drum-and-bass/pl.2b57961926fc45f7b586230a96fa7cae",
+        "evidenceLabel": "Liquid Drum and Bass by UKF - Apple Music · Can't Forget Your Face",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1608925325",
+        "appleArtistId": "1612126210",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/cant-forget-your-face/1608925325",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ephyra"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:00.713Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/a9/df/f6a9dfb5-c018-f909-88d5-80b68b36fddf/mzaf_16119712107043313448.plus.aac.p.m4a",
+          "sha256": "62b7dcc437d811ebf19d640bb3b68a254b92d1b41a3b42c3f8b187a2c226d907",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "082ea52a3e11d968fa909caeb8b3173785d3186450c62541daddcd24ef734f72",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1908073533278234,
+          "checkedAt": "2026-12-17T20:05:00.713Z",
+          "recordingId": "apple_music:1608925510",
+          "artist": "Ephyra",
+          "song": "Can't Forget Your Face",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/a9/df/f6a9dfb5-c018-f909-88d5-80b68b36fddf/mzaf_16119712107043313448.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d172f51e9f22baa535abcd270c7b9471f89dfe8f911bed9816503a0b452acaa8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Dawn Wall",
+        "song": "Movies",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/cd/93/10cd935d-d59e-4123-121c-2c2c77053ce2/mzaf_4156547823541462908.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/63/bd/d1/63bdd1e5-1113-a4e9-f3ca-2030c252e59b/5055199561110.png/600x600bb.jpg",
+        "release_date": "2023-02-09",
+        "duration_sec": "250.0",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/liquid-drum-and-bass/pl.2b57961926fc45f7b586230a96fa7cae",
+        "source_url": "https://music.apple.com/us/album/movies/1658623599?i=1658623600&uo=4",
+        "recording_id": "apple_music:1658623600",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Dawn Wall",
+        "song": "Movies",
+        "recordingUrl": "https://music.apple.com/us/album/movies/1658623599?i=1658623600&uo=4",
+        "recordingId": "apple_music:1658623600",
+        "provider": "apple_music",
+        "appleTrackId": "1658623600",
+        "releaseTitle": "Movies - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/cd/93/10cd935d-d59e-4123-121c-2c2c77053ce2/mzaf_4156547823541462908.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/liquid-drum-and-bass/pl.2b57961926fc45f7b586230a96fa7cae",
+        "evidenceLabel": "Liquid Drum and Bass by UKF - Apple Music · Movies",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1658623599",
+        "appleArtistId": "998526630",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/movies/1658623599",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dawn Wall"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:06.095Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/cd/93/10cd935d-d59e-4123-121c-2c2c77053ce2/mzaf_4156547823541462908.plus.aac.p.m4a",
+          "sha256": "184f93621030a0dfe4c4164c0b68f8e2694c54dbe7290fd742ea28f815c854cc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b8fa4ababcdd24ba8a05ebf6cdda88c53bd49721ac87ae39a19c280333d2eed1",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1911968739992265,
+          "checkedAt": "2026-12-17T20:06:06.095Z",
+          "recordingId": "apple_music:1658623600",
+          "artist": "Dawn Wall",
+          "song": "Movies",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/cd/93/10cd935d-d59e-4123-121c-2c2c77053ce2/mzaf_4156547823541462908.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a3b50a94aca5c7cd2b289f3ebd2d6e3dd065ca3d788132caf2d45427e8f38c66"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "liquid_dnb",
+        "artist": "Artificial Intelligence",
+        "song": "Eastern Surprise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2b/18/ef/2b18ef9a-6142-5ec7-a68d-13771fc56db0/mzaf_17232867377439520436.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b2/19/58/b2195813-512a-5d35-25d2-6f42c5210149/5055199561943.png/600x600bb.jpg",
+        "release_date": "2023-03-02",
+        "duration_sec": "272.0",
+        "artist_genre": "liquid dnb",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/liquid-drum-and-bass/pl.2b57961926fc45f7b586230a96fa7cae",
+        "source_url": "https://music.apple.com/us/album/eastern-surprise/1672080754?i=1672080755&uo=4",
+        "recording_id": "apple_music:1672080755",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "liquid_dnb",
+        "artist": "Artificial Intelligence",
+        "song": "Eastern Surprise",
+        "recordingUrl": "https://music.apple.com/us/album/eastern-surprise/1672080754?i=1672080755&uo=4",
+        "recordingId": "apple_music:1672080755",
+        "provider": "apple_music",
+        "appleTrackId": "1672080755",
+        "releaseTitle": "Eastern Surprise - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2b/18/ef/2b18ef9a-6142-5ec7-a68d-13771fc56db0/mzaf_17232867377439520436.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/liquid-drum-and-bass/pl.2b57961926fc45f7b586230a96fa7cae",
+        "evidenceLabel": "Liquid Drum and Bass by UKF - Apple Music · Eastern Surprise",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1672080754",
+        "appleArtistId": "122061867",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/eastern-surprise/1672080754",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Artificial Intelligence"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:13.008Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2b/18/ef/2b18ef9a-6142-5ec7-a68d-13771fc56db0/mzaf_17232867377439520436.plus.aac.p.m4a",
+          "sha256": "a7c29185b875ca1db48afb9fd331022ec7cbdb1fa3e68989212210a284004ed1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8bf1f1328e48b09f8689cc60e4e48d04de148be3c1f6dd1d4c1acd19648ea99b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176143920327259,
+          "checkedAt": "2026-12-17T20:08:13.008Z",
+          "recordingId": "apple_music:1672080755",
+          "artist": "Artificial Intelligence",
+          "song": "Eastern Surprise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2b/18/ef/2b18ef9a-6142-5ec7-a68d-13771fc56db0/mzaf_17232867377439520436.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1bb5a64601107ff64e214a1ea4b96d3a14263d3fe78383619bce73c210eddf9a"
         }
       }
     }

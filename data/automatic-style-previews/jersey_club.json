@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "jersey_club",
-  "checkedAt": "2026-12-15T01:02:53.720Z",
+  "checkedAt": "2026-12-17T20:09:49.123Z",
   "records": [
     {
       "row": {
@@ -1024,6 +1024,446 @@
           "extraPlayCalls": 0,
           "receiptSha256": "ceaaa546d4a069f897f6f3f92c192ba7912daa00fd42b8dae79283f4738fd593",
           "approvedInputRecordSha256": "f6aed0a1694da6ac260c923e959e3ebaa47a8e65505b91a509d596a88a7ada34"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "svntana archive",
+        "song": "These Chicks (Jersey Club)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/bd/45/39bd45ba-b670-d206-8597-b2607ce01e48/mzaf_5668435953826726876.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/31/ae/2731ae5b-c7fb-c54d-ebf6-f6be5dcad565/198091585503_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-10-27",
+        "duration_sec": "145.718",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/these-chicks-jersey-club/1801968051?i=1801968053&uo=4",
+        "source_url": "https://music.apple.com/us/album/these-chicks-jersey-club/1801968051?i=1801968053&uo=4",
+        "recording_id": "apple_music:1801968053",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "svntana archive",
+        "song": "These Chicks (Jersey Club)",
+        "recordingUrl": "https://music.apple.com/us/album/these-chicks-jersey-club/1801968051?i=1801968053&uo=4",
+        "recordingId": "apple_music:1801968053",
+        "provider": "apple_music",
+        "appleTrackId": "1801968053",
+        "releaseTitle": "These Chicks (Jersey Club) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/bd/45/39bd45ba-b670-d206-8597-b2607ce01e48/mzaf_5668435953826726876.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/these-chicks-jersey-club/1801968051?i=1801968053&uo=4",
+        "evidenceLabel": "Apple Music · These Chicks (Jersey Club) · Dance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1801968051",
+        "appleArtistId": "1663096349",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/these-chicks-jersey-club/1801968051",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "svntana archive"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:27.955Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/bd/45/39bd45ba-b670-d206-8597-b2607ce01e48/mzaf_5668435953826726876.plus.aac.p.m4a",
+          "sha256": "ad065c57fe07b2de13a353267e9046472e6ee6d887a23fba0ee9d75a02c6630c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0937b5be0df18ef916b5e42fdebe04fb2fa0759853c8e77ec1dcabcdc6f716fe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.17198622866613,
+          "checkedAt": "2026-12-17T20:07:27.955Z",
+          "recordingId": "apple_music:1801968053",
+          "artist": "svntana archive",
+          "song": "These Chicks (Jersey Club)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/bd/45/39bd45ba-b670-d206-8597-b2607ce01e48/mzaf_5668435953826726876.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aae68d2674a79441b3e43084477444341544d005d6853cb6c80d83fb2b3673a1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Heavo.",
+        "song": "needy x kicking flavors (Jerseyclub)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/34/bb/e734bba1-b28f-01a8-6990-0f037023ac80/mzaf_815900556948293133.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/86/9b/81869bed-68cb-d217-b58b-d411006222b8/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-04-01",
+        "duration_sec": "131.25",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/needy-x-kicking-flavors-jerseyclub/1891656575",
+        "source_url": "https://music.apple.com/us/album/needy-x-kicking-flavors-jerseyclub/1891656575?i=6761823895&uo=4",
+        "recording_id": "apple_music:6761823895",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Heavo.",
+        "song": "needy x kicking flavors (Jerseyclub)",
+        "recordingUrl": "https://music.apple.com/us/album/needy-x-kicking-flavors-jerseyclub/1891656575?i=6761823895&uo=4",
+        "recordingId": "apple_music:6761823895",
+        "provider": "apple_music",
+        "appleTrackId": "6761823895",
+        "releaseTitle": "needy x kicking flavors (Jersey club) - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/34/bb/e734bba1-b28f-01a8-6990-0f037023ac80/mzaf_815900556948293133.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/needy-x-kicking-flavors-jerseyclub/1891656575",
+        "evidenceLabel": "Apple Music · needy x kicking flavors (Jersey club) - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1891656575",
+        "appleArtistId": "1295016911",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/needy-x-kicking-flavors-jerseyclub/1891656575",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Heavo."
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:38.511Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/34/bb/e734bba1-b28f-01a8-6990-0f037023ac80/mzaf_815900556948293133.plus.aac.p.m4a",
+          "sha256": "15d9e6869b863a6975593ebc2d60cb7b75fe0ab42cac6014b630260937700ba9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cb00f6f0a1b24e6474de597b3dbf6272defce5a239f17b4a3737506e5552ac02",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1414277009995573,
+          "checkedAt": "2026-12-17T20:08:38.511Z",
+          "recordingId": "apple_music:6761823895",
+          "artist": "Heavo.",
+          "song": "needy x kicking flavors (Jerseyclub)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/34/bb/e734bba1-b28f-01a8-6990-0f037023ac80/mzaf_815900556948293133.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "58ffd9949096837a6decd1f9406c567a25e73be9c2af80a171fb167975ab449b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "DJ J NICE",
+        "song": "STILL IN LOVE X JERSEY CLUB",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/e3/a6/2ae3a6ad-48d6-8787-8525-537a8a53b575/mzaf_9914076106685917332.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/43/b2/ca43b2e0-4332-cc67-61c9-308836f85b16/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-25",
+        "duration_sec": "144.652",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/still-in-love-x-jersey-club/6773105352",
+        "source_url": "https://music.apple.com/us/album/still-in-love-x-jersey-club/6773105352?i=6773105353&uo=4",
+        "recording_id": "apple_music:6773105353",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "DJ J NICE",
+        "song": "STILL IN LOVE X JERSEY CLUB",
+        "recordingUrl": "https://music.apple.com/us/album/still-in-love-x-jersey-club/6773105352?i=6773105353&uo=4",
+        "recordingId": "apple_music:6773105353",
+        "provider": "apple_music",
+        "appleTrackId": "6773105353",
+        "releaseTitle": "STILL IN LOVE X JERSEY CLUB - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/e3/a6/2ae3a6ad-48d6-8787-8525-537a8a53b575/mzaf_9914076106685917332.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/still-in-love-x-jersey-club/6773105352",
+        "evidenceLabel": "Apple Music · STILL IN LOVE X JERSEY CLUB - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6773105352",
+        "appleArtistId": "1847115987",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/still-in-love-x-jersey-club/6773105352",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ J NICE"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:07.752Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/e3/a6/2ae3a6ad-48d6-8787-8525-537a8a53b575/mzaf_9914076106685917332.plus.aac.p.m4a",
+          "sha256": "c124d0ae0fe5de565c441df70b62bac3a1dea64babc8286661b8d0e9faac38f1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9b97547380cccb736211716751803971973a3f5b8cc5d15b8f6a7ecccdb4aedb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.155357160003776,
+          "checkedAt": "2026-12-17T20:09:07.752Z",
+          "recordingId": "apple_music:6773105353",
+          "artist": "DJ J NICE",
+          "song": "STILL IN LOVE X JERSEY CLUB",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/e3/a6/2ae3a6ad-48d6-8787-8525-537a8a53b575/mzaf_9914076106685917332.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0b5de4c99b0db6bdf249c0450e57afca296466c84498a8c91f6a41a8e7e8282a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "NovaX & Sevven",
+        "song": "No One Else - Synth/Jersey Club",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/1c/13/d21c13e1-dfb3-4caa-0a02-1f7c7f32c78c/mzaf_10313839522722073274.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/60/3e/0a603ef0-9a55-ece3-7f6b-3cf34df3614c/11110.jpg/600x600bb.jpg",
+        "release_date": "2026-05-28",
+        "duration_sec": "162.75",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/no-one-else-synth-jersey-club/6774213995",
+        "source_url": "https://music.apple.com/us/album/no-one-else-synth-jersey-club/6774213995?i=6774213997&uo=4",
+        "recording_id": "apple_music:6774213997",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "NovaX & Sevven",
+        "song": "No One Else - Synth/Jersey Club",
+        "recordingUrl": "https://music.apple.com/us/album/no-one-else-synth-jersey-club/6774213995?i=6774213997&uo=4",
+        "recordingId": "apple_music:6774213997",
+        "provider": "apple_music",
+        "appleTrackId": "6774213997",
+        "releaseTitle": "No One Else (Synth/Jersey Club) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/1c/13/d21c13e1-dfb3-4caa-0a02-1f7c7f32c78c/mzaf_10313839522722073274.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/no-one-else-synth-jersey-club/6774213995",
+        "evidenceLabel": "Apple Music · No One Else (Synth/Jersey Club) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6774213995",
+        "appleArtistId": "1788081265",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/no-one-else-synth-jersey-club/6774213995",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NovaX & Sevven"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:49.123Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/1c/13/d21c13e1-dfb3-4caa-0a02-1f7c7f32c78c/mzaf_10313839522722073274.plus.aac.p.m4a",
+          "sha256": "9057666803eca7fa0889b0a8a66b8d2885299236a3d7f28943ce3425f61f7903",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4fcb4e70806cfd9819646b482ce6b35d6705acf4c41ab3729cb04054375ddae3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1466223149992674,
+          "checkedAt": "2026-12-17T20:09:49.123Z",
+          "recordingId": "apple_music:6774213997",
+          "artist": "NovaX & Sevven",
+          "song": "No One Else - Synth/Jersey Club",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/1c/13/d21c13e1-dfb3-4caa-0a02-1f7c7f32c78c/mzaf_10313839522722073274.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a42f814b35046c4d9471b5cb5a5520186a2d52ddcb0c8b0bbd7bd4cf7d4470c2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jersey_club",
+        "artist": "Salako",
+        "song": "All That Matters #JerseyClub",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/4e/98/ab4e980c-b43b-70bd-b1e8-d1bceb0964b0/mzaf_13582466666237481865.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/68/1d/e7681d7e-4dbd-526c-5d44-01b078446315/9b70a037-b09c-435b-b44d-224fee90e32c.jpg/600x600bb.jpg",
+        "release_date": "2025-10-03",
+        "duration_sec": "134.178",
+        "artist_genre": "jersey club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/all-that-matters-jerseyclub/6801614874",
+        "source_url": "https://music.apple.com/us/album/all-that-matters-jerseyclub/6801614874?i=6801614878&uo=4",
+        "recording_id": "apple_music:6801614878",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jersey_club",
+        "artist": "Salako",
+        "song": "All That Matters #JerseyClub",
+        "recordingUrl": "https://music.apple.com/us/album/all-that-matters-jerseyclub/6801614874?i=6801614878&uo=4",
+        "recordingId": "apple_music:6801614878",
+        "provider": "apple_music",
+        "appleTrackId": "6801614878",
+        "releaseTitle": "All That Matters #JerseyClub - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/4e/98/ab4e980c-b43b-70bd-b1e8-d1bceb0964b0/mzaf_13582466666237481865.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/all-that-matters-jerseyclub/6801614874",
+        "evidenceLabel": "Apple Music · All That Matters #JerseyClub - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6801614874",
+        "appleArtistId": "1755697353",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/all-that-matters-jerseyclub/6801614874",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Salako"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:36.974Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/4e/98/ab4e980c-b43b-70bd-b1e8-d1bceb0964b0/mzaf_13582466666237481865.plus.aac.p.m4a",
+          "sha256": "3c3a95719e25056428546ae4d1daf2b9b2841c6964ba0bc20bae9a351403ed89",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2412558c62328474256a1301db631f1db3caee442d4d49b3fe386f4c01ef8d6c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.185857554997865,
+          "checkedAt": "2026-12-17T20:08:36.974Z",
+          "recordingId": "apple_music:6801614878",
+          "artist": "Salako",
+          "song": "All That Matters #JerseyClub",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/4e/98/ab4e980c-b43b-70bd-b1e8-d1bceb0964b0/mzaf_13582466666237481865.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8171c085f501ec9a255037bb6498dd25c2a9b55703b6e59be92ef5c715a94e39"
         }
       }
     }

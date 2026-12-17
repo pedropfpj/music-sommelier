@@ -73,7 +73,7 @@ async function main() {
   // than trusting a different checkout registry for hosted/commit evidence.
   const sourceRegistry = JSON.parse(execFileSync(process.execPath, ['-e', (await expectedBytes('web-genres.js')).toString() + ';process.stdout.write(JSON.stringify(module.exports));'], { maxBuffer: 1024 * 1024 }));
   const definitions = sourceRegistry.groups.flatMap(group => group.styles);
-  assert.equal(definitions.length, 24);
+  assert.equal(definitions.length, WEB_GENRE_STYLES.size);
   assert.deepEqual(definitions.map(style => style.id).sort(), [...WEB_GENRE_STYLES.keys()].sort(), 'Runner and expected registry style IDs agree');
   const manifest = JSON.parse(await expectedBytes('data/runtime-catalog-v1/manifest.json'));
   const catalogMode = 'supplement';

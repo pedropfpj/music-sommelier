@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "chillout",
-  "checkedAt": "2026-12-15T01:01:59.082Z",
+  "checkedAt": "2026-12-17T20:09:50.158Z",
   "records": [
     {
       "row": {
@@ -696,6 +696,622 @@
           "extraPlayCalls": 0,
           "receiptSha256": "10b8fb6aa5cc3524794a9ec654180fe09a982ff00f6edf73cd1b06189cc5eb9a",
           "approvedInputRecordSha256": "f1a2606e2f25b88609a49bc1081ed2656d3f47a2c15bace962d6b9d5ed23856a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Ivan Litvinov",
+        "song": "Chill",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e8/db/20/e8db20a7-a07f-54e8-29e8-17102ed5937c/mzaf_2808042424364904008.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/53/0c/f9/530cf9f4-b007-a5cb-b632-fbb81e104e9f/MAHADTS707.jpg/600x600bb.jpg",
+        "release_date": "2021-01-19",
+        "duration_sec": "255.46",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chill/1682796442",
+        "source_url": "https://music.apple.com/us/album/chill/1682796442?i=1682796453&uo=4",
+        "recording_id": "apple_music:1682796453",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Ivan Litvinov",
+        "song": "Chill",
+        "recordingUrl": "https://music.apple.com/us/album/chill/1682796442?i=1682796453&uo=4",
+        "recordingId": "apple_music:1682796453",
+        "provider": "apple_music",
+        "appleTrackId": "1682796453",
+        "releaseTitle": "Downtempo Chillout Lounge, Vol.15",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e8/db/20/e8db20a7-a07f-54e8-29e8-17102ed5937c/mzaf_2808042424364904008.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chill/1682796442",
+        "evidenceLabel": "Apple Music · Downtempo Chillout Lounge, Vol.15",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682796442",
+        "appleArtistId": "1485649783",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/us/album/chill/1682796442",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ivan Litvinov"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:50.158Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e8/db/20/e8db20a7-a07f-54e8-29e8-17102ed5937c/mzaf_2808042424364904008.plus.aac.p.m4a",
+          "sha256": "d7e1f6745d94b753d90b5f64212f8dff81d1b329eb3684c241adbb4352aed62b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7b0044222110fd56d47a59c8892ba8116619c142fbd485da1def70493fa34bce",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188729794336394,
+          "checkedAt": "2026-12-17T20:09:50.158Z",
+          "recordingId": "apple_music:1682796453",
+          "artist": "Ivan Litvinov",
+          "song": "Chill",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e8/db/20/e8db20a7-a07f-54e8-29e8-17102ed5937c/mzaf_2808042424364904008.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "03542b78ae40858c1309278ed0177835b2aef4d02c922dd992d159e1b46c791e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Azamayn",
+        "song": "Nomad",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8a/ce/dc/8acedca2-acc9-80eb-5975-9afc003ea06f/mzaf_15369949888376537869.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a7/89/7b/a7897bc9-411c-2900-7e73-4dd7ef677096/MAHADTS699.jpg/600x600bb.jpg",
+        "release_date": "2015-12-11",
+        "duration_sec": "169.588",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nomad/1682796807",
+        "source_url": "https://music.apple.com/us/album/nomad/1682796807?i=1682796813&uo=4",
+        "recording_id": "apple_music:1682796813",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Azamayn",
+        "song": "Nomad",
+        "recordingUrl": "https://music.apple.com/us/album/nomad/1682796807?i=1682796813&uo=4",
+        "recordingId": "apple_music:1682796813",
+        "provider": "apple_music",
+        "appleTrackId": "1682796813",
+        "releaseTitle": "Downtempo Chillout Lounge, Vol.07",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8a/ce/dc/8acedca2-acc9-80eb-5975-9afc003ea06f/mzaf_15369949888376537869.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nomad/1682796807",
+        "evidenceLabel": "Apple Music · Downtempo Chillout Lounge, Vol.07",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682796807",
+        "appleArtistId": "418717004",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/us/album/nomad/1682796807",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Azamayn"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:50.120Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8a/ce/dc/8acedca2-acc9-80eb-5975-9afc003ea06f/mzaf_15369949888376537869.plus.aac.p.m4a",
+          "sha256": "63a34c882ef85b1aedbd7081ceb2e419e6580d860ddce637118545e0195f6bca",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e385e6e5c8d998cf7c178cece33918c06979e8b50952bd6b5beec60d77afab89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193776071999573,
+          "checkedAt": "2026-12-17T20:08:50.120Z",
+          "recordingId": "apple_music:1682796813",
+          "artist": "Azamayn",
+          "song": "Nomad",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8a/ce/dc/8acedca2-acc9-80eb-5975-9afc003ea06f/mzaf_15369949888376537869.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c2950e33468847987902bce0c4758a88b17afc3e1df3eee4b9fffaba59bc7e15"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "SonicTank",
+        "song": "Epc",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e2/01/21/e201219b-d946-693d-cf50-111533b54a38/mzaf_442756024516514819.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a7/89/7b/a7897bc9-411c-2900-7e73-4dd7ef677096/MAHADTS699.jpg/600x600bb.jpg",
+        "release_date": "2016-03-01",
+        "duration_sec": "222.237",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/epc/1682796807",
+        "source_url": "https://music.apple.com/us/album/epc/1682796807?i=1682796814&uo=4",
+        "recording_id": "apple_music:1682796814",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "SonicTank",
+        "song": "Epc",
+        "recordingUrl": "https://music.apple.com/us/album/epc/1682796807?i=1682796814&uo=4",
+        "recordingId": "apple_music:1682796814",
+        "provider": "apple_music",
+        "appleTrackId": "1682796814",
+        "releaseTitle": "Downtempo Chillout Lounge, Vol.07",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e2/01/21/e201219b-d946-693d-cf50-111533b54a38/mzaf_442756024516514819.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/epc/1682796807",
+        "evidenceLabel": "Apple Music · Downtempo Chillout Lounge, Vol.07",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682796807",
+        "appleArtistId": "445234225",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/us/album/epc/1682796807",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SonicTank"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:11.009Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e2/01/21/e201219b-d946-693d-cf50-111533b54a38/mzaf_442756024516514819.plus.aac.p.m4a",
+          "sha256": "29c702399c102dd3287ff4b024b17c32734bc66eaacbba0440b52d96f3fd2068",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e385e6e5c8d998cf7c178cece33918c06979e8b50952bd6b5beec60d77afab89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.190527558999223,
+          "checkedAt": "2026-12-17T20:09:11.009Z",
+          "recordingId": "apple_music:1682796814",
+          "artist": "SonicTank",
+          "song": "Epc",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e2/01/21/e201219b-d946-693d-cf50-111533b54a38/mzaf_442756024516514819.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "be737f2bbe81fb0ace93adf7b0a80b3e420df3a2192f8c9afdd9d653cf15801e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Primaudiol",
+        "song": "Lfo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5d/df/0f/5ddf0f84-5ddc-3bb1-1aa8-d26f5f3fd16b/mzaf_5333535553124800494.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a7/89/7b/a7897bc9-411c-2900-7e73-4dd7ef677096/MAHADTS699.jpg/600x600bb.jpg",
+        "release_date": "2016-03-15",
+        "duration_sec": "223.467",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lfo/1682796807",
+        "source_url": "https://music.apple.com/us/album/lfo/1682796807?i=1682796815&uo=4",
+        "recording_id": "apple_music:1682796815",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Primaudiol",
+        "song": "Lfo",
+        "recordingUrl": "https://music.apple.com/us/album/lfo/1682796807?i=1682796815&uo=4",
+        "recordingId": "apple_music:1682796815",
+        "provider": "apple_music",
+        "appleTrackId": "1682796815",
+        "releaseTitle": "Downtempo Chillout Lounge, Vol.07",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5d/df/0f/5ddf0f84-5ddc-3bb1-1aa8-d26f5f3fd16b/mzaf_5333535553124800494.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lfo/1682796807",
+        "evidenceLabel": "Apple Music · Downtempo Chillout Lounge, Vol.07",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682796807",
+        "appleArtistId": "285190815",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/us/album/lfo/1682796807",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Primaudiol"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:20.991Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5d/df/0f/5ddf0f84-5ddc-3bb1-1aa8-d26f5f3fd16b/mzaf_5333535553124800494.plus.aac.p.m4a",
+          "sha256": "40ce9541e3ecd446708251ae38463e7dd4136f684936c73d46a7515036e31ca4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e385e6e5c8d998cf7c178cece33918c06979e8b50952bd6b5beec60d77afab89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.11692326433392,
+          "checkedAt": "2026-12-17T20:09:20.991Z",
+          "recordingId": "apple_music:1682796815",
+          "artist": "Primaudiol",
+          "song": "Lfo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5d/df/0f/5ddf0f84-5ddc-3bb1-1aa8-d26f5f3fd16b/mzaf_5333535553124800494.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ab6f0597e9031bdb71ba1028323705ba321e79f256992b41da3bea63dca6dbe7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Rogue State",
+        "song": "Casino",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/72/e9/79/72e97980-4f87-80f5-e723-396885213b91/mzaf_11359527726002512705.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a7/89/7b/a7897bc9-411c-2900-7e73-4dd7ef677096/MAHADTS699.jpg/600x600bb.jpg",
+        "release_date": "2016-03-15",
+        "duration_sec": "333.636",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/casino/1682796807",
+        "source_url": "https://music.apple.com/us/album/casino/1682796807?i=1682796819&uo=4",
+        "recording_id": "apple_music:1682796819",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Rogue State",
+        "song": "Casino",
+        "recordingUrl": "https://music.apple.com/us/album/casino/1682796807?i=1682796819&uo=4",
+        "recordingId": "apple_music:1682796819",
+        "provider": "apple_music",
+        "appleTrackId": "1682796819",
+        "releaseTitle": "Downtempo Chillout Lounge, Vol.07",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/72/e9/79/72e97980-4f87-80f5-e723-396885213b91/mzaf_11359527726002512705.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/casino/1682796807",
+        "evidenceLabel": "Apple Music · Downtempo Chillout Lounge, Vol.07",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682796807",
+        "appleArtistId": "210504499",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/us/album/casino/1682796807",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rogue State"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:33.708Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/72/e9/79/72e97980-4f87-80f5-e723-396885213b91/mzaf_11359527726002512705.plus.aac.p.m4a",
+          "sha256": "0c827ceebe16fea4e0c9c4470269d8d4904a6f61e896f527c4c8be14b468daea",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e385e6e5c8d998cf7c178cece33918c06979e8b50952bd6b5beec60d77afab89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1102239713316924,
+          "checkedAt": "2026-12-17T20:09:33.708Z",
+          "recordingId": "apple_music:1682796819",
+          "artist": "Rogue State",
+          "song": "Casino",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/72/e9/79/72e97980-4f87-80f5-e723-396885213b91/mzaf_11359527726002512705.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5f352e8d8f1ab74fec43bf6347225b915db85a00b152f8b163e488196b802a6b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Deep",
+        "song": "Faded",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/59/a2/b8/59a2b8ed-1272-77ed-a847-85a65426e8c1/mzaf_18376201762928480811.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a7/89/7b/a7897bc9-411c-2900-7e73-4dd7ef677096/MAHADTS699.jpg/600x600bb.jpg",
+        "release_date": "2015-04-15",
+        "duration_sec": "319.601",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/faded/1682796807",
+        "source_url": "https://music.apple.com/us/album/faded/1682796807?i=1682796824&uo=4",
+        "recording_id": "apple_music:1682796824",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Deep",
+        "song": "Faded",
+        "recordingUrl": "https://music.apple.com/us/album/faded/1682796807?i=1682796824&uo=4",
+        "recordingId": "apple_music:1682796824",
+        "provider": "apple_music",
+        "appleTrackId": "1682796824",
+        "releaseTitle": "Downtempo Chillout Lounge, Vol.07",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/59/a2/b8/59a2b8ed-1272-77ed-a847-85a65426e8c1/mzaf_18376201762928480811.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/faded/1682796807",
+        "evidenceLabel": "Apple Music · Downtempo Chillout Lounge, Vol.07",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1682796807",
+        "appleArtistId": "4338468",
+        "applePrimaryGenre": "Easy Listening",
+        "metadataUrl": "https://music.apple.com/us/album/faded/1682796807",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Deep"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:26.495Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/59/a2/b8/59a2b8ed-1272-77ed-a847-85a65426e8c1/mzaf_18376201762928480811.plus.aac.p.m4a",
+          "sha256": "9cc086987448cada25a004747c450373104afd5636e51d63a5b1853292a7ff08",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e385e6e5c8d998cf7c178cece33918c06979e8b50952bd6b5beec60d77afab89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1783463159961887,
+          "checkedAt": "2026-12-17T20:08:26.495Z",
+          "recordingId": "apple_music:1682796824",
+          "artist": "Deep",
+          "song": "Faded",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/59/a2/b8/59a2b8ed-1272-77ed-a847-85a65426e8c1/mzaf_18376201762928480811.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "876db0e7cb2bce2098a720d86b41718552391135330f47e9a92009fa49c29005"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chillout",
+        "artist": "Andreshamano",
+        "song": "Lamat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/62/71/ae627126-03cf-32a6-3e6b-2ec1b0f05f41/mzaf_17144264507596503926.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/a5/0e/b2/a50eb265-6c1b-0306-6ccf-3308926dbed9/4680960348839.jpg/600x600bb.jpg",
+        "release_date": "2014-05-08",
+        "duration_sec": "324.33",
+        "artist_genre": "chillout",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lamat/977408442",
+        "source_url": "https://music.apple.com/us/album/lamat/977408442?i=977408451&uo=4",
+        "recording_id": "apple_music:977408451",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chillout",
+        "artist": "Andreshamano",
+        "song": "Lamat",
+        "recordingUrl": "https://music.apple.com/us/album/lamat/977408442?i=977408451&uo=4",
+        "recordingId": "apple_music:977408451",
+        "provider": "apple_music",
+        "appleTrackId": "977408451",
+        "releaseTitle": "Chillout Therapy, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/62/71/ae627126-03cf-32a6-3e6b-2ec1b0f05f41/mzaf_17144264507596503926.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lamat/977408442",
+        "evidenceLabel": "Apple Music · Chillout Therapy, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "977408442",
+        "appleArtistId": "873524404",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/lamat/977408442",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andreshamano"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:41.596Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/62/71/ae627126-03cf-32a6-3e6b-2ec1b0f05f41/mzaf_17144264507596503926.plus.aac.p.m4a",
+          "sha256": "d2eb16039c8814583b525f06764f1acf8036b0a6b006440e7a3d1127dbbb40fa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8733b2ce3b2f66a9f92b2a9b265909690610915d9f2c62348b64002612edd0b3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1739379690051646,
+          "checkedAt": "2026-12-17T20:09:41.596Z",
+          "recordingId": "apple_music:977408451",
+          "artist": "Andreshamano",
+          "song": "Lamat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/62/71/ae627126-03cf-32a6-3e6b-2ec1b0f05f41/mzaf_17144264507596503926.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "36018ada5f19f4f8303a793f77aac1523ea257ae9974ae54a7cf028f23db379d"
         }
       }
     }

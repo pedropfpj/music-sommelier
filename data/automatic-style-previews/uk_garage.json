@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "uk_garage",
-  "checkedAt": "2026-12-15T01:09:38.872Z",
+  "checkedAt": "2026-12-17T20:08:22.819Z",
   "records": [
     {
       "row": {
@@ -720,6 +720,94 @@
           "extraPlayCalls": 0,
           "receiptSha256": "58a3e82c3410e6307b6ecf7d3e380c2a32da207e035f2f6cac732138198bc3ec",
           "approvedInputRecordSha256": "d3297418151b865ff324fa684826ed1f4ab84497427dcce460947801a9bca4d7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_garage",
+        "artist": "TQD",
+        "song": "Only One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/60/7b/b8607b2a-43cb-b0f6-cb1b-a1edba569d22/mzaf_13359111528278939228.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d4/d7/e0/d4d7e0e0-a4f1-6d8f-aa59-ae64a06c6a2f/5055199517933.png/600x600bb.jpg",
+        "release_date": "2017-03-17",
+        "duration_sec": "332.205",
+        "artist_genre": "uk garage",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/only-one/1202507302",
+        "source_url": "https://music.apple.com/us/album/only-one/1202507302?i=1202507449&uo=4",
+        "recording_id": "apple_music:1202507449",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_garage",
+        "artist": "TQD",
+        "song": "Only One",
+        "recordingUrl": "https://music.apple.com/us/album/only-one/1202507302?i=1202507449&uo=4",
+        "recordingId": "apple_music:1202507449",
+        "provider": "apple_music",
+        "appleTrackId": "1202507449",
+        "releaseTitle": "UKG",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/60/7b/b8607b2a-43cb-b0f6-cb1b-a1edba569d22/mzaf_13359111528278939228.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/only-one/1202507302",
+        "evidenceLabel": "Apple Music · UKG",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1202507302",
+        "appleArtistId": "1023368591",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/only-one/1202507302",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TQD"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:22.819Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/60/7b/b8607b2a-43cb-b0f6-cb1b-a1edba569d22/mzaf_13359111528278939228.plus.aac.p.m4a",
+          "sha256": "26a25e5207815a5bdcfb32c4a7951c475d20d3d96118dfa8e9d69ee4ef02823d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "726f76f09e2631df3d4cefffa5a40de26e7f7387f6db2fa2814a0fdfc9af4d16",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1439895333334755,
+          "checkedAt": "2026-12-17T20:08:22.819Z",
+          "recordingId": "apple_music:1202507449",
+          "artist": "TQD",
+          "song": "Only One",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/60/7b/b8607b2a-43cb-b0f6-cb1b-a1edba569d22/mzaf_13359111528278939228.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "74bd5b79f62a2323256a45023845064690c1948651099db1abcc651110d751af"
         }
       }
     }

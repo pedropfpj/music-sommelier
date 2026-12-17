@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "edm_trap",
-  "checkedAt": "2026-12-15T01:03:53.207Z",
+  "checkedAt": "2026-12-17T20:08:18.866Z",
   "records": [
     {
       "row": {
@@ -830,6 +830,94 @@
           "extraPlayCalls": 0,
           "receiptSha256": "612cd49dde34a3add6c3634cbe3e79a6abbdb980794b36e2d2ef599463aab122",
           "approvedInputRecordSha256": "598b9d597047acc1df06e13c1a18b28d74f2c94044e372e0d9741ce759ce1f69"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm_trap",
+        "artist": "Benoit Jego & Florent Duclos",
+        "song": "Waztrap",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/da/9d/4bda9d17-a231-103b-c7ea-9476ac80589c/mzaf_16138618460432759797.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/59/e0/a3/59e0a393-036a-e8b8-d6b8-8877510c9d55/191018259426.jpg/600x600bb.jpg",
+        "release_date": "2016-04-25",
+        "duration_sec": "145.145",
+        "artist_genre": "edm trap",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/waztrap/1220221991",
+        "source_url": "https://music.apple.com/us/album/waztrap/1220221991?i=1220222386&uo=4",
+        "recording_id": "apple_music:1220222386",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm_trap",
+        "artist": "Benoit Jego & Florent Duclos",
+        "song": "Waztrap",
+        "recordingUrl": "https://music.apple.com/us/album/waztrap/1220221991?i=1220222386&uo=4",
+        "recordingId": "apple_music:1220222386",
+        "provider": "apple_music",
+        "appleTrackId": "1220222386",
+        "releaseTitle": "EDM Trap",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/da/9d/4bda9d17-a231-103b-c7ea-9476ac80589c/mzaf_16138618460432759797.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/waztrap/1220221991",
+        "evidenceLabel": "Apple Music · EDM Trap",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1220221991",
+        "appleArtistId": "1068941635",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/waztrap/1220221991",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Benoit Jego & Florent Duclos"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:18.866Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/da/9d/4bda9d17-a231-103b-c7ea-9476ac80589c/mzaf_16138618460432759797.plus.aac.p.m4a",
+          "sha256": "ee0c3cab7166b2cbbccf6cfb5aa412b0f50c5672f33b19ef78014911318b0695",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fdcf6d4edc8e5d6ff59bf4c450ae6a45d2de0f74b7dec403701194015f78aec2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1483462183308433,
+          "checkedAt": "2026-12-17T20:08:18.866Z",
+          "recordingId": "apple_music:1220222386",
+          "artist": "Benoit Jego & Florent Duclos",
+          "song": "Waztrap",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/da/9d/4bda9d17-a231-103b-c7ea-9476ac80589c/mzaf_16138618460432759797.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "23c7775d3d71b7853b3d99c7b3abf29debb48406403475f224a9f7f6aeefd59a"
         }
       }
     }

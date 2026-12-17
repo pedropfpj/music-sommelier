@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "eurodance",
-  "checkedAt": "2026-12-15T00:59:45.604Z",
+  "checkedAt": "2026-12-17T20:08:14.550Z",
   "records": [
     {
       "row": {
@@ -910,6 +910,534 @@
           "extraPlayCalls": 0,
           "receiptSha256": "3cf45d8d188d466e77829344fe50e00ac87bffbc1a4d0f72e0c66feeae16ad13",
           "approvedInputRecordSha256": "3062a3f54409ff54e8849621963a0a62edccd9860f7dfeafca6e0a56e29191dc"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Fun Factory",
+        "song": "Celebration",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/09/d6/1c09d65d-19c5-28c7-8df2-49f94bd63fc5/mzaf_9357075455143219762.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/f5/aa/60f5aaa2-6346-d178-071b-50ff1e74bb07/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-08-03",
+        "duration_sec": "207.0",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/celebration/1135000524?i=1135001227&uo=4",
+        "recording_id": "apple_music:1135001227",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Fun Factory",
+        "song": "Celebration",
+        "recordingUrl": "https://music.apple.com/us/album/celebration/1135000524?i=1135001227&uo=4",
+        "recordingId": "apple_music:1135001227",
+        "provider": "apple_music",
+        "appleTrackId": "1135001227",
+        "releaseTitle": "Back to the Factory",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/09/d6/1c09d65d-19c5-28c7-8df2-49f94bd63fc5/mzaf_9357075455143219762.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Celebration",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1135000524",
+        "appleArtistId": "192627475",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/celebration/1135000524",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fun Factory"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:36.035Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/09/d6/1c09d65d-19c5-28c7-8df2-49f94bd63fc5/mzaf_9357075455143219762.plus.aac.p.m4a",
+          "sha256": "4432c29212bd929de2347b3e690fbf3cc8ab823d7513e5b691923c2062ec7c81",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.016984,
+            "pcmBytes": 5299092
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5bab4338721b2d297b20b85d8512d42df7c3e50e52261bc49a6373a93418142c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1560431086661622,
+          "checkedAt": "2026-12-17T20:06:36.035Z",
+          "recordingId": "apple_music:1135001227",
+          "artist": "Fun Factory",
+          "song": "Celebration",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/09/d6/1c09d65d-19c5-28c7-8df2-49f94bd63fc5/mzaf_9357075455143219762.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "55a95f0c480d2f3b74c1bd30e55231fb4c64fe3c834588461c7654264c331c34"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Captain Hollywood Project",
+        "song": "Only With You (Radio Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/d7/eb/d0d7eb0b-90e1-fb7a-5739-633f47c42dbf/mzaf_2937256433084896099.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/80/c3/1980c3be-6f1d-c8f4-b0c6-d4e653e50976/4250330528217.png/600x600bb.jpg",
+        "release_date": "1993-01-01",
+        "duration_sec": "234.093",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/only-with-you-radio-mix/1213337396?i=1213337442&uo=4",
+        "recording_id": "apple_music:1213337442",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Captain Hollywood Project",
+        "song": "Only With You (Radio Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/only-with-you-radio-mix/1213337396?i=1213337442&uo=4",
+        "recordingId": "apple_music:1213337442",
+        "provider": "apple_music",
+        "appleTrackId": "1213337442",
+        "releaseTitle": "Love Is Not Sex",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/d7/eb/d0d7eb0b-90e1-fb7a-5739-633f47c42dbf/mzaf_2937256433084896099.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Only With You (Radio Mix)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1213337396",
+        "appleArtistId": "299969443",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/only-with-you-radio-mix/1213337396",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Captain Hollywood Project"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:14.550Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/d7/eb/d0d7eb0b-90e1-fb7a-5739-633f47c42dbf/mzaf_2937256433084896099.plus.aac.p.m4a",
+          "sha256": "991645f33a44819528ddfd8a2fe5eb9eb2102016beb81aaa6314fd7d9491a1ce",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000726,
+            "pcmBytes": 5296224
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2fa596631b0305e816dc426008f6707a9390ed4a48e16dcaad100d96aa7a79ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1993507646622446,
+          "checkedAt": "2026-12-17T20:08:14.550Z",
+          "recordingId": "apple_music:1213337442",
+          "artist": "Captain Hollywood Project",
+          "song": "Only With You (Radio Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/d7/eb/d0d7eb0b-90e1-fb7a-5739-633f47c42dbf/mzaf_2937256433084896099.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9d6b60f6e5db458b406c2321398fa80c6c2e3458bb8153e2ce0c2cba19cc06fe"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Livin' Joy",
+        "song": "Dreamer",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/23/8b/bd238b77-ffff-c13b-99be-3b69fe1a2ec5/mzaf_5913583240242414861.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/9a/83/2d9a8351-ee0a-1d73-0a22-8804f91d5db6/00602567492511.rgb.jpg/600x600bb.jpg",
+        "release_date": "1996-11-01",
+        "duration_sec": "347.507",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/dreamer/1360080875?i=1360081511&uo=4",
+        "recording_id": "apple_music:1360081511",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Livin' Joy",
+        "song": "Dreamer",
+        "recordingUrl": "https://music.apple.com/us/album/dreamer/1360080875?i=1360081511&uo=4",
+        "recordingId": "apple_music:1360081511",
+        "provider": "apple_music",
+        "appleTrackId": "1360081511",
+        "releaseTitle": "Don’t Stop Movin’",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/23/8b/bd238b77-ffff-c13b-99be-3b69fe1a2ec5/mzaf_5913583240242414861.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Dreamer",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1360080875",
+        "appleArtistId": "163315321",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/dreamer/1360080875",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Livin' Joy"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:24.719Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/23/8b/bd238b77-ffff-c13b-99be-3b69fe1a2ec5/mzaf_5913583240242414861.plus.aac.p.m4a",
+          "sha256": "39a0441fb5f23691f2061f500367869b1a3ceb5bbb58327297ceb444d7c08bb8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "432095fd6eca515a70b43e333117181b357b8539a4e4c77042b3a9e42459b8ea",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.119299058665694,
+          "checkedAt": "2026-12-17T20:06:24.719Z",
+          "recordingId": "apple_music:1360081511",
+          "artist": "Livin' Joy",
+          "song": "Dreamer",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/23/8b/bd238b77-ffff-c13b-99be-3b69fe1a2ec5/mzaf_5913583240242414861.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5a2434231dfceb7677df1885fd26e5e5d6a28fb64141d0ca276712ea678b8651"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "DJ BoBo",
+        "song": "Everybody",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/d9/e9/e9d9e98d-fab1-7999-d00c-de76df1a5270/mzaf_9071567114227208819.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3d/4a/ee/3d4aeecc-fe59-7207-926d-76dd0b803ec0/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-01-01",
+        "duration_sec": "229.893",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/everybody/1438903093?i=1438903342&uo=4",
+        "recording_id": "apple_music:1438903342",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "DJ BoBo",
+        "song": "Everybody",
+        "recordingUrl": "https://music.apple.com/us/album/everybody/1438903093?i=1438903342&uo=4",
+        "recordingId": "apple_music:1438903342",
+        "provider": "apple_music",
+        "appleTrackId": "1438903342",
+        "releaseTitle": "Greatest Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/d9/e9/e9d9e98d-fab1-7999-d00c-de76df1a5270/mzaf_9071567114227208819.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Everybody",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1438903093",
+        "appleArtistId": "18936494",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/everybody/1438903093",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ BoBo"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:25.206Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/d9/e9/e9d9e98d-fab1-7999-d00c-de76df1a5270/mzaf_9071567114227208819.plus.aac.p.m4a",
+          "sha256": "e66d18dfcd4646606304c337cb015dec318f52401f18cb47bb42ee3b8e893ebb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6968636ee0e41334678e56168b73c1cb9a447f100652276b8d355c847afd9938",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1033671990000755,
+          "checkedAt": "2026-12-17T20:05:25.206Z",
+          "recordingId": "apple_music:1438903342",
+          "artist": "DJ BoBo",
+          "song": "Everybody",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/d9/e9/e9d9e98d-fab1-7999-d00c-de76df1a5270/mzaf_9071567114227208819.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9eb7bfab6e6ea88c88c0efc703a9d0f50016db85b6f55aba9956007d0aeda17f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Toy-Box",
+        "song": "Tarzan & Jane (Single Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/bb/0f/7cbb0f7b-1a11-474a-12aa-c632a5c5af3e/mzaf_2838825164988642770.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ac/e1/70/ace170d6-da7f-1176-c5dd-876f7808179a/mzi.tuapkbnv.jpg/600x600bb.jpg",
+        "release_date": "1998-11-12",
+        "duration_sec": "181.147",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/tarzan-jane-single-version/298617947?i=298617948&uo=4",
+        "recording_id": "apple_music:298617948",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Toy-Box",
+        "song": "Tarzan & Jane (Single Version)",
+        "recordingUrl": "https://music.apple.com/us/album/tarzan-jane-single-version/298617947?i=298617948&uo=4",
+        "recordingId": "apple_music:298617948",
+        "provider": "apple_music",
+        "appleTrackId": "298617948",
+        "releaseTitle": "Tarzan & Jane - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/bb/0f/7cbb0f7b-1a11-474a-12aa-c632a5c5af3e/mzaf_2838825164988642770.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Tarzan & Jane (Single Version)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "298617947",
+        "appleArtistId": "290286725",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/tarzan-jane-single-version/298617947",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Toy-Box"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:28.407Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/bb/0f/7cbb0f7b-1a11-474a-12aa-c632a5c5af3e/mzaf_2838825164988642770.plus.aac.p.m4a",
+          "sha256": "0052ffaa1585b960fdb9ef56ca96af1400417dc8b5638e5918f1f965c7e653bb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6b802eee34a5ee0eace2c8cc062df5a7aa0fbee6e4c4b3b68b3d3ad3ea04926c",
+          "width": 600,
+          "height": 458,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1225317506672985,
+          "checkedAt": "2026-12-17T20:05:28.407Z",
+          "recordingId": "apple_music:298617948",
+          "artist": "Toy-Box",
+          "song": "Tarzan & Jane (Single Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/bb/0f/7cbb0f7b-1a11-474a-12aa-c632a5c5af3e/mzaf_2838825164988642770.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6cef92fce1fad395966ff5604508752f12af51d6e6d6fa871a24e22f94e74bd4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "eurodance",
+        "artist": "Twenty 4 Seven",
+        "song": "Slave to the Music",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2e/54/60/2e546091-f5d4-ef28-76e5-36ed329dd2bf/mzaf_8768181189934467909.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/f6/fa/f6f6faa0-56c2-0ab5-a676-66ef8524dc98/8714221030358.png/600x600bb.jpg",
+        "release_date": "1993-01-01",
+        "duration_sec": "244.067",
+        "artist_genre": "eurodance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "source_url": "https://music.apple.com/us/album/slave-to-the-music/934416433?i=934416435&uo=4",
+        "recording_id": "apple_music:934416435",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "eurodance",
+        "artist": "Twenty 4 Seven",
+        "song": "Slave to the Music",
+        "recordingUrl": "https://music.apple.com/us/album/slave-to-the-music/934416433?i=934416435&uo=4",
+        "recordingId": "apple_music:934416435",
+        "provider": "apple_music",
+        "appleTrackId": "934416435",
+        "releaseTitle": "Slave to the Music",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2e/54/60/2e546091-f5d4-ef28-76e5-36ed329dd2bf/mzaf_8768181189934467909.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/eurodance-essentials/pl.ef846f2f0b4c4ea9a09dd5d849dca2b7",
+        "evidenceLabel": "Eurodance Essentials - Playlist - Apple Music · Slave to the Music",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "934416433",
+        "appleArtistId": "62471860",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/slave-to-the-music/934416433",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Twenty 4 Seven"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:19.991Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2e/54/60/2e546091-f5d4-ef28-76e5-36ed329dd2bf/mzaf_8768181189934467909.plus.aac.p.m4a",
+          "sha256": "6f5685ea041cc3d81c4807a3e4f026d2ee1ccb69cf746959a4933160e6efabbf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f1b141cbfce64a8b06d4357317a4656857f1fad804c6da2d269e8be6b058f69",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159339074997648,
+          "checkedAt": "2026-12-17T20:07:19.991Z",
+          "recordingId": "apple_music:934416435",
+          "artist": "Twenty 4 Seven",
+          "song": "Slave to the Music",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2e/54/60/2e546091-f5d4-ef28-76e5-36ed329dd2bf/mzaf_8768181189934467909.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "01f9b88f0dbff77a4f3b9c1feb89b38e9054a8f7ebf9a4b556900117cf3b0de6"
         }
       }
     }

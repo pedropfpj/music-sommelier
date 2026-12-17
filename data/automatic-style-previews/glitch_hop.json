@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "glitch_hop",
-  "checkedAt": "2026-12-15T01:03:06.388Z",
+  "checkedAt": "2026-12-17T20:08:01.801Z",
   "records": [
     {
       "row": {
@@ -1026,6 +1026,622 @@
           "extraPlayCalls": 0,
           "receiptSha256": "d72322154eb157d1e741a4e41f34166ca15a48d48b1d4e7157482d7b5f5e66b1",
           "approvedInputRecordSha256": "1377b54e6c2a8575c00db300da9cfa7ba74d9d568f5bdc9c04a6d9128509b023"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Griz",
+        "song": "I'm Home",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/0c/c2/89/0cc28923-6949-9d4b-b6d7-bdba3a227e44/mzaf_5003019115722618941.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/02/c5/ba/02c5bac5-059d-8654-9465-27d946586760/635133946729.jpg/600x600bb.jpg",
+        "release_date": "2010-01-01",
+        "duration_sec": "292.973",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/im-home/1290799605",
+        "source_url": "https://music.apple.com/us/album/im-home/1290799605?i=1290802436&uo=4",
+        "recording_id": "apple_music:1290802436",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Griz",
+        "song": "I'm Home",
+        "recordingUrl": "https://music.apple.com/us/album/im-home/1290799605?i=1290802436&uo=4",
+        "recordingId": "apple_music:1290802436",
+        "provider": "apple_music",
+        "appleTrackId": "1290802436",
+        "releaseTitle": "15 Years of Muti: Glitch Hop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/0c/c2/89/0cc28923-6949-9d4b-b6d7-bdba3a227e44/mzaf_5003019115722618941.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/im-home/1290799605",
+        "evidenceLabel": "Apple Music · 15 Years of Muti: Glitch Hop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1290799605",
+        "appleArtistId": "391028806",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/im-home/1290799605",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Griz"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:37.694Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/0c/c2/89/0cc28923-6949-9d4b-b6d7-bdba3a227e44/mzaf_5003019115722618941.plus.aac.p.m4a",
+          "sha256": "74d9cf1ee24b0a4ac5643ffb68090c78f816d059df70402f496386f359f92f0b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4aca80b44be61145ed866a3ff2e1bdf545e88c6329d2a78157298eea8b6c03da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1088674003295655,
+          "checkedAt": "2026-12-17T20:04:37.694Z",
+          "recordingId": "apple_music:1290802436",
+          "artist": "Griz",
+          "song": "I'm Home",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/0c/c2/89/0cc28923-6949-9d4b-b6d7-bdba3a227e44/mzaf_5003019115722618941.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae5daf3f915357cc05dcf946850295a3af71ba123869dc6bc8058add3e22ddb7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Subvert & Excision",
+        "song": "Dirt Nap",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e2/6a/5d/e26a5dec-9cee-dad4-2c8c-15a0758a21aa/mzaf_8931516739032672167.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/02/c5/ba/02c5bac5-059d-8654-9465-27d946586760/635133946729.jpg/600x600bb.jpg",
+        "release_date": "2008-09-29",
+        "duration_sec": "347.04",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dirt-nap/1290799605",
+        "source_url": "https://music.apple.com/us/album/dirt-nap/1290799605?i=1290804285&uo=4",
+        "recording_id": "apple_music:1290804285",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Subvert & Excision",
+        "song": "Dirt Nap",
+        "recordingUrl": "https://music.apple.com/us/album/dirt-nap/1290799605?i=1290804285&uo=4",
+        "recordingId": "apple_music:1290804285",
+        "provider": "apple_music",
+        "appleTrackId": "1290804285",
+        "releaseTitle": "15 Years of Muti: Glitch Hop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e2/6a/5d/e26a5dec-9cee-dad4-2c8c-15a0758a21aa/mzaf_8931516739032672167.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dirt-nap/1290799605",
+        "evidenceLabel": "Apple Music · 15 Years of Muti: Glitch Hop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1290799605",
+        "appleArtistId": "1290801583",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dirt-nap/1290799605",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Subvert & Excision"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:53.752Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e2/6a/5d/e26a5dec-9cee-dad4-2c8c-15a0758a21aa/mzaf_8931516739032672167.plus.aac.p.m4a",
+          "sha256": "399ddfa52c93081196e87495b29d4456bc26a0ede98d5c2b644a0272e44dedea",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4aca80b44be61145ed866a3ff2e1bdf545e88c6329d2a78157298eea8b6c03da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1445147260029906,
+          "checkedAt": "2026-12-17T20:07:53.752Z",
+          "recordingId": "apple_music:1290804285",
+          "artist": "Subvert & Excision",
+          "song": "Dirt Nap",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/e2/6a/5d/e26a5dec-9cee-dad4-2c8c-15a0758a21aa/mzaf_8931516739032672167.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "935639148f3e8777e8166169e351b3f855ab56c047b3345e944c4910e05c256a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Ill-Esha & Dewey DB",
+        "song": "H.A.A.R.P.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/55/a1/4f/55a14f13-d1ab-616a-5b1e-5fdb232fbb48/mzaf_2246289300974691682.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/02/c5/ba/02c5bac5-059d-8654-9465-27d946586760/635133946729.jpg/600x600bb.jpg",
+        "release_date": "2009-11-26",
+        "duration_sec": "364.093",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/h-a-a-r-p/1290799605",
+        "source_url": "https://music.apple.com/us/album/h-a-a-r-p/1290799605?i=1290805530&uo=4",
+        "recording_id": "apple_music:1290805530",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Ill-Esha & Dewey DB",
+        "song": "H.A.A.R.P.",
+        "recordingUrl": "https://music.apple.com/us/album/h-a-a-r-p/1290799605?i=1290805530&uo=4",
+        "recordingId": "apple_music:1290805530",
+        "provider": "apple_music",
+        "appleTrackId": "1290805530",
+        "releaseTitle": "15 Years of Muti: Glitch Hop",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/55/a1/4f/55a14f13-d1ab-616a-5b1e-5fdb232fbb48/mzaf_2246289300974691682.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/h-a-a-r-p/1290799605",
+        "evidenceLabel": "Apple Music · 15 Years of Muti: Glitch Hop",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1290799605",
+        "appleArtistId": "6668773",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/h-a-a-r-p/1290799605",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ill-Esha & Dewey DB"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:01.295Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/55/a1/4f/55a14f13-d1ab-616a-5b1e-5fdb232fbb48/mzaf_2246289300974691682.plus.aac.p.m4a",
+          "sha256": "154bcf5998f285b3b97a30adc6342ff7a3c273bc8ae5906b68d64f32f0b46bd9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4aca80b44be61145ed866a3ff2e1bdf545e88c6329d2a78157298eea8b6c03da",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188389619995734,
+          "checkedAt": "2026-12-17T20:08:01.295Z",
+          "recordingId": "apple_music:1290805530",
+          "artist": "Ill-Esha & Dewey DB",
+          "song": "H.A.A.R.P.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/55/a1/4f/55a14f13-d1ab-616a-5b1e-5fdb232fbb48/mzaf_2246289300974691682.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "43b444c5fb78bd242aeb0493c5ddcdaeb5c269c4ea9da3a11a2ac002599f0749"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Jay Jacob & Soulfix",
+        "song": "In the Air 2012 (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ee/41/8e/ee418e76-d10b-4108-6ece-871e597e5792/mzaf_3698546276148720313.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/d7/48/36/d748366c-1954-c7df-2173-4b42cc4b8cb5/STUDIGI114.jpg/600x600bb.jpg",
+        "release_date": "2012-12-03",
+        "duration_sec": "344.774",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-the-air-2012-original-mix/615265094",
+        "source_url": "https://music.apple.com/us/album/in-the-air-2012-original-mix/615265094?i=615265376&uo=4",
+        "recording_id": "apple_music:615265376",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Jay Jacob & Soulfix",
+        "song": "In the Air 2012 (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/in-the-air-2012-original-mix/615265094?i=615265376&uo=4",
+        "recordingId": "apple_music:615265376",
+        "provider": "apple_music",
+        "appleTrackId": "615265376",
+        "releaseTitle": "Straight Up Glitch Hop! Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ee/41/8e/ee418e76-d10b-4108-6ece-871e597e5792/mzaf_3698546276148720313.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-the-air-2012-original-mix/615265094",
+        "evidenceLabel": "Apple Music · Straight Up Glitch Hop! Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "615265094",
+        "appleArtistId": "453469661",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/in-the-air-2012-original-mix/615265094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jay Jacob & Soulfix"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:01.801Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ee/41/8e/ee418e76-d10b-4108-6ece-871e597e5792/mzaf_3698546276148720313.plus.aac.p.m4a",
+          "sha256": "afd2c806005f7c4e955f4fffacf4855463aa455c82bb2f60774ff9d1182a5a1e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2dd9032dac863a842d54e64351cc68a3b7087b0cfbf4eab02d904e5e6aaf6896",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.17568144133467,
+          "checkedAt": "2026-12-17T20:08:01.801Z",
+          "recordingId": "apple_music:615265376",
+          "artist": "Jay Jacob & Soulfix",
+          "song": "In the Air 2012 (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ee/41/8e/ee418e76-d10b-4108-6ece-871e597e5792/mzaf_3698546276148720313.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5cf81c48522ecd885bbf0c2924b109028023aa271e625eeac05eca568c4bc78a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Doctor Werewolf",
+        "song": "Lasercat Rocket Attack (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/73/0c/57730c32-1a20-f2a2-7b99-d1da32466c06/mzaf_5485437190556162114.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/d7/48/36/d748366c-1954-c7df-2173-4b42cc4b8cb5/STUDIGI114.jpg/600x600bb.jpg",
+        "release_date": "2012-07-30",
+        "duration_sec": "267.591",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lasercat-rocket-attack-original-mix/615265094",
+        "source_url": "https://music.apple.com/us/album/lasercat-rocket-attack-original-mix/615265094?i=615265379&uo=4",
+        "recording_id": "apple_music:615265379",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Doctor Werewolf",
+        "song": "Lasercat Rocket Attack (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/lasercat-rocket-attack-original-mix/615265094?i=615265379&uo=4",
+        "recordingId": "apple_music:615265379",
+        "provider": "apple_music",
+        "appleTrackId": "615265379",
+        "releaseTitle": "Straight Up Glitch Hop! Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/73/0c/57730c32-1a20-f2a2-7b99-d1da32466c06/mzaf_5485437190556162114.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lasercat-rocket-attack-original-mix/615265094",
+        "evidenceLabel": "Apple Music · Straight Up Glitch Hop! Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "615265094",
+        "appleArtistId": "418228750",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lasercat-rocket-attack-original-mix/615265094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Doctor Werewolf"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:36.530Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/73/0c/57730c32-1a20-f2a2-7b99-d1da32466c06/mzaf_5485437190556162114.plus.aac.p.m4a",
+          "sha256": "efa50af49ff0b14774006d44b22a72861f2b394c85f1664fda9d401a68f351d2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2dd9032dac863a842d54e64351cc68a3b7087b0cfbf4eab02d904e5e6aaf6896",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.199208200333645,
+          "checkedAt": "2026-12-17T20:07:36.530Z",
+          "recordingId": "apple_music:615265379",
+          "artist": "Doctor Werewolf",
+          "song": "Lasercat Rocket Attack (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/73/0c/57730c32-1a20-f2a2-7b99-d1da32466c06/mzaf_5485437190556162114.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ed0d069fca01dc827a561e34479e09ee98d64797ce7942d5b96d65c28d5820c9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "Defunk",
+        "song": "Absinthe In My Coffee (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/98/ba/e598badc-ada3-4d7c-57a5-d78139684ec6/mzaf_3390426889282018221.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/d7/48/36/d748366c-1954-c7df-2173-4b42cc4b8cb5/STUDIGI114.jpg/600x600bb.jpg",
+        "release_date": "2012-12-31",
+        "duration_sec": "240.0",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/absinthe-in-my-coffee-original-mix/615265094",
+        "source_url": "https://music.apple.com/us/album/absinthe-in-my-coffee-original-mix/615265094?i=615265399&uo=4",
+        "recording_id": "apple_music:615265399",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "Defunk",
+        "song": "Absinthe In My Coffee (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/absinthe-in-my-coffee-original-mix/615265094?i=615265399&uo=4",
+        "recordingId": "apple_music:615265399",
+        "provider": "apple_music",
+        "appleTrackId": "615265399",
+        "releaseTitle": "Straight Up Glitch Hop! Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/98/ba/e598badc-ada3-4d7c-57a5-d78139684ec6/mzaf_3390426889282018221.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/absinthe-in-my-coffee-original-mix/615265094",
+        "evidenceLabel": "Apple Music · Straight Up Glitch Hop! Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "615265094",
+        "appleArtistId": "297589885",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/absinthe-in-my-coffee-original-mix/615265094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Defunk"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:13.001Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/98/ba/e598badc-ada3-4d7c-57a5-d78139684ec6/mzaf_3390426889282018221.plus.aac.p.m4a",
+          "sha256": "2e36e3505ae44cc9f29d3c965cf58132ff83a80b13682e792922e927cc488f5f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2dd9032dac863a842d54e64351cc68a3b7087b0cfbf4eab02d904e5e6aaf6896",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1694158936650223,
+          "checkedAt": "2026-12-17T20:05:13.001Z",
+          "recordingId": "apple_music:615265399",
+          "artist": "Defunk",
+          "song": "Absinthe In My Coffee (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/98/ba/e598badc-ada3-4d7c-57a5-d78139684ec6/mzaf_3390426889282018221.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0f1a894efc2a052d15ee570027bd2d9e807cbfdde6a9d795959fae7c70beb521"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "glitch_hop",
+        "artist": "electrophile",
+        "song": "Jazz & Groove (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/84/c7/59/84c7593c-a36f-56d6-4754-180bc1d592f0/mzaf_13121580457899908871.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/d7/48/36/d748366c-1954-c7df-2173-4b42cc4b8cb5/STUDIGI114.jpg/600x600bb.jpg",
+        "release_date": "2012-08-31",
+        "duration_sec": "218.427",
+        "artist_genre": "glitch hop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jazz-groove-original-mix/615265094",
+        "source_url": "https://music.apple.com/us/album/jazz-groove-original-mix/615265094?i=615265402&uo=4",
+        "recording_id": "apple_music:615265402",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "glitch_hop",
+        "artist": "electrophile",
+        "song": "Jazz & Groove (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/jazz-groove-original-mix/615265094?i=615265402&uo=4",
+        "recordingId": "apple_music:615265402",
+        "provider": "apple_music",
+        "appleTrackId": "615265402",
+        "releaseTitle": "Straight Up Glitch Hop! Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/84/c7/59/84c7593c-a36f-56d6-4754-180bc1d592f0/mzaf_13121580457899908871.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jazz-groove-original-mix/615265094",
+        "evidenceLabel": "Apple Music · Straight Up Glitch Hop! Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "615265094",
+        "appleArtistId": "56653776",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/jazz-groove-original-mix/615265094",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "electrophile"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:05.050Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/84/c7/59/84c7593c-a36f-56d6-4754-180bc1d592f0/mzaf_13121580457899908871.plus.aac.p.m4a",
+          "sha256": "b9f31f2f6ad858d50ae76bae1c0d6f9bce6b21ddf8e7ff8f346ba2a1970881a0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2dd9032dac863a842d54e64351cc68a3b7087b0cfbf4eab02d904e5e6aaf6896",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176147908672382,
+          "checkedAt": "2026-12-17T20:07:05.050Z",
+          "recordingId": "apple_music:615265402",
+          "artist": "electrophile",
+          "song": "Jazz & Groove (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/84/c7/59/84c7593c-a36f-56d6-4754-180bc1d592f0/mzaf_13121580457899908871.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f9e3b00bb2477ac614c0444a00de134be5916835fe6ab221f1ec1f1d350972c5"
         }
       }
     }

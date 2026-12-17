@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "brostep",
-  "checkedAt": "2026-12-15T01:03:48.385Z",
+  "checkedAt": "2026-12-17T20:09:21.044Z",
   "records": [
     {
       "row": {
@@ -744,6 +744,622 @@
           "extraPlayCalls": 0,
           "receiptSha256": "8401706e28d88fb366295315b8114123ea6b57cb9f4cecc6761fd4a24838b93d",
           "approvedInputRecordSha256": "93afee335879d2ae574961d4fc0feed6fd03f2b84a4a6a8735281b0530837575"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "DubScape",
+        "song": "Smokin' Zone",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bd/0f/ff/bd0fffd8-ac12-f472-4290-88c7e919a8f6/mzaf_1762116827059003066.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8c/68/91/8c6891c8-9be7-8587-01e8-b88af48714ae/Skrillex_Bangarang_Scary_Monster_-_Ultra_BroStep_Brutal_Dubstep_Drops.jpg/600x600bb.jpg",
+        "release_date": "2020-03-30",
+        "duration_sec": "298.037",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/smokin-zone/1505724024",
+        "source_url": "https://music.apple.com/us/album/smokin-zone/1505724024?i=1505724031&uo=4",
+        "recording_id": "apple_music:1505724031",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "DubScape",
+        "song": "Smokin' Zone",
+        "recordingUrl": "https://music.apple.com/us/album/smokin-zone/1505724024?i=1505724031&uo=4",
+        "recordingId": "apple_music:1505724031",
+        "provider": "apple_music",
+        "appleTrackId": "1505724031",
+        "releaseTitle": "Ultra Brostep (Brutal Dubstep Drops)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bd/0f/ff/bd0fffd8-ac12-f472-4290-88c7e919a8f6/mzaf_1762116827059003066.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/smokin-zone/1505724024",
+        "evidenceLabel": "Apple Music · Ultra Brostep (Brutal Dubstep Drops)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1505724024",
+        "appleArtistId": "1505724034",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/smokin-zone/1505724024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DubScape"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:01.802Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bd/0f/ff/bd0fffd8-ac12-f472-4290-88c7e919a8f6/mzaf_1762116827059003066.plus.aac.p.m4a",
+          "sha256": "d35b98d9df16e0bfaa62577020fe469286d4e0f3fd84170035f06b1fa6530c9c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "148810add3bc8c522de79dba53fe59ca7e7f9e3fbffd46cc7593f1faa86cf700",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.116536618673525,
+          "checkedAt": "2026-12-17T20:09:01.802Z",
+          "recordingId": "apple_music:1505724031",
+          "artist": "DubScape",
+          "song": "Smokin' Zone",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/bd/0f/ff/bd0fffd8-ac12-f472-4290-88c7e919a8f6/mzaf_1762116827059003066.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fb9a9c6617000a7d92e8b5ddf77ec34d77774e7939aba2ed02135e1ced5348b0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Zeds Hedz",
+        "song": "Scribble",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/32/2e/03/322e0390-2834-3f59-4752-412bf153e574/mzaf_13066858385319345983.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8c/68/91/8c6891c8-9be7-8587-01e8-b88af48714ae/Skrillex_Bangarang_Scary_Monster_-_Ultra_BroStep_Brutal_Dubstep_Drops.jpg/600x600bb.jpg",
+        "release_date": "2020-03-30",
+        "duration_sec": "181.395",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scribble/1505724024",
+        "source_url": "https://music.apple.com/us/album/scribble/1505724024?i=1505724190&uo=4",
+        "recording_id": "apple_music:1505724190",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Zeds Hedz",
+        "song": "Scribble",
+        "recordingUrl": "https://music.apple.com/us/album/scribble/1505724024?i=1505724190&uo=4",
+        "recordingId": "apple_music:1505724190",
+        "provider": "apple_music",
+        "appleTrackId": "1505724190",
+        "releaseTitle": "Ultra Brostep (Brutal Dubstep Drops)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/32/2e/03/322e0390-2834-3f59-4752-412bf153e574/mzaf_13066858385319345983.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scribble/1505724024",
+        "evidenceLabel": "Apple Music · Ultra Brostep (Brutal Dubstep Drops)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1505724024",
+        "appleArtistId": "1505724191",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/scribble/1505724024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Zeds Hedz"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:10.733Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/32/2e/03/322e0390-2834-3f59-4752-412bf153e574/mzaf_13066858385319345983.plus.aac.p.m4a",
+          "sha256": "7f28dda778f50f492994106f22ac2b9be52859dfeab0584c8c354eca5d49ccaf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "148810add3bc8c522de79dba53fe59ca7e7f9e3fbffd46cc7593f1faa86cf700",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.179469120664063,
+          "checkedAt": "2026-12-17T20:09:10.733Z",
+          "recordingId": "apple_music:1505724190",
+          "artist": "Zeds Hedz",
+          "song": "Scribble",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/32/2e/03/322e0390-2834-3f59-4752-412bf153e574/mzaf_13066858385319345983.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1974e71472af45a22da4869c497c9b2fcbeee56119de2e3879513a25cdd2b98d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "MoDeck",
+        "song": "Creapy Day",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/f5/08/1f/f5081fca-ace3-075f-ba93-a7dda467b121/mzaf_1099854898235096738.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8c/68/91/8c6891c8-9be7-8587-01e8-b88af48714ae/Skrillex_Bangarang_Scary_Monster_-_Ultra_BroStep_Brutal_Dubstep_Drops.jpg/600x600bb.jpg",
+        "release_date": "2020-03-30",
+        "duration_sec": "183.966",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/creapy-day/1505724024",
+        "source_url": "https://music.apple.com/us/album/creapy-day/1505724024?i=1505724193&uo=4",
+        "recording_id": "apple_music:1505724193",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "MoDeck",
+        "song": "Creapy Day",
+        "recordingUrl": "https://music.apple.com/us/album/creapy-day/1505724024?i=1505724193&uo=4",
+        "recordingId": "apple_music:1505724193",
+        "provider": "apple_music",
+        "appleTrackId": "1505724193",
+        "releaseTitle": "Ultra Brostep (Brutal Dubstep Drops)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/f5/08/1f/f5081fca-ace3-075f-ba93-a7dda467b121/mzaf_1099854898235096738.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/creapy-day/1505724024",
+        "evidenceLabel": "Apple Music · Ultra Brostep (Brutal Dubstep Drops)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1505724024",
+        "appleArtistId": "1505724194",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/creapy-day/1505724024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MoDeck"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:42.832Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/f5/08/1f/f5081fca-ace3-075f-ba93-a7dda467b121/mzaf_1099854898235096738.plus.aac.p.m4a",
+          "sha256": "e27c61ac324e95b926c9848e791851fc9eef2af1111e611da0e81b7c0aa44dd8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "148810add3bc8c522de79dba53fe59ca7e7f9e3fbffd46cc7593f1faa86cf700",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1579436590034504,
+          "checkedAt": "2026-12-17T20:08:42.832Z",
+          "recordingId": "apple_music:1505724193",
+          "artist": "MoDeck",
+          "song": "Creapy Day",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/f5/08/1f/f5081fca-ace3-075f-ba93-a7dda467b121/mzaf_1099854898235096738.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4afbf9bbe2994fbd2dd610b8ff0accda3c7b3ffc5546dace535998d711a9ff85"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Beat'd",
+        "song": "Gotcha",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/1b/31/27/1b31279c-0bd3-56c9-520a-b9724d003528/mzaf_11548344199917173973.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8c/68/91/8c6891c8-9be7-8587-01e8-b88af48714ae/Skrillex_Bangarang_Scary_Monster_-_Ultra_BroStep_Brutal_Dubstep_Drops.jpg/600x600bb.jpg",
+        "release_date": "2020-03-30",
+        "duration_sec": "169.693",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gotcha/1505724024",
+        "source_url": "https://music.apple.com/us/album/gotcha/1505724024?i=1505724196&uo=4",
+        "recording_id": "apple_music:1505724196",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Beat'd",
+        "song": "Gotcha",
+        "recordingUrl": "https://music.apple.com/us/album/gotcha/1505724024?i=1505724196&uo=4",
+        "recordingId": "apple_music:1505724196",
+        "provider": "apple_music",
+        "appleTrackId": "1505724196",
+        "releaseTitle": "Ultra Brostep (Brutal Dubstep Drops)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/1b/31/27/1b31279c-0bd3-56c9-520a-b9724d003528/mzaf_11548344199917173973.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gotcha/1505724024",
+        "evidenceLabel": "Apple Music · Ultra Brostep (Brutal Dubstep Drops)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1505724024",
+        "appleArtistId": "1505724197",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/gotcha/1505724024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Beat'd"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:38.245Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/1b/31/27/1b31279c-0bd3-56c9-520a-b9724d003528/mzaf_11548344199917173973.plus.aac.p.m4a",
+          "sha256": "cd5f7fdb1aa47e261a1a3854ffaa34fed6cc55ef4a0d469553d530d249332df6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "148810add3bc8c522de79dba53fe59ca7e7f9e3fbffd46cc7593f1faa86cf700",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147721623337601,
+          "checkedAt": "2026-12-17T20:08:38.245Z",
+          "recordingId": "apple_music:1505724196",
+          "artist": "Beat'd",
+          "song": "Gotcha",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/1b/31/27/1b31279c-0bd3-56c9-520a-b9724d003528/mzaf_11548344199917173973.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "31687884dd66f714ce868a05e378eb27af2061d977ca6b528914c1e6e107810f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Bass Noize",
+        "song": "Cracks",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c6/9a/55/c69a550d-d783-0b98-346f-4ad77c1c81f0/mzaf_17633723576343072868.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8c/68/91/8c6891c8-9be7-8587-01e8-b88af48714ae/Skrillex_Bangarang_Scary_Monster_-_Ultra_BroStep_Brutal_Dubstep_Drops.jpg/600x600bb.jpg",
+        "release_date": "2020-03-30",
+        "duration_sec": "232.961",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cracks/1505724024",
+        "source_url": "https://music.apple.com/us/album/cracks/1505724024?i=1505724199&uo=4",
+        "recording_id": "apple_music:1505724199",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Bass Noize",
+        "song": "Cracks",
+        "recordingUrl": "https://music.apple.com/us/album/cracks/1505724024?i=1505724199&uo=4",
+        "recordingId": "apple_music:1505724199",
+        "provider": "apple_music",
+        "appleTrackId": "1505724199",
+        "releaseTitle": "Ultra Brostep (Brutal Dubstep Drops)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c6/9a/55/c69a550d-d783-0b98-346f-4ad77c1c81f0/mzaf_17633723576343072868.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cracks/1505724024",
+        "evidenceLabel": "Apple Music · Ultra Brostep (Brutal Dubstep Drops)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1505724024",
+        "appleArtistId": "525438235",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/cracks/1505724024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bass Noize"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:21.044Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c6/9a/55/c69a550d-d783-0b98-346f-4ad77c1c81f0/mzaf_17633723576343072868.plus.aac.p.m4a",
+          "sha256": "b75799dfc24642a3f32bc0bbb8ec37c447913262a9bcc02a3ae7d35e8af5fb0f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "148810add3bc8c522de79dba53fe59ca7e7f9e3fbffd46cc7593f1faa86cf700",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2265705699989526,
+          "checkedAt": "2026-12-17T20:09:21.044Z",
+          "recordingId": "apple_music:1505724199",
+          "artist": "Bass Noize",
+          "song": "Cracks",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c6/9a/55/c69a550d-d783-0b98-346f-4ad77c1c81f0/mzaf_17633723576343072868.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "622d4d3566d2d6bf2c88ef4ed4f665e385a2c0caeb1df077eebfade69947a169"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Xilenz",
+        "song": "Let Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c2/05/22/c2052210-373c-15cd-b940-9cc777c38a9a/mzaf_13391379005123799432.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8c/68/91/8c6891c8-9be7-8587-01e8-b88af48714ae/Skrillex_Bangarang_Scary_Monster_-_Ultra_BroStep_Brutal_Dubstep_Drops.jpg/600x600bb.jpg",
+        "release_date": "2020-03-30",
+        "duration_sec": "270.587",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/let-me/1505724024",
+        "source_url": "https://music.apple.com/us/album/let-me/1505724024?i=1505724209&uo=4",
+        "recording_id": "apple_music:1505724209",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Xilenz",
+        "song": "Let Me",
+        "recordingUrl": "https://music.apple.com/us/album/let-me/1505724024?i=1505724209&uo=4",
+        "recordingId": "apple_music:1505724209",
+        "provider": "apple_music",
+        "appleTrackId": "1505724209",
+        "releaseTitle": "Ultra Brostep (Brutal Dubstep Drops)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c2/05/22/c2052210-373c-15cd-b940-9cc777c38a9a/mzaf_13391379005123799432.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/let-me/1505724024",
+        "evidenceLabel": "Apple Music · Ultra Brostep (Brutal Dubstep Drops)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1505724024",
+        "appleArtistId": "1505724210",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/let-me/1505724024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Xilenz"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:41.120Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c2/05/22/c2052210-373c-15cd-b940-9cc777c38a9a/mzaf_13391379005123799432.plus.aac.p.m4a",
+          "sha256": "307fc9e27b896df27582ea74b3025461d47a10d0dedb31aac78fa8b0299ec6d1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "148810add3bc8c522de79dba53fe59ca7e7f9e3fbffd46cc7593f1faa86cf700",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.140475095668366,
+          "checkedAt": "2026-12-17T20:08:41.120Z",
+          "recordingId": "apple_music:1505724209",
+          "artist": "Xilenz",
+          "song": "Let Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/c2/05/22/c2052210-373c-15cd-b940-9cc777c38a9a/mzaf_13391379005123799432.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "10c949baa0257956532b92ed6d795c4392e80f1d488400bdf49c6ee3902ec2f9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brostep",
+        "artist": "Claw Kick",
+        "song": "Adrenaline",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/df/3c/56/df3c5631-a8ee-3e65-8772-fb7213a87442/mzaf_3958227018258905273.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8c/68/91/8c6891c8-9be7-8587-01e8-b88af48714ae/Skrillex_Bangarang_Scary_Monster_-_Ultra_BroStep_Brutal_Dubstep_Drops.jpg/600x600bb.jpg",
+        "release_date": "2020-03-30",
+        "duration_sec": "278.406",
+        "artist_genre": "brostep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/adrenaline/1505724024",
+        "source_url": "https://music.apple.com/us/album/adrenaline/1505724024?i=1505724215&uo=4",
+        "recording_id": "apple_music:1505724215",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brostep",
+        "artist": "Claw Kick",
+        "song": "Adrenaline",
+        "recordingUrl": "https://music.apple.com/us/album/adrenaline/1505724024?i=1505724215&uo=4",
+        "recordingId": "apple_music:1505724215",
+        "provider": "apple_music",
+        "appleTrackId": "1505724215",
+        "releaseTitle": "Ultra Brostep (Brutal Dubstep Drops)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/df/3c/56/df3c5631-a8ee-3e65-8772-fb7213a87442/mzaf_3958227018258905273.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/adrenaline/1505724024",
+        "evidenceLabel": "Apple Music · Ultra Brostep (Brutal Dubstep Drops)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1505724024",
+        "appleArtistId": "1505724216",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/adrenaline/1505724024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Claw Kick"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:12.225Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/df/3c/56/df3c5631-a8ee-3e65-8772-fb7213a87442/mzaf_3958227018258905273.plus.aac.p.m4a",
+          "sha256": "fe4c2c697a2571c03bc2a6af8d0bc52ae26e531c157cdc0c6c5baeb32228a966",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "148810add3bc8c522de79dba53fe59ca7e7f9e3fbffd46cc7593f1faa86cf700",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1433332266674388,
+          "checkedAt": "2026-12-17T20:09:12.225Z",
+          "recordingId": "apple_music:1505724215",
+          "artist": "Claw Kick",
+          "song": "Adrenaline",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/df/3c/56/df3c5631-a8ee-3e65-8772-fb7213a87442/mzaf_3958227018258905273.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df2676ac42a328edd19d0eba307f98e52bca30646d0bf6484bd4f89c301b2cf2"
         }
       }
     }

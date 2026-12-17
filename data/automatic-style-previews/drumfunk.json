@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "drumfunk",
-  "checkedAt": "2026-12-15T01:02:30.029Z",
+  "checkedAt": "2026-12-17T20:08:14.118Z",
   "records": [
     {
       "row": {
@@ -1028,6 +1028,270 @@
           "extraPlayCalls": 0,
           "receiptSha256": "3616ef8ecf90731736bc675ff522395b8e1bba87bef12f387e7e77a043c13c84",
           "approvedInputRecordSha256": "668f33a328a088884f8193e14286bdc4a21964d7cdbc0d90075d8d3d4ec59b85"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Decoder & Substance",
+        "song": "Heat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/b8/fe/62b8fea6-f85d-8128-75e1-cad6214e9bca/mzaf_515806727423420839.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/cc/03/69cc0369-517e-cded-0cb9-963c0b258c61/dj.dsywmafh.jpg/600x600bb.jpg",
+        "release_date": "2000-05-01",
+        "duration_sec": "495.617",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/heat/104777186",
+        "source_url": "https://music.apple.com/us/album/heat/104777186?i=104776280&uo=4",
+        "recording_id": "apple_music:104776280",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Decoder & Substance",
+        "song": "Heat",
+        "recordingUrl": "https://music.apple.com/us/album/heat/104777186?i=104776280&uo=4",
+        "recordingId": "apple_music:104776280",
+        "provider": "apple_music",
+        "appleTrackId": "104776280",
+        "releaseTitle": "Drumfunk Hooliganz II",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/b8/fe/62b8fea6-f85d-8128-75e1-cad6214e9bca/mzaf_515806727423420839.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/heat/104777186",
+        "evidenceLabel": "Apple Music · Drumfunk Hooliganz II",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "104777186",
+        "appleArtistId": "107478857",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/heat/104777186",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Decoder & Substance"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:56.622Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/b8/fe/62b8fea6-f85d-8128-75e1-cad6214e9bca/mzaf_515806727423420839.plus.aac.p.m4a",
+          "sha256": "d6b2ed641c9178dd9d66a63895490dae27a9c16d514bc7ebec5f5f95bac4274d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fefd30f4f085c60ad9c5b1fe76e09b02d75f565efb53b66ba027f3ccce15158b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.186233906333697,
+          "checkedAt": "2026-12-17T20:07:56.622Z",
+          "recordingId": "apple_music:104776280",
+          "artist": "Decoder & Substance",
+          "song": "Heat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/b8/fe/62b8fea6-f85d-8128-75e1-cad6214e9bca/mzaf_515806727423420839.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "33bf22e27b7011d1bcfa10f0926ee328f5c15ac909c6c81b42eee75f7e325f8d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "Tommy Knocker",
+        "song": "I Can Feel It",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/c2/29/51c2298e-af11-9122-738c-e12c4f0287b1/mzaf_14039167457141762826.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/cc/03/69cc0369-517e-cded-0cb9-963c0b258c61/dj.dsywmafh.jpg/600x600bb.jpg",
+        "release_date": "2000-05-01",
+        "duration_sec": "430.522",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/i-can-feel-it/104777186",
+        "source_url": "https://music.apple.com/us/album/i-can-feel-it/104777186?i=104776386&uo=4",
+        "recording_id": "apple_music:104776386",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "Tommy Knocker",
+        "song": "I Can Feel It",
+        "recordingUrl": "https://music.apple.com/us/album/i-can-feel-it/104777186?i=104776386&uo=4",
+        "recordingId": "apple_music:104776386",
+        "provider": "apple_music",
+        "appleTrackId": "104776386",
+        "releaseTitle": "Drumfunk Hooliganz II",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/c2/29/51c2298e-af11-9122-738c-e12c4f0287b1/mzaf_14039167457141762826.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/i-can-feel-it/104777186",
+        "evidenceLabel": "Apple Music · Drumfunk Hooliganz II",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "104777186",
+        "appleArtistId": "111092673",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/i-can-feel-it/104777186",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tommy Knocker"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:15.543Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/c2/29/51c2298e-af11-9122-738c-e12c4f0287b1/mzaf_14039167457141762826.plus.aac.p.m4a",
+          "sha256": "3d6cf05fdda9b96bd560866ed29b5bd67a42ed3937ec6f9869ba1af6a44753ec",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fefd30f4f085c60ad9c5b1fe76e09b02d75f565efb53b66ba027f3ccce15158b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.18590319933532,
+          "checkedAt": "2026-12-17T20:07:15.543Z",
+          "recordingId": "apple_music:104776386",
+          "artist": "Tommy Knocker",
+          "song": "I Can Feel It",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/c2/29/51c2298e-af11-9122-738c-e12c4f0287b1/mzaf_14039167457141762826.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "24c8a11f4b0f16f00d7f6b76eeb3860448c365ff5013ca3606e6f4b890149442"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumfunk",
+        "artist": "The Successful Criminals",
+        "song": "Diamond Ring",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/b1/6a/06b16a58-e708-eee5-3288-44e8add85b70/mzaf_6751688073072902862.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/cc/03/69cc0369-517e-cded-0cb9-963c0b258c61/dj.dsywmafh.jpg/600x600bb.jpg",
+        "release_date": "2000-05-01",
+        "duration_sec": "293.858",
+        "artist_genre": "drumfunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/diamond-ring/104777186",
+        "source_url": "https://music.apple.com/us/album/diamond-ring/104777186?i=104777126&uo=4",
+        "recording_id": "apple_music:104777126",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumfunk",
+        "artist": "The Successful Criminals",
+        "song": "Diamond Ring",
+        "recordingUrl": "https://music.apple.com/us/album/diamond-ring/104777186?i=104777126&uo=4",
+        "recordingId": "apple_music:104777126",
+        "provider": "apple_music",
+        "appleTrackId": "104777126",
+        "releaseTitle": "Drumfunk Hooliganz II",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/b1/6a/06b16a58-e708-eee5-3288-44e8add85b70/mzaf_6751688073072902862.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/diamond-ring/104777186",
+        "evidenceLabel": "Apple Music · Drumfunk Hooliganz II",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "104777186",
+        "appleArtistId": "107588368",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/diamond-ring/104777186",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Successful Criminals"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:14.118Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/b1/6a/06b16a58-e708-eee5-3288-44e8add85b70/mzaf_6751688073072902862.plus.aac.p.m4a",
+          "sha256": "03ca845b4938c23e1bb8edcbd8f5832422c8439ee91a8835407bdc1213b0449c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fefd30f4f085c60ad9c5b1fe76e09b02d75f565efb53b66ba027f3ccce15158b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.200410576337684,
+          "checkedAt": "2026-12-17T20:08:14.118Z",
+          "recordingId": "apple_music:104777126",
+          "artist": "The Successful Criminals",
+          "song": "Diamond Ring",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/b1/6a/06b16a58-e708-eee5-3288-44e8add85b70/mzaf_6751688073072902862.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6ec4b9f0a23ce5a6141eeb113a0c74b1578363c2d02cb46644852fb5a72c0c9e"
         }
       }
     }

@@ -821,12 +821,540 @@
           "approvedInputRecordSha256": "4b54ce749b752a0d799fc55c66df46929163752c5197cfda87f2399016e173f9"
         }
       }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Freestylers",
+        "song": "B-Boy Stance",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/ae/fa/c0aefa57-43c4-a898-a2bf-937349876dc8/mzaf_6415626409893979972.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/63/c4/62/63c4628f-2ea6-c5b4-a6ff-6980465c191f/5032698630356.jpg/600x600bb.jpg",
+        "release_date": "1998-07-14",
+        "duration_sec": "276.4",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "source_url": "https://music.apple.com/us/album/b-boy-stance/1145414999?i=1145415390&uo=4",
+        "recording_id": "apple_music:1145415390",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Freestylers",
+        "song": "B-Boy Stance",
+        "recordingUrl": "https://music.apple.com/us/album/b-boy-stance/1145414999?i=1145415390&uo=4",
+        "recordingId": "apple_music:1145415390",
+        "provider": "apple_music",
+        "appleTrackId": "1145415390",
+        "releaseTitle": "We Rock Hard",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/ae/fa/c0aefa57-43c4-a898-a2bf-937349876dc8/mzaf_6415626409893979972.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "evidenceLabel": "Big Beat Essentials - Playlist - Apple Music · B-Boy Stance",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1145414999",
+        "appleArtistId": "3295881",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/b-boy-stance/1145414999",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Freestylers"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:39.713Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/ae/fa/c0aefa57-43c4-a898-a2bf-937349876dc8/mzaf_6415626409893979972.plus.aac.p.m4a",
+          "sha256": "39f0a8d642e1c4ffdaf78631984428fa0f89ab160f2f67977580873315435a59",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2f4c570eed424e44ecaa5a9aeef48be0c4905e31d3fd7cc8d73ae1897113f005",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.100543014331434,
+          "checkedAt": "2026-12-17T20:06:39.713Z",
+          "recordingId": "apple_music:1145415390",
+          "artist": "Freestylers",
+          "song": "B-Boy Stance",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/ae/fa/c0aefa57-43c4-a898-a2bf-937349876dc8/mzaf_6415626409893979972.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c6fc0d1fbae2ae17c91909988c328aa8c4979c4eb7936f9d1398ac92fefd5453"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Fuselage",
+        "song": "Seize the Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/4c/20/d44c2009-f1db-de3e-a5c7-20a16bcbd413/mzaf_17892318890394296035.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6a/89/5d/6a895d8e-1cd9-cd74-627e-600f43e0f532/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-06-14",
+        "duration_sec": "289.494",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "source_url": "https://music.apple.com/us/album/seize-the-time/1383051605?i=1383051608&uo=4",
+        "recording_id": "apple_music:1383051608",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Fuselage",
+        "song": "Seize the Time",
+        "recordingUrl": "https://music.apple.com/us/album/seize-the-time/1383051605?i=1383051608&uo=4",
+        "recordingId": "apple_music:1383051608",
+        "provider": "apple_music",
+        "appleTrackId": "1383051608",
+        "releaseTitle": "Seize the Time - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/4c/20/d44c2009-f1db-de3e-a5c7-20a16bcbd413/mzaf_17892318890394296035.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "evidenceLabel": "Big Beat Essentials - Playlist - Apple Music · Seize the Time",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1383051605",
+        "appleArtistId": "274278660",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/seize-the-time/1383051605",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fuselage"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:46.804Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/4c/20/d44c2009-f1db-de3e-a5c7-20a16bcbd413/mzaf_17892318890394296035.plus.aac.p.m4a",
+          "sha256": "b2b1c7b225b788be7aa8cd10d64f651dbb6296cb44bc773ae5e1c9ac0cd1bdc4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a249c55403c86b9f696f02c507e8275daeef4ab215b859a4c2a4151cfbf1c284",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188436264663946,
+          "checkedAt": "2026-12-17T20:05:46.804Z",
+          "recordingId": "apple_music:1383051608",
+          "artist": "Fuselage",
+          "song": "Seize the Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/4c/20/d44c2009-f1db-de3e-a5c7-20a16bcbd413/mzaf_17892318890394296035.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fb95875e8d3904985929e80104d91a58f06521ef217384632fc1db240cda818f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Cut La Roc",
+        "song": "Post Punk Progression",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9b/d1/aa/9bd1aafd-9084-a7cc-b589-4952faaa449b/mzaf_4260619245589819184.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6b/eb/06/6beb066a-ddb1-ca27-37cf-26aa6a762ed6/5025425512230.jpg/600x600bb.jpg",
+        "release_date": "1996-06-01",
+        "duration_sec": "326.027",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "source_url": "https://music.apple.com/us/album/post-punk-progression/1435654668?i=1435654673&uo=4",
+        "recording_id": "apple_music:1435654673",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Cut La Roc",
+        "song": "Post Punk Progression",
+        "recordingUrl": "https://music.apple.com/us/album/post-punk-progression/1435654668?i=1435654673&uo=4",
+        "recordingId": "apple_music:1435654673",
+        "provider": "apple_music",
+        "appleTrackId": "1435654673",
+        "releaseTitle": "Mad Skills EP 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9b/d1/aa/9bd1aafd-9084-a7cc-b589-4952faaa449b/mzaf_4260619245589819184.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "evidenceLabel": "Big Beat Essentials - Playlist - Apple Music · Post Punk Progression",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1435654668",
+        "appleArtistId": "65639648",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/post-punk-progression/1435654668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cut La Roc"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:29.940Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9b/d1/aa/9bd1aafd-9084-a7cc-b589-4952faaa449b/mzaf_4260619245589819184.plus.aac.p.m4a",
+          "sha256": "b44f03ca366e3c68d8ada8aadf1beafa7bf091b8a33cc854fd15e6dce403a4ca",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bead9fdc1fe84756682b85e9bc81f58d5012cf54257b793d30dfe0e1b702089a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1459052149998135,
+          "checkedAt": "2026-12-17T20:06:29.940Z",
+          "recordingId": "apple_music:1435654673",
+          "artist": "Cut La Roc",
+          "song": "Post Punk Progression",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9b/d1/aa/9bd1aafd-9084-a7cc-b589-4952faaa449b/mzaf_4260619245589819184.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3e907340b8fb6a614d51d7ec64e9942f7a1e8a5ea375704730d70407140fa5a0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "David Holmes",
+        "song": "My Mate Paul",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/86/f0/7d86f02e-55c3-0942-d18b-fb364b296962/mzaf_2133452792546684494.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b3/80/75/b380756f-4e28-1e0f-0e9c-5207489e50ce/00731453910027.rgb.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "313.44",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "source_url": "https://music.apple.com/us/album/my-mate-paul/1444046403?i=1444046410&uo=4",
+        "recording_id": "apple_music:1444046410",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "David Holmes",
+        "song": "My Mate Paul",
+        "recordingUrl": "https://music.apple.com/us/album/my-mate-paul/1444046403?i=1444046410&uo=4",
+        "recordingId": "apple_music:1444046410",
+        "provider": "apple_music",
+        "appleTrackId": "1444046410",
+        "releaseTitle": "Let's Get Killed",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/86/f0/7d86f02e-55c3-0942-d18b-fb364b296962/mzaf_2133452792546684494.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "evidenceLabel": "Big Beat Essentials - Playlist - Apple Music · My Mate Paul",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444046403",
+        "appleArtistId": "315355",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/my-mate-paul/1444046403",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "David Holmes"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:59.194Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/86/f0/7d86f02e-55c3-0942-d18b-fb364b296962/mzaf_2133452792546684494.plus.aac.p.m4a",
+          "sha256": "8b7df797d4520a381b58054ae21943403af0f872de1128e430938ce2a0870738",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1c155c909f03e4ca298cd27fed686ec1d96fc16bda56b2c27881dc326b34b28d",
+          "width": 600,
+          "height": 593,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.191472937337686,
+          "checkedAt": "2026-12-17T20:06:59.194Z",
+          "recordingId": "apple_music:1444046410",
+          "artist": "David Holmes",
+          "song": "My Mate Paul",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/86/f0/7d86f02e-55c3-0942-d18b-fb364b296962/mzaf_2133452792546684494.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0cb6026332728c6c6cc1f5be566faae995c2a8b6ca956c49a815cc09b0ed5e67"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Audioweb",
+        "song": "Policeman Skank (The Story Of My Life)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/58/0a/a6580a87-1468-a3fa-2c6d-c2ced20bab1b/mzaf_7781375981173983038.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ce/9c/62/ce9c622c-14be-f472-26a3-b8a8da10f42b/00731453902121.rgb.jpg/600x600bb.jpg",
+        "release_date": "1998-01-01",
+        "duration_sec": "272.467",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "source_url": "https://music.apple.com/us/album/policeman-skank-the-story-of-my-life/1469551559?i=1469551563&uo=4",
+        "recording_id": "apple_music:1469551563",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Audioweb",
+        "song": "Policeman Skank (The Story Of My Life)",
+        "recordingUrl": "https://music.apple.com/us/album/policeman-skank-the-story-of-my-life/1469551559?i=1469551563&uo=4",
+        "recordingId": "apple_music:1469551563",
+        "provider": "apple_music",
+        "appleTrackId": "1469551563",
+        "releaseTitle": "Fireworks City",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/58/0a/a6580a87-1468-a3fa-2c6d-c2ced20bab1b/mzaf_7781375981173983038.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "evidenceLabel": "Big Beat Essentials - Playlist - Apple Music · Policeman Skank (The Story Of My Life)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1469551559",
+        "appleArtistId": "122006411",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/policeman-skank-the-story-of-my-life/1469551559",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Audioweb"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:48.235Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/58/0a/a6580a87-1468-a3fa-2c6d-c2ced20bab1b/mzaf_7781375981173983038.plus.aac.p.m4a",
+          "sha256": "81d468f81d7d9ae6fc2e5eabcc6da61bfbd0b934ab33eb7af84e5ec5a673b124",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "975b492fae41382ec4ce9218f1c4885f69916a869fd64d04663af4d194911979",
+          "width": 600,
+          "height": 595,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1878342069983363,
+          "checkedAt": "2026-12-17T20:05:48.235Z",
+          "recordingId": "apple_music:1469551563",
+          "artist": "Audioweb",
+          "song": "Policeman Skank (The Story Of My Life)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a6/58/0a/a6580a87-1468-a3fa-2c6d-c2ced20bab1b/mzaf_7781375981173983038.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4bf46bc86d1c2af3f6e275cb8011438f235f84bca5035d748027a61fee194834"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_beat",
+        "artist": "Lionrock",
+        "song": "Rude Boy Rock",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2c/c8/cc/2cc8ccaf-dac5-d1b8-1888-789cfdaa1982/mzaf_3033116349977500342.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4b/64/c2/4b64c214-0879-d0a2-9b11-6c4398ed14b9/743215610625.jpg/600x600bb.jpg",
+        "release_date": "1998-03-23",
+        "duration_sec": "288.467",
+        "artist_genre": "big beat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "source_url": "https://music.apple.com/us/album/rude-boy-rock/532846697?i=532846800&uo=4",
+        "recording_id": "apple_music:532846800",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_beat",
+        "artist": "Lionrock",
+        "song": "Rude Boy Rock",
+        "recordingUrl": "https://music.apple.com/us/album/rude-boy-rock/532846697?i=532846800&uo=4",
+        "recordingId": "apple_music:532846800",
+        "provider": "apple_music",
+        "appleTrackId": "532846800",
+        "releaseTitle": "Rude Boy Rock - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2c/c8/cc/2cc8ccaf-dac5-d1b8-1888-789cfdaa1982/mzaf_3033116349977500342.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-beat-essentials/pl.78e98b7f1ea842dc807bd646ab37083e",
+        "evidenceLabel": "Big Beat Essentials - Playlist - Apple Music · Rude Boy Rock",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "532846697",
+        "appleArtistId": "35419818",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/rude-boy-rock/532846697",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lionrock"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:45.565Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2c/c8/cc/2cc8ccaf-dac5-d1b8-1888-789cfdaa1982/mzaf_3033116349977500342.plus.aac.p.m4a",
+          "sha256": "d2505a220079e3f76ff2554b03873ad5d16b4863ea79fbad6491cd41afd28c14",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b3c4d6b0ae083a608969b7722463f33ff22f3f332e96d3a6c4c22bb9a66d29b6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1423602359962186,
+          "checkedAt": "2026-12-17T20:05:45.565Z",
+          "recordingId": "apple_music:532846800",
+          "artist": "Lionrock",
+          "song": "Rude Boy Rock",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2c/c8/cc/2cc8ccaf-dac5-d1b8-1888-789cfdaa1982/mzaf_3033116349977500342.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cae9ce84a88779065850d2b28af5f0bb4ff7659171b7c2b9f735a8aaceacfebd"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T00:59:52.304Z",
+  "checkedAt": "2026-12-17T20:06:59.194Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1442074227",

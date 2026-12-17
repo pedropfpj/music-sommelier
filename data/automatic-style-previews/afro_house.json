@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "afro_house",
-  "checkedAt": "2026-12-15T01:01:42.826Z",
+  "checkedAt": "2026-12-17T20:09:56.289Z",
   "records": [
     {
       "row": {
@@ -806,6 +806,622 @@
           "extraPlayCalls": 0,
           "receiptSha256": "f03650f2d9fa51148534879b54989bd4434821308c648c83a178b5afe6242e02",
           "approvedInputRecordSha256": "acd89c70849c28529484b9e7c1c472de0881266eb2c09a5669a0a0cdb15ee1ef"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "DJP Montedo",
+        "song": "Tribal House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/bc/8b/a2bc8b89-61b8-23cb-ac9a-fe78e9224aea/mzaf_2996703789028879425.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/c9/f7/09c9f787-4b34-588f-dec0-2cdfdcfa52a2/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-17",
+        "duration_sec": "416.018",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tribal-house/1862119422",
+        "source_url": "https://music.apple.com/us/album/tribal-house/1862119422?i=1862119592&uo=4",
+        "recording_id": "apple_music:1862119592",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "DJP Montedo",
+        "song": "Tribal House",
+        "recordingUrl": "https://music.apple.com/us/album/tribal-house/1862119422?i=1862119592&uo=4",
+        "recordingId": "apple_music:1862119592",
+        "provider": "apple_music",
+        "appleTrackId": "1862119592",
+        "releaseTitle": "International Tribal Afro House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/bc/8b/a2bc8b89-61b8-23cb-ac9a-fe78e9224aea/mzaf_2996703789028879425.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tribal-house/1862119422",
+        "evidenceLabel": "Apple Music · International Tribal Afro House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1862119422",
+        "appleArtistId": "1205507463",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/tribal-house/1862119422",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJP Montedo"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:41.562Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/bc/8b/a2bc8b89-61b8-23cb-ac9a-fe78e9224aea/mzaf_2996703789028879425.plus.aac.p.m4a",
+          "sha256": "6f9c04a825c4e4e4c3a939b13f74c7323e06260036566b44df74e928ee4ca173",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01,
+            "pcmBytes": 5297860
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "21582a01218e2840f02e2fa5e0adfa16f183d3e26cda0c3c77dfcd43c490d39c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1918397933320053,
+          "checkedAt": "2026-12-17T20:09:41.562Z",
+          "recordingId": "apple_music:1862119592",
+          "artist": "DJP Montedo",
+          "song": "Tribal House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/bc/8b/a2bc8b89-61b8-23cb-ac9a-fe78e9224aea/mzaf_2996703789028879425.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "22ec2eb24352140a421e9e66c54ec96e5812c5ad13229f7a3f0a2d3d538cdebe"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "El Khatib",
+        "song": "Nomad",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/5e/18/115e1847-36f1-c650-bdff-078619200b8c/mzaf_15193784597460776940.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/a0/0c/97a00cfd-d851-1a56-6024-2dcc1a5056b5/823375034131_Cover.jpg/600x600bb.jpg",
+        "release_date": "2026-02-06",
+        "duration_sec": "133.0",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nomad/1880872518",
+        "source_url": "https://music.apple.com/us/album/nomad/1880872518?i=1880872531&uo=4",
+        "recording_id": "apple_music:1880872531",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "El Khatib",
+        "song": "Nomad",
+        "recordingUrl": "https://music.apple.com/us/album/nomad/1880872518?i=1880872531&uo=4",
+        "recordingId": "apple_music:1880872531",
+        "provider": "apple_music",
+        "appleTrackId": "1880872531",
+        "releaseTitle": "Afro House (Best Of) 2026, vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/5e/18/115e1847-36f1-c650-bdff-078619200b8c/mzaf_15193784597460776940.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nomad/1880872518",
+        "evidenceLabel": "Apple Music · Afro House (Best Of) 2026, vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1880872518",
+        "appleArtistId": "1755406524",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/nomad/1880872518",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "El Khatib"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:09.801Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/5e/18/115e1847-36f1-c650-bdff-078619200b8c/mzaf_15193784597460776940.plus.aac.p.m4a",
+          "sha256": "2911e94e2d9b735515db158a5da6768b6e96dddf784b6234081f5fe2c53b5adf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.009524,
+            "pcmBytes": 5297776
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4bb02fd8026b3acf66a4e708fed950ee39dba953e8b1f28767a427195c0320f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1406014553389094,
+          "checkedAt": "2026-12-17T20:09:09.801Z",
+          "recordingId": "apple_music:1880872531",
+          "artist": "El Khatib",
+          "song": "Nomad",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/5e/18/115e1847-36f1-c650-bdff-078619200b8c/mzaf_15193784597460776940.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6d55eac10b4828668c26a70a880329e5ebbc7b06d56db2e5a9546ba7d9cd085c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "NARMÖ",
+        "song": "Mbali",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/4b/c0/3d4bc0ed-bb97-e789-16b1-40454e76b999/mzaf_13990745203800660180.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/a0/0c/97a00cfd-d851-1a56-6024-2dcc1a5056b5/823375034131_Cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-09",
+        "duration_sec": "214.0",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mbali/1880872518",
+        "source_url": "https://music.apple.com/us/album/mbali/1880872518?i=1880872535&uo=4",
+        "recording_id": "apple_music:1880872535",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "NARMÖ",
+        "song": "Mbali",
+        "recordingUrl": "https://music.apple.com/us/album/mbali/1880872518?i=1880872535&uo=4",
+        "recordingId": "apple_music:1880872535",
+        "provider": "apple_music",
+        "appleTrackId": "1880872535",
+        "releaseTitle": "Afro House (Best Of) 2026, vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/4b/c0/3d4bc0ed-bb97-e789-16b1-40454e76b999/mzaf_13990745203800660180.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mbali/1880872518",
+        "evidenceLabel": "Apple Music · Afro House (Best Of) 2026, vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1880872518",
+        "appleArtistId": "1725521172",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/mbali/1880872518",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NARMÖ"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:32.332Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/4b/c0/3d4bc0ed-bb97-e789-16b1-40454e76b999/mzaf_13990745203800660180.plus.aac.p.m4a",
+          "sha256": "633f74ada949a885c2caba72e8c9155a2ddaa3c8fb7aa8a278a4f4b77d4a775c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4bb02fd8026b3acf66a4e708fed950ee39dba953e8b1f28767a427195c0320f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.176341204331347,
+          "checkedAt": "2026-12-17T20:08:32.332Z",
+          "recordingId": "apple_music:1880872535",
+          "artist": "NARMÖ",
+          "song": "Mbali",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/4b/c0/3d4bc0ed-bb97-e789-16b1-40454e76b999/mzaf_13990745203800660180.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "77d741f122000f032df19f11a875d5fff079da49171832005dd0f5eeac94af52"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Mosii",
+        "song": "Done To Me",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/73/ec/f673ec19-8328-28ae-2e6a-0bbb1212d490/mzaf_10737126975521619226.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/a0/0c/97a00cfd-d851-1a56-6024-2dcc1a5056b5/823375034131_Cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-24",
+        "duration_sec": "197.5",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/done-to-me/1880872518",
+        "source_url": "https://music.apple.com/us/album/done-to-me/1880872518?i=1880872540&uo=4",
+        "recording_id": "apple_music:1880872540",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Mosii",
+        "song": "Done To Me",
+        "recordingUrl": "https://music.apple.com/us/album/done-to-me/1880872518?i=1880872540&uo=4",
+        "recordingId": "apple_music:1880872540",
+        "provider": "apple_music",
+        "appleTrackId": "1880872540",
+        "releaseTitle": "Afro House (Best Of) 2026, vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/73/ec/f673ec19-8328-28ae-2e6a-0bbb1212d490/mzaf_10737126975521619226.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/done-to-me/1880872518",
+        "evidenceLabel": "Apple Music · Afro House (Best Of) 2026, vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1880872518",
+        "appleArtistId": "1767824379",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/done-to-me/1880872518",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mosii"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:32.844Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/73/ec/f673ec19-8328-28ae-2e6a-0bbb1212d490/mzaf_10737126975521619226.plus.aac.p.m4a",
+          "sha256": "21040a0c96991d9838222bccb0e29fbefad8c87d28c8e9bb4d9c2ae9a5a0e2dc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017506,
+            "pcmBytes": 5299184
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4bb02fd8026b3acf66a4e708fed950ee39dba953e8b1f28767a427195c0320f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1251245896629065,
+          "checkedAt": "2026-12-17T20:08:32.844Z",
+          "recordingId": "apple_music:1880872540",
+          "artist": "Mosii",
+          "song": "Done To Me",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/73/ec/f673ec19-8328-28ae-2e6a-0bbb1212d490/mzaf_10737126975521619226.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e66e6b8189a5fe983dbd613120e4f39a916bcc66f02ce6a76427a51e599de762"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Sebastian Park",
+        "song": "Music Comes Alive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/70/d1/7370d15b-8fdf-2562-62c1-58af7753d069/mzaf_10880229143663198369.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/a0/0c/97a00cfd-d851-1a56-6024-2dcc1a5056b5/823375034131_Cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-23",
+        "duration_sec": "150.0",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/music-comes-alive/1880872518",
+        "source_url": "https://music.apple.com/us/album/music-comes-alive/1880872518?i=1880872788&uo=4",
+        "recording_id": "apple_music:1880872788",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Sebastian Park",
+        "song": "Music Comes Alive",
+        "recordingUrl": "https://music.apple.com/us/album/music-comes-alive/1880872518?i=1880872788&uo=4",
+        "recordingId": "apple_music:1880872788",
+        "provider": "apple_music",
+        "appleTrackId": "1880872788",
+        "releaseTitle": "Afro House (Best Of) 2026, vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/70/d1/7370d15b-8fdf-2562-62c1-58af7753d069/mzaf_10880229143663198369.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/music-comes-alive/1880872518",
+        "evidenceLabel": "Apple Music · Afro House (Best Of) 2026, vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1880872518",
+        "appleArtistId": "891864150",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/music-comes-alive/1880872518",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sebastian Park"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:56.289Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/70/d1/7370d15b-8fdf-2562-62c1-58af7753d069/mzaf_10880229143663198369.plus.aac.p.m4a",
+          "sha256": "b7b1707be37309cd13496f45011e7bf3ad2569e7d00bd51d74d972d13131b652",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015986,
+            "pcmBytes": 5298916
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4bb02fd8026b3acf66a4e708fed950ee39dba953e8b1f28767a427195c0320f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1867951449999716,
+          "checkedAt": "2026-12-17T20:09:56.289Z",
+          "recordingId": "apple_music:1880872788",
+          "artist": "Sebastian Park",
+          "song": "Music Comes Alive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/70/d1/7370d15b-8fdf-2562-62c1-58af7753d069/mzaf_10880229143663198369.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "80af9c8558b4e05017777b134703e67087448a1cd75de3d8ddb6c99fae9f0f23"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "NOAH STAAL",
+        "song": "Makili",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/2a/9a/1f2a9a34-3aec-2425-6e9c-0b2ffb51eee4/mzaf_8318400939901781940.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/a0/0c/97a00cfd-d851-1a56-6024-2dcc1a5056b5/823375034131_Cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-30",
+        "duration_sec": "212.459",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/makili/1880872518",
+        "source_url": "https://music.apple.com/us/album/makili/1880872518?i=1880872794&uo=4",
+        "recording_id": "apple_music:1880872794",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "NOAH STAAL",
+        "song": "Makili",
+        "recordingUrl": "https://music.apple.com/us/album/makili/1880872518?i=1880872794&uo=4",
+        "recordingId": "apple_music:1880872794",
+        "provider": "apple_music",
+        "appleTrackId": "1880872794",
+        "releaseTitle": "Afro House (Best Of) 2026, vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/2a/9a/1f2a9a34-3aec-2425-6e9c-0b2ffb51eee4/mzaf_8318400939901781940.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/makili/1880872518",
+        "evidenceLabel": "Apple Music · Afro House (Best Of) 2026, vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1880872518",
+        "appleArtistId": "1867774272",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/makili/1880872518",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "NOAH STAAL"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:26.192Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/2a/9a/1f2a9a34-3aec-2425-6e9c-0b2ffb51eee4/mzaf_8318400939901781940.plus.aac.p.m4a",
+          "sha256": "9182a0d64123c48e4ce65adbd0b55fc47ee234e4a8ef5b1e858cffa08954327a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4bb02fd8026b3acf66a4e708fed950ee39dba953e8b1f28767a427195c0320f6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.221815539330136,
+          "checkedAt": "2026-12-17T20:09:26.192Z",
+          "recordingId": "apple_music:1880872794",
+          "artist": "NOAH STAAL",
+          "song": "Makili",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/2a/9a/1f2a9a34-3aec-2425-6e9c-0b2ffb51eee4/mzaf_8318400939901781940.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3dbf7f887329cba09abc74cc35e32eb1863c761441499ade012eb93232f12ed6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "afro_house",
+        "artist": "Afrøtelize",
+        "song": "They Don't Care About Us (Afro Soul)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/92/ab/c392ab72-fbb0-5e3c-e58c-4a0cb9e3f311/mzaf_4184394093940426185.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/c5/b1/73c5b132-a067-a330-efee-3c725d6ed472/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-01-05",
+        "duration_sec": "243.433",
+        "artist_genre": "afro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/they-dont-care-about-us-afro-soul/6799958132",
+        "source_url": "https://music.apple.com/br/album/they-dont-care-about-us-afro-soul/6799958132?i=6799958512&uo=4",
+        "recording_id": "apple_music:6799958512",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "afro_house",
+        "artist": "Afrøtelize",
+        "song": "They Don't Care About Us (Afro Soul)",
+        "recordingUrl": "https://music.apple.com/br/album/they-dont-care-about-us-afro-soul/6799958132?i=6799958512&uo=4",
+        "recordingId": "apple_music:6799958512",
+        "provider": "apple_music",
+        "appleTrackId": "6799958512",
+        "releaseTitle": "Afrøtelizes: Best Hits & Afro House Anthems by Afrøtelize",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/92/ab/c392ab72-fbb0-5e3c-e58c-4a0cb9e3f311/mzaf_4184394093940426185.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/they-dont-care-about-us-afro-soul/6799958132",
+        "evidenceLabel": "Apple Music · Afrøtelizes: Best Hits & Afro House Anthems by Afrøtelize",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6799958132",
+        "appleArtistId": "1870721529",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/they-dont-care-about-us-afro-soul/6799958132",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Afrøtelize"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:28.732Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/92/ab/c392ab72-fbb0-5e3c-e58c-4a0cb9e3f311/mzaf_4184394093940426185.plus.aac.p.m4a",
+          "sha256": "ce18e248c4e166f4b5d21fb61389223baba483862e739191ad4cc9ac08349768",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "317ce84e8f1ab2724c7bd7fd7882bb1133bc3043cbd5340f214dbe3c9d37b5bb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.186355343998504,
+          "checkedAt": "2026-12-17T20:09:28.732Z",
+          "recordingId": "apple_music:6799958512",
+          "artist": "Afrøtelize",
+          "song": "They Don't Care About Us (Afro Soul)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/92/ab/c392ab72-fbb0-5e3c-e58c-4a0cb9e3f311/mzaf_4184394093940426185.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6561aa6fd0ca0198a870a80ae258d0ae4dd7a1910c8cbb9228bec864f589d222"
         }
       }
     }

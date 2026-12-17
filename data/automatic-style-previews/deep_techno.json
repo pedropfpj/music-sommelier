@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "deep_techno",
-  "checkedAt": "2026-12-15T01:05:37.998Z",
+  "checkedAt": "2026-12-17T20:07:55.817Z",
   "records": [
     {
       "row": {
@@ -774,6 +774,622 @@
           "extraPlayCalls": 0,
           "receiptSha256": "8c09711cd2a65b197b3e18217e1b556ce7d42a83661e4a22d7cea0365c68a5b3",
           "approvedInputRecordSha256": "c912be05dec02c3d9375789b82d78b044556fff5996b5fa7aae69977c56b97d0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "One Eyed Deer",
+        "song": "Voyage",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/58/dd/de/58ddde04-6d47-9ebc-35c4-ee4edcf75713/mzaf_6994609454007018290.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7f/a2/ae/7fa2ae38-1105-c7aa-a95b-414ceea19e36/4059473245360_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-11-07",
+        "duration_sec": "299.156",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/voyage/1482998801",
+        "source_url": "https://music.apple.com/us/album/voyage/1482998801?i=1482998809&uo=4",
+        "recording_id": "apple_music:1482998809",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "One Eyed Deer",
+        "song": "Voyage",
+        "recordingUrl": "https://music.apple.com/us/album/voyage/1482998801?i=1482998809&uo=4",
+        "recordingId": "apple_music:1482998809",
+        "provider": "apple_music",
+        "appleTrackId": "1482998809",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/58/dd/de/58ddde04-6d47-9ebc-35c4-ee4edcf75713/mzaf_6994609454007018290.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/voyage/1482998801",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482998801",
+        "appleArtistId": "1482459742",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/voyage/1482998801",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "One Eyed Deer"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:12.450Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/58/dd/de/58ddde04-6d47-9ebc-35c4-ee4edcf75713/mzaf_6994609454007018290.plus.aac.p.m4a",
+          "sha256": "bdb1f6b89d14fdb0109c9d67db06bc91b96f6389df1f0c7a155e640a8e721510",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0cea98c05365f82bf60c24dbf1c37da2e1b9c949d2a424d15fe34ee668d0928b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1642140273370507,
+          "checkedAt": "2026-12-17T20:07:12.450Z",
+          "recordingId": "apple_music:1482998809",
+          "artist": "One Eyed Deer",
+          "song": "Voyage",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/58/dd/de/58ddde04-6d47-9ebc-35c4-ee4edcf75713/mzaf_6994609454007018290.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d0eeef5f53a7750216102c9811a65508a6a7ffb73fbb087ce2d800e809038e4c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Isabelle Gaultier",
+        "song": "Cassiopeia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/8e/3b/3b/8e3b3b90-fea0-2410-d644-9e56b0ae4dd0/mzaf_17910880317140706943.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7f/a2/ae/7fa2ae38-1105-c7aa-a95b-414ceea19e36/4059473245360_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-11-11",
+        "duration_sec": "597.973",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cassiopeia/1482998801",
+        "source_url": "https://music.apple.com/us/album/cassiopeia/1482998801?i=1482998813&uo=4",
+        "recording_id": "apple_music:1482998813",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Isabelle Gaultier",
+        "song": "Cassiopeia",
+        "recordingUrl": "https://music.apple.com/us/album/cassiopeia/1482998801?i=1482998813&uo=4",
+        "recordingId": "apple_music:1482998813",
+        "provider": "apple_music",
+        "appleTrackId": "1482998813",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/8e/3b/3b/8e3b3b90-fea0-2410-d644-9e56b0ae4dd0/mzaf_17910880317140706943.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cassiopeia/1482998801",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482998801",
+        "appleArtistId": "811776228",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/cassiopeia/1482998801",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Isabelle Gaultier"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:50.568Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/8e/3b/3b/8e3b3b90-fea0-2410-d644-9e56b0ae4dd0/mzaf_17910880317140706943.plus.aac.p.m4a",
+          "sha256": "fd4469632a29d7bf2f00fb84baa91856e939458574ddb1344b23c9609400ae87",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0cea98c05365f82bf60c24dbf1c37da2e1b9c949d2a424d15fe34ee668d0928b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2005702210037428,
+          "checkedAt": "2026-12-17T20:07:50.568Z",
+          "recordingId": "apple_music:1482998813",
+          "artist": "Isabelle Gaultier",
+          "song": "Cassiopeia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/8e/3b/3b/8e3b3b90-fea0-2410-d644-9e56b0ae4dd0/mzaf_17910880317140706943.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f43b806499fe0b920951113db7b835ca153da066be6b95d8bed8e9abe4b10d42"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Felix Heermann",
+        "song": "Lauf der Zeit",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/27/63/a3/2763a359-8f3a-ace8-66c5-087124ad3aea/mzaf_16225159302866897426.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7f/a2/ae/7fa2ae38-1105-c7aa-a95b-414ceea19e36/4059473245360_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-08-31",
+        "duration_sec": "371.627",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lauf-der-zeit/1482998801",
+        "source_url": "https://music.apple.com/us/album/lauf-der-zeit/1482998801?i=1482998846&uo=4",
+        "recording_id": "apple_music:1482998846",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Felix Heermann",
+        "song": "Lauf der Zeit",
+        "recordingUrl": "https://music.apple.com/us/album/lauf-der-zeit/1482998801?i=1482998846&uo=4",
+        "recordingId": "apple_music:1482998846",
+        "provider": "apple_music",
+        "appleTrackId": "1482998846",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/27/63/a3/2763a359-8f3a-ace8-66c5-087124ad3aea/mzaf_16225159302866897426.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lauf-der-zeit/1482998801",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482998801",
+        "appleArtistId": "1105097001",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/lauf-der-zeit/1482998801",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Felix Heermann"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:27.497Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/27/63/a3/2763a359-8f3a-ace8-66c5-087124ad3aea/mzaf_16225159302866897426.plus.aac.p.m4a",
+          "sha256": "d969bf846ff887145efbe7680a16167543e759878319c26939439e44c6fca23a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0cea98c05365f82bf60c24dbf1c37da2e1b9c949d2a424d15fe34ee668d0928b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1960294170027392,
+          "checkedAt": "2026-12-17T20:07:27.497Z",
+          "recordingId": "apple_music:1482998846",
+          "artist": "Felix Heermann",
+          "song": "Lauf der Zeit",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/27/63/a3/2763a359-8f3a-ace8-66c5-087124ad3aea/mzaf_16225159302866897426.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "89b7ee64896e926d4b6a31fb55f1d675b1972b983142718a5f97670f85016727"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Mighty Ming",
+        "song": "Philadelphia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/5f/0a/49/5f0a49bc-b8fc-2221-1a42-bb91461fe76c/mzaf_2064763695426062157.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7f/a2/ae/7fa2ae38-1105-c7aa-a95b-414ceea19e36/4059473245360_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-09-21",
+        "duration_sec": "414.72",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/philadelphia/1482998801",
+        "source_url": "https://music.apple.com/us/album/philadelphia/1482998801?i=1482998847&uo=4",
+        "recording_id": "apple_music:1482998847",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Mighty Ming",
+        "song": "Philadelphia",
+        "recordingUrl": "https://music.apple.com/us/album/philadelphia/1482998801?i=1482998847&uo=4",
+        "recordingId": "apple_music:1482998847",
+        "provider": "apple_music",
+        "appleTrackId": "1482998847",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/5f/0a/49/5f0a49bc-b8fc-2221-1a42-bb91461fe76c/mzaf_2064763695426062157.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/philadelphia/1482998801",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482998801",
+        "appleArtistId": "1405789404",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/philadelphia/1482998801",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mighty Ming"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:42.442Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/5f/0a/49/5f0a49bc-b8fc-2221-1a42-bb91461fe76c/mzaf_2064763695426062157.plus.aac.p.m4a",
+          "sha256": "4d6257502b046fdbac95962b5ea310ac3d2edf9c6c805302dc801266f12a1a55",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0cea98c05365f82bf60c24dbf1c37da2e1b9c949d2a424d15fe34ee668d0928b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1885676290004987,
+          "checkedAt": "2026-12-17T20:06:42.442Z",
+          "recordingId": "apple_music:1482998847",
+          "artist": "Mighty Ming",
+          "song": "Philadelphia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/5f/0a/49/5f0a49bc-b8fc-2221-1a42-bb91461fe76c/mzaf_2064763695426062157.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3f4f1975d297512f788583ea26e6cebe7dc62dc65afde2709d763706b720d696"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Hendrik Klangrausch",
+        "song": "Disgrazed",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ec/b2/29/ecb2299b-02f4-9976-5319-897ba3ddb820/mzaf_2907923585365157024.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7f/a2/ae/7fa2ae38-1105-c7aa-a95b-414ceea19e36/4059473245360_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-04-26",
+        "duration_sec": "336.982",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/disgrazed/1482998801",
+        "source_url": "https://music.apple.com/us/album/disgrazed/1482998801?i=1482998849&uo=4",
+        "recording_id": "apple_music:1482998849",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Hendrik Klangrausch",
+        "song": "Disgrazed",
+        "recordingUrl": "https://music.apple.com/us/album/disgrazed/1482998801?i=1482998849&uo=4",
+        "recordingId": "apple_music:1482998849",
+        "provider": "apple_music",
+        "appleTrackId": "1482998849",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ec/b2/29/ecb2299b-02f4-9976-5319-897ba3ddb820/mzaf_2907923585365157024.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/disgrazed/1482998801",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482998801",
+        "appleArtistId": "1452752180",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/disgrazed/1482998801",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hendrik Klangrausch"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:55.817Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ec/b2/29/ecb2299b-02f4-9976-5319-897ba3ddb820/mzaf_2907923585365157024.plus.aac.p.m4a",
+          "sha256": "449681adf6c98880f997b3e44bc9423ba89107514e51422ea4eab30efa3afa92",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0cea98c05365f82bf60c24dbf1c37da2e1b9c949d2a424d15fe34ee668d0928b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1666625409982,
+          "checkedAt": "2026-12-17T20:07:55.817Z",
+          "recordingId": "apple_music:1482998849",
+          "artist": "Hendrik Klangrausch",
+          "song": "Disgrazed",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ec/b2/29/ecb2299b-02f4-9976-5319-897ba3ddb820/mzaf_2907923585365157024.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a0fffd09f008829ed02f3fd381711c394a51c7b8c329688317c07387b89e510"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "IC (DE)",
+        "song": "When",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/27/28/ad/2728ad05-1915-06fb-a107-5890d9f13738/mzaf_2144669969744176292.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7f/a2/ae/7fa2ae38-1105-c7aa-a95b-414ceea19e36/4059473245360_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-03-15",
+        "duration_sec": "354.002",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/when/1482998801",
+        "source_url": "https://music.apple.com/us/album/when/1482998801?i=1482998851&uo=4",
+        "recording_id": "apple_music:1482998851",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "IC (DE)",
+        "song": "When",
+        "recordingUrl": "https://music.apple.com/us/album/when/1482998801?i=1482998851&uo=4",
+        "recordingId": "apple_music:1482998851",
+        "provider": "apple_music",
+        "appleTrackId": "1482998851",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/27/28/ad/2728ad05-1915-06fb-a107-5890d9f13738/mzaf_2144669969744176292.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/when/1482998801",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482998801",
+        "appleArtistId": "1453049165",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/when/1482998801",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "IC (DE)"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:35.470Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/27/28/ad/2728ad05-1915-06fb-a107-5890d9f13738/mzaf_2144669969744176292.plus.aac.p.m4a",
+          "sha256": "2253d1378392aaa1a5e1ad0bd20f698928c41eacf45b558330a3fac08cce8cee",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0cea98c05365f82bf60c24dbf1c37da2e1b9c949d2a424d15fe34ee668d0928b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.132511258665721,
+          "checkedAt": "2026-12-17T20:05:35.470Z",
+          "recordingId": "apple_music:1482998851",
+          "artist": "IC (DE)",
+          "song": "When",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/27/28/ad/2728ad05-1915-06fb-a107-5890d9f13738/mzaf_2144669969744176292.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "97dbb1b50d406b3e403c35e027b83e0c2022c7f04195e23e40c797359d1a00fa"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "deep_techno",
+        "artist": "Reiner Liwenc",
+        "song": "Effaced",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/f2/a1/88/f2a188a1-60db-e7c7-9393-791315149b0d/mzaf_8979012923404478580.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7f/a2/ae/7fa2ae38-1105-c7aa-a95b-414ceea19e36/4059473245360_cover.jpg/600x600bb.jpg",
+        "release_date": "2019-05-03",
+        "duration_sec": "455.748",
+        "artist_genre": "deep techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/effaced/1482998801",
+        "source_url": "https://music.apple.com/us/album/effaced/1482998801?i=1482998853&uo=4",
+        "recording_id": "apple_music:1482998853",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "deep_techno",
+        "artist": "Reiner Liwenc",
+        "song": "Effaced",
+        "recordingUrl": "https://music.apple.com/us/album/effaced/1482998801?i=1482998853&uo=4",
+        "recordingId": "apple_music:1482998853",
+        "provider": "apple_music",
+        "appleTrackId": "1482998853",
+        "releaseTitle": "Deep Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/f2/a1/88/f2a188a1-60db-e7c7-9393-791315149b0d/mzaf_8979012923404478580.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/effaced/1482998801",
+        "evidenceLabel": "Apple Music · Deep Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482998801",
+        "appleArtistId": "1296105876",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/effaced/1482998801",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Reiner Liwenc"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:12.809Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/f2/a1/88/f2a188a1-60db-e7c7-9393-791315149b0d/mzaf_8979012923404478580.plus.aac.p.m4a",
+          "sha256": "482db696341bb5d9662ebd22daef609d6d477246dd91d96693cfd21e5f54ee0a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0cea98c05365f82bf60c24dbf1c37da2e1b9c949d2a424d15fe34ee668d0928b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1801886936704937,
+          "checkedAt": "2026-12-17T20:07:12.809Z",
+          "recordingId": "apple_music:1482998853",
+          "artist": "Reiner Liwenc",
+          "song": "Effaced",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/f2/a1/88/f2a188a1-60db-e7c7-9393-791315149b0d/mzaf_8979012923404478580.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cf5b57f43e8d5646ed2c327b55f2ccab571b4e21e0e7e219598305afd42dae02"
         }
       }
     }

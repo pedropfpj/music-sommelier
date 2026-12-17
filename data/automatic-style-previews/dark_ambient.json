@@ -821,12 +821,364 @@
           "approvedInputRecordSha256": "f502b05883c633f564a7c97c316d20df8c2a5c624c046d98bf3be4192416b1b5"
         }
       }
+    },
+    {
+      "row": {
+        "style": "dark_ambient",
+        "artist": "remind me",
+        "song": "everywhere i look is a reminder of who i used to be",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/65/4e/d2654ea9-84cb-2075-b84a-8f3f0cec90fc/mzaf_3161791227157788597.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/4f/aa/904faac7-69d0-d90a-64e1-321c798ea84b/1963624341289_cover.png/600x600bb.jpg",
+        "release_date": "2026-04-03",
+        "duration_sec": "137.588",
+        "artist_genre": "dark ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-ambient-music/pl.acadad7533044cf78a3e6b843101c42f",
+        "source_url": "https://music.apple.com/us/album/everywhere-i-look-is-a-reminder-of-who-i-used-to-be/1879643330?i=1879643331&uo=4",
+        "recording_id": "apple_music:1879643331",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_ambient",
+        "artist": "remind me",
+        "song": "everywhere i look is a reminder of who i used to be",
+        "recordingUrl": "https://music.apple.com/us/album/everywhere-i-look-is-a-reminder-of-who-i-used-to-be/1879643330?i=1879643331&uo=4",
+        "recordingId": "apple_music:1879643331",
+        "provider": "apple_music",
+        "appleTrackId": "1879643331",
+        "releaseTitle": "everywhere i look is a reminder of who i used to be - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/65/4e/d2654ea9-84cb-2075-b84a-8f3f0cec90fc/mzaf_3161791227157788597.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-ambient-music/pl.acadad7533044cf78a3e6b843101c42f",
+        "evidenceLabel": "dark ambient music by Kurate Music - Apple Music · everywhere i look is a reminder of who i used to be",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1879643330",
+        "appleArtistId": "1679630745",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/everywhere-i-look-is-a-reminder-of-who-i-used-to-be/1879643330",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "remind me"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:08.591Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/65/4e/d2654ea9-84cb-2075-b84a-8f3f0cec90fc/mzaf_3161791227157788597.plus.aac.p.m4a",
+          "sha256": "39308938988da658922f3487ef1962aa7ff652ed628d080bdcb42f6e09b9ce5a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7bb4b64563173c751bb7e131129cabf934debbadca4a286b9759c2ffcbe2a02b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.172648345663631,
+          "checkedAt": "2026-12-17T20:06:08.591Z",
+          "recordingId": "apple_music:1879643331",
+          "artist": "remind me",
+          "song": "everywhere i look is a reminder of who i used to be",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/65/4e/d2654ea9-84cb-2075-b84a-8f3f0cec90fc/mzaf_3161791227157788597.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "17ae7079f14503e2119b8732ec2c42aeeeb970a3efde0f6bb3ad48800cc1f6a8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_ambient",
+        "artist": "furosha",
+        "song": "blinded.mp3",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/9f/74/b59f74cf-fa1f-1410-424c-119286cb6361/mzaf_867414827186775892.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/93/49/b3934998-28b8-21e2-f851-0dbd09f56d73/1963624335752_cover.png/600x600bb.jpg",
+        "release_date": "2026-04-03",
+        "duration_sec": "134.634",
+        "artist_genre": "dark ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-ambient-music/pl.acadad7533044cf78a3e6b843101c42f",
+        "source_url": "https://music.apple.com/us/album/blinded-mp3/1879675188?i=1879675189&uo=4",
+        "recording_id": "apple_music:1879675189",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_ambient",
+        "artist": "furosha",
+        "song": "blinded.mp3",
+        "recordingUrl": "https://music.apple.com/us/album/blinded-mp3/1879675188?i=1879675189&uo=4",
+        "recordingId": "apple_music:1879675189",
+        "provider": "apple_music",
+        "appleTrackId": "1879675189",
+        "releaseTitle": "blinded.mp3 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/9f/74/b59f74cf-fa1f-1410-424c-119286cb6361/mzaf_867414827186775892.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-ambient-music/pl.acadad7533044cf78a3e6b843101c42f",
+        "evidenceLabel": "dark ambient music by Kurate Music - Apple Music · blinded.mp3",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1879675188",
+        "appleArtistId": "1815667059",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/blinded-mp3/1879675188",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "furosha"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:25.347Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/9f/74/b59f74cf-fa1f-1410-424c-119286cb6361/mzaf_867414827186775892.plus.aac.p.m4a",
+          "sha256": "a81155e8a3796cafb99f305f0eb74294f654bd152e93a2226adbc943ec66a774",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d34685d330a68beb957fa0dd2fade59feaaebf68f893d206c0c8073e28b0892d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151173878334439,
+          "checkedAt": "2026-12-17T20:05:25.347Z",
+          "recordingId": "apple_music:1879675189",
+          "artist": "furosha",
+          "song": "blinded.mp3",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/9f/74/b59f74cf-fa1f-1410-424c-119286cb6361/mzaf_867414827186775892.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "075263465b93c07f2be8a59b32037910ff80ffdf40266db78b0d54b5cc344c96"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_ambient",
+        "artist": "énouement",
+        "song": "fade into light",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/b1/a9/dfb1a917-01f1-7b58-5e8f-f923ef90d406/mzaf_5316863421948884824.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/13/59/d0135972-f7d3-c349-95c0-03f02385dee3/1963624381766_cover.png/600x600bb.jpg",
+        "release_date": "2026-04-10",
+        "duration_sec": "130.286",
+        "artist_genre": "dark ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-ambient-music/pl.acadad7533044cf78a3e6b843101c42f",
+        "source_url": "https://music.apple.com/us/album/fade-into-light/1883131692?i=1883131693&uo=4",
+        "recording_id": "apple_music:1883131693",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_ambient",
+        "artist": "énouement",
+        "song": "fade into light",
+        "recordingUrl": "https://music.apple.com/us/album/fade-into-light/1883131692?i=1883131693&uo=4",
+        "recordingId": "apple_music:1883131693",
+        "provider": "apple_music",
+        "appleTrackId": "1883131693",
+        "releaseTitle": "fade into light - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/b1/a9/dfb1a917-01f1-7b58-5e8f-f923ef90d406/mzaf_5316863421948884824.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-ambient-music/pl.acadad7533044cf78a3e6b843101c42f",
+        "evidenceLabel": "dark ambient music by Kurate Music - Apple Music · fade into light",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1883131692",
+        "appleArtistId": "1689210957",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/fade-into-light/1883131692",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "énouement"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:08.152Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/b1/a9/dfb1a917-01f1-7b58-5e8f-f923ef90d406/mzaf_5316863421948884824.plus.aac.p.m4a",
+          "sha256": "cf13ddae77ccce7df992cbe05c3adc36ab21f068552a4ae5777be483f706836f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ef5c05f99173f56e75cd7373219a8920921e45e86291c4ad1787a6ea915a223c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.173480469003862,
+          "checkedAt": "2026-12-17T20:06:08.152Z",
+          "recordingId": "apple_music:1883131693",
+          "artist": "énouement",
+          "song": "fade into light",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/b1/a9/dfb1a917-01f1-7b58-5e8f-f923ef90d406/mzaf_5316863421948884824.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d9d6d0098757e0e800a8e534390f40d81572bf057d1d5a515ce0a6d0f6ad3ae0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_ambient",
+        "artist": "thenian",
+        "song": "space",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/ea/55/77ea55a7-33d4-c07b-1509-34d50f52db42/mzaf_12235472267859648965.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/56/f3/de56f339-ae6d-6d07-ba1f-9cbc8bc3708f/1963624458833_cover.jpg/600x600bb.jpg",
+        "release_date": "2026-04-10",
+        "duration_sec": "215.327",
+        "artist_genre": "dark ambient",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dark-ambient-music/pl.acadad7533044cf78a3e6b843101c42f",
+        "source_url": "https://music.apple.com/us/album/space/1889714057?i=1889714058&uo=4",
+        "recording_id": "apple_music:1889714058",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_ambient",
+        "artist": "thenian",
+        "song": "space",
+        "recordingUrl": "https://music.apple.com/us/album/space/1889714057?i=1889714058&uo=4",
+        "recordingId": "apple_music:1889714058",
+        "provider": "apple_music",
+        "appleTrackId": "1889714058",
+        "releaseTitle": "space - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/ea/55/77ea55a7-33d4-c07b-1509-34d50f52db42/mzaf_12235472267859648965.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dark-ambient-music/pl.acadad7533044cf78a3e6b843101c42f",
+        "evidenceLabel": "dark ambient music by Kurate Music - Apple Music · space",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1889714057",
+        "appleArtistId": "1622530156",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/space/1889714057",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "thenian"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:20.227Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/ea/55/77ea55a7-33d4-c07b-1509-34d50f52db42/mzaf_12235472267859648965.plus.aac.p.m4a",
+          "sha256": "6e40004299d98fe6e07c56e578dd73b904d8f65d43122a3a75f14b16f8837e06",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7392fda3734c60a4ed3e557534ecaa2e728149a7f181f5833d09852c5599b124",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1658822943345815,
+          "checkedAt": "2026-12-17T20:05:20.227Z",
+          "recordingId": "apple_music:1889714058",
+          "artist": "thenian",
+          "song": "space",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/ea/55/77ea55a7-33d4-c07b-1509-34d50f52db42/mzaf_12235472267859648965.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "be5ee534d92eb73657a07a86f400e7b9aa0b39f91addc48e216ff476964f4d80"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:01:42.672Z",
+  "checkedAt": "2026-12-17T20:06:08.591Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1180663371",

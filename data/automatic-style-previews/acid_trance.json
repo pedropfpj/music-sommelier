@@ -411,12 +411,628 @@
           "approvedInputRecordSha256": "f6b90d74ac0eb0daa953c28f86dc28ae20e52af4826b46185e201ce2277c84da"
         }
       }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "LV-426",
+        "song": "Probe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/6b/4f/406b4ffd-365e-a6b6-6b6a-50310d29e324/mzaf_5127709198594227122.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "1996-01-01",
+        "duration_sec": "295.707",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/probe/6830583036",
+        "source_url": "https://music.apple.com/us/album/probe/6830583036?i=6830583471&uo=4",
+        "recording_id": "apple_music:6830583471",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "LV-426",
+        "song": "Probe",
+        "recordingUrl": "https://music.apple.com/us/album/probe/6830583036?i=6830583471&uo=4",
+        "recordingId": "apple_music:6830583471",
+        "provider": "apple_music",
+        "appleTrackId": "6830583471",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/6b/4f/406b4ffd-365e-a6b6-6b6a-50310d29e324/mzaf_5127709198594227122.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/probe/6830583036",
+        "evidenceLabel": "Apple Music · This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "156118988",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/probe/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LV-426"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:55.329Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/6b/4f/406b4ffd-365e-a6b6-6b6a-50310d29e324/mzaf_5127709198594227122.plus.aac.p.m4a",
+          "sha256": "d8eb70c5e4c09149ed87c996b0a1a2236df4fbba00ef60eb08d317073b3ebcda",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.125821468667311,
+          "checkedAt": "2026-12-17T20:04:55.329Z",
+          "recordingId": "apple_music:6830583471",
+          "artist": "LV-426",
+          "song": "Probe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/6b/4f/406b4ffd-365e-a6b6-6b6a-50310d29e324/mzaf_5127709198594227122.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64c771167ffe704d3a9a752b91ae3dd0b9afff51c8aa5969e4b013f5351c47cf"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Bloque",
+        "song": "Blank",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/7c/15/5d7c1589-2d7a-5ddc-d2b2-e889e5b91c85/mzaf_4138627726300814622.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "2012-04-30",
+        "duration_sec": "303.307",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/blank/6830583036",
+        "source_url": "https://music.apple.com/us/album/blank/6830583036?i=6830583485&uo=4",
+        "recording_id": "apple_music:6830583485",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Bloque",
+        "song": "Blank",
+        "recordingUrl": "https://music.apple.com/us/album/blank/6830583036?i=6830583485&uo=4",
+        "recordingId": "apple_music:6830583485",
+        "provider": "apple_music",
+        "appleTrackId": "6830583485",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/7c/15/5d7c1589-2d7a-5ddc-d2b2-e889e5b91c85/mzaf_4138627726300814622.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/blank/6830583036",
+        "evidenceLabel": "Apple Music · This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "28169523",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/blank/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bloque"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:56.840Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/7c/15/5d7c1589-2d7a-5ddc-d2b2-e889e5b91c85/mzaf_4138627726300814622.plus.aac.p.m4a",
+          "sha256": "e2c3d7c4856e6deb9b3c7f4f1c16289e3f6b197bc41b78605519e51f86034d90",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.135248037333338,
+          "checkedAt": "2026-12-17T20:04:56.840Z",
+          "recordingId": "apple_music:6830583485",
+          "artist": "Bloque",
+          "song": "Blank",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/7c/15/5d7c1589-2d7a-5ddc-d2b2-e889e5b91c85/mzaf_4138627726300814622.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0124f98b0a5d3975baf40065830439e4b0716142e0c3a2f5ee7d80a4d0a0e368"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Airborne",
+        "song": "Rainbow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/9d/f9/0a9df9a5-ac2a-65ae-05e7-4a5c49519b20/mzaf_3971487388813418947.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "1999-01-01",
+        "duration_sec": "459.507",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rainbow/6830583036",
+        "source_url": "https://music.apple.com/us/album/rainbow/6830583036?i=6830583487&uo=4",
+        "recording_id": "apple_music:6830583487",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Airborne",
+        "song": "Rainbow",
+        "recordingUrl": "https://music.apple.com/us/album/rainbow/6830583036?i=6830583487&uo=4",
+        "recordingId": "apple_music:6830583487",
+        "provider": "apple_music",
+        "appleTrackId": "6830583487",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/9d/f9/0a9df9a5-ac2a-65ae-05e7-4a5c49519b20/mzaf_3971487388813418947.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rainbow/6830583036",
+        "evidenceLabel": "Apple Music · This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "151014843",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rainbow/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Airborne"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:41.566Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/9d/f9/0a9df9a5-ac2a-65ae-05e7-4a5c49519b20/mzaf_3971487388813418947.plus.aac.p.m4a",
+          "sha256": "92d470a3e4e4db70585fb4683aa0035ece2ae40eb3ce5663f870bfd12764180b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1509874419987387,
+          "checkedAt": "2026-12-17T20:05:41.566Z",
+          "recordingId": "apple_music:6830583487",
+          "artist": "Airborne",
+          "song": "Rainbow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/9d/f9/0a9df9a5-ac2a-65ae-05e7-4a5c49519b20/mzaf_3971487388813418947.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f796a9b6badd7cdc2c3f100f2510fac3829b80784553cec3205987b1a3f07bfc"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "X-Plore",
+        "song": "Xp203-D",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/b9/71/c1b9710a-ad27-cb21-5683-6ff45c03b173/mzaf_4772583143838657318.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "426.829",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/xp203-d/6830583036",
+        "source_url": "https://music.apple.com/us/album/xp203-d/6830583036?i=6830583883&uo=4",
+        "recording_id": "apple_music:6830583883",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "X-Plore",
+        "song": "Xp203-D",
+        "recordingUrl": "https://music.apple.com/us/album/xp203-d/6830583036?i=6830583883&uo=4",
+        "recordingId": "apple_music:6830583883",
+        "provider": "apple_music",
+        "appleTrackId": "6830583883",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/b9/71/c1b9710a-ad27-cb21-5683-6ff45c03b173/mzaf_4772583143838657318.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/xp203-d/6830583036",
+        "evidenceLabel": "Apple Music · This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "128450188",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/xp203-d/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "X-Plore"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:23.132Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/b9/71/c1b9710a-ad27-cb21-5683-6ff45c03b173/mzaf_4772583143838657318.plus.aac.p.m4a",
+          "sha256": "5f720cf6549815a097c46fb7f88d17bd212fcc525e2160bd39437c79dfaa0bf1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1656614383334323,
+          "checkedAt": "2026-12-17T20:05:23.132Z",
+          "recordingId": "apple_music:6830583883",
+          "artist": "X-Plore",
+          "song": "Xp203-D",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/b9/71/c1b9710a-ad27-cb21-5683-6ff45c03b173/mzaf_4772583143838657318.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "398b11e543b943b6e25ecd4acd09a18180dec3b8e438cfb1c28807ef2d52f9ed"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Polyflex",
+        "song": "Rubberdub",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/42/9a/e9429a6e-1d59-d03b-9e49-55a3b7d2b0ea/mzaf_8397622180488648240.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "235.218",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rubberdub/6830583036",
+        "source_url": "https://music.apple.com/us/album/rubberdub/6830583036?i=6830584062&uo=4",
+        "recording_id": "apple_music:6830584062",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Polyflex",
+        "song": "Rubberdub",
+        "recordingUrl": "https://music.apple.com/us/album/rubberdub/6830583036?i=6830584062&uo=4",
+        "recordingId": "apple_music:6830584062",
+        "provider": "apple_music",
+        "appleTrackId": "6830584062",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/42/9a/e9429a6e-1d59-d03b-9e49-55a3b7d2b0ea/mzaf_8397622180488648240.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rubberdub/6830583036",
+        "evidenceLabel": "Apple Music · This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "216306820",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/rubberdub/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Polyflex"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:44.415Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/42/9a/e9429a6e-1d59-d03b-9e49-55a3b7d2b0ea/mzaf_8397622180488648240.plus.aac.p.m4a",
+          "sha256": "7b5febf50d6efff846b87b0246821d7a35ee36f387f66b6d6824db29a0271c6c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.177017934333097,
+          "checkedAt": "2026-12-17T20:05:44.415Z",
+          "recordingId": "apple_music:6830584062",
+          "artist": "Polyflex",
+          "song": "Rubberdub",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/42/9a/e9429a6e-1d59-d03b-9e49-55a3b7d2b0ea/mzaf_8397622180488648240.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "967bb3a456a4e0a8f5f2d99d5a96301b47547e72f062fa819c5f01e8759e0f13"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Cypoid",
+        "song": "Cochsbobs",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/b1/fb/94b1fb1a-dbc5-4228-93cc-8844a85a44a0/mzaf_9732424963259311889.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "336.6",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/cochsbobs/6830583036",
+        "source_url": "https://music.apple.com/us/album/cochsbobs/6830583036?i=6830584331&uo=4",
+        "recording_id": "apple_music:6830584331",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Cypoid",
+        "song": "Cochsbobs",
+        "recordingUrl": "https://music.apple.com/us/album/cochsbobs/6830583036?i=6830584331&uo=4",
+        "recordingId": "apple_music:6830584331",
+        "provider": "apple_music",
+        "appleTrackId": "6830584331",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/b1/fb/94b1fb1a-dbc5-4228-93cc-8844a85a44a0/mzaf_9732424963259311889.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/cochsbobs/6830583036",
+        "evidenceLabel": "Apple Music · This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "156662122",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/cochsbobs/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cypoid"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:59.475Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/b1/fb/94b1fb1a-dbc5-4228-93cc-8844a85a44a0/mzaf_9732424963259311889.plus.aac.p.m4a",
+          "sha256": "6846c292fecda1acc4316557a82a0b28a4388120dd25469e3018f95effc97e37",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1487225520048026,
+          "checkedAt": "2026-12-17T20:04:59.475Z",
+          "recordingId": "apple_music:6830584331",
+          "artist": "Cypoid",
+          "song": "Cochsbobs",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/b1/fb/94b1fb1a-dbc5-4228-93cc-8844a85a44a0/mzaf_9732424963259311889.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "72e391d53e2e6c5e31f407e1a92c879fe9b7e42828d2e2b768a89c57e9e98df0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_trance",
+        "artist": "Donut Junkie",
+        "song": "O.D.",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/be/1e/a2be1e3b-31b8-9c9a-0d0a-d29be1cf43e2/mzaf_17583429931839031248.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/69/d7/a969d723-9fbe-33a6-8361-f48a651d35d0/886788996168.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "219.84",
+        "artist_genre": "acid trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/o-d/6830583036",
+        "source_url": "https://music.apple.com/us/album/o-d/6830583036?i=6830584489&uo=4",
+        "recording_id": "apple_music:6830584489",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_trance",
+        "artist": "Donut Junkie",
+        "song": "O.D.",
+        "recordingUrl": "https://music.apple.com/us/album/o-d/6830583036?i=6830584489&uo=4",
+        "recordingId": "apple_music:6830584489",
+        "provider": "apple_music",
+        "appleTrackId": "6830584489",
+        "releaseTitle": "This Is Acid Trance (A State of Mind)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/be/1e/a2be1e3b-31b8-9c9a-0d0a-d29be1cf43e2/mzaf_17583429931839031248.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/o-d/6830583036",
+        "evidenceLabel": "Apple Music · This Is Acid Trance (A State of Mind)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6830583036",
+        "appleArtistId": "6517062",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/o-d/6830583036",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Donut Junkie"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:55.558Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/be/1e/a2be1e3b-31b8-9c9a-0d0a-d29be1cf43e2/mzaf_17583429931839031248.plus.aac.p.m4a",
+          "sha256": "b4248421a27eb3cda2a741c53a0b45fe3379adffe687ed373da492569d08c740",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "cbf6f7bc1b163616f96df7f88be69db1ff2c9dcd8be332a6095fffc71f99595f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1488250073371495,
+          "checkedAt": "2026-12-17T20:06:55.558Z",
+          "recordingId": "apple_music:6830584489",
+          "artist": "Donut Junkie",
+          "song": "O.D.",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/be/1e/a2be1e3b-31b8-9c9a-0d0a-d29be1cf43e2/mzaf_17583429931839031248.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5eea0441de2092e03809202f8b96f6f0aadb421563746734ad3b6cf344d6a28a"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:09:37.408Z",
+  "checkedAt": "2026-12-17T20:06:55.558Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:6830583874",

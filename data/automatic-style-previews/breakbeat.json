@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "breakbeat",
-  "checkedAt": "2026-12-10T18:55:13.760Z",
+  "checkedAt": "2026-12-17T20:09:54.184Z",
   "records": [
     {
       "row": {
@@ -1393,6 +1393,358 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "Gosize",
+        "song": "Funky House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/50/0c/62/500c62e3-a6f8-ad6d-12df-292f518b257b/mzaf_4865491759935422415.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3a/bb/aa/3abbaac2-c87b-2dc7-9ba9-61e583df0d2d/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-02-17",
+        "duration_sec": "241.782",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/funky-house/1498397789",
+        "source_url": "https://music.apple.com/us/album/funky-house/1498397789?i=1498398071&uo=4",
+        "recording_id": "apple_music:1498398071",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "Gosize",
+        "song": "Funky House",
+        "recordingUrl": "https://music.apple.com/us/album/funky-house/1498397789?i=1498398071&uo=4",
+        "recordingId": "apple_music:1498398071",
+        "provider": "apple_music",
+        "appleTrackId": "1498398071",
+        "releaseTitle": "This Is Breakbeat",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/50/0c/62/500c62e3-a6f8-ad6d-12df-292f518b257b/mzaf_4865491759935422415.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/funky-house/1498397789",
+        "evidenceLabel": "Apple Music · This Is Breakbeat",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1498397789",
+        "appleArtistId": "948128658",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/funky-house/1498397789",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gosize"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:46.554Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/50/0c/62/500c62e3-a6f8-ad6d-12df-292f518b257b/mzaf_4865491759935422415.plus.aac.p.m4a",
+          "sha256": "085de5d1e82276a1c1d72ed686272ac9b5c55e55904597ad473b1635f394e4fa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7e74be70f39e0897afeecaa68e445fdb283f95a083c0c91a514d72858a870a49",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1395597239977997,
+          "checkedAt": "2026-12-17T20:08:46.554Z",
+          "recordingId": "apple_music:1498398071",
+          "artist": "Gosize",
+          "song": "Funky House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/50/0c/62/500c62e3-a6f8-ad6d-12df-292f518b257b/mzaf_4865491759935422415.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8293b232a31b46edbab84520e8b2d19211af324d719c4a12e71693cc2a69ec85"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "COY RIDDLE",
+        "song": "Bass Track",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/7a/e5/f87ae5dd-0ca8-f5d4-861c-9320d7366c31/mzaf_522634230637696544.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fd/93/01/fd93015f-b0f8-7ceb-b586-0e38ce7d506c/752470465086_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-01-21",
+        "duration_sec": "261.381",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/bass-track/1605009081",
+        "source_url": "https://music.apple.com/us/album/bass-track/1605009081?i=1605009085&uo=4",
+        "recording_id": "apple_music:1605009085",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "COY RIDDLE",
+        "song": "Bass Track",
+        "recordingUrl": "https://music.apple.com/us/album/bass-track/1605009081?i=1605009085&uo=4",
+        "recordingId": "apple_music:1605009085",
+        "provider": "apple_music",
+        "appleTrackId": "1605009085",
+        "releaseTitle": "Florida Flavor Breakbeat - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/7a/e5/f87ae5dd-0ca8-f5d4-861c-9320d7366c31/mzaf_522634230637696544.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/bass-track/1605009081",
+        "evidenceLabel": "Apple Music · Florida Flavor Breakbeat - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1605009081",
+        "appleArtistId": "1605006517",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bass-track/1605009081",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "COY RIDDLE"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:31.071Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/7a/e5/f87ae5dd-0ca8-f5d4-861c-9320d7366c31/mzaf_522634230637696544.plus.aac.p.m4a",
+          "sha256": "60c799eeb4ae454d98621748111e6d23c1b15c20badec4c1264f8dd7e889721b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ad5fb43e7e102176c8f983e609857046e97a28dc474914d1214866482357a38a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1079870376674323,
+          "checkedAt": "2026-12-17T20:09:31.071Z",
+          "recordingId": "apple_music:1605009085",
+          "artist": "COY RIDDLE",
+          "song": "Bass Track",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f8/7a/e5/f87ae5dd-0ca8-f5d4-861c-9320d7366c31/mzaf_522634230637696544.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3d8327ee11a454e1b4a1766345faf36e9ca1e9f83d76c876147adf411b5e7ce6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "Rizky Mustafa",
+        "song": "Dream (Breakbeat)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/fe/16/b7fe1687-60f0-2e80-9ec7-b6c5e06a4512/mzaf_15921850568960527861.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/39/fe/1339fea4-74fd-8517-8bcb-976885413fac/199811483444_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-10-23",
+        "duration_sec": "222.245",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dream-breakbeat/1848189952",
+        "source_url": "https://music.apple.com/us/album/dream-breakbeat/1848189952?i=1848189953&uo=4",
+        "recording_id": "apple_music:1848189953",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "Rizky Mustafa",
+        "song": "Dream (Breakbeat)",
+        "recordingUrl": "https://music.apple.com/us/album/dream-breakbeat/1848189952?i=1848189953&uo=4",
+        "recordingId": "apple_music:1848189953",
+        "provider": "apple_music",
+        "appleTrackId": "1848189953",
+        "releaseTitle": "Dream (Breakbeat) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/fe/16/b7fe1687-60f0-2e80-9ec7-b6c5e06a4512/mzaf_15921850568960527861.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dream-breakbeat/1848189952",
+        "evidenceLabel": "Apple Music · Dream (Breakbeat) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1848189952",
+        "appleArtistId": "1738742126",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/dream-breakbeat/1848189952",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rizky Mustafa"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:54.184Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/fe/16/b7fe1687-60f0-2e80-9ec7-b6c5e06a4512/mzaf_15921850568960527861.plus.aac.p.m4a",
+          "sha256": "f7b9de6da776aa17e18e151abb4d7323d734fa447b0dedddb908d1a64bca05df",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d3b2e6014a1321fb4a2ab2fb38f9d4a764e61ac3a9692fd331c9d5f1c91fb405",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.166503558669797,
+          "checkedAt": "2026-12-17T20:09:54.184Z",
+          "recordingId": "apple_music:1848189953",
+          "artist": "Rizky Mustafa",
+          "song": "Dream (Breakbeat)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/fe/16/b7fe1687-60f0-2e80-9ec7-b6c5e06a4512/mzaf_15921850568960527861.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "04ccf96c1d69e554aeac3b1ff709a7550e4200bbe1210e7d52fff7475f2e7c9f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "breakbeat",
+        "artist": "ALDO KAMS",
+        "song": "DEEP TECHNO",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/99/4b/83994bcb-1887-96cc-38b4-239b64599d1c/mzaf_13783131686623835480.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/46/07/944607cb-c2ef-3416-5969-865d388df7dc/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-05-26",
+        "duration_sec": "126.857",
+        "artist_genre": "breakbeat",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deep-techno/6774315367",
+        "source_url": "https://music.apple.com/us/album/deep-techno/6774315367?i=6774315374&uo=4",
+        "recording_id": "apple_music:6774315374",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "breakbeat",
+        "artist": "ALDO KAMS",
+        "song": "DEEP TECHNO",
+        "recordingUrl": "https://music.apple.com/us/album/deep-techno/6774315367?i=6774315374&uo=4",
+        "recordingId": "apple_music:6774315374",
+        "provider": "apple_music",
+        "appleTrackId": "6774315374",
+        "releaseTitle": "STADIUM BREAKBEAT",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/99/4b/83994bcb-1887-96cc-38b4-239b64599d1c/mzaf_13783131686623835480.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deep-techno/6774315367",
+        "evidenceLabel": "Apple Music · STADIUM BREAKBEAT",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6774315367",
+        "appleArtistId": "1611414017",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/deep-techno/6774315367",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "ALDO KAMS"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:14.969Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/99/4b/83994bcb-1887-96cc-38b4-239b64599d1c/mzaf_13783131686623835480.plus.aac.p.m4a",
+          "sha256": "35f0279644c9ad88e6d453c2c9b860ff6b3a059da3caf4613422bcbe8dfe7da7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "656f9d188b13e64947d0e640f2adcbb1d92cf8ffaba0f322d05918fe2dcc0968",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.18839143166739,
+          "checkedAt": "2026-12-17T20:09:14.969Z",
+          "recordingId": "apple_music:6774315374",
+          "artist": "ALDO KAMS",
+          "song": "DEEP TECHNO",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/99/4b/83994bcb-1887-96cc-38b4-239b64599d1c/mzaf_13783131686623835480.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ed4ce8819680f3a5086f26a11449322e2ae20a40a88564be21d1bb2b91a32849"
+        }
       }
     }
   ],

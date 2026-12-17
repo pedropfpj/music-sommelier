@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "berlin_school",
-  "checkedAt": "2026-12-15T01:03:19.606Z",
+  "checkedAt": "2026-12-17T20:09:26.375Z",
   "records": [
     {
       "row": {
@@ -904,6 +904,182 @@
           "extraPlayCalls": 0,
           "receiptSha256": "b3987442c8d49f144ca2c74304c828a53bd8f926927f6a7a205e37ecbc18825f",
           "approvedInputRecordSha256": "0dbd8a383141d364e294504176d8d94070081114d74e4988f3b3e85b9d3fbbd3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "AstroCycle",
+        "song": "Nebular Drift",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/db/c7/afdbc7a6-cd71-6ccb-fe2f-41ef93d07049/mzaf_4085184018405929335.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/95/ca/f495cae1-29f8-cef2-978f-99e44f6019b3/199502463663_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-09-24",
+        "duration_sec": "287.64",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nebular-drift/1840702095",
+        "source_url": "https://music.apple.com/us/album/nebular-drift/1840702095?i=1840702346&uo=4",
+        "recording_id": "apple_music:1840702346",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "AstroCycle",
+        "song": "Nebular Drift",
+        "recordingUrl": "https://music.apple.com/us/album/nebular-drift/1840702095?i=1840702346&uo=4",
+        "recordingId": "apple_music:1840702346",
+        "provider": "apple_music",
+        "appleTrackId": "1840702346",
+        "releaseTitle": "Cosmic Currents (Berlin School Journeys)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/db/c7/afdbc7a6-cd71-6ccb-fe2f-41ef93d07049/mzaf_4085184018405929335.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nebular-drift/1840702095",
+        "evidenceLabel": "Apple Music · Cosmic Currents (Berlin School Journeys)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840702095",
+        "appleArtistId": "1815632346",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/nebular-drift/1840702095",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "AstroCycle"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:26.375Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/db/c7/afdbc7a6-cd71-6ccb-fe2f-41ef93d07049/mzaf_4085184018405929335.plus.aac.p.m4a",
+          "sha256": "ec254caf621a861b172d0d007c5eb005212e47caa2877b030050ccc106048d61",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "da96608aa561d89b2414cfefc6fe9abb9d1438973219fa1525e7c3d6d28a7b57",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1727700569986013,
+          "checkedAt": "2026-12-17T20:09:26.375Z",
+          "recordingId": "apple_music:1840702346",
+          "artist": "AstroCycle",
+          "song": "Nebular Drift",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/db/c7/afdbc7a6-cd71-6ccb-fe2f-41ef93d07049/mzaf_4085184018405929335.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "679de3fc174f8675c4b036bac5d2a2de6ee1868002e0abe8d3d66e5972cbe89b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "berlin_school",
+        "artist": "MHG",
+        "song": "Watch Out",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/88/26/c18826b7-bff7-455f-d552-2178e50eb61c/mzaf_4892024956227454182.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/be/31/97be3159-275c-eadc-7a3f-ec5adc62467a/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-06",
+        "duration_sec": "369.48",
+        "artist_genre": "berlin school",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/watch-out/1864552166",
+        "source_url": "https://music.apple.com/us/album/watch-out/1864552166?i=1864552171&uo=4",
+        "recording_id": "apple_music:1864552171",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "berlin_school",
+        "artist": "MHG",
+        "song": "Watch Out",
+        "recordingUrl": "https://music.apple.com/us/album/watch-out/1864552166?i=1864552171&uo=4",
+        "recordingId": "apple_music:1864552171",
+        "provider": "apple_music",
+        "appleTrackId": "1864552171",
+        "releaseTitle": "Tree : Berlin School in Seoul",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/88/26/c18826b7-bff7-455f-d552-2178e50eb61c/mzaf_4892024956227454182.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/watch-out/1864552166",
+        "evidenceLabel": "Apple Music · Tree : Berlin School in Seoul",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1864552166",
+        "appleArtistId": "1863217250",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/watch-out/1864552166",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MHG"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:26.558Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/88/26/c18826b7-bff7-455f-d552-2178e50eb61c/mzaf_4892024956227454182.plus.aac.p.m4a",
+          "sha256": "af5e19cab0af99b3283bc741e30bbec0974aa1672fd58721fe3b8ddd133446d9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2c114e0f9f9d8b2a2ed36d4196f938f2312133e6a728621d902479f8b3c1d740",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1472178763351746,
+          "checkedAt": "2026-12-17T20:08:26.558Z",
+          "recordingId": "apple_music:1864552171",
+          "artist": "MHG",
+          "song": "Watch Out",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/88/26/c18826b7-bff7-455f-d552-2178e50eb61c/mzaf_4892024956227454182.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a4335233140a301ef4128e4f99d888176215668b73aeecfdbe1582746747b55f"
         }
       }
     }

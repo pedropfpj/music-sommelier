@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "dark_experimental",
-  "checkedAt": "2026-12-15T01:06:24.109Z",
+  "checkedAt": "2026-12-17T20:06:11.861Z",
   "records": [
     {
       "row": {
@@ -2673,6 +2673,182 @@
           "extraPlayCalls": 0,
           "receiptSha256": "6003c7eb41717ff3e71d60eaaaa1c13fc81a569502c2d2bedb79716505a17923",
           "approvedInputRecordSha256": "9d5b25151a19ed028486710c10fbef55e9d49d6d28105803ee1d401dbc3c4093"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "SHARKFACE",
+        "song": "Euphorbia",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/71/46/16/7146163b-2b70-0422-a81c-f8bfd2e3838c/mzaf_9517635246047439644.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/01/71/87017163-b3ea-ec06-8a0c-8a461fb1a958/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-12",
+        "duration_sec": "415.852",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "source_url": "https://music.apple.com/us/album/euphorbia/1614394406?i=1614395196&uo=4",
+        "recording_id": "apple_music:1614395196",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "SHARKFACE",
+        "song": "Euphorbia",
+        "recordingUrl": "https://music.apple.com/us/album/euphorbia/1614394406?i=1614395196&uo=4",
+        "recordingId": "apple_music:1614395196",
+        "provider": "apple_music",
+        "appleTrackId": "1614395196",
+        "releaseTitle": "Flores Venenum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/71/46/16/7146163b-2b70-0422-a81c-f8bfd2e3838c/mzaf_9517635246047439644.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "evidenceLabel": "Metacortex Records · Flores Venenum · dark experimental · 217 BPM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614394406",
+        "appleArtistId": "1614341238",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/euphorbia/1614394406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SHARKFACE"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:06.838Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/71/46/16/7146163b-2b70-0422-a81c-f8bfd2e3838c/mzaf_9517635246047439644.plus.aac.p.m4a",
+          "sha256": "a3b1323ef132f6e54143ce292e4eea431d3f0ac2395a763cde021bc02d16c96b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8d709709df78f04a59a4591b0aaba2c55f987f574b8bfbe490c51ea1488a6222",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1435728903311233,
+          "checkedAt": "2026-12-17T20:06:06.838Z",
+          "recordingId": "apple_music:1614395196",
+          "artist": "SHARKFACE",
+          "song": "Euphorbia",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/71/46/16/7146163b-2b70-0422-a81c-f8bfd2e3838c/mzaf_9517635246047439644.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b12b1c089de90aa56e1d4f6ee9eef4716f6e068149a79c9296acdef1417beffc"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dark_experimental",
+        "artist": "Elvenfolk",
+        "song": "Arbus Precatorius",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/39/58/3e/39583ec8-b312-0442-0dd8-ab3657953f85/mzaf_7370173576785018503.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/01/71/87017163-b3ea-ec06-8a0c-8a461fb1a958/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-12",
+        "duration_sec": "395.894",
+        "artist_genre": "dark experimental",
+        "confidence": "high",
+        "genre_evidence_url": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "source_url": "https://music.apple.com/us/album/arbus-precatorius/1614394406?i=1614395207&uo=4",
+        "recording_id": "apple_music:1614395207",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dark_experimental",
+        "artist": "Elvenfolk",
+        "song": "Arbus Precatorius",
+        "recordingUrl": "https://music.apple.com/us/album/arbus-precatorius/1614394406?i=1614395207&uo=4",
+        "recordingId": "apple_music:1614395207",
+        "provider": "apple_music",
+        "appleTrackId": "1614395207",
+        "releaseTitle": "Flores Venenum",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/39/58/3e/39583ec8-b312-0442-0dd8-ab3657953f85/mzaf_7370173576785018503.plus.aac.p.m4a",
+        "evidenceUrl": "https://metacortexrecords.bandcamp.com/album/va-flores-venenum",
+        "evidenceLabel": "Metacortex Records · Flores Venenum · dark experimental · 213 BPM",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614394406",
+        "appleArtistId": "1436859636",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/arbus-precatorius/1614394406",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Elvenfolk"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:11.861Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/39/58/3e/39583ec8-b312-0442-0dd8-ab3657953f85/mzaf_7370173576785018503.plus.aac.p.m4a",
+          "sha256": "88ee20468c828acc21a09f3098b835ec781ab71ca602049b916959a136f468ea",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8d709709df78f04a59a4591b0aaba2c55f987f574b8bfbe490c51ea1488a6222",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1232474996635435,
+          "checkedAt": "2026-12-17T20:06:11.861Z",
+          "recordingId": "apple_music:1614395207",
+          "artist": "Elvenfolk",
+          "song": "Arbus Precatorius",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/39/58/3e/39583ec8-b312-0442-0dd8-ab3657953f85/mzaf_7370173576785018503.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e3edf8fa93c5ebd70747683050e27f5bf3970ad5551a3fa0a5b84652dd4ea185"
         }
       }
     }

@@ -9,7 +9,7 @@ const root = new URL('../', import.meta.url);
 const source = file => readFile(new URL(file, root), 'utf8');
 const [html, app, script] = await Promise.all(['index.html', 'app.js', 'web-style-art.js'].map(source));
 assert.equal(EXPECTED_WEB_GROUP_COUNT, 18);
-assert.equal(EXPECTED_WEB_STYLE_IDS.length, 204);
+assert.equal(EXPECTED_WEB_STYLE_IDS.length, 216);
 
 // Reconstruct the browser's groups independently of the art manifest. The web
 // app moves existing Rock / Wave options (notably darkwave) before adding

@@ -745,6 +745,94 @@
           "approvedInputRecordSha256": "f70356b714e3cb5aee71174334c62abd0c44c750fb0713a98fe8a7022e0dba01"
         }
       }
+    },
+    {
+      "row": {
+        "style": "progressive_house",
+        "artist": "Way Out West",
+        "song": "Slam",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/b8/c2/65b8c2f9-6377-590a-1825-3235e034db7c/mzaf_2661248309994744450.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/7a/19/bf/7a19bf48-9a34-6d61-52e3-188917f31ad4/5039060310199.png/600x600bb.jpg",
+        "release_date": "2017-06-09",
+        "duration_sec": "364.641",
+        "artist_genre": "progressive house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/progressive-house-essentials/pl.e3cb2410abe94f1fb2f60b4974f32194",
+        "source_url": "https://music.apple.com/us/album/slam/1226686015?i=1226686374&uo=4",
+        "recording_id": "apple_music:1226686374",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_house",
+        "artist": "Way Out West",
+        "song": "Slam",
+        "recordingUrl": "https://music.apple.com/us/album/slam/1226686015?i=1226686374&uo=4",
+        "recordingId": "apple_music:1226686374",
+        "provider": "apple_music",
+        "appleTrackId": "1226686374",
+        "releaseTitle": "Tuesday Maybe",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/b8/c2/65b8c2f9-6377-590a-1825-3235e034db7c/mzaf_2661248309994744450.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/progressive-house-essentials/pl.e3cb2410abe94f1fb2f60b4974f32194",
+        "evidenceLabel": "Progressive House Essentials - Playlist - Apple Music · Slam",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1226686015",
+        "appleArtistId": "4457631",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/slam/1226686015",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Way Out West"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:02:59.408Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/b8/c2/65b8c2f9-6377-590a-1825-3235e034db7c/mzaf_2661248309994744450.plus.aac.p.m4a",
+          "sha256": "c1c57cb8718005ef9c688e6c7f364e97a21688346b30fb5d08bf1d548f3e6672",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2f955c0ede4ee6247dda551e91c23535484135768df5e0b72fdfc7178beb107",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.161640640669174,
+          "checkedAt": "2026-12-17T20:02:59.408Z",
+          "recordingId": "apple_music:1226686374",
+          "artist": "Way Out West",
+          "song": "Slam",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/b8/c2/65b8c2f9-6377-590a-1825-3235e034db7c/mzaf_2661248309994744450.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "195b07d35fca3d859944a77b64468fba9af314496f9c8412be1f8422468fdacd"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -759,7 +847,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-15T01:00:55.134Z",
+  "checkedAt": "2026-12-17T20:02:59.408Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:688060209",

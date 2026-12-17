@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "melodic_house",
-  "checkedAt": "2026-12-15T01:04:56.895Z",
+  "checkedAt": "2026-12-17T20:04:38.747Z",
   "records": [
     {
       "row": {
@@ -948,6 +948,270 @@
           "extraPlayCalls": 0,
           "receiptSha256": "f95bdf1630f747f4548597694fb46fed4f3fc3f4934cbb413886ffb357772330",
           "approvedInputRecordSha256": "ba4cade50a19b37487215ffc755a224b66b58c8efce2f88c9deed4d0ef5284bf"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "Atrym",
+        "song": "Alive",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9a/25/ab/9a25ab50-27c7-34cd-156c-04ddafcd2e6f/mzaf_11322602179988335797.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/98/d1/b5/98d1b55c-79f7-900c-a708-68b50721618f/823675286438_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-24",
+        "duration_sec": "299.016",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "source_url": "https://music.apple.com/us/album/alive/1712359342?i=1712359344&uo=4",
+        "recording_id": "apple_music:1712359344",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "Atrym",
+        "song": "Alive",
+        "recordingUrl": "https://music.apple.com/us/album/alive/1712359342?i=1712359344&uo=4",
+        "recordingId": "apple_music:1712359344",
+        "provider": "apple_music",
+        "appleTrackId": "1712359344",
+        "releaseTitle": "Alive - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9a/25/ab/9a25ab50-27c7-34cd-156c-04ddafcd2e6f/mzaf_11322602179988335797.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "evidenceLabel": "Melodic House 2025 by Physical Presents - Apple Music · Alive",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1712359342",
+        "appleArtistId": "1640756321",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/alive/1712359342",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Atrym"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:37.606Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9a/25/ab/9a25ab50-27c7-34cd-156c-04ddafcd2e6f/mzaf_11322602179988335797.plus.aac.p.m4a",
+          "sha256": "3b9605b7e800611ec41877f6a8b7c914433294da89061124f0d89029a544815f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "92daddbfb30715203c2c1dbaebce51adaa0820057099fdc40a616b86e376dc64",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1829228243292116,
+          "checkedAt": "2026-12-17T20:04:37.606Z",
+          "recordingId": "apple_music:1712359344",
+          "artist": "Atrym",
+          "song": "Alive",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9a/25/ab/9a25ab50-27c7-34cd-156c-04ddafcd2e6f/mzaf_11322602179988335797.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5d3c6057f26eb24f0f59e4415636b1b7bf8fb5e48e4e9c19fe49d0a782750b16"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "BIONT",
+        "song": "Stars.Wav",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/62/23/23622366-0ef9-7583-7523-70d92e31e7af/mzaf_1054323121130710002.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/60/80/32/60803249-7ff6-bd2e-a861-0cb19508d95e/823675235931_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-10-05",
+        "duration_sec": "178.674",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "source_url": "https://music.apple.com/us/album/stars-wav/1712956174?i=1712956176&uo=4",
+        "recording_id": "apple_music:1712956176",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "BIONT",
+        "song": "Stars.Wav",
+        "recordingUrl": "https://music.apple.com/us/album/stars-wav/1712956174?i=1712956176&uo=4",
+        "recordingId": "apple_music:1712956176",
+        "provider": "apple_music",
+        "appleTrackId": "1712956176",
+        "releaseTitle": "Stars.Wav - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/62/23/23622366-0ef9-7583-7523-70d92e31e7af/mzaf_1054323121130710002.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "evidenceLabel": "Melodic House 2025 by Physical Presents - Apple Music · Stars.Wav",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1712956174",
+        "appleArtistId": "1529823704",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/stars-wav/1712956174",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BIONT"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:38.747Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/62/23/23622366-0ef9-7583-7523-70d92e31e7af/mzaf_1054323121130710002.plus.aac.p.m4a",
+          "sha256": "386177f33122c41433e0b976503b25c18c5500f288a51d6bb8fee52ab5ea8ca1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8e19da53490083eb2fc5912ab185f97e304cdf8e64618e1be28783828f3015be",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.116608404005018,
+          "checkedAt": "2026-12-17T20:04:38.747Z",
+          "recordingId": "apple_music:1712956176",
+          "artist": "BIONT",
+          "song": "Stars.Wav",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/62/23/23622366-0ef9-7583-7523-70d92e31e7af/mzaf_1054323121130710002.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "54ed355cc0fb25c76236632a049367cad28fc0dfa9bbe23dcd1b88b31e22198a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "melodic_house",
+        "artist": "Prash",
+        "song": "Know",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/01/43/4b0143e5-707c-372d-1773-00e139c991da/mzaf_16305261143948946213.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e6/bc/81/e6bc81e6-9772-3b12-68cc-0ba0d56ef651/823675237638_cover.jpg/600x600bb.jpg",
+        "release_date": "2022-10-19",
+        "duration_sec": "230.164",
+        "artist_genre": "melodic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "source_url": "https://music.apple.com/us/album/know/1712956191?i=1712956192&uo=4",
+        "recording_id": "apple_music:1712956192",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "melodic_house",
+        "artist": "Prash",
+        "song": "Know",
+        "recordingUrl": "https://music.apple.com/us/album/know/1712956191?i=1712956192&uo=4",
+        "recordingId": "apple_music:1712956192",
+        "provider": "apple_music",
+        "appleTrackId": "1712956192",
+        "releaseTitle": "Know - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/01/43/4b0143e5-707c-372d-1773-00e139c991da/mzaf_16305261143948946213.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/melodic-house-2025/pl.226ff7fb67bd45f8bf71c8fcd091c647",
+        "evidenceLabel": "Melodic House 2025 by Physical Presents - Apple Music · Know",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1712956191",
+        "appleArtistId": "728457041",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/know/1712956191",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Prash"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:37.750Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/01/43/4b0143e5-707c-372d-1773-00e139c991da/mzaf_16305261143948946213.plus.aac.p.m4a",
+          "sha256": "9e5bb2b565cc9e5ec402ad8e885565ae33942070d8f4cd8efa8854d05c80b367",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dbe3fec492e5443d91d104cfd4a82cc5982c89d015d9a135e5b54c15acfc477c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.195804738331381,
+          "checkedAt": "2026-12-17T20:04:37.750Z",
+          "recordingId": "apple_music:1712956192",
+          "artist": "Prash",
+          "song": "Know",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/01/43/4b0143e5-707c-372d-1773-00e139c991da/mzaf_16305261143948946213.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "61e949fa2bd610247fbe3a692107994354af7bd96c10a8db692fec7d7f01005f"
         }
       }
     }

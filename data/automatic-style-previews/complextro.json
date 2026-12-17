@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "complextro",
-  "checkedAt": "2026-12-13T22:25:13.466Z",
+  "checkedAt": "2026-12-17T20:09:40.941Z",
   "records": [
     {
       "row": {
@@ -454,6 +454,94 @@
           "extraPlayCalls": 0,
           "receiptSha256": "a2a338cd4bf155387c23e3863c8885e131759b16dfc3637366b7793ed5f624af",
           "approvedInputRecordSha256": "cb511c9ea6d16c6cb15850edc458b4c229b73f82eb7f918cbf183903f6b88e3b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "complextro",
+        "artist": "Ghost Rider",
+        "song": "Nasty",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b8/9a/88/b89a887e-31b7-fc97-1430-6bfdd02447c4/mzaf_9018912904873720300.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/55/a3/90/55a3907d-6b94-15fe-a82a-bc95499022d7/4250250405919_Cover.jpg/600x600bb.jpg",
+        "release_date": "2013-07-05",
+        "duration_sec": "493.913",
+        "artist_genre": "complextro",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/nasty/659771656",
+        "source_url": "https://music.apple.com/gb/album/nasty/659771656?i=659771668&uo=4",
+        "recording_id": "apple_music:659771668",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "complextro",
+        "artist": "Ghost Rider",
+        "song": "Nasty",
+        "recordingUrl": "https://music.apple.com/gb/album/nasty/659771656?i=659771668&uo=4",
+        "recordingId": "apple_music:659771668",
+        "provider": "apple_music",
+        "appleTrackId": "659771668",
+        "releaseTitle": "Complextro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b8/9a/88/b89a887e-31b7-fc97-1430-6bfdd02447c4/mzaf_9018912904873720300.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/nasty/659771656",
+        "evidenceLabel": "Apple Music · Complextro",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "659771656",
+        "appleArtistId": "214869062",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/nasty/659771656",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ghost Rider"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:40.941Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b8/9a/88/b89a887e-31b7-fc97-1430-6bfdd02447c4/mzaf_9018912904873720300.plus.aac.p.m4a",
+          "sha256": "294c4fb65a5e530dad7d69ffc102e70fd315203c26d4599cea7e560fd4a9f77c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "3e60960a28010fd6f94902082d8cd6efc97321f9a5ee59d99b09a5b5d26e213c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144918848671116,
+          "checkedAt": "2026-12-17T20:09:40.941Z",
+          "recordingId": "apple_music:659771668",
+          "artist": "Ghost Rider",
+          "song": "Nasty",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b8/9a/88/b89a887e-31b7-fc97-1430-6bfdd02447c4/mzaf_9018912904873720300.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "84b4489de8c68000c445c6092bc2d7a45f7ea9792b414941b9d83b1468d93bb7"
         }
       }
     }

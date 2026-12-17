@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "kuduro_eletronico",
-  "checkedAt": "2026-12-15T00:59:49.373Z",
+  "checkedAt": "2026-12-17T20:08:05.625Z",
   "records": [
     {
       "row": {
@@ -994,6 +994,622 @@
           "extraPlayCalls": 0,
           "receiptSha256": "10ea47a4884bdfe78b0b32ecf22cecc59ed9d787022cfff374f23dbc794a8855",
           "approvedInputRecordSha256": "e7c1121ad1f4d084a0413afca94aed0c7a3e41301e04443f22624c81aeecdbb4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Mauro Pastrana",
+        "song": "Má Vida",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b2/7e/a2/b27ea2a6-1157-3b94-ea35-b78b72d52886/mzaf_12365610221184344410.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/f9/bf/20/f9bf20b2-1b34-002d-9755-b97652e50a8f/889845288053.jpg/600x600bb.jpg",
+        "release_date": "2015-03-31",
+        "duration_sec": "203.346",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/m%C3%A1-vida/1011210543?i=1011210852&uo=4",
+        "recording_id": "apple_music:1011210852",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Mauro Pastrana",
+        "song": "Má Vida",
+        "recordingUrl": "https://music.apple.com/us/album/m%C3%A1-vida/1011210543?i=1011210852&uo=4",
+        "recordingId": "apple_music:1011210852",
+        "provider": "apple_music",
+        "appleTrackId": "1011210852",
+        "releaseTitle": "Má Vida - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b2/7e/a2/b27ea2a6-1157-3b94-ea35-b78b72d52886/mzaf_12365610221184344410.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Kuduro Essentials - Playlist - Apple Music · Má Vida",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1011210543",
+        "appleArtistId": "987379233",
+        "applePrimaryGenre": "African",
+        "metadataUrl": "https://music.apple.com/us/album/m%C3%A1-vida/1011210543",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mauro Pastrana"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:21.426Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b2/7e/a2/b27ea2a6-1157-3b94-ea35-b78b72d52886/mzaf_12365610221184344410.plus.aac.p.m4a",
+          "sha256": "6bc59fbe599b8c970e3d07edf026e3295acb22dc191d73fc45671bdfe4fc6515",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "16e7ab43dc3a6333cc688413e4eec192a934c0f9a774e59f77799e34f7a4c605",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.188794699334412,
+          "checkedAt": "2026-12-17T20:07:21.426Z",
+          "recordingId": "apple_music:1011210852",
+          "artist": "Mauro Pastrana",
+          "song": "Má Vida",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b2/7e/a2/b27ea2a6-1157-3b94-ea35-b78b72d52886/mzaf_12365610221184344410.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f7782d3214c1787a033948347ad587eae3c395c4909acc59ac3353fb78bbe163"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Se Mal",
+        "song": "Dança do Sal",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/29/58/df2958cc-8053-5c2e-8aff-5c9591d363b8/mzaf_5668613245456660539.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/9a/ff/1b/9aff1bae-7369-708f-490c-1cd2bc538ade/190374977203.jpg/600x600bb.jpg",
+        "release_date": "2009-08-10",
+        "duration_sec": "194.573",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/dan%C3%A7a-do-sal/1136716961?i=1136723537&uo=4",
+        "recording_id": "apple_music:1136723537",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Se Mal",
+        "song": "Dança do Sal",
+        "recordingUrl": "https://music.apple.com/us/album/dan%C3%A7a-do-sal/1136716961?i=1136723537&uo=4",
+        "recordingId": "apple_music:1136723537",
+        "provider": "apple_music",
+        "appleTrackId": "1136723537",
+        "releaseTitle": "Kuduro",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/29/58/df2958cc-8053-5c2e-8aff-5c9591d363b8/mzaf_5668613245456660539.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Kuduro Essentials - Playlist - Apple Music · Dança do Sal",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1136716961",
+        "appleArtistId": "194850647",
+        "applePrimaryGenre": "African",
+        "metadataUrl": "https://music.apple.com/us/album/dan%C3%A7a-do-sal/1136716961",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Se Mal"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:59.401Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/29/58/df2958cc-8053-5c2e-8aff-5c9591d363b8/mzaf_5668613245456660539.plus.aac.p.m4a",
+          "sha256": "41fcefce2a381d66e1a1e2edf96ff30c664224ffc997e3995eb26b564176ec13",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7b856ec0d15f84ae0eaf74a50edb01adc0361220ccf2fc84e26d41d8165ead2c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150191047993698,
+          "checkedAt": "2026-12-17T20:04:59.401Z",
+          "recordingId": "apple_music:1136723537",
+          "artist": "Se Mal",
+          "song": "Dança do Sal",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/29/58/df2958cc-8053-5c2e-8aff-5c9591d363b8/mzaf_5668613245456660539.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38e9d4716d71945c364ff760437c21ce74c6de84ad2b595be553b67159b2ddb6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "O Trio",
+        "song": "Pé no Ar",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/74/75/e97475e8-9bf5-4cfe-7809-2d6b72856433/mzaf_3657141908089475443.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/94/94/2c/94942c3b-40bc-2498-62d0-1198b04434ba/8429006963256.jpg/600x600bb.jpg",
+        "release_date": "2017-03-31",
+        "duration_sec": "285.936",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/p%C3%A9-no-ar/1221477872?i=1221479815&uo=4",
+        "recording_id": "apple_music:1221479815",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "O Trio",
+        "song": "Pé no Ar",
+        "recordingUrl": "https://music.apple.com/us/album/p%C3%A9-no-ar/1221477872?i=1221479815&uo=4",
+        "recordingId": "apple_music:1221479815",
+        "provider": "apple_music",
+        "appleTrackId": "1221479815",
+        "releaseTitle": "Pé no Ar - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/74/75/e97475e8-9bf5-4cfe-7809-2d6b72856433/mzaf_3657141908089475443.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Kuduro Essentials - Playlist - Apple Music · Pé no Ar",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1221477872",
+        "appleArtistId": "1221479812",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/p%C3%A9-no-ar/1221477872",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "O Trio"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:56.464Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/74/75/e97475e8-9bf5-4cfe-7809-2d6b72856433/mzaf_3657141908089475443.plus.aac.p.m4a",
+          "sha256": "f78524f8451e0a0d522d1bd715607ddd1481becc26e1db84f38f041c6676014b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a16a140334338734f9ad04e096ec6e3eec48ebfd7b8e426ec9a989119299a3ce",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.162864197336607,
+          "checkedAt": "2026-12-17T20:04:56.464Z",
+          "recordingId": "apple_music:1221479815",
+          "artist": "O Trio",
+          "song": "Pé no Ar",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/74/75/e97475e8-9bf5-4cfe-7809-2d6b72856433/mzaf_3657141908089475443.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64fa0d695f5bae8338920e1ea72c364e3d443934a7318bdd5792c711577f5209"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Nerú Americano",
+        "song": "Zaranza",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/72/c0/7a/72c07a7f-05fe-186a-f9d2-a4b3607869e2/mzaf_8115345412410976139.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ec/0b/96/ec0b96a4-2b85-f43c-f77e-b2878ddd67d6/191773687823.jpg/600x600bb.jpg",
+        "release_date": "2017-09-04",
+        "duration_sec": "217.13",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/zaranza/1278997768?i=1278997777&uo=4",
+        "recording_id": "apple_music:1278997777",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Nerú Americano",
+        "song": "Zaranza",
+        "recordingUrl": "https://music.apple.com/us/album/zaranza/1278997768?i=1278997777&uo=4",
+        "recordingId": "apple_music:1278997777",
+        "provider": "apple_music",
+        "appleTrackId": "1278997777",
+        "releaseTitle": "Zaranza - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/72/c0/7a/72c07a7f-05fe-186a-f9d2-a4b3607869e2/mzaf_8115345412410976139.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Kuduro Essentials - Playlist - Apple Music · Zaranza",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1278997768",
+        "appleArtistId": "1140217156",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/zaranza/1278997768",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nerú Americano"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:19.791Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/72/c0/7a/72c07a7f-05fe-186a-f9d2-a4b3607869e2/mzaf_8115345412410976139.plus.aac.p.m4a",
+          "sha256": "e1d286afa931674828eccdeb42c778ca4247aca495f0f7a5fc737b9631dea60f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "04222cdaef3cdf4557b374e2cacc835f02dff8c88ea6de90e3d877664828d821",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.15248314166876,
+          "checkedAt": "2026-12-17T20:07:19.791Z",
+          "recordingId": "apple_music:1278997777",
+          "artist": "Nerú Americano",
+          "song": "Zaranza",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/72/c0/7a/72c07a7f-05fe-186a-f9d2-a4b3607869e2/mzaf_8115345412410976139.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aaef6f49426c951bfb70cedfef09aa10c4959656d45d454a21dfb7fbb35f1b39"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Les Princes du Kuduro",
+        "song": "Mwangolé",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/ee/3f/e4ee3f82-8fd8-c1e9-696c-e7d24f24db62/mzaf_18261269064171884095.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/24/b6/20/mzi.sjnhmflo.jpg/600x600bb.jpg",
+        "release_date": "2009-06-10",
+        "duration_sec": "195.736",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/mwangol%C3%A9/320876407?i=320876436&uo=4",
+        "recording_id": "apple_music:320876436",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Les Princes du Kuduro",
+        "song": "Mwangolé",
+        "recordingUrl": "https://music.apple.com/us/album/mwangol%C3%A9/320876407?i=320876436&uo=4",
+        "recordingId": "apple_music:320876436",
+        "provider": "apple_music",
+        "appleTrackId": "320876436",
+        "releaseTitle": "Mwangolé - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/ee/3f/e4ee3f82-8fd8-c1e9-696c-e7d24f24db62/mzaf_18261269064171884095.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Kuduro Essentials - Playlist - Apple Music · Mwangolé",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "320876407",
+        "appleArtistId": "313214870",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/mwangol%C3%A9/320876407",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Les Princes du Kuduro"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:05.625Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/ee/3f/e4ee3f82-8fd8-c1e9-696c-e7d24f24db62/mzaf_18261269064171884095.plus.aac.p.m4a",
+          "sha256": "3c1ffd3151497e7692a04101b4adcc87f6d61ad5ea4d982f8b277ce18ce7adba",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "70617590cbb14e7fc25aced14e17b2d30ea0d5e69c38bf0aeeacf33df25bb334",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1603133406622397,
+          "checkedAt": "2026-12-17T20:08:05.625Z",
+          "recordingId": "apple_music:320876436",
+          "artist": "Les Princes du Kuduro",
+          "song": "Mwangolé",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/ee/3f/e4ee3f82-8fd8-c1e9-696c-e7d24f24db62/mzaf_18261269064171884095.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9cc948779bc4f547b903f7521813c52db4bb7dd5ee4e153fe607e54443b3b5e0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Cabo Snoop",
+        "song": "Prakatatumba",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/a8/36/b4a8362a-08c1-1f1c-ecaf-1e504bf08667/mzaf_1522075214040920658.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/32/a1/2a/mzi.zocjncjk.jpg/600x600bb.jpg",
+        "release_date": "2011-03-15",
+        "duration_sec": "239.989",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/prakatatumba/425729402?i=425729409&uo=4",
+        "recording_id": "apple_music:425729409",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Cabo Snoop",
+        "song": "Prakatatumba",
+        "recordingUrl": "https://music.apple.com/us/album/prakatatumba/425729402?i=425729409&uo=4",
+        "recordingId": "apple_music:425729409",
+        "provider": "apple_music",
+        "appleTrackId": "425729409",
+        "releaseTitle": "Bluetooth",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/a8/36/b4a8362a-08c1-1f1c-ecaf-1e504bf08667/mzaf_1522075214040920658.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Kuduro Essentials - Playlist - Apple Music · Prakatatumba",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "425729402",
+        "appleArtistId": "379916959",
+        "applePrimaryGenre": "Worldwide",
+        "metadataUrl": "https://music.apple.com/us/album/prakatatumba/425729402",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cabo Snoop"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:28.074Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/a8/36/b4a8362a-08c1-1f1c-ecaf-1e504bf08667/mzaf_1522075214040920658.plus.aac.p.m4a",
+          "sha256": "67030053c6c62235be1f90c09b2c4e61502641c4245a146773c33aaaf21c7ad3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9e23276aef60627637b9cd93f4babe487db5d177b932c3051cb105cae7b0d64f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.173553099328536,
+          "checkedAt": "2026-12-17T20:06:28.074Z",
+          "recordingId": "apple_music:425729409",
+          "artist": "Cabo Snoop",
+          "song": "Prakatatumba",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/a8/36/b4a8362a-08c1-1f1c-ecaf-1e504bf08667/mzaf_1522075214040920658.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b2aefd1dae912789ea477b397762d0ac35518f1ad8d80384e13957727241e2f7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kuduro_eletronico",
+        "artist": "Os Vagabanda",
+        "song": "Manganza",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/54/b3/5254b3b3-0f57-2ace-0975-e47aedaff319/mzaf_15678975285872337617.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/91/bd/1e/91bd1ed2-3cae-7bf1-c1cb-1d98c788e06d/889176955730.jpg/600x600bb.jpg",
+        "release_date": "2015-04-09",
+        "duration_sec": "364.787",
+        "artist_genre": "kuduro eletronico",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "source_url": "https://music.apple.com/us/album/manganza/998345970?i=998346344&uo=4",
+        "recording_id": "apple_music:998346344",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kuduro_eletronico",
+        "artist": "Os Vagabanda",
+        "song": "Manganza",
+        "recordingUrl": "https://music.apple.com/us/album/manganza/998345970?i=998346344&uo=4",
+        "recordingId": "apple_music:998346344",
+        "provider": "apple_music",
+        "appleTrackId": "998346344",
+        "releaseTitle": "Cafucafuca",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/54/b3/5254b3b3-0f57-2ace-0975-e47aedaff319/mzaf_15678975285872337617.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/kuduro-essentials/pl.ecef0a922ca740b399d18632cccd1562",
+        "evidenceLabel": "Kuduro Essentials - Playlist - Apple Music · Manganza",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "998345970",
+        "appleArtistId": "329156826",
+        "applePrimaryGenre": "Afro-Beat",
+        "metadataUrl": "https://music.apple.com/us/album/manganza/998345970",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Os Vagabanda"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:56.722Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/54/b3/5254b3b3-0f57-2ace-0975-e47aedaff319/mzaf_15678975285872337617.plus.aac.p.m4a",
+          "sha256": "15eebc94c58898f4b9b8c1b9d20ab048391c7e0ae6a3fa690116d1d4967c6027",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3f881dbf9f346432ee525983fb9fd04e46a8b81a2a78e6464292aeef0df794b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1784318676619616,
+          "checkedAt": "2026-12-17T20:06:56.722Z",
+          "recordingId": "apple_music:998346344",
+          "artist": "Os Vagabanda",
+          "song": "Manganza",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/54/b3/5254b3b3-0f57-2ace-0975-e47aedaff319/mzaf_15678975285872337617.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a596bac422b5b7a2f78c56a60d6545b0cd254b39824fc8f4b761950de34ba33"
         }
       }
     }

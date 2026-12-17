@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "big_room_techno",
-  "checkedAt": "2026-12-15T01:04:58.111Z",
+  "checkedAt": "2026-12-17T20:09:04.561Z",
   "records": [
     {
       "row": {
@@ -802,6 +802,798 @@
           "extraPlayCalls": 0,
           "receiptSha256": "556af4b36be6a26e10077eaccd68aa9c9a7c2664a8fb66d9f7d34ce0e4fb8dbf",
           "approvedInputRecordSha256": "c6a1c3cbf01ae868aedd72b78ca3ebdd71f90144fd2ab26cdbba739505a9910d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Dj Harder",
+        "song": "Hey!",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e9/3c/07/e93c07a2-0d08-e751-47b6-afc7de7956f5/mzaf_10291378555842024641.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/4a/63/e84a63f5-804e-9123-4cbf-8fd706cfbd5e/5904195952043.jpg/600x600bb.jpg",
+        "release_date": "2023-07-31",
+        "duration_sec": "210.462",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hey/1700764328",
+        "source_url": "https://music.apple.com/us/album/hey/1700764328?i=1700764330&uo=4",
+        "recording_id": "apple_music:1700764330",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Dj Harder",
+        "song": "Hey!",
+        "recordingUrl": "https://music.apple.com/us/album/hey/1700764328?i=1700764330&uo=4",
+        "recordingId": "apple_music:1700764330",
+        "provider": "apple_music",
+        "appleTrackId": "1700764330",
+        "releaseTitle": "EDM Acid Big Room Techno: Rave Mix 2023",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e9/3c/07/e93c07a2-0d08-e751-47b6-afc7de7956f5/mzaf_10291378555842024641.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hey/1700764328",
+        "evidenceLabel": "Apple Music · EDM Acid Big Room Techno: Rave Mix 2023",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1700764328",
+        "appleArtistId": "427904772",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hey/1700764328",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dj Harder"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:04.561Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e9/3c/07/e93c07a2-0d08-e751-47b6-afc7de7956f5/mzaf_10291378555842024641.plus.aac.p.m4a",
+          "sha256": "7298154878ab4161e90c764d1ee07fa7905553b84a9caf80621cb9426458c684",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "89d1ac39fb45891ba8f9eff3dac790f7c5e65fdde0a740e751b0d4411f820325",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.120609727995535,
+          "checkedAt": "2026-12-17T20:09:04.561Z",
+          "recordingId": "apple_music:1700764330",
+          "artist": "Dj Harder",
+          "song": "Hey!",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e9/3c/07/e93c07a2-0d08-e751-47b6-afc7de7956f5/mzaf_10291378555842024641.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ed0d3b24e4cda49f1a1119d7ca66eed2d80bf9fade12e8f290bb6560e40a67a8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "CIIMERA",
+        "song": "Time to Rise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/06/c8/8e06c8c1-9b0d-31ad-5c23-c74d3353fede/mzaf_15246722220572236475.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/23/72/422372d7-1fcf-4b9f-1f51-27618fb01bb0/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-09-13",
+        "duration_sec": "163.853",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/time-to-rise/1789756980",
+        "source_url": "https://music.apple.com/us/album/time-to-rise/1789756980?i=1789757184&uo=4",
+        "recording_id": "apple_music:1789757184",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "CIIMERA",
+        "song": "Time to Rise",
+        "recordingUrl": "https://music.apple.com/us/album/time-to-rise/1789756980?i=1789757184&uo=4",
+        "recordingId": "apple_music:1789757184",
+        "provider": "apple_music",
+        "appleTrackId": "1789757184",
+        "releaseTitle": "Time to Rise (Ciimera's Big Room Techno Rework) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/06/c8/8e06c8c1-9b0d-31ad-5c23-c74d3353fede/mzaf_15246722220572236475.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/time-to-rise/1789756980",
+        "evidenceLabel": "Apple Music · Time to Rise (Ciimera's Big Room Techno Rework) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1789756980",
+        "appleArtistId": "1248675231",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/time-to-rise/1789756980",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CIIMERA"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:46.615Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/06/c8/8e06c8c1-9b0d-31ad-5c23-c74d3353fede/mzaf_15246722220572236475.plus.aac.p.m4a",
+          "sha256": "5df064834fe2dc21473423716feaf3410f859e7b1a190491b6ba8730b8054782",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "28a16431b88cf510f28c1a5453f5ff0e3f2b5f0aecccda69d261551cb70935c9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1489377466683846,
+          "checkedAt": "2026-12-17T20:08:46.615Z",
+          "recordingId": "apple_music:1789757184",
+          "artist": "CIIMERA",
+          "song": "Time to Rise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/06/c8/8e06c8c1-9b0d-31ad-5c23-c74d3353fede/mzaf_15246722220572236475.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3392abb142e475129a588682500d8d0e0ab02afd03ed42ffd138d8f82ea37240"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "djwen",
+        "song": "Big Room Techno Bass",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/f7/2f/6ef72fc6-745c-2629-1905-3f5f97c5dd3a/mzaf_13462783698408898000.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/4c/2e/c14c2e63-f6b3-0a9a-21ec-5fdb9d13fcb5/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-03-21",
+        "duration_sec": "233.165",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/big-room-techno-bass/1803592957",
+        "source_url": "https://music.apple.com/us/album/big-room-techno-bass/1803592957?i=1803592958&uo=4",
+        "recording_id": "apple_music:1803592958",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "djwen",
+        "song": "Big Room Techno Bass",
+        "recordingUrl": "https://music.apple.com/us/album/big-room-techno-bass/1803592957?i=1803592958&uo=4",
+        "recordingId": "apple_music:1803592958",
+        "provider": "apple_music",
+        "appleTrackId": "1803592958",
+        "releaseTitle": "Big Room Techno Bass - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/f7/2f/6ef72fc6-745c-2629-1905-3f5f97c5dd3a/mzaf_13462783698408898000.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/big-room-techno-bass/1803592957",
+        "evidenceLabel": "Apple Music · Big Room Techno Bass - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1803592957",
+        "appleArtistId": "1793420595",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/big-room-techno-bass/1803592957",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "djwen"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:29.781Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/f7/2f/6ef72fc6-745c-2629-1905-3f5f97c5dd3a/mzaf_13462783698408898000.plus.aac.p.m4a",
+          "sha256": "6dba6beb1a9e29405d3190fcef7408adf6111dfff53669d6744842874b245ca3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f9fc4a6b4e2f4f6e3ad2dea9507a201e65c7b07e68c3909879797a50cf91c47b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.202382057664762,
+          "checkedAt": "2026-12-17T20:08:29.781Z",
+          "recordingId": "apple_music:1803592958",
+          "artist": "djwen",
+          "song": "Big Room Techno Bass",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/f7/2f/6ef72fc6-745c-2629-1905-3f5f97c5dd3a/mzaf_13462783698408898000.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "14c6d740e0cf6355229329869929a119d7fb0b6aef392a22f95a1ec1e2c1d6c5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Maurya Sevak",
+        "song": "Sa Re Ga Ma Pa",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/09/4c/a6094cf6-2e93-9dec-28d7-ff5cbbe2003e/mzaf_1391176757592675261.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/d6/b7/f2d6b758-68f2-4425-a154-7b0cda4c7630/5021732943835.jpg/600x600bb.jpg",
+        "release_date": "2025-09-05",
+        "duration_sec": "163.455",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/sa-re-ga-ma-pa/1829974417?i=1829974552&uo=4",
+        "recording_id": "apple_music:1829974552",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Maurya Sevak",
+        "song": "Sa Re Ga Ma Pa",
+        "recordingUrl": "https://music.apple.com/us/album/sa-re-ga-ma-pa/1829974417?i=1829974552&uo=4",
+        "recordingId": "apple_music:1829974552",
+        "provider": "apple_music",
+        "appleTrackId": "1829974552",
+        "releaseTitle": "Sa Re Ga Ma Pa - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/09/4c/a6094cf6-2e93-9dec-28d7-ff5cbbe2003e/mzaf_1391176757592675261.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Big Room Techno 🤖 Bigroom Techno by Revealed Recordings - Apple Music · Sa Re Ga Ma Pa",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1829974417",
+        "appleArtistId": "1573486853",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sa-re-ga-ma-pa/1829974417",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Maurya Sevak"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:51.567Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/09/4c/a6094cf6-2e93-9dec-28d7-ff5cbbe2003e/mzaf_1391176757592675261.plus.aac.p.m4a",
+          "sha256": "94aeebb1d09bab0bff0ac1247c7692dd3c9bdd1ed45eab1ddc4154d09baa75a2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dca18afaf5a2a97d8d74fab59aba607bc80b1daaaf3e922edcf1bb8b5763495f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1883175926641703,
+          "checkedAt": "2026-12-17T20:06:51.567Z",
+          "recordingId": "apple_music:1829974552",
+          "artist": "Maurya Sevak",
+          "song": "Sa Re Ga Ma Pa",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/09/4c/a6094cf6-2e93-9dec-28d7-ff5cbbe2003e/mzaf_1391176757592675261.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c30ad0232adfa8bc1b7231d05e01d0f98f15dda035e2883cedf8fbaba2bcb05e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Kyros",
+        "song": "Paradox",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/2f/4e/222f4eae-8e40-801f-a2f3-f9533ed5caff/mzaf_18324598601574982518.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/19/84/5e19841f-6505-ff91-0ea1-3fca3a9cbafe/8721215928386.png/600x600bb.jpg",
+        "release_date": "2025-09-19",
+        "duration_sec": "180.477",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/paradox/1830977110?i=1830977111&uo=4",
+        "recording_id": "apple_music:1830977111",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Kyros",
+        "song": "Paradox",
+        "recordingUrl": "https://music.apple.com/us/album/paradox/1830977110?i=1830977111&uo=4",
+        "recordingId": "apple_music:1830977111",
+        "provider": "apple_music",
+        "appleTrackId": "1830977111",
+        "releaseTitle": "Paradox - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/2f/4e/222f4eae-8e40-801f-a2f3-f9533ed5caff/mzaf_18324598601574982518.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Big Room Techno 🤖 Bigroom Techno by Revealed Recordings - Apple Music · Paradox",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1830977110",
+        "appleArtistId": "1456653051",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/paradox/1830977110",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kyros"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:38.673Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/2f/4e/222f4eae-8e40-801f-a2f3-f9533ed5caff/mzaf_18324598601574982518.plus.aac.p.m4a",
+          "sha256": "b2a83f839e2279cc55d2738672c4376e6cbb3de2abc017d86a2008a9eded2ae3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.012698,
+            "pcmBytes": 5298336
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d0a4d0fe3fd444da637e776acc420b5dd7a0b8f87264bf18dd670c325bd8b1a6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.106860995999774,
+          "checkedAt": "2026-12-17T20:04:38.673Z",
+          "recordingId": "apple_music:1830977111",
+          "artist": "Kyros",
+          "song": "Paradox",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/2f/4e/222f4eae-8e40-801f-a2f3-f9533ed5caff/mzaf_18324598601574982518.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e7a764996555d8c8b9810d896be3961c7080e6b3a4878dd87cc885f4db0fbc7c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Ummet Ozcan",
+        "song": "Drift",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/a7/31/0ba731c2-4080-3fdc-5e98-721df8ce652e/mzaf_2945735905756740098.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/d3/d8/d2d3d8cf-b0ef-f5f2-b3b5-0d8b5f6587fc/5021732944900.jpg/600x600bb.jpg",
+        "release_date": "2025-08-29",
+        "duration_sec": "265.45",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/drift/1831129500?i=1831129614&uo=4",
+        "recording_id": "apple_music:1831129614",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Ummet Ozcan",
+        "song": "Drift",
+        "recordingUrl": "https://music.apple.com/us/album/drift/1831129500?i=1831129614&uo=4",
+        "recordingId": "apple_music:1831129614",
+        "provider": "apple_music",
+        "appleTrackId": "1831129614",
+        "releaseTitle": "Drift - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/a7/31/0ba731c2-4080-3fdc-5e98-721df8ce652e/mzaf_2945735905756740098.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Big Room Techno 🤖 Bigroom Techno by Revealed Recordings - Apple Music · Drift",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1831129500",
+        "appleArtistId": "269648645",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/drift/1831129500",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ummet Ozcan"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:39.727Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/a7/31/0ba731c2-4080-3fdc-5e98-721df8ce652e/mzaf_2945735905756740098.plus.aac.p.m4a",
+          "sha256": "23cddbba8daab1b314dddbe534c4b7ee960708e5c33b0e0010008bd13c6d08b7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f8dc622b5af344a78d81af3f6d92a4051071228ec226be774733bf8d8477cb27",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1946352990036937,
+          "checkedAt": "2026-12-17T20:06:39.727Z",
+          "recordingId": "apple_music:1831129614",
+          "artist": "Ummet Ozcan",
+          "song": "Drift",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/a7/31/0ba731c2-4080-3fdc-5e98-721df8ce652e/mzaf_2945735905756740098.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5db51338522307d78169b3c6f96e73da5ac504f89ec28f33cf1a6efbc0e07195"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "LYNSY",
+        "song": "Ritmo Loco",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/2e/45/792e45b3-4a75-07c5-3514-fd1020b6f966/mzaf_17028750234563050665.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/b9/c4/bab9c465-635b-5e35-6e6e-9ae7260e3ab9/8721416031748.png/600x600bb.jpg",
+        "release_date": "2025-09-19",
+        "duration_sec": "208.258",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/ritmo-loco/1832443270?i=1832443274&uo=4",
+        "recording_id": "apple_music:1832443274",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "LYNSY",
+        "song": "Ritmo Loco",
+        "recordingUrl": "https://music.apple.com/us/album/ritmo-loco/1832443270?i=1832443274&uo=4",
+        "recordingId": "apple_music:1832443274",
+        "provider": "apple_music",
+        "appleTrackId": "1832443274",
+        "releaseTitle": "Ritmo Loco - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/2e/45/792e45b3-4a75-07c5-3514-fd1020b6f966/mzaf_17028750234563050665.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Big Room Techno 🤖 Bigroom Techno by Revealed Recordings - Apple Music · Ritmo Loco",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1832443270",
+        "appleArtistId": "1772941622",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/ritmo-loco/1832443270",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LYNSY"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:39.070Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/2e/45/792e45b3-4a75-07c5-3514-fd1020b6f966/mzaf_17028750234563050665.plus.aac.p.m4a",
+          "sha256": "0340da96a2c6d23fd70c61b4f59375ee45ded151cd0b11bfe11e826edc13448c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.005805,
+            "pcmBytes": 5297120
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1641a84167f59c6ccb417233fe46cdcc9c90cba8a7d1682aee5e3cf6bb3b8936",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148519274667934,
+          "checkedAt": "2026-12-17T20:04:39.070Z",
+          "recordingId": "apple_music:1832443274",
+          "artist": "LYNSY",
+          "song": "Ritmo Loco",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/2e/45/792e45b3-4a75-07c5-3514-fd1020b6f966/mzaf_17028750234563050665.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a4e0a2783428f2c18e4287c59a2462c8f056c3df1566cc3c6fdd73764f4016b2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "Darren Styles & Dougal",
+        "song": "Ocho",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/e9/1f/62e91f00-fcd7-6882-b420-7f13dff87734/mzaf_1520496438844198523.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/64/67/66646776-164c-a196-0654-fa5da185487b/15092.jpg/600x600bb.jpg",
+        "release_date": "2025-11-07",
+        "duration_sec": "123.0",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "source_url": "https://music.apple.com/us/album/ocho/1845054767?i=1845054769&uo=4",
+        "recording_id": "apple_music:1845054769",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "Darren Styles & Dougal",
+        "song": "Ocho",
+        "recordingUrl": "https://music.apple.com/us/album/ocho/1845054767?i=1845054769&uo=4",
+        "recordingId": "apple_music:1845054769",
+        "provider": "apple_music",
+        "appleTrackId": "1845054769",
+        "releaseTitle": "Ocho - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/e9/1f/62e91f00-fcd7-6882-b420-7f13dff87734/mzaf_1520496438844198523.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/big-room-techno-bigroom-techno/pl.c0b79d5d148a4702aa39bd69a37a2e89",
+        "evidenceLabel": "Big Room Techno 🤖 Bigroom Techno by Revealed Recordings - Apple Music · Ocho",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1845054767",
+        "appleArtistId": "103997555",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/ocho/1845054767",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Darren Styles & Dougal"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:08.750Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/e9/1f/62e91f00-fcd7-6882-b420-7f13dff87734/mzaf_1520496438844198523.plus.aac.p.m4a",
+          "sha256": "e55fd64c2be03133c350b339a16758d4ecb9fbd46e3f86922baea0f917ba64a8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aea3e8a7c73477cca396ef7bae5d1494e35d7e9c5af1640505318f7fb70ecf36",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.133761788664373,
+          "checkedAt": "2026-12-17T20:08:08.750Z",
+          "recordingId": "apple_music:1845054769",
+          "artist": "Darren Styles & Dougal",
+          "song": "Ocho",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/e9/1f/62e91f00-fcd7-6882-b420-7f13dff87734/mzaf_1520496438844198523.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3011dc971c53fe1e7a84bf406d1204309917ed97f7412ab99fd9a14273aa6ab9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_techno",
+        "artist": "dixxx",
+        "song": "Baby-By",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/c6/d4/54c6d484-51dd-6326-5add-436c303692e6/mzaf_13290835543601710461.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/74/f6/cb74f622-2807-b8ac-7cb8-2688c0b13279/4550752703330_cover.png/600x600bb.jpg",
+        "release_date": "2026-01-19",
+        "duration_sec": "167.48",
+        "artist_genre": "big room techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/baby-by/1870025337",
+        "source_url": "https://music.apple.com/us/album/baby-by/1870025337?i=1870025343&uo=4",
+        "recording_id": "apple_music:1870025343",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_techno",
+        "artist": "dixxx",
+        "song": "Baby-By",
+        "recordingUrl": "https://music.apple.com/us/album/baby-by/1870025337?i=1870025343&uo=4",
+        "recordingId": "apple_music:1870025343",
+        "provider": "apple_music",
+        "appleTrackId": "1870025343",
+        "releaseTitle": "Big Room Techno Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/c6/d4/54c6d484-51dd-6326-5add-436c303692e6/mzaf_13290835543601710461.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/baby-by/1870025337",
+        "evidenceLabel": "Apple Music · Big Room Techno Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1870025337",
+        "appleArtistId": "1816678962",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/baby-by/1870025337",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "dixxx"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:32.439Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/c6/d4/54c6d484-51dd-6326-5add-436c303692e6/mzaf_13290835543601710461.plus.aac.p.m4a",
+          "sha256": "5cd63eaa60de8b5aef71fd9070c007f09063fdf5ed00464f4eff42344bb68326",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dd63b5047914038a93d614a636a0c492bbd3358aac6a8d1ac0a006920cfde264",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1527505709984296,
+          "checkedAt": "2026-12-17T20:08:32.439Z",
+          "recordingId": "apple_music:1870025343",
+          "artist": "dixxx",
+          "song": "Baby-By",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/c6/d4/54c6d484-51dd-6326-5add-436c303692e6/mzaf_13290835543601710461.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd95f1b03a46ff21387093c13cc16c89e8280fcc2f4f95e585651544257fb36a"
         }
       }
     }

@@ -2,6 +2,7 @@
 // Offline diagnosis, not playback acceptance. Real app catalog/eligibility/
 // selector/history functions run in VM; no provider, browser or media is used.
 import assert from 'node:assert/strict';
+import { assertStyleCatalogContract } from './style-catalog-contract.mjs';
 import { readFile, writeFile, appendFile, mkdir, rename } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
@@ -13,7 +14,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const args = process.argv.slice(2);
 const argument = (name, fallback = '') => args.find(arg => arg.startsWith(`--${name}=`))?.slice(name.length + 3) ?? fallback;
 if (args.includes('--help')) {
-  console.log('Usage: node scripts/audit-all-style-variety.mjs [--report=PATH] [--steps=12..24] [--styles=id,id] [--app-source=LOCAL_SOURCE]\nDefault: all204 manifest styles,24 actual offline selections per fresh VM profile. An optional local source permits a separately hashed private candidate; served assets remain unchanged. Local proof/shard rows pass through real merge/finalize/eligibility; ranked, instant and interaction selectors share actual presentation history. Reports source/identity gaps, route POTENTIAL and hard exclusions. Does not resolve providers, prepare media, infer BPM or establish playback. No app/assets/data/harness writes.');
+  console.log('Usage: node scripts/audit-all-style-variety.mjs [--report=PATH] [--steps=12..24] [--styles=id,id] [--app-source=LOCAL_SOURCE]\nDefault: all configured manifest styles,24 actual offline selections per fresh VM profile. An optional local source permits a separately hashed private candidate; served assets remain unchanged. Local proof/shard rows pass through real merge/finalize/eligibility; ranked, instant and interaction selectors share actual presentation history. Reports source/identity gaps, route POTENTIAL and hard exclusions. Does not resolve providers, prepare media, infer BPM or establish playback. No app/assets/data/harness writes.');
   process.exit(0);
 }
 const digest = value => createHash('sha256').update(value).digest('hex');
@@ -36,7 +37,7 @@ const source = (await bytes(appSource)).toString();
 const manifest = await json('data/runtime-catalog-v1/manifest.json');
 const coreRows = await json(`data/runtime-catalog-v1/${manifest.core}`);
 const allStyles = Object.keys(manifest.styles).sort();
-assert.equal(allStyles.length, 204);
+assertStyleCatalogContract(allStyles);
 const selected = argument('styles').split(',').filter(Boolean);
 assert.ok(selected.every(style => allStyles.includes(style)));
 const styles = selected.length ? allStyles.filter(style => selected.includes(style)) : allStyles;
@@ -57,7 +58,7 @@ function context(style) {
   c.styleEl = new DomNode('select');
   for (const id of Object.keys(c.STYLE_BPM_RULES)) { const node = new DomNode(); node.value = id; c.styleEl.append(node); }
   c.configureWebRockWaveDiscovery(); c.configureWebGenreDiscovery();
-  assert.deepEqual([...new Set(c.styleEl.options.map(option => option.value))].sort(), allStyles, 'The VM web selector must expose the same204 canonical styles');
+  assert.deepEqual([...new Set(c.styleEl.options.map(option => option.value))].sort(), allStyles, 'The VM web selector must expose the same canonical styles');
   c.styleEl.value = style;
   c.currentAuthUser = { mode: 'guest', username: 'offline-variety-audit' };
   c.lastPrefs = { style, context: '', energy: '', bpm: '', vocals: '' };
@@ -81,7 +82,7 @@ for (const style of styles) {
 }
 for (const file of ['universal-music.js', 'web-genres.js', 'discovery-experience.js', 'scripts/app-runtime-test-harness.mjs']) await bytes(file);
 const sourceHashes = Object.fromEntries([...bytesByFile].map(([file, value]) => [file, digest(value)]));
-const report = { schemaVersion: 1, startedAt: new Date().toISOString(), complete: false, all204Styles: styles.length === 204, appBuild: initial.c.SONIC_APP_BUILD_ID, appSource,
+const report = { schemaVersion: 1, startedAt: new Date().toISOString(), complete: false, allStyles: styles.length === allStyles.length, appBuild: initial.c.SONIC_APP_BUILD_ID, appSource,
   harnessHash: digest(await readFile(fileURLToPath(import.meta.url))), sourceHashes, targetStyles: styles.length, stepsPerStyle: steps,
   method: { profile: 'Fresh guest VM per style; deterministic random seed, no inherited account/history',
     hydration: 'Actual local core merge/finalize, then registerReviewedStyleCatalog + style merge/finalize on shipped JSON; no fetch success is mocked',
@@ -259,7 +260,7 @@ report.summary = { styles: styles.length, assessed: report.results.filter(row =>
   stylesWith12plusLocalReadyPotentialSelections: report.results.filter(row => row.sequence?.readyLocalRoutePotentialDeliveries >= 12).length,
   stylesWithIntegrityViolations: report.results.filter(row => row.violations.length).map(row => ({ style: row.style, types: row.violations.map(value => value.type) })),
   stylesWithPreparationOrVmGaps: report.results.filter(row => row.reportabilityGaps.length).map(row => row.style),
-  totalDelivered: report.results.reduce((sum, row) => sum + (row.sequence?.delivered || 0), 0), playbackVerified: false, all204Reviewed: report.complete && styles.length === 204 };
+  totalDelivered: report.results.reduce((sum, row) => sum + (row.sequence?.delivered || 0), 0), playbackVerified: false, allStylesReviewed: report.complete && styles.length === allStyles.length };
 await appendFile(reportPath + '.jsonl', JSON.stringify({ type: 'completed', at: report.finishedAt, ...report.summary }) + '\n'); await save();
 console.log(JSON.stringify({ reportPath, complete: report.complete, ...report.summary }));
 if (!report.complete || report.summary.stylesWithIntegrityViolations.length) process.exitCode = 1;

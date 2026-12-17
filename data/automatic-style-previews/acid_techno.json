@@ -821,12 +821,628 @@
           "approvedInputRecordSha256": "30485e5ce0ef80a904863444038974d202e1a5d90313587b01c651beb2f6f7a0"
         }
       }
+    },
+    {
+      "row": {
+        "style": "acid_techno",
+        "artist": "Hxtc",
+        "song": "Helvetios",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/37/db/ee/37dbeef1-ad48-9702-90ff-54e68db7681e/mzaf_10766483709192126230.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3c/c9/13/3cc9131a-40c9-401c-e52b-c4ceb0499b91/00_Cover_Art.jpg/600x600bb.jpg",
+        "release_date": "2022-02-04",
+        "duration_sec": "431.613",
+        "artist_genre": "acid techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/acid-best-acid-techno-mix/pl.53ae274147154e7eb4ee26fb4867d603",
+        "source_url": "https://music.apple.com/us/album/helvetios/1606247364?i=1606247365&uo=4",
+        "recording_id": "apple_music:1606247365",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_techno",
+        "artist": "Hxtc",
+        "song": "Helvetios",
+        "recordingUrl": "https://music.apple.com/us/album/helvetios/1606247364?i=1606247365&uo=4",
+        "recordingId": "apple_music:1606247365",
+        "provider": "apple_music",
+        "appleTrackId": "1606247365",
+        "releaseTitle": "Helvetios - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/37/db/ee/37dbeef1-ad48-9702-90ff-54e68db7681e/mzaf_10766483709192126230.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/acid-best-acid-techno-mix/pl.53ae274147154e7eb4ee26fb4867d603",
+        "evidenceLabel": "ACID! Best Acid Techno Mix by Klangspot Recordings - Apple Music · Helvetios",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1606247364",
+        "appleArtistId": "1477645778",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/helvetios/1606247364",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hxtc"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:31.129Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/37/db/ee/37dbeef1-ad48-9702-90ff-54e68db7681e/mzaf_10766483709192126230.plus.aac.p.m4a",
+          "sha256": "57cf14ab424b2cb4fbe60dd9f3317f1f3cdf9d72e10191047216f8977da8238f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "edeadb03ecb1471e303396f698e3990523ce3fb23ed5546c90408837809f4446",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.198293943330893,
+          "checkedAt": "2026-12-17T20:04:31.129Z",
+          "recordingId": "apple_music:1606247365",
+          "artist": "Hxtc",
+          "song": "Helvetios",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/37/db/ee/37dbeef1-ad48-9702-90ff-54e68db7681e/mzaf_10766483709192126230.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fdc40918b53a8fd9b971bac25e59dfe5a6c82467bfbf593373ea206c6a9b231b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_techno",
+        "artist": "Marlon Hoffstadt",
+        "song": "Knock You Out",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2c/81/69/2c816936-19ee-c074-09a1-23f169b0369a/mzaf_16705102819690627636.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a5/dd/6e/a5dd6e56-0adc-d072-e31d-e11bffc98134/196626374875.jpg/600x600bb.jpg",
+        "release_date": "2022-03-03",
+        "duration_sec": "342.777",
+        "artist_genre": "acid techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/acid-best-acid-techno-mix/pl.53ae274147154e7eb4ee26fb4867d603",
+        "source_url": "https://music.apple.com/us/album/knock-you-out/1608364561?i=1608364747&uo=4",
+        "recording_id": "apple_music:1608364747",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_techno",
+        "artist": "Marlon Hoffstadt",
+        "song": "Knock You Out",
+        "recordingUrl": "https://music.apple.com/us/album/knock-you-out/1608364561?i=1608364747&uo=4",
+        "recordingId": "apple_music:1608364747",
+        "provider": "apple_music",
+        "appleTrackId": "1608364747",
+        "releaseTitle": "Knock You Out - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2c/81/69/2c816936-19ee-c074-09a1-23f169b0369a/mzaf_16705102819690627636.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/acid-best-acid-techno-mix/pl.53ae274147154e7eb4ee26fb4867d603",
+        "evidenceLabel": "ACID! Best Acid Techno Mix by Klangspot Recordings - Apple Music · Knock You Out",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1608364561",
+        "appleArtistId": "457222498",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/knock-you-out/1608364561",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Marlon Hoffstadt"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:41.853Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2c/81/69/2c816936-19ee-c074-09a1-23f169b0369a/mzaf_16705102819690627636.plus.aac.p.m4a",
+          "sha256": "fcd7a17504713bc09a298771461037fc8ae7c7c8e5949c91e9ac9f8f2e036879",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8f3488dcf114d592a1f7ec740b181a7990d24693067a525dcc5050551966deb5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.187714399666484,
+          "checkedAt": "2026-12-17T20:07:41.853Z",
+          "recordingId": "apple_music:1608364747",
+          "artist": "Marlon Hoffstadt",
+          "song": "Knock You Out",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2c/81/69/2c816936-19ee-c074-09a1-23f169b0369a/mzaf_16705102819690627636.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9b8c9a3badc3a071f10434efb4a5aa8c461ed8192b4a1e41e856c9e2eafb2093"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_techno",
+        "artist": "Flug",
+        "song": "Acid Thought",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0b/44/18/0b4418cc-c029-27aa-73ee-879208dbc5f4/mzaf_2910194460693994234.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/d3/da/9fd3da72-a802-0763-8330-a605d3f7c6ca/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-04-29",
+        "duration_sec": "376.889",
+        "artist_genre": "acid techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/acid-best-acid-techno-mix/pl.53ae274147154e7eb4ee26fb4867d603",
+        "source_url": "https://music.apple.com/us/album/acid-thought/1619108845?i=1619109038&uo=4",
+        "recording_id": "apple_music:1619109038",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_techno",
+        "artist": "Flug",
+        "song": "Acid Thought",
+        "recordingUrl": "https://music.apple.com/us/album/acid-thought/1619108845?i=1619109038&uo=4",
+        "recordingId": "apple_music:1619109038",
+        "provider": "apple_music",
+        "appleTrackId": "1619109038",
+        "releaseTitle": "Altered Existence I - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0b/44/18/0b4418cc-c029-27aa-73ee-879208dbc5f4/mzaf_2910194460693994234.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/acid-best-acid-techno-mix/pl.53ae274147154e7eb4ee26fb4867d603",
+        "evidenceLabel": "ACID! Best Acid Techno Mix by Klangspot Recordings - Apple Music · Acid Thought",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1619108845",
+        "appleArtistId": "282622503",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/acid-thought/1619108845",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Flug"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:31.226Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0b/44/18/0b4418cc-c029-27aa-73ee-879208dbc5f4/mzaf_2910194460693994234.plus.aac.p.m4a",
+          "sha256": "1965b5cd6523e2970d7b0365353e805f471945f1c3b0642a97b22e2cf7093e21",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "48a755e557b1aaff2c7cc79899a1f83f723b57dd84bb0d7e361d7d09a067c3d9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150233505334876,
+          "checkedAt": "2026-12-17T20:04:31.226Z",
+          "recordingId": "apple_music:1619109038",
+          "artist": "Flug",
+          "song": "Acid Thought",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0b/44/18/0b4418cc-c029-27aa-73ee-879208dbc5f4/mzaf_2910194460693994234.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e7913a1fdfe2b3e78c49439626aa10cde6c88a2ed403881b2e57638126151fe"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_techno",
+        "artist": "Sne Zha",
+        "song": "Iron Track Starlight (Peak-time Techno ' Melodic Acid Techno)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/29/49/952949c1-dcb3-c959-79d9-3636aebb2fa9/mzaf_5720527479041913262.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/d0/7a/b9d07acb-2ef0-cce1-f7b1-57d1126a056f/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-08-03",
+        "duration_sec": "291.32",
+        "artist_genre": "acid techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/iron-track-starlight-peak-time-techno-melodic-acid-techno/6797661278",
+        "source_url": "https://music.apple.com/us/album/iron-track-starlight-peak-time-techno-melodic-acid-techno/6797661278?i=6797661281&uo=4",
+        "recording_id": "apple_music:6797661281",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_techno",
+        "artist": "Sne Zha",
+        "song": "Iron Track Starlight (Peak-time Techno ' Melodic Acid Techno)",
+        "recordingUrl": "https://music.apple.com/us/album/iron-track-starlight-peak-time-techno-melodic-acid-techno/6797661278?i=6797661281&uo=4",
+        "recordingId": "apple_music:6797661281",
+        "provider": "apple_music",
+        "appleTrackId": "6797661281",
+        "releaseTitle": "Iron Track Starlight (Peak-time Techno ' Melodic Acid Techno) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/29/49/952949c1-dcb3-c959-79d9-3636aebb2fa9/mzaf_5720527479041913262.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/iron-track-starlight-peak-time-techno-melodic-acid-techno/6797661278",
+        "evidenceLabel": "Apple Music · Iron Track Starlight (Peak-time Techno ' Melodic Acid Techno) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6797661278",
+        "appleArtistId": "1891970841",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/iron-track-starlight-peak-time-techno-melodic-acid-techno/6797661278",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sne Zha"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:54.656Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/29/49/952949c1-dcb3-c959-79d9-3636aebb2fa9/mzaf_5720527479041913262.plus.aac.p.m4a",
+          "sha256": "a653862815fd5077f596eb2040556ccc71931e5d3862b2b34a930d564a273f11",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "142c0a30e0c32fc341382ccf2bc91ba3f957cc57ed6ad2e97304d6fd51b866f3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1642852396689207,
+          "checkedAt": "2026-12-17T20:08:54.656Z",
+          "recordingId": "apple_music:6797661281",
+          "artist": "Sne Zha",
+          "song": "Iron Track Starlight (Peak-time Techno ' Melodic Acid Techno)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/29/49/952949c1-dcb3-c959-79d9-3636aebb2fa9/mzaf_5720527479041913262.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cdba0b31e6b10c14a798195e15107e334532540a2814eccf3841c580cc3baa9f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_techno",
+        "artist": "Ovnimoon",
+        "song": "Energy of Life",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/d4/1e/8c/d41e8cf5-7913-7b9f-e69c-fb0ac5f98aa1/mzaf_1540611268677148377.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6d/13/2b/6d132b2d-49fe-3d9e-d10b-a2346b6d26ee/811868474557_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-01-02",
+        "duration_sec": "507.214",
+        "artist_genre": "acid techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/energy-of-life/911818111",
+        "source_url": "https://music.apple.com/br/album/energy-of-life/911818111?i=911818154&uo=4",
+        "recording_id": "apple_music:911818154",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_techno",
+        "artist": "Ovnimoon",
+        "song": "Energy of Life",
+        "recordingUrl": "https://music.apple.com/br/album/energy-of-life/911818111?i=911818154&uo=4",
+        "recordingId": "apple_music:911818154",
+        "provider": "apple_music",
+        "appleTrackId": "911818154",
+        "releaseTitle": "Trance Party Pumpers - Psychedelic Goa Acid Techno Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/d4/1e/8c/d41e8cf5-7913-7b9f-e69c-fb0ac5f98aa1/mzaf_1540611268677148377.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/energy-of-life/911818111",
+        "evidenceLabel": "Apple Music · Trance Party Pumpers - Psychedelic Goa Acid Techno Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "911818111",
+        "appleArtistId": "29842090",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/br/album/energy-of-life/911818111",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ovnimoon"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:04.712Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/d4/1e/8c/d41e8cf5-7913-7b9f-e69c-fb0ac5f98aa1/mzaf_1540611268677148377.plus.aac.p.m4a",
+          "sha256": "8edba0a27aec3d2b110519606f593fab2fa09d018b04d525aa71a0b291150f26",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "54625f5060569aaecc34e67279fba5d1d666cba6a64b57e60ac749638390a910",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148273604332212,
+          "checkedAt": "2026-12-17T20:09:04.712Z",
+          "recordingId": "apple_music:911818154",
+          "artist": "Ovnimoon",
+          "song": "Energy of Life",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/d4/1e/8c/d41e8cf5-7913-7b9f-e69c-fb0ac5f98aa1/mzaf_1540611268677148377.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aa9fd0cf62e4bfccffc9bed4ca9885e4a2c618a99c66cde7565a78d55139bb64"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_techno",
+        "artist": "Virtual Light & Random Light",
+        "song": "Kukamunga",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c0/6c/fc/c06cfc38-56c1-99ec-028a-a04ffa73fff0/mzaf_3703759777306710822.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6d/13/2b/6d132b2d-49fe-3d9e-d10b-a2346b6d26ee/811868474557_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-03-10",
+        "duration_sec": "455.297",
+        "artist_genre": "acid techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/kukamunga/911818111",
+        "source_url": "https://music.apple.com/gb/album/kukamunga/911818111?i=911818162&uo=4",
+        "recording_id": "apple_music:911818162",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_techno",
+        "artist": "Virtual Light & Random Light",
+        "song": "Kukamunga",
+        "recordingUrl": "https://music.apple.com/gb/album/kukamunga/911818111?i=911818162&uo=4",
+        "recordingId": "apple_music:911818162",
+        "provider": "apple_music",
+        "appleTrackId": "911818162",
+        "releaseTitle": "Trance Party Pumpers - Psychedelic Goa Acid Techno Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c0/6c/fc/c06cfc38-56c1-99ec-028a-a04ffa73fff0/mzaf_3703759777306710822.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/kukamunga/911818111",
+        "evidenceLabel": "Apple Music · Trance Party Pumpers - Psychedelic Goa Acid Techno Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "911818111",
+        "appleArtistId": "254717013",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/kukamunga/911818111",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Virtual Light & Random Light"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:10:15.978Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c0/6c/fc/c06cfc38-56c1-99ec-028a-a04ffa73fff0/mzaf_3703759777306710822.plus.aac.p.m4a",
+          "sha256": "3c1cbd157ebfdec8874936e0d44a783ef30af3cabb08c95f95f8fd466317afb4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "54625f5060569aaecc34e67279fba5d1d666cba6a64b57e60ac749638390a910",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1241309250048377,
+          "checkedAt": "2026-12-17T20:10:15.978Z",
+          "recordingId": "apple_music:911818162",
+          "artist": "Virtual Light & Random Light",
+          "song": "Kukamunga",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c0/6c/fc/c06cfc38-56c1-99ec-028a-a04ffa73fff0/mzaf_3703759777306710822.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d83b740659b2d69ffbe735e7584979c5b3b7e90736cbc65718df6a7e5072a73"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "acid_techno",
+        "artist": "Psychoz",
+        "song": "Legacy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/9d/5a/b0/9d5ab09b-206f-2f1c-7594-093510cfe685/mzaf_911040004085757603.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6d/13/2b/6d132b2d-49fe-3d9e-d10b-a2346b6d26ee/811868474557_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-01-27",
+        "duration_sec": "464.351",
+        "artist_genre": "acid techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/legacy/911818111",
+        "source_url": "https://music.apple.com/gb/album/legacy/911818111?i=911818295&uo=4",
+        "recording_id": "apple_music:911818295",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "acid_techno",
+        "artist": "Psychoz",
+        "song": "Legacy",
+        "recordingUrl": "https://music.apple.com/gb/album/legacy/911818111?i=911818295&uo=4",
+        "recordingId": "apple_music:911818295",
+        "provider": "apple_music",
+        "appleTrackId": "911818295",
+        "releaseTitle": "Trance Party Pumpers - Psychedelic Goa Acid Techno Anthems",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/9d/5a/b0/9d5ab09b-206f-2f1c-7594-093510cfe685/mzaf_911040004085757603.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/legacy/911818111",
+        "evidenceLabel": "Apple Music · Trance Party Pumpers - Psychedelic Goa Acid Techno Anthems",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "911818111",
+        "appleArtistId": "182243634",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/legacy/911818111",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Psychoz"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:54.459Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/9d/5a/b0/9d5ab09b-206f-2f1c-7594-093510cfe685/mzaf_911040004085757603.plus.aac.p.m4a",
+          "sha256": "bc79a883c127201b6d825071700956ecef0e980fe0e20cb121a32d5d2f9e58b5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "54625f5060569aaecc34e67279fba5d1d666cba6a64b57e60ac749638390a910",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2108789943301517,
+          "checkedAt": "2026-12-17T20:08:54.459Z",
+          "recordingId": "apple_music:911818295",
+          "artist": "Psychoz",
+          "song": "Legacy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/9d/5a/b0/9d5ab09b-206f-2f1c-7594-093510cfe685/mzaf_911040004085757603.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7e890d4114718271aa55b0870cb587c927c751c951b43d6f435af4dff93e57b9"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:04:48.991Z",
+  "checkedAt": "2026-12-17T20:10:15.978Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1522456432",

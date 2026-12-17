@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "retrowave",
-  "checkedAt": "2026-12-15T01:00:49.303Z",
+  "checkedAt": "2026-12-17T20:04:25.726Z",
   "records": [
     {
       "row": {
@@ -860,6 +860,710 @@
           "extraPlayCalls": 0,
           "receiptSha256": "b3937fb5efb806214dedce0c89ebc5798a9dc3403cc25555129535c05f3a95a7",
           "approvedInputRecordSha256": "c0c1247367926b16bcb075286d4a9591a8e07267c68ee2b3e6f3b458c4ec9ec5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Davagani",
+        "song": "Pursuit High Rollers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/8f/50/758f5079-0a32-a0cf-65f7-6372e3e1eb00/mzaf_421488993366428132.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/91/5b/43915b06-a09f-aa8c-7d68-2ba6ace8feb7/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-08-06",
+        "duration_sec": "317.143",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "source_url": "https://music.apple.com/us/album/pursuit-high-rollers/1040577382?i=1040577394&uo=4",
+        "recording_id": "apple_music:1040577394",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Davagani",
+        "song": "Pursuit High Rollers",
+        "recordingUrl": "https://music.apple.com/us/album/pursuit-high-rollers/1040577382?i=1040577394&uo=4",
+        "recordingId": "apple_music:1040577394",
+        "provider": "apple_music",
+        "appleTrackId": "1040577394",
+        "releaseTitle": "Synthwave - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/8f/50/758f5079-0a32-a0cf-65f7-6372e3e1eb00/mzaf_421488993366428132.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "evidenceLabel": "Synthwave ⚡️ RetroWave by Davagani - Apple Music · Pursuit High Rollers",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1040577382",
+        "appleArtistId": "1028979727",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/pursuit-high-rollers/1040577382",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Davagani"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:02:46.642Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/8f/50/758f5079-0a32-a0cf-65f7-6372e3e1eb00/mzaf_421488993366428132.plus.aac.p.m4a",
+          "sha256": "2c5c2dc4d7da770598f5ac726f1f8ee078147d7e8d54b25c657a66b039b230ec",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4f8018b88936057811050199c33c4fae01cf4f7022121a7251c80c2eeb7589ad",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1473029923348332,
+          "checkedAt": "2026-12-17T20:02:46.642Z",
+          "recordingId": "apple_music:1040577394",
+          "artist": "Davagani",
+          "song": "Pursuit High Rollers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/8f/50/758f5079-0a32-a0cf-65f7-6372e3e1eb00/mzaf_421488993366428132.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6370e2f2cb7689e6f8feb78973356099eff309252eba286f492fd62c1e0682a5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Futuristic Echoing Walkman",
+        "song": "Outrun Machine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/5c/7e/2d5c7e90-e032-a578-9891-6c88c623136d/mzaf_12050225323580658539.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/15/e5/6b/15e56bf1-dc1f-b244-876d-e2e3f5f31be8/8033773056969.jpg/600x600bb.jpg",
+        "release_date": "2019-10-31",
+        "duration_sec": "146.542",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/outrun-machine/1485706676",
+        "source_url": "https://music.apple.com/us/album/outrun-machine/1485706676?i=1485706678&uo=4",
+        "recording_id": "apple_music:1485706678",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Futuristic Echoing Walkman",
+        "song": "Outrun Machine",
+        "recordingUrl": "https://music.apple.com/us/album/outrun-machine/1485706676?i=1485706678&uo=4",
+        "recordingId": "apple_music:1485706678",
+        "provider": "apple_music",
+        "appleTrackId": "1485706678",
+        "releaseTitle": "Synthwave FM - City Retrowave Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/5c/7e/2d5c7e90-e032-a578-9891-6c88c623136d/mzaf_12050225323580658539.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/outrun-machine/1485706676",
+        "evidenceLabel": "Apple Music · Synthwave FM - City Retrowave Mix",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1485706676",
+        "appleArtistId": "1485706679",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/outrun-machine/1485706676",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Futuristic Echoing Walkman"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:25.726Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/5c/7e/2d5c7e90-e032-a578-9891-6c88c623136d/mzaf_12050225323580658539.plus.aac.p.m4a",
+          "sha256": "c92ee2a8178cc20769bde29e78ce671812a1741a97fe4be1e8fb5885283a1b33",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a5c47867c4e3045d2fa2ce3388f558c19986bc22d3cc8d1dea2d8295e413b34e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1230932163378844,
+          "checkedAt": "2026-12-17T20:04:25.726Z",
+          "recordingId": "apple_music:1485706678",
+          "artist": "Futuristic Echoing Walkman",
+          "song": "Outrun Machine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/5c/7e/2d5c7e90-e032-a578-9891-6c88c623136d/mzaf_12050225323580658539.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "15b2396e6ff9cbb9ceabd9f9842148ec854dcf136512e4993ed94910a1889cab"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Beef Tanner",
+        "song": "80s Lost Vibe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/e7/6d/33/e76d33a6-976f-846b-e935-ecef3ea1c481/mzaf_13115495810057822702.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/15/e5/6b/15e56bf1-dc1f-b244-876d-e2e3f5f31be8/8033773056969.jpg/600x600bb.jpg",
+        "release_date": "2019-10-31",
+        "duration_sec": "120.0",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/80s-lost-vibe/1485706676",
+        "source_url": "https://music.apple.com/us/album/80s-lost-vibe/1485706676?i=1485706682&uo=4",
+        "recording_id": "apple_music:1485706682",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Beef Tanner",
+        "song": "80s Lost Vibe",
+        "recordingUrl": "https://music.apple.com/us/album/80s-lost-vibe/1485706676?i=1485706682&uo=4",
+        "recordingId": "apple_music:1485706682",
+        "provider": "apple_music",
+        "appleTrackId": "1485706682",
+        "releaseTitle": "Synthwave FM - City Retrowave Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/e7/6d/33/e76d33a6-976f-846b-e935-ecef3ea1c481/mzaf_13115495810057822702.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/80s-lost-vibe/1485706676",
+        "evidenceLabel": "Apple Music · Synthwave FM - City Retrowave Mix",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1485706676",
+        "appleArtistId": "1485706683",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/80s-lost-vibe/1485706676",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Beef Tanner"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:21.181Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/e7/6d/33/e76d33a6-976f-846b-e935-ecef3ea1c481/mzaf_13115495810057822702.plus.aac.p.m4a",
+          "sha256": "fa946c66083a8d7a46c4b2f1dd889145caa69d5db11e0ddeae0d7c3b5b78e0ec",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a5c47867c4e3045d2fa2ce3388f558c19986bc22d3cc8d1dea2d8295e413b34e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.125228019004459,
+          "checkedAt": "2026-12-17T20:04:21.181Z",
+          "recordingId": "apple_music:1485706682",
+          "artist": "Beef Tanner",
+          "song": "80s Lost Vibe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/e7/6d/33/e76d33a6-976f-846b-e935-ecef3ea1c481/mzaf_13115495810057822702.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8ea50ff90b4e10360ba3d90dbe283c698ed10e40fb36b5fccb2622325b6b5a7c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Sunday Morning Berlin",
+        "song": "Neo Wave",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8a/db/8f/8adb8fa6-9bf1-e15c-4dc3-1c6d11cdcec1/mzaf_3284680132194264008.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/15/e5/6b/15e56bf1-dc1f-b244-876d-e2e3f5f31be8/8033773056969.jpg/600x600bb.jpg",
+        "release_date": "2019-10-31",
+        "duration_sec": "150.0",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neo-wave/1485706676",
+        "source_url": "https://music.apple.com/us/album/neo-wave/1485706676?i=1485706685&uo=4",
+        "recording_id": "apple_music:1485706685",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Sunday Morning Berlin",
+        "song": "Neo Wave",
+        "recordingUrl": "https://music.apple.com/us/album/neo-wave/1485706676?i=1485706685&uo=4",
+        "recordingId": "apple_music:1485706685",
+        "provider": "apple_music",
+        "appleTrackId": "1485706685",
+        "releaseTitle": "Synthwave FM - City Retrowave Mix",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8a/db/8f/8adb8fa6-9bf1-e15c-4dc3-1c6d11cdcec1/mzaf_3284680132194264008.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neo-wave/1485706676",
+        "evidenceLabel": "Apple Music · Synthwave FM - City Retrowave Mix",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1485706676",
+        "appleArtistId": "1485707196",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/neo-wave/1485706676",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sunday Morning Berlin"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:22.398Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8a/db/8f/8adb8fa6-9bf1-e15c-4dc3-1c6d11cdcec1/mzaf_3284680132194264008.plus.aac.p.m4a",
+          "sha256": "b73169878325aa6a158122033e06d10f892f3f9bb1e96f7996cf15025aace562",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a5c47867c4e3045d2fa2ce3388f558c19986bc22d3cc8d1dea2d8295e413b34e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152677606996619,
+          "checkedAt": "2026-12-17T20:04:22.398Z",
+          "recordingId": "apple_music:1485706685",
+          "artist": "Sunday Morning Berlin",
+          "song": "Neo Wave",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8a/db/8f/8adb8fa6-9bf1-e15c-4dc3-1c6d11cdcec1/mzaf_3284680132194264008.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b471498ccc202ce704d5df6b352571db8952a8bb467f678549aeeb18b66e942"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Daniel Deluxe",
+        "song": "Blood Magic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/72/9a/cc729a94-32b7-b47e-ac9d-9c68aac7f7f2/mzaf_15294702597143909470.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b1/47/d2/b147d2c6-271b-fbc2-61db-d0c0586355ec/artwork.jpg/600x600bb.jpg",
+        "release_date": "2016-04-08",
+        "duration_sec": "214.875",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "source_url": "https://music.apple.com/us/album/blood-magic/1510546977?i=1510547292&uo=4",
+        "recording_id": "apple_music:1510547292",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Daniel Deluxe",
+        "song": "Blood Magic",
+        "recordingUrl": "https://music.apple.com/us/album/blood-magic/1510546977?i=1510547292&uo=4",
+        "recordingId": "apple_music:1510547292",
+        "provider": "apple_music",
+        "appleTrackId": "1510547292",
+        "releaseTitle": "Corruptor",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/72/9a/cc729a94-32b7-b47e-ac9d-9c68aac7f7f2/mzaf_15294702597143909470.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "evidenceLabel": "Synthwave ⚡️ RetroWave by Davagani - Apple Music · Blood Magic",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1510546977",
+        "appleArtistId": "957998652",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/blood-magic/1510546977",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Daniel Deluxe"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:20.782Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/72/9a/cc729a94-32b7-b47e-ac9d-9c68aac7f7f2/mzaf_15294702597143909470.plus.aac.p.m4a",
+          "sha256": "3d79c6c9e6fdcee5fca18e7fcba418bcca09b4130b76174611a052025f517001",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c1ddf462637615fc4da907e6ab45c5ccc7a7c22fab90f1d3bf8bac11e511df09",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1923204419978872,
+          "checkedAt": "2026-12-17T20:04:20.782Z",
+          "recordingId": "apple_music:1510547292",
+          "artist": "Daniel Deluxe",
+          "song": "Blood Magic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/72/9a/cc729a94-32b7-b47e-ac9d-9c68aac7f7f2/mzaf_15294702597143909470.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "362bf4cd7a7e302a10bf37fd0c9d653400a34c4654ef281664fb24e6b6d56b37"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Synthwave Nation",
+        "song": "2049",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/8c/ea/2b8cea0f-8d0c-bd0d-a305-382c07435098/mzaf_8027603822171231213.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/c1/a2/0ec1a25e-8386-bae8-9c16-73012b28e34d/666.jpg/600x600bb.jpg",
+        "release_date": "2025-09-26",
+        "duration_sec": "184.32",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/2049/1840267574",
+        "source_url": "https://music.apple.com/us/album/2049/1840267574?i=1840267586&uo=4",
+        "recording_id": "apple_music:1840267586",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Synthwave Nation",
+        "song": "2049",
+        "recordingUrl": "https://music.apple.com/us/album/2049/1840267574?i=1840267586&uo=4",
+        "recordingId": "apple_music:1840267586",
+        "provider": "apple_music",
+        "appleTrackId": "1840267586",
+        "releaseTitle": "Retrowave Vol. 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/8c/ea/2b8cea0f-8d0c-bd0d-a305-382c07435098/mzaf_8027603822171231213.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/2049/1840267574",
+        "evidenceLabel": "Apple Music · Retrowave Vol. 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1840267574",
+        "appleArtistId": "1481896675",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/2049/1840267574",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Synthwave Nation"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:23.433Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/8c/ea/2b8cea0f-8d0c-bd0d-a305-382c07435098/mzaf_8027603822171231213.plus.aac.p.m4a",
+          "sha256": "d0bfac43bbea58b8d7cf9d51e5040cc7cc77dd4f0606529822b4a9ef7fcd8c32",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f9ca2d7973547e128371fde4ce599db0f9bdf682d65af6ba0b9470edb78f736c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.118815640665966,
+          "checkedAt": "2026-12-17T20:04:23.433Z",
+          "recordingId": "apple_music:1840267586",
+          "artist": "Synthwave Nation",
+          "song": "2049",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/8c/ea/2b8cea0f-8d0c-bd0d-a305-382c07435098/mzaf_8027603822171231213.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "99fd00060cef53e37e104b6a8405020d1573d99985c2376a6c9339eb4834e83e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Michael Cassette",
+        "song": "Regatta (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/4f/6b/914f6b36-4118-72c9-a1fc-2e4201c0f190/mzaf_16530171574846140372.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/d7/65/4dd7657b-061a-29c2-7bf7-e24baaab152a/mzi.pqyoddob.jpg/600x600bb.jpg",
+        "release_date": "2011-02-21",
+        "duration_sec": "366.293",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "source_url": "https://music.apple.com/us/album/regatta-original-mix/417435134?i=417435293&uo=4",
+        "recording_id": "apple_music:417435293",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Michael Cassette",
+        "song": "Regatta (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/regatta-original-mix/417435134?i=417435293&uo=4",
+        "recordingId": "apple_music:417435293",
+        "provider": "apple_music",
+        "appleTrackId": "417435293",
+        "releaseTitle": "Anjunadeep 03",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/4f/6b/914f6b36-4118-72c9-a1fc-2e4201c0f190/mzaf_16530171574846140372.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "evidenceLabel": "Synthwave ⚡️ RetroWave by Davagani - Apple Music · Regatta (Original Mix)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "417435134",
+        "appleArtistId": "252891622",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/regatta-original-mix/417435134",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Michael Cassette"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:02:47.306Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/4f/6b/914f6b36-4118-72c9-a1fc-2e4201c0f190/mzaf_16530171574846140372.plus.aac.p.m4a",
+          "sha256": "fa1b7d654603d65a119aac5ce3d616cf414db4e3ff39d2f09abb368660c1f5a2",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "35226a60b8ea7de2e3be8a8626178059fff7c4521df7c5087faca99dd1635606",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1392606433338077,
+          "checkedAt": "2026-12-17T20:02:47.306Z",
+          "recordingId": "apple_music:417435293",
+          "artist": "Michael Cassette",
+          "song": "Regatta (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/4f/6b/914f6b36-4118-72c9-a1fc-2e4201c0f190/mzaf_16530171574846140372.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4c03833068282f83843c663285e667287386590718a06608049f231ef4ba92c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "retrowave",
+        "artist": "Tesla Boy",
+        "song": "Strong (Instrumental)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/46/de/e8/46dee8a0-3cba-0cfa-d436-31c5570af534/mzaf_1550334197597852524.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/cc/de/4cccde25-8740-2770-9789-09cd887b2714/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-07-22",
+        "duration_sec": "320.306",
+        "artist_genre": "retrowave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "source_url": "https://music.apple.com/us/album/strong-instrumental/896999481?i=896999515&uo=4",
+        "recording_id": "apple_music:896999515",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "retrowave",
+        "artist": "Tesla Boy",
+        "song": "Strong (Instrumental)",
+        "recordingUrl": "https://music.apple.com/us/album/strong-instrumental/896999481?i=896999515&uo=4",
+        "recordingId": "apple_music:896999515",
+        "provider": "apple_music",
+        "appleTrackId": "896999515",
+        "releaseTitle": "Strong - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/46/de/e8/46dee8a0-3cba-0cfa-d436-31c5570af534/mzaf_1550334197597852524.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/synthwave-retrowave/pl.8b41a8d1752243c8be74883d6805a0ad",
+        "evidenceLabel": "Synthwave ⚡️ RetroWave by Davagani - Apple Music · Strong (Instrumental)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "896999481",
+        "appleArtistId": "327261765",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/strong-instrumental/896999481",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tesla Boy"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:02:46.681Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/46/de/e8/46dee8a0-3cba-0cfa-d436-31c5570af534/mzaf_1550334197597852524.plus.aac.p.m4a",
+          "sha256": "b3e06141444bc0a0258799f436d8a2a8242c2be6f9ad897b2235a13e994c866e",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a1cfdff5ef87dd00f6434d4274ff3161594fa8254421c47a480e95a73c4d5674",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1852137003329712,
+          "checkedAt": "2026-12-17T20:02:46.681Z",
+          "recordingId": "apple_music:896999515",
+          "artist": "Tesla Boy",
+          "song": "Strong (Instrumental)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/46/de/e8/46dee8a0-3cba-0cfa-d436-31c5570af534/mzaf_1550334197597852524.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38da073facb22b263c3ad02a5d17c1373bc44079809d2f52aae5332ade352bbe"
         }
       }
     }

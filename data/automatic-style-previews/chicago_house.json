@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "chicago_house",
-  "checkedAt": "2026-12-13T22:21:26.058Z",
+  "checkedAt": "2026-12-17T20:09:00.676Z",
   "records": [
     {
       "row": {
@@ -440,6 +440,94 @@
           "extraPlayCalls": 0,
           "receiptSha256": "e1b36c22a275edc85ae9e50a398a893990a9dd4aabc133a8ba7b8caa90ff181e",
           "approvedInputRecordSha256": "1099fa363a8cdf9440901bb1968a2cb0e770353d2e4f0508508231f738f3b867"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "chicago_house",
+        "artist": "DJ Sneak",
+        "song": "A little acid",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/48/7d/a0487d04-ac09-710b-d9e4-8a77aa1dda81/mzaf_6271009258551254265.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/66/89/9c6689f8-a119-724a-d6b7-dbd333dc9d86/cover.jpg/600x600bb.jpg",
+        "release_date": "2023-10-20",
+        "duration_sec": "317.48",
+        "artist_genre": "chicago house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/a-little-acid/1889599444",
+        "source_url": "https://music.apple.com/br/album/a-little-acid/1889599444?i=1889599448&uo=4",
+        "recording_id": "apple_music:1889599448",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "chicago_house",
+        "artist": "DJ Sneak",
+        "song": "A little acid",
+        "recordingUrl": "https://music.apple.com/br/album/a-little-acid/1889599444?i=1889599448&uo=4",
+        "recordingId": "apple_music:1889599448",
+        "provider": "apple_music",
+        "appleTrackId": "1889599448",
+        "releaseTitle": "CHICAGO HOUSE - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/48/7d/a0487d04-ac09-710b-d9e4-8a77aa1dda81/mzaf_6271009258551254265.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/a-little-acid/1889599444",
+        "evidenceLabel": "Apple Music · CHICAGO HOUSE - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1889599444",
+        "appleArtistId": "4040231",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/br/album/a-little-acid/1889599444",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Sneak"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:00.676Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/48/7d/a0487d04-ac09-710b-d9e4-8a77aa1dda81/mzaf_6271009258551254265.plus.aac.p.m4a",
+          "sha256": "19f255e9df2f5e50a9cac2d8d92164036700ce6e60a88edb749993f62e126c2d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01,
+            "pcmBytes": 5297860
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f0bd6a6d4f28a8624783e6615baaf6e7fbf2be27f9840bbb43cbb56fa9cb30e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193776770666113,
+          "checkedAt": "2026-12-17T20:09:00.676Z",
+          "recordingId": "apple_music:1889599448",
+          "artist": "DJ Sneak",
+          "song": "A little acid",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/48/7d/a0487d04-ac09-710b-d9e4-8a77aa1dda81/mzaf_6271009258551254265.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c976ba97d54bd1922f7c0cd770006f84f08b9cb36e20817d8db9d2b2dfc769ee"
         }
       }
     }

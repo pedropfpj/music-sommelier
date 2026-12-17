@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "reverse_bass",
-  "checkedAt": "2026-12-15T01:03:04.024Z",
+  "checkedAt": "2026-12-17T20:09:52.475Z",
   "records": [
     {
       "row": {
@@ -1066,6 +1066,182 @@
           "extraPlayCalls": 0,
           "receiptSha256": "cff8b67a5d9aa5e78c676ccdec4b80bb34b21d1532df561cca2aef7260f8c985",
           "approvedInputRecordSha256": "48ef3b0178426639887bd06ffc2d08626e3ed63cdd9ad784f1b3ef3ae6e8440f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Rena & kira303",
+        "song": "We Like Reverse Bass",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c1/fd/1b/c1fd1b81-629b-5d30-56de-8d3e8a0786eb/mzaf_16458289818527226339.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b4/87/d1/b487d120-316b-41fc-4d8a-a39c8f432a62/2_001_Re_Na_kira303_-_We_Like_Reverse_Bass.jpg/600x600bb.jpg",
+        "release_date": "2022-07-29",
+        "duration_sec": "354.012",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/we-like-reverse-bass/1636634624",
+        "source_url": "https://music.apple.com/gb/album/we-like-reverse-bass/1636634624?i=1636634866&uo=4",
+        "recording_id": "apple_music:1636634866",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Rena & kira303",
+        "song": "We Like Reverse Bass",
+        "recordingUrl": "https://music.apple.com/gb/album/we-like-reverse-bass/1636634624?i=1636634866&uo=4",
+        "recordingId": "apple_music:1636634866",
+        "provider": "apple_music",
+        "appleTrackId": "1636634866",
+        "releaseTitle": "We Like Reverse Bass - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c1/fd/1b/c1fd1b81-629b-5d30-56de-8d3e8a0786eb/mzaf_16458289818527226339.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/we-like-reverse-bass/1636634624",
+        "evidenceLabel": "Apple Music · We Like Reverse Bass - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1636634624",
+        "appleArtistId": "1683128747",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/we-like-reverse-bass/1636634624",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rena & kira303"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:52.475Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c1/fd/1b/c1fd1b81-629b-5d30-56de-8d3e8a0786eb/mzaf_16458289818527226339.plus.aac.p.m4a",
+          "sha256": "f25c7489ae9d8f82d8133a74dbc6e98e2d4bdfeb1232a8123bfd0251d233ec43",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5ec5337e28cbf83c5f54c434b85911c68e55e084c288a89dcc4327674ebb7dfa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.179988457998983,
+          "checkedAt": "2026-12-17T20:09:52.475Z",
+          "recordingId": "apple_music:1636634866",
+          "artist": "Rena & kira303",
+          "song": "We Like Reverse Bass",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c1/fd/1b/c1fd1b81-629b-5d30-56de-8d3e8a0786eb/mzaf_16458289818527226339.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "76cfba93889fb3bf92692a77b5241578bf136ef444e89ea6e3b5bf4ca1b15ddd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "reverse_bass",
+        "artist": "Cupid",
+        "song": "Your Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/d0/7e/1cd07e70-1fab-6693-5fc8-3289d2e8c740/mzaf_3713379511613056664.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/87/97/ac879731-477d-efc7-223e-4b07a595f8e6/cover.jpg/600x600bb.jpg",
+        "release_date": "2024-12-16",
+        "duration_sec": "303.896",
+        "artist_genre": "reverse bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/your-mind/1784505007",
+        "source_url": "https://music.apple.com/gb/album/your-mind/1784505007?i=1784505017&uo=4",
+        "recording_id": "apple_music:1784505017",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "reverse_bass",
+        "artist": "Cupid",
+        "song": "Your Mind",
+        "recordingUrl": "https://music.apple.com/gb/album/your-mind/1784505007?i=1784505017&uo=4",
+        "recordingId": "apple_music:1784505017",
+        "provider": "apple_music",
+        "appleTrackId": "1784505017",
+        "releaseTitle": "Reverse Bass - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/d0/7e/1cd07e70-1fab-6693-5fc8-3289d2e8c740/mzaf_3713379511613056664.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/your-mind/1784505007",
+        "evidenceLabel": "Apple Music · Reverse Bass - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1784505007",
+        "appleArtistId": "1655133095",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/your-mind/1784505007",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cupid"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:29.133Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/d0/7e/1cd07e70-1fab-6693-5fc8-3289d2e8c740/mzaf_3713379511613056664.plus.aac.p.m4a",
+          "sha256": "48207a85dc1f115b01b4c599af8f8fda53a7b10e9afad5c7da524c2fbf52b9f5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c121773449b5649e26c24eb76944596c8f7d750fa6a164c37520932a21a1053",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.158031913329587,
+          "checkedAt": "2026-12-17T20:08:29.133Z",
+          "recordingId": "apple_music:1784505017",
+          "artist": "Cupid",
+          "song": "Your Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/d0/7e/1cd07e70-1fab-6693-5fc8-3289d2e8c740/mzaf_3713379511613056664.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6b8693dfffab7c6880484ad1cbe0e2457cccd7b1fde22ca3349134d0e25bad1b"
         }
       }
     }

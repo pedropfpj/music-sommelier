@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "downtempo",
-  "checkedAt": "2026-12-15T01:06:29.072Z",
+  "checkedAt": "2026-12-17T20:08:17.792Z",
   "records": [
     {
       "row": {
@@ -778,6 +778,270 @@
           "extraPlayCalls": 0,
           "receiptSha256": "dff12048cb28bab4c00fac7ceef9a8dc79e1fd80d8bfc296cacd264431ab3eef",
           "approvedInputRecordSha256": "8623310f5e83e3610707c5b01a5ee23028929fd5a2a0324963bdbeee350e4d58"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Mike Boddy & Steve Massey",
+        "song": "Chillzilica",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c1/28/82/c12882be-0e85-be35-e415-380b71d62dff/mzaf_4538418239005829498.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/d1/e5/c1d1e54b-d988-38e0-6b8e-74791d1568ef/1963627049113_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-15",
+        "duration_sec": "150.027",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chillzilica/1614659634",
+        "source_url": "https://music.apple.com/us/album/chillzilica/1614659634?i=1614659636&uo=4",
+        "recording_id": "apple_music:1614659636",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Mike Boddy & Steve Massey",
+        "song": "Chillzilica",
+        "recordingUrl": "https://music.apple.com/us/album/chillzilica/1614659634?i=1614659636&uo=4",
+        "recordingId": "apple_music:1614659636",
+        "provider": "apple_music",
+        "appleTrackId": "1614659636",
+        "releaseTitle": "Downtempo Chillout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c1/28/82/c12882be-0e85-be35-e415-380b71d62dff/mzaf_4538418239005829498.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chillzilica/1614659634",
+        "evidenceLabel": "Apple Music · Downtempo Chillout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614659634",
+        "appleArtistId": "1090540373",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/chillzilica/1614659634",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mike Boddy & Steve Massey"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:17.792Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c1/28/82/c12882be-0e85-be35-e415-380b71d62dff/mzaf_4538418239005829498.plus.aac.p.m4a",
+          "sha256": "7aa199fa8a81f05541d08bc2ce1006d90a2cbb4311d829b0dff859601f612024",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "149142bda00088592ca732dfd33cbe83c57bee2133b255991572e9030ec91903",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1592378193319726,
+          "checkedAt": "2026-12-17T20:08:17.792Z",
+          "recordingId": "apple_music:1614659636",
+          "artist": "Mike Boddy & Steve Massey",
+          "song": "Chillzilica",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c1/28/82/c12882be-0e85-be35-e415-380b71d62dff/mzaf_4538418239005829498.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2939041b0cbd6e32a7d4bff5a1a48fb91a3bbd274200fcde97b670502d93e923"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "CLIMBR",
+        "song": "Serenity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/56/a7/e3/56a7e343-a553-fe7f-91e9-f3115040ed34/mzaf_2620373175993325606.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/d1/e5/c1d1e54b-d988-38e0-6b8e-74791d1568ef/1963627049113_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-15",
+        "duration_sec": "273.611",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/serenity/1614659634",
+        "source_url": "https://music.apple.com/us/album/serenity/1614659634?i=1614659827&uo=4",
+        "recording_id": "apple_music:1614659827",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "CLIMBR",
+        "song": "Serenity",
+        "recordingUrl": "https://music.apple.com/us/album/serenity/1614659634?i=1614659827&uo=4",
+        "recordingId": "apple_music:1614659827",
+        "provider": "apple_music",
+        "appleTrackId": "1614659827",
+        "releaseTitle": "Downtempo Chillout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/56/a7/e3/56a7e343-a553-fe7f-91e9-f3115040ed34/mzaf_2620373175993325606.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/serenity/1614659634",
+        "evidenceLabel": "Apple Music · Downtempo Chillout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614659634",
+        "appleArtistId": "1090540842",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/serenity/1614659634",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "CLIMBR"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:10.342Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/56/a7/e3/56a7e343-a553-fe7f-91e9-f3115040ed34/mzaf_2620373175993325606.plus.aac.p.m4a",
+          "sha256": "f6e7def4c60aea407779cc31902eb5d05fe732ca2ae582153239c7ebdd841fd4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "149142bda00088592ca732dfd33cbe83c57bee2133b255991572e9030ec91903",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.175346454663502,
+          "checkedAt": "2026-12-17T20:05:10.342Z",
+          "recordingId": "apple_music:1614659827",
+          "artist": "CLIMBR",
+          "song": "Serenity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/56/a7/e3/56a7e343-a553-fe7f-91e9-f3115040ed34/mzaf_2620373175993325606.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "507e8cffe4e382dce97bc092d95b1dcbd96cd70b9675f6d9f4e26b4fa83471d4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "downtempo",
+        "artist": "Andrew Potterton",
+        "song": "Urban Drift",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3d/2e/62/3d2e62fe-5cfb-d8c8-b15e-d5295aa5d166/mzaf_12911330992344738700.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/d1/e5/c1d1e54b-d988-38e0-6b8e-74791d1568ef/1963627049113_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-01-15",
+        "duration_sec": "221.355",
+        "artist_genre": "downtempo",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/urban-drift/1614659634",
+        "source_url": "https://music.apple.com/us/album/urban-drift/1614659634?i=1614659830&uo=4",
+        "recording_id": "apple_music:1614659830",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "downtempo",
+        "artist": "Andrew Potterton",
+        "song": "Urban Drift",
+        "recordingUrl": "https://music.apple.com/us/album/urban-drift/1614659634?i=1614659830&uo=4",
+        "recordingId": "apple_music:1614659830",
+        "provider": "apple_music",
+        "appleTrackId": "1614659830",
+        "releaseTitle": "Downtempo Chillout",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3d/2e/62/3d2e62fe-5cfb-d8c8-b15e-d5295aa5d166/mzaf_12911330992344738700.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/urban-drift/1614659634",
+        "evidenceLabel": "Apple Music · Downtempo Chillout",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1614659634",
+        "appleArtistId": "302259520",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/urban-drift/1614659634",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andrew Potterton"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:44.422Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3d/2e/62/3d2e62fe-5cfb-d8c8-b15e-d5295aa5d166/mzaf_12911330992344738700.plus.aac.p.m4a",
+          "sha256": "c9aa4f1bee04d42f14474cd878152dd2b3593a648bbc4c8cb3dc0cc24901c978",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "149142bda00088592ca732dfd33cbe83c57bee2133b255991572e9030ec91903",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1357377309985357,
+          "checkedAt": "2026-12-17T20:07:44.422Z",
+          "recordingId": "apple_music:1614659830",
+          "artist": "Andrew Potterton",
+          "song": "Urban Drift",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3d/2e/62/3d2e62fe-5cfb-d8c8-b15e-d5295aa5d166/mzaf_12911330992344738700.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f32a570ab9312816a2db0238efd86c99264613a6be8d1d11736b7c37a8c9620b"
         }
       }
     }

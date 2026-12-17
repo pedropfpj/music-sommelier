@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "uk_bass",
-  "checkedAt": "2026-12-15T00:59:05.332Z",
+  "checkedAt": "2026-12-17T20:08:08.188Z",
   "records": [
     {
       "row": {
@@ -1076,6 +1076,710 @@
           "extraPlayCalls": 0,
           "receiptSha256": "acdd48b8618283dc65ee5f0a56973591b1a3141cf3152b95bfcecda203c7144a",
           "approvedInputRecordSha256": "0aedfcb0f32126f47cc19fa981ce2404e65e2b7437b2e3718cf6e472ea998515"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "Horsepower Productions",
+        "song": "Fist of Fury",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/e9/24/60e9241c-1784-c2a9-2bb3-5ca7989adaf7/mzaf_9301049235784882122.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/09/57/f50957b6-6e98-6c04-74bf-3c34cd6f067b/800071005993.jpg/600x600bb.jpg",
+        "release_date": "2003-03-10",
+        "duration_sec": "357.76",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "source_url": "https://music.apple.com/gb/album/fist-of-fury/1790763647?i=1790764015&uo=4",
+        "recording_id": "apple_music:1790764015",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "Horsepower Productions",
+        "song": "Fist of Fury",
+        "recordingUrl": "https://music.apple.com/gb/album/fist-of-fury/1790763647?i=1790764015&uo=4",
+        "recordingId": "apple_music:1790764015",
+        "provider": "apple_music",
+        "appleTrackId": "1790764015",
+        "releaseTitle": "In Fine Style",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/e9/24/60e9241c-1784-c2a9-2bb3-5ca7989adaf7/mzaf_9301049235784882122.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "evidenceLabel": "UK Bass Essentials - Playlist - Apple Music · Fist of Fury",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1790763647",
+        "appleArtistId": "299878051",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/gb/album/fist-of-fury/1790763647",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Horsepower Productions"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:08.188Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/e9/24/60e9241c-1784-c2a9-2bb3-5ca7989adaf7/mzaf_9301049235784882122.plus.aac.p.m4a",
+          "sha256": "2f0db1c8711d7a2cf8f0dd1d18fb79be932ab46d1e212748f686d42be3445092",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "183616990a7524d24f9880bb2498856dc4ca46ea862ba76b86debd5d079c038b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.167889012329427,
+          "checkedAt": "2026-12-17T20:08:08.188Z",
+          "recordingId": "apple_music:1790764015",
+          "artist": "Horsepower Productions",
+          "song": "Fist of Fury",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/e9/24/60e9241c-1784-c2a9-2bb3-5ca7989adaf7/mzaf_9301049235784882122.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "909aa514ab19895196dda1d60a820087f997999b5ab8e3f66a60f3057a5a31e3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "DJ Mujava",
+        "song": "Township Funk",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/57/63/45576393-8fa1-4c49-b6ce-fc4bfc5d4f9f/mzaf_4445287093929893937.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/3b/95/a9/mzi.ticqocnt.jpg/600x600bb.jpg",
+        "release_date": "2009-08-04",
+        "duration_sec": "349.48",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "source_url": "https://music.apple.com/us/album/township-funk/285585157?i=285585169&uo=4",
+        "recording_id": "apple_music:285585169",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "DJ Mujava",
+        "song": "Township Funk",
+        "recordingUrl": "https://music.apple.com/us/album/township-funk/285585157?i=285585169&uo=4",
+        "recordingId": "apple_music:285585169",
+        "provider": "apple_music",
+        "appleTrackId": "285585169",
+        "releaseTitle": "Township Funk - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/57/63/45576393-8fa1-4c49-b6ce-fc4bfc5d4f9f/mzaf_4445287093929893937.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "evidenceLabel": "UK Bass Essentials - Playlist - Apple Music · Township Funk",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "285585157",
+        "appleArtistId": "285585159",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/township-funk/285585157",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Mujava"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:59.341Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/57/63/45576393-8fa1-4c49-b6ce-fc4bfc5d4f9f/mzaf_4445287093929893937.plus.aac.p.m4a",
+          "sha256": "56c4a49254fc8e65be70a493bffdda09d18b1930dec1ec058deb4141126d3584",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "51b84ccad1d68d06e22d8c854d12b6129dc0c5e7a49afce89594bedd8741aedd",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1836031879940023,
+          "checkedAt": "2026-12-17T20:05:59.341Z",
+          "recordingId": "apple_music:285585169",
+          "artist": "DJ Mujava",
+          "song": "Township Funk",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/57/63/45576393-8fa1-4c49-b6ce-fc4bfc5d4f9f/mzaf_4445287093929893937.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cde7790efc941dfd4c1b2fb4f580fdb21b4c4e873580413be5415006ac7e78f1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "Bok Bok",
+        "song": "Silo Pass",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ff/17/80/ff178064-2922-dce4-7706-bbc456aed2a8/mzaf_3424098443606059492.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/5b/cf/de/mzi.gkyadxsp.jpg/600x600bb.jpg",
+        "release_date": "2011-05-30",
+        "duration_sec": "368.7",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "source_url": "https://music.apple.com/gb/album/silo-pass/437528401?i=437528447&uo=4",
+        "recording_id": "apple_music:437528447",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "Bok Bok",
+        "song": "Silo Pass",
+        "recordingUrl": "https://music.apple.com/gb/album/silo-pass/437528401?i=437528447&uo=4",
+        "recordingId": "apple_music:437528447",
+        "provider": "apple_music",
+        "appleTrackId": "437528447",
+        "releaseTitle": "Southside - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ff/17/80/ff178064-2922-dce4-7706-bbc456aed2a8/mzaf_3424098443606059492.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "evidenceLabel": "UK Bass Essentials - Playlist - Apple Music · Silo Pass",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "437528401",
+        "appleArtistId": "317909546",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/silo-pass/437528401",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bok Bok"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:03:03.293Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ff/17/80/ff178064-2922-dce4-7706-bbc456aed2a8/mzaf_3424098443606059492.plus.aac.p.m4a",
+          "sha256": "c3d6da0995bcab01a452c6faf2009846373a3658cd07e05d8e9673337fe5259b",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5309c7ae4495ba4eaac9a6e2159a70862dcb33e31a20a61ad0c113e34761e093",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.190196251333158,
+          "checkedAt": "2026-12-17T20:03:03.293Z",
+          "recordingId": "apple_music:437528447",
+          "artist": "Bok Bok",
+          "song": "Silo Pass",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ff/17/80/ff178064-2922-dce4-7706-bbc456aed2a8/mzaf_3424098443606059492.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d980208a259d861ef59e2033d1f4d6ee46feaa64c5eec8b9d3a6f5816dc49c46"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "Mosca",
+        "song": "Bax",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/cf/f9/0ecff975-beb1-58e2-de99-fd9bfa16d46e/mzaf_2627679831734964855.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/4b/d6/17/mzi.pvvsmihv.jpg/600x600bb.jpg",
+        "release_date": "2011-09-19",
+        "duration_sec": "333.134",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "source_url": "https://music.apple.com/gb/album/bax/465040923?i=465040932&uo=4",
+        "recording_id": "apple_music:465040932",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "Mosca",
+        "song": "Bax",
+        "recordingUrl": "https://music.apple.com/gb/album/bax/465040923?i=465040932&uo=4",
+        "recordingId": "apple_music:465040932",
+        "provider": "apple_music",
+        "appleTrackId": "465040932",
+        "releaseTitle": "Done Me Wrong / Bax - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/cf/f9/0ecff975-beb1-58e2-de99-fd9bfa16d46e/mzaf_2627679831734964855.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "evidenceLabel": "UK Bass Essentials - Playlist - Apple Music · Bax",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "465040923",
+        "appleArtistId": "6823631",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/bax/465040923",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mosca"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:40.518Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/cf/f9/0ecff975-beb1-58e2-de99-fd9bfa16d46e/mzaf_2627679831734964855.plus.aac.p.m4a",
+          "sha256": "3abdfcf290c6b492eda90eec5b2f6b6d27901795013488a737549a3da5b91603",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015964,
+            "pcmBytes": 5298912
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0304f9d92c15dde2d956a34409107a2d44a79ed2488cb4d13de252289644dc26",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2049237640029298,
+          "checkedAt": "2026-12-17T20:04:40.518Z",
+          "recordingId": "apple_music:465040932",
+          "artist": "Mosca",
+          "song": "Bax",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/cf/f9/0ecff975-beb1-58e2-de99-fd9bfa16d46e/mzaf_2627679831734964855.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b0475aa194db1521f23d58aff8f30df5c557f49a5957bf9f59e31d2000cfbe1d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "Girl Unit",
+        "song": "Double Take",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/45/20/5a45204b-ee29-658e-ba35-50c8ae4150a5/mzaf_2629961538210550247.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/e1/52/6d/e1526d10-415b-fdea-c1f4-0d9532692a07/5060120875280_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-05-07",
+        "duration_sec": "304.767",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "source_url": "https://music.apple.com/us/album/double-take/519155173?i=519155812&uo=4",
+        "recording_id": "apple_music:519155812",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "Girl Unit",
+        "song": "Double Take",
+        "recordingUrl": "https://music.apple.com/us/album/double-take/519155173?i=519155812&uo=4",
+        "recordingId": "apple_music:519155812",
+        "provider": "apple_music",
+        "appleTrackId": "519155812",
+        "releaseTitle": "Club Rez - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/45/20/5a45204b-ee29-658e-ba35-50c8ae4150a5/mzaf_2629961538210550247.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "evidenceLabel": "UK Bass Essentials - Playlist - Apple Music · Double Take",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "519155173",
+        "appleArtistId": "365684191",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/double-take/519155173",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Girl Unit"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:57.825Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/45/20/5a45204b-ee29-658e-ba35-50c8ae4150a5/mzaf_2629961538210550247.plus.aac.p.m4a",
+          "sha256": "7000e76a8b9b66228ebb3eaf5f7cf0a3e01145528ff06f53c44e23753b837d6e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5dd8d09d168720e4c927ff8e93f9bbff959ded1a1036bacc8658fa2a099c7844",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1875323973342,
+          "checkedAt": "2026-12-17T20:05:57.825Z",
+          "recordingId": "apple_music:519155812",
+          "artist": "Girl Unit",
+          "song": "Double Take",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5a/45/20/5a45204b-ee29-658e-ba35-50c8ae4150a5/mzaf_2629961538210550247.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d42c67a9b0c7033aec412c28e0deb0be7382169c2a169768876d00dfc49b80f6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "Visionist",
+        "song": "Escape",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ba/33/97/ba339776-165c-3755-97d0-d85a04072e39/mzaf_16687167710853953928.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c1/40/b8/c140b866-d90d-51b2-e5bb-039a3aa08894/816769017346.jpg/600x600bb.jpg",
+        "release_date": "2013-09-03",
+        "duration_sec": "140.69",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "source_url": "https://music.apple.com/gb/album/escape/683418863?i=683418883&uo=4",
+        "recording_id": "apple_music:683418883",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "Visionist",
+        "song": "Escape",
+        "recordingUrl": "https://music.apple.com/gb/album/escape/683418863?i=683418883&uo=4",
+        "recordingId": "apple_music:683418883",
+        "provider": "apple_music",
+        "appleTrackId": "683418883",
+        "releaseTitle": "I'm Fine - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ba/33/97/ba339776-165c-3755-97d0-d85a04072e39/mzaf_16687167710853953928.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "evidenceLabel": "UK Bass Essentials - Playlist - Apple Music · Escape",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "683418863",
+        "appleArtistId": "443223559",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/gb/album/escape/683418863",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Visionist"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:03:02.499Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ba/33/97/ba339776-165c-3755-97d0-d85a04072e39/mzaf_16687167710853953928.plus.aac.p.m4a",
+          "sha256": "d0e67a5e4ee063eec1cdd8261ddb22ba39c50d59011c6e2c876b3c66474dc9d8",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4eed30a0bfe8c6f166cd8ef82775aa956ccd30e99e85c02959cf2dc33faef7a7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1606034176724562,
+          "checkedAt": "2026-12-17T20:03:02.499Z",
+          "recordingId": "apple_music:683418883",
+          "artist": "Visionist",
+          "song": "Escape",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ba/33/97/ba339776-165c-3755-97d0-d85a04072e39/mzaf_16687167710853953928.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "797adf545c73c3f8e3f1cbab1fee038cd6d5c9f68418c6a4e55dc103f50c524f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "Sd Laika",
+        "song": "Remote Heaven",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/2a/1c/c02a1c8c-7540-1b78-9acf-15cedd43d348/mzaf_4324411327989057033.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5d/0d/67/5d0d671a-ce8b-4c8c-ab51-63bec757e3e8/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-04-28",
+        "duration_sec": "188.36",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "source_url": "https://music.apple.com/us/album/remote-heaven/854516771?i=854518956&uo=4",
+        "recording_id": "apple_music:854518956",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "Sd Laika",
+        "song": "Remote Heaven",
+        "recordingUrl": "https://music.apple.com/us/album/remote-heaven/854516771?i=854518956&uo=4",
+        "recordingId": "apple_music:854518956",
+        "provider": "apple_music",
+        "appleTrackId": "854518956",
+        "releaseTitle": "That's Harakiri",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/2a/1c/c02a1c8c-7540-1b78-9acf-15cedd43d348/mzaf_4324411327989057033.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "evidenceLabel": "UK Bass Essentials - Playlist - Apple Music · Remote Heaven",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "854516771",
+        "appleArtistId": "542184094",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/remote-heaven/854516771",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sd Laika"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:36.164Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/2a/1c/c02a1c8c-7540-1b78-9acf-15cedd43d348/mzaf_4324411327989057033.plus.aac.p.m4a",
+          "sha256": "ffa8ada3823bb70588c06bc1bf13491d94755e86041373415eb469f65a96c992",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0c6d6c6ca331103ab80209814d5ae2f0826b79b57dad8ac00c08e7980215a8fb",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152439101998712,
+          "checkedAt": "2026-12-17T20:05:36.164Z",
+          "recordingId": "apple_music:854518956",
+          "artist": "Sd Laika",
+          "song": "Remote Heaven",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/2a/1c/c02a1c8c-7540-1b78-9acf-15cedd43d348/mzaf_4324411327989057033.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e20d85ed9afac7413beda672e7b6285501a5525b89091baa7b67e9b3a42bbec"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_bass",
+        "artist": "Fatima Al Qadiri",
+        "song": "Szechuan",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3f/d7/a1/3fd7a10f-6744-7794-c3f4-bc5d46511ad4/mzaf_15725010256996786168.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f6/56/f3/f656f3e2-3dad-925e-42fe-4b852fe66e09/12211.jpg/600x600bb.jpg",
+        "release_date": "2014-05-05",
+        "duration_sec": "288.906",
+        "artist_genre": "uk bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "source_url": "https://music.apple.com/us/album/szechuan/893716579?i=893716595&uo=4",
+        "recording_id": "apple_music:893716595",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_bass",
+        "artist": "Fatima Al Qadiri",
+        "song": "Szechuan",
+        "recordingUrl": "https://music.apple.com/us/album/szechuan/893716579?i=893716595&uo=4",
+        "recordingId": "apple_music:893716595",
+        "provider": "apple_music",
+        "appleTrackId": "893716595",
+        "releaseTitle": "Asiatisch",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3f/d7/a1/3fd7a10f-6744-7794-c3f4-bc5d46511ad4/mzaf_15725010256996786168.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/uk-bass-essentials/pl.ced0294d12fb4a80b115f228c9f91e4a",
+        "evidenceLabel": "UK Bass Essentials - Playlist - Apple Music · Szechuan",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "893716579",
+        "appleArtistId": "471458548",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/szechuan/893716579",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fatima Al Qadiri"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:36.514Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3f/d7/a1/3fd7a10f-6744-7794-c3f4-bc5d46511ad4/mzaf_15725010256996786168.plus.aac.p.m4a",
+          "sha256": "e24f0030c40c91fea3dad28d8237296ad060ce77668b6294a540de1e660a5dc0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0b7ea1953a949a3c1164d2505a8a530526a0295df110f5942e37c43b261905b2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.117720693666968,
+          "checkedAt": "2026-12-17T20:07:36.514Z",
+          "recordingId": "apple_music:893716595",
+          "artist": "Fatima Al Qadiri",
+          "song": "Szechuan",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3f/d7/a1/3fd7a10f-6744-7794-c3f4-bc5d46511ad4/mzaf_15725010256996786168.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b1fa2097cdb19afb297f38bbc9e2ad33c8139fc3c55b6a9de30d0ab92ac718b0"
         }
       }
     }

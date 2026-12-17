@@ -821,12 +821,276 @@
           "approvedInputRecordSha256": "1620790e47cce51631e49ca9c6ccf83f457a1831a844731674a874d5b481f453"
         }
       }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "LaCla",
+        "song": "Deep Blue Sea",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/7b/93/ea7b93d4-d2d0-92ba-3585-fe6d48eb750b/mzaf_18432383037950838213.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/6e/bf/146ebf7c-c7ef-231f-d5ee-fa5c73094c1a/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-04-18",
+        "duration_sec": "209.807",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/deep-blue-sea/1802031384",
+        "source_url": "https://music.apple.com/us/album/deep-blue-sea/1802031384?i=1802031385&uo=4",
+        "recording_id": "apple_music:1802031385",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "LaCla",
+        "song": "Deep Blue Sea",
+        "recordingUrl": "https://music.apple.com/us/album/deep-blue-sea/1802031384?i=1802031385&uo=4",
+        "recordingId": "apple_music:1802031385",
+        "provider": "apple_music",
+        "appleTrackId": "1802031385",
+        "releaseTitle": "Ambient House - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/7b/93/ea7b93d4-d2d0-92ba-3585-fe6d48eb750b/mzaf_18432383037950838213.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/deep-blue-sea/1802031384",
+        "evidenceLabel": "Apple Music · Ambient House - EP",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1802031384",
+        "appleArtistId": "1666007992",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/deep-blue-sea/1802031384",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LaCla"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:35.502Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/7b/93/ea7b93d4-d2d0-92ba-3585-fe6d48eb750b/mzaf_18432383037950838213.plus.aac.p.m4a",
+          "sha256": "2f11cc53c808cd23e02d536069bdefb4251f84eebf1f60c20693febe4b8f67f5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "368ea1d777eee0cde6ed87bc5e19c2612072991cdfdf325758094d12ae3b7f4e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1480752706669866,
+          "checkedAt": "2026-12-17T20:08:35.502Z",
+          "recordingId": "apple_music:1802031385",
+          "artist": "LaCla",
+          "song": "Deep Blue Sea",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/7b/93/ea7b93d4-d2d0-92ba-3585-fe6d48eb750b/mzaf_18432383037950838213.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "af1b15a10bb89026b472ba86a82ecd6730b8549362c30886822bfcc9f3913dd8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "Martin Roth",
+        "song": "Java",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/89/14/e18914c0-4f90-201f-4cc5-3047588a6c15/mzaf_10941690026512443634.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/3e/46/3c3e4645-5d76-cedc-509d-b30e4f429ec8/cover.jpg/600x600bb.jpg",
+        "release_date": "2026-03-06",
+        "duration_sec": "444.841",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/java/1877916072",
+        "source_url": "https://music.apple.com/us/album/java/1877916072?i=1877916091&uo=4",
+        "recording_id": "apple_music:1877916091",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "Martin Roth",
+        "song": "Java",
+        "recordingUrl": "https://music.apple.com/us/album/java/1877916072?i=1877916091&uo=4",
+        "recordingId": "apple_music:1877916091",
+        "provider": "apple_music",
+        "appleTrackId": "1877916091",
+        "releaseTitle": "Ambient House - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/89/14/e18914c0-4f90-201f-4cc5-3047588a6c15/mzaf_10941690026512443634.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/java/1877916072",
+        "evidenceLabel": "Apple Music · Ambient House - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1877916072",
+        "appleArtistId": "1530243074",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/java/1877916072",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Martin Roth"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:33.744Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/89/14/e18914c0-4f90-201f-4cc5-3047588a6c15/mzaf_10941690026512443634.plus.aac.p.m4a",
+          "sha256": "e78d32f45ed7c71752ac30e0c7aadb4731dfaa31c9b690cb4a1fdfb0db24df59",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000907,
+            "pcmBytes": 5296256
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0303cbe51a0236bee87fa0c150655d61d1a2ca53f84c16c7c43f6bbfe5aee1e5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2953966343311647,
+          "checkedAt": "2026-12-17T20:09:33.744Z",
+          "recordingId": "apple_music:1877916091",
+          "artist": "Martin Roth",
+          "song": "Java",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/89/14/e18914c0-4f90-201f-4cc5-3047588a6c15/mzaf_10941690026512443634.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e932c9bd461402e3aeecbeb96bab7e627f45ca513be793cc7c871ed70e26e48e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_house",
+        "artist": "Soul G & Tony Match",
+        "song": "Raindrop",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1a/a0/45/1aa045cb-8b23-cfc4-c8a3-597565a81888/mzaf_11799574735002249623.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ee/ba/96/mzi.jkpmkvcp.jpg/600x600bb.jpg",
+        "release_date": "2000-01-01",
+        "duration_sec": "298.467",
+        "artist_genre": "ambient house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/raindrop/267756352",
+        "source_url": "https://music.apple.com/us/album/raindrop/267756352?i=267759653&uo=4",
+        "recording_id": "apple_music:267759653",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_house",
+        "artist": "Soul G & Tony Match",
+        "song": "Raindrop",
+        "recordingUrl": "https://music.apple.com/us/album/raindrop/267756352?i=267759653&uo=4",
+        "recordingId": "apple_music:267759653",
+        "provider": "apple_music",
+        "appleTrackId": "267759653",
+        "releaseTitle": "Absinth - The Finest Ambient House and Bar Cuts",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1a/a0/45/1aa045cb-8b23-cfc4-c8a3-597565a81888/mzaf_11799574735002249623.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/raindrop/267756352",
+        "evidenceLabel": "Apple Music · Absinth - The Finest Ambient House and Bar Cuts",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "267756352",
+        "appleArtistId": "80605785",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/raindrop/267756352",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Soul G & Tony Match"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:59.051Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1a/a0/45/1aa045cb-8b23-cfc4-c8a3-597565a81888/mzaf_11799574735002249623.plus.aac.p.m4a",
+          "sha256": "41b09c5703cbdf2baf0871e9fcccfb5746dfb650768afbaee501281cc78da3e5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "139420bb68ece3a3be46a8741ff3b68ae1d70b355c8bba651c22cabb011805de",
+          "width": 600,
+          "height": 537,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1188604286628068,
+          "checkedAt": "2026-12-17T20:07:59.051Z",
+          "recordingId": "apple_music:267759653",
+          "artist": "Soul G & Tony Match",
+          "song": "Raindrop",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1a/a0/45/1aa045cb-8b23-cfc4-c8a3-597565a81888/mzaf_11799574735002249623.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "29ef81d1ec595ebd51288e1315bd60da97e0ee59f160c6ce48e336cb785aa9cc"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T00:58:37.631Z",
+  "checkedAt": "2026-12-17T20:09:33.744Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:267756358",

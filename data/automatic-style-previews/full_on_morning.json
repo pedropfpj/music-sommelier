@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "full_on_morning",
-  "checkedAt": "2026-12-15T00:53:23.969Z",
+  "checkedAt": "2026-12-17T20:04:18.491Z",
   "records": [
     {
       "row": {
@@ -3229,6 +3229,182 @@
           "extraPlayCalls": 0,
           "receiptSha256": "358bff4967772d76ff15bdbe9375bde195789e2922c84d4c5b079efac347b433",
           "approvedInputRecordSha256": "22f68f3c5f2b6de8e427674c05ed26f8ea120010e74f8135721d755e5a30377d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Sunrazers",
+        "song": "In Your Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0d/c4/c7/0dc4c759-8c0a-25cf-5971-a3bac32f60be/mzaf_7523110979926325055.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d2/b0/ee/d2b0eedc-9927-e2fc-dac2-535bca57dff4/191515603913_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-21",
+        "duration_sec": "582.188",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://geomagneticrecords.bandcamp.com/album/sunrazers-in-your-mind-geoep265-geomagnetic",
+        "source_url": "https://music.apple.com/us/album/in-your-mind/1731027668?i=1731027669&uo=4",
+        "recording_id": "apple_music:1731027669",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Sunrazers",
+        "song": "In Your Mind",
+        "recordingUrl": "https://music.apple.com/us/album/in-your-mind/1731027668?i=1731027669&uo=4",
+        "recordingId": "apple_music:1731027669",
+        "provider": "apple_music",
+        "appleTrackId": "1731027669",
+        "releaseTitle": "In Your Mind - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0d/c4/c7/0dc4c759-8c0a-25cf-5971-a3bac32f60be/mzaf_7523110979926325055.plus.aac.p.m4a",
+        "evidenceUrl": "https://geomagneticrecords.bandcamp.com/album/sunrazers-in-your-mind-geoep265-geomagnetic",
+        "evidenceLabel": "Geomagnetic · In Your Mind · Fullon Morning · faixa 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1731027668",
+        "appleArtistId": "1108615882",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/in-your-mind/1731027668",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sunrazers"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:18.491Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0d/c4/c7/0dc4c759-8c0a-25cf-5971-a3bac32f60be/mzaf_7523110979926325055.plus.aac.p.m4a",
+          "sha256": "e72bde1aafdd56c5c0bc10ff0f478a1e92ecc85044e9aebd54b04325630d7d88",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "befbbad5b3df98552012664b7be8d9393c54604cd140ba735699499ca8a28934",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1023744800058815,
+          "checkedAt": "2026-12-17T20:04:18.491Z",
+          "recordingId": "apple_music:1731027669",
+          "artist": "Sunrazers",
+          "song": "In Your Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/0d/c4/c7/0dc4c759-8c0a-25cf-5971-a3bac32f60be/mzaf_7523110979926325055.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8a33b3bb0450e18256ec5095ab0b3f27c13535d63380686167e23f712d3abaaf"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "full_on_morning",
+        "artist": "Owntrip",
+        "song": "Sincedelic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/86/6b/88/866b8888-5c09-214c-6ac5-1d4be64e0e57/mzaf_2193315908387164450.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/86/38/19/86381947-d7a6-6942-7a02-ae9ef8036336/889326196587_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-04-08",
+        "duration_sec": "462.496",
+        "artist_genre": "full on morning",
+        "confidence": "high",
+        "genre_evidence_url": "https://goarecords.bandcamp.com/album/owntrip-sincedelic",
+        "source_url": "https://music.apple.com/us/album/sincedelic/1732784725?i=1732784727&uo=4",
+        "recording_id": "apple_music:1732784727",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "full_on_morning",
+        "artist": "Owntrip",
+        "song": "Sincedelic",
+        "recordingUrl": "https://music.apple.com/us/album/sincedelic/1732784725?i=1732784727&uo=4",
+        "recordingId": "apple_music:1732784727",
+        "provider": "apple_music",
+        "appleTrackId": "1732784727",
+        "releaseTitle": "Sincedelic - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/86/6b/88/866b8888-5c09-214c-6ac5-1d4be64e0e57/mzaf_2193315908387164450.plus.aac.p.m4a",
+        "evidenceUrl": "https://goarecords.bandcamp.com/album/owntrip-sincedelic",
+        "evidenceLabel": "Goa Records · Sincedelic · Fullon Morning · faixa 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1732784725",
+        "appleArtistId": "890375726",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/sincedelic/1732784725",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Owntrip"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:14.537Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/86/6b/88/866b8888-5c09-214c-6ac5-1d4be64e0e57/mzaf_2193315908387164450.plus.aac.p.m4a",
+          "sha256": "7d503154a43149e4c4c60f6f72d4b7fbb4271c099ddf054d1226f55b28df0752",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1352d10c27e16d0ef0a202c7cd5764e497e819234dd7b605daf1b9a7bf44a317",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.203620560999372,
+          "checkedAt": "2026-12-17T20:04:14.537Z",
+          "recordingId": "apple_music:1732784727",
+          "artist": "Owntrip",
+          "song": "Sincedelic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/86/6b/88/866b8888-5c09-214c-6ac5-1d4be64e0e57/mzaf_2193315908387164450.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae255832c718f799571b5cfd97dafceca6f2cda67c16ddcd4baa237b020298ec"
         }
       }
     }

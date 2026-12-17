@@ -329,12 +329,540 @@
           "approvedInputRecordSha256": "2cff879ff3525b0970c5ddc88aa761557b36027d17f39b0574a63c5a0a6730b7"
         }
       }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "Tibmag",
+        "song": "Elektro Smoothie (Short Radio Version)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4f/44/a3/4f44a30d-f5d9-5b61-6db4-a1d17c1ecf19/mzaf_317721594314424157.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/b5/03/7ab5032c-2b1e-c8f2-447a-ac11f014bacd/cover_10146117.jpg/600x600bb.jpg",
+        "release_date": "2018-10-16",
+        "duration_sec": "288.297",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/elektro-smoothie-short-radio-version/1452995026",
+        "source_url": "https://music.apple.com/us/album/elektro-smoothie-short-radio-version/1452995026?i=1452995129&uo=4",
+        "recording_id": "apple_music:1452995129",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "Tibmag",
+        "song": "Elektro Smoothie (Short Radio Version)",
+        "recordingUrl": "https://music.apple.com/us/album/elektro-smoothie-short-radio-version/1452995026?i=1452995129&uo=4",
+        "recordingId": "apple_music:1452995129",
+        "provider": "apple_music",
+        "appleTrackId": "1452995129",
+        "releaseTitle": "The Sound of Progressive EDM 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4f/44/a3/4f44a30d-f5d9-5b61-6db4-a1d17c1ecf19/mzaf_317721594314424157.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/elektro-smoothie-short-radio-version/1452995026",
+        "evidenceLabel": "Apple Music · The Sound of Progressive EDM 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1452995026",
+        "appleArtistId": "1406345170",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/elektro-smoothie-short-radio-version/1452995026",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tibmag"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:12.975Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4f/44/a3/4f44a30d-f5d9-5b61-6db4-a1d17c1ecf19/mzaf_317721594314424157.plus.aac.p.m4a",
+          "sha256": "bb016cb0413411b8212a5a262b255359745f805418a7c26e48418e011a72096e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8553b4c3f76fd5e9755dc0f6d206a606de52384b6a58e0ff8dca735125af9e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159305156337733,
+          "checkedAt": "2026-12-17T20:05:12.975Z",
+          "recordingId": "apple_music:1452995129",
+          "artist": "Tibmag",
+          "song": "Elektro Smoothie (Short Radio Version)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4f/44/a3/4f44a30d-f5d9-5b61-6db4-a1d17c1ecf19/mzaf_317721594314424157.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "62be4acb60a5986807b85d58e506188f48dde7cd6582c4f9d6433ee07f5ae18b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "Derrick [IT]",
+        "song": "Funky",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ef/e5/d1/efe5d1df-94eb-f1b2-10fa-ace4e5be9253/mzaf_16246598936320355719.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/b5/03/7ab5032c-2b1e-c8f2-447a-ac11f014bacd/cover_10146117.jpg/600x600bb.jpg",
+        "release_date": "2018-10-22",
+        "duration_sec": "268.944",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/funky/1452995026",
+        "source_url": "https://music.apple.com/us/album/funky/1452995026?i=1452995132&uo=4",
+        "recording_id": "apple_music:1452995132",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "Derrick [IT]",
+        "song": "Funky",
+        "recordingUrl": "https://music.apple.com/us/album/funky/1452995026?i=1452995132&uo=4",
+        "recordingId": "apple_music:1452995132",
+        "provider": "apple_music",
+        "appleTrackId": "1452995132",
+        "releaseTitle": "The Sound of Progressive EDM 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ef/e5/d1/efe5d1df-94eb-f1b2-10fa-ace4e5be9253/mzaf_16246598936320355719.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/funky/1452995026",
+        "evidenceLabel": "Apple Music · The Sound of Progressive EDM 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1452995026",
+        "appleArtistId": "1439873148",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/funky/1452995026",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Derrick [IT]"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:03.245Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ef/e5/d1/efe5d1df-94eb-f1b2-10fa-ace4e5be9253/mzaf_16246598936320355719.plus.aac.p.m4a",
+          "sha256": "51d0c9cd4ffe4ffa4943e054fdadbd0540c320bf59f048eada8133b9015142da",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8553b4c3f76fd5e9755dc0f6d206a606de52384b6a58e0ff8dca735125af9e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168612984004466,
+          "checkedAt": "2026-12-17T20:07:03.245Z",
+          "recordingId": "apple_music:1452995132",
+          "artist": "Derrick [IT]",
+          "song": "Funky",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ef/e5/d1/efe5d1df-94eb-f1b2-10fa-ace4e5be9253/mzaf_16246598936320355719.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0fef973ac6283d1d83c295e2c7089fa8e4f88b49c1f3907624c65942bc8f63ab"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "Kohni",
+        "song": "Realist",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f1/5b/f8/f15bf815-1ec6-2d8c-6575-dec6577fe0a8/mzaf_6730545744344277641.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/b5/03/7ab5032c-2b1e-c8f2-447a-ac11f014bacd/cover_10146117.jpg/600x600bb.jpg",
+        "release_date": "2018-10-12",
+        "duration_sec": "211.941",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/realist/1452995026",
+        "source_url": "https://music.apple.com/us/album/realist/1452995026?i=1452995146&uo=4",
+        "recording_id": "apple_music:1452995146",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "Kohni",
+        "song": "Realist",
+        "recordingUrl": "https://music.apple.com/us/album/realist/1452995026?i=1452995146&uo=4",
+        "recordingId": "apple_music:1452995146",
+        "provider": "apple_music",
+        "appleTrackId": "1452995146",
+        "releaseTitle": "The Sound of Progressive EDM 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f1/5b/f8/f15bf815-1ec6-2d8c-6575-dec6577fe0a8/mzaf_6730545744344277641.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/realist/1452995026",
+        "evidenceLabel": "Apple Music · The Sound of Progressive EDM 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1452995026",
+        "appleArtistId": "1436138415",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/realist/1452995026",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kohni"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:52.333Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f1/5b/f8/f15bf815-1ec6-2d8c-6575-dec6577fe0a8/mzaf_6730545744344277641.plus.aac.p.m4a",
+          "sha256": "010138d5a52cd4fb0a4c21636e02d9a939eb07c63c7363ed52e20b8cc69f3a71",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8553b4c3f76fd5e9755dc0f6d206a606de52384b6a58e0ff8dca735125af9e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151292655328841,
+          "checkedAt": "2026-12-17T20:04:52.333Z",
+          "recordingId": "apple_music:1452995146",
+          "artist": "Kohni",
+          "song": "Realist",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f1/5b/f8/f15bf815-1ec6-2d8c-6575-dec6577fe0a8/mzaf_6730545744344277641.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "66720078bd2c612fb72459e2af16cf0eaae06eb61e1188dedcbec4ffc01857ef"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "Sunlight Project",
+        "song": "This Is Our Time",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/d9/83/b9d98356-9d7c-915d-588f-39ee4ef317c4/mzaf_4523553191117102531.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/b5/03/7ab5032c-2b1e-c8f2-447a-ac11f014bacd/cover_10146117.jpg/600x600bb.jpg",
+        "release_date": "2018-09-17",
+        "duration_sec": "415.57",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/this-is-our-time/1452995026",
+        "source_url": "https://music.apple.com/us/album/this-is-our-time/1452995026?i=1452995161&uo=4",
+        "recording_id": "apple_music:1452995161",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "Sunlight Project",
+        "song": "This Is Our Time",
+        "recordingUrl": "https://music.apple.com/us/album/this-is-our-time/1452995026?i=1452995161&uo=4",
+        "recordingId": "apple_music:1452995161",
+        "provider": "apple_music",
+        "appleTrackId": "1452995161",
+        "releaseTitle": "The Sound of Progressive EDM 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/d9/83/b9d98356-9d7c-915d-588f-39ee4ef317c4/mzaf_4523553191117102531.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/this-is-our-time/1452995026",
+        "evidenceLabel": "Apple Music · The Sound of Progressive EDM 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1452995026",
+        "appleArtistId": "470872270",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/this-is-our-time/1452995026",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sunlight Project"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:45.077Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/d9/83/b9d98356-9d7c-915d-588f-39ee4ef317c4/mzaf_4523553191117102531.plus.aac.p.m4a",
+          "sha256": "b81f08de54f23f62e29b7523789d95b2855245f8ee5a9cfcaa4f28e45d9060d8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8553b4c3f76fd5e9755dc0f6d206a606de52384b6a58e0ff8dca735125af9e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.102456569339196,
+          "checkedAt": "2026-12-17T20:07:45.077Z",
+          "recordingId": "apple_music:1452995161",
+          "artist": "Sunlight Project",
+          "song": "This Is Our Time",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/d9/83/b9d98356-9d7c-915d-588f-39ee4ef317c4/mzaf_4523553191117102531.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1610519548d497935d96dd24f12ec77f02ebe0ffdbc3375446c0aed976c4018d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "Nitro2bass",
+        "song": "Scaffolding",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/a6/6e/2ea66e85-f7ef-5b00-112f-b075a8b07d9f/mzaf_17326864037600238285.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/b5/03/7ab5032c-2b1e-c8f2-447a-ac11f014bacd/cover_10146117.jpg/600x600bb.jpg",
+        "release_date": "2018-10-04",
+        "duration_sec": "260.312",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/scaffolding/1452995026",
+        "source_url": "https://music.apple.com/us/album/scaffolding/1452995026?i=1452995175&uo=4",
+        "recording_id": "apple_music:1452995175",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "Nitro2bass",
+        "song": "Scaffolding",
+        "recordingUrl": "https://music.apple.com/us/album/scaffolding/1452995026?i=1452995175&uo=4",
+        "recordingId": "apple_music:1452995175",
+        "provider": "apple_music",
+        "appleTrackId": "1452995175",
+        "releaseTitle": "The Sound of Progressive EDM 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/a6/6e/2ea66e85-f7ef-5b00-112f-b075a8b07d9f/mzaf_17326864037600238285.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/scaffolding/1452995026",
+        "evidenceLabel": "Apple Music · The Sound of Progressive EDM 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1452995026",
+        "appleArtistId": "1434558157",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/scaffolding/1452995026",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nitro2bass"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:31.868Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/a6/6e/2ea66e85-f7ef-5b00-112f-b075a8b07d9f/mzaf_17326864037600238285.plus.aac.p.m4a",
+          "sha256": "592d73a3e49cc07d4a4206681c43d390d4af860b034b5292ddc01fc7fc546418",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8553b4c3f76fd5e9755dc0f6d206a606de52384b6a58e0ff8dca735125af9e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1715926936706755,
+          "checkedAt": "2026-12-17T20:06:31.868Z",
+          "recordingId": "apple_music:1452995175",
+          "artist": "Nitro2bass",
+          "song": "Scaffolding",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/a6/6e/2ea66e85-f7ef-5b00-112f-b075a8b07d9f/mzaf_17326864037600238285.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "70980ae3875d07e0dbe586baf8e058261c234c71ae938bae4d9729a80bd73fc4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "progressive_edm",
+        "artist": "Lzg",
+        "song": "My House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f3/ed/79/f3ed792e-a903-c976-0b2e-25aa5ca27051/mzaf_11734669225455573824.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/b5/03/7ab5032c-2b1e-c8f2-447a-ac11f014bacd/cover_10146117.jpg/600x600bb.jpg",
+        "release_date": "2018-10-12",
+        "duration_sec": "219.969",
+        "artist_genre": "progressive edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/my-house/1452995026",
+        "source_url": "https://music.apple.com/us/album/my-house/1452995026?i=1452995179&uo=4",
+        "recording_id": "apple_music:1452995179",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "progressive_edm",
+        "artist": "Lzg",
+        "song": "My House",
+        "recordingUrl": "https://music.apple.com/us/album/my-house/1452995026?i=1452995179&uo=4",
+        "recordingId": "apple_music:1452995179",
+        "provider": "apple_music",
+        "appleTrackId": "1452995179",
+        "releaseTitle": "The Sound of Progressive EDM 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f3/ed/79/f3ed792e-a903-c976-0b2e-25aa5ca27051/mzaf_11734669225455573824.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/my-house/1452995026",
+        "evidenceLabel": "Apple Music · The Sound of Progressive EDM 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1452995026",
+        "appleArtistId": "1134096290",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/my-house/1452995026",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lzg"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:27.241Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f3/ed/79/f3ed792e-a903-c976-0b2e-25aa5ca27051/mzaf_11734669225455573824.plus.aac.p.m4a",
+          "sha256": "4961829c331fc41c8abfcd8cc1db99bf79b21398e732c85218a67e56a9eb8cb4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d8553b4c3f76fd5e9755dc0f6d206a606de52384b6a58e0ff8dca735125af9e6",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1251834603354465,
+          "checkedAt": "2026-12-17T20:04:27.241Z",
+          "recordingId": "apple_music:1452995179",
+          "artist": "Lzg",
+          "song": "My House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f3/ed/79/f3ed792e-a903-c976-0b2e-25aa5ca27051/mzaf_11734669225455573824.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "86d492a3b17abbd2ccd5bf54a2f464591a48b5d319f3452ab76626f9318f5422"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:06:59.863Z",
+  "checkedAt": "2026-12-17T20:07:45.077Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1810666874",

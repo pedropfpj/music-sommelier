@@ -5007,7 +5007,7 @@ const VIBE_THEME_CONFIG = {
   hard: { density: 28, minSize: 1.04, maxSize: 1.84, minDuration: 7.8, maxDuration: 14.2 }
 };
 
-const EXTERNAL_DATASET_CACHE_VERSION = "20261214artists15a";
+const EXTERNAL_DATASET_CACHE_VERSION = "20261217discovery43";
 const EXTERNAL_DATASET_RUNTIME_CORE_PATH = "data/runtime-catalog-v1/core.json";
 const EXTERNAL_DATASET_RUNTIME_STYLE_PATH = "data/runtime-catalog-v1/styles";
 const AUTOMATIC_REVIEWED_CATALOG_SOURCE = "style_depth_reviewed_20261210";
@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261217pulse40";
+const SONIC_APP_BUILD_ID = "20261217discovery43";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -20039,11 +20039,11 @@ async function loadExternalDatasetRuntimeRows(style = "", fetchTimeoutMs = EXTER
   const path = cleanStyle
     ? `${EXTERNAL_DATASET_RUNTIME_STYLE_PATH}/${encodeURIComponent(cleanStyle)}.json`
     : EXTERNAL_DATASET_RUNTIME_CORE_PATH;
-  const rows = runtime && typeof runtime.loadCore === "function" && typeof runtime.loadStyle === "function"
+  const loadRows = () => runtime && typeof runtime.loadCore === "function" && typeof runtime.loadStyle === "function"
     ? (cleanStyle ? runtime.loadStyle(cleanStyle) : runtime.loadCore())
     : readExternalDatasetRowsFromPath(path, fetchTimeoutMs);
   const reviewedPath = REVIEWED_STYLE_CATALOG_PATHS[cleanStyle] || ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS[cleanStyle];
-  if (!reviewedPath) return registerAppleCatalogReviews(cleanStyle, await rows);
+  if (!reviewedPath) return registerAppleCatalogReviews(cleanStyle, await loadRows());
 
   const reviewedRequest = reviewedStyleCatalogs.get(cleanStyle)?.rows ?? fetchWithTimeout(
     `${reviewedPath}?v=${SONIC_APP_BUILD_ID}`,
@@ -20052,7 +20052,13 @@ async function loadExternalDatasetRuntimeRows(style = "", fetchTimeoutMs = EXTER
     if (!response.ok) throw new Error("reviewed_style_catalog_unavailable");
     return response.json();
   });
-  const [legacyRows, payload] = await Promise.all([rows, reviewedRequest]);
+  // Web-only genres have a single reviewed source. Their compact shard is
+  // the same set of recordings without the evidence needed for playback.
+  if (webGenreStyle(cleanStyle)?.catalogPath === reviewedPath && isWebVisualRefreshEnabled()) {
+    const payload = await reviewedRequest;
+    return reviewedStyleCatalogs.get(cleanStyle)?.rows ?? registerReviewedStyleCatalog(cleanStyle, payload);
+  }
+  const [legacyRows, payload] = await Promise.all([loadRows(), reviewedRequest]);
   const reviewedRows = reviewedStyleCatalogs.get(cleanStyle)?.rows ?? registerReviewedStyleCatalog(cleanStyle, payload);
   return [...reviewedRows, ...registerAppleCatalogReviews(cleanStyle, legacyRows)];
 }
@@ -54902,10 +54908,14 @@ function trackReleaseFreshnessScore(track) {
   return 0;
 }
 
-function explicitProfilePreferenceScore(track, prefs = {}) {
+function currentProfileMusicStyles() {
   const profile = socialState.profile;
-  if (!socialState.session?.user?.id || profile?.id !== socialState.session.user.id || prefs.style) return 0;
-  return Array.isArray(profile.musical_preferences) && profile.musical_preferences.includes(track?.style) ? 2 : 0;
+  return socialState.session?.user?.id && profile?.id === socialState.session.user.id &&
+    Array.isArray(profile.musical_preferences) ? profile.musical_preferences : null;
+}
+
+function explicitProfilePreferenceScore(track, prefs = {}) {
+  return !prefs.style && currentProfileMusicStyles()?.includes(track?.style) ? 2 : 0;
 }
 
 function personalTasteScore(track, prefs = {}, feedback = null, swipe = null) {
@@ -58767,6 +58777,37 @@ function preparedSwipeVoteScore(track, prefs, source, positive, reason, taste, f
   return preparedSwipeScore(track, prefs, reaction, taste, features);
 }
 
+// Only the background selector reads the style index. A recent favorite can
+// otherwise occupy a reserve slot indefinitely without any of its relatives
+// reaching the eight ranked candidates. Offer a fresh relative after a skip,
+// or an unplayed explicit profile preference before the first musical vote.
+function preparedSwipeBranches(sourceStyle, taste, styles, favorite, best) {
+  const anchor = (taste.styles.get(sourceStyle) || 0) >= best ? sourceStyle : favorite;
+  const family = familyOf(anchor);
+  const exploreFamily = family !== "outros" && (taste.families.get(family) || 0) > 0.25 &&
+    (taste.styles.get(anchor) || 0) > 0.2 && !styleStronglyDisliked(anchor);
+  const pool = exploreFamily ? catalogTracksByStyle.keys() : currentProfileMusicStyles();
+  if (!pool) return [];
+
+  const fresh = [];
+  for (const style of pool) {
+    if (style === sourceStyle || styles.has(style) || swipeStyleExposureCounts.has(style)) continue;
+    if (exploreFamily ? familyOf(style) !== family : !catalogTracksByStyle.has(style)) continue;
+    if ((taste.styles.get(style) || 0) < 0 || styleStronglyDisliked(style)) continue;
+    fresh.push(style);
+  }
+  if (!fresh.length) return [];
+  // Randomize ties, then prefer direct or reciprocal curated neighbors.
+  const index = Math.floor(Math.random() * fresh.length);
+  const rotated = [...fresh.slice(index), ...fresh.slice(0, index)];
+  if (exploreFamily) {
+    const close = STYLE_SIMILAR_FALLBACKS[anchor] || [];
+    const related = style => close.includes(style) || STYLE_SIMILAR_FALLBACKS[style]?.includes(anchor) ? 1 : 0;
+    rotated.sort((a, b) => related(b) - related(a));
+  }
+  return rotated.slice(0, 3);
+}
+
 // Reserve at most two of the eight slots for continuity and recent taste.
 // Yield individual attempts to the regular sliced, duplicate-safe selector.
 // A sparse style must not hold up the rest of the deck.
@@ -58798,8 +58839,11 @@ function* preparedSwipeSeeds(sourceStyle, taste, styles) {
   const adjacent = [...neighbors.slice(offset), ...neighbors.slice(0, offset)].slice(0, 8);
   const branch = taste.rotate || swipeStyleExposureCounts.get(sourceStyle) > 1;
   if (branch) adjacent.sort((a, b) => (swipeStyleExposureCounts.get(a) || 0) - (swipeStyleExposureCounts.get(b) || 0));
-  const alternatives = branch ? [...adjacent, favorite] : [favorite, ...adjacent];
-  for (const targets of [[sourceStyle], alternatives]) {
+  const branches = preparedSwipeBranches(sourceStyle, taste, styles, favorite, best);
+  const alternatives = branch ? [...branches, ...adjacent, favorite] : [...branches, favorite, ...adjacent];
+  // Keep the original ceiling of nine alternative styles, with no extra
+  // ranking or catalog work on release. Try each alternative at most once.
+  for (const targets of [[sourceStyle], [...new Set(alternatives)].slice(0, 9)]) {
     for (const style of targets) {
       if (!style || (taste.styles.get(style) || 0) < -0.5 || styleStronglyDisliked(style)) continue;
       if (styles.has(style)) break;
@@ -74207,6 +74251,7 @@ function configureWebRockWaveDiscovery() {
 function configureWebGenreDiscovery() {
   if (!isWebVisualRefreshEnabled() || !styleEl || !WEB_GENRE_GROUPS.length ||
       styleEl.querySelector("[data-web-genre-group]")) return;
+  Object.assign(STYLE_SIMILAR_FALLBACKS, SONIC_WEB_GENRES.related || {});
   for (const definition of WEB_GENRE_GROUPS) {
     const group = document.createElement("optgroup");
     group.dataset.webGenreGroup = definition.id;

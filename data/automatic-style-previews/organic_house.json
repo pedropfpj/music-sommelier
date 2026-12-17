@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "organic_house",
-  "checkedAt": "2026-12-15T01:07:23.756Z",
+  "checkedAt": "2026-12-17T20:10:01.734Z",
   "records": [
     {
       "row": {
@@ -710,6 +710,622 @@
           "extraPlayCalls": 0,
           "receiptSha256": "50cbaaf7049aa9f5219ff048d33c631d81ef8c4a7b0772fb26e4123fdf8e128d",
           "approvedInputRecordSha256": "46392c6ea66566bba743e0c5536ec34479680c454a71f4d0e57faeb10974ed00"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Bow Miller",
+        "song": "Imagine",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/84/fa/b5/84fab51b-d502-2388-059a-eaf0d46a1278/mzaf_15826139931436952386.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/49/3e/b5/493eb59e-5bf8-46c6-4e09-85abd92c875b/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-07-06",
+        "duration_sec": "415.777",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/imagine/1549529193",
+        "source_url": "https://music.apple.com/us/album/imagine/1549529193?i=1549529408&uo=4",
+        "recording_id": "apple_music:1549529408",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Bow Miller",
+        "song": "Imagine",
+        "recordingUrl": "https://music.apple.com/us/album/imagine/1549529193?i=1549529408&uo=4",
+        "recordingId": "apple_music:1549529408",
+        "provider": "apple_music",
+        "appleTrackId": "1549529408",
+        "releaseTitle": "Organic House - Ganesha",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/84/fa/b5/84fab51b-d502-2388-059a-eaf0d46a1278/mzaf_15826139931436952386.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/imagine/1549529193",
+        "evidenceLabel": "Apple Music · Organic House - Ganesha",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1549529193",
+        "appleArtistId": "1518570896",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/imagine/1549529193",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bow Miller"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:26.010Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/84/fa/b5/84fab51b-d502-2388-059a-eaf0d46a1278/mzaf_15826139931436952386.plus.aac.p.m4a",
+          "sha256": "7dec3542e96a13ae08fc32abec1b09cf33aa4e38fe9ba14d1c19b0f68d9dafac",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a85aa41d8c81e0c26b4fad66661e33d49c147c02c2a0eb1f021c83edd6e8dde3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.136226831997032,
+          "checkedAt": "2026-12-17T20:09:26.010Z",
+          "recordingId": "apple_music:1549529408",
+          "artist": "Bow Miller",
+          "song": "Imagine",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/84/fa/b5/84fab51b-d502-2388-059a-eaf0d46a1278/mzaf_15826139931436952386.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9c04b879a656076061111a7f81f52cd1b86023ef9ed267305d124c301fbbb207"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Stan Kolev",
+        "song": "Mantra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/07/fb/56/07fb567c-0c05-4d37-dbd4-49b20188c500/mzaf_13952775489452326627.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/df/40/47df4027-1d74-4c35-0211-2e0ab454cc0a/cover.jpg/600x600bb.jpg",
+        "release_date": "2018-01-15",
+        "duration_sec": "333.632",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mantra/1553776502",
+        "source_url": "https://music.apple.com/us/album/mantra/1553776502?i=1553776957&uo=4",
+        "recording_id": "apple_music:1553776957",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Stan Kolev",
+        "song": "Mantra",
+        "recordingUrl": "https://music.apple.com/us/album/mantra/1553776502?i=1553776957&uo=4",
+        "recordingId": "apple_music:1553776957",
+        "provider": "apple_music",
+        "appleTrackId": "1553776957",
+        "releaseTitle": "Organic House - Shiva",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/07/fb/56/07fb567c-0c05-4d37-dbd4-49b20188c500/mzaf_13952775489452326627.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mantra/1553776502",
+        "evidenceLabel": "Apple Music · Organic House - Shiva",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1553776502",
+        "appleArtistId": "161114909",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/mantra/1553776502",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stan Kolev"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:25.873Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/07/fb/56/07fb567c-0c05-4d37-dbd4-49b20188c500/mzaf_13952775489452326627.plus.aac.p.m4a",
+          "sha256": "ab78c76a0d50cd9a40de9dd8f3a3e31e8b21b52548072bebfecfe69afefe50df",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4e1a679a4c99f28fefcabbbfd2b9703ebe9bdd23063d7b597bdbacb2d422fd2d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.150276941666808,
+          "checkedAt": "2026-12-17T20:09:25.873Z",
+          "recordingId": "apple_music:1553776957",
+          "artist": "Stan Kolev",
+          "song": "Mantra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/07/fb/56/07fb567c-0c05-4d37-dbd4-49b20188c500/mzaf_13952775489452326627.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b09c7f796047bd27a755f0ebe0a9d31762353a0a5a00743db990c07a8ddc4ba4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Jacob Groening",
+        "song": "Oani",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/45/c5/8a/45c58af4-84ec-12d1-fcc4-b01f623d691e/mzaf_9558898531431280100.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/f0/43/53f04311-c1e8-a06f-24b7-d2cef6533e2a/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-05-24",
+        "duration_sec": "424.896",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/oani/1559718763",
+        "source_url": "https://music.apple.com/us/album/oani/1559718763?i=1559718771&uo=4",
+        "recording_id": "apple_music:1559718771",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Jacob Groening",
+        "song": "Oani",
+        "recordingUrl": "https://music.apple.com/us/album/oani/1559718763?i=1559718771&uo=4",
+        "recordingId": "apple_music:1559718771",
+        "provider": "apple_music",
+        "appleTrackId": "1559718771",
+        "releaseTitle": "Organic House - Buddha",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/45/c5/8a/45c58af4-84ec-12d1-fcc4-b01f623d691e/mzaf_9558898531431280100.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/oani/1559718763",
+        "evidenceLabel": "Apple Music · Organic House - Buddha",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1559718763",
+        "appleArtistId": "938860396",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/oani/1559718763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jacob Groening"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:54.230Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/45/c5/8a/45c58af4-84ec-12d1-fcc4-b01f623d691e/mzaf_9558898531431280100.plus.aac.p.m4a",
+          "sha256": "ff6443302525a7c2f426fa79af8f127e793beb597c097c590a4b4842a18fee11",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d58b5782d0a023830d323ab6b762db3b9ae585d3a5e0ef811c6ac308b30f5388",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1759053036630838,
+          "checkedAt": "2026-12-17T20:09:54.230Z",
+          "recordingId": "apple_music:1559718771",
+          "artist": "Jacob Groening",
+          "song": "Oani",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/45/c5/8a/45c58af4-84ec-12d1-fcc4-b01f623d691e/mzaf_9558898531431280100.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6d8c111510da65829cffdc6b7aca05057a9f607f58c213c44d35fd41b4cecfa7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Mashti",
+        "song": "Mapusa",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/4e/65/46/4e6546a6-8a3d-8faa-edda-b11b8c84018a/mzaf_17643073516044478321.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/f0/43/53f04311-c1e8-a06f-24b7-d2cef6533e2a/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-05-28",
+        "duration_sec": "300.125",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/mapusa/1559718763",
+        "source_url": "https://music.apple.com/us/album/mapusa/1559718763?i=1559718774&uo=4",
+        "recording_id": "apple_music:1559718774",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Mashti",
+        "song": "Mapusa",
+        "recordingUrl": "https://music.apple.com/us/album/mapusa/1559718763?i=1559718774&uo=4",
+        "recordingId": "apple_music:1559718774",
+        "provider": "apple_music",
+        "appleTrackId": "1559718774",
+        "releaseTitle": "Organic House - Buddha",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/4e/65/46/4e6546a6-8a3d-8faa-edda-b11b8c84018a/mzaf_17643073516044478321.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/mapusa/1559718763",
+        "evidenceLabel": "Apple Music · Organic House - Buddha",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1559718763",
+        "appleArtistId": "218122414",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/mapusa/1559718763",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mashti"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:41.544Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/4e/65/46/4e6546a6-8a3d-8faa-edda-b11b8c84018a/mzaf_17643073516044478321.plus.aac.p.m4a",
+          "sha256": "738911d7355b08974b38d953dd1d00003c3ec29962da42582536f44fe29113a0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d58b5782d0a023830d323ab6b762db3b9ae585d3a5e0ef811c6ac308b30f5388",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1941474086688606,
+          "checkedAt": "2026-12-17T20:08:41.544Z",
+          "recordingId": "apple_music:1559718774",
+          "artist": "Mashti",
+          "song": "Mapusa",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/4e/65/46/4e6546a6-8a3d-8faa-edda-b11b8c84018a/mzaf_17643073516044478321.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e0afb306a0242785a566f8b8b86172b11950c344375421b859e02213b7e7dfd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Living Light",
+        "song": "Abhayam",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f3/c9/06/f3c906f5-11f5-4c19-367b-adba83717fef/mzaf_16252543240284515648.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/90/0b/10/900b1023-33aa-3a41-a009-e98222fb0c6a/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-05-05",
+        "duration_sec": "331.75",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/abhayam/1566544882",
+        "source_url": "https://music.apple.com/us/album/abhayam/1566544882?i=1566544894&uo=4",
+        "recording_id": "apple_music:1566544894",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Living Light",
+        "song": "Abhayam",
+        "recordingUrl": "https://music.apple.com/us/album/abhayam/1566544882?i=1566544894&uo=4",
+        "recordingId": "apple_music:1566544894",
+        "provider": "apple_music",
+        "appleTrackId": "1566544894",
+        "releaseTitle": "Organic House - Space Organic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f3/c9/06/f3c906f5-11f5-4c19-367b-adba83717fef/mzaf_16252543240284515648.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/abhayam/1566544882",
+        "evidenceLabel": "Apple Music · Organic House - Space Organic",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1566544882",
+        "appleArtistId": "740294636",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/abhayam/1566544882",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Living Light"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:42.052Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f3/c9/06/f3c906f5-11f5-4c19-367b-adba83717fef/mzaf_16252543240284515648.plus.aac.p.m4a",
+          "sha256": "5091f2521898b22db9f09a28a41bd5f2f5610e308350d43fc187cbd27027d091",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bdcf15770482c6e1cd204c3f018e93a820512efafea74de6453981ee47144ff2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1685957133345504,
+          "checkedAt": "2026-12-17T20:09:42.052Z",
+          "recordingId": "apple_music:1566544894",
+          "artist": "Living Light",
+          "song": "Abhayam",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f3/c9/06/f3c906f5-11f5-4c19-367b-adba83717fef/mzaf_16252543240284515648.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1ffbea63e75e895f6cc869ed54f3dce75a1c6429d225828d90d18997cce836b1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Audiolog",
+        "song": "The End",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/56/11/12/561112e3-1d5c-7e09-108a-2b8b92ed9610/mzaf_8184437247316328395.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/90/0b/10/900b1023-33aa-3a41-a009-e98222fb0c6a/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-05-28",
+        "duration_sec": "384.0",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-end/1566544882",
+        "source_url": "https://music.apple.com/us/album/the-end/1566544882?i=1566545439&uo=4",
+        "recording_id": "apple_music:1566545439",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Audiolog",
+        "song": "The End",
+        "recordingUrl": "https://music.apple.com/us/album/the-end/1566544882?i=1566545439&uo=4",
+        "recordingId": "apple_music:1566545439",
+        "provider": "apple_music",
+        "appleTrackId": "1566545439",
+        "releaseTitle": "Organic House - Space Organic",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/56/11/12/561112e3-1d5c-7e09-108a-2b8b92ed9610/mzaf_8184437247316328395.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-end/1566544882",
+        "evidenceLabel": "Apple Music · Organic House - Space Organic",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1566544882",
+        "appleArtistId": "415387389",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/the-end/1566544882",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Audiolog"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:58.951Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/56/11/12/561112e3-1d5c-7e09-108a-2b8b92ed9610/mzaf_8184437247316328395.plus.aac.p.m4a",
+          "sha256": "5c4db8706b2b1a8bdbc3840907dded910627a1e4d716c0d28e2788c20d20b41a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bdcf15770482c6e1cd204c3f018e93a820512efafea74de6453981ee47144ff2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1671428406634368,
+          "checkedAt": "2026-12-17T20:08:58.951Z",
+          "recordingId": "apple_music:1566545439",
+          "artist": "Audiolog",
+          "song": "The End",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/56/11/12/561112e3-1d5c-7e09-108a-2b8b92ed9610/mzaf_8184437247316328395.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ef2dae6dd33aeb8cbd62fe2c35869206cf92a8a8086698bb91f196759f7a6e6c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "organic_house",
+        "artist": "Chill Code Lo-Fi",
+        "song": "Warmth",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/b3/1a/e0b31a92-9c43-f628-0390-1930f2e8a669/mzaf_15801696668250359513.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/a8/35/9da835fc-1a43-35ec-52a3-a9b12e72a5fb/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-04-07",
+        "duration_sec": "194.165",
+        "artist_genre": "organic house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/warmth/1807113603",
+        "source_url": "https://music.apple.com/us/album/warmth/1807113603?i=1807113610&uo=4",
+        "recording_id": "apple_music:1807113610",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "organic_house",
+        "artist": "Chill Code Lo-Fi",
+        "song": "Warmth",
+        "recordingUrl": "https://music.apple.com/us/album/warmth/1807113603?i=1807113610&uo=4",
+        "recordingId": "apple_music:1807113610",
+        "provider": "apple_music",
+        "appleTrackId": "1807113610",
+        "releaseTitle": "Organic -House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/b3/1a/e0b31a92-9c43-f628-0390-1930f2e8a669/mzaf_15801696668250359513.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/warmth/1807113603",
+        "evidenceLabel": "Apple Music · Organic -House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1807113603",
+        "appleArtistId": "1806692043",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/warmth/1807113603",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chill Code Lo-Fi"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:10:01.734Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/b3/1a/e0b31a92-9c43-f628-0390-1930f2e8a669/mzaf_15801696668250359513.plus.aac.p.m4a",
+          "sha256": "1c9d20f47cadb9b7d69f31218395976f1bc028ac78bd5241ac1444e265e7fad7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "22871805b24232f7ad8de2e28eb1fa9999ae02045de2fe6dd21517b2af40463e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1765682989944133,
+          "checkedAt": "2026-12-17T20:10:01.734Z",
+          "recordingId": "apple_music:1807113610",
+          "artist": "Chill Code Lo-Fi",
+          "song": "Warmth",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/b3/1a/e0b31a92-9c43-f628-0390-1930f2e8a669/mzaf_15801696668250359513.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c56ec933d130a7156a285ae8d7ba7b25158e899a198cb3b3f3d32ed38cf56a7b"
         }
       }
     }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "rawstyle",
-  "checkedAt": "2026-12-15T01:22:55.554Z",
+  "checkedAt": "2026-12-17T20:08:21.660Z",
   "records": [
     {
       "row": {
@@ -913,6 +913,270 @@
           "extraPlayCalls": 0,
           "receiptSha256": "dcedc6b8f9bdc043da458257b1ee05c36a5d26ec99c481a9f60600adfa0e1acd",
           "approvedInputRecordSha256": "d5293a9db5c963316b4fbb44091be34b5d9b0707afc22c8107df5bab3bbc4076"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "LillyRazy & Quarkee",
+        "song": "Flex",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/fc/d3/f7fcd36b-ac87-cfb7-ddd4-f9590620e8b1/mzaf_5969365057264556502.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/85/cd/bf85cd33-ef42-112e-2fbe-415f83c9bcb4/bigup13853049.jpg/600x600bb.jpg",
+        "release_date": "2023-08-13",
+        "duration_sec": "224.625",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/flex/1753594078",
+        "source_url": "https://music.apple.com/us/album/flex/1753594078?i=1753594084&uo=4",
+        "recording_id": "apple_music:1753594084",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "LillyRazy & Quarkee",
+        "song": "Flex",
+        "recordingUrl": "https://music.apple.com/us/album/flex/1753594078?i=1753594084&uo=4",
+        "recordingId": "apple_music:1753594084",
+        "provider": "apple_music",
+        "appleTrackId": "1753594084",
+        "releaseTitle": "THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/fc/d3/f7fcd36b-ac87-cfb7-ddd4-f9590620e8b1/mzaf_5969365057264556502.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/flex/1753594078",
+        "evidenceLabel": "Apple Music · THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753594078",
+        "appleArtistId": "1734891073",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/flex/1753594078",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LillyRazy & Quarkee"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:53.257Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/fc/d3/f7fcd36b-ac87-cfb7-ddd4-f9590620e8b1/mzaf_5969365057264556502.plus.aac.p.m4a",
+          "sha256": "9650a89ecf093e4fe2db731f2b799fb151cfc0ed602cec75c4ef5336a5d923f4",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9366b3b0c3a1d486871b7c9efce8118b3211a9d0a0dbb34f7eb3a5aa7db6c95a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.174628514002455,
+          "checkedAt": "2026-12-17T20:07:53.257Z",
+          "recordingId": "apple_music:1753594084",
+          "artist": "LillyRazy & Quarkee",
+          "song": "Flex",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/fc/d3/f7fcd36b-ac87-cfb7-ddd4-f9590620e8b1/mzaf_5969365057264556502.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b8549368efbd9dee0fa02a96b5cab74dcf72e6b0b4cb18f9529195133a0c864"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Project Nirvana & Valtrax",
+        "song": "Sins Of Eternity",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/cf/56/bfcf5638-fc64-f1a7-b0d8-f4c95109e2b7/mzaf_475721827886487226.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/85/cd/bf85cd33-ef42-112e-2fbe-415f83c9bcb4/bigup13853049.jpg/600x600bb.jpg",
+        "release_date": "2023-08-13",
+        "duration_sec": "226.5",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/sins-of-eternity/1753594078",
+        "source_url": "https://music.apple.com/us/album/sins-of-eternity/1753594078?i=1753594087&uo=4",
+        "recording_id": "apple_music:1753594087",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Project Nirvana & Valtrax",
+        "song": "Sins Of Eternity",
+        "recordingUrl": "https://music.apple.com/us/album/sins-of-eternity/1753594078?i=1753594087&uo=4",
+        "recordingId": "apple_music:1753594087",
+        "provider": "apple_music",
+        "appleTrackId": "1753594087",
+        "releaseTitle": "THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/cf/56/bfcf5638-fc64-f1a7-b0d8-f4c95109e2b7/mzaf_475721827886487226.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/sins-of-eternity/1753594078",
+        "evidenceLabel": "Apple Music · THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753594078",
+        "appleArtistId": "1752445151",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/sins-of-eternity/1753594078",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Project Nirvana & Valtrax"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:15.089Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/cf/56/bfcf5638-fc64-f1a7-b0d8-f4c95109e2b7/mzaf_475721827886487226.plus.aac.p.m4a",
+          "sha256": "b3088e6045ce414680cef04d6107416f487690ca39ad5b89e65e55df1dac0b7b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9366b3b0c3a1d486871b7c9efce8118b3211a9d0a0dbb34f7eb3a5aa7db6c95a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151296596995675,
+          "checkedAt": "2026-12-17T20:08:15.089Z",
+          "recordingId": "apple_music:1753594087",
+          "artist": "Project Nirvana & Valtrax",
+          "song": "Sins Of Eternity",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/cf/56/bfcf5638-fc64-f1a7-b0d8-f4c95109e2b7/mzaf_475721827886487226.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0a3fd643a75872434e24edf0917275ef15cf682c66c2add335d6a3fb6681dd97"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "rawstyle",
+        "artist": "Matsui.K, Haganesawa & RIZARDI",
+        "song": "THE HARDEST ALLIANCE (Rawstyle edition)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/30/ab/2e30ab03-c18b-5c69-1507-8060ad15567d/mzaf_9741877000383164160.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/85/cd/bf85cd33-ef42-112e-2fbe-415f83c9bcb4/bigup13853049.jpg/600x600bb.jpg",
+        "release_date": "2023-08-13",
+        "duration_sec": "262.875",
+        "artist_genre": "rawstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-hardest-alliance-rawstyle-edition/1753594078",
+        "source_url": "https://music.apple.com/us/album/the-hardest-alliance-rawstyle-edition/1753594078?i=1753594088&uo=4",
+        "recording_id": "apple_music:1753594088",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "rawstyle",
+        "artist": "Matsui.K, Haganesawa & RIZARDI",
+        "song": "THE HARDEST ALLIANCE (Rawstyle edition)",
+        "recordingUrl": "https://music.apple.com/us/album/the-hardest-alliance-rawstyle-edition/1753594078?i=1753594088&uo=4",
+        "recordingId": "apple_music:1753594088",
+        "provider": "apple_music",
+        "appleTrackId": "1753594088",
+        "releaseTitle": "THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/30/ab/2e30ab03-c18b-5c69-1507-8060ad15567d/mzaf_9741877000383164160.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-hardest-alliance-rawstyle-edition/1753594078",
+        "evidenceLabel": "Apple Music · THE HARDEST ALLIANCE (-Rawstyle Side-)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1753594078",
+        "appleArtistId": "1734891288",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/the-hardest-alliance-rawstyle-edition/1753594078",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Matsui.K, Haganesawa & RIZARDI"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:21.660Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/30/ab/2e30ab03-c18b-5c69-1507-8060ad15567d/mzaf_9741877000383164160.plus.aac.p.m4a",
+          "sha256": "7494358c95ecb3dfbf8ada98e0dabd792fdf7475b73a7662936b4bb2ff623726",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9366b3b0c3a1d486871b7c9efce8118b3211a9d0a0dbb34f7eb3a5aa7db6c95a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.143835654331532,
+          "checkedAt": "2026-12-17T20:08:21.660Z",
+          "recordingId": "apple_music:1753594088",
+          "artist": "Matsui.K, Haganesawa & RIZARDI",
+          "song": "THE HARDEST ALLIANCE (Rawstyle edition)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/30/ab/2e30ab03-c18b-5c69-1507-8060ad15567d/mzaf_9741877000383164160.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7b157a0eb2fcd08cf9546ee2fa49820b01535c922023f692d32a6c881a92462c"
         }
       }
     }

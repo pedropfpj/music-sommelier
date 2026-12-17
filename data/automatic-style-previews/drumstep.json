@@ -985,12 +985,364 @@
           "approvedInputRecordSha256": "e2f794be45e39f9f104d7f1dbf1c9551f66fdf19f444eddbf754e5455b61a32d"
         }
       }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Kalya Scintilla",
+        "song": "Manzanita (Drumstep Mix) [Drumstep Mix]",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/95/a3/63/95a36364-ca9c-635a-c6a7-2020be639648/mzaf_2023243285133107394.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/58/09/0258093d-ec93-5b4c-6119-0ff2df6eee25/192641208010_Cover.jpg/600x600bb.jpg",
+        "release_date": "2018-10-22",
+        "duration_sec": "372.484",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/manzanita-drumstep-mix-drumstep-mix/1439854703?i=1439854710&uo=4",
+        "source_url": "https://music.apple.com/us/album/manzanita-drumstep-mix-drumstep-mix/1439854703?i=1439854710&uo=4",
+        "recording_id": "apple_music:1439854710",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Kalya Scintilla",
+        "song": "Manzanita (Drumstep Mix) [Drumstep Mix]",
+        "recordingUrl": "https://music.apple.com/us/album/manzanita-drumstep-mix-drumstep-mix/1439854703?i=1439854710&uo=4",
+        "recordingId": "apple_music:1439854710",
+        "provider": "apple_music",
+        "appleTrackId": "1439854710",
+        "releaseTitle": "Woodland Womp",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/95/a3/63/95a36364-ca9c-635a-c6a7-2020be639648/mzaf_2023243285133107394.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/manzanita-drumstep-mix-drumstep-mix/1439854703?i=1439854710&uo=4",
+        "evidenceLabel": "Apple Music · Manzanita (Drumstep Mix) [Drumstep Mix] · Electronic",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1439854703",
+        "appleArtistId": "446997918",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/manzanita-drumstep-mix-drumstep-mix/1439854703",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kalya Scintilla"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:31.663Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/95/a3/63/95a36364-ca9c-635a-c6a7-2020be639648/mzaf_2023243285133107394.plus.aac.p.m4a",
+          "sha256": "3d6a4306e96cd6b495fe9594b4f0352a5424fc2412dbd18fcf408cb93e371087",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "19953ee2df33cb81441549e11db197e494c8c04f2f5fc03a0c14a3e91fd01be2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.175978194669295,
+          "checkedAt": "2026-12-17T20:07:31.663Z",
+          "recordingId": "apple_music:1439854710",
+          "artist": "Kalya Scintilla",
+          "song": "Manzanita (Drumstep Mix) [Drumstep Mix]",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/95/a3/63/95a36364-ca9c-635a-c6a7-2020be639648/mzaf_2023243285133107394.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "df4a24483dec4cb255d97e2aaae77bdb97db715089b8c803729387dcc89491f4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Dskotek",
+        "song": "You Will Not Stop Us (Drumstep Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3c/88/9f/3c889fec-c5b5-1e36-9e1c-0cc5e58685cc/mzaf_13673679547139171507.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/69/41/4f/69414f8d-d319-2e23-e207-ae20a280750d/artwork.jpg/600x600bb.jpg",
+        "release_date": "2011-07-23",
+        "duration_sec": "249.783",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/you-will-not-stop-us-drumstep-mix/1587753308?i=1587753309&uo=4",
+        "source_url": "https://music.apple.com/gb/album/you-will-not-stop-us-drumstep-mix/1587753308?i=1587753309&uo=4",
+        "recording_id": "apple_music:1587753309",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Dskotek",
+        "song": "You Will Not Stop Us (Drumstep Mix)",
+        "recordingUrl": "https://music.apple.com/gb/album/you-will-not-stop-us-drumstep-mix/1587753308?i=1587753309&uo=4",
+        "recordingId": "apple_music:1587753309",
+        "provider": "apple_music",
+        "appleTrackId": "1587753309",
+        "releaseTitle": "You Will Not Stop Us (Drumstep Mix) [Drumstep Mix] - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3c/88/9f/3c889fec-c5b5-1e36-9e1c-0cc5e58685cc/mzaf_13673679547139171507.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/you-will-not-stop-us-drumstep-mix/1587753308?i=1587753309&uo=4",
+        "evidenceLabel": "Apple Music · You Will Not Stop Us (Drumstep Mix) · Dubstep",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1587753308",
+        "appleArtistId": "321194486",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/gb/album/you-will-not-stop-us-drumstep-mix/1587753308",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dskotek"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:28.690Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3c/88/9f/3c889fec-c5b5-1e36-9e1c-0cc5e58685cc/mzaf_13673679547139171507.plus.aac.p.m4a",
+          "sha256": "c93de1e350ee18a837036b0f49d752902812bffe89e8c0103c45479ef7f8d8b8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6d53747772ecf7a9bdc000db23fcf431a2465e5a62e408acd95c11d28192111f",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1777398850013028,
+          "checkedAt": "2026-12-17T20:05:28.690Z",
+          "recordingId": "apple_music:1587753309",
+          "artist": "Dskotek",
+          "song": "You Will Not Stop Us (Drumstep Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3c/88/9f/3c889fec-c5b5-1e36-9e1c-0cc5e58685cc/mzaf_13673679547139171507.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f8dff6c0940f90b198d66d880a4460217c7a21b15398f3c70029e7241c45faa3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "Fate",
+        "song": "Serious Warning (Drumstep Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/80/29/7a8029d3-84aa-bb47-7e06-c1c9137ea889/mzaf_18054549754871325018.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4a/d2/b2/4ad2b2c3-3da6-8b6e-c678-08629d784801/5055396211344.png/600x600bb.jpg",
+        "release_date": "2010-12-06",
+        "duration_sec": "360.0",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/serious-warning-drumstep-mix/1592047507?i=1592047508&uo=4",
+        "source_url": "https://music.apple.com/gb/album/serious-warning-drumstep-mix/1592047507?i=1592047508&uo=4",
+        "recording_id": "apple_music:1592047508",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "Fate",
+        "song": "Serious Warning (Drumstep Mix)",
+        "recordingUrl": "https://music.apple.com/gb/album/serious-warning-drumstep-mix/1592047507?i=1592047508&uo=4",
+        "recordingId": "apple_music:1592047508",
+        "provider": "apple_music",
+        "appleTrackId": "1592047508",
+        "releaseTitle": "Serious Warning / The Gang Boy - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/80/29/7a8029d3-84aa-bb47-7e06-c1c9137ea889/mzaf_18054549754871325018.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/serious-warning-drumstep-mix/1592047507?i=1592047508&uo=4",
+        "evidenceLabel": "Apple Music · Serious Warning (Drumstep Mix) · Dance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1592047507",
+        "appleArtistId": "1597511099",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/serious-warning-drumstep-mix/1592047507",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fate"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:34.953Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/80/29/7a8029d3-84aa-bb47-7e06-c1c9137ea889/mzaf_18054549754871325018.plus.aac.p.m4a",
+          "sha256": "7fe31e55f528ad0e3177e6c1c9f8a015e14eede549502cbbb8e11e2d0cb502b5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a4aa81c9345e51339b3f899c5848c168cc93d37526049e511f08c345ec61a8c8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.164762720669329,
+          "checkedAt": "2026-12-17T20:04:34.953Z",
+          "recordingId": "apple_music:1592047508",
+          "artist": "Fate",
+          "song": "Serious Warning (Drumstep Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7a/80/29/7a8029d3-84aa-bb47-7e06-c1c9137ea889/mzaf_18054549754871325018.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "02e9ede940d191f4d5c04e6253c140f675f3a14a0863c1f261537588d547699f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "drumstep",
+        "artist": "DJ 3D",
+        "song": "Step To Me (2012 Drumstep Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/98/3d/0c983d7d-6ad8-789c-941f-bb70762d75df/mzaf_1979452578161587771.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/42/d1/6f/42d16f9c-323f-c53f-f69b-12b61a5934a2/197368578415_cover.jpg/600x600bb.jpg",
+        "release_date": "2023-03-31",
+        "duration_sec": "220.69",
+        "artist_genre": "drumstep",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/step-to-me-2012-drumstep-mix/1678603932?i=1678604117&uo=4",
+        "source_url": "https://music.apple.com/gb/album/step-to-me-2012-drumstep-mix/1678603932?i=1678604117&uo=4",
+        "recording_id": "apple_music:1678604117",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "drumstep",
+        "artist": "DJ 3D",
+        "song": "Step To Me (2012 Drumstep Mix)",
+        "recordingUrl": "https://music.apple.com/gb/album/step-to-me-2012-drumstep-mix/1678603932?i=1678604117&uo=4",
+        "recordingId": "apple_music:1678604117",
+        "provider": "apple_music",
+        "appleTrackId": "1678604117",
+        "releaseTitle": "Chinese Boxing - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/98/3d/0c983d7d-6ad8-789c-941f-bb70762d75df/mzaf_1979452578161587771.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/step-to-me-2012-drumstep-mix/1678603932?i=1678604117&uo=4",
+        "evidenceLabel": "Apple Music · Step To Me (2012 Drumstep Mix) · Jungle/Drum'n'bass",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1678603932",
+        "appleArtistId": "1200495165",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/step-to-me-2012-drumstep-mix/1678603932",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ 3D"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:47.087Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/98/3d/0c983d7d-6ad8-789c-941f-bb70762d75df/mzaf_1979452578161587771.plus.aac.p.m4a",
+          "sha256": "c0b77a97cc31a3abbc3b982e657051c3be966cb815bed5f833e2d5aa82f5992a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "210aecb997d26b8af5d2f5a9b3481a6d197d49fad9e7744b17525c889d073d76",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1473090366716234,
+          "checkedAt": "2026-12-17T20:04:47.087Z",
+          "recordingId": "apple_music:1678604117",
+          "artist": "DJ 3D",
+          "song": "Step To Me (2012 Drumstep Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0c/98/3d/0c983d7d-6ad8-789c-941f-bb70762d75df/mzaf_1979452578161587771.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "99cc2d80630b28d639fc5bd8a9c27b21e040e101843cc5f949da28cdaba68db4"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:04:21.868Z",
+  "checkedAt": "2026-12-17T20:07:31.663Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1825738950",

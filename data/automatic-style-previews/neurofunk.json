@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "neurofunk",
-  "checkedAt": "2026-12-15T01:02:51.484Z",
+  "checkedAt": "2026-12-17T20:06:41.040Z",
   "records": [
     {
       "row": {
@@ -1542,6 +1542,270 @@
           "extraPlayCalls": 0,
           "receiptSha256": "ad97f55b811cf1a1925f2beb0b43e2d6a0832a033bf301e486f0d98179f022f1",
           "approvedInputRecordSha256": "db72374c524946e5348661200da3e4f0aa345e79e58b9c1c3be56ba161cb2fd2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Bioglard",
+        "song": "Ghosts",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/27/b0/87/27b08774-5889-43ab-507d-7bc8d30f96ae/mzaf_2445394032242686944.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/e8/8b/eae88bdb-4554-707a-40c7-773d93cd1c8a/5057272122928_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-03-26",
+        "duration_sec": "234.893",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ghosts/1729561678",
+        "source_url": "https://music.apple.com/us/album/ghosts/1729561678?i=1729561684&uo=4",
+        "recording_id": "apple_music:1729561684",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Bioglard",
+        "song": "Ghosts",
+        "recordingUrl": "https://music.apple.com/us/album/ghosts/1729561678?i=1729561684&uo=4",
+        "recordingId": "apple_music:1729561684",
+        "provider": "apple_music",
+        "appleTrackId": "1729561684",
+        "releaseTitle": "Neurofunk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/27/b0/87/27b08774-5889-43ab-507d-7bc8d30f96ae/mzaf_2445394032242686944.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ghosts/1729561678",
+        "evidenceLabel": "Apple Music · Neurofunk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729561678",
+        "appleArtistId": "1344781792",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/ghosts/1729561678",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bioglard"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:52.614Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/27/b0/87/27b08774-5889-43ab-507d-7bc8d30f96ae/mzaf_2445394032242686944.plus.aac.p.m4a",
+          "sha256": "43b4551d50b03b9de9396e922aa36a74fcab349222e6cad1b200094e8ebd6a72",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "98b35f41d8f94d5fb894a175d95223c878403de3d7cdd3f4df83712eb3d0ea5e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1236074990045832,
+          "checkedAt": "2026-12-17T20:05:52.614Z",
+          "recordingId": "apple_music:1729561684",
+          "artist": "Bioglard",
+          "song": "Ghosts",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/27/b0/87/27b08774-5889-43ab-507d-7bc8d30f96ae/mzaf_2445394032242686944.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "708d579323ddcabe3ab6be574d59781ac01f88b5ca355aa1628dcef018730667"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Eir",
+        "song": "Theyre Everywhere",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ce/6e/93/ce6e938e-2e97-9093-3d2d-fdf99cd8b70b/mzaf_13082797065568455236.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/e8/8b/eae88bdb-4554-707a-40c7-773d93cd1c8a/5057272122928_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-03-10",
+        "duration_sec": "280.018",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/theyre-everywhere/1729561678",
+        "source_url": "https://music.apple.com/us/album/theyre-everywhere/1729561678?i=1729561686&uo=4",
+        "recording_id": "apple_music:1729561686",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Eir",
+        "song": "Theyre Everywhere",
+        "recordingUrl": "https://music.apple.com/us/album/theyre-everywhere/1729561678?i=1729561686&uo=4",
+        "recordingId": "apple_music:1729561686",
+        "provider": "apple_music",
+        "appleTrackId": "1729561686",
+        "releaseTitle": "Neurofunk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ce/6e/93/ce6e938e-2e97-9093-3d2d-fdf99cd8b70b/mzaf_13082797065568455236.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/theyre-everywhere/1729561678",
+        "evidenceLabel": "Apple Music · Neurofunk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729561678",
+        "appleArtistId": "482509818",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/theyre-everywhere/1729561678",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eir"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:29.407Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ce/6e/93/ce6e938e-2e97-9093-3d2d-fdf99cd8b70b/mzaf_13082797065568455236.plus.aac.p.m4a",
+          "sha256": "19c00c554b06cf43ac9ce6ab963c6257f184231a2f9d804907e9c62f265d1cc8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "98b35f41d8f94d5fb894a175d95223c878403de3d7cdd3f4df83712eb3d0ea5e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1943041223354944,
+          "checkedAt": "2026-12-17T20:04:29.407Z",
+          "recordingId": "apple_music:1729561686",
+          "artist": "Eir",
+          "song": "Theyre Everywhere",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ce/6e/93/ce6e938e-2e97-9093-3d2d-fdf99cd8b70b/mzaf_13082797065568455236.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1a8367efbfd2cda722baf583ab0b9aa589559fdd6f204d5b35a4ae3858048ebf"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "neurofunk",
+        "artist": "Distributor",
+        "song": "Vortex",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0c/f5/3b/0cf53b18-a05c-b961-8fe5-960940e8f07a/mzaf_12185915285964191511.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/e8/8b/eae88bdb-4554-707a-40c7-773d93cd1c8a/5057272122928_cover.jpg/600x600bb.jpg",
+        "release_date": "2018-05-14",
+        "duration_sec": "242.945",
+        "artist_genre": "neurofunk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vortex/1729561678",
+        "source_url": "https://music.apple.com/us/album/vortex/1729561678?i=1729561688&uo=4",
+        "recording_id": "apple_music:1729561688",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "neurofunk",
+        "artist": "Distributor",
+        "song": "Vortex",
+        "recordingUrl": "https://music.apple.com/us/album/vortex/1729561678?i=1729561688&uo=4",
+        "recordingId": "apple_music:1729561688",
+        "provider": "apple_music",
+        "appleTrackId": "1729561688",
+        "releaseTitle": "Neurofunk",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0c/f5/3b/0cf53b18-a05c-b961-8fe5-960940e8f07a/mzaf_12185915285964191511.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vortex/1729561678",
+        "evidenceLabel": "Apple Music · Neurofunk",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1729561678",
+        "appleArtistId": "1176787861",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/vortex/1729561678",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Distributor"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:41.040Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0c/f5/3b/0cf53b18-a05c-b961-8fe5-960940e8f07a/mzaf_12185915285964191511.plus.aac.p.m4a",
+          "sha256": "5b33325f632c6dfe58f2afab8cda1de3b0cb725d74f10c7293861297725365de",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "98b35f41d8f94d5fb894a175d95223c878403de3d7cdd3f4df83712eb3d0ea5e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.156566613662731,
+          "checkedAt": "2026-12-17T20:06:41.040Z",
+          "recordingId": "apple_music:1729561688",
+          "artist": "Distributor",
+          "song": "Vortex",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0c/f5/3b/0cf53b18-a05c-b961-8fe5-960940e8f07a/mzaf_12185915285964191511.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8e9daf96b544d5168541d4a2e8678eeef97c0e25b694b61a932b907099ddc6f1"
         }
       }
     }

@@ -669,6 +669,710 @@
           "approvedInputRecordSha256": "498e7c7e5735d4c53c509a2f0c3c9f50bc3182315b1ba0fd5f21439080274215"
         }
       }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "Dino Felipe",
+        "song": "Hedges",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fd/64/53/fd64537a-2fc5-d939-a800-f08047effc2a/mzaf_17079876101135159337.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/0e/5d/1b/mzi.mlofaonm.tif/600x600bb.jpg",
+        "release_date": "2000-07-13",
+        "duration_sec": "174.613",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "source_url": "https://music.apple.com/us/album/hedges/104739484?i=104737546&uo=4",
+        "recording_id": "apple_music:104737546",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "Dino Felipe",
+        "song": "Hedges",
+        "recordingUrl": "https://music.apple.com/us/album/hedges/104739484?i=104737546&uo=4",
+        "recordingId": "apple_music:104737546",
+        "provider": "apple_music",
+        "appleTrackId": "104737546",
+        "releaseTitle": "House of Distraction",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fd/64/53/fd64537a-2fc5-d939-a800-f08047effc2a/mzaf_17079876101135159337.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "evidenceLabel": "IDM Essentials - Playlist - Apple Music · Hedges",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "104739484",
+        "appleArtistId": "104749817",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/hedges/104739484",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dino Felipe"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:02:52.151Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fd/64/53/fd64537a-2fc5-d939-a800-f08047effc2a/mzaf_17079876101135159337.plus.aac.p.m4a",
+          "sha256": "048abac313c50d8e45e050455c897b907f073bf16b130ba03bedbb82a80f7656",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "443010bcb420315812921088276cf43fc269a1409d63ae527f75fc5d68952279",
+          "width": 600,
+          "height": 531,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.161356752671297,
+          "checkedAt": "2026-12-17T20:02:52.151Z",
+          "recordingId": "apple_music:104737546",
+          "artist": "Dino Felipe",
+          "song": "Hedges",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fd/64/53/fd64537a-2fc5-d939-a800-f08047effc2a/mzaf_17079876101135159337.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d97c7fcb6a6a9dfbf7d3c11455c88d961e71af91c06cc62c076be67975a60948"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "Freeform",
+        "song": "Plays Takeshi's Mud Dauber",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/63/e7/91/63e791d9-3160-2ed3-f137-97fcddc3a250/mzaf_13689360806112739991.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/0e/5d/1b/mzi.mlofaonm.tif/600x600bb.jpg",
+        "release_date": "2000-07-13",
+        "duration_sec": "294.453",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "source_url": "https://music.apple.com/us/album/plays-takeshis-mud-dauber/104739484?i=104738124&uo=4",
+        "recording_id": "apple_music:104738124",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "Freeform",
+        "song": "Plays Takeshi's Mud Dauber",
+        "recordingUrl": "https://music.apple.com/us/album/plays-takeshis-mud-dauber/104739484?i=104738124&uo=4",
+        "recordingId": "apple_music:104738124",
+        "provider": "apple_music",
+        "appleTrackId": "104738124",
+        "releaseTitle": "House of Distraction",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/63/e7/91/63e791d9-3160-2ed3-f137-97fcddc3a250/mzaf_13689360806112739991.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "evidenceLabel": "IDM Essentials - Playlist - Apple Music · Plays Takeshi's Mud Dauber",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "104739484",
+        "appleArtistId": "4526940",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/plays-takeshis-mud-dauber/104739484",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Freeform"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:02:57.791Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/63/e7/91/63e791d9-3160-2ed3-f137-97fcddc3a250/mzaf_13689360806112739991.plus.aac.p.m4a",
+          "sha256": "bb3b3739fb7ce7a881cdcb0c9b0e7c71d7da4192e70d462e62a08c5abb704fc2",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "443010bcb420315812921088276cf43fc269a1409d63ae527f75fc5d68952279",
+          "width": 600,
+          "height": 531,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.203972713995948,
+          "checkedAt": "2026-12-17T20:02:57.791Z",
+          "recordingId": "apple_music:104738124",
+          "artist": "Freeform",
+          "song": "Plays Takeshi's Mud Dauber",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/63/e7/91/63e791d9-3160-2ed3-f137-97fcddc3a250/mzaf_13689360806112739991.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e39b087dd4925fad409f18ac0e25e3c2e232c69f2326e958ce778d3a58f096a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "Proem",
+        "song": "Your Grandfather Is Dead",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/38/40/9e384069-a847-c5d6-ff64-f90096538983/mzaf_10068701799006852490.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/56/d1/9c/dj.jgjnhpjm.jpg/600x600bb.jpg",
+        "release_date": "2001-11-06",
+        "duration_sec": "236.427",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "source_url": "https://music.apple.com/us/album/your-grandfather-is-dead/123077012?i=123077059&uo=4",
+        "recording_id": "apple_music:123077059",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "Proem",
+        "song": "Your Grandfather Is Dead",
+        "recordingUrl": "https://music.apple.com/us/album/your-grandfather-is-dead/123077012?i=123077059&uo=4",
+        "recordingId": "apple_music:123077059",
+        "provider": "apple_music",
+        "appleTrackId": "123077059",
+        "releaseTitle": "Among Others",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/38/40/9e384069-a847-c5d6-ff64-f90096538983/mzaf_10068701799006852490.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "evidenceLabel": "IDM Essentials - Playlist - Apple Music · Your Grandfather Is Dead",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "123077012",
+        "appleArtistId": "4021042",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/your-grandfather-is-dead/123077012",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Proem"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:02:56.371Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/38/40/9e384069-a847-c5d6-ff64-f90096538983/mzaf_10068701799006852490.plus.aac.p.m4a",
+          "sha256": "d04125c23a52a79a2a6d76cd7cb919a95e1f64069c91b4b5c56cea38fba6482f",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "8bbcc03d84b9e200ffdcace16ffa74e1f913c53b1652568454c6f169fe66e14b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1968735096695426,
+          "checkedAt": "2026-12-17T20:02:56.371Z",
+          "recordingId": "apple_music:123077059",
+          "artist": "Proem",
+          "song": "Your Grandfather Is Dead",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/38/40/9e384069-a847-c5d6-ff64-f90096538983/mzaf_10068701799006852490.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aefb124b2a9b51ef4916ad2063153322372192ba311e6432e299c20b79378fe5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "Richard Devine",
+        "song": "Corina Chirac",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/79/7b/48797b02-6944-7b93-3f00-bbbe9c28657e/mzaf_12519706819070208295.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/4e/e1/e8/mzi.qglbhaay.tif/600x600bb.jpg",
+        "release_date": "2003-01-01",
+        "duration_sec": "348.107",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "source_url": "https://music.apple.com/us/album/corina-chirac/125723114?i=125723192&uo=4",
+        "recording_id": "apple_music:125723192",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "Richard Devine",
+        "song": "Corina Chirac",
+        "recordingUrl": "https://music.apple.com/us/album/corina-chirac/125723114?i=125723192&uo=4",
+        "recordingId": "apple_music:125723192",
+        "provider": "apple_music",
+        "appleTrackId": "125723192",
+        "releaseTitle": "Asect:Dsect",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/79/7b/48797b02-6944-7b93-3f00-bbbe9c28657e/mzaf_12519706819070208295.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "evidenceLabel": "IDM Essentials - Playlist - Apple Music · Corina Chirac",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "125723114",
+        "appleArtistId": "4285604",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/corina-chirac/125723114",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Richard Devine"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:02:53.538Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/79/7b/48797b02-6944-7b93-3f00-bbbe9c28657e/mzaf_12519706819070208295.plus.aac.p.m4a",
+          "sha256": "673356d8eb1b352f5408a5527c2c8a7b881a5ed9b790ba34411b4af9d74fec42",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "34b575346a8e7c422f922b521f315aa7a0e289c4eede37c44fc0b2db7647fde9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.184965744329133,
+          "checkedAt": "2026-12-17T20:02:53.538Z",
+          "recordingId": "apple_music:125723192",
+          "artist": "Richard Devine",
+          "song": "Corina Chirac",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/79/7b/48797b02-6944-7b93-3f00-bbbe9c28657e/mzaf_12519706819070208295.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d4397d26159761110a1f99d8e9ee69d1d61e512ec099b869f57124230b6955c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "Broadcast",
+        "song": "Hammer Without a Master",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/15/c1/8415c119-2055-e551-bcda-c4788cc67b09/mzaf_12523969162374693128.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/0e/87/28/mzi.brotvbhc.jpg/600x600bb.jpg",
+        "release_date": "1998-06-29",
+        "duration_sec": "299.56",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "source_url": "https://music.apple.com/us/album/hammer-without-a-master/166915872?i=166917312&uo=4",
+        "recording_id": "apple_music:166917312",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "Broadcast",
+        "song": "Hammer Without a Master",
+        "recordingUrl": "https://music.apple.com/us/album/hammer-without-a-master/166915872?i=166917312&uo=4",
+        "recordingId": "apple_music:166917312",
+        "provider": "apple_music",
+        "appleTrackId": "166917312",
+        "releaseTitle": "The Future Crayon",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/15/c1/8415c119-2055-e551-bcda-c4788cc67b09/mzaf_12523969162374693128.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "evidenceLabel": "IDM Essentials - Playlist - Apple Music · Hammer Without a Master",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "166915872",
+        "appleArtistId": "39790546",
+        "applePrimaryGenre": "Rock",
+        "metadataUrl": "https://music.apple.com/us/album/hammer-without-a-master/166915872",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Broadcast"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:58.438Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/15/c1/8415c119-2055-e551-bcda-c4788cc67b09/mzaf_12523969162374693128.plus.aac.p.m4a",
+          "sha256": "53def8d856a9e579dc568517bbf04ee922fd073927c77a0e9f94e689085929e9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "96d169ee8efde25df5ed2c3c5df47b10489f396ae205cabf0c5013cfa2b2fbfe",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137999085667814,
+          "checkedAt": "2026-12-17T20:05:58.438Z",
+          "recordingId": "apple_music:166917312",
+          "artist": "Broadcast",
+          "song": "Hammer Without a Master",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/15/c1/8415c119-2055-e551-bcda-c4788cc67b09/mzaf_12523969162374693128.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b246b085ab5b078a4f8949121a7653e0ac6d214e29af2641eae67b39b9035ea8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "Mouse On Mars",
+        "song": "Bib",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/82/53/05/825305ad-b178-6ede-121e-f9758855f21a/mzaf_6356877877742098369.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/f0/e5/1ff0e527-9f7b-a3f5-48a2-1f623a901bbe/644918004868.png/600x600bb.jpg",
+        "release_date": "1995-08-07",
+        "duration_sec": "364.267",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "source_url": "https://music.apple.com/us/album/bib/251668883?i=251668962&uo=4",
+        "recording_id": "apple_music:251668962",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "Mouse On Mars",
+        "song": "Bib",
+        "recordingUrl": "https://music.apple.com/us/album/bib/251668883?i=251668962&uo=4",
+        "recordingId": "apple_music:251668962",
+        "provider": "apple_music",
+        "appleTrackId": "251668962",
+        "releaseTitle": "Iaora Tahiti",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/82/53/05/825305ad-b178-6ede-121e-f9758855f21a/mzaf_6356877877742098369.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "evidenceLabel": "IDM Essentials - Playlist - Apple Music · Bib",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "251668883",
+        "appleArtistId": "4526227",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/bib/251668883",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mouse On Mars"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:02:47.857Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/82/53/05/825305ad-b178-6ede-121e-f9758855f21a/mzaf_6356877877742098369.plus.aac.p.m4a",
+          "sha256": "fe0ba61129a23eff87defb270e5e797a17c171e689a89882bae07250402f8336",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "55627bb66cbdc3a2662f913afa8acf8c22d92df830e60e4b6e856851cd45edd5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144659277999984,
+          "checkedAt": "2026-12-17T20:02:47.857Z",
+          "recordingId": "apple_music:251668962",
+          "artist": "Mouse On Mars",
+          "song": "Bib",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/82/53/05/825305ad-b178-6ede-121e-f9758855f21a/mzaf_6356877877742098369.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e8f5fc05fd180f30c495ba26fe387487fc5b78424827b900e4cff84b7b35954a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "The Black Dog",
+        "song": "Raxmus",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/77/b1/3f77b168-6ac7-7392-a404-ce2dac436b61/mzaf_1813905001160784683.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a6/42/49/a642491a-565d-5bca-cf37-1fd6cfa9f0dc/0801061303730.png/600x600bb.jpg",
+        "release_date": "1995-01-16",
+        "duration_sec": "183.489",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "source_url": "https://music.apple.com/us/album/raxmus/261144643?i=261144645&uo=4",
+        "recording_id": "apple_music:261144645",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "The Black Dog",
+        "song": "Raxmus",
+        "recordingUrl": "https://music.apple.com/us/album/raxmus/261144643?i=261144645&uo=4",
+        "recordingId": "apple_music:261144645",
+        "provider": "apple_music",
+        "appleTrackId": "261144645",
+        "releaseTitle": "Spanners",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/77/b1/3f77b168-6ac7-7392-a404-ce2dac436b61/mzaf_1813905001160784683.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "evidenceLabel": "IDM Essentials - Playlist - Apple Music · Raxmus",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "261144643",
+        "appleArtistId": "137162588",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/raxmus/261144643",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Black Dog"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:11.219Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/77/b1/3f77b168-6ac7-7392-a404-ce2dac436b61/mzaf_1813905001160784683.plus.aac.p.m4a",
+          "sha256": "8dda5bba349d2eb4bad806effdddae862c7b96c7ff52544c4640c3795b9b4ee3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "956e68badab696a6eb5574b7b440c64a60d99e8e34202bf643a8e0eab3111142",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.106011063669998,
+          "checkedAt": "2026-12-17T20:07:11.219Z",
+          "recordingId": "apple_music:261144645",
+          "artist": "The Black Dog",
+          "song": "Raxmus",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/77/b1/3f77b168-6ac7-7392-a404-ce2dac436b61/mzaf_1813905001160784683.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "81d61e92a3932d61ce087185270d90a23f3a8f25cd80256787dfe1ddbf88fadb"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "idm",
+        "artist": "Bola",
+        "song": "Forcasa 3",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/fd/fd/6cfdfd8d-cfae-b943-b6ab-d7f2fc5aa129/mzaf_1152726291451212089.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c7/df/fa/c7dffab3-0a63-c797-6210-abff42341bba/mzi.asbyxzvs.jpg/600x600bb.jpg",
+        "release_date": "1995-06-01",
+        "duration_sec": "324.427",
+        "artist_genre": "idm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "source_url": "https://music.apple.com/us/album/forcasa-3/266543714?i=266543907&uo=4",
+        "recording_id": "apple_music:266543907",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "idm",
+        "artist": "Bola",
+        "song": "Forcasa 3",
+        "recordingUrl": "https://music.apple.com/us/album/forcasa-3/266543714?i=266543907&uo=4",
+        "recordingId": "apple_music:266543907",
+        "provider": "apple_music",
+        "appleTrackId": "266543907",
+        "releaseTitle": "Soup",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/fd/fd/6cfdfd8d-cfae-b943-b6ab-d7f2fc5aa129/mzaf_1152726291451212089.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/idm-essentials/pl.86db86a1ab0e41d297a8bc3bb1d08f78",
+        "evidenceLabel": "IDM Essentials - Playlist - Apple Music · Forcasa 3",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "266543714",
+        "appleArtistId": "122158376",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/forcasa-3/266543714",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Bola"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:03:02.567Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/fd/fd/6cfdfd8d-cfae-b943-b6ab-d7f2fc5aa129/mzaf_1152726291451212089.plus.aac.p.m4a",
+          "sha256": "85bff4efad97b68be1d59459c49f6fc35a0d1e2dce5f3dea2a51894ba5b686fe",
+          "decode": {
+            "succeeded": true,
+            "method": "WebKit OfflineAudioContext",
+            "durationSec": 29.92907029478458,
+            "pcmBytes": 5279488
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9a9d99f9f18ff2f36a1ca6bf379ccce0272cc86687981561645ee2a3ee8a88ba",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1473083096628143,
+          "checkedAt": "2026-12-17T20:03:02.567Z",
+          "recordingId": "apple_music:266543907",
+          "artist": "Bola",
+          "song": "Forcasa 3",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/fd/fd/6cfdfd8d-cfae-b943-b6ab-d7f2fc5aa129/mzaf_1152726291451212089.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "847f5a7023b96707fd69fe772b61fe8b3079ef986ce57d2e7b491b299d189877"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -691,7 +1395,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-15T00:59:36.519Z",
+  "checkedAt": "2026-12-17T20:07:11.219Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:724922931",

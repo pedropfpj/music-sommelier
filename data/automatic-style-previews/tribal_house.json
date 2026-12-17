@@ -991,6 +991,94 @@
           "approvedInputRecordSha256": "6c1a759a47558897e0a024e0728fdcff3eb1aac59b7e76227412e438af055ae4"
         }
       }
+    },
+    {
+      "row": {
+        "style": "tribal_house",
+        "artist": "Shea Delany",
+        "song": "Wookie",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ce/cc/00/cecc0066-d326-a328-9236-caec80f3859d/mzaf_3194514432179530807.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cd/2e/33/cd2e338f-ba9f-f9d5-6985-6b0b334ce705/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-03-29",
+        "duration_sec": "355.371",
+        "artist_genre": "tribal house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/wookie/1342980153",
+        "source_url": "https://music.apple.com/us/album/wookie/1342980153?i=1342980342&uo=4",
+        "recording_id": "apple_music:1342980342",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tribal_house",
+        "artist": "Shea Delany",
+        "song": "Wookie",
+        "recordingUrl": "https://music.apple.com/us/album/wookie/1342980153?i=1342980342&uo=4",
+        "recordingId": "apple_music:1342980342",
+        "provider": "apple_music",
+        "appleTrackId": "1342980342",
+        "releaseTitle": "Tribal House Essentials, Vol.3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ce/cc/00/cecc0066-d326-a328-9236-caec80f3859d/mzaf_3194514432179530807.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/wookie/1342980153",
+        "evidenceLabel": "Apple Music release: Tribal House Essentials, Vol.3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1342980153",
+        "appleArtistId": "364360194",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/wookie/1342980153",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Shea Delany"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:35.494Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ce/cc/00/cecc0066-d326-a328-9236-caec80f3859d/mzaf_3194514432179530807.plus.aac.p.m4a",
+          "sha256": "9540e4d8eebf2d217f146be3313a446fc6185d4860c962a980dc82c472a64dbb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e09313759e987ce5f8b47b12cd6264267ecdd8f9101a633879e24ae9afa1ea0b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1521929693325452,
+          "checkedAt": "2026-12-17T20:06:35.494Z",
+          "recordingId": "apple_music:1342980342",
+          "artist": "Shea Delany",
+          "song": "Wookie",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ce/cc/00/cecc0066-d326-a328-9236-caec80f3859d/mzaf_3194514432179530807.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6dc3bc554b20df23e624999c0b702de0606f49f1468ad8104baeb3e087397d73"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -1005,7 +1093,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-15T00:55:25.546Z",
+  "checkedAt": "2026-12-17T20:06:35.494Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:588921248",

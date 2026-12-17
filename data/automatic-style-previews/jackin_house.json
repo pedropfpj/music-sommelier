@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "jackin_house",
-  "checkedAt": "2026-12-10T19:53:04.029Z",
+  "checkedAt": "2026-12-17T20:08:54.784Z",
   "records": [
     {
       "row": {
@@ -1789,6 +1789,182 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Polyzik",
+        "song": "Vinyl Loverz",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e5/94/41e59494-5ca7-3340-c20f-1f3cae1573b0/mzaf_16277377896665908954.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/af/25/3baf2598-730f-93bf-e20c-928b1d4a2057/859706440043_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-05-12",
+        "duration_sec": "287.56",
+        "artist_genre": "jackin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/vinyl-loverz/1814727994",
+        "source_url": "https://music.apple.com/us/album/vinyl-loverz/1814727994?i=1814728235&uo=4",
+        "recording_id": "apple_music:1814728235",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Polyzik",
+        "song": "Vinyl Loverz",
+        "recordingUrl": "https://music.apple.com/us/album/vinyl-loverz/1814727994?i=1814728235&uo=4",
+        "recordingId": "apple_music:1814728235",
+        "provider": "apple_music",
+        "appleTrackId": "1814728235",
+        "releaseTitle": "Jackin House, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e5/94/41e59494-5ca7-3340-c20f-1f3cae1573b0/mzaf_16277377896665908954.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/vinyl-loverz/1814727994",
+        "evidenceLabel": "Apple Music · Jackin House, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1814727994",
+        "appleArtistId": "1808019568",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/vinyl-loverz/1814727994",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Polyzik"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:54.784Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e5/94/41e59494-5ca7-3340-c20f-1f3cae1573b0/mzaf_16277377896665908954.plus.aac.p.m4a",
+          "sha256": "d39aa373d38491d5d3fcc62de920de1755990247521ce9d446a90513850320d3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0877245df2ce1061ed411c4d54746e79b224aafaee1e365764bf5419969a1b72",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1838178526672984,
+          "checkedAt": "2026-12-17T20:08:54.784Z",
+          "recordingId": "apple_music:1814728235",
+          "artist": "Polyzik",
+          "song": "Vinyl Loverz",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/e5/94/41e59494-5ca7-3340-c20f-1f3cae1573b0/mzaf_16277377896665908954.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cae1321d794a4aec23b12f6d970c90ada340f716231a12334b714e20f2d3c0d3"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jackin_house",
+        "artist": "Hotmood",
+        "song": "4Ever Classic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/53/51/f85351c8-27b9-9fad-dbab-54bc955ca33c/mzaf_492547860247112476.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/da/b0/6ddab00a-9b5b-db47-6a07-b7ce591c0c79/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-02-14",
+        "duration_sec": "330.507",
+        "artist_genre": "jackin house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/fr/album/4ever-classic/1821186202",
+        "source_url": "https://music.apple.com/fr/album/4ever-classic/1821186202?i=1821186206&uo=4",
+        "recording_id": "apple_music:1821186206",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jackin_house",
+        "artist": "Hotmood",
+        "song": "4Ever Classic",
+        "recordingUrl": "https://music.apple.com/fr/album/4ever-classic/1821186202?i=1821186206&uo=4",
+        "recordingId": "apple_music:1821186206",
+        "provider": "apple_music",
+        "appleTrackId": "1821186206",
+        "releaseTitle": "Funky Nu Disco & Jackin House Anthems, Vol.06",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/53/51/f85351c8-27b9-9fad-dbab-54bc955ca33c/mzaf_492547860247112476.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/fr/album/4ever-classic/1821186202",
+        "evidenceLabel": "Apple Music · Funky Nu Disco & Jackin House Anthems, Vol.06",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1821186202",
+        "appleArtistId": "1151944888",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/fr/album/4ever-classic/1821186202",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hotmood"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:54.348Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/53/51/f85351c8-27b9-9fad-dbab-54bc955ca33c/mzaf_492547860247112476.plus.aac.p.m4a",
+          "sha256": "ca395c75bdbd4b7b64dfbf2ad6bc66028b45d655836f264daf624a119b2df79c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015986,
+            "pcmBytes": 5298916
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ea535307f2ab77d48b6b7fefedd28a0bb721657c86b9b528e032eddb11d05a92",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1992688883329716,
+          "checkedAt": "2026-12-17T20:08:54.348Z",
+          "recordingId": "apple_music:1821186206",
+          "artist": "Hotmood",
+          "song": "4Ever Classic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/53/51/f85351c8-27b9-9fad-dbab-54bc955ca33c/mzaf_492547860247112476.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f0bbb36ba564ab770aa45b1adda5f8c363a555e30e652a39f08507faba723632"
+        }
       }
     }
   ],

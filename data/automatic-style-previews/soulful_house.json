@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "soulful_house",
-  "checkedAt": "2026-12-15T01:05:33.974Z",
+  "checkedAt": "2026-12-17T20:07:34.747Z",
   "records": [
     {
       "row": {
@@ -868,6 +868,358 @@
           "extraPlayCalls": 0,
           "receiptSha256": "41f1a2c67a3ff103523299ce2951f6497d3509605ade265e39568d8b36b49ea0",
           "approvedInputRecordSha256": "f52561deaf87b4c922a28036dc730d661a552883b525e090ed9adffffe30b911"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Chocolate Fudge",
+        "song": "U Got Me Stompin'",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/db/76/ebdb76a8-d7e6-833f-5c8c-22185276bbd5/mzaf_4884576346929547420.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/38/5a/45385a77-a2b4-b7e3-b523-ad36319dc4f1/5055283447115.jpg/600x600bb.jpg",
+        "release_date": "2018-02-02",
+        "duration_sec": "393.591",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/u-got-me-stompin/1529583677",
+        "source_url": "https://music.apple.com/us/album/u-got-me-stompin/1529583677?i=1529583685&uo=4",
+        "recording_id": "apple_music:1529583685",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Chocolate Fudge",
+        "song": "U Got Me Stompin'",
+        "recordingUrl": "https://music.apple.com/us/album/u-got-me-stompin/1529583677?i=1529583685&uo=4",
+        "recordingId": "apple_music:1529583685",
+        "provider": "apple_music",
+        "appleTrackId": "1529583685",
+        "releaseTitle": "Soulful House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/db/76/ebdb76a8-d7e6-833f-5c8c-22185276bbd5/mzaf_4884576346929547420.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/u-got-me-stompin/1529583677",
+        "evidenceLabel": "Apple Music · Soulful House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1529583677",
+        "appleArtistId": "35901417",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/u-got-me-stompin/1529583677",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chocolate Fudge"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:34.747Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/db/76/ebdb76a8-d7e6-833f-5c8c-22185276bbd5/mzaf_4884576346929547420.plus.aac.p.m4a",
+          "sha256": "5c3f86088e19da5a072b0b28fb67f029a91d6bf4148223fe92bc7c90cee20d98",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.016689,
+            "pcmBytes": 5299040
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab302e1c0f353f38f80c7493f4a2bbf4d8accd43fce0ccd473acb43e0cb28d84",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.174617286664799,
+          "checkedAt": "2026-12-17T20:07:34.747Z",
+          "recordingId": "apple_music:1529583685",
+          "artist": "Chocolate Fudge",
+          "song": "U Got Me Stompin'",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/db/76/ebdb76a8-d7e6-833f-5c8c-22185276bbd5/mzaf_4884576346929547420.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f3a39197d21e82b52730a4bbeeb96509b354d00562a14887453b8dc3731fe88b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "DJ Spen",
+        "song": "A Feeling (Paradox Vocal)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/db/b0/97dbb02c-957f-4523-97fe-1eadc336175f/mzaf_12229375418132319872.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/38/5a/45385a77-a2b4-b7e3-b523-ad36319dc4f1/5055283447115.jpg/600x600bb.jpg",
+        "release_date": "1995-01-01",
+        "duration_sec": "621.36",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/a-feeling-paradox-vocal/1529583677",
+        "source_url": "https://music.apple.com/us/album/a-feeling-paradox-vocal/1529583677?i=1529583687&uo=4",
+        "recording_id": "apple_music:1529583687",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "DJ Spen",
+        "song": "A Feeling (Paradox Vocal)",
+        "recordingUrl": "https://music.apple.com/us/album/a-feeling-paradox-vocal/1529583677?i=1529583687&uo=4",
+        "recordingId": "apple_music:1529583687",
+        "provider": "apple_music",
+        "appleTrackId": "1529583687",
+        "releaseTitle": "Soulful House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/db/b0/97dbb02c-957f-4523-97fe-1eadc336175f/mzaf_12229375418132319872.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/a-feeling-paradox-vocal/1529583677",
+        "evidenceLabel": "Apple Music · Soulful House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1529583677",
+        "appleArtistId": "22359076",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/a-feeling-paradox-vocal/1529583677",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Spen"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:34.260Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/db/b0/97dbb02c-957f-4523-97fe-1eadc336175f/mzaf_12229375418132319872.plus.aac.p.m4a",
+          "sha256": "04e3bb7ea43b9adbcf47de982cd51a4f6a349ad8d894a796c0ba3fe6d3ddb903",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.016984,
+            "pcmBytes": 5299092
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab302e1c0f353f38f80c7493f4a2bbf4d8accd43fce0ccd473acb43e0cb28d84",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.117675759665963,
+          "checkedAt": "2026-12-17T20:05:34.260Z",
+          "recordingId": "apple_music:1529583687",
+          "artist": "DJ Spen",
+          "song": "A Feeling (Paradox Vocal)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/db/b0/97dbb02c-957f-4523-97fe-1eadc336175f/mzaf_12229375418132319872.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5500336f954094696fb223a84513f8733f6f0e66e3d1600a970b4a6a588c3048"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "The Movement",
+        "song": "Stevie's Wish",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/a4/50/67a4504b-57ef-2ec7-2734-bc219345dfae/mzaf_6793740042384177299.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/38/5a/45385a77-a2b4-b7e3-b523-ad36319dc4f1/5055283447115.jpg/600x600bb.jpg",
+        "release_date": "1998-04-27",
+        "duration_sec": "396.875",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/stevies-wish/1529583677",
+        "source_url": "https://music.apple.com/us/album/stevies-wish/1529583677?i=1529583688&uo=4",
+        "recording_id": "apple_music:1529583688",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "The Movement",
+        "song": "Stevie's Wish",
+        "recordingUrl": "https://music.apple.com/us/album/stevies-wish/1529583677?i=1529583688&uo=4",
+        "recordingId": "apple_music:1529583688",
+        "provider": "apple_music",
+        "appleTrackId": "1529583688",
+        "releaseTitle": "Soulful House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/a4/50/67a4504b-57ef-2ec7-2734-bc219345dfae/mzaf_6793740042384177299.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/stevies-wish/1529583677",
+        "evidenceLabel": "Apple Music · Soulful House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1529583677",
+        "appleArtistId": "1448375329",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/stevies-wish/1529583677",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Movement"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:03.940Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/a4/50/67a4504b-57ef-2ec7-2734-bc219345dfae/mzaf_6793740042384177299.plus.aac.p.m4a",
+          "sha256": "1791257417017f4066b3b0aac31beb3ea4e15207a2ea2a074196b1cfc19828e3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.016689,
+            "pcmBytes": 5299040
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab302e1c0f353f38f80c7493f4a2bbf4d8accd43fce0ccd473acb43e0cb28d84",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.101121949669316,
+          "checkedAt": "2026-12-17T20:07:03.940Z",
+          "recordingId": "apple_music:1529583688",
+          "artist": "The Movement",
+          "song": "Stevie's Wish",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/a4/50/67a4504b-57ef-2ec7-2734-bc219345dfae/mzaf_6793740042384177299.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6eddec92499b0d8133c1c80fb2cfc83feb829a4f79cdfbf3b69686621dbcf53a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "soulful_house",
+        "artist": "Katherine E.",
+        "song": "I'm Alright",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/21/42/f1214279-8303-c909-ace8-e60d6ae17152/mzaf_9623915358340443111.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/38/5a/45385a77-a2b4-b7e3-b523-ad36319dc4f1/5055283447115.jpg/600x600bb.jpg",
+        "release_date": "1991-05-27",
+        "duration_sec": "201.867",
+        "artist_genre": "soulful house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/im-alright/1529583677",
+        "source_url": "https://music.apple.com/us/album/im-alright/1529583677?i=1529583694&uo=4",
+        "recording_id": "apple_music:1529583694",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "soulful_house",
+        "artist": "Katherine E.",
+        "song": "I'm Alright",
+        "recordingUrl": "https://music.apple.com/us/album/im-alright/1529583677?i=1529583694&uo=4",
+        "recordingId": "apple_music:1529583694",
+        "provider": "apple_music",
+        "appleTrackId": "1529583694",
+        "releaseTitle": "Soulful House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/21/42/f1214279-8303-c909-ace8-e60d6ae17152/mzaf_9623915358340443111.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/im-alright/1529583677",
+        "evidenceLabel": "Apple Music · Soulful House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1529583677",
+        "appleArtistId": "351385271",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/im-alright/1529583677",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Katherine E."
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:03.307Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/21/42/f1214279-8303-c909-ace8-e60d6ae17152/mzaf_9623915358340443111.plus.aac.p.m4a",
+          "sha256": "85d4f74bf11d647f5f742e9d6750cfa1feec42f67cafc57ba757905eda153752",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ab302e1c0f353f38f80c7493f4a2bbf4d8accd43fce0ccd473acb43e0cb28d84",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.144791471332986,
+          "checkedAt": "2026-12-17T20:07:03.307Z",
+          "recordingId": "apple_music:1529583694",
+          "artist": "Katherine E.",
+          "song": "I'm Alright",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/21/42/f1214279-8303-c909-ace8-e60d6ae17152/mzaf_9623915358340443111.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38dcf937ebe050a1e2fe6616f23a6da5fa77c21926431ea493cd97481a056dcc"
         }
       }
     }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "kosmische_musik",
-  "checkedAt": "2026-12-15T01:01:12.189Z",
+  "checkedAt": "2026-12-17T20:07:44.324Z",
   "records": [
     {
       "row": {
@@ -1206,6 +1206,94 @@
           "extraPlayCalls": 0,
           "receiptSha256": "05a7ef252ab546a411037500d5cbc85140cdd6fa1e1374793beac55f5b0f08c6",
           "approvedInputRecordSha256": "a290c3a86ee94fffe725fa39d0cb97e8f25ae5e672ab0be5b15980ba8cc4f8c2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "kosmische_musik",
+        "artist": "Harald Grosskopf",
+        "song": "Emphasis",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/20/ff/f5/20fff5f4-aa05-eb82-ab1d-158e1b242648/mzaf_14825870632012743293.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5e/9c/64/5e9c64af-0b1f-f57d-2738-6a972063f660/4015698915112.jpg/600x600bb.jpg",
+        "release_date": "1980-01-01",
+        "duration_sec": "296.027",
+        "artist_genre": "kosmische musik",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/emphasis/1615878076",
+        "source_url": "https://music.apple.com/us/album/emphasis/1615878076?i=1615879823&uo=4",
+        "recording_id": "apple_music:1615879823",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "kosmische_musik",
+        "artist": "Harald Grosskopf",
+        "song": "Emphasis",
+        "recordingUrl": "https://music.apple.com/us/album/emphasis/1615878076?i=1615879823&uo=4",
+        "recordingId": "apple_music:1615879823",
+        "provider": "apple_music",
+        "appleTrackId": "1615879823",
+        "releaseTitle": "Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/20/ff/f5/20fff5f4-aa05-eb82-ab1d-158e1b242648/mzaf_14825870632012743293.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/emphasis/1615878076",
+        "evidenceLabel": "Apple Music · Silberland - Vol. 1: The Psychedelic Side of Kosmische Musik (1972-1986)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1615878076",
+        "appleArtistId": "270756061",
+        "applePrimaryGenre": "Ambient",
+        "metadataUrl": "https://music.apple.com/us/album/emphasis/1615878076",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Harald Grosskopf"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:44.324Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/20/ff/f5/20fff5f4-aa05-eb82-ab1d-158e1b242648/mzaf_14825870632012743293.plus.aac.p.m4a",
+          "sha256": "2efb5cd337a7446c9048cfe252b28c2f7f08342dc3ca56dcc298ba54b3e1669a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "853023d4dc9773c689b1afc8b25bdfe91b553e66a804f06ca6af54a1ae21e62a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1176302960028948,
+          "checkedAt": "2026-12-17T20:07:44.324Z",
+          "recordingId": "apple_music:1615879823",
+          "artist": "Harald Grosskopf",
+          "song": "Emphasis",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/20/ff/f5/20fff5f4-aa05-eb82-ab1d-158e1b242648/mzaf_14825870632012743293.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4a0ef611d3d618de29eb3e6f9f2a33d7eb148bf3e4b93082a2dd19e47984e00d"
         }
       }
     }

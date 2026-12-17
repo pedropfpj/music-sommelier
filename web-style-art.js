@@ -10,15 +10,15 @@
     drum_and_bass: Object.freeze("drum_and_bass liquid_dnb neurofunk jump_up jungle darkstep techstep hardstep atmospheric_jungle ragga_jungle sambass drumfunk big_beat breakbeat brazilian_funk uk_garage future_garage dubstep chillstep post_dubstep drumstep halftime_bass footwork_juke trap future_bass riddim experimental_bass wave hardwave breakcore nu_skool_breaks florida_breaks bassline uk_bass wonky glitch_hop neurohop jersey_club baltimore_club ballroom_vogue_beats kuduro_eletronico batida singeli shangaan_electro ghettotech".split(" ")),
     hardstyle: Object.freeze("hardstyle hardcore frenchcore speedcore rawstyle crossbreed euphoric_hardstyle reverse_bass hard_dance uk_hardcore terrorcore extratone makina".split(" ")),
     downtempo: Object.freeze("downtempo ambient chillout trip_hop coldwave synthwave witch_house idm electro dark_ambient space_ambient ambient_house ambient_dub lowercase microsound electroacoustic musique_concrete berlin_school kosmische_musik italo_disco hi_nrg retrowave outrun darksynth minimal_wave futurepop industrial_dance deconstructed_club".split(" ")),
-    hip_hop_rap: Object.freeze("hip_hop rap_brasileiro".split(" ")),
-    reggae_dub: Object.freeze("reggae roots_reggae dub dancehall".split(" ")),
-    pop_soul: Object.freeze("pop rnb soul funk_soul".split(" ")),
-    jazz_blues: Object.freeze("jazz blues".split(" ")),
-    brazilian: Object.freeze("mpb samba bossa_nova forro sertanejo".split(" ")),
+    hip_hop_rap: Object.freeze("hip_hop rap_brasileiro west_coast_hip_hop alternative_hip_hop".split(" ")),
+    reggae_dub: Object.freeze("reggae roots_reggae dub dancehall ska".split(" ")),
+    pop_soul: Object.freeze("pop rnb soul funk_soul neo_soul".split(" ")),
+    jazz_blues: Object.freeze("jazz blues bebop electric_blues soul_jazz jazz_vocal".split(" ")),
+    brazilian: Object.freeze("mpb samba bossa_nova forro sertanejo pagode".split(" ")),
     latin_caribbean: Object.freeze("reggaeton salsa".split(" ")),
-    folk_country_traditional: Object.freeze("folk country".split(" ")),
+    folk_country_traditional: Object.freeze("folk country folk_rock".split(" ")),
     african_global: Object.freeze("afrobeats".split(" ")),
-    metal: Object.freeze("metal".split(" ")),
+    metal: Object.freeze("metal thrash_metal pop_punk".split(" ")),
     classical: Object.freeze("classical".split(" "))
   });
   const known = new Set(Object.values(groups).flat());

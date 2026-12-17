@@ -903,12 +903,628 @@
           "approvedInputRecordSha256": "99f033b927c8ad7de7ba41007e2303d3cc39dc37185dcb475d56defb2222ec5d"
         }
       }
+    },
+    {
+      "row": {
+        "style": "tech_trance",
+        "artist": "Matt Bowdidge",
+        "song": "Roll 'Em Up",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/5e/1f/905e1f06-70ca-bc8d-7e23-7bb7b3f8627e/mzaf_18267544072823013889.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fc/94/ad/fc94ade0-f8e4-1b9f-6fa4-722bd2e76f75/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-08-12",
+        "duration_sec": "432.0",
+        "artist_genre": "tech trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/roll-em-up/1325965470",
+        "source_url": "https://music.apple.com/us/album/roll-em-up/1325965470?i=1325965477&uo=4",
+        "recording_id": "apple_music:1325965477",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_trance",
+        "artist": "Matt Bowdidge",
+        "song": "Roll 'Em Up",
+        "recordingUrl": "https://music.apple.com/us/album/roll-em-up/1325965470?i=1325965477&uo=4",
+        "recordingId": "apple_music:1325965477",
+        "provider": "apple_music",
+        "appleTrackId": "1325965477",
+        "releaseTitle": "Tech-Trance Essentials, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/5e/1f/905e1f06-70ca-bc8d-7e23-7bb7b3f8627e/mzaf_18267544072823013889.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/roll-em-up/1325965470",
+        "evidenceLabel": "Apple Music · Tech-Trance Essentials, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1325965470",
+        "appleArtistId": "444981908",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/roll-em-up/1325965470",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Matt Bowdidge"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:13.647Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/5e/1f/905e1f06-70ca-bc8d-7e23-7bb7b3f8627e/mzaf_18267544072823013889.plus.aac.p.m4a",
+          "sha256": "5cd058dd4b40bc042e03508845bbee0ccb147d19f2a97846fe8ca952ab9c29f9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c0018d73a54fb5235bb79f8e642011ee29458e9e7ccde0cbcc63166d9651fb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1591558416705503,
+          "checkedAt": "2026-12-17T20:07:13.647Z",
+          "recordingId": "apple_music:1325965477",
+          "artist": "Matt Bowdidge",
+          "song": "Roll 'Em Up",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/5e/1f/905e1f06-70ca-bc8d-7e23-7bb7b3f8627e/mzaf_18267544072823013889.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1f34b022d1a08cc2af85603a20c8b846076ea9c466b73081b2f38462a4ff5b60"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tech_trance",
+        "artist": "Unbeat",
+        "song": "The Beast",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/d4/49/7bd44933-3f84-171c-ab6d-f59c0d3ba05b/mzaf_9582737745160776465.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fc/94/ad/fc94ade0-f8e4-1b9f-6fa4-722bd2e76f75/cover.jpg/600x600bb.jpg",
+        "release_date": "2015-12-28",
+        "duration_sec": "448.053",
+        "artist_genre": "tech trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-beast/1325965470",
+        "source_url": "https://music.apple.com/us/album/the-beast/1325965470?i=1325965478&uo=4",
+        "recording_id": "apple_music:1325965478",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_trance",
+        "artist": "Unbeat",
+        "song": "The Beast",
+        "recordingUrl": "https://music.apple.com/us/album/the-beast/1325965470?i=1325965478&uo=4",
+        "recordingId": "apple_music:1325965478",
+        "provider": "apple_music",
+        "appleTrackId": "1325965478",
+        "releaseTitle": "Tech-Trance Essentials, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/d4/49/7bd44933-3f84-171c-ab6d-f59c0d3ba05b/mzaf_9582737745160776465.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-beast/1325965470",
+        "evidenceLabel": "Apple Music · Tech-Trance Essentials, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1325965470",
+        "appleArtistId": "464851175",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-beast/1325965470",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Unbeat"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:13.117Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/d4/49/7bd44933-3f84-171c-ab6d-f59c0d3ba05b/mzaf_9582737745160776465.plus.aac.p.m4a",
+          "sha256": "41f9721c33ff42c695f1d90fdfbe14afb2780638d60973c45614f0aa69cb073b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c0018d73a54fb5235bb79f8e642011ee29458e9e7ccde0cbcc63166d9651fb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1856284916666753,
+          "checkedAt": "2026-12-17T20:05:13.117Z",
+          "recordingId": "apple_music:1325965478",
+          "artist": "Unbeat",
+          "song": "The Beast",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/d4/49/7bd44933-3f84-171c-ab6d-f59c0d3ba05b/mzaf_9582737745160776465.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "54f45344b51f8e328ea43a0464abf6887cdd60d10829bf9df25b355fd236575a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tech_trance",
+        "artist": "Estigma",
+        "song": "The Joker",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/10/e0/3e/10e03eb2-6d1c-c51a-d42a-cd715b1426ca/mzaf_8545394519685631212.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fc/94/ad/fc94ade0-f8e4-1b9f-6fa4-722bd2e76f75/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-05-29",
+        "duration_sec": "397.929",
+        "artist_genre": "tech trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-joker/1325965470",
+        "source_url": "https://music.apple.com/us/album/the-joker/1325965470?i=1325965479&uo=4",
+        "recording_id": "apple_music:1325965479",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_trance",
+        "artist": "Estigma",
+        "song": "The Joker",
+        "recordingUrl": "https://music.apple.com/us/album/the-joker/1325965470?i=1325965479&uo=4",
+        "recordingId": "apple_music:1325965479",
+        "provider": "apple_music",
+        "appleTrackId": "1325965479",
+        "releaseTitle": "Tech-Trance Essentials, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/10/e0/3e/10e03eb2-6d1c-c51a-d42a-cd715b1426ca/mzaf_8545394519685631212.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-joker/1325965470",
+        "evidenceLabel": "Apple Music · Tech-Trance Essentials, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1325965470",
+        "appleArtistId": "339882591",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-joker/1325965470",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Estigma"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:31.138Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/10/e0/3e/10e03eb2-6d1c-c51a-d42a-cd715b1426ca/mzaf_8545394519685631212.plus.aac.p.m4a",
+          "sha256": "d4ef2191bf6e114ab0f84d6a8dfad8311e4b26e4b7d97032b4fa72a260482152",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c0018d73a54fb5235bb79f8e642011ee29458e9e7ccde0cbcc63166d9651fb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.17904459466722,
+          "checkedAt": "2026-12-17T20:05:31.138Z",
+          "recordingId": "apple_music:1325965479",
+          "artist": "Estigma",
+          "song": "The Joker",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/10/e0/3e/10e03eb2-6d1c-c51a-d42a-cd715b1426ca/mzaf_8545394519685631212.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "69c438428bdbc1d8f8a5846476968e0b6f8f2a79b17f43eb37abad702ddbb110"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tech_trance",
+        "artist": "Sektor V",
+        "song": "The Goblin",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/d4/e4/5bd4e4bd-ef2a-0055-fc0f-e442006262d7/mzaf_4867402076782611344.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fc/94/ad/fc94ade0-f8e4-1b9f-6fa4-722bd2e76f75/cover.jpg/600x600bb.jpg",
+        "release_date": "2014-09-15",
+        "duration_sec": "408.027",
+        "artist_genre": "tech trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-goblin/1325965470",
+        "source_url": "https://music.apple.com/us/album/the-goblin/1325965470?i=1325965872&uo=4",
+        "recording_id": "apple_music:1325965872",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_trance",
+        "artist": "Sektor V",
+        "song": "The Goblin",
+        "recordingUrl": "https://music.apple.com/us/album/the-goblin/1325965470?i=1325965872&uo=4",
+        "recordingId": "apple_music:1325965872",
+        "provider": "apple_music",
+        "appleTrackId": "1325965872",
+        "releaseTitle": "Tech-Trance Essentials, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/d4/e4/5bd4e4bd-ef2a-0055-fc0f-e442006262d7/mzaf_4867402076782611344.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-goblin/1325965470",
+        "evidenceLabel": "Apple Music · Tech-Trance Essentials, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1325965470",
+        "appleArtistId": "455265685",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/the-goblin/1325965470",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sektor V"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:54.292Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/d4/e4/5bd4e4bd-ef2a-0055-fc0f-e442006262d7/mzaf_4867402076782611344.plus.aac.p.m4a",
+          "sha256": "f8092b5dca3c485b113f29adc94758924f79e858c9ca57a61b6086ce0777e81c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c0018d73a54fb5235bb79f8e642011ee29458e9e7ccde0cbcc63166d9651fb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1599695413332665,
+          "checkedAt": "2026-12-17T20:05:54.292Z",
+          "recordingId": "apple_music:1325965872",
+          "artist": "Sektor V",
+          "song": "The Goblin",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/d4/e4/5bd4e4bd-ef2a-0055-fc0f-e442006262d7/mzaf_4867402076782611344.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "599c539149adf1b17a81f052d66bd8570f3838823577d45ab6485b7ef2c02de8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tech_trance",
+        "artist": "Robbie Van Doe",
+        "song": "Odious",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/0d/b9/9c0db90f-6087-3528-7e91-78bbe9e838ff/mzaf_3924494919908379058.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fc/94/ad/fc94ade0-f8e4-1b9f-6fa4-722bd2e76f75/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-01-13",
+        "duration_sec": "463.875",
+        "artist_genre": "tech trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/odious/1325965470",
+        "source_url": "https://music.apple.com/us/album/odious/1325965470?i=1325965873&uo=4",
+        "recording_id": "apple_music:1325965873",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_trance",
+        "artist": "Robbie Van Doe",
+        "song": "Odious",
+        "recordingUrl": "https://music.apple.com/us/album/odious/1325965470?i=1325965873&uo=4",
+        "recordingId": "apple_music:1325965873",
+        "provider": "apple_music",
+        "appleTrackId": "1325965873",
+        "releaseTitle": "Tech-Trance Essentials, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/0d/b9/9c0db90f-6087-3528-7e91-78bbe9e838ff/mzaf_3924494919908379058.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/odious/1325965470",
+        "evidenceLabel": "Apple Music · Tech-Trance Essentials, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1325965470",
+        "appleArtistId": "312185658",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/odious/1325965470",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Robbie Van Doe"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:25.689Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/0d/b9/9c0db90f-6087-3528-7e91-78bbe9e838ff/mzaf_3924494919908379058.plus.aac.p.m4a",
+          "sha256": "6c1089ae7c708857d0c1478e9a11e2a117537bb3ecbb926c2eb4b8b1248e331a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c0018d73a54fb5235bb79f8e642011ee29458e9e7ccde0cbcc63166d9651fb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1658874399987016,
+          "checkedAt": "2026-12-17T20:07:25.689Z",
+          "recordingId": "apple_music:1325965873",
+          "artist": "Robbie Van Doe",
+          "song": "Odious",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/0d/b9/9c0db90f-6087-3528-7e91-78bbe9e838ff/mzaf_3924494919908379058.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "10b5b547b99d0bf322ba28dec6114feebc59f495891ba00d587e8b2005f96b26"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tech_trance",
+        "artist": "Xgenic",
+        "song": "Turbo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/52/c4/8f52c414-4ba4-1ea6-3622-d10db1162112/mzaf_8512584397210830597.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fc/94/ad/fc94ade0-f8e4-1b9f-6fa4-722bd2e76f75/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-12-30",
+        "duration_sec": "422.402",
+        "artist_genre": "tech trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/turbo/1325965470",
+        "source_url": "https://music.apple.com/us/album/turbo/1325965470?i=1325965876&uo=4",
+        "recording_id": "apple_music:1325965876",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_trance",
+        "artist": "Xgenic",
+        "song": "Turbo",
+        "recordingUrl": "https://music.apple.com/us/album/turbo/1325965470?i=1325965876&uo=4",
+        "recordingId": "apple_music:1325965876",
+        "provider": "apple_music",
+        "appleTrackId": "1325965876",
+        "releaseTitle": "Tech-Trance Essentials, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/52/c4/8f52c414-4ba4-1ea6-3622-d10db1162112/mzaf_8512584397210830597.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/turbo/1325965470",
+        "evidenceLabel": "Apple Music · Tech-Trance Essentials, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1325965470",
+        "appleArtistId": "295017060",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/turbo/1325965470",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Xgenic"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:04.003Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/52/c4/8f52c414-4ba4-1ea6-3622-d10db1162112/mzaf_8512584397210830597.plus.aac.p.m4a",
+          "sha256": "21ca3ccdf2825221e8a21a7dc559e2aeed2bca65aca69b4b92d37d4342a1ce16",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c0018d73a54fb5235bb79f8e642011ee29458e9e7ccde0cbcc63166d9651fb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.263341039665701,
+          "checkedAt": "2026-12-17T20:05:04.003Z",
+          "recordingId": "apple_music:1325965876",
+          "artist": "Xgenic",
+          "song": "Turbo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/52/c4/8f52c414-4ba4-1ea6-3622-d10db1162112/mzaf_8512584397210830597.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "719793bbb65264557ce4166ef08115c7fd9e754693056e4f7f7cadcd51a96687"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "tech_trance",
+        "artist": "Asteria",
+        "song": "Whaaat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d3/c4/eb/d3c4eb5f-4d19-0de1-25dc-6e2b0a762fa2/mzaf_2695254130972445344.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fc/94/ad/fc94ade0-f8e4-1b9f-6fa4-722bd2e76f75/cover.jpg/600x600bb.jpg",
+        "release_date": "2016-12-02",
+        "duration_sec": "441.322",
+        "artist_genre": "tech trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/whaaat/1325965470",
+        "source_url": "https://music.apple.com/us/album/whaaat/1325965470?i=1325965888&uo=4",
+        "recording_id": "apple_music:1325965888",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "tech_trance",
+        "artist": "Asteria",
+        "song": "Whaaat",
+        "recordingUrl": "https://music.apple.com/us/album/whaaat/1325965470?i=1325965888&uo=4",
+        "recordingId": "apple_music:1325965888",
+        "provider": "apple_music",
+        "appleTrackId": "1325965888",
+        "releaseTitle": "Tech-Trance Essentials, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d3/c4/eb/d3c4eb5f-4d19-0de1-25dc-6e2b0a762fa2/mzaf_2695254130972445344.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/whaaat/1325965470",
+        "evidenceLabel": "Apple Music · Tech-Trance Essentials, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1325965470",
+        "appleArtistId": "432246936",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/whaaat/1325965470",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Asteria"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:29.264Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d3/c4/eb/d3c4eb5f-4d19-0de1-25dc-6e2b0a762fa2/mzaf_2695254130972445344.plus.aac.p.m4a",
+          "sha256": "e5a619a7be51dd71745e54e5712f1984e46313f2251d97c0fe8ab057f63f9661",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c0018d73a54fb5235bb79f8e642011ee29458e9e7ccde0cbcc63166d9651fb2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1383682470006087,
+          "checkedAt": "2026-12-17T20:05:29.264Z",
+          "recordingId": "apple_music:1325965888",
+          "artist": "Asteria",
+          "song": "Whaaat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d3/c4/eb/d3c4eb5f-4d19-0de1-25dc-6e2b0a762fa2/mzaf_2695254130972445344.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "24103c64824b1aa1443bc1266fe93f91c8f6c038f8f3c570e302f9d1be683481"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T00:57:52.739Z",
+  "checkedAt": "2026-12-17T20:07:25.689Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1325965884",

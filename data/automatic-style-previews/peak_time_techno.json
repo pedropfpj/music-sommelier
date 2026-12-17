@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "peak_time_techno",
-  "checkedAt": "2026-12-15T00:56:14.849Z",
+  "checkedAt": "2026-12-17T20:07:23.792Z",
   "records": [
     {
       "row": {
@@ -2531,6 +2531,710 @@
           "extraPlayCalls": 0,
           "receiptSha256": "7c5844abdfd0be7e2f1ca9d98755a2af227f53d704420b0f20696885a749ce78",
           "approvedInputRecordSha256": "3a6279d7333dbd892c14253aa53e6c5611d098b102d5f5834ceac54fec10c35c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Quaake",
+        "song": "Tempest",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f6/8b/31/f68b31c5-58d6-6ef3-92be-f9c458ede83d/mzaf_6378871049798161477.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/f0/5a/e0f05a2f-41ab-e4ff-b95e-b6c6b40aff44/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-18",
+        "duration_sec": "362.734",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/tempest/1623568253",
+        "source_url": "https://music.apple.com/us/album/tempest/1623568253?i=1623568256&uo=4",
+        "recording_id": "apple_music:1623568256",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Quaake",
+        "song": "Tempest",
+        "recordingUrl": "https://music.apple.com/us/album/tempest/1623568253?i=1623568256&uo=4",
+        "recordingId": "apple_music:1623568256",
+        "provider": "apple_music",
+        "appleTrackId": "1623568256",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 08",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f6/8b/31/f68b31c5-58d6-6ef3-92be-f9c458ede83d/mzaf_6378871049798161477.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/tempest/1623568253",
+        "evidenceLabel": "Apple Music · Essential Peak Time Techno, Vol. 08",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623568253",
+        "appleArtistId": "1543313835",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/tempest/1623568253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Quaake"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:04.137Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f6/8b/31/f68b31c5-58d6-6ef3-92be-f9c458ede83d/mzaf_6378871049798161477.plus.aac.p.m4a",
+          "sha256": "ee7fc5cc37a10db38bb71ac6a116737ed0684ebfa163d6a281fa38184596bf6a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4f42bfd61115f9138a078c6fddee27491a3d00a9502dbb50b07cc4c3389f3253",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1810429730048027,
+          "checkedAt": "2026-12-17T20:05:04.137Z",
+          "recordingId": "apple_music:1623568256",
+          "artist": "Quaake",
+          "song": "Tempest",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f6/8b/31/f68b31c5-58d6-6ef3-92be-f9c458ede83d/mzaf_6378871049798161477.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8d43092959eaee32239ff6895a047fbe5748648435ff76018f882ae48b36524b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Dino Cut",
+        "song": "Party",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/28/e7/a5/28e7a5b6-b957-667a-db20-15df35c9301e/mzaf_8976482430602348637.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/f0/5a/e0f05a2f-41ab-e4ff-b95e-b6c6b40aff44/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-19",
+        "duration_sec": "452.173",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/party/1623568253",
+        "source_url": "https://music.apple.com/us/album/party/1623568253?i=1623568257&uo=4",
+        "recording_id": "apple_music:1623568257",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Dino Cut",
+        "song": "Party",
+        "recordingUrl": "https://music.apple.com/us/album/party/1623568253?i=1623568257&uo=4",
+        "recordingId": "apple_music:1623568257",
+        "provider": "apple_music",
+        "appleTrackId": "1623568257",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 08",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/28/e7/a5/28e7a5b6-b957-667a-db20-15df35c9301e/mzaf_8976482430602348637.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/party/1623568253",
+        "evidenceLabel": "Apple Music · Essential Peak Time Techno, Vol. 08",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623568253",
+        "appleArtistId": "820803163",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/party/1623568253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dino Cut"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:51.030Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/28/e7/a5/28e7a5b6-b957-667a-db20-15df35c9301e/mzaf_8976482430602348637.plus.aac.p.m4a",
+          "sha256": "6d8234085ace0ec515fe737a7dfad211024d114cfbe27ecc08144536859e106f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4f42bfd61115f9138a078c6fddee27491a3d00a9502dbb50b07cc4c3389f3253",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1547488553344363,
+          "checkedAt": "2026-12-17T20:05:51.030Z",
+          "recordingId": "apple_music:1623568257",
+          "artist": "Dino Cut",
+          "song": "Party",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/28/e7/a5/28e7a5b6-b957-667a-db20-15df35c9301e/mzaf_8976482430602348637.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "35d0fe4b81e075b519b4efb6e5e8c79ae35735d33919c24279d135cd9af8d06a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Afflicted",
+        "song": "Holz 01",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/89/88/38/8988381c-4fe1-a304-0941-e51f4dc75165/mzaf_26832129487403085.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/f0/5a/e0f05a2f-41ab-e4ff-b95e-b6c6b40aff44/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-16",
+        "duration_sec": "408.302",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/holz-01/1623568253",
+        "source_url": "https://music.apple.com/us/album/holz-01/1623568253?i=1623568262&uo=4",
+        "recording_id": "apple_music:1623568262",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Afflicted",
+        "song": "Holz 01",
+        "recordingUrl": "https://music.apple.com/us/album/holz-01/1623568253?i=1623568262&uo=4",
+        "recordingId": "apple_music:1623568262",
+        "provider": "apple_music",
+        "appleTrackId": "1623568262",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 08",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/89/88/38/8988381c-4fe1-a304-0941-e51f4dc75165/mzaf_26832129487403085.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/holz-01/1623568253",
+        "evidenceLabel": "Apple Music · Essential Peak Time Techno, Vol. 08",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623568253",
+        "appleArtistId": "1642949363",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/holz-01/1623568253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Afflicted"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:17.263Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/89/88/38/8988381c-4fe1-a304-0941-e51f4dc75165/mzaf_26832129487403085.plus.aac.p.m4a",
+          "sha256": "dec45b602f0df08825fc5b7d5b2a9ab9f012c29780344cb6a884ab39521df554",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4f42bfd61115f9138a078c6fddee27491a3d00a9502dbb50b07cc4c3389f3253",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1807957830019364,
+          "checkedAt": "2026-12-17T20:06:17.263Z",
+          "recordingId": "apple_music:1623568262",
+          "artist": "Afflicted",
+          "song": "Holz 01",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/89/88/38/8988381c-4fe1-a304-0941-e51f4dc75165/mzaf_26832129487403085.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "50bfe6596bfa047b94cc000c58b11d1294c73a13897c0056d98d86c22463f892"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Mario Moon",
+        "song": "Janamo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3c/db/c3/3cdbc30c-707d-8880-8a89-b2d3996f70bd/mzaf_11282193838148341982.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/f0/5a/e0f05a2f-41ab-e4ff-b95e-b6c6b40aff44/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-16",
+        "duration_sec": "391.026",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/janamo/1623568253",
+        "source_url": "https://music.apple.com/us/album/janamo/1623568253?i=1623568263&uo=4",
+        "recording_id": "apple_music:1623568263",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Mario Moon",
+        "song": "Janamo",
+        "recordingUrl": "https://music.apple.com/us/album/janamo/1623568253?i=1623568263&uo=4",
+        "recordingId": "apple_music:1623568263",
+        "provider": "apple_music",
+        "appleTrackId": "1623568263",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 08",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3c/db/c3/3cdbc30c-707d-8880-8a89-b2d3996f70bd/mzaf_11282193838148341982.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/janamo/1623568253",
+        "evidenceLabel": "Apple Music · Essential Peak Time Techno, Vol. 08",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623568253",
+        "appleArtistId": "1563744850",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/janamo/1623568253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Mario Moon"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:30.670Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3c/db/c3/3cdbc30c-707d-8880-8a89-b2d3996f70bd/mzaf_11282193838148341982.plus.aac.p.m4a",
+          "sha256": "4ba113ef95d3419ec7425ac818b46e3b5ff1a3bde8a8e2f10d5efa7d9a026653",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4f42bfd61115f9138a078c6fddee27491a3d00a9502dbb50b07cc4c3389f3253",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.154001989664921,
+          "checkedAt": "2026-12-17T20:06:30.670Z",
+          "recordingId": "apple_music:1623568263",
+          "artist": "Mario Moon",
+          "song": "Janamo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3c/db/c3/3cdbc30c-707d-8880-8a89-b2d3996f70bd/mzaf_11282193838148341982.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "de9936aecded66d7eb90616f3e3447d610d572973627772eac4af10bdb626723"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "DualEego",
+        "song": "Overflow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/50/b1/40/50b140b7-935b-6db8-c761-5dcb014a1476/mzaf_16859411722119002694.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/f0/5a/e0f05a2f-41ab-e4ff-b95e-b6c6b40aff44/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-16",
+        "duration_sec": "448.125",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/overflow/1623568253",
+        "source_url": "https://music.apple.com/us/album/overflow/1623568253?i=1623568264&uo=4",
+        "recording_id": "apple_music:1623568264",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "DualEego",
+        "song": "Overflow",
+        "recordingUrl": "https://music.apple.com/us/album/overflow/1623568253?i=1623568264&uo=4",
+        "recordingId": "apple_music:1623568264",
+        "provider": "apple_music",
+        "appleTrackId": "1623568264",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 08",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/50/b1/40/50b140b7-935b-6db8-c761-5dcb014a1476/mzaf_16859411722119002694.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/overflow/1623568253",
+        "evidenceLabel": "Apple Music · Essential Peak Time Techno, Vol. 08",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623568253",
+        "appleArtistId": "1510219667",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/overflow/1623568253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DualEego"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:52.414Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/50/b1/40/50b140b7-935b-6db8-c761-5dcb014a1476/mzaf_16859411722119002694.plus.aac.p.m4a",
+          "sha256": "eeaed595de59dc6153526d9b0eac9d4961c219bcd0d51bf6d65db6a289d72ef8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4f42bfd61115f9138a078c6fddee27491a3d00a9502dbb50b07cc4c3389f3253",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1834394933320596,
+          "checkedAt": "2026-12-17T20:05:52.414Z",
+          "recordingId": "apple_music:1623568264",
+          "artist": "DualEego",
+          "song": "Overflow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/50/b1/40/50b140b7-935b-6db8-c761-5dcb014a1476/mzaf_16859411722119002694.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2ae2a595778c92d4be87ff688ecf242ac6154ca85e2231c808b9e2b2a506dd47"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "Dennis Bauer",
+        "song": "Missing Vibes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/7e/0c/de7e0ce4-68ff-b3a4-1030-557550049adf/mzaf_10166148180224653614.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/f0/5a/e0f05a2f-41ab-e4ff-b95e-b6c6b40aff44/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-14",
+        "duration_sec": "449.252",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/missing-vibes/1623568253",
+        "source_url": "https://music.apple.com/us/album/missing-vibes/1623568253?i=1623568446&uo=4",
+        "recording_id": "apple_music:1623568446",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "Dennis Bauer",
+        "song": "Missing Vibes",
+        "recordingUrl": "https://music.apple.com/us/album/missing-vibes/1623568253?i=1623568446&uo=4",
+        "recordingId": "apple_music:1623568446",
+        "provider": "apple_music",
+        "appleTrackId": "1623568446",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 08",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/7e/0c/de7e0ce4-68ff-b3a4-1030-557550049adf/mzaf_10166148180224653614.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/missing-vibes/1623568253",
+        "evidenceLabel": "Apple Music · Essential Peak Time Techno, Vol. 08",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623568253",
+        "appleArtistId": "487270563",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/missing-vibes/1623568253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dennis Bauer"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:01.902Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/7e/0c/de7e0ce4-68ff-b3a4-1030-557550049adf/mzaf_10166148180224653614.plus.aac.p.m4a",
+          "sha256": "b1c2b94153473a9132b0ba8d5436d4a760d6411c35cd02bb7d85d6bd4450682f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4f42bfd61115f9138a078c6fddee27491a3d00a9502dbb50b07cc4c3389f3253",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.193018130334703,
+          "checkedAt": "2026-12-17T20:07:01.902Z",
+          "recordingId": "apple_music:1623568446",
+          "artist": "Dennis Bauer",
+          "song": "Missing Vibes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/de/7e/0c/de7e0ce4-68ff-b3a4-1030-557550049adf/mzaf_10166148180224653614.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "37d04389365c98ef1f2ad52d87d130cc94426c7b98ac4971ce77f1e10b1eef2a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "B A R T A",
+        "song": "404",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/53/db/74/53db74e1-0146-54c1-2954-9f4bd72f9c06/mzaf_14369478032550680641.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/f0/5a/e0f05a2f-41ab-e4ff-b95e-b6c6b40aff44/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-11",
+        "duration_sec": "381.027",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/404/1623568253",
+        "source_url": "https://music.apple.com/us/album/404/1623568253?i=1623568449&uo=4",
+        "recording_id": "apple_music:1623568449",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "B A R T A",
+        "song": "404",
+        "recordingUrl": "https://music.apple.com/us/album/404/1623568253?i=1623568449&uo=4",
+        "recordingId": "apple_music:1623568449",
+        "provider": "apple_music",
+        "appleTrackId": "1623568449",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 08",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/53/db/74/53db74e1-0146-54c1-2954-9f4bd72f9c06/mzaf_14369478032550680641.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/404/1623568253",
+        "evidenceLabel": "Apple Music · Essential Peak Time Techno, Vol. 08",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623568253",
+        "appleArtistId": "1544087334",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/404/1623568253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "B A R T A"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:15.059Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/53/db/74/53db74e1-0146-54c1-2954-9f4bd72f9c06/mzaf_14369478032550680641.plus.aac.p.m4a",
+          "sha256": "79e652b3eaf5fcb55689ebc81b2cd879ea270521d1adb0386cb291dd00458109",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4f42bfd61115f9138a078c6fddee27491a3d00a9502dbb50b07cc4c3389f3253",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1458446669972275,
+          "checkedAt": "2026-12-17T20:06:15.059Z",
+          "recordingId": "apple_music:1623568449",
+          "artist": "B A R T A",
+          "song": "404",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/53/db/74/53db74e1-0146-54c1-2954-9f4bd72f9c06/mzaf_14369478032550680641.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b5fbd4f2af967f72fa015f696b68706321c421aafb08c86eaec6d1c684434f44"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "peak_time_techno",
+        "artist": "James Douglass",
+        "song": "The Keeper",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ff/29/85/ff298577-9e95-211d-2a3b-6a29f33359e5/mzaf_3584862099416702831.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/f0/5a/e0f05a2f-41ab-e4ff-b95e-b6c6b40aff44/cover.jpg/600x600bb.jpg",
+        "release_date": "2022-02-09",
+        "duration_sec": "194.168",
+        "artist_genre": "peak time techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-keeper/1623568253",
+        "source_url": "https://music.apple.com/us/album/the-keeper/1623568253?i=1623568456&uo=4",
+        "recording_id": "apple_music:1623568456",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "peak_time_techno",
+        "artist": "James Douglass",
+        "song": "The Keeper",
+        "recordingUrl": "https://music.apple.com/us/album/the-keeper/1623568253?i=1623568456&uo=4",
+        "recordingId": "apple_music:1623568456",
+        "provider": "apple_music",
+        "appleTrackId": "1623568456",
+        "releaseTitle": "Essential Peak Time Techno, Vol. 08",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ff/29/85/ff298577-9e95-211d-2a3b-6a29f33359e5/mzaf_3584862099416702831.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-keeper/1623568253",
+        "evidenceLabel": "Apple Music · Essential Peak Time Techno, Vol. 08",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623568253",
+        "appleArtistId": "358515993",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/the-keeper/1623568253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "James Douglass"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:23.792Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ff/29/85/ff298577-9e95-211d-2a3b-6a29f33359e5/mzaf_3584862099416702831.plus.aac.p.m4a",
+          "sha256": "722c403b77ed010956b1a2632fe83fc847cbc94c56bd8ad85177772638679f4d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4f42bfd61115f9138a078c6fddee27491a3d00a9502dbb50b07cc4c3389f3253",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1401801629953443,
+          "checkedAt": "2026-12-17T20:07:23.792Z",
+          "recordingId": "apple_music:1623568456",
+          "artist": "James Douglass",
+          "song": "The Keeper",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ff/29/85/ff298577-9e95-211d-2a3b-6a29f33359e5/mzaf_3584862099416702831.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a36757d5169c20788722efdfc36af84d1d49edf255024a2a50458de3c617e84d"
         }
       }
     }

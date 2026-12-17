@@ -821,12 +821,100 @@
           "approvedInputRecordSha256": "708aef5be92e794d347d10c810ca7ce410a57716a632dbf2a3cb1ed744f690a3"
         }
       }
+    },
+    {
+      "row": {
+        "style": "electro_house",
+        "artist": "Kano",
+        "song": "Frequency",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ac/20/d5/ac20d5d0-8475-ded0-6a15-1198cb860279/mzaf_14975355136462383237.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/69/94/8e/mzi.ufyechxy.jpg/600x600bb.jpg",
+        "release_date": "2006-01-01",
+        "duration_sec": "534.333",
+        "artist_genre": "electro house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/frequency/411893660",
+        "source_url": "https://music.apple.com/us/album/frequency/411893660?i=411893679&uo=4",
+        "recording_id": "apple_music:411893679",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electro_house",
+        "artist": "Kano",
+        "song": "Frequency",
+        "recordingUrl": "https://music.apple.com/us/album/frequency/411893660?i=411893679&uo=4",
+        "recordingId": "apple_music:411893679",
+        "provider": "apple_music",
+        "appleTrackId": "411893679",
+        "releaseTitle": "The Best of Electro House, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ac/20/d5/ac20d5d0-8475-ded0-6a15-1198cb860279/mzaf_14975355136462383237.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/frequency/411893660",
+        "evidenceLabel": "Apple Music · The Best of Electro House, Vol. 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "411893660",
+        "appleArtistId": "596845493",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/frequency/411893660",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kano"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:28.454Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ac/20/d5/ac20d5d0-8475-ded0-6a15-1198cb860279/mzaf_14975355136462383237.plus.aac.p.m4a",
+          "sha256": "7d8e73fda11a087318a35533954c5054738a4f53c21a1943f5fdad2e923ec93b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4400c195cbb95e70e8e42c067711fbd5b7f250d74f737285fa48e6b16a820c0b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147842524673142,
+          "checkedAt": "2026-12-17T20:08:28.454Z",
+          "recordingId": "apple_music:411893679",
+          "artist": "Kano",
+          "song": "Frequency",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ac/20/d5/ac20d5d0-8475-ded0-6a15-1198cb860279/mzaf_14975355136462383237.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "96129000d457a62a7b170725f62eff0ddefc27645e5b85b6dc072e525dc86d38"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T00:56:02.099Z",
+  "checkedAt": "2026-12-17T20:08:28.454Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:590419082",

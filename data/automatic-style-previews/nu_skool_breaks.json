@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "nu_skool_breaks",
-  "checkedAt": "2026-12-15T01:05:38.348Z",
+  "checkedAt": "2026-12-17T20:07:29.475Z",
   "records": [
     {
       "row": {
@@ -1014,6 +1014,358 @@
           "extraPlayCalls": 0,
           "receiptSha256": "1643acba22bc3a9b6a30b75e6593221854807c1ecf2ddf7d2fe6c57bf316885d",
           "approvedInputRecordSha256": "9bf61846b7bcb8537dcfdf0ce5a974d24e52b21473b547d76fbf505fa634419d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "Prosper & Sunka",
+        "song": "The Day the World Funksplosed (Nu Skool Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/3f/36/e93f360a-f634-90c3-9212-ca5d29c32875/mzaf_18323071314467441801.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f0/49/f3/f049f31f-e2ab-d6ee-3f99-1b7902f055f1/192650029736_cover.jpg/600x600bb.jpg",
+        "release_date": "2009-12-25",
+        "duration_sec": "388.339",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-day-the-world-funksplosed-nu-skool-mix/1339172062?i=1339172074&uo=4",
+        "source_url": "https://music.apple.com/gb/album/the-day-the-world-funksplosed-nu-skool-mix/1339172062?i=1339172074&uo=4",
+        "recording_id": "apple_music:1339172074",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "Prosper & Sunka",
+        "song": "The Day the World Funksplosed (Nu Skool Mix)",
+        "recordingUrl": "https://music.apple.com/gb/album/the-day-the-world-funksplosed-nu-skool-mix/1339172062?i=1339172074&uo=4",
+        "recordingId": "apple_music:1339172074",
+        "provider": "apple_music",
+        "appleTrackId": "1339172074",
+        "releaseTitle": "The Day the World Funksplosed - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/3f/36/e93f360a-f634-90c3-9212-ca5d29c32875/mzaf_18323071314467441801.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-day-the-world-funksplosed-nu-skool-mix/1339172062?i=1339172074&uo=4",
+        "evidenceLabel": "Apple Music · The Day the World Funksplosed (Nu Skool Mix) · Breakbeat",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1339172062",
+        "appleArtistId": "1523492497",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/gb/album/the-day-the-world-funksplosed-nu-skool-mix/1339172062",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Prosper & Sunka"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:29.475Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/3f/36/e93f360a-f634-90c3-9212-ca5d29c32875/mzaf_18323071314467441801.plus.aac.p.m4a",
+          "sha256": "badfe5b3a26f0b354c91a403036e49d85cd049e5206eeacf5f57162534d2d1c3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "682f6d0d52f9fe2342f3e465bb5ef4d4cd98b357c777c2da8f915100fca9e95b",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1491773020048783,
+          "checkedAt": "2026-12-17T20:07:29.475Z",
+          "recordingId": "apple_music:1339172074",
+          "artist": "Prosper & Sunka",
+          "song": "The Day the World Funksplosed (Nu Skool Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/3f/36/e93f360a-f634-90c3-9212-ca5d29c32875/mzaf_18323071314467441801.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "32af54f7364ce2b32086f9904edcdaaa935e4999b6e8b720d56a14db9af91570"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "FX909",
+        "song": "Retro 1 (Nu Skool Breakbeat mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/1f/57/541f577b-9694-18fc-9082-1b9bd33183cb/mzaf_12554125542798792180.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/08/d0/4d/08d04da5-4db9-752a-d36a-cdc0e0b20ad8/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-09-24",
+        "duration_sec": "309.928",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/retro-1-nu-skool-breakbeat-mix/1581614914?i=1581615066&uo=4",
+        "source_url": "https://music.apple.com/us/album/retro-1-nu-skool-breakbeat-mix/1581614914?i=1581615066&uo=4",
+        "recording_id": "apple_music:1581615066",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "FX909",
+        "song": "Retro 1 (Nu Skool Breakbeat mix)",
+        "recordingUrl": "https://music.apple.com/us/album/retro-1-nu-skool-breakbeat-mix/1581614914?i=1581615066&uo=4",
+        "recordingId": "apple_music:1581615066",
+        "provider": "apple_music",
+        "appleTrackId": "1581615066",
+        "releaseTitle": "Retro 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/1f/57/541f577b-9694-18fc-9082-1b9bd33183cb/mzaf_12554125542798792180.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/retro-1-nu-skool-breakbeat-mix/1581614914?i=1581615066&uo=4",
+        "evidenceLabel": "Apple Music · Retro 1 (Nu Skool Breakbeat mix) · Breakbeat",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1581614914",
+        "appleArtistId": "154344394",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/us/album/retro-1-nu-skool-breakbeat-mix/1581614914",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FX909"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:45.856Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/1f/57/541f577b-9694-18fc-9082-1b9bd33183cb/mzaf_12554125542798792180.plus.aac.p.m4a",
+          "sha256": "5ffc76e9c3b325fc70086c0f22239057ce3bbf49adb2dc0a88f597a7eebdbef1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d52d7aa5c7bf0da9b93d5b9a3cfa7d6a3695e5903bfa7f0896d165443e2cb997",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1603803036601863,
+          "checkedAt": "2026-12-17T20:04:45.856Z",
+          "recordingId": "apple_music:1581615066",
+          "artist": "FX909",
+          "song": "Retro 1 (Nu Skool Breakbeat mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/1f/57/541f577b-9694-18fc-9082-1b9bd33183cb/mzaf_12554125542798792180.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "547cbe7bef74a2c2aa6701fc11276c8009b560b926ec98a0ea23fc9c05febf35"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "DJ Nitro",
+        "song": "Faze (Original Nu Skool Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/95/ba/4a95ba03-afed-28b1-949a-c6fb41f2dcd2/mzaf_681043331750332501.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/59/6f/fb/596ffbf2-341c-ed7a-ca14-a1b5e0f6ee1b/8436022621558.png/600x600bb.jpg",
+        "release_date": "2002-07-01",
+        "duration_sec": "367.453",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/faze-original-nu-skool-mix/1688019739?i=1688019741&uo=4",
+        "source_url": "https://music.apple.com/gb/album/faze-original-nu-skool-mix/1688019739?i=1688019741&uo=4",
+        "recording_id": "apple_music:1688019741",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "DJ Nitro",
+        "song": "Faze (Original Nu Skool Mix)",
+        "recordingUrl": "https://music.apple.com/gb/album/faze-original-nu-skool-mix/1688019739?i=1688019741&uo=4",
+        "recordingId": "apple_music:1688019741",
+        "provider": "apple_music",
+        "appleTrackId": "1688019741",
+        "releaseTitle": "Come On Beat / Faze - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/95/ba/4a95ba03-afed-28b1-949a-c6fb41f2dcd2/mzaf_681043331750332501.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/faze-original-nu-skool-mix/1688019739?i=1688019741&uo=4",
+        "evidenceLabel": "Apple Music · Faze (Original Nu Skool Mix) · Breakbeat",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1688019739",
+        "appleArtistId": "154117635",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/gb/album/faze-original-nu-skool-mix/1688019739",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Nitro"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:37.163Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/95/ba/4a95ba03-afed-28b1-949a-c6fb41f2dcd2/mzaf_681043331750332501.plus.aac.p.m4a",
+          "sha256": "b772b062b002377d6387f163a3269964db11658648e72f568dd67ef6695e3de1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "64a7c0f2473cb49ee7178acd16b5cf73785b88efde8567df7620e14c91bfaf11",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1812779426717377,
+          "checkedAt": "2026-12-17T20:05:37.163Z",
+          "recordingId": "apple_music:1688019741",
+          "artist": "DJ Nitro",
+          "song": "Faze (Original Nu Skool Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4a/95/ba/4a95ba03-afed-28b1-949a-c6fb41f2dcd2/mzaf_681043331750332501.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7c8a069e53eb355bc08d6e5602fd7b1811e8d55f46cf6902529f84fe17d5d6ed"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "nu_skool_breaks",
+        "artist": "FreQ Nasty",
+        "song": "Boomin (Nu Skool Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/40/30/8a40307b-2f05-ba45-d0da-ddacebb7d9ca/mzaf_11262271086633246075.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/71/17/b67117ec-d4e1-2bb6-7afe-ca8e25f3fc81/683519101026_cover.jpg/600x600bb.jpg",
+        "release_date": "2000-02-07",
+        "duration_sec": "429.56",
+        "artist_genre": "nu skool breaks",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/boomin-nu-skool-mix/6807948975?i=6807948977&uo=4",
+        "source_url": "https://music.apple.com/gb/album/boomin-nu-skool-mix/6807948975?i=6807948977&uo=4",
+        "recording_id": "apple_music:6807948977",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "nu_skool_breaks",
+        "artist": "FreQ Nasty",
+        "song": "Boomin (Nu Skool Mix)",
+        "recordingUrl": "https://music.apple.com/gb/album/boomin-nu-skool-mix/6807948975?i=6807948977&uo=4",
+        "recordingId": "apple_music:6807948977",
+        "provider": "apple_music",
+        "appleTrackId": "6807948977",
+        "releaseTitle": "Urban Funk Breaks",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/40/30/8a40307b-2f05-ba45-d0da-ddacebb7d9ca/mzaf_11262271086633246075.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/boomin-nu-skool-mix/6807948975?i=6807948977&uo=4",
+        "evidenceLabel": "Apple Music · Boomin (Nu Skool Mix) · Breakbeat",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6807948975",
+        "appleArtistId": "72216737",
+        "applePrimaryGenre": "Breakbeat",
+        "metadataUrl": "https://music.apple.com/gb/album/boomin-nu-skool-mix/6807948975",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FreQ Nasty"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:22.206Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/40/30/8a40307b-2f05-ba45-d0da-ddacebb7d9ca/mzaf_11262271086633246075.plus.aac.p.m4a",
+          "sha256": "a371d365c080f9c67ab35db25182e088b0ff2413890452eb93e2931aed3562d5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000544,
+            "pcmBytes": 5296192
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "22e5abf9f64f85bef5d4289a6a1607f354b984437b8e5008d1830f2e4b93bd66",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1598132563321664,
+          "checkedAt": "2026-12-17T20:06:22.206Z",
+          "recordingId": "apple_music:6807948977",
+          "artist": "FreQ Nasty",
+          "song": "Boomin (Nu Skool Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/40/30/8a40307b-2f05-ba45-d0da-ddacebb7d9ca/mzaf_11262271086633246075.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c21f5164e99d78d4025c419d4daea5285d69bf59861146ff5d82e9a81b9b053f"
         }
       }
     }

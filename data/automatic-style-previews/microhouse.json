@@ -821,12 +821,628 @@
           "approvedInputRecordSha256": "c16ca19148826afaefd576d6c0d046c800afbbb26762d46ccc9ad6ea8d977f78"
         }
       }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Lawrence",
+        "song": "Swap",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/23/60/0a23607d-cc34-19cb-909e-5b5fcf44ab8a/mzaf_7619887783227632325.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/57/ff/6f/mzi.lzguksye.jpg/600x600bb.jpg",
+        "release_date": "2005-04-18",
+        "duration_sec": "392.027",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "source_url": "https://music.apple.com/us/album/swap/184419232?i=184419318&uo=4",
+        "recording_id": "apple_music:184419318",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Lawrence",
+        "song": "Swap",
+        "recordingUrl": "https://music.apple.com/us/album/swap/184419232?i=184419318&uo=4",
+        "recordingId": "apple_music:184419318",
+        "provider": "apple_music",
+        "appleTrackId": "184419318",
+        "releaseTitle": "The Night Will Last Forever",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/23/60/0a23607d-cc34-19cb-909e-5b5fcf44ab8a/mzaf_7619887783227632325.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "evidenceLabel": "Microhouse Essentials - Playlist - Apple Music · Swap",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "184419232",
+        "appleArtistId": "410051945",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/swap/184419232",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Lawrence"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:39.073Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/23/60/0a23607d-cc34-19cb-909e-5b5fcf44ab8a/mzaf_7619887783227632325.plus.aac.p.m4a",
+          "sha256": "53dd147a02a258d0c6ad2aaa8240eb767328f3fa6dad454a9a0d6e4d9dd66a29",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fcaf9099725414e25242d7497ccc9ab36b69e76a8f6a9b8f22b40b1ef4e2c1a3",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1506621496661946,
+          "checkedAt": "2026-12-17T20:05:39.073Z",
+          "recordingId": "apple_music:184419318",
+          "artist": "Lawrence",
+          "song": "Swap",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/23/60/0a23607d-cc34-19cb-909e-5b5fcf44ab8a/mzaf_7619887783227632325.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bc717029de704cbffed2b183931c5694c9f9db707e22e44f6e0713f6d0a1726f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "James Holden",
+        "song": "Lump",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/e6/e1/eae6e14b-4290-76b7-6d1b-242d6c29b97e/mzaf_3103687210373442548.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/71/d2/52/mzi.smauobls.tif/600x600bb.jpg",
+        "release_date": "2006-10-30",
+        "duration_sec": "370.293",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "source_url": "https://music.apple.com/us/album/lump/275762367?i=275762386&uo=4",
+        "recording_id": "apple_music:275762386",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "James Holden",
+        "song": "Lump",
+        "recordingUrl": "https://music.apple.com/us/album/lump/275762367?i=275762386&uo=4",
+        "recordingId": "apple_music:275762386",
+        "provider": "apple_music",
+        "appleTrackId": "275762386",
+        "releaseTitle": "The Idiots Are Winning",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/e6/e1/eae6e14b-4290-76b7-6d1b-242d6c29b97e/mzaf_3103687210373442548.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "evidenceLabel": "Microhouse Essentials - Playlist - Apple Music · Lump",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "275762367",
+        "appleArtistId": "27010214",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lump/275762367",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "James Holden"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:52.990Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/e6/e1/eae6e14b-4290-76b7-6d1b-242d6c29b97e/mzaf_3103687210373442548.plus.aac.p.m4a",
+          "sha256": "7f3c453bfe87183cfdb00f0077f28fadc29440a93d152397754ebf402be378f0",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b93f79c13cba3675e454b003dc752b77a99d09b8a8056da6f79eb4ba011b7dc4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1465001246714728,
+          "checkedAt": "2026-12-17T20:06:52.990Z",
+          "recordingId": "apple_music:275762386",
+          "artist": "James Holden",
+          "song": "Lump",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/e6/e1/eae6e14b-4290-76b7-6d1b-242d6c29b97e/mzaf_3103687210373442548.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45d5899a3aa1d3d5d78d8eb19c1fa74e242abd6dde36da7f39f4456335879220"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Michael Mayer",
+        "song": "Touch",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/65/44/d9654494-72dd-2ae1-593b-67fc2b12a668/mzaf_1996282010716031871.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/db/4f/20/mzi.vvacbxup.tif/600x600bb.jpg",
+        "release_date": "2004-11-08",
+        "duration_sec": "359.413",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "source_url": "https://music.apple.com/us/album/touch/282222958?i=282223023&uo=4",
+        "recording_id": "apple_music:282223023",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Michael Mayer",
+        "song": "Touch",
+        "recordingUrl": "https://music.apple.com/us/album/touch/282222958?i=282223023&uo=4",
+        "recordingId": "apple_music:282223023",
+        "provider": "apple_music",
+        "appleTrackId": "282223023",
+        "releaseTitle": "Touch",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/65/44/d9654494-72dd-2ae1-593b-67fc2b12a668/mzaf_1996282010716031871.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "evidenceLabel": "Microhouse Essentials - Playlist - Apple Music · Touch",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282222958",
+        "appleArtistId": "40725172",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/touch/282222958",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Michael Mayer"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:08.431Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/65/44/d9654494-72dd-2ae1-593b-67fc2b12a668/mzaf_1996282010716031871.plus.aac.p.m4a",
+          "sha256": "cffaed2aa660f8c0e79c0e47ec7983748568e405bef48dd200e00a3550425954",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "625b6f41ef550985cfb8afa0883200a648fe0e651329fffcafc11563e0f33963",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1468718016645814,
+          "checkedAt": "2026-12-17T20:07:08.431Z",
+          "recordingId": "apple_music:282223023",
+          "artist": "Michael Mayer",
+          "song": "Touch",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/65/44/d9654494-72dd-2ae1-593b-67fc2b12a668/mzaf_1996282010716031871.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e436cd8ea1c0dad60f1e2a92d8712d741d559a63c3aecb9c08b9c790b046d3cf"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "M:i:5",
+        "song": "Eng",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/ab/91/28ab91a2-90e6-693c-477f-be01b5918b4f/mzaf_4205013641243228282.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/69/05/d3/mzi.qefbqlrm.tif/600x600bb.jpg",
+        "release_date": "1998-01-02",
+        "duration_sec": "377.653",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "source_url": "https://music.apple.com/us/album/eng/287109921?i=287109982&uo=4",
+        "recording_id": "apple_music:287109982",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "M:i:5",
+        "song": "Eng",
+        "recordingUrl": "https://music.apple.com/us/album/eng/287109921?i=287109982&uo=4",
+        "recordingId": "apple_music:287109982",
+        "provider": "apple_music",
+        "appleTrackId": "287109982",
+        "releaseTitle": "Köln Kompakt 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/ab/91/28ab91a2-90e6-693c-477f-be01b5918b4f/mzaf_4205013641243228282.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "evidenceLabel": "Microhouse Essentials - Playlist - Apple Music · Eng",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "287109921",
+        "appleArtistId": "287109983",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/eng/287109921",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "M:i:5"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:45.690Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/ab/91/28ab91a2-90e6-693c-477f-be01b5918b4f/mzaf_4205013641243228282.plus.aac.p.m4a",
+          "sha256": "22510e3869a999b839aad3bf1472e61d34f97ab373d7e37c86dd42012c820d93",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f3fc5a2c19360dd418666b6dad60b05e2916639361acbc472411de442a1b4c45",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1106152483338945,
+          "checkedAt": "2026-12-17T20:04:45.690Z",
+          "recordingId": "apple_music:287109982",
+          "artist": "M:i:5",
+          "song": "Eng",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/ab/91/28ab91a2-90e6-693c-477f-be01b5918b4f/mzaf_4205013641243228282.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fbf6dd1e2189044971c8882ecb457b860cd7765e9f189331f695553a94f95439"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Superpitcher",
+        "song": "Tomorrow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/bb/7a/aebb7a82-d841-8c9b-d390-ac25aebbb611/mzaf_6115349980106524459.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/51/08/18/mzi.oxxfyrzp.tif/600x600bb.jpg",
+        "release_date": "2001-07-31",
+        "duration_sec": "383.627",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "source_url": "https://music.apple.com/us/album/tomorrow/287187671?i=287188094&uo=4",
+        "recording_id": "apple_music:287188094",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Superpitcher",
+        "song": "Tomorrow",
+        "recordingUrl": "https://music.apple.com/us/album/tomorrow/287187671?i=287188094&uo=4",
+        "recordingId": "apple_music:287188094",
+        "provider": "apple_music",
+        "appleTrackId": "287188094",
+        "releaseTitle": "Kompakt: Total 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/bb/7a/aebb7a82-d841-8c9b-d390-ac25aebbb611/mzaf_6115349980106524459.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "evidenceLabel": "Microhouse Essentials - Playlist - Apple Music · Tomorrow",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "287187671",
+        "appleArtistId": "35295799",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/tomorrow/287187671",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Superpitcher"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:54.410Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/bb/7a/aebb7a82-d841-8c9b-d390-ac25aebbb611/mzaf_6115349980106524459.plus.aac.p.m4a",
+          "sha256": "33e16a8562c3d7ec40d8f1a3b00d127509ae58a57d9dda00c5fe054ee6d9d09e",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7b0355dd5b2fbd7f68a92e586dc5c381830884a0e69844b6f9a3036de2c6eb6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2021242086634865,
+          "checkedAt": "2026-12-17T20:06:54.410Z",
+          "recordingId": "apple_music:287188094",
+          "artist": "Superpitcher",
+          "song": "Tomorrow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/bb/7a/aebb7a82-d841-8c9b-d390-ac25aebbb611/mzaf_6115349980106524459.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cd0d8b547417d354aa794062d83fba8a85b02d9632f481650a1a534006d43243"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Wighnomy Bros.",
+        "song": "Wombat",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/69/c5/e769c511-447e-168f-f6fd-093b4aebb43c/mzaf_3134644792271886917.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/32/0a/e3320a71-360e-9d31-59fe-b7aa2dfc9e3b/mzi.ejnroxct.tif/600x600bb.jpg",
+        "release_date": "2005-07-04",
+        "duration_sec": "372.245",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "source_url": "https://music.apple.com/us/album/wombat/287191045?i=287191068&uo=4",
+        "recording_id": "apple_music:287191068",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Wighnomy Bros.",
+        "song": "Wombat",
+        "recordingUrl": "https://music.apple.com/us/album/wombat/287191045?i=287191068&uo=4",
+        "recordingId": "apple_music:287191068",
+        "provider": "apple_music",
+        "appleTrackId": "287191068",
+        "releaseTitle": "Kompakt: Total 7",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/69/c5/e769c511-447e-168f-f6fd-093b4aebb43c/mzaf_3134644792271886917.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "evidenceLabel": "Microhouse Essentials - Playlist - Apple Music · Wombat",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "287191045",
+        "appleArtistId": "287191069",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/wombat/287191045",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Wighnomy Bros."
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:19.359Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/69/c5/e769c511-447e-168f-f6fd-093b4aebb43c/mzaf_3134644792271886917.plus.aac.p.m4a",
+          "sha256": "72d80617674cbfbcf96d98d0ed1f556e50cd77f414f24c6faea9960774dbf291",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "51fde279e2d280c7e0ca3ca29117da242d2b2a714c277bc9ba626cbdbe782169",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137884351668672,
+          "checkedAt": "2026-12-17T20:07:19.359Z",
+          "recordingId": "apple_music:287191068",
+          "artist": "Wighnomy Bros.",
+          "song": "Wombat",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/69/c5/e769c511-447e-168f-f6fd-093b4aebb43c/mzaf_3134644792271886917.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7673873a99aede975c1b21ba568171a905965fefc56e865855848792f1d74027"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "microhouse",
+        "artist": "Efdemin",
+        "song": "Bergwein",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/35/95/5d3595d1-3b5b-9191-9f5f-e045a13b7651/mzaf_7083366004693803707.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ce/d6/de/mzi.cpdjjjib.jpg/600x600bb.jpg",
+        "release_date": "2006-06-19",
+        "duration_sec": "467.133",
+        "artist_genre": "microhouse",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "source_url": "https://music.apple.com/us/album/bergwein/441159892?i=441159987&uo=4",
+        "recording_id": "apple_music:441159987",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "microhouse",
+        "artist": "Efdemin",
+        "song": "Bergwein",
+        "recordingUrl": "https://music.apple.com/us/album/bergwein/441159892?i=441159987&uo=4",
+        "recordingId": "apple_music:441159987",
+        "provider": "apple_music",
+        "appleTrackId": "441159987",
+        "releaseTitle": "Efdemin",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/35/95/5d3595d1-3b5b-9191-9f5f-e045a13b7651/mzaf_7083366004693803707.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/microhouse-essentials/pl.73a51b2adadf498fa53bbf8fff430613",
+        "evidenceLabel": "Microhouse Essentials - Playlist - Apple Music · Bergwein",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "441159892",
+        "appleArtistId": "187025980",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/bergwein/441159892",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Efdemin"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:20.075Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/35/95/5d3595d1-3b5b-9191-9f5f-e045a13b7651/mzaf_7083366004693803707.plus.aac.p.m4a",
+          "sha256": "e0e4c0d13778597dff87460c567d271aeb67b81198ba641c4198d56377ec4fa1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "39dd74958138ea91542489d289a97f4f99e7c183c608554f7618cdd30eca26e7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1538152703369877,
+          "checkedAt": "2026-12-17T20:05:20.075Z",
+          "recordingId": "apple_music:441159987",
+          "artist": "Efdemin",
+          "song": "Bergwein",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/35/95/5d3595d1-3b5b-9191-9f5f-e045a13b7651/mzaf_7083366004693803707.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "25a6207bf3c4d0b19c6faf0c60f40f7d6982203e5a7ecaffba2d591c6af9c3e8"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T00:58:53.718Z",
+  "checkedAt": "2026-12-17T20:07:19.359Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:265970365",

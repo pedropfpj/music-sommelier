@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "brazilian_funk",
-  "checkedAt": "2026-12-15T01:04:42.251Z",
+  "checkedAt": "2026-12-17T20:08:22.618Z",
   "records": [
     {
       "row": {
@@ -1802,6 +1802,94 @@
           "extraPlayCalls": 0,
           "receiptSha256": "7aeed84061329623baa21aafe0c9d15585528feaa85a8796325f45105ded63b7",
           "approvedInputRecordSha256": "ef6a5710fd5aebb245e2f34bbcad421a8a5bb19a45d840269f8af3423096a3fc"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "brazilian_funk",
+        "artist": "Tati Quebra Barraco & DJ Marlboro",
+        "song": "Boladona",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/df/76/e1/df76e1f8-3eb2-c909-581d-2b11a7e101b4/mzaf_2642773912663317017.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/84/6a/b5/846ab588-9e8c-1e1b-ac0e-5a02208c4560/136282.jpg/600x600bb.jpg",
+        "release_date": "2004-05-11",
+        "duration_sec": "126.52",
+        "artist_genre": "brazilian funk",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "source_url": "https://music.apple.com/us/album/boladona/1703187740?i=1703187742&uo=4",
+        "recording_id": "apple_music:1703187742",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "brazilian_funk",
+        "artist": "Tati Quebra Barraco & DJ Marlboro",
+        "song": "Boladona",
+        "recordingUrl": "https://music.apple.com/us/album/boladona/1703187740?i=1703187742&uo=4",
+        "recordingId": "apple_music:1703187742",
+        "provider": "apple_music",
+        "appleTrackId": "1703187742",
+        "releaseTitle": "Boladona",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/df/76/e1/df76e1f8-3eb2-c909-581d-2b11a7e101b4/mzaf_2642773912663317017.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/baile-funk-essentials/pl.417cac675faa4b65a37c5db538b2af35",
+        "evidenceLabel": "Apple Music, Baile Funk Essentials. Exact song ID 1703187742 in the editorial selection. Apple labels the recording as Baile Funk.",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1703187740",
+        "appleArtistId": "263815333",
+        "applePrimaryGenre": "Baile Funk",
+        "metadataUrl": "https://music.apple.com/us/album/boladona/1703187740",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tati Quebra Barraco & DJ Marlboro"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:22.618Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/df/76/e1/df76e1f8-3eb2-c909-581d-2b11a7e101b4/mzaf_2642773912663317017.plus.aac.p.m4a",
+          "sha256": "085fa14b907bb3dc3a7f41e92e886b3f6f239f1ef6da45e641e4b0f23085d5ee",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "41db58df9e652372fafd71a7491064a54316efb149c9249a374ee4da3a20ddbc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.148796877997537,
+          "checkedAt": "2026-12-17T20:08:22.618Z",
+          "recordingId": "apple_music:1703187742",
+          "artist": "Tati Quebra Barraco & DJ Marlboro",
+          "song": "Boladona",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/df/76/e1/df76e1f8-3eb2-c909-581d-2b11a7e101b4/mzaf_2642773912663317017.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6ca397b0da148e4ccb5ea79b07bffc779c996fa6e4b03e92bca99e5994151856"
         }
       }
     }

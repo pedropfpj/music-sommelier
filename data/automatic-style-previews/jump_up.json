@@ -903,12 +903,628 @@
           "approvedInputRecordSha256": "1f01719712257be4e4d1853f6faf580b91e292d6aaf2ff76c6a9015e5aa00726"
         }
       }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Erratik",
+        "song": "Seek Monster",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/c3/10/86c31014-49ad-04ec-045b-f73226439f8f/mzaf_2369785780854475276.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b8/1b/6b/b81b6b6a-dce6-c2b2-2a54-82ab0db3ae99/cover_10143498.jpg/600x600bb.jpg",
+        "release_date": "2018-11-26",
+        "duration_sec": "266.057",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/seek-monster/1444450649",
+        "source_url": "https://music.apple.com/gb/album/seek-monster/1444450649?i=1444450656&uo=4",
+        "recording_id": "apple_music:1444450656",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Erratik",
+        "song": "Seek Monster",
+        "recordingUrl": "https://music.apple.com/gb/album/seek-monster/1444450649?i=1444450656&uo=4",
+        "recordingId": "apple_music:1444450656",
+        "provider": "apple_music",
+        "appleTrackId": "1444450656",
+        "releaseTitle": "Jump Up Injection, Vol. 36",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/c3/10/86c31014-49ad-04ec-045b-f73226439f8f/mzaf_2369785780854475276.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/seek-monster/1444450649",
+        "evidenceLabel": "Apple Music · Jump Up Injection, Vol. 36",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1444450649",
+        "appleArtistId": "1364549034",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/seek-monster/1444450649",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Erratik"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:28.602Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/c3/10/86c31014-49ad-04ec-045b-f73226439f8f/mzaf_2369785780854475276.plus.aac.p.m4a",
+          "sha256": "3cc8ad327e830e03394dfd6ebd3ed5dc5f34bff8b181e5fa8b3372312e73fe82",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6014ff8535ceb4941a6b95aa707b736967b3e82009d4c00afeb6eeddd80ecc72",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1734672883276738,
+          "checkedAt": "2026-12-17T20:05:28.602Z",
+          "recordingId": "apple_music:1444450656",
+          "artist": "Erratik",
+          "song": "Seek Monster",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/c3/10/86c31014-49ad-04ec-045b-f73226439f8f/mzaf_2369785780854475276.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9cb028fa25dec302950ba48df3e81e8156fa3bc561a9a7040e33ba93ac326328"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "SkankAge",
+        "song": "Benzodiazepines",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/8c/3d/d48c3d95-7c3f-3095-807b-c4bb6b26c505/mzaf_2309719416297102145.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bd/c8/01/bdc801cb-5ae9-e9f9-6c52-6c2205329349/cover_10150645.jpg/600x600bb.jpg",
+        "release_date": "2019-02-11",
+        "duration_sec": "263.682",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/benzodiazepines/1458589787",
+        "source_url": "https://music.apple.com/gb/album/benzodiazepines/1458589787?i=1458589789&uo=4",
+        "recording_id": "apple_music:1458589789",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "SkankAge",
+        "song": "Benzodiazepines",
+        "recordingUrl": "https://music.apple.com/gb/album/benzodiazepines/1458589787?i=1458589789&uo=4",
+        "recordingId": "apple_music:1458589789",
+        "provider": "apple_music",
+        "appleTrackId": "1458589789",
+        "releaseTitle": "Jump up Injection, Vol. 37",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/8c/3d/d48c3d95-7c3f-3095-807b-c4bb6b26c505/mzaf_2309719416297102145.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/benzodiazepines/1458589787",
+        "evidenceLabel": "Apple Music · Jump up Injection, Vol. 37",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1458589787",
+        "appleArtistId": "1062626963",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/benzodiazepines/1458589787",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "SkankAge"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:46.925Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/8c/3d/d48c3d95-7c3f-3095-807b-c4bb6b26c505/mzaf_2309719416297102145.plus.aac.p.m4a",
+          "sha256": "33065d3b8729510d7c0d74ed75a363f82cad60bcae902d25d0bf44b99c7f8a08",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a125b5d45ab033bdb8cd7c2ed8616cd503318899a237eb106892142168360ece",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1552030999983636,
+          "checkedAt": "2026-12-17T20:05:46.925Z",
+          "recordingId": "apple_music:1458589789",
+          "artist": "SkankAge",
+          "song": "Benzodiazepines",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d4/8c/3d/d48c3d95-7c3f-3095-807b-c4bb6b26c505/mzaf_2309719416297102145.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b89f12d745fccc5935e402ee15a5c447723a2ecb4ea8e571d27db3cc5c92ad82"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Jexin",
+        "song": "Together",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/00/0a/04000a49-1c5e-d75d-c32b-349fc437900f/mzaf_10221365903233746554.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/62/a9/65/62a96531-4350-a6b3-1cc0-bf10717c0cbe/cover_10154046.jpg/600x600bb.jpg",
+        "release_date": "2019-08-19",
+        "duration_sec": "314.068",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/together/1476286294",
+        "source_url": "https://music.apple.com/gb/album/together/1476286294?i=1476286295&uo=4",
+        "recording_id": "apple_music:1476286295",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Jexin",
+        "song": "Together",
+        "recordingUrl": "https://music.apple.com/gb/album/together/1476286294?i=1476286295&uo=4",
+        "recordingId": "apple_music:1476286295",
+        "provider": "apple_music",
+        "appleTrackId": "1476286295",
+        "releaseTitle": "Jump Up Injection, Vol. 38",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/00/0a/04000a49-1c5e-d75d-c32b-349fc437900f/mzaf_10221365903233746554.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/together/1476286294",
+        "evidenceLabel": "Apple Music · Jump Up Injection, Vol. 38",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1476286294",
+        "appleArtistId": "1443763830",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/together/1476286294",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jexin"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:48.280Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/00/0a/04000a49-1c5e-d75d-c32b-349fc437900f/mzaf_10221365903233746554.plus.aac.p.m4a",
+          "sha256": "9a9d803ff24671f01603ff27b6a428c42690f436abd0b0e08acda7bcdd6e04c7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "102b792c861b592474e518b9bc7a14720c4c82b810244789e86ec01ff05eee73",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.151073792334933,
+          "checkedAt": "2026-12-17T20:04:48.280Z",
+          "recordingId": "apple_music:1476286295",
+          "artist": "Jexin",
+          "song": "Together",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/00/0a/04000a49-1c5e-d75d-c32b-349fc437900f/mzaf_10221365903233746554.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f15bf0f60a3d100c23bdcd2952cc2e0ac5690d47e9f035e16b2cc4d49cfa15b8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Cyril Sorongon & Mark Nolan",
+        "song": "Extra",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/92/06/74/9206741f-384b-fe7c-bb2e-cdce76c14a73/mzaf_8754692267407948485.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ab/53/ea/ab53eadc-1123-a6ac-5721-e71e22fcefad/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-09-25",
+        "duration_sec": "179.212",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/extra/1533083674",
+        "source_url": "https://music.apple.com/gb/album/extra/1533083674?i=1533084114&uo=4",
+        "recording_id": "apple_music:1533084114",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Cyril Sorongon & Mark Nolan",
+        "song": "Extra",
+        "recordingUrl": "https://music.apple.com/gb/album/extra/1533083674?i=1533084114&uo=4",
+        "recordingId": "apple_music:1533084114",
+        "provider": "apple_music",
+        "appleTrackId": "1533084114",
+        "releaseTitle": "Jump up Dnb",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/92/06/74/9206741f-384b-fe7c-bb2e-cdce76c14a73/mzaf_8754692267407948485.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/extra/1533083674",
+        "evidenceLabel": "Apple Music · Jump up Dnb",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533083674",
+        "appleArtistId": "423947198",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/extra/1533083674",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cyril Sorongon & Mark Nolan"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:10:15.986Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/92/06/74/9206741f-384b-fe7c-bb2e-cdce76c14a73/mzaf_8754692267407948485.plus.aac.p.m4a",
+          "sha256": "8dfe5efb1d61bd3ad57f84a7c72ae9d634d38a266eaf4d18206570d3c9eab1ab",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "97a180c7ac95447b7f2c45d435a52b74782e1636bbf8c0747d314d5a3133c60e",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.13351679933227,
+          "checkedAt": "2026-12-17T20:10:15.986Z",
+          "recordingId": "apple_music:1533084114",
+          "artist": "Cyril Sorongon & Mark Nolan",
+          "song": "Extra",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/92/06/74/9206741f-384b-fe7c-bb2e-cdce76c14a73/mzaf_8754692267407948485.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f03a1674b75aac804bb483cedde32a1e009e609d9ac31fa5826f3803d204caff"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "DJD4RI",
+        "song": "Jump up Dnb 2026",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/5d/fc/d55dfc35-7faa-bad3-ee62-4836a892bb07/mzaf_4016410095022505519.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/90/2e/78902e1e-46ec-62c9-776c-dd40a48fd515/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-03-02",
+        "duration_sec": "191.193",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/jump-up-dnb-2026/1879326502",
+        "source_url": "https://music.apple.com/gb/album/jump-up-dnb-2026/1879326502?i=1879326503&uo=4",
+        "recording_id": "apple_music:1879326503",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "DJD4RI",
+        "song": "Jump up Dnb 2026",
+        "recordingUrl": "https://music.apple.com/gb/album/jump-up-dnb-2026/1879326502?i=1879326503&uo=4",
+        "recordingId": "apple_music:1879326503",
+        "provider": "apple_music",
+        "appleTrackId": "1879326503",
+        "releaseTitle": "Jump up Dnb 2026 - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/5d/fc/d55dfc35-7faa-bad3-ee62-4836a892bb07/mzaf_4016410095022505519.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/jump-up-dnb-2026/1879326502",
+        "evidenceLabel": "Apple Music · Jump up Dnb 2026 - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1879326502",
+        "appleArtistId": "1775534874",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/jump-up-dnb-2026/1879326502",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJD4RI"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:46.640Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/5d/fc/d55dfc35-7faa-bad3-ee62-4836a892bb07/mzaf_4016410095022505519.plus.aac.p.m4a",
+          "sha256": "6f9cbdd6892b883ece7a255fc23e1062fc8ede32365a93a06244612b3ead0742",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015964,
+            "pcmBytes": 5298912
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a396ef0eede144fcb61aebdf0fbdebc464b4e48252b384b2b2551dfce654cc74",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.169503316995167,
+          "checkedAt": "2026-12-17T20:08:46.640Z",
+          "recordingId": "apple_music:1879326503",
+          "artist": "DJD4RI",
+          "song": "Jump up Dnb 2026",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/5d/fc/d55dfc35-7faa-bad3-ee62-4836a892bb07/mzaf_4016410095022505519.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8652bdc812719028dd2564505308a8fa965e140f4e7b5c90ba4b6d60cda2f7a1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "Kimberley",
+        "song": "Teeth (Jump Up DNB)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/a0/6f/ffa06ffd-7859-4899-2f27-82735f6f241f/mzaf_13910607474188059221.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/cf/06/e1cf0662-29e5-4677-9b13-039536a53a23/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-06-11",
+        "duration_sec": "197.4",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/teeth-jump-up-dnb/6777504762",
+        "source_url": "https://music.apple.com/gb/album/teeth-jump-up-dnb/6777504762?i=6777504779&uo=4",
+        "recording_id": "apple_music:6777504779",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "Kimberley",
+        "song": "Teeth (Jump Up DNB)",
+        "recordingUrl": "https://music.apple.com/gb/album/teeth-jump-up-dnb/6777504762?i=6777504779&uo=4",
+        "recordingId": "apple_music:6777504779",
+        "provider": "apple_music",
+        "appleTrackId": "6777504779",
+        "releaseTitle": "Jump Up DNB",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/a0/6f/ffa06ffd-7859-4899-2f27-82735f6f241f/mzaf_13910607474188059221.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/teeth-jump-up-dnb/6777504762",
+        "evidenceLabel": "Apple Music · Jump Up DNB",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6777504762",
+        "appleArtistId": "1816111384",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/gb/album/teeth-jump-up-dnb/6777504762",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kimberley"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:15.729Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/a0/6f/ffa06ffd-7859-4899-2f27-82735f6f241f/mzaf_13910607474188059221.plus.aac.p.m4a",
+          "sha256": "5f70740eaf8c4dbb905cca1a49416bbc45924d153c451bc658d929cfa436badb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "906d34bbc46da1f74cec2a6f1b1eb6837015788f3fb6b745cba32a096b7f9889",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159282711331786,
+          "checkedAt": "2026-12-17T20:09:15.729Z",
+          "recordingId": "apple_music:6777504779",
+          "artist": "Kimberley",
+          "song": "Teeth (Jump Up DNB)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/a0/6f/ffa06ffd-7859-4899-2f27-82735f6f241f/mzaf_13910607474188059221.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6e430122bfb476eacfcc8c56e53cc24772eea36d511b88fd3868ebe166a25204"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "jump_up",
+        "artist": "MakbulKhan & YASMIN PARMAR",
+        "song": "Under my spell Jump Up DnB Dancefloor Energy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/b7/ba/8fb7ba7e-f5ca-b5a9-ffba-9d34cdc83bce/mzaf_6666776418438019169.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/e3/ca/6ae3ca34-d05d-c406-0203-7978566f094f/8909561737917.jpg/600x600bb.jpg",
+        "release_date": "2026-07-08",
+        "duration_sec": "260.119",
+        "artist_genre": "jump up",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/under-my-spell-jump-up-dnb-dancefloor-energy/6788392647",
+        "source_url": "https://music.apple.com/gb/album/under-my-spell-jump-up-dnb-dancefloor-energy/6788392647?i=6788392648&uo=4",
+        "recording_id": "apple_music:6788392648",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "jump_up",
+        "artist": "MakbulKhan & YASMIN PARMAR",
+        "song": "Under my spell Jump Up DnB Dancefloor Energy",
+        "recordingUrl": "https://music.apple.com/gb/album/under-my-spell-jump-up-dnb-dancefloor-energy/6788392647?i=6788392648&uo=4",
+        "recordingId": "apple_music:6788392648",
+        "provider": "apple_music",
+        "appleTrackId": "6788392648",
+        "releaseTitle": "Under my spell Jump Up DnB Dancefloor Energy - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/b7/ba/8fb7ba7e-f5ca-b5a9-ffba-9d34cdc83bce/mzaf_6666776418438019169.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/under-my-spell-jump-up-dnb-dancefloor-energy/6788392647",
+        "evidenceLabel": "Apple Music · Under my spell Jump Up DnB Dancefloor Energy - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6788392647",
+        "appleArtistId": "1831997794",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/gb/album/under-my-spell-jump-up-dnb-dancefloor-energy/6788392647",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MakbulKhan & YASMIN PARMAR"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:10:16.017Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/b7/ba/8fb7ba7e-f5ca-b5a9-ffba-9d34cdc83bce/mzaf_6666776418438019169.plus.aac.p.m4a",
+          "sha256": "19615fa52420a110aa623c949d90e8b68f12768e343c188055ac2215052ed6bd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1012be8d304a9ac8d255b2b79287e94027152885cd9929a5ae32f819dcb14d1a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.160217152666061,
+          "checkedAt": "2026-12-17T20:10:16.017Z",
+          "recordingId": "apple_music:6788392648",
+          "artist": "MakbulKhan & YASMIN PARMAR",
+          "song": "Under my spell Jump Up DnB Dancefloor Energy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/b7/ba/8fb7ba7e-f5ca-b5a9-ffba-9d34cdc83bce/mzaf_6666776418438019169.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "04b7ebdb5ad42faa00f073140f5504efb71f5b19fb68358d5f5e7f5b746976e3"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:02:25.430Z",
+  "checkedAt": "2026-12-17T20:10:16.017Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1205899819",

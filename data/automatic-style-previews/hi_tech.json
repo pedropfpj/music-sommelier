@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hi_tech",
-  "checkedAt": "2026-12-15T01:22:49.963Z",
+  "checkedAt": "2026-12-17T20:07:22.971Z",
   "records": [
     {
       "row": {
@@ -1761,6 +1761,358 @@
           "extraPlayCalls": 0,
           "receiptSha256": "ff06ac4453a07744c8862c4d685eee740e9fd6bc269525fb033db145503869d3",
           "approvedInputRecordSha256": "e8550ff305be6ed0e0de419a629fc3ad40d1baea69027b814cb861682d356258"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "AcidCombo",
+        "song": "Break the Rulez",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/81/e8/6081e8fc-6900-7296-b4b9-7a9bc112ba32/mzaf_16367214938274535707.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/ca/93/38ca93c7-09c9-847f-d0ee-5a4b9f1429b2/196922737565_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-30",
+        "duration_sec": "401.684",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/break-the-rulez/1718298313",
+        "source_url": "https://music.apple.com/us/album/break-the-rulez/1718298313?i=1718298931&uo=4",
+        "recording_id": "apple_music:1718298931",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "AcidCombo",
+        "song": "Break the Rulez",
+        "recordingUrl": "https://music.apple.com/us/album/break-the-rulez/1718298313?i=1718298931&uo=4",
+        "recordingId": "apple_music:1718298931",
+        "provider": "apple_music",
+        "appleTrackId": "1718298931",
+        "releaseTitle": "Hitech Mafia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/81/e8/6081e8fc-6900-7296-b4b9-7a9bc112ba32/mzaf_16367214938274535707.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/break-the-rulez/1718298313",
+        "evidenceLabel": "Apple Music · Hitech Mafia",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718298313",
+        "appleArtistId": "1639303708",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/break-the-rulez/1718298313",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "AcidCombo"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:10.743Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/81/e8/6081e8fc-6900-7296-b4b9-7a9bc112ba32/mzaf_16367214938274535707.plus.aac.p.m4a",
+          "sha256": "8bcfe692984026e62995f2e379b6624d330c4010fba9bf2b4b900b6f113ed6e2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36d1462a5880919f754c5af0c505afeeef52114f1f256f1900fdd647d657feab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1947972886648954,
+          "checkedAt": "2026-12-17T20:06:10.743Z",
+          "recordingId": "apple_music:1718298931",
+          "artist": "AcidCombo",
+          "song": "Break the Rulez",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/81/e8/6081e8fc-6900-7296-b4b9-7a9bc112ba32/mzaf_16367214938274535707.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d37b300c154b3ccd9340804e48e35cc216c204de782a7ecdb4ec33b01a818cb"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Aliensynthesis",
+        "song": "Well Poisoning",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9b/4a/4e/9b4a4e0f-c7b6-a99a-006a-775984f7cb09/mzaf_13939903019070111812.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/ca/93/38ca93c7-09c9-847f-d0ee-5a4b9f1429b2/196922737565_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-30",
+        "duration_sec": "480.0",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/well-poisoning/1718298313",
+        "source_url": "https://music.apple.com/us/album/well-poisoning/1718298313?i=1718299560&uo=4",
+        "recording_id": "apple_music:1718299560",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Aliensynthesis",
+        "song": "Well Poisoning",
+        "recordingUrl": "https://music.apple.com/us/album/well-poisoning/1718298313?i=1718299560&uo=4",
+        "recordingId": "apple_music:1718299560",
+        "provider": "apple_music",
+        "appleTrackId": "1718299560",
+        "releaseTitle": "Hitech Mafia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9b/4a/4e/9b4a4e0f-c7b6-a99a-006a-775984f7cb09/mzaf_13939903019070111812.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/well-poisoning/1718298313",
+        "evidenceLabel": "Apple Music · Hitech Mafia",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718298313",
+        "appleArtistId": "1661640435",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/well-poisoning/1718298313",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aliensynthesis"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:22.971Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9b/4a/4e/9b4a4e0f-c7b6-a99a-006a-775984f7cb09/mzaf_13939903019070111812.plus.aac.p.m4a",
+          "sha256": "a4232ed85be36cf0be5dc0edc6d0ae8b360816fefd51333ed49f41a6b8aeacb2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36d1462a5880919f754c5af0c505afeeef52114f1f256f1900fdd647d657feab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1661438806626028,
+          "checkedAt": "2026-12-17T20:07:22.971Z",
+          "recordingId": "apple_music:1718299560",
+          "artist": "Aliensynthesis",
+          "song": "Well Poisoning",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9b/4a/4e/9b4a4e0f-c7b6-a99a-006a-775984f7cb09/mzaf_13939903019070111812.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9bab0141a2ac0a7b334f0dde90919eee94f23d29e98234d5f0c4391d0fa056bb"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Spiral",
+        "song": "Unstoppable",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/aa/2d/1eaa2dbd-bbdf-5428-9724-f5a3681e0a6b/mzaf_9971929908558313265.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/ca/93/38ca93c7-09c9-847f-d0ee-5a4b9f1429b2/196922737565_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-30",
+        "duration_sec": "481.143",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/unstoppable/1718298313",
+        "source_url": "https://music.apple.com/us/album/unstoppable/1718298313?i=1718299562&uo=4",
+        "recording_id": "apple_music:1718299562",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Spiral",
+        "song": "Unstoppable",
+        "recordingUrl": "https://music.apple.com/us/album/unstoppable/1718298313?i=1718299562&uo=4",
+        "recordingId": "apple_music:1718299562",
+        "provider": "apple_music",
+        "appleTrackId": "1718299562",
+        "releaseTitle": "Hitech Mafia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/aa/2d/1eaa2dbd-bbdf-5428-9724-f5a3681e0a6b/mzaf_9971929908558313265.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/unstoppable/1718298313",
+        "evidenceLabel": "Apple Music · Hitech Mafia",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718298313",
+        "appleArtistId": "41478455",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/unstoppable/1718298313",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Spiral"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:00.483Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/aa/2d/1eaa2dbd-bbdf-5428-9724-f5a3681e0a6b/mzaf_9971929908558313265.plus.aac.p.m4a",
+          "sha256": "72784534e0d6f9df0aaa3591cd94cbf6011f266f7755a60a233dbf743554d8d5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36d1462a5880919f754c5af0c505afeeef52114f1f256f1900fdd647d657feab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1474710736663796,
+          "checkedAt": "2026-12-17T20:05:00.483Z",
+          "recordingId": "apple_music:1718299562",
+          "artist": "Spiral",
+          "song": "Unstoppable",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/aa/2d/1eaa2dbd-bbdf-5428-9724-f5a3681e0a6b/mzaf_9971929908558313265.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ff6350556a9ab6a2e1337eedd1e6ac2f0f63233bc1cdac5dc570f67f0229c63b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hi_tech",
+        "artist": "Tazmanics",
+        "song": "Trance Force One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/19/40/6f1940f2-8acc-508a-7648-19b218699b80/mzaf_12955938598820532244.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/ca/93/38ca93c7-09c9-847f-d0ee-5a4b9f1429b2/196922737565_Cover.jpg/600x600bb.jpg",
+        "release_date": "2023-11-30",
+        "duration_sec": "543.717",
+        "artist_genre": "hi tech",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/trance-force-one/1718298313",
+        "source_url": "https://music.apple.com/us/album/trance-force-one/1718298313?i=1718299748&uo=4",
+        "recording_id": "apple_music:1718299748",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hi_tech",
+        "artist": "Tazmanics",
+        "song": "Trance Force One",
+        "recordingUrl": "https://music.apple.com/us/album/trance-force-one/1718298313?i=1718299748&uo=4",
+        "recordingId": "apple_music:1718299748",
+        "provider": "apple_music",
+        "appleTrackId": "1718299748",
+        "releaseTitle": "Hitech Mafia",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/19/40/6f1940f2-8acc-508a-7648-19b218699b80/mzaf_12955938598820532244.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/trance-force-one/1718298313",
+        "evidenceLabel": "Apple Music · Hitech Mafia",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1718298313",
+        "appleArtistId": "1697608436",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/trance-force-one/1718298313",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Tazmanics"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:09.737Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/19/40/6f1940f2-8acc-508a-7648-19b218699b80/mzaf_12955938598820532244.plus.aac.p.m4a",
+          "sha256": "67ac43b0401519a675924cd83609999c86343644931a172951df41476caf52df",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "36d1462a5880919f754c5af0c505afeeef52114f1f256f1900fdd647d657feab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1646271969987447,
+          "checkedAt": "2026-12-17T20:06:09.737Z",
+          "recordingId": "apple_music:1718299748",
+          "artist": "Tazmanics",
+          "song": "Trance Force One",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6f/19/40/6f1940f2-8acc-508a-7648-19b218699b80/mzaf_12955938598820532244.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9857f47394d29bb69be0eaeeec0b75acee49c99d839fd6c336c94c062331d39a"
         }
       }
     }

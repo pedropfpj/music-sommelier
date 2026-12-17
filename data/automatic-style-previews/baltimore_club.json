@@ -909,6 +909,94 @@
           "approvedInputRecordSha256": "c3eee77f37d4e60d2bd1ea190095a4d29eed92ba59848a9215303b6659e5b2b5"
         }
       }
+    },
+    {
+      "row": {
+        "style": "baltimore_club",
+        "artist": "Cise PreCise",
+        "song": "Happy Birthday",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/5c/04/65/5c046556-beda-f186-4eb0-275a58896832/mzaf_5176367468664960690.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/93/2e/ee/932eee53-df62-558b-6ae4-4f967cb953ad/638865156596.jpg/600x600bb.jpg",
+        "release_date": "2019-10-04",
+        "duration_sec": "177.789",
+        "artist_genre": "baltimore club",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/happy-birthday/1482348078",
+        "source_url": "https://music.apple.com/us/album/happy-birthday/1482348078?i=1482348299&uo=4",
+        "recording_id": "apple_music:1482348299",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "baltimore_club",
+        "artist": "Cise PreCise",
+        "song": "Happy Birthday",
+        "recordingUrl": "https://music.apple.com/us/album/happy-birthday/1482348078?i=1482348299&uo=4",
+        "recordingId": "apple_music:1482348299",
+        "provider": "apple_music",
+        "appleTrackId": "1482348299",
+        "releaseTitle": "Baltimore Club Music, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/5c/04/65/5c046556-beda-f186-4eb0-275a58896832/mzaf_5176367468664960690.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/happy-birthday/1482348078",
+        "evidenceLabel": "Apple Music · Baltimore Club Music, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1482348078",
+        "appleArtistId": "1381034779",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/happy-birthday/1482348078",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cise PreCise"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:42.170Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/5c/04/65/5c046556-beda-f186-4eb0-275a58896832/mzaf_5176367468664960690.plus.aac.p.m4a",
+          "sha256": "d4c1b71fb5641af9a5f9d7437ce76877964e090eef346cdffc62c378fd96fd0b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff51581c4d3bb7336f605c665ebb71fc54b463f80796b8793bf761b844389a81",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1684385513383915,
+          "checkedAt": "2026-12-17T20:09:42.170Z",
+          "recordingId": "apple_music:1482348299",
+          "artist": "Cise PreCise",
+          "song": "Happy Birthday",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/5c/04/65/5c046556-beda-f186-4eb0-275a58896832/mzaf_5176367468664960690.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6f938ad011fa851649f94aaabd72399ea1d38358455e0a5f444c2d2b77364152"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -923,7 +1011,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-15T00:54:36.587Z",
+  "checkedAt": "2026-12-17T20:09:42.170Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:447624520",

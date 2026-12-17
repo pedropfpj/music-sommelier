@@ -23,6 +23,7 @@ class Node {
 function context() {
   const c = createAppRuntimeTestContext();
   c.window.location.protocol = "http:";
+  Object.assign(c.window, { setTimeout, clearTimeout });
   c.window.SonicDiscoveryExperience = discovery;
   c.document.documentElement.dataset.webAudience = "true";
   c.document.createElement = tag => new Node(tag);
@@ -32,15 +33,15 @@ function context() {
   const before = c.styleEl.options.length;
   assert.equal([...c.WEB_GENRE_STYLES.keys()].some(id => c.STYLE_BPM_RULES[id]), false, "New canonical IDs must not collide with electronic styles");
   c.configureWebGenreDiscovery();
-  assert.equal(c.styleEl.options.length, before + 24);
+  assert.equal(c.styleEl.options.length, before + c.WEB_GENRE_STYLES.size);
   c.configureWebGenreDiscovery();
-  assert.equal(c.styleEl.options.length, before + 24, "Registration is idempotent");
+  assert.equal(c.styleEl.options.length, before + c.WEB_GENRE_STYLES.size, "Registration is idempotent");
   c.saveProgress = () => {};
   c.saveDynamicCatalogCache = () => {};
   return c;
 }
 const initial = context();
-assert.equal(initial.WEB_GENRE_STYLES.size, 24);
+assert.equal(initial.WEB_GENRE_STYLES.size, 36);
 assert.equal(initial.WEB_GENRE_GROUPS.length, 10);
 for (const style of initial.WEB_GENRE_STYLES.values()) {
   assert.equal(initial.musicUniverseOfStyle(style.id), style.universe);
@@ -75,6 +76,25 @@ function load(c, style) {
   c.mergeExternalDatasetRows(rows, `dataset_local_runtime_${style}`);
   c.externalDatasetImportedStyles.add(style);
   return c.catalogTracksForStyle(style).filter(track => c.reviewedCatalogRecording(track));
+}
+// Each web catalog is authoritative. A cold request validates its evidence,
+// and a warm request reuses it without also fetching a duplicate shard.
+{
+  const c = context();
+  c.AbortController = AbortController;
+  c.window.SonicCatalogRuntime = { loadCore: assert.fail, loadStyle: assert.fail };
+  let requests = 0;
+  for (const [style, payload] of payloads) {
+    c.fetch = async input => {
+      requests++;
+      assert.equal(input, c.WEB_GENRE_STYLES.get(style).catalogPath + '?v=' + c.SONIC_APP_BUILD_ID);
+      return { ok: true, json: () => clone(payload) };
+    };
+    const rows = await c.loadExternalDatasetRuntimeRows(style);
+    assert.equal(rows.length, payload.records.length);
+    assert.equal(await c.loadExternalDatasetRuntimeRows(style), rows);
+  }
+  assert.equal(requests, payloads.size);
 }
 const sequences = [];
 for (const [style, payload] of payloads) {
@@ -178,9 +198,12 @@ for (const [style, payload] of payloads) {
     artistsWithTwoOrMoreRecordings: [...depth.values()].filter(count => count >= 2).length, artistsWithThreeOrMoreRecordings: [...depth.values()].filter(count => count >= 3).length });
   for (const exclusion of ['known-artist', 'disliked-recording']) {
     const hard = context(), hardTracks = load(hard, style), target = hardTracks[0];
-    if (exclusion === 'known-artist') hard.addArtistKeysToSet(hard.knownArtistsMemory, target.artist);
-    else hard.dislikedTrackHistory = [hard.likedTrackHistoryEntry(target)];
+    // A lead artist may have a featured guest who has a solo track here.
+    // Register every credit this fixture reserves for the explicit block.
     const targetKeys = hard.reviewedCatalogArtistKeys(target);
+    if (exclusion === 'known-artist') {
+      for (const key of targetKeys) hard.knownArtistsMemory.add(key);
+    } else hard.dislikedTrackHistory = [hard.likedTrackHistoryEntry(target)];
     for (const candidate of hardTracks) {
       const isTarget = exclusion === 'known-artist' ? [...hard.reviewedCatalogArtistKeys(candidate)].some(key => targetKeys.has(key)) : hard.recommendationTrackKey(candidate) === hard.recommendationTrackKey(target);
       if (!isTarget) { hard.markRecommendationPresented(candidate); hard.currentRecommendation = candidate; }
@@ -268,7 +291,7 @@ if (["reggae", "roots_reggae", "dub"].every(style => payloads.has(style))) {
 }
 assert.equal(digest(await readFile(new URL('../app.js', import.meta.url))), appHash, 'App source must remain unchanged throughout engine acceptance');
 for (const [file, hash] of Object.entries(dataHashes)) assert.equal(digest(await readFile(new URL('../' + file, import.meta.url))), hash, 'Reviewed source must remain unchanged: ' + file);
-const summary = { passed: true, complete: skipped.length === 0 && payloads.size === 24, selectedStyles, sequences, sharedMembershipReplayCases: sharedMemberships.length * 2, combinedCatalogs: payloads.size + 1,
+const summary = { passed: true, complete: skipped.length === 0 && payloads.size === initial.WEB_GENRE_STYLES.size, selectedStyles, sequences, sharedMembershipReplayCases: sharedMemberships.length * 2, combinedCatalogs: payloads.size + 1,
   totalLongSequenceDeliveries: sequences.reduce((total, row) => total + row.recordings, 0), totalExhaustionDeliveries: sequences.reduce((total, row) => total + row.exhaustedAfter, 0), appHash, dataHashes, skipped,
   evidence: "Real reviewed catalogs and actual selector/history/replay helpers; no network or audio playback" };
 await record({ type: 'completed', ...summary });

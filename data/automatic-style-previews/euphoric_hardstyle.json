@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "euphoric_hardstyle",
-  "checkedAt": "2026-12-15T01:06:29.186Z",
+  "checkedAt": "2026-12-17T20:10:09.791Z",
   "records": [
     {
       "row": {
@@ -738,6 +738,534 @@
           "extraPlayCalls": 0,
           "receiptSha256": "08e1d886422c2fd244ba0ac9f56fe6435cef65f33a9df4501203eab63855a63c",
           "approvedInputRecordSha256": "ca36f7a41ac414fbdd41f0ce8d8812d1754603262c93b8b94d201afb374da1f9"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "D-Tune & H.U.P.D.",
+        "song": "Edge of Euphoria",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/a7/ff/07a7ff95-5e79-e896-3e81-478548ac143e/mzaf_10154433945275843061.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/09/84/c809842a-2a20-268d-9468-4e9ae21bf5bf/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-01-31",
+        "duration_sec": "217.6",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/edge-of-euphoria/1790406193",
+        "source_url": "https://music.apple.com/us/album/edge-of-euphoria/1790406193?i=1790406196&uo=4",
+        "recording_id": "apple_music:1790406196",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "D-Tune & H.U.P.D.",
+        "song": "Edge of Euphoria",
+        "recordingUrl": "https://music.apple.com/us/album/edge-of-euphoria/1790406193?i=1790406196&uo=4",
+        "recordingId": "apple_music:1790406196",
+        "provider": "apple_music",
+        "appleTrackId": "1790406196",
+        "releaseTitle": "Edge of Euphoria (Euphoric Hardstyle) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/a7/ff/07a7ff95-5e79-e896-3e81-478548ac143e/mzaf_10154433945275843061.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/edge-of-euphoria/1790406193",
+        "evidenceLabel": "Apple Music · Edge of Euphoria (Euphoric Hardstyle) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1790406193",
+        "appleArtistId": "5932625",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/edge-of-euphoria/1790406193",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "D-Tune & H.U.P.D."
+          }
+        ],
+        "checkedAt": "2026-12-17T20:10:09.791Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/a7/ff/07a7ff95-5e79-e896-3e81-478548ac143e/mzaf_10154433945275843061.plus.aac.p.m4a",
+          "sha256": "fca10098378d8c74fa61a068abad679cf6fe69dc0e86f3073be667c1df9d13e3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017687,
+            "pcmBytes": 5299216
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c2afb6b84c6dcaed86ea9c2dba22984b22d47410022e773e000a4c924a12deab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1619713700015377,
+          "checkedAt": "2026-12-17T20:10:09.791Z",
+          "recordingId": "apple_music:1790406196",
+          "artist": "D-Tune & H.U.P.D.",
+          "song": "Edge of Euphoria",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/a7/ff/07a7ff95-5e79-e896-3e81-478548ac143e/mzaf_10154433945275843061.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d93319c7d97e766c19a0b42ad38387361eb1eb1e88ed560631885fff94c6cc84"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Ragecraft",
+        "song": "Iron Will Hardstyle",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/70/81/047081bc-635a-e5d8-e591-d8b5dca109b0/mzaf_12448493220274290757.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/79/d3/3979d368-4027-971b-e8bc-68986cbb799e/199348523361_cover.jpg/600x600bb.jpg",
+        "release_date": "2025-04-09",
+        "duration_sec": "192.261",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/iron-will-hardstyle/1807833045",
+        "source_url": "https://music.apple.com/us/album/iron-will-hardstyle/1807833045?i=1807833213&uo=4",
+        "recording_id": "apple_music:1807833213",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Ragecraft",
+        "song": "Iron Will Hardstyle",
+        "recordingUrl": "https://music.apple.com/us/album/iron-will-hardstyle/1807833045?i=1807833213&uo=4",
+        "recordingId": "apple_music:1807833213",
+        "provider": "apple_music",
+        "appleTrackId": "1807833213",
+        "releaseTitle": "Euphoric Hardstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/70/81/047081bc-635a-e5d8-e591-d8b5dca109b0/mzaf_12448493220274290757.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/iron-will-hardstyle/1807833045",
+        "evidenceLabel": "Apple Music · Euphoric Hardstyle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1807833045",
+        "appleArtistId": "1763000834",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/iron-will-hardstyle/1807833045",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ragecraft"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:06.406Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/70/81/047081bc-635a-e5d8-e591-d8b5dca109b0/mzaf_12448493220274290757.plus.aac.p.m4a",
+          "sha256": "506402ba86c32930e64b9e1cfe69d8594620f70a56ce1b1f965095a7d398c358",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f53bd6abc44f06c919c16d0db4f20186174b3ea51bc595497fcdff195d6af95d",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1291993703353738,
+          "checkedAt": "2026-12-17T20:09:06.406Z",
+          "recordingId": "apple_music:1807833213",
+          "artist": "Ragecraft",
+          "song": "Iron Will Hardstyle",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/70/81/047081bc-635a-e5d8-e591-d8b5dca109b0/mzaf_12448493220274290757.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "3058b8c982e5beeffb08b3611910d945ac3e38f098abb35684661e8af8ae4d65"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Rage Sauce",
+        "song": "Voltage Rush Hardstyle Music",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/7b/91/e97b91cd-2c53-c3e2-b39e-5febc56a153f/mzaf_14601404139234014737.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/47/86/8d47865a-1584-efc0-69f1-539f2a7fe737/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-04-17",
+        "duration_sec": "144.08",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/voltage-rush-hardstyle-music/1809501501",
+        "source_url": "https://music.apple.com/us/album/voltage-rush-hardstyle-music/1809501501?i=1809501518&uo=4",
+        "recording_id": "apple_music:1809501518",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Rage Sauce",
+        "song": "Voltage Rush Hardstyle Music",
+        "recordingUrl": "https://music.apple.com/us/album/voltage-rush-hardstyle-music/1809501501?i=1809501518&uo=4",
+        "recordingId": "apple_music:1809501518",
+        "provider": "apple_music",
+        "appleTrackId": "1809501518",
+        "releaseTitle": "Euphoric Hardstyle",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/7b/91/e97b91cd-2c53-c3e2-b39e-5febc56a153f/mzaf_14601404139234014737.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/voltage-rush-hardstyle-music/1809501501",
+        "evidenceLabel": "Apple Music · Euphoric Hardstyle",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1809501501",
+        "appleArtistId": "1762735634",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/voltage-rush-hardstyle-music/1809501501",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rage Sauce"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:15.267Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/7b/91/e97b91cd-2c53-c3e2-b39e-5febc56a153f/mzaf_14601404139234014737.plus.aac.p.m4a",
+          "sha256": "0f5e781839c5e5ed5713cb8decd240dd344ebb2a2d5aa4db850ad0376549a60f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f734713ec4f918763832a7de6b44d51a4101b3365c1743dab7cfd8c608dd18c5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2071938406623466,
+          "checkedAt": "2026-12-17T20:09:15.267Z",
+          "recordingId": "apple_music:1809501518",
+          "artist": "Rage Sauce",
+          "song": "Voltage Rush Hardstyle Music",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/7b/91/e97b91cd-2c53-c3e2-b39e-5febc56a153f/mzaf_14601404139234014737.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a6778fbb988eb454a102faed7d0dccbdc01e6923eb7be2d634d0b1c1156a0194"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "EDM METAVERSE",
+        "song": "Dreamers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/34/c5/2734c533-9225-4804-61e2-781c78be1527/mzaf_6768342370777409009.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/d4/57/09d4579b-923a-5767-2d07-146cbc272746/7300346426773.jpg/600x600bb.jpg",
+        "release_date": "2025-10-07",
+        "duration_sec": "152.72",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/dreamers/1844612202",
+        "source_url": "https://music.apple.com/us/album/dreamers/1844612202?i=1844612208&uo=4",
+        "recording_id": "apple_music:1844612208",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "EDM METAVERSE",
+        "song": "Dreamers",
+        "recordingUrl": "https://music.apple.com/us/album/dreamers/1844612202?i=1844612208&uo=4",
+        "recordingId": "apple_music:1844612208",
+        "provider": "apple_music",
+        "appleTrackId": "1844612208",
+        "releaseTitle": "EUPHORIC HARDSTYLE",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/34/c5/2734c533-9225-4804-61e2-781c78be1527/mzaf_6768342370777409009.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/dreamers/1844612202",
+        "evidenceLabel": "Apple Music · EUPHORIC HARDSTYLE",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844612202",
+        "appleArtistId": "1836396756",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/dreamers/1844612202",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "EDM METAVERSE"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:43.806Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/34/c5/2734c533-9225-4804-61e2-781c78be1527/mzaf_6768342370777409009.plus.aac.p.m4a",
+          "sha256": "93a4dafa16e9902a535f6cf1115219d79757df2d8b9212ba20d7ed9bf5af2f04",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf13a9cc582713aa7e94cb1e2465a3ac20fbf3f50f3a1be6be682e232bc1d90c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.19317825932835,
+          "checkedAt": "2026-12-17T20:09:43.806Z",
+          "recordingId": "apple_music:1844612208",
+          "artist": "EDM METAVERSE",
+          "song": "Dreamers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/34/c5/2734c533-9225-4804-61e2-781c78be1527/mzaf_6768342370777409009.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1112a490cb1dfacc75172c298ce27d7c67f3a2cac1db03bb06ba0686e1098a59"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "Nikol Echo",
+        "song": "Nummer Eins (Euphoric Hardstyle)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/3c/3e/443c3e86-ccd1-1cc0-02f9-0bc977baf9e2/mzaf_1776954165015242563.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/b8/b2/5eb8b250-269b-2a4e-0bfc-748ee5691ada/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-07-09",
+        "duration_sec": "279.6",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/nummer-eins-euphoric-hardstyle/6789404025",
+        "source_url": "https://music.apple.com/us/album/nummer-eins-euphoric-hardstyle/6789404025?i=6789404026&uo=4",
+        "recording_id": "apple_music:6789404026",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "Nikol Echo",
+        "song": "Nummer Eins (Euphoric Hardstyle)",
+        "recordingUrl": "https://music.apple.com/us/album/nummer-eins-euphoric-hardstyle/6789404025?i=6789404026&uo=4",
+        "recordingId": "apple_music:6789404026",
+        "provider": "apple_music",
+        "appleTrackId": "6789404026",
+        "releaseTitle": "Nummer Eins (Euphoric Hardstyle) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/3c/3e/443c3e86-ccd1-1cc0-02f9-0bc977baf9e2/mzaf_1776954165015242563.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/nummer-eins-euphoric-hardstyle/6789404025",
+        "evidenceLabel": "Apple Music · Nummer Eins (Euphoric Hardstyle) - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6789404025",
+        "appleArtistId": "1878508260",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/nummer-eins-euphoric-hardstyle/6789404025",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nikol Echo"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:20.784Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/3c/3e/443c3e86-ccd1-1cc0-02f9-0bc977baf9e2/mzaf_1776954165015242563.plus.aac.p.m4a",
+          "sha256": "8b0371422abc1221341a6f817beeb83d2dec6e2ee77f66a93454ba8b1ba07008",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "160212901a86f9d780c581f418aa403ee50b41b6b56be9022c2898028a6ec605",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1738590346724047,
+          "checkedAt": "2026-12-17T20:09:20.784Z",
+          "recordingId": "apple_music:6789404026",
+          "artist": "Nikol Echo",
+          "song": "Nummer Eins (Euphoric Hardstyle)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/3c/3e/443c3e86-ccd1-1cc0-02f9-0bc977baf9e2/mzaf_1776954165015242563.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9e4aaaba1a2c65bb53d47e5a8ec497d6e0e0077fe7e45d7b7db00f0e7ce753cf"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "euphoric_hardstyle",
+        "artist": "LUNEVYRON",
+        "song": "One Last Dream",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/6b/d1/586bd1a2-316d-9050-6a5d-8251eb8dd595/mzaf_421013581158318738.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/e8/9d/53e89d67-2aa4-6a79-d635-07c0353b868f/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-11-03",
+        "duration_sec": "179.605",
+        "artist_genre": "euphoric hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/one-last-dream/6831245795",
+        "source_url": "https://music.apple.com/us/album/one-last-dream/6831245795?i=6831245796&uo=4",
+        "recording_id": "apple_music:6831245796",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "euphoric_hardstyle",
+        "artist": "LUNEVYRON",
+        "song": "One Last Dream",
+        "recordingUrl": "https://music.apple.com/us/album/one-last-dream/6831245795?i=6831245796&uo=4",
+        "recordingId": "apple_music:6831245796",
+        "provider": "apple_music",
+        "appleTrackId": "6831245796",
+        "releaseTitle": "Euphoric Hardstyle - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/6b/d1/586bd1a2-316d-9050-6a5d-8251eb8dd595/mzaf_421013581158318738.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/one-last-dream/6831245795",
+        "evidenceLabel": "Apple Music · Euphoric Hardstyle - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6831245795",
+        "appleArtistId": "6828614633",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/one-last-dream/6831245795",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "LUNEVYRON"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:04.608Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/6b/d1/586bd1a2-316d-9050-6a5d-8251eb8dd595/mzaf_421013581158318738.plus.aac.p.m4a",
+          "sha256": "3f1a3de42bf44ae5b2b16d648c627bdc074c3422cf74dcd7070bf4adfba88fcd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c00e3a3380868b0711e90090c4146a85f7e1461899cb768191bdc5dcc76498e8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1314553746657077,
+          "checkedAt": "2026-12-17T20:09:04.608Z",
+          "recordingId": "apple_music:6831245796",
+          "artist": "LUNEVYRON",
+          "song": "One Last Dream",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/6b/d1/586bd1a2-316d-9050-6a5d-8251eb8dd595/mzaf_421013581158318738.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2476cc4ac9a35a3a2293e72f32d79e59192f49bbd94dffcc93fb93589a118810"
         }
       }
     }

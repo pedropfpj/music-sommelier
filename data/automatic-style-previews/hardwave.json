@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardwave",
-  "checkedAt": "2026-12-15T00:56:22.452Z",
+  "checkedAt": "2026-12-17T20:07:11.354Z",
   "records": [
     {
       "row": {
@@ -1110,6 +1110,710 @@
           "extraPlayCalls": 0,
           "receiptSha256": "65c3c16b5bc484a9f0b6f1ff5d06fe1b7554e5f98f601b37de5ab5fe7ad0b89d",
           "approvedInputRecordSha256": "11d191addefb7af70701d26f9af56b5ddf20395c6071e5bcb876f03fb787f55b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Jack Instinct",
+        "song": "Gtr",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7c/17/51/7c1751ad-6290-d47f-d52f-87ffc737a697/mzaf_16095967715128866492.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/fe/98/2cfe98ed-d494-2cc7-1dd6-346e3d9800aa/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-02",
+        "duration_sec": "187.231",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gtr/1713243167",
+        "source_url": "https://music.apple.com/us/album/gtr/1713243167?i=1713243182&uo=4",
+        "recording_id": "apple_music:1713243182",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Jack Instinct",
+        "song": "Gtr",
+        "recordingUrl": "https://music.apple.com/us/album/gtr/1713243167?i=1713243182&uo=4",
+        "recordingId": "apple_music:1713243182",
+        "provider": "apple_music",
+        "appleTrackId": "1713243182",
+        "releaseTitle": "Hardwave: Chapter 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7c/17/51/7c1751ad-6290-d47f-d52f-87ffc737a697/mzaf_16095967715128866492.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gtr/1713243167",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 4",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713243167",
+        "appleArtistId": "1494660085",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/gtr/1713243167",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jack Instinct"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:11.354Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7c/17/51/7c1751ad-6290-d47f-d52f-87ffc737a697/mzaf_16095967715128866492.plus.aac.p.m4a",
+          "sha256": "73fa54abbd66a49acdb27cdd09d7d9065904d4c6994c03228fad55302b83c9bc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f55ee537b2e220982fe4e6f4bfad8f7ed33120627fd61135dcefb6c4926377c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.171387371999318,
+          "checkedAt": "2026-12-17T20:07:11.354Z",
+          "recordingId": "apple_music:1713243182",
+          "artist": "Jack Instinct",
+          "song": "Gtr",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7c/17/51/7c1751ad-6290-d47f-d52f-87ffc737a697/mzaf_16095967715128866492.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2b43ee7733df332290e22cb158f105d66a68135ac027802a46def168bf9ca682"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Forget",
+        "song": "Rise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/0e/ff/1e0efffe-fb04-0e7e-43d7-40c45f560275/mzaf_9943551682730378699.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2c/fe/98/2cfe98ed-d494-2cc7-1dd6-346e3d9800aa/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-02",
+        "duration_sec": "282.819",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/rise/1713243167",
+        "source_url": "https://music.apple.com/us/album/rise/1713243167?i=1713243189&uo=4",
+        "recording_id": "apple_music:1713243189",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Forget",
+        "song": "Rise",
+        "recordingUrl": "https://music.apple.com/us/album/rise/1713243167?i=1713243189&uo=4",
+        "recordingId": "apple_music:1713243189",
+        "provider": "apple_music",
+        "appleTrackId": "1713243189",
+        "releaseTitle": "Hardwave: Chapter 4",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/0e/ff/1e0efffe-fb04-0e7e-43d7-40c45f560275/mzaf_9943551682730378699.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/rise/1713243167",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 4",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713243167",
+        "appleArtistId": "447366699",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/rise/1713243167",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Forget"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:01.446Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/0e/ff/1e0efffe-fb04-0e7e-43d7-40c45f560275/mzaf_9943551682730378699.plus.aac.p.m4a",
+          "sha256": "d49b9d1130e96a77df2db1b03803ce884bfa94e9636502809bf1c911f9bbcb89",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f55ee537b2e220982fe4e6f4bfad8f7ed33120627fd61135dcefb6c4926377c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1316967876654815,
+          "checkedAt": "2026-12-17T20:05:01.446Z",
+          "recordingId": "apple_music:1713243189",
+          "artist": "Forget",
+          "song": "Rise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1e/0e/ff/1e0efffe-fb04-0e7e-43d7-40c45f560275/mzaf_9943551682730378699.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ad83340a733e70380d863f22e9de0fa3cdc9699b25161f9723a7df7d0982c2b5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Sbu",
+        "song": "Exo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9d/fa/2e/9dfa2e28-48e1-873c-3b13-13fba3ffd146/mzaf_4993756935669752337.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3d/90/51/3d9051be-4c68-747c-cd09-2852f71a6b16/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-11-16",
+        "duration_sec": "248.475",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/exo/1713753535",
+        "source_url": "https://music.apple.com/us/album/exo/1713753535?i=1713753538&uo=4",
+        "recording_id": "apple_music:1713753538",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Sbu",
+        "song": "Exo",
+        "recordingUrl": "https://music.apple.com/us/album/exo/1713753535?i=1713753538&uo=4",
+        "recordingId": "apple_music:1713753538",
+        "provider": "apple_music",
+        "appleTrackId": "1713753538",
+        "releaseTitle": "Hardwave: Chapter 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9d/fa/2e/9dfa2e28-48e1-873c-3b13-13fba3ffd146/mzaf_4993756935669752337.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/exo/1713753535",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713753535",
+        "appleArtistId": "1451715351",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/exo/1713753535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sbu"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:25.762Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9d/fa/2e/9dfa2e28-48e1-873c-3b13-13fba3ffd146/mzaf_4993756935669752337.plus.aac.p.m4a",
+          "sha256": "fc40e60022987a9440c97c866074d8862155404d61ae358e48199e950684637c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fff2ea4c621a60708603a4768ef0ab22805ea0f6147a6c7f5db1a0e50749eef2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1024157710012106,
+          "checkedAt": "2026-12-17T20:04:25.762Z",
+          "recordingId": "apple_music:1713753538",
+          "artist": "Sbu",
+          "song": "Exo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9d/fa/2e/9dfa2e28-48e1-873c-3b13-13fba3ffd146/mzaf_4993756935669752337.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "c01f9ee3f982c0a19a1d2259ac75fda4ef12b188ee545a69965aece7b4486006"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Landechoe",
+        "song": "Xvil",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/78/a4/74/78a4740d-5f69-1fe1-7f2e-63f6458dd01c/mzaf_1276283712613040089.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3d/90/51/3d9051be-4c68-747c-cd09-2852f71a6b16/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-11-16",
+        "duration_sec": "178.286",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/xvil/1713753535",
+        "source_url": "https://music.apple.com/us/album/xvil/1713753535?i=1713753552&uo=4",
+        "recording_id": "apple_music:1713753552",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Landechoe",
+        "song": "Xvil",
+        "recordingUrl": "https://music.apple.com/us/album/xvil/1713753535?i=1713753552&uo=4",
+        "recordingId": "apple_music:1713753552",
+        "provider": "apple_music",
+        "appleTrackId": "1713753552",
+        "releaseTitle": "Hardwave: Chapter 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/78/a4/74/78a4740d-5f69-1fe1-7f2e-63f6458dd01c/mzaf_1276283712613040089.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/xvil/1713753535",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713753535",
+        "appleArtistId": "1475888168",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/xvil/1713753535",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Landechoe"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:17.311Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/78/a4/74/78a4740d-5f69-1fe1-7f2e-63f6458dd01c/mzaf_1276283712613040089.plus.aac.p.m4a",
+          "sha256": "b85d83779e13531a5b4f0879650ef9b0869dd63eaad1bcfec925837cb6e328cc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fff2ea4c621a60708603a4768ef0ab22805ea0f6147a6c7f5db1a0e50749eef2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.147439538667358,
+          "checkedAt": "2026-12-17T20:06:17.311Z",
+          "recordingId": "apple_music:1713753552",
+          "artist": "Landechoe",
+          "song": "Xvil",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/78/a4/74/78a4740d-5f69-1fe1-7f2e-63f6458dd01c/mzaf_1276283712613040089.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4ec5c1c0c0586f03db7ccc197023cfe6c72069674881c5968246ad75ec66c402"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Another Kid",
+        "song": "Pain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/0e/a3/350ea36b-f80a-c416-daa3-6c80eed42655/mzaf_1232176282081394108.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/69/3d/19/693d19ab-dc75-5b59-a268-40764832cc13/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-08-19",
+        "duration_sec": "188.042",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/pain/1713754448",
+        "source_url": "https://music.apple.com/us/album/pain/1713754448?i=1713754735&uo=4",
+        "recording_id": "apple_music:1713754735",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Another Kid",
+        "song": "Pain",
+        "recordingUrl": "https://music.apple.com/us/album/pain/1713754448?i=1713754735&uo=4",
+        "recordingId": "apple_music:1713754735",
+        "provider": "apple_music",
+        "appleTrackId": "1713754735",
+        "releaseTitle": "Hardwave: Chapter 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/0e/a3/350ea36b-f80a-c416-daa3-6c80eed42655/mzaf_1232176282081394108.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/pain/1713754448",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713754448",
+        "appleArtistId": "1465137157",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/pain/1713754448",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Another Kid"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:41.143Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/0e/a3/350ea36b-f80a-c416-daa3-6c80eed42655/mzaf_1232176282081394108.plus.aac.p.m4a",
+          "sha256": "a32c4fc6ed23339bbdb4ee0ad86ce55d2e96e2f8138c1426a9d33d88ace4cc1d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b4c0bfbdf8e10470b5ebe70ba5fdc01212331c0739fb8018d215c6bbefa53bfa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1751844723383074,
+          "checkedAt": "2026-12-17T20:06:41.143Z",
+          "recordingId": "apple_music:1713754735",
+          "artist": "Another Kid",
+          "song": "Pain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/0e/a3/350ea36b-f80a-c416-daa3-6c80eed42655/mzaf_1232176282081394108.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1737e4af4fc6b8076569f3b66a2f72875d977f0df1138dbf9b0ae2bc70cba128"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "mikoshi",
+        "song": "Hyperwave",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/67/d9/ec/67d9ec5f-e2f9-d5e0-5a10-6bff10cf16fd/mzaf_15459081237846216277.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/25/27/b925275d-3ce3-d6a2-33fb-cf25859f6e4b/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-12",
+        "duration_sec": "252.8",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/hyperwave/1713806759",
+        "source_url": "https://music.apple.com/us/album/hyperwave/1713806759?i=1713806938&uo=4",
+        "recording_id": "apple_music:1713806938",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "mikoshi",
+        "song": "Hyperwave",
+        "recordingUrl": "https://music.apple.com/us/album/hyperwave/1713806759?i=1713806938&uo=4",
+        "recordingId": "apple_music:1713806938",
+        "provider": "apple_music",
+        "appleTrackId": "1713806938",
+        "releaseTitle": "Hardwave: Chapter 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/67/d9/ec/67d9ec5f-e2f9-d5e0-5a10-6bff10cf16fd/mzaf_15459081237846216277.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/hyperwave/1713806759",
+        "evidenceLabel": "Apple Music release: Hardwave: Chapter 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713806759",
+        "appleArtistId": "1458446613",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/hyperwave/1713806759",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "mikoshi"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:16.283Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/67/d9/ec/67d9ec5f-e2f9-d5e0-5a10-6bff10cf16fd/mzaf_15459081237846216277.plus.aac.p.m4a",
+          "sha256": "51c708e6498504b44ce24f59ab3446bcbbf48722125e1f8c42c478beb244e04c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c09a7f68e1d05876c9a12d25112c3a5bc7a844fce3e3c023802a389c33acc271",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.124393588666318,
+          "checkedAt": "2026-12-17T20:05:16.283Z",
+          "recordingId": "apple_music:1713806938",
+          "artist": "mikoshi",
+          "song": "Hyperwave",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/67/d9/ec/67d9ec5f-e2f9-d5e0-5a10-6bff10cf16fd/mzaf_15459081237846216277.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d820958df23d16144056326725f9df69e8b653a71dfb4a13ed403aa8d907383b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Rou Jinu",
+        "song": "Joi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/62/46/d8/6246d8dc-91c0-6102-44dc-b09f09da7db8/mzaf_16992396400992960824.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/25/27/b925275d-3ce3-d6a2-33fb-cf25859f6e4b/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-03-12",
+        "duration_sec": "206.25",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/joi/1713806759",
+        "source_url": "https://music.apple.com/us/album/joi/1713806759?i=1713806939&uo=4",
+        "recording_id": "apple_music:1713806939",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Rou Jinu",
+        "song": "Joi",
+        "recordingUrl": "https://music.apple.com/us/album/joi/1713806759?i=1713806939&uo=4",
+        "recordingId": "apple_music:1713806939",
+        "provider": "apple_music",
+        "appleTrackId": "1713806939",
+        "releaseTitle": "Hardwave: Chapter 3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/62/46/d8/6246d8dc-91c0-6102-44dc-b09f09da7db8/mzaf_16992396400992960824.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/joi/1713806759",
+        "evidenceLabel": "Apple Music · Hardwave: Chapter 3",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713806759",
+        "appleArtistId": "1539597828",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/joi/1713806759",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rou Jinu"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:50.768Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/62/46/d8/6246d8dc-91c0-6102-44dc-b09f09da7db8/mzaf_16992396400992960824.plus.aac.p.m4a",
+          "sha256": "cef277195e8873f4c7b6456e9e933093660c4af34a52af51d23ff8ceeef911e3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c09a7f68e1d05876c9a12d25112c3a5bc7a844fce3e3c023802a389c33acc271",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159438610327285,
+          "checkedAt": "2026-12-17T20:05:50.768Z",
+          "recordingId": "apple_music:1713806939",
+          "artist": "Rou Jinu",
+          "song": "Joi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/62/46/d8/6246d8dc-91c0-6102-44dc-b09f09da7db8/mzaf_16992396400992960824.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5b0739e88a3cd3fd36122eb6b37d6273c311752a4f4126841c9729fe962a33fd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardwave",
+        "artist": "Øneheart",
+        "song": "Need to Wait",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/87/10/238710fc-4bb3-8b32-d1da-97cd98cd2910/mzaf_11822872543151296144.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/50/10/63/50106359-7c7c-cf84-eb2f-db0bfef85d8d/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-12-03",
+        "duration_sec": "198.44",
+        "artist_genre": "hardwave",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/need-to-wait/1713945315",
+        "source_url": "https://music.apple.com/us/album/need-to-wait/1713945315?i=1713945440&uo=4",
+        "recording_id": "apple_music:1713945440",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardwave",
+        "artist": "Øneheart",
+        "song": "Need to Wait",
+        "recordingUrl": "https://music.apple.com/us/album/need-to-wait/1713945315?i=1713945440&uo=4",
+        "recordingId": "apple_music:1713945440",
+        "provider": "apple_music",
+        "appleTrackId": "1713945440",
+        "releaseTitle": "Hardwave Chapter 5",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/87/10/238710fc-4bb3-8b32-d1da-97cd98cd2910/mzaf_11822872543151296144.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/need-to-wait/1713945315",
+        "evidenceLabel": "Apple Music release: Hardwave Chapter 5",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1713945315",
+        "appleArtistId": "1511525726",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/need-to-wait/1713945315",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Øneheart"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:49.307Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/87/10/238710fc-4bb3-8b32-d1da-97cd98cd2910/mzaf_11822872543151296144.plus.aac.p.m4a",
+          "sha256": "8780f7f1b1e7f40eaa94241570961a5da67986a703854e3bf88db308f50bcfb9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "22200fb2b6f7405ad181bb712bb80c53f34fcfca550951aa367a5e94318a98aa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1517976466622706,
+          "checkedAt": "2026-12-17T20:05:49.307Z",
+          "recordingId": "apple_music:1713945440",
+          "artist": "Øneheart",
+          "song": "Need to Wait",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/23/87/10/238710fc-4bb3-8b32-d1da-97cd98cd2910/mzaf_11822872543151296144.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "05549e94b4eaeb66e94093a1ffe49abcfe2261c55357f231e551022538aa218f"
         }
       }
     }

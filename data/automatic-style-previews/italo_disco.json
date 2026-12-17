@@ -903,12 +903,628 @@
           "approvedInputRecordSha256": "b870163b2129f89c036de207e213dafc049e630e04d392cb7bce6bbbbd186e39"
         }
       }
+    },
+    {
+      "row": {
+        "style": "italo_disco",
+        "artist": "Miko Mission",
+        "song": "Two for Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/21/46/e4214669-fd85-026e-cd2f-22adf9a7a5c1/mzaf_13706030097073638668.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/06/85/92/068592e9-133a-4ab1-cb85-9276a25f8d3a/cover.jpg/600x600bb.jpg",
+        "release_date": "1984-01-01",
+        "duration_sec": "321.32",
+        "artist_genre": "italo disco",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "source_url": "https://music.apple.com/us/album/two-for-love/1076330168?i=1076330531&uo=4",
+        "recording_id": "apple_music:1076330531",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "italo_disco",
+        "artist": "Miko Mission",
+        "song": "Two for Love",
+        "recordingUrl": "https://music.apple.com/us/album/two-for-love/1076330168?i=1076330531&uo=4",
+        "recordingId": "apple_music:1076330531",
+        "provider": "apple_music",
+        "appleTrackId": "1076330531",
+        "releaseTitle": "Two for Love - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/21/46/e4214669-fd85-026e-cd2f-22adf9a7a5c1/mzaf_13706030097073638668.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "evidenceLabel": "Italo Disco Essentials - Playlist - Apple Music · Two for Love",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1076330168",
+        "appleArtistId": "81898075",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/two-for-love/1076330168",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Miko Mission"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:57.491Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/21/46/e4214669-fd85-026e-cd2f-22adf9a7a5c1/mzaf_13706030097073638668.plus.aac.p.m4a",
+          "sha256": "342ec2378db7355622e8f5f14fb8e99e8bbc2bfb75c2ff39671d37411ba55b7c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "00a36f85651d376fa995f8fc3701fc84711f2d2f82c0f0fbdcac0502e8b38eb9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1913200873337964,
+          "checkedAt": "2026-12-17T20:06:57.491Z",
+          "recordingId": "apple_music:1076330531",
+          "artist": "Miko Mission",
+          "song": "Two for Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/21/46/e4214669-fd85-026e-cd2f-22adf9a7a5c1/mzaf_13706030097073638668.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5363619bcfaa3b95eae9ddc7f0265c2f31b45bba4b44c9b0742246a6c1f43c73"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "italo_disco",
+        "artist": "Cerrone",
+        "song": "Hooked on You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/15/5b/76155b3e-4b1e-ec0f-de5d-17291d5a9a45/mzaf_13759261295087434365.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/71/e9/7571e9ff-1496-f59e-08f7-b3f20dfd0beb/5060766761855_cover.jpg/600x600bb.jpg",
+        "release_date": "1981-01-01",
+        "duration_sec": "357.0",
+        "artist_genre": "italo disco",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "source_url": "https://music.apple.com/us/album/hooked-on-you/1522273761?i=1522273762&uo=4",
+        "recording_id": "apple_music:1522273762",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "italo_disco",
+        "artist": "Cerrone",
+        "song": "Hooked on You",
+        "recordingUrl": "https://music.apple.com/us/album/hooked-on-you/1522273761?i=1522273762&uo=4",
+        "recordingId": "apple_music:1522273762",
+        "provider": "apple_music",
+        "appleTrackId": "1522273762",
+        "releaseTitle": "VII - You Are the One",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/15/5b/76155b3e-4b1e-ec0f-de5d-17291d5a9a45/mzaf_13759261295087434365.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "evidenceLabel": "Italo Disco Essentials - Playlist - Apple Music · Hooked on You",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1522273761",
+        "appleArtistId": "1729086",
+        "applePrimaryGenre": "Disco",
+        "metadataUrl": "https://music.apple.com/us/album/hooked-on-you/1522273761",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Cerrone"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:28.514Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/15/5b/76155b3e-4b1e-ec0f-de5d-17291d5a9a45/mzaf_13759261295087434365.plus.aac.p.m4a",
+          "sha256": "9de648d563bb783c26aaab4127bd36f1a83f858d2c408188565c8f7d38f21d0b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "6285950572d24beabd118dd8fa610d98718a0d3c0b47eff5184fd5adbb6cca6a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.152280941337513,
+          "checkedAt": "2026-12-17T20:05:28.514Z",
+          "recordingId": "apple_music:1522273762",
+          "artist": "Cerrone",
+          "song": "Hooked on You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/15/5b/76155b3e-4b1e-ec0f-de5d-17291d5a9a45/mzaf_13759261295087434365.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "84cccb0bcda691dd691255d3c7539b38e60e3be2996d5f01d642bd24bdfc37ed"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "italo_disco",
+        "artist": "Gino Soccio",
+        "song": "It's Alright",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/e4/f5/b9e4f5a3-b179-ddaa-a5fe-c1b5673cd34e/mzaf_11243164465889469139.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/78/65/9c786579-4391-53b5-e905-3a43590b4abe/603497983254.jpg/600x600bb.jpg",
+        "release_date": "1982-01-01",
+        "duration_sec": "457.96",
+        "artist_genre": "italo disco",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "source_url": "https://music.apple.com/us/album/its-alright/281162717?i=281162731&uo=4",
+        "recording_id": "apple_music:281162731",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "italo_disco",
+        "artist": "Gino Soccio",
+        "song": "It's Alright",
+        "recordingUrl": "https://music.apple.com/us/album/its-alright/281162717?i=281162731&uo=4",
+        "recordingId": "apple_music:281162731",
+        "provider": "apple_music",
+        "appleTrackId": "281162731",
+        "releaseTitle": "Face to Face",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/e4/f5/b9e4f5a3-b179-ddaa-a5fe-c1b5673cd34e/mzaf_11243164465889469139.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "evidenceLabel": "Italo Disco Essentials - Playlist - Apple Music · It's Alright",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281162717",
+        "appleArtistId": "207946575",
+        "applePrimaryGenre": "R&B/Soul",
+        "metadataUrl": "https://music.apple.com/us/album/its-alright/281162717",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gino Soccio"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:36.474Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/e4/f5/b9e4f5a3-b179-ddaa-a5fe-c1b5673cd34e/mzaf_11243164465889469139.plus.aac.p.m4a",
+          "sha256": "c8f28aab661465af4bfa892957d7cdc7f08eebe0c80c8b701c739c3dd5d88704",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.003537,
+            "pcmBytes": 5296720
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c9c99722e2dff4fbb39e87799d57376d4300ac9ac493baadc6bf77f39c257d17",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.177456901002008,
+          "checkedAt": "2026-12-17T20:06:36.474Z",
+          "recordingId": "apple_music:281162731",
+          "artist": "Gino Soccio",
+          "song": "It's Alright",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/e4/f5/b9e4f5a3-b179-ddaa-a5fe-c1b5673cd34e/mzaf_11243164465889469139.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "99d198f70dac159c22a89fe00c0ec31e67e28a3491b8913e931410654c12e497"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "italo_disco",
+        "artist": "Den Harrow",
+        "song": "Bad Boy",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/d0/75/84d0754a-c3ea-afd1-1216-12de25ec77fa/mzaf_14101236874756742197.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d7/c7/7d/d7c77d54-5a51-090a-43d4-96a2ad46c7cd/mzi.ibrpsliz.jpg/600x600bb.jpg",
+        "release_date": "2008-12-01",
+        "duration_sec": "287.073",
+        "artist_genre": "italo disco",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "source_url": "https://music.apple.com/us/album/bad-boy/299905278?i=299905360&uo=4",
+        "recording_id": "apple_music:299905360",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "italo_disco",
+        "artist": "Den Harrow",
+        "song": "Bad Boy",
+        "recordingUrl": "https://music.apple.com/us/album/bad-boy/299905278?i=299905360&uo=4",
+        "recordingId": "apple_music:299905360",
+        "provider": "apple_music",
+        "appleTrackId": "299905360",
+        "releaseTitle": "Den Harrow: 1982 - 2009 - The Legend",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/d0/75/84d0754a-c3ea-afd1-1216-12de25ec77fa/mzaf_14101236874756742197.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "evidenceLabel": "Italo Disco Essentials - Playlist - Apple Music · Bad Boy",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "299905278",
+        "appleArtistId": "152176237",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/bad-boy/299905278",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Den Harrow"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:24.094Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/d0/75/84d0754a-c3ea-afd1-1216-12de25ec77fa/mzaf_14101236874756742197.plus.aac.p.m4a",
+          "sha256": "03dba41325aed3044ba3c1761ef71313847ac851262447a1bc3f0dd867b658a5",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.006893,
+            "pcmBytes": 5297312
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "1bc5ad5081fd4c5e77789a0ff37d1360a1e005bbb3d9cd17e01fa8fdc528f7b2",
+          "width": 596,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.154171069336941,
+          "checkedAt": "2026-12-17T20:06:24.094Z",
+          "recordingId": "apple_music:299905360",
+          "artist": "Den Harrow",
+          "song": "Bad Boy",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/d0/75/84d0754a-c3ea-afd1-1216-12de25ec77fa/mzaf_14101236874756742197.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "60803c83c6a6f36212016ffce0dab791de92f17e404964ca0309e86595c035e1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "italo_disco",
+        "artist": "Eddy Huntington",
+        "song": "Up & Down",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/82/99/9e8299db-70b4-03c0-3e99-44fae2f96322/mzaf_5562498739237241061.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2e/bd/d1/2ebdd197-5187-6487-64d0-b4cbb5ead9dd/dj.xpogfbgn.tif/600x600bb.jpg",
+        "release_date": "2010-04-30",
+        "duration_sec": "210.629",
+        "artist_genre": "italo disco",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "source_url": "https://music.apple.com/us/album/up-down/370459108?i=370459379&uo=4",
+        "recording_id": "apple_music:370459379",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "italo_disco",
+        "artist": "Eddy Huntington",
+        "song": "Up & Down",
+        "recordingUrl": "https://music.apple.com/us/album/up-down/370459108?i=370459379&uo=4",
+        "recordingId": "apple_music:370459379",
+        "provider": "apple_music",
+        "appleTrackId": "370459379",
+        "releaseTitle": "U.S.S.R.",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/82/99/9e8299db-70b4-03c0-3e99-44fae2f96322/mzaf_5562498739237241061.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "evidenceLabel": "Italo Disco Essentials - Playlist - Apple Music · Up & Down",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "370459108",
+        "appleArtistId": "122156773",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/up-down/370459108",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Eddy Huntington"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:28.358Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/82/99/9e8299db-70b4-03c0-3e99-44fae2f96322/mzaf_5562498739237241061.plus.aac.p.m4a",
+          "sha256": "729912967743298c2c62dabe3011292667474e18e1e68beb7775ce5e04a7aca3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b95b6454793cac84373ffed53ec0beae49c177f2a52c0091e16173ab25e4acc0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1831747710048326,
+          "checkedAt": "2026-12-17T20:07:28.358Z",
+          "recordingId": "apple_music:370459379",
+          "artist": "Eddy Huntington",
+          "song": "Up & Down",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/82/99/9e8299db-70b4-03c0-3e99-44fae2f96322/mzaf_5562498739237241061.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ae53ee2a6cb63214b0388814a57406c7607b7e2ca6b8708ebd67539ca001ba25"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "italo_disco",
+        "artist": "Baby's Gang",
+        "song": "Challenger",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/aa/5b/f7aa5ba9-0da0-3bd1-9109-95411c855c5f/mzaf_4653975011588984724.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/e5/70/c1/e570c168-bcb7-5c5b-1f47-c9ebbd844928/dj.bpxnoabk.jpg/600x600bb.jpg",
+        "release_date": "2004-06-18",
+        "duration_sec": "317.88",
+        "artist_genre": "italo disco",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "source_url": "https://music.apple.com/us/album/challenger/373771130?i=373771139&uo=4",
+        "recording_id": "apple_music:373771139",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "italo_disco",
+        "artist": "Baby's Gang",
+        "song": "Challenger",
+        "recordingUrl": "https://music.apple.com/us/album/challenger/373771130?i=373771139&uo=4",
+        "recordingId": "apple_music:373771139",
+        "provider": "apple_music",
+        "appleTrackId": "373771139",
+        "releaseTitle": "Challenger",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/aa/5b/f7aa5ba9-0da0-3bd1-9109-95411c855c5f/mzaf_4653975011588984724.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "evidenceLabel": "Italo Disco Essentials - Playlist - Apple Music · Challenger",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "373771130",
+        "appleArtistId": "260694278",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/challenger/373771130",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Baby's Gang"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:34.275Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/aa/5b/f7aa5ba9-0da0-3bd1-9109-95411c855c5f/mzaf_4653975011588984724.plus.aac.p.m4a",
+          "sha256": "cb8bc68c194e94b7e01c1907764c25ae4b177f20b17602ee9d8436b70ee5cb46",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ff977e5d86c48152ea3365891d818bc349c8c1f88023de248912b44a4958e4d6",
+          "width": 600,
+          "height": 596,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1599098593322847,
+          "checkedAt": "2026-12-17T20:06:34.275Z",
+          "recordingId": "apple_music:373771139",
+          "artist": "Baby's Gang",
+          "song": "Challenger",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/aa/5b/f7aa5ba9-0da0-3bd1-9109-95411c855c5f/mzaf_4653975011588984724.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "607e0fe54c5b1b3b32c8b85bead52df6ecb147822adc7b6cbc94649812674a7e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "italo_disco",
+        "artist": "Fake",
+        "song": "Frogs N Spain",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/ef/f1/5deff1c6-da29-35ec-6f9e-6138dc038e3f/mzaf_7471976296627222573.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/00/0a/70/000a7017-f2f4-049c-01f9-a99a8756cf3f/cover.jpg/600x600bb.jpg",
+        "release_date": "2010-06-18",
+        "duration_sec": "370.44",
+        "artist_genre": "italo disco",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "source_url": "https://music.apple.com/us/album/frogs-n-spain/540946823?i=540947042&uo=4",
+        "recording_id": "apple_music:540947042",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "italo_disco",
+        "artist": "Fake",
+        "song": "Frogs N Spain",
+        "recordingUrl": "https://music.apple.com/us/album/frogs-n-spain/540946823?i=540947042&uo=4",
+        "recordingId": "apple_music:540947042",
+        "provider": "apple_music",
+        "appleTrackId": "540947042",
+        "releaseTitle": "Italo Disco Collection, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/ef/f1/5deff1c6-da29-35ec-6f9e-6138dc038e3f/mzaf_7471976296627222573.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/italo-disco-essentials/pl.dcd8b6d5276a43b481fbbf32aa05fb26",
+        "evidenceLabel": "Italo Disco Essentials - Playlist - Apple Music · Frogs N Spain",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "540946823",
+        "appleArtistId": "57712277",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/frogs-n-spain/540946823",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Fake"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:33.840Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/ef/f1/5deff1c6-da29-35ec-6f9e-6138dc038e3f/mzaf_7471976296627222573.plus.aac.p.m4a",
+          "sha256": "a1993e2a5999bda8637f5de8af894b1fad2fb1c3f532ee0f1bf02d91b3a34f53",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.001633,
+            "pcmBytes": 5296384
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "f321befca81b1b5affcca9e59dd214ad737e2d075ca494ddf593ebf7e17f63b4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.157331867666611,
+          "checkedAt": "2026-12-17T20:04:33.840Z",
+          "recordingId": "apple_music:540947042",
+          "artist": "Fake",
+          "song": "Frogs N Spain",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/ef/f1/5deff1c6-da29-35ec-6f9e-6138dc038e3f/mzaf_7471976296627222573.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "db0a642827ac7c5d7b2c22cbc860b27600b5e6992d0d1e508a4a354d73b028e8"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T00:57:02.282Z",
+  "checkedAt": "2026-12-17T20:07:28.358Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:364584609",

@@ -2,6 +2,7 @@
 // Supplemental coverage PLAN only. No browser, provider request or asset write.
 // Keeps inline metadata and inline candidate URLs separate; never fabricates a
 // catalogMetadata preview or edits a track source to fit the raw-shard runner.
+import { assertStyleCatalogContract } from './style-catalog-contract.mjs';
 import assert from 'node:assert/strict';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -37,7 +38,7 @@ assert.ok(c.catalogTrackRecordingIds({ deezerTrackId: '123' }).includes('deezer:
 const disabledProviders = [...new Set(option('disabled-providers').split(',').filter(Boolean))];
 assert.ok(disabledProviders.every(provider => provider === 'deezer'));
 const manifest = await json('data/runtime-catalog-v1/manifest.json');
-const styles = Object.keys(manifest.styles).sort(); assert.equal(styles.length, 204);
+const styles = Object.keys(manifest.styles).sort(); assertStyleCatalogContract(styles);
 const proofPaths = { ...c.REVIEWED_STYLE_CATALOG_PATHS, ...c.ADDITIVE_REVIEWED_STYLE_CATALOG_PATHS, ...c.WEB_ROCK_WAVE_REVIEWED_CATALOG_PATHS,
   ...Object.fromEntries([...c.WEB_GENRE_STYLES.values()].map(style => [style.id, style.catalogPath])) };
 const unique = values => [...new Set(values.filter(value => typeof value === 'string' && value.trim()).map(value => value.trim()))];

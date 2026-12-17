@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hardstyle",
-  "checkedAt": "2026-12-13T22:17:54.672Z",
+  "checkedAt": "2026-12-17T20:10:23.923Z",
   "records": [
     {
       "row": {
@@ -410,6 +410,534 @@
           "extraPlayCalls": 0,
           "receiptSha256": "6622dae410eeba0bc0d77d6e34813bbe8a6557ada3c624fc8401df3efac9ab39",
           "approvedInputRecordSha256": "060e2d88428f204d50088f39638fd69843a1061049ff7c1bc475472746a9dd05"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Hardwave",
+        "song": "Revamp",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/87/21/45/872145ba-34cc-7cae-9496-be9b6fa2a190/mzaf_5023785654193943804.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/8a/88/e0/8a88e0b0-6ac3-7532-50e3-b143c42a7295/8715576174575_cover.jpg/600x600bb.jpg",
+        "release_date": "2015-04-13",
+        "duration_sec": "373.083",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/revamp/1257115985",
+        "source_url": "https://music.apple.com/us/album/revamp/1257115985?i=1257117878&uo=4",
+        "recording_id": "apple_music:1257117878",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Hardwave",
+        "song": "Revamp",
+        "recordingUrl": "https://music.apple.com/us/album/revamp/1257115985?i=1257117878&uo=4",
+        "recordingId": "apple_music:1257117878",
+        "provider": "apple_music",
+        "appleTrackId": "1257117878",
+        "releaseTitle": "Hardstyle Legacy Vol.4 (Hardstyle Classics)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/87/21/45/872145ba-34cc-7cae-9496-be9b6fa2a190/mzaf_5023785654193943804.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/revamp/1257115985",
+        "evidenceLabel": "Apple Music · Hardstyle Legacy Vol.4 (Hardstyle Classics)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1257115985",
+        "appleArtistId": "979220775",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/revamp/1257115985",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hardwave"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:54.727Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/87/21/45/872145ba-34cc-7cae-9496-be9b6fa2a190/mzaf_5023785654193943804.plus.aac.p.m4a",
+          "sha256": "29320f61af82848e52e8d5472c65a93fc4fed7e72e11b3c5c25de3e295387464",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "25e571a07a9ff42895422b8fe803bc950c61aaca2973cc22d79688f68314561a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.17338924432833,
+          "checkedAt": "2026-12-17T20:08:54.727Z",
+          "recordingId": "apple_music:1257117878",
+          "artist": "Hardwave",
+          "song": "Revamp",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/87/21/45/872145ba-34cc-7cae-9496-be9b6fa2a190/mzaf_5023785654193943804.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e92c9448dc369403f85dba31e2fbca5d2ed367f2ce8e7adf132bf807f6bffa49"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Francesco Zeta",
+        "song": "Yenna",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/71/60/70716019-7690-f4be-3ed2-5da00684291e/mzaf_679016782949827856.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c1/81/4e/c1814e8a-2a1e-b1be-e86a-7ea16e41d931/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-31",
+        "duration_sec": "270.4",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/yenna/1389933559",
+        "source_url": "https://music.apple.com/gb/album/yenna/1389933559?i=1389933567&uo=4",
+        "recording_id": "apple_music:1389933567",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Francesco Zeta",
+        "song": "Yenna",
+        "recordingUrl": "https://music.apple.com/gb/album/yenna/1389933559?i=1389933567&uo=4",
+        "recordingId": "apple_music:1389933567",
+        "provider": "apple_music",
+        "appleTrackId": "1389933567",
+        "releaseTitle": "Hardstyle 2017 #2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/71/60/70716019-7690-f4be-3ed2-5da00684291e/mzaf_679016782949827856.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/yenna/1389933559",
+        "evidenceLabel": "Apple Music · Hardstyle 2017 #2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1389933559",
+        "appleArtistId": "299219309",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/gb/album/yenna/1389933559",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Francesco Zeta"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:52.441Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/71/60/70716019-7690-f4be-3ed2-5da00684291e/mzaf_679016782949827856.plus.aac.p.m4a",
+          "sha256": "4883f05989217ae17e9ed81593509eb992ca8992ef0f0806357f2e38310e59b7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bc2a5b72a6b207b559758c97569b9cc0ac55f00f27799c3a06a736c1513d1946",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.159391554002595,
+          "checkedAt": "2026-12-17T20:09:52.441Z",
+          "recordingId": "apple_music:1389933567",
+          "artist": "Francesco Zeta",
+          "song": "Yenna",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/71/60/70716019-7690-f4be-3ed2-5da00684291e/mzaf_679016782949827856.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cd0f68779139de435479c0c2dfd822f725d085a4d175a846f6bdeb4d79826b32"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "TNT AKA TECHNOBOY 'N' TUNEBOY",
+        "song": "First Match 2011",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7f/b5/97/7fb59763-0290-b748-3319-dab2fd1083f6/mzaf_5612629891420743357.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8c/53/74/8c5374b7-c05e-ea99-674f-0188587292a7/6941945102791.jpg/600x600bb.jpg",
+        "release_date": "2011-06-03",
+        "duration_sec": "362.492",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/first-match-2011/1659504063",
+        "source_url": "https://music.apple.com/us/album/first-match-2011/1659504063?i=1659504414&uo=4",
+        "recording_id": "apple_music:1659504414",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "TNT AKA TECHNOBOY 'N' TUNEBOY",
+        "song": "First Match 2011",
+        "recordingUrl": "https://music.apple.com/us/album/first-match-2011/1659504063?i=1659504414&uo=4",
+        "recordingId": "apple_music:1659504414",
+        "provider": "apple_music",
+        "appleTrackId": "1659504414",
+        "releaseTitle": "Top of Berlin Hardstyle Music Collection",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7f/b5/97/7fb59763-0290-b748-3319-dab2fd1083f6/mzaf_5612629891420743357.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/first-match-2011/1659504063",
+        "evidenceLabel": "Apple Music · Top of Berlin Hardstyle Music Collection",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1659504063",
+        "appleArtistId": "1629017480",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/first-match-2011/1659504063",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "TNT AKA TECHNOBOY 'N' TUNEBOY"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:10:23.923Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7f/b5/97/7fb59763-0290-b748-3319-dab2fd1083f6/mzaf_5612629891420743357.plus.aac.p.m4a",
+          "sha256": "dd3cdb07beb35283f1fc19346513b0647fd08c5dba7750d2a4f71763c874a1ac",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c9f4a93be5f5ad59caab0dbca9324abb570d8fe2fdc1e4828429e0b1b7ced669",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1771705473323713,
+          "checkedAt": "2026-12-17T20:10:23.923Z",
+          "recordingId": "apple_music:1659504414",
+          "artist": "TNT AKA TECHNOBOY 'N' TUNEBOY",
+          "song": "First Match 2011",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7f/b5/97/7fb59763-0290-b748-3319-dab2fd1083f6/mzaf_5612629891420743357.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5349999661bb3771923e432a2048544822e5661fd23b6af16d6a0561d53f74f8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "Hard5hooterz",
+        "song": "This Is Hardstep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/73/e5/40/73e540d3-76ef-721b-850b-7ff6ad2fe71d/mzaf_9660574566751685751.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/11/69/38116997-db6b-b46e-895b-3228fd386b6b/cover.jpg/600x600bb.jpg",
+        "release_date": "2013-11-29",
+        "duration_sec": "287.338",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/this-is-hardstep/1687288078",
+        "source_url": "https://music.apple.com/gb/album/this-is-hardstep/1687288078?i=1687298081&uo=4",
+        "recording_id": "apple_music:1687298081",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "Hard5hooterz",
+        "song": "This Is Hardstep",
+        "recordingUrl": "https://music.apple.com/gb/album/this-is-hardstep/1687288078?i=1687298081&uo=4",
+        "recordingId": "apple_music:1687298081",
+        "provider": "apple_music",
+        "appleTrackId": "1687298081",
+        "releaseTitle": "Jumpstyle & Hardstyle 2016 Top 100",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/73/e5/40/73e540d3-76ef-721b-850b-7ff6ad2fe71d/mzaf_9660574566751685751.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/this-is-hardstep/1687288078",
+        "evidenceLabel": "Apple Music · Jumpstyle & Hardstyle 2016 Top 100",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1687288078",
+        "appleArtistId": "732965445",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/this-is-hardstep/1687288078",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hard5hooterz"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:43.543Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/73/e5/40/73e540d3-76ef-721b-850b-7ff6ad2fe71d/mzaf_9660574566751685751.plus.aac.p.m4a",
+          "sha256": "93e402b33de914af30213aeb90163e1241d61f5e93224174ed1ebeb1a37b92ef",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "30352044bad311b9940111dfb59d76181d954b075a5cae3b9805df9ba560e404",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1999286290049564,
+          "checkedAt": "2026-12-17T20:09:43.543Z",
+          "recordingId": "apple_music:1687298081",
+          "artist": "Hard5hooterz",
+          "song": "This Is Hardstep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/73/e5/40/73e540d3-76ef-721b-850b-7ff6ad2fe71d/mzaf_9660574566751685751.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fc791ad3a44d855f74b37803514ae2b070ac0f0fdbdfb9332db29f33aa66b97c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "EDM METAVERSE",
+        "song": "Neon faith",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/f9/f9/bcf9f9cf-88c4-3508-f334-7ce64196e2d7/mzaf_17734693609306051073.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/d4/57/09d4579b-923a-5767-2d07-146cbc272746/7300346426773.jpg/600x600bb.jpg",
+        "release_date": "2025-10-07",
+        "duration_sec": "201.84",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/neon-faith/1844612202",
+        "source_url": "https://music.apple.com/us/album/neon-faith/1844612202?i=1844612467&uo=4",
+        "recording_id": "apple_music:1844612467",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "EDM METAVERSE",
+        "song": "Neon faith",
+        "recordingUrl": "https://music.apple.com/us/album/neon-faith/1844612202?i=1844612467&uo=4",
+        "recordingId": "apple_music:1844612467",
+        "provider": "apple_music",
+        "appleTrackId": "1844612467",
+        "releaseTitle": "EUPHORIC HARDSTYLE",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/f9/f9/bcf9f9cf-88c4-3508-f334-7ce64196e2d7/mzaf_17734693609306051073.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/neon-faith/1844612202",
+        "evidenceLabel": "Apple Music · EUPHORIC HARDSTYLE",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844612202",
+        "appleArtistId": "1836396756",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/neon-faith/1844612202",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "EDM METAVERSE"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:49.013Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/f9/f9/bcf9f9cf-88c4-3508-f334-7ce64196e2d7/mzaf_17734693609306051073.plus.aac.p.m4a",
+          "sha256": "89924e5446a88b9e12d1bdcb73ba73ab6ddebba68d4d1af18b269956f40d18a3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bf13a9cc582713aa7e94cb1e2465a3ac20fbf3f50f3a1be6be682e232bc1d90c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.132060591329912,
+          "checkedAt": "2026-12-17T20:09:49.013Z",
+          "recordingId": "apple_music:1844612467",
+          "artist": "EDM METAVERSE",
+          "song": "Neon faith",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/f9/f9/bcf9f9cf-88c4-3508-f334-7ce64196e2d7/mzaf_17734693609306051073.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9966db46f3563a6a4efe78d311aa947846f75b41ca0f14900dbf45986df03b44"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hardstyle",
+        "artist": "A-RIZE",
+        "song": "Round & Round",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/df/0b/24df0b21-5920-8031-3cab-5e2b9a7f3b37/mzaf_15929926207713901281.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/54/57/7f5457a4-a133-6199-5127-bd4992256f04/4032989319473_3000.jpg/600x600bb.jpg",
+        "release_date": "2025-09-11",
+        "duration_sec": "253.69",
+        "artist_genre": "hardstyle",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/round-round/1851459883",
+        "source_url": "https://music.apple.com/us/album/round-round/1851459883?i=1851461316&uo=4",
+        "recording_id": "apple_music:1851461316",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hardstyle",
+        "artist": "A-RIZE",
+        "song": "Round & Round",
+        "recordingUrl": "https://music.apple.com/us/album/round-round/1851459883?i=1851461316&uo=4",
+        "recordingId": "apple_music:1851461316",
+        "provider": "apple_music",
+        "appleTrackId": "1851461316",
+        "releaseTitle": "Hardstyle 2026 - the Sound of the Future",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/df/0b/24df0b21-5920-8031-3cab-5e2b9a7f3b37/mzaf_15929926207713901281.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/round-round/1851459883",
+        "evidenceLabel": "Apple Music · Hardstyle 2026 - the Sound of the Future",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1851459883",
+        "appleArtistId": "1577739230",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/round-round/1851459883",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "A-RIZE"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:43.079Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/df/0b/24df0b21-5920-8031-3cab-5e2b9a7f3b37/mzaf_15929926207713901281.plus.aac.p.m4a",
+          "sha256": "8d0b719ddb442724b37808102f09bfa6a68d453c4ba6274c5dc8fbbb783d69c1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ee4084736067087db82f002882603d457a8e0824101f6f96e76e7b662ab20bd2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1564517179990568,
+          "checkedAt": "2026-12-17T20:08:43.079Z",
+          "recordingId": "apple_music:1851461316",
+          "artist": "A-RIZE",
+          "song": "Round & Round",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/df/0b/24df0b21-5920-8031-3cab-5e2b9a7f3b37/mzaf_15929926207713901281.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "dd39895d99fd1344e16ec2719a809c18dbbac89cdfaa9b461cc624b21cd6c5a1"
         }
       }
     }

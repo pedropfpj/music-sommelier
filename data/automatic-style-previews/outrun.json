@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "outrun",
-  "checkedAt": "2026-12-15T01:09:34.703Z",
+  "checkedAt": "2026-12-17T20:06:38.077Z",
   "records": [
     {
       "row": {
@@ -1150,6 +1150,182 @@
           "extraPlayCalls": 0,
           "receiptSha256": "e42e957347d65a7e2820b7f9ddd7561729f45a02c59d018adc4e0613bf285235",
           "approvedInputRecordSha256": "322e54ed8e99fb6a027a85f7f61f691888017568858a6879cf207d686ad1c916"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Klauss",
+        "song": "Europa",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/7b/e7/8a/7be78aa2-ea25-f5c6-501c-74a016af7303/mzaf_9742982992629009047.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2019-10-19",
+        "duration_sec": "403.653",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/europa/1504543880",
+        "source_url": "https://music.apple.com/us/album/europa/1504543880?i=1504544051&uo=4",
+        "recording_id": "apple_music:1504544051",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Klauss",
+        "song": "Europa",
+        "recordingUrl": "https://music.apple.com/us/album/europa/1504543880?i=1504544051&uo=4",
+        "recordingId": "apple_music:1504544051",
+        "provider": "apple_music",
+        "appleTrackId": "1504544051",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/7b/e7/8a/7be78aa2-ea25-f5c6-501c-74a016af7303/mzaf_9742982992629009047.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/europa/1504543880",
+        "evidenceLabel": "Apple Music · Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "256527889",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/europa/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Klauss"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:54.323Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/7b/e7/8a/7be78aa2-ea25-f5c6-501c-74a016af7303/mzaf_9742982992629009047.plus.aac.p.m4a",
+          "sha256": "d273632eb7f5053a068dcf20c19a28a1b3fd2336dae660564e0ce2eff2fb3879",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0c5a98c8de17d7ad32f7df5c3f09cb80101fd7e62d9fc955838b49cc05e3db74",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2017739053339276,
+          "checkedAt": "2026-12-17T20:04:54.323Z",
+          "recordingId": "apple_music:1504544051",
+          "artist": "Klauss",
+          "song": "Europa",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/7b/e7/8a/7be78aa2-ea25-f5c6-501c-74a016af7303/mzaf_9742982992629009047.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bbfd73e841a3f4bd936bcc02bdf31a5925218c1675f3cbcb69e354efb20d7267"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "outrun",
+        "artist": "Kasei Lazer",
+        "song": "Highway of Neon Lights",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/00/79/58/00795841-9eff-7666-5c2a-e07bc9b40457/mzaf_18025560890731700364.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/65/e5/6b/65e56bd9-69a0-e8c8-cf2e-12de3b2e4d53/cover.jpg/600x600bb.jpg",
+        "release_date": "2020-04-24",
+        "duration_sec": "404.184",
+        "artist_genre": "outrun",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/highway-of-neon-lights/1504543880",
+        "source_url": "https://music.apple.com/us/album/highway-of-neon-lights/1504543880?i=1504544052&uo=4",
+        "recording_id": "apple_music:1504544052",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "outrun",
+        "artist": "Kasei Lazer",
+        "song": "Highway of Neon Lights",
+        "recordingUrl": "https://music.apple.com/us/album/highway-of-neon-lights/1504543880?i=1504544052&uo=4",
+        "recordingId": "apple_music:1504544052",
+        "provider": "apple_music",
+        "appleTrackId": "1504544052",
+        "releaseTitle": "Buenos Aires Outrun, Vol. 1",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/00/79/58/00795841-9eff-7666-5c2a-e07bc9b40457/mzaf_18025560890731700364.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/highway-of-neon-lights/1504543880",
+        "evidenceLabel": "Apple Music · Buenos Aires Outrun, Vol. 1",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1504543880",
+        "appleArtistId": "1397775827",
+        "applePrimaryGenre": "Electronica",
+        "metadataUrl": "https://music.apple.com/us/album/highway-of-neon-lights/1504543880",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kasei Lazer"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:38.077Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/00/79/58/00795841-9eff-7666-5c2a-e07bc9b40457/mzaf_18025560890731700364.plus.aac.p.m4a",
+          "sha256": "5382d19aee426991f0e8ec5830aeca531ed5fb802f28b23361e6c3c96f38f7c9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "0c5a98c8de17d7ad32f7df5c3f09cb80101fd7e62d9fc955838b49cc05e3db74",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.164655767334163,
+          "checkedAt": "2026-12-17T20:06:38.077Z",
+          "recordingId": "apple_music:1504544052",
+          "artist": "Kasei Lazer",
+          "song": "Highway of Neon Lights",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/00/79/58/00795841-9eff-7666-5c2a-e07bc9b40457/mzaf_18025560890731700364.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "876e707ee51aaf86e12fdd50ab6045a97db74aedfcfd798a1700210d7a1f35e4"
         }
       }
     }

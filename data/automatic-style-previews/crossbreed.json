@@ -903,12 +903,364 @@
           "approvedInputRecordSha256": "63784688f520a8975db50603b523335449d3ef23be2b037108c1b7611e995445"
         }
       }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "Strobcore",
+        "song": "Thyla",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/17/ef/92/17ef92eb-2e0e-4017-fa93-1451eac45aa2/mzaf_637534396555160659.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/20/62/87206267-d52b-0989-12ba-074e339424ac/5056686032496.png/600x600bb.jpg",
+        "release_date": "2019-07-31",
+        "duration_sec": "345.5",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/thyla/1710777005",
+        "source_url": "https://music.apple.com/us/album/thyla/1710777005?i=1710777246&uo=4",
+        "recording_id": "apple_music:1710777246",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "Strobcore",
+        "song": "Thyla",
+        "recordingUrl": "https://music.apple.com/us/album/thyla/1710777005?i=1710777246&uo=4",
+        "recordingId": "apple_music:1710777246",
+        "provider": "apple_music",
+        "appleTrackId": "1710777246",
+        "releaseTitle": "13 Years of Crossbreed Culture",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/17/ef/92/17ef92eb-2e0e-4017-fa93-1451eac45aa2/mzaf_637534396555160659.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/thyla/1710777005",
+        "evidenceLabel": "Apple Music · 13 Years of Crossbreed Culture",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1710777005",
+        "appleArtistId": "581272944",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/thyla/1710777005",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Strobcore"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:04.847Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/17/ef/92/17ef92eb-2e0e-4017-fa93-1451eac45aa2/mzaf_637534396555160659.plus.aac.p.m4a",
+          "sha256": "c71c35c255ff37eedbc2bf3b90c63f1dc0e0314993bc6711484f325ab96e1088",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ffd9cd525f5bc32a87d69f5f676dfe3b53b82bd53e3da154c938db01a2ddf2b5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1006376830006035,
+          "checkedAt": "2026-12-17T20:06:04.847Z",
+          "recordingId": "apple_music:1710777246",
+          "artist": "Strobcore",
+          "song": "Thyla",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/17/ef/92/17ef92eb-2e0e-4017-fa93-1451eac45aa2/mzaf_637534396555160659.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "102bab49035bc31d574fc8eebd0e40d5dc2b28a9b0696e0976450ae1524fe6b4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "The 3Eyed",
+        "song": "I Caught You",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/63/57/52/6357523c-7fdc-a76f-074d-1a19c55a21cd/mzaf_17457735527904456752.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/20/62/87206267-d52b-0989-12ba-074e339424ac/5056686032496.png/600x600bb.jpg",
+        "release_date": "2022-02-03",
+        "duration_sec": "336.0",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/i-caught-you/1710777005",
+        "source_url": "https://music.apple.com/us/album/i-caught-you/1710777005?i=1710777249&uo=4",
+        "recording_id": "apple_music:1710777249",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "The 3Eyed",
+        "song": "I Caught You",
+        "recordingUrl": "https://music.apple.com/us/album/i-caught-you/1710777005?i=1710777249&uo=4",
+        "recordingId": "apple_music:1710777249",
+        "provider": "apple_music",
+        "appleTrackId": "1710777249",
+        "releaseTitle": "13 Years of Crossbreed Culture",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/63/57/52/6357523c-7fdc-a76f-074d-1a19c55a21cd/mzaf_17457735527904456752.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/i-caught-you/1710777005",
+        "evidenceLabel": "Apple Music · 13 Years of Crossbreed Culture",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1710777005",
+        "appleArtistId": "979232235",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/i-caught-you/1710777005",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The 3Eyed"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:08.638Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/63/57/52/6357523c-7fdc-a76f-074d-1a19c55a21cd/mzaf_17457735527904456752.plus.aac.p.m4a",
+          "sha256": "edffdfec713e28657d1123d02793c06214047b13a0dcc5fc682ba346bc9cffa1",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ffd9cd525f5bc32a87d69f5f676dfe3b53b82bd53e3da154c938db01a2ddf2b5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1691617363352766,
+          "checkedAt": "2026-12-17T20:06:08.638Z",
+          "recordingId": "apple_music:1710777249",
+          "artist": "The 3Eyed",
+          "song": "I Caught You",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/63/57/52/6357523c-7fdc-a76f-074d-1a19c55a21cd/mzaf_17457735527904456752.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a674261117c73f375cfa661c6f4dc28802ccc6b583d9e20696be2fb2d84f40a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "The Masamune",
+        "song": "The Big Boss",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e8/aa/94/e8aa94c0-094b-96d1-331a-637e0573280a/mzaf_14956976077674994980.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/20/62/87206267-d52b-0989-12ba-074e339424ac/5056686032496.png/600x600bb.jpg",
+        "release_date": "2023-03-10",
+        "duration_sec": "252.343",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/the-big-boss/1710777005",
+        "source_url": "https://music.apple.com/us/album/the-big-boss/1710777005?i=1710777250&uo=4",
+        "recording_id": "apple_music:1710777250",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "The Masamune",
+        "song": "The Big Boss",
+        "recordingUrl": "https://music.apple.com/us/album/the-big-boss/1710777005?i=1710777250&uo=4",
+        "recordingId": "apple_music:1710777250",
+        "provider": "apple_music",
+        "appleTrackId": "1710777250",
+        "releaseTitle": "13 Years of Crossbreed Culture",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e8/aa/94/e8aa94c0-094b-96d1-331a-637e0573280a/mzaf_14956976077674994980.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/the-big-boss/1710777005",
+        "evidenceLabel": "Apple Music · 13 Years of Crossbreed Culture",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1710777005",
+        "appleArtistId": "1533960398",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/the-big-boss/1710777005",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "The Masamune"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:59.207Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e8/aa/94/e8aa94c0-094b-96d1-331a-637e0573280a/mzaf_14956976077674994980.plus.aac.p.m4a",
+          "sha256": "02f825f221132b63b08f6c2a21eddd3d81cb351a7764a67a66e0748b146a1a0c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.007982,
+            "pcmBytes": 5297504
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ffd9cd525f5bc32a87d69f5f676dfe3b53b82bd53e3da154c938db01a2ddf2b5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1058683336662933,
+          "checkedAt": "2026-12-17T20:06:59.207Z",
+          "recordingId": "apple_music:1710777250",
+          "artist": "The Masamune",
+          "song": "The Big Boss",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e8/aa/94/e8aa94c0-094b-96d1-331a-637e0573280a/mzaf_14956976077674994980.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "58ceb2edc45d92a63959c536d9db13df131442a37ee7a40410e4c560e9e9d039"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "crossbreed",
+        "artist": "Visceral",
+        "song": "Collapse",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cd/e0/7d/cde07d6e-928b-5b44-ba7a-496f93b5824d/mzaf_12771090050898762359.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/20/62/87206267-d52b-0989-12ba-074e339424ac/5056686032496.png/600x600bb.jpg",
+        "release_date": "2022-12-17",
+        "duration_sec": "238.193",
+        "artist_genre": "crossbreed",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/collapse/1710777005",
+        "source_url": "https://music.apple.com/us/album/collapse/1710777005?i=1710777254&uo=4",
+        "recording_id": "apple_music:1710777254",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "crossbreed",
+        "artist": "Visceral",
+        "song": "Collapse",
+        "recordingUrl": "https://music.apple.com/us/album/collapse/1710777005?i=1710777254&uo=4",
+        "recordingId": "apple_music:1710777254",
+        "provider": "apple_music",
+        "appleTrackId": "1710777254",
+        "releaseTitle": "13 Years of Crossbreed Culture",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cd/e0/7d/cde07d6e-928b-5b44-ba7a-496f93b5824d/mzaf_12771090050898762359.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/collapse/1710777005",
+        "evidenceLabel": "Apple Music · 13 Years of Crossbreed Culture",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1710777005",
+        "appleArtistId": "252051484",
+        "applePrimaryGenre": "Hardcore",
+        "metadataUrl": "https://music.apple.com/us/album/collapse/1710777005",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Visceral"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:41.418Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cd/e0/7d/cde07d6e-928b-5b44-ba7a-496f93b5824d/mzaf_12771090050898762359.plus.aac.p.m4a",
+          "sha256": "d050509bd279d04a59e571f32c55a7cb850e9306e53bc6c0b115e6eaf25b7a12",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30,
+            "pcmBytes": 5296096
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ffd9cd525f5bc32a87d69f5f676dfe3b53b82bd53e3da154c938db01a2ddf2b5",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1076061656632303,
+          "checkedAt": "2026-12-17T20:05:41.418Z",
+          "recordingId": "apple_music:1710777254",
+          "artist": "Visceral",
+          "song": "Collapse",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cd/e0/7d/cde07d6e-928b-5b44-ba7a-496f93b5824d/mzaf_12771090050898762359.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1544b35549302db6ed8baf128d6fae13666a34b80a48bf27e630ac476fdd5d7c"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:00:23.964Z",
+  "checkedAt": "2026-12-17T20:06:59.207Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1710777227",

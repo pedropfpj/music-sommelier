@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hard_trance",
-  "checkedAt": "2026-12-10T19:51:19.229Z",
+  "checkedAt": "2026-12-17T20:06:00.302Z",
   "records": [
     {
       "row": {
@@ -1837,6 +1837,94 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "hard_trance",
+        "artist": "DJ Isaac",
+        "song": "Day One",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/40/21/e240214f-20c0-12f6-428f-abbef36d6409/mzaf_15673282581403062325.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/51/d5/mzi.wmuramkh.jpg/600x600bb.jpg",
+        "release_date": "2007-03-27",
+        "duration_sec": "306.04",
+        "artist_genre": "hard trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/day-one/260058376",
+        "source_url": "https://music.apple.com/gb/album/day-one/260058376?i=260059536&uo=4",
+        "recording_id": "apple_music:260059536",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_trance",
+        "artist": "DJ Isaac",
+        "song": "Day One",
+        "recordingUrl": "https://music.apple.com/gb/album/day-one/260058376?i=260059536&uo=4",
+        "recordingId": "apple_music:260059536",
+        "provider": "apple_music",
+        "appleTrackId": "260059536",
+        "releaseTitle": "Hard Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/40/21/e240214f-20c0-12f6-428f-abbef36d6409/mzaf_15673282581403062325.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/day-one/260058376",
+        "evidenceLabel": "Apple Music · Hard Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "260058376",
+        "appleArtistId": "37746822",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/day-one/260058376",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Isaac"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:00.302Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/40/21/e240214f-20c0-12f6-428f-abbef36d6409/mzaf_15673282581403062325.plus.aac.p.m4a",
+          "sha256": "40dc6d3880f9ad3a63a35aaf2e77e471167b1eecfc07961b0c11b42aa7665be8",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "639e74f1484a35af6a33dd3aea322675817bb555e65885dd17ba5a5535ef71f2",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.140937791000784,
+          "checkedAt": "2026-12-17T20:06:00.302Z",
+          "recordingId": "apple_music:260059536",
+          "artist": "DJ Isaac",
+          "song": "Day One",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/40/21/e240214f-20c0-12f6-428f-abbef36d6409/mzaf_15673282581403062325.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b492adfa6a9f8ae0a8b6d0e03f2e7b15bb6cd1a5b89907e429cfadafc87d8063"
+        }
       }
     }
   ],

@@ -9,10 +9,19 @@ import {mergeRows,runtimeCoreTracksForStyle} from './build-runtime-catalog.mjs';
 import {isReviewedWebGenreRow} from './web-genre-catalog-validation.mjs';
 const require=createRequire(import.meta.url);
 const {readCatalog}=require('../web-style-picker.js');
-assert.equal(genres.groups.length,10);assert.equal(WEB_GENRE_STYLES.size,24);assert.equal(LEGACY_STYLE_IDS.length,180);
-assert.equal(EXPECTED_WEB_STYLE_IDS.length,204);assert.equal(EXPECTED_WEB_GROUP_COUNT,18);
-assert.equal(new Set(EXPECTED_WEB_STYLE_IDS).size,204);assert.equal(REVIEWED_DEPTH_SOURCES.size,13,'The legacy13-style depth gate is separate');
+assert.equal(genres.groups.length,10);assert.equal(WEB_GENRE_STYLES.size,36);assert.equal(LEGACY_STYLE_IDS.length,180);
+assert.equal(EXPECTED_WEB_STYLE_IDS.length,216);assert.equal(EXPECTED_WEB_GROUP_COUNT,18);
+assert.equal(new Set(EXPECTED_WEB_STYLE_IDS).size,216);assert.equal(REVIEWED_DEPTH_SOURCES.size,13,'The legacy13-style depth gate is separate');
 assertStyleCatalogContract(EXPECTED_WEB_STYLE_IDS);
+const additions = ["west_coast_hip_hop","alternative_hip_hop","ska","neo_soul","bebop","electric_blues","soul_jazz","jazz_vocal","pagode","folk_rock","thrash_metal","pop_punk"];
+assert.deepEqual([...WEB_GENRE_STYLES.values()].filter(style => style.catalogPath.endsWith('-20261217.json')).map(style => style.id).sort(), additions.sort());
+for (const id of additions) assert.ok(genres.related[id]?.length >= 2, id + ': missing style neighbors');
+for (const [id, neighbors] of Object.entries(genres.related)) {
+  assert.ok(EXPECTED_WEB_STYLE_IDS.includes(id));
+  assert.ok(Object.isFrozen(neighbors));
+  assert.equal(new Set([id, ...neighbors]).size, neighbors.length + 1);
+  for (const target of neighbors) assert.ok(EXPECTED_WEB_STYLE_IDS.includes(target), id + ': unknown neighbor ' + target);
+}
 assert.throws(()=>assertStyleCatalogContract(EXPECTED_WEB_STYLE_IDS.slice(1)),/complete|catalog/);
 assert.equal(isCompleteStyleSelection(EXPECTED_WEB_STYLE_IDS),true);
 assert.equal(isCompleteStyleSelection(LEGACY_STYLE_IDS),false,'A legacy-only audio run cannot claim the expanded catalog passed');
@@ -47,4 +56,4 @@ assert.ok(cacheVersion, 'The app must declare its external dataset cache version
 assert.equal(runtime.window.SonicCatalogRuntime.version,cacheVersion);
 await runtime.window.SonicCatalogRuntime.loadStyle('hip-hop');
 assert.ok(requests.length >= 2 && requests.every(url=>url.endsWith('?v='+cacheVersion)), 'The app and its manifest/shards must use the same cache version');
-console.log('Web genre contract passed: legacy180 retained, config24 exact,18groups, exclusive source, atomic snapshots, no new core rows, passive native config, stable group IDs and versioned runtime. No build or provider calls.');
+console.log('Web genre contract passed: legacy180 retained, config36 exact,18groups, exclusive source, atomic snapshots, no new core rows, passive native config, stable group IDs and versioned runtime. No build or provider calls.');

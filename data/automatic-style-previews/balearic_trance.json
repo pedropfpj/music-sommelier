@@ -821,12 +821,452 @@
           "approvedInputRecordSha256": "d8492352701001fa530b6e87aa36ceb4bc28c6b388655f1ccfd5735052d9f3c4"
         }
       }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Nostrum & FK",
+        "song": "Night In Motion (Club Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/e8/4f/e9e84f88-08de-1895-2ed3-512b512be35f/mzaf_18441133592653985308.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/b0/37/b9b03739-94f9-c57d-d48b-b41f768ea46a/4025858723143.png/600x600bb.jpg",
+        "release_date": "2006-01-16",
+        "duration_sec": "526.667",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/night-in-motion-club-mix/190969003",
+        "source_url": "https://music.apple.com/us/album/night-in-motion-club-mix/190969003?i=190971221&uo=4",
+        "recording_id": "apple_music:190971221",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Nostrum & FK",
+        "song": "Night In Motion (Club Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/night-in-motion-club-mix/190969003?i=190971221&uo=4",
+        "recordingId": "apple_music:190971221",
+        "provider": "apple_music",
+        "appleTrackId": "190971221",
+        "releaseTitle": "Balearic Trance Tunes, Vol. 2 (Ibiza Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/e8/4f/e9e84f88-08de-1895-2ed3-512b512be35f/mzaf_18441133592653985308.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/night-in-motion-club-mix/190969003",
+        "evidenceLabel": "Apple Music · Balearic Trance Tunes, Vol. 2 (Ibiza Edition)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "190969003",
+        "appleArtistId": "135071195",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/night-in-motion-club-mix/190969003",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nostrum & FK"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:07.355Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/e8/4f/e9e84f88-08de-1895-2ed3-512b512be35f/mzaf_18441133592653985308.plus.aac.p.m4a",
+          "sha256": "e765190ca896195e4512e240c4dac564cc266499ebcebba5973ed6c9d2fef6ae",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "37a8a9b105e410715ada3b0b2723c57af4c1d09482ddaf80f78482e9951e2387",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.154614134333367,
+          "checkedAt": "2026-12-17T20:07:07.355Z",
+          "recordingId": "apple_music:190971221",
+          "artist": "Nostrum & FK",
+          "song": "Night In Motion (Club Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e9/e8/4f/e9e84f88-08de-1895-2ed3-512b512be35f/mzaf_18441133592653985308.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ccd991106daf058464ff5f90f0b71a1bd2c856454ea8ea8f3d06cd15939c94bf"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Aviation",
+        "song": "Outshine (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3c/ee/96/3cee96db-48d9-924b-12b4-265803afa74d/mzaf_4544294072895928605.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/b0/37/b9b03739-94f9-c57d-d48b-b41f768ea46a/4025858723143.png/600x600bb.jpg",
+        "release_date": "2006-04-11",
+        "duration_sec": "581.08",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/outshine-original-mix/190969003",
+        "source_url": "https://music.apple.com/us/album/outshine-original-mix/190969003?i=190973945&uo=4",
+        "recording_id": "apple_music:190973945",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Aviation",
+        "song": "Outshine (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/outshine-original-mix/190969003?i=190973945&uo=4",
+        "recordingId": "apple_music:190973945",
+        "provider": "apple_music",
+        "appleTrackId": "190973945",
+        "releaseTitle": "Balearic Trance Tunes, Vol. 2 (Ibiza Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3c/ee/96/3cee96db-48d9-924b-12b4-265803afa74d/mzaf_4544294072895928605.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/outshine-original-mix/190969003",
+        "evidenceLabel": "Apple Music · Balearic Trance Tunes, Vol. 2 (Ibiza Edition)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "190969003",
+        "appleArtistId": "73299771",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/outshine-original-mix/190969003",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aviation"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:55.839Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3c/ee/96/3cee96db-48d9-924b-12b4-265803afa74d/mzaf_4544294072895928605.plus.aac.p.m4a",
+          "sha256": "110fb86274d88d730475b2bccdabd1c2a044adfe790e8189440fc0179bb705e3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "37a8a9b105e410715ada3b0b2723c57af4c1d09482ddaf80f78482e9951e2387",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.135336520668051,
+          "checkedAt": "2026-12-17T20:05:55.839Z",
+          "recordingId": "apple_music:190973945",
+          "artist": "Aviation",
+          "song": "Outshine (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3c/ee/96/3cee96db-48d9-924b-12b4-265803afa74d/mzaf_4544294072895928605.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b8bdd1005939ad935fa4e6a048125dc41fc94a72dc865ad5ad22491af87fcd4f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Nordlicht vs. Anergy",
+        "song": "In Music (Original Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d0/1d/8b/d01d8bef-d4a5-f9c3-3fbe-be3a403a05b8/mzaf_6101685171479044672.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b9/b0/37/b9b03739-94f9-c57d-d48b-b41f768ea46a/4025858723143.png/600x600bb.jpg",
+        "release_date": "2004-02-09",
+        "duration_sec": "496.947",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-music-original-mix/190969003",
+        "source_url": "https://music.apple.com/us/album/in-music-original-mix/190969003?i=190974545&uo=4",
+        "recording_id": "apple_music:190974545",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Nordlicht vs. Anergy",
+        "song": "In Music (Original Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/in-music-original-mix/190969003?i=190974545&uo=4",
+        "recordingId": "apple_music:190974545",
+        "provider": "apple_music",
+        "appleTrackId": "190974545",
+        "releaseTitle": "Balearic Trance Tunes, Vol. 2 (Ibiza Edition)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d0/1d/8b/d01d8bef-d4a5-f9c3-3fbe-be3a403a05b8/mzaf_6101685171479044672.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-music-original-mix/190969003",
+        "evidenceLabel": "Apple Music · Balearic Trance Tunes, Vol. 2 (Ibiza Edition)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "190969003",
+        "appleArtistId": "1602720997",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/in-music-original-mix/190969003",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nordlicht vs. Anergy"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:05.519Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d0/1d/8b/d01d8bef-d4a5-f9c3-3fbe-be3a403a05b8/mzaf_6101685171479044672.plus.aac.p.m4a",
+          "sha256": "de7e6ec1f5e403e8ccdb4f1c28e3097ee4730c077eec98deb06e6d7072d02f66",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "37a8a9b105e410715ada3b0b2723c57af4c1d09482ddaf80f78482e9951e2387",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1419749133348587,
+          "checkedAt": "2026-12-17T20:08:05.519Z",
+          "recordingId": "apple_music:190974545",
+          "artist": "Nordlicht vs. Anergy",
+          "song": "In Music (Original Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d0/1d/8b/d01d8bef-d4a5-f9c3-3fbe-be3a403a05b8/mzaf_6101685171479044672.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ada1365de01ae551f990a483e8135677272c65eb00208df3df4ca493bcfc8fa"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Willem de Roo",
+        "song": "Datamoon",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/1e/79/c21e79d8-973d-c8b8-33d0-1116eb8032da/mzaf_929885164674216493.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/aa/a5/50aaa5d2-4406-915b-02ac-0ba87ee6660f/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-09-10",
+        "duration_sec": "432.0",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/datamoon/662565554",
+        "source_url": "https://music.apple.com/us/album/datamoon/662565554?i=662565901&uo=4",
+        "recording_id": "apple_music:662565901",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Willem de Roo",
+        "song": "Datamoon",
+        "recordingUrl": "https://music.apple.com/us/album/datamoon/662565554?i=662565901&uo=4",
+        "recordingId": "apple_music:662565901",
+        "provider": "apple_music",
+        "appleTrackId": "662565901",
+        "releaseTitle": "The Best of Balearic Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/1e/79/c21e79d8-973d-c8b8-33d0-1116eb8032da/mzaf_929885164674216493.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/datamoon/662565554",
+        "evidenceLabel": "Apple Music · The Best of Balearic Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "662565554",
+        "appleArtistId": "388921544",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/datamoon/662565554",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Willem de Roo"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:15.320Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/1e/79/c21e79d8-973d-c8b8-33d0-1116eb8032da/mzaf_929885164674216493.plus.aac.p.m4a",
+          "sha256": "8a3c42efe30f2d1bfec53efbe5d38a1c59d620576ad16978d2a05914ab9eaa09",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.013787,
+            "pcmBytes": 5298528
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e39844ae49c971d62585930d11fb0962225b3d99446a1bfed8779dd91559ab89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.128313142661103,
+          "checkedAt": "2026-12-17T20:07:15.320Z",
+          "recordingId": "apple_music:662565901",
+          "artist": "Willem de Roo",
+          "song": "Datamoon",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/1e/79/c21e79d8-973d-c8b8-33d0-1116eb8032da/mzaf_929885164674216493.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "96a3603c135ffbef367c77672f8af62e1f4c3125b4bbba06cb0e0f28d87953d0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "balearic_trance",
+        "artist": "Ilan Bluestone",
+        "song": "Better Than Before",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/cc/8a/62cc8a16-535b-5c54-5b82-186b71dbc069/mzaf_16574595901583155597.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/aa/a5/50aaa5d2-4406-915b-02ac-0ba87ee6660f/cover.jpg/600x600bb.jpg",
+        "release_date": "2012-06-25",
+        "duration_sec": "391.767",
+        "artist_genre": "balearic trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/better-than-before/662565554",
+        "source_url": "https://music.apple.com/us/album/better-than-before/662565554?i=662565903&uo=4",
+        "recording_id": "apple_music:662565903",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "balearic_trance",
+        "artist": "Ilan Bluestone",
+        "song": "Better Than Before",
+        "recordingUrl": "https://music.apple.com/us/album/better-than-before/662565554?i=662565903&uo=4",
+        "recordingId": "apple_music:662565903",
+        "provider": "apple_music",
+        "appleTrackId": "662565903",
+        "releaseTitle": "The Best of Balearic Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/cc/8a/62cc8a16-535b-5c54-5b82-186b71dbc069/mzaf_16574595901583155597.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/better-than-before/662565554",
+        "evidenceLabel": "Apple Music · The Best of Balearic Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "662565554",
+        "appleArtistId": "218175632",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/better-than-before/662565554",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ilan Bluestone"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:26.519Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/cc/8a/62cc8a16-535b-5c54-5b82-186b71dbc069/mzaf_16574595901583155597.plus.aac.p.m4a",
+          "sha256": "2fc08369b27e2fff8bd06dcd475a627cf82c9cbf90484a5bb2d0c83c17e20d82",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.022766,
+            "pcmBytes": 5300112
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "e39844ae49c971d62585930d11fb0962225b3d99446a1bfed8779dd91559ab89",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1420750696701845,
+          "checkedAt": "2026-12-17T20:07:26.519Z",
+          "recordingId": "apple_music:662565903",
+          "artist": "Ilan Bluestone",
+          "song": "Better Than Before",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/cc/8a/62cc8a16-535b-5c54-5b82-186b71dbc069/mzaf_16574595901583155597.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "17154f3cd45b857fdbb4c8b00380327bca5ef7ab06460a53e906344bafb43010"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T00:58:29.699Z",
+  "checkedAt": "2026-12-17T20:08:05.519Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:190976118",

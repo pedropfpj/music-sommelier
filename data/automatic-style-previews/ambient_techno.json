@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ambient_techno",
-  "checkedAt": "2026-12-15T01:05:15.280Z",
+  "checkedAt": "2026-12-17T20:07:41.849Z",
   "records": [
     {
       "row": {
@@ -850,6 +850,358 @@
           "extraPlayCalls": 0,
           "receiptSha256": "cbd6fc8aa41d4ec027c41353136e2e8ce3e0a2a17012847cd2319f2f77babcae",
           "approvedInputRecordSha256": "c345f12ab9c38341841cbb5719faf78cbb655d07be48536086a165c14805c8fe"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "FehlZündung",
+        "song": "Zwei (Mix 2)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/02/66/340266f4-714f-ac3b-eba9-e227f52fd02f/mzaf_18073203788322396297.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6d/02/d3/6d02d326-02de-45d3-1381-c52824a7c333/cover_10289758.jpg/600x600bb.jpg",
+        "release_date": "2023-08-24",
+        "duration_sec": "368.458",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/zwei-mix-2/1714842040",
+        "source_url": "https://music.apple.com/us/album/zwei-mix-2/1714842040?i=1714842169&uo=4",
+        "recording_id": "apple_music:1714842169",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "FehlZündung",
+        "song": "Zwei (Mix 2)",
+        "recordingUrl": "https://music.apple.com/us/album/zwei-mix-2/1714842040?i=1714842169&uo=4",
+        "recordingId": "apple_music:1714842169",
+        "provider": "apple_music",
+        "appleTrackId": "1714842169",
+        "releaseTitle": "Ambient Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/02/66/340266f4-714f-ac3b-eba9-e227f52fd02f/mzaf_18073203788322396297.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/zwei-mix-2/1714842040",
+        "evidenceLabel": "Apple Music · Ambient Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714842040",
+        "appleArtistId": "916106507",
+        "applePrimaryGenre": "Techno",
+        "metadataUrl": "https://music.apple.com/us/album/zwei-mix-2/1714842040",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "FehlZündung"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:43.637Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/02/66/340266f4-714f-ac3b-eba9-e227f52fd02f/mzaf_18073203788322396297.plus.aac.p.m4a",
+          "sha256": "5a110baac5afa43477d07bed312a396e83e96ee1010102cf469e4fecd589cc09",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000998,
+            "pcmBytes": 5296272
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "054ac87e713f5ed6793db8a0fa68ef25b5ead90a444f73b01b20eb2320f97b37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.190959000669174,
+          "checkedAt": "2026-12-17T20:06:43.637Z",
+          "recordingId": "apple_music:1714842169",
+          "artist": "FehlZündung",
+          "song": "Zwei (Mix 2)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/02/66/340266f4-714f-ac3b-eba9-e227f52fd02f/mzaf_18073203788322396297.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "970d6189d7b782d6aa30f549dee7497cdb274624b33e1b33ed9457d84351c0ee"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Transpo",
+        "song": "Transformation Two",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/73/a0/0c73a0c2-7931-5818-66ed-06b36a37e277/mzaf_17223047789061723497.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6d/02/d3/6d02d326-02de-45d3-1381-c52824a7c333/cover_10289758.jpg/600x600bb.jpg",
+        "release_date": "2023-10-05",
+        "duration_sec": "234.031",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/transformation-two/1714842040",
+        "source_url": "https://music.apple.com/us/album/transformation-two/1714842040?i=1714842182&uo=4",
+        "recording_id": "apple_music:1714842182",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Transpo",
+        "song": "Transformation Two",
+        "recordingUrl": "https://music.apple.com/us/album/transformation-two/1714842040?i=1714842182&uo=4",
+        "recordingId": "apple_music:1714842182",
+        "provider": "apple_music",
+        "appleTrackId": "1714842182",
+        "releaseTitle": "Ambient Techno",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/73/a0/0c73a0c2-7931-5818-66ed-06b36a37e277/mzaf_17223047789061723497.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/transformation-two/1714842040",
+        "evidenceLabel": "Apple Music · Ambient Techno",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1714842040",
+        "appleArtistId": "1440883814",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/transformation-two/1714842040",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Transpo"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:34.473Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/73/a0/0c73a0c2-7931-5818-66ed-06b36a37e277/mzaf_17223047789061723497.plus.aac.p.m4a",
+          "sha256": "ace3dd39f797946b0d78bf7506c870b87d5312b889e67572fb9fe6e9b5299d91",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.001814,
+            "pcmBytes": 5296416
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "054ac87e713f5ed6793db8a0fa68ef25b5ead90a444f73b01b20eb2320f97b37",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1454454770022315,
+          "checkedAt": "2026-12-17T20:05:34.473Z",
+          "recordingId": "apple_music:1714842182",
+          "artist": "Transpo",
+          "song": "Transformation Two",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/73/a0/0c73a0c2-7931-5818-66ed-06b36a37e277/mzaf_17223047789061723497.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2d1d32a0f14cdd780c074c160e5c162ec22f4e44817c17fa4e062480dcd63aa0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "An Eagle In Your Mind",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/60/ab/a460abce-ffe9-5a7d-acd0-1d861c3a81b2/mzaf_9320711111158771327.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b5/4c/c2/b54cc20d-03f5-f2c4-4a0d-9b51ad65af89/dj.txuslqgv.jpg/600x600bb.jpg",
+        "release_date": "1998-04-20",
+        "duration_sec": "385.52",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/genre/ambient-techno-ma0000012032/songs",
+        "source_url": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "recording_id": "apple_music:281116029",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Boards of Canada",
+        "song": "An Eagle In Your Mind",
+        "recordingUrl": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024?i=281116029&uo=4",
+        "recordingId": "apple_music:281116029",
+        "provider": "apple_music",
+        "appleTrackId": "281116029",
+        "releaseTitle": "Music Has the Right to Children",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/60/ab/a460abce-ffe9-5a7d-acd0-1d861c3a81b2/mzaf_9320711111158771327.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/genre/ambient-techno-ma0000012032/songs",
+        "evidenceLabel": "AllMusic · Ambient Techno · Song Highlights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "281116024",
+        "appleArtistId": "2989314",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/an-eagle-in-your-mind/281116024",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Boards of Canada"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:41.849Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/60/ab/a460abce-ffe9-5a7d-acd0-1d861c3a81b2/mzaf_9320711111158771327.plus.aac.p.m4a",
+          "sha256": "15bc8d18420a223271d0bbdf1b6ff195b39d7d30c9e5d33f2c1c11a2a2fc9586",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a0ecb8bbf6e830d285089bec79257757c72d5bdb8c07f21b6fa6050a8ed21c1c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1148555893356447,
+          "checkedAt": "2026-12-17T20:07:41.849Z",
+          "recordingId": "apple_music:281116029",
+          "artist": "Boards of Canada",
+          "song": "An Eagle In Your Mind",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/60/ab/a460abce-ffe9-5a7d-acd0-1d861c3a81b2/mzaf_9320711111158771327.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d88b9cfb26bc983f269674906ef4b42027418a77da1e838dfbd698d5c68dba6a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ambient_techno",
+        "artist": "Aphex Twin",
+        "song": "On",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/7d/21/127d21c0-420d-e4ac-5d3a-9fbd80aa298d/mzaf_8989091938326399279.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/55/9e/dd/mzi.hlncemhk.jpg/600x600bb.jpg",
+        "release_date": "1993-11-15",
+        "duration_sec": "432.893",
+        "artist_genre": "ambient techno",
+        "confidence": "high",
+        "genre_evidence_url": "https://www.allmusic.com/genre/ambient-techno-ma0000012032/songs",
+        "source_url": "https://music.apple.com/us/album/on/282758132?i=282758197&uo=4",
+        "recording_id": "apple_music:282758197",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ambient_techno",
+        "artist": "Aphex Twin",
+        "song": "On",
+        "recordingUrl": "https://music.apple.com/us/album/on/282758132?i=282758197&uo=4",
+        "recordingId": "apple_music:282758197",
+        "provider": "apple_music",
+        "appleTrackId": "282758197",
+        "releaseTitle": "On - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/7d/21/127d21c0-420d-e4ac-5d3a-9fbd80aa298d/mzaf_8989091938326399279.plus.aac.p.m4a",
+        "evidenceUrl": "https://www.allmusic.com/genre/ambient-techno-ma0000012032/songs",
+        "evidenceLabel": "AllMusic · Ambient Techno · Song Highlights",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "282758132",
+        "appleArtistId": "39883194",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/on/282758132",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aphex Twin"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:28.285Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/7d/21/127d21c0-420d-e4ac-5d3a-9fbd80aa298d/mzaf_8989091938326399279.plus.aac.p.m4a",
+          "sha256": "8524461d8aa571f8d079867a941c1dcf8387952a9be2545df4aace5248a5670a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.006984,
+            "pcmBytes": 5297328
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "24bc767aba173b28c565b1f1f46bd8b9a55bae482cbcc566c092ad022a168d29",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1581636006702203,
+          "checkedAt": "2026-12-17T20:06:28.285Z",
+          "recordingId": "apple_music:282758197",
+          "artist": "Aphex Twin",
+          "song": "On",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/7d/21/127d21c0-420d-e4ac-5d3a-9fbd80aa298d/mzaf_8989091938326399279.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "45ce4eb827f32016e462ee4327efe74f71c60ecca4c4380dc34890bfa4af60e3"
         }
       }
     }

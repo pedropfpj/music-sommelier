@@ -3,6 +3,7 @@
 // saved entry is an in-memory input fixture, not a normal recommendation or a
 // real account write. Media, provider responses and playback policies stay real.
 import assert from 'node:assert/strict';
+import { assertStyleCatalogContract } from './style-catalog-contract.mjs';
 import { createHash, randomUUID } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { readFile, writeFile, appendFile, rename, mkdir, lstat, open, unlink } from 'node:fs/promises';
@@ -280,13 +281,13 @@ async function main() {
   // than trusting a different checkout registry for hosted/commit evidence.
   const sourceRegistry = JSON.parse(execFileSync(process.execPath, ['-e', (await expectedBytes('web-genres.js')).toString() + ';process.stdout.write(JSON.stringify(module.exports));'], { maxBuffer: 1024 * 1024 }));
   const definitions = sourceRegistry.groups.flatMap(group => group.styles);
-  assert.equal(definitions.length, 24);
+  assert.equal(definitions.length, WEB_GENRE_STYLES.size);
   assert.deepEqual(definitions.map(style => style.id).sort(), [...WEB_GENRE_STYLES.keys()].sort(), 'Runner and expected registry style IDs agree');
   const manifest = JSON.parse(await expectedBytes('data/runtime-catalog-v1/manifest.json'));
   const catalogMode = option(args, 'catalog', 'all');
   assert.ok(['all', 'genres'].includes(catalogMode));
   const fullStyleIds = Object.keys(manifest.styles).sort();
-  assert.equal(fullStyleIds.length, 204, 'The complete manifest preserves all legacy and new styles');
+  assertStyleCatalogContract(fullStyleIds, 'The complete manifest preserves all legacy and new styles');
   const selectedStyles = option(args, 'styles').split(',').filter(Boolean);
   assert.ok(selectedStyles.every(style => fullStyleIds.includes(style)), 'Requested style must exist');
   const candidateStyleIds = catalogMode === 'genres' ? definitions.map(style => style.id) : fullStyleIds;
@@ -361,7 +362,7 @@ async function main() {
   const coveragePlan = styleIds.map(style => ({ style, rows: plan.filter(entry => entry.row.style === style).length }));
   if (planOnly) {
     const metadataUnavailable = plan.filter(entry => disabledProviderPreflight(entry, disabledProviders));
-    console.log(JSON.stringify({ planOnly: true, browserRun: false, catalogMode, all204Styles: styleIds.length === 204, plannedRows: plan.length, expiredPublishedPreviews: plan.filter(entry => entry.expiredAtPlan).length,
+    console.log(JSON.stringify({ planOnly: true, browserRun: false, catalogMode, allStyles: styleIds.length === fullStyleIds.length, plannedRows: plan.length, expiredPublishedPreviews: plan.filter(entry => entry.expiredAtPlan).length,
       plannedEngineCases: plan.length * engineNames.length, plannedBrowserCandidates: (plan.length - metadataUnavailable.length) * engineNames.length, plannedMetadataUnavailable: metadataUnavailable.length * engineNames.length,
       disabledProviders, disabledProviderEvidence, engines: engineNames, coveragePlan, identityHash, harnessHash, sourceHashes, evidence: 'Local byte/proof validation only; no HTTP/browser/audio availability claim' }, null, 2));
     return;
@@ -455,7 +456,7 @@ async function main() {
     report.allPlaybackVerified = report.assessedAllRows && report.progress.played === target && report.provenance.verificationFinished && !report.assetErrors.length && !report.error && !interrupted;
     report.artwork = { observed: [...latest.values()].filter(attempt => attempt.artwork).length, failures: [...latest.values()].filter(attempt => attempt.artwork && !attempt.artwork.passed).map(attempt => ({ engine: attempt.engine, caseKey: attempt.caseKey, ...attempt.artwork })) };
     report.allRequestedPassed = report.allPlaybackVerified && !report.pageErrors.length && !report.artwork.failures.length;
-    report.passed = report.allRequestedPassed && styleIds.length === 204 && engineNames.length === 2;
+    report.passed = report.allRequestedPassed && styleIds.length === fullStyleIds.length && engineNames.length === 2;
   }
   async function save({ full = false } = {}) {
     summarize();

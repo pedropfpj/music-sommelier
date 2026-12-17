@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "vocal_trance",
-  "checkedAt": "2026-12-15T01:02:12.139Z",
+  "checkedAt": "2026-12-17T20:08:21.794Z",
   "records": [
     {
       "row": {
@@ -1084,6 +1084,534 @@
           "extraPlayCalls": 0,
           "receiptSha256": "45ce4703cde5d92c1a86ee80b344ee34981291540c3d9b54610d0382dc6fec5e",
           "approvedInputRecordSha256": "e12b61e944e6691a5254562a029c00b5e171347f0f2ecf687d2c139a96f77cc0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Stargazers & Fenna Day",
+        "song": "Crystalize",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/80/f6/72/80f672c4-46c4-b097-89e2-f85af08e8bdf/mzaf_12355353190191985316.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/db/b4/57/dbb4578b-2dd9-cb72-f99d-d6bdfc921213/8718857502975.png/600x600bb.jpg",
+        "release_date": "2019-01-11",
+        "duration_sec": "240.0",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/crystalize/1449771195",
+        "source_url": "https://music.apple.com/us/album/crystalize/1449771195?i=1449771197&uo=4",
+        "recording_id": "apple_music:1449771197",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Stargazers & Fenna Day",
+        "song": "Crystalize",
+        "recordingUrl": "https://music.apple.com/us/album/crystalize/1449771195?i=1449771197&uo=4",
+        "recordingId": "apple_music:1449771197",
+        "provider": "apple_music",
+        "appleTrackId": "1449771197",
+        "releaseTitle": "Female Vocal Trance 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/80/f6/72/80f672c4-46c4-b097-89e2-f85af08e8bdf/mzaf_12355353190191985316.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/crystalize/1449771195",
+        "evidenceLabel": "Apple Music · Female Vocal Trance 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1449771195",
+        "appleArtistId": "1352443403",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/crystalize/1449771195",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Stargazers & Fenna Day"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:09.626Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/80/f6/72/80f672c4-46c4-b097-89e2-f85af08e8bdf/mzaf_12355353190191985316.plus.aac.p.m4a",
+          "sha256": "724a9c1f28dc120b7aba5ee62ddd56214cb8c1b0e0806d3bfb25864d230cecff",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a234b2544ee49b4abfb04deb873d43c0614bbd603805f4bd39b8f59e3b0c4ed7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137144274671248,
+          "checkedAt": "2026-12-17T20:08:09.626Z",
+          "recordingId": "apple_music:1449771197",
+          "artist": "Stargazers & Fenna Day",
+          "song": "Crystalize",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/80/f6/72/80f672c4-46c4-b097-89e2-f85af08e8bdf/mzaf_12355353190191985316.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cc30f5b670c7b50ca9cf1ff82b4caa70d3ee87ff789a236d5b50d20cec5b9d22"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Rub!k & Sue McLaren",
+        "song": "Everglow",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5f/c6/de/5fc6de99-6570-afe6-e3f9-bf4c05af631f/mzaf_3482076500263824257.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/db/b4/57/dbb4578b-2dd9-cb72-f99d-d6bdfc921213/8718857502975.png/600x600bb.jpg",
+        "release_date": "2018-12-28",
+        "duration_sec": "217.724",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/everglow/1449771195",
+        "source_url": "https://music.apple.com/us/album/everglow/1449771195?i=1449771199&uo=4",
+        "recording_id": "apple_music:1449771199",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Rub!k & Sue McLaren",
+        "song": "Everglow",
+        "recordingUrl": "https://music.apple.com/us/album/everglow/1449771195?i=1449771199&uo=4",
+        "recordingId": "apple_music:1449771199",
+        "provider": "apple_music",
+        "appleTrackId": "1449771199",
+        "releaseTitle": "Female Vocal Trance 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5f/c6/de/5fc6de99-6570-afe6-e3f9-bf4c05af631f/mzaf_3482076500263824257.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/everglow/1449771195",
+        "evidenceLabel": "Apple Music · Female Vocal Trance 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1449771195",
+        "appleArtistId": "1239948399",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/everglow/1449771195",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Rub!k & Sue McLaren"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:01.261Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5f/c6/de/5fc6de99-6570-afe6-e3f9-bf4c05af631f/mzaf_3482076500263824257.plus.aac.p.m4a",
+          "sha256": "012084c78746421469f9f18548d120ef5ac5651a6df3b252451c67b67a64ee95",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a234b2544ee49b4abfb04deb873d43c0614bbd603805f4bd39b8f59e3b0c4ed7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1698108160009935,
+          "checkedAt": "2026-12-17T20:08:01.261Z",
+          "recordingId": "apple_music:1449771199",
+          "artist": "Rub!k & Sue McLaren",
+          "song": "Everglow",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5f/c6/de/5fc6de99-6570-afe6-e3f9-bf4c05af631f/mzaf_3482076500263824257.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6fc19bc67b7e465463719f0831b4c0cfc9e29c51e3ca3ddad576dc56725c0db7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Nitrous Oxide & Sarah Russell",
+        "song": "Lower Than the Ground",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/57/bd/6157bd21-9796-38ed-ce7d-62ba7a3ad9d4/mzaf_14015675708455951133.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/db/b4/57/dbb4578b-2dd9-cb72-f99d-d6bdfc921213/8718857502975.png/600x600bb.jpg",
+        "release_date": "2018-11-16",
+        "duration_sec": "202.826",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lower-than-the-ground/1449771195",
+        "source_url": "https://music.apple.com/us/album/lower-than-the-ground/1449771195?i=1449771203&uo=4",
+        "recording_id": "apple_music:1449771203",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Nitrous Oxide & Sarah Russell",
+        "song": "Lower Than the Ground",
+        "recordingUrl": "https://music.apple.com/us/album/lower-than-the-ground/1449771195?i=1449771203&uo=4",
+        "recordingId": "apple_music:1449771203",
+        "provider": "apple_music",
+        "appleTrackId": "1449771203",
+        "releaseTitle": "Female Vocal Trance 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/57/bd/6157bd21-9796-38ed-ce7d-62ba7a3ad9d4/mzaf_14015675708455951133.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lower-than-the-ground/1449771195",
+        "evidenceLabel": "Apple Music · Female Vocal Trance 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1449771195",
+        "appleArtistId": "181143405",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/lower-than-the-ground/1449771195",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nitrous Oxide & Sarah Russell"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:21.794Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/57/bd/6157bd21-9796-38ed-ce7d-62ba7a3ad9d4/mzaf_14015675708455951133.plus.aac.p.m4a",
+          "sha256": "ceed1f801c3bb1555d894b9d92ccb41301f7ffbc0f62cd3ebc36e280eb6e63b3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a234b2544ee49b4abfb04deb873d43c0614bbd603805f4bd39b8f59e3b0c4ed7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2041185513345214,
+          "checkedAt": "2026-12-17T20:08:21.794Z",
+          "recordingId": "apple_music:1449771203",
+          "artist": "Nitrous Oxide & Sarah Russell",
+          "song": "Lower Than the Ground",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/61/57/bd/6157bd21-9796-38ed-ce7d-62ba7a3ad9d4/mzaf_14015675708455951133.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0b169f4f722c0d610286591a39ec7d8133dafd934c5c49138c00ea1f7ab8301a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Drival & Michele C.",
+        "song": "Saviour",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/c2/91/d9c291cd-6186-2cea-029d-bd1868b363ce/mzaf_6039614170460375839.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/db/b4/57/dbb4578b-2dd9-cb72-f99d-d6bdfc921213/8718857502975.png/600x600bb.jpg",
+        "release_date": "2019-01-04",
+        "duration_sec": "203.478",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/saviour/1449771195",
+        "source_url": "https://music.apple.com/us/album/saviour/1449771195?i=1449771204&uo=4",
+        "recording_id": "apple_music:1449771204",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Drival & Michele C.",
+        "song": "Saviour",
+        "recordingUrl": "https://music.apple.com/us/album/saviour/1449771195?i=1449771204&uo=4",
+        "recordingId": "apple_music:1449771204",
+        "provider": "apple_music",
+        "appleTrackId": "1449771204",
+        "releaseTitle": "Female Vocal Trance 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/c2/91/d9c291cd-6186-2cea-029d-bd1868b363ce/mzaf_6039614170460375839.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/saviour/1449771195",
+        "evidenceLabel": "Apple Music · Female Vocal Trance 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1449771195",
+        "appleArtistId": "893999973",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/saviour/1449771195",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Drival & Michele C."
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:58.190Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/c2/91/d9c291cd-6186-2cea-029d-bd1868b363ce/mzaf_6039614170460375839.plus.aac.p.m4a",
+          "sha256": "d4cf6d43c1f6c65eaa36227e566b02133a74a994ee98afbc5e474d355cfece29",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a234b2544ee49b4abfb04deb873d43c0614bbd603805f4bd39b8f59e3b0c4ed7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1444936626710436,
+          "checkedAt": "2026-12-17T20:07:58.190Z",
+          "recordingId": "apple_music:1449771204",
+          "artist": "Drival & Michele C.",
+          "song": "Saviour",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/c2/91/d9c291cd-6186-2cea-029d-bd1868b363ce/mzaf_6039614170460375839.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d73a154fff0e0851c92766bef717bbfe51b0eb455dbd35d986b003a4b2c2d70a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Costa & Cathy Burton",
+        "song": "Always",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/74/ad/7574adef-8605-02e2-7bc7-c5ec4f50f79b/mzaf_10228103509051616377.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/db/b4/57/dbb4578b-2dd9-cb72-f99d-d6bdfc921213/8718857502975.png/600x600bb.jpg",
+        "release_date": "2019-01-25",
+        "duration_sec": "217.588",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/always/1449771195",
+        "source_url": "https://music.apple.com/us/album/always/1449771195?i=1449771388&uo=4",
+        "recording_id": "apple_music:1449771388",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Costa & Cathy Burton",
+        "song": "Always",
+        "recordingUrl": "https://music.apple.com/us/album/always/1449771195?i=1449771388&uo=4",
+        "recordingId": "apple_music:1449771388",
+        "provider": "apple_music",
+        "appleTrackId": "1449771388",
+        "releaseTitle": "Female Vocal Trance 2019",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/74/ad/7574adef-8605-02e2-7bc7-c5ec4f50f79b/mzaf_10228103509051616377.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/always/1449771195",
+        "evidenceLabel": "Apple Music · Female Vocal Trance 2019",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1449771195",
+        "appleArtistId": "16991379",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/always/1449771195",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Costa & Cathy Burton"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:03.536Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/74/ad/7574adef-8605-02e2-7bc7-c5ec4f50f79b/mzaf_10228103509051616377.plus.aac.p.m4a",
+          "sha256": "6893b213f607230e76c795410bc87c252afeb917c699aa87786905ab0e75f66b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "a234b2544ee49b4abfb04deb873d43c0614bbd603805f4bd39b8f59e3b0c4ed7",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.132104780326351,
+          "checkedAt": "2026-12-17T20:08:03.536Z",
+          "recordingId": "apple_music:1449771388",
+          "artist": "Costa & Cathy Burton",
+          "song": "Always",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/74/ad/7574adef-8605-02e2-7bc7-c5ec4f50f79b/mzaf_10228103509051616377.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8874483c24a61b2fcc512dffadb3bbe8cd710736aced469c9c93218555edd5e6"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "vocal_trance",
+        "artist": "Smith & Pledger",
+        "song": "Forever (Vocal Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fb/18/6a/fb186ab9-8cc4-87ef-b60e-ebe7371fab23/mzaf_6273677256203026731.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/55/96/2d/mzi.ujterwqy.jpg/600x600bb.jpg",
+        "release_date": "2004-01-01",
+        "duration_sec": "429.813",
+        "artist_genre": "vocal trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/forever-vocal-mix/296497181",
+        "source_url": "https://music.apple.com/us/album/forever-vocal-mix/296497181?i=296497216&uo=4",
+        "recording_id": "apple_music:296497216",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "vocal_trance",
+        "artist": "Smith & Pledger",
+        "song": "Forever (Vocal Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/forever-vocal-mix/296497181?i=296497216&uo=4",
+        "recordingId": "apple_music:296497216",
+        "provider": "apple_music",
+        "appleTrackId": "296497216",
+        "releaseTitle": "The Best of Anjunabeats Vocal Trance, Vol. 2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fb/18/6a/fb186ab9-8cc4-87ef-b60e-ebe7371fab23/mzaf_6273677256203026731.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/forever-vocal-mix/296497181",
+        "evidenceLabel": "Apple Music · The Best of Anjunabeats Vocal Trance, Vol. 2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "296497181",
+        "appleArtistId": "78997819",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/forever-vocal-mix/296497181",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Smith & Pledger"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:34.829Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fb/18/6a/fb186ab9-8cc4-87ef-b60e-ebe7371fab23/mzaf_6273677256203026731.plus.aac.p.m4a",
+          "sha256": "ddf3141c001661d3d1e6487d47abbbd527bae11b70ff7e5135ac996ce4df305a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "41fb6131a4d423461dd530a369b21d2814b47a5d8b11839949360f247121cd36",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.141628951000618,
+          "checkedAt": "2026-12-17T20:07:34.829Z",
+          "recordingId": "apple_music:296497216",
+          "artist": "Smith & Pledger",
+          "song": "Forever (Vocal Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fb/18/6a/fb186ab9-8cc4-87ef-b60e-ebe7371fab23/mzaf_6273677256203026731.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4e9dfd45a87100ab8abce7a49da5b778495d1d9b05eba710fde14112dca7e332"
         }
       }
     }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "electronic_dance_pop",
-  "checkedAt": "2026-12-15T01:04:41.171Z",
+  "checkedAt": "2026-12-17T20:04:31.152Z",
   "records": [
     {
       "row": {
@@ -924,6 +924,94 @@
           "extraPlayCalls": 0,
           "receiptSha256": "b70c812de5f0a643c329643d0d035590e61f0fe158bcf3fca125408986163afd",
           "approvedInputRecordSha256": "75e0c7e0d997e57a19716cf22b3926e90b13b6cec8501ee92f8c779d550750a1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "electronic_dance_pop",
+        "artist": "Aqua",
+        "song": "Barbie Girl",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/b7/7d/3db77df0-d9a3-b60e-0714-41fd79b9ebff/mzaf_3692738463507322199.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/77/57/ba/7757ba77-0163-a195-950b-95786aa7a90e/17UMGIM98492.rgb.jpg/600x600bb.jpg",
+        "release_date": "1997-04-01",
+        "duration_sec": "197.907",
+        "artist_genre": "electronic dance pop",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "source_url": "https://music.apple.com/us/album/barbie-girl/1443758468?i=1443758761&uo=4",
+        "recording_id": "apple_music:1443758761",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "electronic_dance_pop",
+        "artist": "Aqua",
+        "song": "Barbie Girl",
+        "recordingUrl": "https://music.apple.com/us/album/barbie-girl/1443758468?i=1443758761&uo=4",
+        "recordingId": "apple_music:1443758761",
+        "provider": "apple_music",
+        "appleTrackId": "1443758761",
+        "releaseTitle": "Barbie Girl - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/b7/7d/3db77df0-d9a3-b60e-0714-41fd79b9ebff/mzaf_3692738463507322199.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/dance-pop-essentials/pl.76388080f1ea43959c8a4282fd44392f",
+        "evidenceLabel": "Dance Pop Essentials - Playlist - Apple Music · Barbie Girl",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1443758468",
+        "appleArtistId": "62978",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/barbie-girl/1443758468",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Aqua"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:31.152Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/b7/7d/3db77df0-d9a3-b60e-0714-41fd79b9ebff/mzaf_3692738463507322199.plus.aac.p.m4a",
+          "sha256": "da76ed4558a3c7d865b39158d3f0f58b2caa47e616e5cadafbcad5ab74d74ec6",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.017596,
+            "pcmBytes": 5299200
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "aede9558e9e164f41321fe3106233872e88d431b3a19b33bcedf16a564e13c85",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.112234106667773,
+          "checkedAt": "2026-12-17T20:04:31.152Z",
+          "recordingId": "apple_music:1443758761",
+          "artist": "Aqua",
+          "song": "Barbie Girl",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/b7/7d/3db77df0-d9a3-b60e-0714-41fd79b9ebff/mzaf_3692738463507322199.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "89dd17820b6ce2629cf8bb7b158c852526ac3f53f86c977e7b32d459030c10cb"
         }
       }
     }

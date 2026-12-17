@@ -1009,6 +1009,182 @@
           "approvedInputRecordSha256": "8ee70d7717649c067d62d6935d6e20142570193ed355de72a93be50ed0541951"
         }
       }
+    },
+    {
+      "row": {
+        "style": "future_bass",
+        "artist": "Vladees",
+        "song": "Brostep",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c9/29/ce/c929cea4-4994-cd9a-ea8a-0cd32b3c32f9/mzaf_6853851334850482265.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5b/9b/ba/5b9bba18-a069-16ac-5333-71c89e4bea92/TEMR026.jpg/600x600bb.jpg",
+        "release_date": "2018-11-16",
+        "duration_sec": "235.538",
+        "artist_genre": "future bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/brostep/1699253624",
+        "source_url": "https://music.apple.com/us/album/brostep/1699253624?i=1699253766&uo=4",
+        "recording_id": "apple_music:1699253766",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_bass",
+        "artist": "Vladees",
+        "song": "Brostep",
+        "recordingUrl": "https://music.apple.com/us/album/brostep/1699253624?i=1699253766&uo=4",
+        "recordingId": "apple_music:1699253766",
+        "provider": "apple_music",
+        "appleTrackId": "1699253766",
+        "releaseTitle": "Best Future Bass Vol.2",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c9/29/ce/c929cea4-4994-cd9a-ea8a-0cd32b3c32f9/mzaf_6853851334850482265.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/brostep/1699253624",
+        "evidenceLabel": "Apple Music · Best Future Bass Vol.2",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1699253624",
+        "appleArtistId": "1020535734",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/brostep/1699253624",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Vladees"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:54.558Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c9/29/ce/c929cea4-4994-cd9a-ea8a-0cd32b3c32f9/mzaf_6853851334850482265.plus.aac.p.m4a",
+          "sha256": "0b551d89ebd7a3581ec9cdd5c2691588cce3227a3465845efe9774dacd6a86be",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000181,
+            "pcmBytes": 5296128
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9f2e47aed9940ac57ced91c8ef676a421818cc2b346a859f82677d1357bbc393",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1590070419974197,
+          "checkedAt": "2026-12-17T20:08:54.558Z",
+          "recordingId": "apple_music:1699253766",
+          "artist": "Vladees",
+          "song": "Brostep",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c9/29/ce/c929cea4-4994-cd9a-ea8a-0cd32b3c32f9/mzaf_6853851334850482265.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8796c9c7beba80804af62df28aee195999d364b0593dd765793871751c8f7ddd"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "future_bass",
+        "artist": "Randomer",
+        "song": "Puzzled",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/91/8b/1e/918b1e27-5da2-7359-1a3c-493e3897c8ff/mzaf_5974598960325608442.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/70/66/1a/mzi.bpxhwdyo.jpg/600x600bb.jpg",
+        "release_date": "2010-09-20",
+        "duration_sec": "318.067",
+        "artist_genre": "future bass",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/puzzled/393096212",
+        "source_url": "https://music.apple.com/gb/album/puzzled/393096212?i=393096248&uo=4",
+        "recording_id": "apple_music:393096248",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "future_bass",
+        "artist": "Randomer",
+        "song": "Puzzled",
+        "recordingUrl": "https://music.apple.com/gb/album/puzzled/393096212?i=393096248&uo=4",
+        "recordingId": "apple_music:393096248",
+        "provider": "apple_music",
+        "appleTrackId": "393096248",
+        "releaseTitle": "Future Bass",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/91/8b/1e/918b1e27-5da2-7359-1a3c-493e3897c8ff/mzaf_5974598960325608442.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/puzzled/393096212",
+        "evidenceLabel": "Apple Music · Future Bass",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "393096212",
+        "appleArtistId": "274077178",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/puzzled/393096212",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Randomer"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:00.640Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/91/8b/1e/918b1e27-5da2-7359-1a3c-493e3897c8ff/mzaf_5974598960325608442.plus.aac.p.m4a",
+          "sha256": "e84739597291fffc6d03c3509f0187c1e640e9f2c1366b28cd4420581a14a0dc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ea7d48cce6ffcde575400e54b38b3404180fe611528d050767a9b6ea8e25a090",
+          "width": 570,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1762796186655824,
+          "checkedAt": "2026-12-17T20:09:00.640Z",
+          "recordingId": "apple_music:393096248",
+          "artist": "Randomer",
+          "song": "Puzzled",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/91/8b/1e/918b1e27-5da2-7359-1a3c-493e3897c8ff/mzaf_5974598960325608442.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "514b0eb20bd45c64b92956d86a34ff5b8874221c68c32a8899d924fd4719e4a4"
+        }
+      }
     }
   ],
   "identityAliases": [],
@@ -1047,7 +1223,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-12-15T01:00:08.322Z",
+  "checkedAt": "2026-12-17T20:09:00.640Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:679247788",

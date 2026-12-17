@@ -739,12 +739,716 @@
           "approvedInputRecordSha256": "129a30fb0b67c11f6ea943f935925ae972ab509bcc8fe4812de1ec3b41592f94"
         }
       }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Sunmote",
+        "song": "Canara",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/85/87/c485878f-c9f3-afb3-edf1-d27f302ba4bd/mzaf_6663688703815759585.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5c/06/4d/5c064df2-8a5a-e3d5-47b8-86b501b8faf1/191079601936_cover.jpg/600x600bb.jpg",
+        "release_date": "2016-12-05",
+        "duration_sec": "269.596",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/canara/1261395421",
+        "source_url": "https://music.apple.com/us/album/canara/1261395421?i=1261395423&uo=4",
+        "recording_id": "apple_music:1261395423",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Sunmote",
+        "song": "Canara",
+        "recordingUrl": "https://music.apple.com/us/album/canara/1261395421?i=1261395423&uo=4",
+        "recordingId": "apple_music:1261395423",
+        "provider": "apple_music",
+        "appleTrackId": "1261395423",
+        "releaseTitle": "Edm Festival",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/85/87/c485878f-c9f3-afb3-edf1-d27f302ba4bd/mzaf_6663688703815759585.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/canara/1261395421",
+        "evidenceLabel": "Apple Music · Edm Festival",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1261395421",
+        "appleArtistId": "1075857758",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/canara/1261395421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Sunmote"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:50.062Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/85/87/c485878f-c9f3-afb3-edf1-d27f302ba4bd/mzaf_6663688703815759585.plus.aac.p.m4a",
+          "sha256": "efe36b477a3741a5af29b23798e2962d7f9694a359c08a0b79bf8af78267ef95",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9dc7600853f099372b240cf090a7a601682cf6ec3ff643f4b72762616a1883b0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.127539763664916,
+          "checkedAt": "2026-12-17T20:08:50.062Z",
+          "recordingId": "apple_music:1261395423",
+          "artist": "Sunmote",
+          "song": "Canara",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/c4/85/87/c485878f-c9f3-afb3-edf1-d27f302ba4bd/mzaf_6663688703815759585.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ebd05251a0a5b8c28b4013190022c8df4625cd3bed7a245f8dc161fe1bfd52b5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Ruslan Shalbekov",
+        "song": "Milky Way",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/c1/b6/a9/c1b6a9be-aaa4-8a47-0142-38bb932e1005/mzaf_6733063034855904905.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5c/06/4d/5c064df2-8a5a-e3d5-47b8-86b501b8faf1/191079601936_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-04-14",
+        "duration_sec": "250.953",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/milky-way/1261395421",
+        "source_url": "https://music.apple.com/us/album/milky-way/1261395421?i=1261395426&uo=4",
+        "recording_id": "apple_music:1261395426",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Ruslan Shalbekov",
+        "song": "Milky Way",
+        "recordingUrl": "https://music.apple.com/us/album/milky-way/1261395421?i=1261395426&uo=4",
+        "recordingId": "apple_music:1261395426",
+        "provider": "apple_music",
+        "appleTrackId": "1261395426",
+        "releaseTitle": "Edm Festival",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/c1/b6/a9/c1b6a9be-aaa4-8a47-0142-38bb932e1005/mzaf_6733063034855904905.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/milky-way/1261395421",
+        "evidenceLabel": "Apple Music · Edm Festival",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1261395421",
+        "appleArtistId": "1214847988",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/milky-way/1261395421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ruslan Shalbekov"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:10:01.667Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/c1/b6/a9/c1b6a9be-aaa4-8a47-0142-38bb932e1005/mzaf_6733063034855904905.plus.aac.p.m4a",
+          "sha256": "0b7a64a8479ea3f301baac2d94148278168461da380459bbbf3bff32b4c52ce3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9dc7600853f099372b240cf090a7a601682cf6ec3ff643f4b72762616a1883b0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.219417865998863,
+          "checkedAt": "2026-12-17T20:10:01.667Z",
+          "recordingId": "apple_music:1261395426",
+          "artist": "Ruslan Shalbekov",
+          "song": "Milky Way",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/c1/b6/a9/c1b6a9be-aaa4-8a47-0142-38bb932e1005/mzaf_6733063034855904905.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "a760c2b09ae24cc25fd0334a830b59f0adb26c802446355a179691f94b5b6009"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Chezed",
+        "song": "Undead",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/78/85/b5/7885b508-1a28-6a89-76f1-03aa8ca63ee9/mzaf_5527775009203747404.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5c/06/4d/5c064df2-8a5a-e3d5-47b8-86b501b8faf1/191079601936_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-05-20",
+        "duration_sec": "185.184",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/undead/1261395421",
+        "source_url": "https://music.apple.com/us/album/undead/1261395421?i=1261395428&uo=4",
+        "recording_id": "apple_music:1261395428",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Chezed",
+        "song": "Undead",
+        "recordingUrl": "https://music.apple.com/us/album/undead/1261395421?i=1261395428&uo=4",
+        "recordingId": "apple_music:1261395428",
+        "provider": "apple_music",
+        "appleTrackId": "1261395428",
+        "releaseTitle": "Edm Festival",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/78/85/b5/7885b508-1a28-6a89-76f1-03aa8ca63ee9/mzaf_5527775009203747404.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/undead/1261395421",
+        "evidenceLabel": "Apple Music · Edm Festival",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1261395421",
+        "appleArtistId": "1144997347",
+        "applePrimaryGenre": "Dubstep",
+        "metadataUrl": "https://music.apple.com/us/album/undead/1261395421",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chezed"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:36.052Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/78/85/b5/7885b508-1a28-6a89-76f1-03aa8ca63ee9/mzaf_5527775009203747404.plus.aac.p.m4a",
+          "sha256": "eff9751e1f00bdaa86121c26ecc7c20117e3aaef2d88b33a0d24b0932f8445ca",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "9dc7600853f099372b240cf090a7a601682cf6ec3ff643f4b72762616a1883b0",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1839334546609797,
+          "checkedAt": "2026-12-17T20:08:36.052Z",
+          "recordingId": "apple_music:1261395428",
+          "artist": "Chezed",
+          "song": "Undead",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/78/85/b5/7885b508-1a28-6a89-76f1-03aa8ca63ee9/mzaf_5527775009203747404.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "47b182d495acb94417f4d6b02d2e970a2ef9212fea97414f9d842ac87fe379e2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "XSerDJ",
+        "song": "July",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/0d/6d/8a/0d6d8a4f-6e06-e8e7-5364-da4029eeec06/mzaf_1691794712948121048.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3c/6d/24/3c6d2449-5f79-30b2-8999-e4b9736c22b2/191079865208_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-08-29",
+        "duration_sec": "253.913",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/july/1307568796",
+        "source_url": "https://music.apple.com/us/album/july/1307568796?i=1307568812&uo=4",
+        "recording_id": "apple_music:1307568812",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "XSerDJ",
+        "song": "July",
+        "recordingUrl": "https://music.apple.com/us/album/july/1307568796?i=1307568812&uo=4",
+        "recordingId": "apple_music:1307568812",
+        "provider": "apple_music",
+        "appleTrackId": "1307568812",
+        "releaseTitle": "Edm Festival (Vol.1)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/0d/6d/8a/0d6d8a4f-6e06-e8e7-5364-da4029eeec06/mzaf_1691794712948121048.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/july/1307568796",
+        "evidenceLabel": "Apple Music · Edm Festival (Vol.1)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1307568796",
+        "appleArtistId": "1264677685",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/july/1307568796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "XSerDJ"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:35.459Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/0d/6d/8a/0d6d8a4f-6e06-e8e7-5364-da4029eeec06/mzaf_1691794712948121048.plus.aac.p.m4a",
+          "sha256": "b7b7729f4a74b81d4e982453df9d2f5aabb96995d797bd78e95b687502328bce",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "23a3f8fbb4d9338d05021f883be2965b8324c0d3ad715081691486c3118c7cfa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1315955436692096,
+          "checkedAt": "2026-12-17T20:08:35.459Z",
+          "recordingId": "apple_music:1307568812",
+          "artist": "XSerDJ",
+          "song": "July",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/0d/6d/8a/0d6d8a4f-6e06-e8e7-5364-da4029eeec06/mzaf_1691794712948121048.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b7f5353f8bb5f89c87019db076a818dc63b9f3964a20933c4522c6224ba3537e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Yuri Yavorovskiy",
+        "song": "Comes",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/01/7c/d2/017cd217-655e-85ad-7813-5663e331d0c9/mzaf_4131366676828903764.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3c/6d/24/3c6d2449-5f79-30b2-8999-e4b9736c22b2/191079865208_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-05-22",
+        "duration_sec": "338.25",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/comes/1307568796",
+        "source_url": "https://music.apple.com/us/album/comes/1307568796?i=1307568814&uo=4",
+        "recording_id": "apple_music:1307568814",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Yuri Yavorovskiy",
+        "song": "Comes",
+        "recordingUrl": "https://music.apple.com/us/album/comes/1307568796?i=1307568814&uo=4",
+        "recordingId": "apple_music:1307568814",
+        "provider": "apple_music",
+        "appleTrackId": "1307568814",
+        "releaseTitle": "Edm Festival (Vol.1)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/01/7c/d2/017cd217-655e-85ad-7813-5663e331d0c9/mzaf_4131366676828903764.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/comes/1307568796",
+        "evidenceLabel": "Apple Music · Edm Festival (Vol.1)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1307568796",
+        "appleArtistId": "1082725292",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/comes/1307568796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Yuri Yavorovskiy"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:10:01.745Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/01/7c/d2/017cd217-655e-85ad-7813-5663e331d0c9/mzaf_4131366676828903764.plus.aac.p.m4a",
+          "sha256": "ec34fe6a0878ab93d59aa24b7855f881969d9bb58867fb6f90a03e468a89a3f7",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "23a3f8fbb4d9338d05021f883be2965b8324c0d3ad715081691486c3118c7cfa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.225195263004771,
+          "checkedAt": "2026-12-17T20:10:01.745Z",
+          "recordingId": "apple_music:1307568814",
+          "artist": "Yuri Yavorovskiy",
+          "song": "Comes",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/01/7c/d2/017cd217-655e-85ad-7813-5663e331d0c9/mzaf_4131366676828903764.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "8c45b9aee7352dd03870234e0e8599f51d33c20f74c7799cc43f0915f4a47d9d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "VSD",
+        "song": "Chewing",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/62/cb/8b/62cb8b42-3793-26c5-7109-73d40cf94a56/mzaf_1531255645956482188.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3c/6d/24/3c6d2449-5f79-30b2-8999-e4b9736c22b2/191079865208_cover.jpg/600x600bb.jpg",
+        "release_date": "2017-09-11",
+        "duration_sec": "172.399",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/chewing/1307568796",
+        "source_url": "https://music.apple.com/us/album/chewing/1307568796?i=1307568816&uo=4",
+        "recording_id": "apple_music:1307568816",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "VSD",
+        "song": "Chewing",
+        "recordingUrl": "https://music.apple.com/us/album/chewing/1307568796?i=1307568816&uo=4",
+        "recordingId": "apple_music:1307568816",
+        "provider": "apple_music",
+        "appleTrackId": "1307568816",
+        "releaseTitle": "Edm Festival (Vol.1)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/62/cb/8b/62cb8b42-3793-26c5-7109-73d40cf94a56/mzaf_1531255645956482188.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/chewing/1307568796",
+        "evidenceLabel": "Apple Music · Edm Festival (Vol.1)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1307568796",
+        "appleArtistId": "428281301",
+        "applePrimaryGenre": "Jungle/Drum'n'bass",
+        "metadataUrl": "https://music.apple.com/us/album/chewing/1307568796",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "VSD"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:23.228Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/62/cb/8b/62cb8b42-3793-26c5-7109-73d40cf94a56/mzaf_1531255645956482188.plus.aac.p.m4a",
+          "sha256": "1db8251aae32af218391669d79e35e6602b8c347b01edd024ab21c1154ed2c69",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "23a3f8fbb4d9338d05021f883be2965b8324c0d3ad715081691486c3118c7cfa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.171271919335005,
+          "checkedAt": "2026-12-17T20:08:23.228Z",
+          "recordingId": "apple_music:1307568816",
+          "artist": "VSD",
+          "song": "Chewing",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/62/cb/8b/62cb8b42-3793-26c5-7109-73d40cf94a56/mzaf_1531255645956482188.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "49a43b2759db1395540b7d78201cfe8be9357f69b58e44b85286d5b230964725"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Jack Star",
+        "song": "Lifeline",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/72/21/c8/7221c8e5-9a5b-06c6-9660-3b4d8b93bfe5/mzaf_16796720558122816492.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d8/8c/4f/d88c4f15-bb8b-02b5-aa0a-37f895e1ffef/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-07-16",
+        "duration_sec": "204.363",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/lifeline/1653808483",
+        "source_url": "https://music.apple.com/us/album/lifeline/1653808483?i=1653808836&uo=4",
+        "recording_id": "apple_music:1653808836",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Jack Star",
+        "song": "Lifeline",
+        "recordingUrl": "https://music.apple.com/us/album/lifeline/1653808483?i=1653808836&uo=4",
+        "recordingId": "apple_music:1653808836",
+        "provider": "apple_music",
+        "appleTrackId": "1653808836",
+        "releaseTitle": "New Year's Eve Rave 2022-2023 (25 Big Room EDM Hits)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/72/21/c8/7221c8e5-9a5b-06c6-9660-3b4d8b93bfe5/mzaf_16796720558122816492.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/lifeline/1653808483",
+        "evidenceLabel": "Apple Music · New Year's Eve Rave 2022-2023 (25 Big Room EDM Hits)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1653808483",
+        "appleArtistId": "1438417617",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/lifeline/1653808483",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Jack Star"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:06.909Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/72/21/c8/7221c8e5-9a5b-06c6-9660-3b4d8b93bfe5/mzaf_16796720558122816492.plus.aac.p.m4a",
+          "sha256": "95b268886be1e15b3504af7820748f5552e929f327ba98604ebf8740ba512961",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f5313325a0c046a1700403ef0bef770fc7ad56b032025d37d656f94b7cb0ad8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1334567353316105,
+          "checkedAt": "2026-12-17T20:09:06.909Z",
+          "recordingId": "apple_music:1653808836",
+          "artist": "Jack Star",
+          "song": "Lifeline",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/72/21/c8/7221c8e5-9a5b-06c6-9660-3b4d8b93bfe5/mzaf_16796720558122816492.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "ed2a1c355bab5048d227e5b2f12bf189a9fe61c69feb66bf749283a3c3cecad0"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "edm",
+        "artist": "Nicolas Campedelli",
+        "song": "Paradise",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/a1/ec/e1a1ecf0-3035-fd1f-ce6e-beef4a7da382/mzaf_1414446775306108504.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d8/8c/4f/d88c4f15-bb8b-02b5-aa0a-37f895e1ffef/cover.jpg/600x600bb.jpg",
+        "release_date": "2021-08-06",
+        "duration_sec": "191.101",
+        "artist_genre": "edm",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/paradise/1653808483",
+        "source_url": "https://music.apple.com/us/album/paradise/1653808483?i=1653809205&uo=4",
+        "recording_id": "apple_music:1653809205",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "edm",
+        "artist": "Nicolas Campedelli",
+        "song": "Paradise",
+        "recordingUrl": "https://music.apple.com/us/album/paradise/1653808483?i=1653809205&uo=4",
+        "recordingId": "apple_music:1653809205",
+        "provider": "apple_music",
+        "appleTrackId": "1653809205",
+        "releaseTitle": "New Year's Eve Rave 2022-2023 (25 Big Room EDM Hits)",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/a1/ec/e1a1ecf0-3035-fd1f-ce6e-beef4a7da382/mzaf_1414446775306108504.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/paradise/1653808483",
+        "evidenceLabel": "Apple Music · New Year's Eve Rave 2022-2023 (25 Big Room EDM Hits)",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1653808483",
+        "appleArtistId": "1558863727",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/paradise/1653808483",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nicolas Campedelli"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:10:09.858Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/a1/ec/e1a1ecf0-3035-fd1f-ce6e-beef4a7da382/mzaf_1414446775306108504.plus.aac.p.m4a",
+          "sha256": "4d15387e7f3c507c330693aadce442503e0a366c37e683ee2c5f1c9d600e00b9",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "7f5313325a0c046a1700403ef0bef770fc7ad56b032025d37d656f94b7cb0ad8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1203433590026286,
+          "checkedAt": "2026-12-17T20:10:09.858Z",
+          "recordingId": "apple_music:1653809205",
+          "artist": "Nicolas Campedelli",
+          "song": "Paradise",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/a1/ec/e1a1ecf0-3035-fd1f-ce6e-beef4a7da382/mzaf_1414446775306108504.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f01e4c8d1b07fd48cc8709bdcd7e5c6aedcc02a039cc59ffdd6d9f7cf1b1d1a5"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T00:56:35.638Z",
+  "checkedAt": "2026-12-17T20:10:09.858Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1020751954",

@@ -821,12 +821,628 @@
           "approvedInputRecordSha256": "abce0543704bbd28761d8d928ca4d9a1018f0153cc555650291c6c34dda6133a"
         }
       }
+    },
+    {
+      "row": {
+        "style": "singeli",
+        "artist": "Dogo Mudiy",
+        "song": "Ndugulawama",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/f8/9a/a9f89ad7-7619-7b30-3048-ef0f8cbbf4b6/mzaf_5879350493206236.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3e/69/b1/3e69b159-1000-ada7-d1c6-989069279c8d/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-06-10",
+        "duration_sec": "445.0",
+        "artist_genre": "singeli",
+        "confidence": "high",
+        "genre_evidence_url": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-sisso",
+        "source_url": "https://music.apple.com/us/album/ndugulawama/1548244601?i=1548244605&uo=4",
+        "recording_id": "apple_music:1548244605",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "singeli",
+        "artist": "Dogo Mudiy",
+        "song": "Ndugulawama",
+        "recordingUrl": "https://music.apple.com/us/album/ndugulawama/1548244601?i=1548244605&uo=4",
+        "recordingId": "apple_music:1548244605",
+        "provider": "apple_music",
+        "appleTrackId": "1548244605",
+        "releaseTitle": "Sounds of Sisso",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/f8/9a/a9f89ad7-7619-7b30-3048-ef0f8cbbf4b6/mzaf_5879350493206236.plus.aac.p.m4a",
+        "evidenceUrl": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-sisso",
+        "evidenceLabel": "Nyege Nyege Tapes, Sounds of Sisso. The label explicitly describes the Dar es Salaam Singeli recordings on this release. Artist, song and runtime match track 4.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1548244601",
+        "appleArtistId": "1439080537",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ndugulawama/1548244601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dogo Mudiy"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:27.982Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/f8/9a/a9f89ad7-7619-7b30-3048-ef0f8cbbf4b6/mzaf_5879350493206236.plus.aac.p.m4a",
+          "sha256": "799f0f69c175198b61891da19029348af571a58c594eaf5ad22a6328635e5129",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ecef5e8816a47547a22c2d5270c517e6e04489b9e5e2cc3b5a0d5845f1063289",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.177434863995576,
+          "checkedAt": "2026-12-17T20:06:27.982Z",
+          "recordingId": "apple_music:1548244605",
+          "artist": "Dogo Mudiy",
+          "song": "Ndugulawama",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/f8/9a/a9f89ad7-7619-7b30-3048-ef0f8cbbf4b6/mzaf_5879350493206236.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b14a8a5257216e0c9c1e1d4c68d3133deb7177747be1af4b1229afb00947baf1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "singeli",
+        "artist": "Ganzi Mdudu",
+        "song": "Chafu Pozi",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/97/2f/39972f31-0d27-75fc-99d3-6e48746b0541/mzaf_4532769713059655102.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3e/69/b1/3e69b159-1000-ada7-d1c6-989069279c8d/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-06-10",
+        "duration_sec": "294.0",
+        "artist_genre": "singeli",
+        "confidence": "high",
+        "genre_evidence_url": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-sisso",
+        "source_url": "https://music.apple.com/us/album/chafu-pozi/1548244601?i=1548244611&uo=4",
+        "recording_id": "apple_music:1548244611",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "singeli",
+        "artist": "Ganzi Mdudu",
+        "song": "Chafu Pozi",
+        "recordingUrl": "https://music.apple.com/us/album/chafu-pozi/1548244601?i=1548244611&uo=4",
+        "recordingId": "apple_music:1548244611",
+        "provider": "apple_music",
+        "appleTrackId": "1548244611",
+        "releaseTitle": "Sounds of Sisso",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/97/2f/39972f31-0d27-75fc-99d3-6e48746b0541/mzaf_4532769713059655102.plus.aac.p.m4a",
+        "evidenceUrl": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-sisso",
+        "evidenceLabel": "Nyege Nyege Tapes, Sounds of Sisso. The label explicitly describes the Dar es Salaam Singeli recordings on this release. Artist, song and runtime match track 7.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1548244601",
+        "appleArtistId": "1439080786",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/chafu-pozi/1548244601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ganzi Mdudu"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:34.457Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/97/2f/39972f31-0d27-75fc-99d3-6e48746b0541/mzaf_4532769713059655102.plus.aac.p.m4a",
+          "sha256": "4f9dc60b4913ff4a4b5a7b77d3d5949b4d87b4cb1ca92763a82e3b5db309ab9a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ecef5e8816a47547a22c2d5270c517e6e04489b9e5e2cc3b5a0d5845f1063289",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.174702001995303,
+          "checkedAt": "2026-12-17T20:06:34.457Z",
+          "recordingId": "apple_music:1548244611",
+          "artist": "Ganzi Mdudu",
+          "song": "Chafu Pozi",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/97/2f/39972f31-0d27-75fc-99d3-6e48746b0541/mzaf_4532769713059655102.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bee57a641af7d23f7e31ede4067d57429d7f91054be10d929ecfd6e8eb253cba"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "singeli",
+        "artist": "Makaveli",
+        "song": "Nammiliki",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/5c/83/da5c83cc-22a2-de62-fe06-8c5bd2875166/mzaf_333754066203324683.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3e/69/b1/3e69b159-1000-ada7-d1c6-989069279c8d/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-06-10",
+        "duration_sec": "303.5",
+        "artist_genre": "singeli",
+        "confidence": "high",
+        "genre_evidence_url": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-sisso",
+        "source_url": "https://music.apple.com/us/album/nammiliki/1548244601?i=1548244620&uo=4",
+        "recording_id": "apple_music:1548244620",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "singeli",
+        "artist": "Makaveli",
+        "song": "Nammiliki",
+        "recordingUrl": "https://music.apple.com/us/album/nammiliki/1548244601?i=1548244620&uo=4",
+        "recordingId": "apple_music:1548244620",
+        "provider": "apple_music",
+        "appleTrackId": "1548244620",
+        "releaseTitle": "Sounds of Sisso",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/5c/83/da5c83cc-22a2-de62-fe06-8c5bd2875166/mzaf_333754066203324683.plus.aac.p.m4a",
+        "evidenceUrl": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-sisso",
+        "evidenceLabel": "Nyege Nyege Tapes, Sounds of Sisso. The label explicitly describes the Dar es Salaam Singeli recordings on this release. Artist, song and runtime match track 10.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1548244601",
+        "appleArtistId": "1592210611",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/nammiliki/1548244601",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Makaveli"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:44.559Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/5c/83/da5c83cc-22a2-de62-fe06-8c5bd2875166/mzaf_333754066203324683.plus.aac.p.m4a",
+          "sha256": "bfe998dd57e03cd2d707ab35175489bdeda84da4bc97a4784d472e6238ded879",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ecef5e8816a47547a22c2d5270c517e6e04489b9e5e2cc3b5a0d5845f1063289",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1533542920009157,
+          "checkedAt": "2026-12-17T20:05:44.559Z",
+          "recordingId": "apple_music:1548244620",
+          "artist": "Makaveli",
+          "song": "Nammiliki",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/5c/83/da5c83cc-22a2-de62-fe06-8c5bd2875166/mzaf_333754066203324683.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "87cb55f70363e913064c09329bfe550196016796c25f91615bc3568b997824e7"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "singeli",
+        "artist": "Dogo Lizzy",
+        "song": "Angekuwepo",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/85/12/94851214-d041-1b17-6aa1-3d3a50f5c896/mzaf_13909927956933411914.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/16/0b/12160b02-36f1-3bd1-3979-cd0865c7762f/24757.jpg/600x600bb.jpg",
+        "release_date": "2021-09-17",
+        "duration_sec": "379.0",
+        "artist_genre": "singeli",
+        "confidence": "high",
+        "genre_evidence_url": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-pamoja",
+        "source_url": "https://music.apple.com/us/album/angekuwepo/1577393791?i=1577394092&uo=4",
+        "recording_id": "apple_music:1577394092",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "singeli",
+        "artist": "Dogo Lizzy",
+        "song": "Angekuwepo",
+        "recordingUrl": "https://music.apple.com/us/album/angekuwepo/1577393791?i=1577394092&uo=4",
+        "recordingId": "apple_music:1577394092",
+        "provider": "apple_music",
+        "appleTrackId": "1577394092",
+        "releaseTitle": "Sounds of Pamoja",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/85/12/94851214-d041-1b17-6aa1-3d3a50f5c896/mzaf_13909927956933411914.plus.aac.p.m4a",
+        "evidenceUrl": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-pamoja",
+        "evidenceLabel": "Nyege Nyege Tapes, Sounds of Pamoja. The label explicitly describes the Dar es Salaam Singeli recordings on this release. Artist, song and runtime match track 3.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1577393791",
+        "appleArtistId": "1577394091",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/angekuwepo/1577393791",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Dogo Lizzy"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:26.993Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/85/12/94851214-d041-1b17-6aa1-3d3a50f5c896/mzaf_13909927956933411914.plus.aac.p.m4a",
+          "sha256": "141099d3fe6a3073851840cc9f59d6289c7b3e7acb7d9011b70da13b1cc77f55",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac8dd8ceb4d15ff73d03dc3a255d3d6c900a1f54833d8aaf14e48a03560f00d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.190990981669699,
+          "checkedAt": "2026-12-17T20:06:26.993Z",
+          "recordingId": "apple_music:1577394092",
+          "artist": "Dogo Lizzy",
+          "song": "Angekuwepo",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/85/12/94851214-d041-1b17-6aa1-3d3a50f5c896/mzaf_13909927956933411914.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "cfc9f02ff6032f8fdd2140f1b4007aa1f6cbe8bc08a5fdc1d5fb3f5c29d29d3f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "singeli",
+        "artist": "MC Dinho",
+        "song": "Kamatia Chini",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/0e/09/900e0990-2cd2-0fd9-a770-a0a93ba7b89b/mzaf_3039701986689795848.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/16/0b/12160b02-36f1-3bd1-3979-cd0865c7762f/24757.jpg/600x600bb.jpg",
+        "release_date": "2021-09-17",
+        "duration_sec": "381.0",
+        "artist_genre": "singeli",
+        "confidence": "high",
+        "genre_evidence_url": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-pamoja",
+        "source_url": "https://music.apple.com/us/album/kamatia-chini/1577393791?i=1577394311&uo=4",
+        "recording_id": "apple_music:1577394311",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "singeli",
+        "artist": "MC Dinho",
+        "song": "Kamatia Chini",
+        "recordingUrl": "https://music.apple.com/us/album/kamatia-chini/1577393791?i=1577394311&uo=4",
+        "recordingId": "apple_music:1577394311",
+        "provider": "apple_music",
+        "appleTrackId": "1577394311",
+        "releaseTitle": "Sounds of Pamoja",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/0e/09/900e0990-2cd2-0fd9-a770-a0a93ba7b89b/mzaf_3039701986689795848.plus.aac.p.m4a",
+        "evidenceUrl": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-pamoja",
+        "evidenceLabel": "Nyege Nyege Tapes, Sounds of Pamoja. The label explicitly describes the Dar es Salaam Singeli recordings on this release. Artist, song and runtime match track 4.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1577393791",
+        "appleArtistId": "574995532",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/kamatia-chini/1577393791",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MC Dinho"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:45.133Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/0e/09/900e0990-2cd2-0fd9-a770-a0a93ba7b89b/mzaf_3039701986689795848.plus.aac.p.m4a",
+          "sha256": "1ce3d32764e1f0a28a7acde512e02f7b8eed74831df219f0c90c344200d68a33",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac8dd8ceb4d15ff73d03dc3a255d3d6c900a1f54833d8aaf14e48a03560f00d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1444941749996884,
+          "checkedAt": "2026-12-17T20:05:45.133Z",
+          "recordingId": "apple_music:1577394311",
+          "artist": "MC Dinho",
+          "song": "Kamatia Chini",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/90/0e/09/900e0990-2cd2-0fd9-a770-a0a93ba7b89b/mzaf_3039701986689795848.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "64b10898cb5bdea5ad8e35144f0ac3de21022b56c89332958255126e109fb06b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "singeli",
+        "artist": "MC Kuke",
+        "song": "Sherehe",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e0/6d/8f/e06d8f22-ea87-9809-26f7-713d74a6f8ca/mzaf_3887388523438347346.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/16/0b/12160b02-36f1-3bd1-3979-cd0865c7762f/24757.jpg/600x600bb.jpg",
+        "release_date": "2021-09-17",
+        "duration_sec": "304.0",
+        "artist_genre": "singeli",
+        "confidence": "high",
+        "genre_evidence_url": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-pamoja",
+        "source_url": "https://music.apple.com/us/album/sherehe/1577393791?i=1577394333&uo=4",
+        "recording_id": "apple_music:1577394333",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "singeli",
+        "artist": "MC Kuke",
+        "song": "Sherehe",
+        "recordingUrl": "https://music.apple.com/us/album/sherehe/1577393791?i=1577394333&uo=4",
+        "recordingId": "apple_music:1577394333",
+        "provider": "apple_music",
+        "appleTrackId": "1577394333",
+        "releaseTitle": "Sounds of Pamoja",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e0/6d/8f/e06d8f22-ea87-9809-26f7-713d74a6f8ca/mzaf_3887388523438347346.plus.aac.p.m4a",
+        "evidenceUrl": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-pamoja",
+        "evidenceLabel": "Nyege Nyege Tapes, Sounds of Pamoja. The label explicitly describes the Dar es Salaam Singeli recordings on this release. Artist, song and runtime match track 7.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1577393791",
+        "appleArtistId": "1577394332",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/sherehe/1577393791",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "MC Kuke"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:21.639Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e0/6d/8f/e06d8f22-ea87-9809-26f7-713d74a6f8ca/mzaf_3887388523438347346.plus.aac.p.m4a",
+          "sha256": "0d4a1d2e02784f44f77466ce9f6ffa2c599420f293826e2e283baf5e18c56730",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac8dd8ceb4d15ff73d03dc3a255d3d6c900a1f54833d8aaf14e48a03560f00d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.175686199329894,
+          "checkedAt": "2026-12-17T20:05:21.639Z",
+          "recordingId": "apple_music:1577394333",
+          "artist": "MC Kuke",
+          "song": "Sherehe",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e0/6d/8f/e06d8f22-ea87-9809-26f7-713d74a6f8ca/mzaf_3887388523438347346.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d3fb774eee27d0c0d7fcc3c9417424d91202f849f72c4aacb06804af6b4b54cb"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "singeli",
+        "artist": "McZo",
+        "song": "Ushauri Wa Bure",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/f9/90/a2f99031-dc6d-fcec-53b3-c616af49f9ed/mzaf_472935139063796717.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/12/16/0b/12160b02-36f1-3bd1-3979-cd0865c7762f/24757.jpg/600x600bb.jpg",
+        "release_date": "2021-09-17",
+        "duration_sec": "529.5",
+        "artist_genre": "singeli",
+        "confidence": "high",
+        "genre_evidence_url": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-pamoja",
+        "source_url": "https://music.apple.com/us/album/ushauri-wa-bure/1577393791?i=1577394564&uo=4",
+        "recording_id": "apple_music:1577394564",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "singeli",
+        "artist": "McZo",
+        "song": "Ushauri Wa Bure",
+        "recordingUrl": "https://music.apple.com/us/album/ushauri-wa-bure/1577393791?i=1577394564&uo=4",
+        "recordingId": "apple_music:1577394564",
+        "provider": "apple_music",
+        "appleTrackId": "1577394564",
+        "releaseTitle": "Sounds of Pamoja",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/f9/90/a2f99031-dc6d-fcec-53b3-c616af49f9ed/mzaf_472935139063796717.plus.aac.p.m4a",
+        "evidenceUrl": "https://nyegenyegetapes.bandcamp.com/album/sounds-of-pamoja",
+        "evidenceLabel": "Nyege Nyege Tapes, Sounds of Pamoja. The label explicitly describes the Dar es Salaam Singeli recordings on this release. Artist, song and runtime match track 11.",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1577393791",
+        "appleArtistId": "1587757024",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/ushauri-wa-bure/1577393791",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "McZo"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:33.854Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/f9/90/a2f99031-dc6d-fcec-53b3-c616af49f9ed/mzaf_472935139063796717.plus.aac.p.m4a",
+          "sha256": "5d2707d7b0fbb826f87306173ea47520b8226f3e46f9cff3bdaf24a9898f4d75",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ac8dd8ceb4d15ff73d03dc3a255d3d6c900a1f54833d8aaf14e48a03560f00d4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1861647436703375,
+          "checkedAt": "2026-12-17T20:04:33.854Z",
+          "recordingId": "apple_music:1577394564",
+          "artist": "McZo",
+          "song": "Ushauri Wa Bure",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/f9/90/a2f99031-dc6d-fcec-53b3-c616af49f9ed/mzaf_472935139063796717.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0cffb4cde86f2a20c1dc3a05004a6cdc1c66e31f38388ca29cb9165e0dcb8427"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T00:59:12.838Z",
+  "checkedAt": "2026-12-17T20:06:34.457Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1758842290",

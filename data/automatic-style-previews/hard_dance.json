@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "hard_dance",
-  "checkedAt": "2026-12-15T01:03:04.750Z",
+  "checkedAt": "2026-12-17T20:08:28.421Z",
   "records": [
     {
       "row": {
@@ -738,6 +738,534 @@
           "extraPlayCalls": 0,
           "receiptSha256": "1a2857c9dca99d63dff99dfa1a94ad15847068703d9304477f793a51a411c3d0",
           "approvedInputRecordSha256": "2d1abdc63fb42a312f429b995de677b09c58239c43b056009c66f45d4ea92cc4"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Ovnimoon & Flegma",
+        "song": "The Liberation",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/7e/9c/8f7e9c7f-4912-5e6f-24f4-13dd4af1f3e1/mzaf_7988460473166551726.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/32/b0/f832b0c9-2fee-2d58-7fa8-01ad7bb2347a/859708768459_cover.jpg/600x600bb.jpg",
+        "release_date": "2011-07-15",
+        "duration_sec": "496.639",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/br/album/the-liberation/1533219813",
+        "source_url": "https://music.apple.com/br/album/the-liberation/1533219813?i=1533220150&uo=4",
+        "recording_id": "apple_music:1533220150",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Ovnimoon & Flegma",
+        "song": "The Liberation",
+        "recordingUrl": "https://music.apple.com/br/album/the-liberation/1533219813?i=1533220150&uo=4",
+        "recordingId": "apple_music:1533220150",
+        "provider": "apple_music",
+        "appleTrackId": "1533220150",
+        "releaseTitle": "101 Hard Dance 2012 Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/7e/9c/8f7e9c7f-4912-5e6f-24f4-13dd4af1f3e1/mzaf_7988460473166551726.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/br/album/the-liberation/1533219813",
+        "evidenceLabel": "Apple Music · 101 Hard Dance 2012 Hits",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533219813",
+        "appleArtistId": "29842090",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/br/album/the-liberation/1533219813",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ovnimoon & Flegma"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:50.575Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/7e/9c/8f7e9c7f-4912-5e6f-24f4-13dd4af1f3e1/mzaf_7988460473166551726.plus.aac.p.m4a",
+          "sha256": "8e399b7b79c92e49d90bed9c266829d1f1523316c570e4690e6eb4c3ac4f9682",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c5d2ba74497ebb96fe20f13fd54de4bb106597681b33008e964f4210eaae6ab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1160073346676445,
+          "checkedAt": "2026-12-17T20:07:50.575Z",
+          "recordingId": "apple_music:1533220150",
+          "artist": "Ovnimoon & Flegma",
+          "song": "The Liberation",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/7e/9c/8f7e9c7f-4912-5e6f-24f4-13dd4af1f3e1/mzaf_7988460473166551726.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "fd2d209b8bb2ca991a846394ba20b27f69c7872ac2a49624bb79ad3227a2ae2d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Spirit Architect",
+        "song": "Reshaping Reality",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6c/be/7e/6cbe7e88-bec4-34f0-42b2-b00593d2f3a6/mzaf_10649481227661285250.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/32/b0/f832b0c9-2fee-2d58-7fa8-01ad7bb2347a/859708768459_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-07-24",
+        "duration_sec": "443.836",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/reshaping-reality/1533219813",
+        "source_url": "https://music.apple.com/gb/album/reshaping-reality/1533219813?i=1533220177&uo=4",
+        "recording_id": "apple_music:1533220177",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Spirit Architect",
+        "song": "Reshaping Reality",
+        "recordingUrl": "https://music.apple.com/gb/album/reshaping-reality/1533219813?i=1533220177&uo=4",
+        "recordingId": "apple_music:1533220177",
+        "provider": "apple_music",
+        "appleTrackId": "1533220177",
+        "releaseTitle": "101 Hard Dance 2012 Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6c/be/7e/6cbe7e88-bec4-34f0-42b2-b00593d2f3a6/mzaf_10649481227661285250.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/reshaping-reality/1533219813",
+        "evidenceLabel": "Apple Music · 101 Hard Dance 2012 Hits",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533219813",
+        "appleArtistId": "488906678",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/reshaping-reality/1533219813",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Spirit Architect"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:07:47.221Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6c/be/7e/6cbe7e88-bec4-34f0-42b2-b00593d2f3a6/mzaf_10649481227661285250.plus.aac.p.m4a",
+          "sha256": "f3f774da3deeee02f9bf18fa0504c69b2c577a0069fb96945910fd113432ccda",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c5d2ba74497ebb96fe20f13fd54de4bb106597681b33008e964f4210eaae6ab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.199332701339538,
+          "checkedAt": "2026-12-17T20:07:47.221Z",
+          "recordingId": "apple_music:1533220177",
+          "artist": "Spirit Architect",
+          "song": "Reshaping Reality",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/6c/be/7e/6cbe7e88-bec4-34f0-42b2-b00593d2f3a6/mzaf_10649481227661285250.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "684a4a5ace98a0e051ad01db49b180a6ccab91ab3f04518dfb42456877101f4a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Trisomie 21",
+        "song": "The Secret Behind the Door",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/f0/2e/98/f02e9813-dd79-6ebe-2623-57c862e2b872/mzaf_17110619288357322001.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/32/b0/f832b0c9-2fee-2d58-7fa8-01ad7bb2347a/859708768459_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-04-03",
+        "duration_sec": "382.345",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-secret-behind-the-door/1533219813",
+        "source_url": "https://music.apple.com/gb/album/the-secret-behind-the-door/1533219813?i=1533220206&uo=4",
+        "recording_id": "apple_music:1533220206",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Trisomie 21",
+        "song": "The Secret Behind the Door",
+        "recordingUrl": "https://music.apple.com/gb/album/the-secret-behind-the-door/1533219813?i=1533220206&uo=4",
+        "recordingId": "apple_music:1533220206",
+        "provider": "apple_music",
+        "appleTrackId": "1533220206",
+        "releaseTitle": "101 Hard Dance 2012 Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/f0/2e/98/f02e9813-dd79-6ebe-2623-57c862e2b872/mzaf_17110619288357322001.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-secret-behind-the-door/1533219813",
+        "evidenceLabel": "Apple Music · 101 Hard Dance 2012 Hits",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533219813",
+        "appleArtistId": "73782484",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-secret-behind-the-door/1533219813",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Trisomie 21"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:51.482Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/f0/2e/98/f02e9813-dd79-6ebe-2623-57c862e2b872/mzaf_17110619288357322001.plus.aac.p.m4a",
+          "sha256": "ba3fc946615648b597d73898fb3a75892cdb79fbdcb801ff524a4a398a4afb4c",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c5d2ba74497ebb96fe20f13fd54de4bb106597681b33008e964f4210eaae6ab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1706025296660956,
+          "checkedAt": "2026-12-17T20:06:51.482Z",
+          "recordingId": "apple_music:1533220206",
+          "artist": "Trisomie 21",
+          "song": "The Secret Behind the Door",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/f0/2e/98/f02e9813-dd79-6ebe-2623-57c862e2b872/mzaf_17110619288357322001.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4b75446e1300a5fa5236d07c5f2d5cc0e5a7a119d2b8fee7922a8038f8c74b2c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Earthspace",
+        "song": "The First Vibration",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/e9/3b/f4/e93bf416-86ac-5756-b460-f152a24153dc/mzaf_4184957420145144942.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/32/b0/f832b0c9-2fee-2d58-7fa8-01ad7bb2347a/859708768459_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-03-27",
+        "duration_sec": "419.165",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/the-first-vibration/1533219813",
+        "source_url": "https://music.apple.com/gb/album/the-first-vibration/1533219813?i=1533220214&uo=4",
+        "recording_id": "apple_music:1533220214",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Earthspace",
+        "song": "The First Vibration",
+        "recordingUrl": "https://music.apple.com/gb/album/the-first-vibration/1533219813?i=1533220214&uo=4",
+        "recordingId": "apple_music:1533220214",
+        "provider": "apple_music",
+        "appleTrackId": "1533220214",
+        "releaseTitle": "101 Hard Dance 2012 Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/e9/3b/f4/e93bf416-86ac-5756-b460-f152a24153dc/mzaf_4184957420145144942.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/the-first-vibration/1533219813",
+        "evidenceLabel": "Apple Music · 101 Hard Dance 2012 Hits",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533219813",
+        "appleArtistId": "427251932",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/the-first-vibration/1533219813",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Earthspace"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:33.968Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/e9/3b/f4/e93bf416-86ac-5756-b460-f152a24153dc/mzaf_4184957420145144942.plus.aac.p.m4a",
+          "sha256": "3be588da45e87e10355a2a882325038e19529cfc832fa80d0533bf16cdf8ff52",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c5d2ba74497ebb96fe20f13fd54de4bb106597681b33008e964f4210eaae6ab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1939539646653037,
+          "checkedAt": "2026-12-17T20:06:33.968Z",
+          "recordingId": "apple_music:1533220214",
+          "artist": "Earthspace",
+          "song": "The First Vibration",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/e9/3b/f4/e93bf416-86ac-5756-b460-f152a24153dc/mzaf_4184957420145144942.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "0da74786756b174ff5c0c99011c43f24fb6fc75b7b474424cb16ad65837fc4a2"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "Pspiralife",
+        "song": "Farmer Suiticool",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/cf/31/18/cf31180f-6733-bed3-736c-1478942e1f96/mzaf_6535293559339675414.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/32/b0/f832b0c9-2fee-2d58-7fa8-01ad7bb2347a/859708768459_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-01-23",
+        "duration_sec": "503.379",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/farmer-suiticool/1533219813",
+        "source_url": "https://music.apple.com/gb/album/farmer-suiticool/1533219813?i=1533220240&uo=4",
+        "recording_id": "apple_music:1533220240",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "Pspiralife",
+        "song": "Farmer Suiticool",
+        "recordingUrl": "https://music.apple.com/gb/album/farmer-suiticool/1533219813?i=1533220240&uo=4",
+        "recordingId": "apple_music:1533220240",
+        "provider": "apple_music",
+        "appleTrackId": "1533220240",
+        "releaseTitle": "101 Hard Dance 2012 Hits",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/cf/31/18/cf31180f-6733-bed3-736c-1478942e1f96/mzaf_6535293559339675414.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/farmer-suiticool/1533219813",
+        "evidenceLabel": "Apple Music · 101 Hard Dance 2012 Hits",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1533219813",
+        "appleArtistId": "450767701",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/gb/album/farmer-suiticool/1533219813",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pspiralife"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:33.852Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/cf/31/18/cf31180f-6733-bed3-736c-1478942e1f96/mzaf_6535293559339675414.plus.aac.p.m4a",
+          "sha256": "9e703aeb1452962bd9283f8036a9647b50adbfb8a7ecf88d8ed142cc8b1a5c52",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "4c5d2ba74497ebb96fe20f13fd54de4bb106597681b33008e964f4210eaae6ab",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.180789168997177,
+          "checkedAt": "2026-12-17T20:06:33.852Z",
+          "recordingId": "apple_music:1533220240",
+          "artist": "Pspiralife",
+          "song": "Farmer Suiticool",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/cf/31/18/cf31180f-6733-bed3-736c-1478942e1f96/mzaf_6535293559339675414.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "962e668aaa21396fb96ed91d34ac4fc3757ec725139a8287e5f54b8cacae76a1"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "hard_dance",
+        "artist": "IOSIO",
+        "song": "Ravers",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/79/97/1e799775-4555-628a-3acb-843816a4b818/mzaf_9484973268138574807.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/a1/2f/b9a12fed-05e6-332c-fab7-930d4e5b6a1b/cover.jpg/600x600bb.jpg",
+        "release_date": "2025-12-12",
+        "duration_sec": "252.598",
+        "artist_genre": "hard dance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/gb/album/ravers/1885627004",
+        "source_url": "https://music.apple.com/gb/album/ravers/1885627004?i=1885627021&uo=4",
+        "recording_id": "apple_music:1885627021",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "hard_dance",
+        "artist": "IOSIO",
+        "song": "Ravers",
+        "recordingUrl": "https://music.apple.com/gb/album/ravers/1885627004?i=1885627021&uo=4",
+        "recordingId": "apple_music:1885627021",
+        "provider": "apple_music",
+        "appleTrackId": "1885627021",
+        "releaseTitle": "Hard Dance Energy, Vol. 05",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/79/97/1e799775-4555-628a-3acb-843816a4b818/mzaf_9484973268138574807.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/gb/album/ravers/1885627004",
+        "evidenceLabel": "Apple Music · Hard Dance Energy, Vol. 05",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1885627004",
+        "appleArtistId": "1733782641",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/gb/album/ravers/1885627004",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "IOSIO"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:28.421Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/79/97/1e799775-4555-628a-3acb-843816a4b818/mzaf_9484973268138574807.plus.aac.p.m4a",
+          "sha256": "632bfd72321e2a83631bdc78b2891f7e00470075870c4e8164b17e34e95bc3bb",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.012993,
+            "pcmBytes": 5298388
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "67fd910509db59de5bd6f7bb9b57b5ba030995fdc81264fffb59235cc950ebcc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1589632673331045,
+          "checkedAt": "2026-12-17T20:08:28.421Z",
+          "recordingId": "apple_music:1885627021",
+          "artist": "IOSIO",
+          "song": "Ravers",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/79/97/1e799775-4555-628a-3acb-843816a4b818/mzaf_9484973268138574807.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "405799238c22b3765ce1fa8c055195f0dbe100976a895ad17e44f0b8892d4b92"
         }
       }
     }

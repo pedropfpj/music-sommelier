@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "ballroom_vogue_beats",
-  "checkedAt": "2026-12-15T01:05:10.994Z",
+  "checkedAt": "2026-12-17T20:04:18.458Z",
   "records": [
     {
       "row": {
@@ -941,6 +941,1150 @@
           "extraPlayCalls": 0,
           "receiptSha256": "54c514144d5299b11feb674471778021927f8b8184223fdc670ab77d515b49f4",
           "approvedInputRecordSha256": "e6ca9b29cd281ade6e9b203fde994b5932621ff2a8786f05e9aadd4b672fa482"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Qween Beat",
+        "song": "Qweendom",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/fe/e4/38fee46a-fb49-059d-5514-d6661a089fe9/mzaf_12033653044145530579.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/fd/f6/05/fdf605df-6f57-ec8d-b2ed-658c4dc8ef1f/dj.xtbimwiw.jpg/600x600bb.jpg",
+        "release_date": "2016-08-12",
+        "duration_sec": "213.454",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/qweendom/1128555728?i=1128555948&uo=4",
+        "recording_id": "apple_music:1128555948",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Qween Beat",
+        "song": "Qweendom",
+        "recordingUrl": "https://music.apple.com/us/album/qweendom/1128555728?i=1128555948&uo=4",
+        "recordingId": "apple_music:1128555948",
+        "provider": "apple_music",
+        "appleTrackId": "1128555948",
+        "releaseTitle": "Qweendom",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/fe/e4/38fee46a-fb49-059d-5514-d6661a089fe9/mzaf_12033653044145530579.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · Qweendom",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1128555728",
+        "appleArtistId": "1128555949",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/qweendom/1128555728",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Qween Beat"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:14.571Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/fe/e4/38fee46a-fb49-059d-5514-d6661a089fe9/mzaf_12033653044145530579.plus.aac.p.m4a",
+          "sha256": "23f0367bd33f427b226c51282a03c7e0750a24d18bac81a99042d3e796a3fd05",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.001995,
+            "pcmBytes": 5296448
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "5f6be90e3c9cccf91d705242e3ceaf6b367ec7d4551e39ee257631dab43a4bdc",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1189412086639603,
+          "checkedAt": "2026-12-17T20:04:14.571Z",
+          "recordingId": "apple_music:1128555948",
+          "artist": "Qween Beat",
+          "song": "Qweendom",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/fe/e4/38fee46a-fb49-059d-5514-d6661a089fe9/mzaf_12033653044145530579.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d51da5e37777b78f976a4041405a29145671e23d978557f85fe9ec95d4be7e8e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Karol Conká & Boss In Drama",
+        "song": "Vogue do Gueto",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/86/fe/d686fe71-35c2-0d11-c4a1-b1f5f659e018/mzaf_8406370610774225944.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/91/ab/4d/91ab4dcd-6aaf-03e3-d80f-39afc0edf065/886447273487.jpg/600x600bb.jpg",
+        "release_date": "2018-11-08",
+        "duration_sec": "178.6",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/vogue-do-gueto/1439986647?i=1439986652&uo=4",
+        "recording_id": "apple_music:1439986652",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Karol Conká & Boss In Drama",
+        "song": "Vogue do Gueto",
+        "recordingUrl": "https://music.apple.com/us/album/vogue-do-gueto/1439986647?i=1439986652&uo=4",
+        "recordingId": "apple_music:1439986652",
+        "provider": "apple_music",
+        "appleTrackId": "1439986652",
+        "releaseTitle": "Ambulante",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/86/fe/d686fe71-35c2-0d11-c4a1-b1f5f659e018/mzaf_8406370610774225944.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · Vogue do Gueto",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1439986647",
+        "appleArtistId": "451086574",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/vogue-do-gueto/1439986647",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Karol Conká & Boss In Drama"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:07.151Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/86/fe/d686fe71-35c2-0d11-c4a1-b1f5f659e018/mzaf_8406370610774225944.plus.aac.p.m4a",
+          "sha256": "e45cdfce7a1e8c5f8f5af810a9566f0191d243abd45cd44845cbf45dcf3eb661",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.01898,
+            "pcmBytes": 5299444
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae84dbffb431f30a88966ccdd6c005a1b9d91735f731098b73b10e0ac642a145",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.142427860995774,
+          "checkedAt": "2026-12-17T20:04:07.151Z",
+          "recordingId": "apple_music:1439986652",
+          "artist": "Karol Conká & Boss In Drama",
+          "song": "Vogue do Gueto",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/86/fe/d686fe71-35c2-0d11-c4a1-b1f5f659e018/mzaf_8406370610774225944.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d58e9746700d7b5a4902bd60fcfd8bd714d972a3e5ef9ef689bb0e983bd6240c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "BE3K",
+        "song": "Face / Look at That",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a4/44/f5/a444f502-651c-2886-afa0-163ec2295912/mzaf_247377963742401679.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d7/73/9a/d7739aa5-9946-b332-ffc3-1fa4c026ddab/artwork.jpg/600x600bb.jpg",
+        "release_date": "2013-04-01",
+        "duration_sec": "187.089",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/face-look-at-that/1507033529?i=1507033531&uo=4",
+        "recording_id": "apple_music:1507033531",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "BE3K",
+        "song": "Face / Look at That",
+        "recordingUrl": "https://music.apple.com/us/album/face-look-at-that/1507033529?i=1507033531&uo=4",
+        "recordingId": "apple_music:1507033531",
+        "provider": "apple_music",
+        "appleTrackId": "1507033531",
+        "releaseTitle": "3",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a4/44/f5/a444f502-651c-2886-afa0-163ec2295912/mzaf_247377963742401679.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · Face / Look at That",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1507033529",
+        "appleArtistId": "1252600962",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/face-look-at-that/1507033529",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "BE3K"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:10.544Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a4/44/f5/a444f502-651c-2886-afa0-163ec2295912/mzaf_247377963742401679.plus.aac.p.m4a",
+          "sha256": "e02e9833e531fb28c52222f5f055696dd0ded352750cdcbeac3307314d58decc",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "c178490621201e0b8028ce09e8de59adfdd26bee9af25eb892efe31a18acdd41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1716643896643837,
+          "checkedAt": "2026-12-17T20:04:10.544Z",
+          "recordingId": "apple_music:1507033531",
+          "artist": "BE3K",
+          "song": "Face / Look at That",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/a4/44/f5/a444f502-651c-2886-afa0-163ec2295912/mzaf_247377963742401679.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f6b6f738bc6e085f8df0b26e792bb2f6f238bad5513733fa1b50b8f305a87a4b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Prince Airick",
+        "song": "Type of Way",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/d4/3f/d6d43f29-ea3a-84c6-17fb-5d5092de8d1d/mzaf_9236236390765747479.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/81/ef/aa/81efaa2f-7058-838d-9841-e134c8a0bd57/859740772438_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-07-21",
+        "duration_sec": "166.154",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/type-of-way/1523999244?i=1523999249&uo=4",
+        "recording_id": "apple_music:1523999249",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Prince Airick",
+        "song": "Type of Way",
+        "recordingUrl": "https://music.apple.com/us/album/type-of-way/1523999244?i=1523999249&uo=4",
+        "recordingId": "apple_music:1523999249",
+        "provider": "apple_music",
+        "appleTrackId": "1523999249",
+        "releaseTitle": "Type of Way - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/d4/3f/d6d43f29-ea3a-84c6-17fb-5d5092de8d1d/mzaf_9236236390765747479.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · Type of Way",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1523999244",
+        "appleArtistId": "1174515775",
+        "applePrimaryGenre": "Hip-Hop/Rap",
+        "metadataUrl": "https://music.apple.com/us/album/type-of-way/1523999244",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Prince Airick"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:15.359Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/d4/3f/d6d43f29-ea3a-84c6-17fb-5d5092de8d1d/mzaf_9236236390765747479.plus.aac.p.m4a",
+          "sha256": "5d92e7e1197edef7000281721567bf0adb94ce6c0bd6c8217d7d88bda838252b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b2f010f1c89247782a5665c1c6ad1448cbb67ad080fba39ab436295cb889aff9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.181929283331733,
+          "checkedAt": "2026-12-17T20:04:15.359Z",
+          "recordingId": "apple_music:1523999249",
+          "artist": "Prince Airick",
+          "song": "Type of Way",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/d4/3f/d6d43f29-ea3a-84c6-17fb-5d5092de8d1d/mzaf_9236236390765747479.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "e7dfb4677cf2f5126064515558f5a00148bfc1bf10416f0e163c0b6d22851dff"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Gÿe",
+        "song": "PERSONALIDAD CONTROL (A Tribute to Leiomy)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1b/49/a8/1b49a8b7-82cf-9df5-a5eb-7b00325ef9db/mzaf_9015719992216998375.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4b/c6/c4/4bc6c4cd-b8a1-85ee-6162-be1c7b9ce650/artwork.jpg/600x600bb.jpg",
+        "release_date": "2022-05-14",
+        "duration_sec": "225.94",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/personalidad-control-a-tribute-to-leiomy/1623707140?i=1623707141&uo=4",
+        "recording_id": "apple_music:1623707141",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Gÿe",
+        "song": "PERSONALIDAD CONTROL (A Tribute to Leiomy)",
+        "recordingUrl": "https://music.apple.com/us/album/personalidad-control-a-tribute-to-leiomy/1623707140?i=1623707141&uo=4",
+        "recordingId": "apple_music:1623707141",
+        "provider": "apple_music",
+        "appleTrackId": "1623707141",
+        "releaseTitle": "PERSONALIDAD CONTROL (A Tribute to Leiomy) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1b/49/a8/1b49a8b7-82cf-9df5-a5eb-7b00325ef9db/mzaf_9015719992216998375.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · PERSONALIDAD CONTROL (A Tribute to Leiomy)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1623707140",
+        "appleArtistId": "1134454771",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/personalidad-control-a-tribute-to-leiomy/1623707140",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Gÿe"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:07.308Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1b/49/a8/1b49a8b7-82cf-9df5-a5eb-7b00325ef9db/mzaf_9015719992216998375.plus.aac.p.m4a",
+          "sha256": "a814ddd65dd60efc62bb91b5b51b671da0cff08a29e18e2fd14cb98e788dd196",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "44a93641a033fdb55d380c6dd535c72ec8678be5e8fd9b4bb708fd883e826e41",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1743792586610486,
+          "checkedAt": "2026-12-17T20:04:07.308Z",
+          "recordingId": "apple_music:1623707141",
+          "artist": "Gÿe",
+          "song": "PERSONALIDAD CONTROL (A Tribute to Leiomy)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1b/49/a8/1b49a8b7-82cf-9df5-a5eb-7b00325ef9db/mzaf_9015719992216998375.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "034d6aecc6de3c2c368e6fb44dd44877b3ddcbf8ff3d42cdc867305ad6e52241"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Beyoncé",
+        "song": "PURE/HONEY",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/0b/d1/280bd187-a72a-dab9-59fc-e752fb16dabb/mzaf_16639749812515897606.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/05/05/f3/0505f338-9873-feb4-af7f-27a470405e5f/196589246974.jpg/600x600bb.jpg",
+        "release_date": "2022-07-29",
+        "duration_sec": "288.255",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/pure-honey/1630005298?i=1630006146&uo=4",
+        "recording_id": "apple_music:1630006146",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Beyoncé",
+        "song": "PURE/HONEY",
+        "recordingUrl": "https://music.apple.com/us/album/pure-honey/1630005298?i=1630006146&uo=4",
+        "recordingId": "apple_music:1630006146",
+        "provider": "apple_music",
+        "appleTrackId": "1630006146",
+        "releaseTitle": "RENAISSANCE",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/0b/d1/280bd187-a72a-dab9-59fc-e752fb16dabb/mzaf_16639749812515897606.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · PURE/HONEY",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1630005298",
+        "appleArtistId": "1419227",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/pure-honey/1630005298",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Beyoncé"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:07.353Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/0b/d1/280bd187-a72a-dab9-59fc-e752fb16dabb/mzaf_16639749812515897606.plus.aac.p.m4a",
+          "sha256": "89415ecaa9c9756d73c3a169a217ae8dda86030218bbcd1f1d18702702f6bb10",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.015986,
+            "pcmBytes": 5298916
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "50efe8d7ed7847802f6a752768811fe8da60f890dbdbed683b5ceb46d5923cf8",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153093919337245,
+          "checkedAt": "2026-12-17T20:04:07.353Z",
+          "recordingId": "apple_music:1630006146",
+          "artist": "Beyoncé",
+          "song": "PURE/HONEY",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/0b/d1/280bd187-a72a-dab9-59fc-e752fb16dabb/mzaf_16639749812515897606.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bb7e45eb6df5a69b1b351aefe94d5529a34f5aafec83c7d67767ad7a216c5414"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Naomi Leone & Velvet Code",
+        "song": "Xtravaganza (Radio Edit)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/06/71/9b/06719bf4-5793-f9f6-3b3d-fdde74bd9fe4/mzaf_406550666865355963.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/a7/8f/f1a78f25-a8a4-5054-895b-b6e178ad7fb6/5054286349747.jpg/600x600bb.jpg",
+        "release_date": "2022-01-28",
+        "duration_sec": "176.129",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/xtravaganza-radio-edit/1642836376?i=1642836396&uo=4",
+        "recording_id": "apple_music:1642836396",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Naomi Leone & Velvet Code",
+        "song": "Xtravaganza (Radio Edit)",
+        "recordingUrl": "https://music.apple.com/us/album/xtravaganza-radio-edit/1642836376?i=1642836396&uo=4",
+        "recordingId": "apple_music:1642836396",
+        "provider": "apple_music",
+        "appleTrackId": "1642836396",
+        "releaseTitle": "Xtravaganza (Radio Edit) - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/06/71/9b/06719bf4-5793-f9f6-3b3d-fdde74bd9fe4/mzaf_406550666865355963.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · Xtravaganza (Radio Edit)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1642836376",
+        "appleArtistId": "1601348551",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/xtravaganza-radio-edit/1642836376",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Naomi Leone & Velvet Code"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:18.458Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/06/71/9b/06719bf4-5793-f9f6-3b3d-fdde74bd9fe4/mzaf_406550666865355963.plus.aac.p.m4a",
+          "sha256": "3929556b919da50173a392cc8294129354bdc9547cfbeca10407288260e71d3d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d210b61807c59d9320469b7870020a942f64836f034800c1d7a5da23cd887045",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.179838430994381,
+          "checkedAt": "2026-12-17T20:04:18.458Z",
+          "recordingId": "apple_music:1642836396",
+          "artist": "Naomi Leone & Velvet Code",
+          "song": "Xtravaganza (Radio Edit)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/06/71/9b/06719bf4-5793-f9f6-3b3d-fdde74bd9fe4/mzaf_406550666865355963.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "833364b0adb5816c4290327536a3856f8ceb2de6c08011b8a58916f8f19ce358"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Thee Emperor Smith",
+        "song": "Chic",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5f/99/ca/5f99cacb-c579-0970-0a1c-a9c19297da01/mzaf_13473447268260333003.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/ce/58/c9ce58f5-3a1b-07ea-0c9e-c38a0b7f1620/artwork.jpg/600x600bb.jpg",
+        "release_date": "2023-05-18",
+        "duration_sec": "200.097",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/chic/1684294654?i=1684294655&uo=4",
+        "recording_id": "apple_music:1684294655",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Thee Emperor Smith",
+        "song": "Chic",
+        "recordingUrl": "https://music.apple.com/us/album/chic/1684294654?i=1684294655&uo=4",
+        "recordingId": "apple_music:1684294655",
+        "provider": "apple_music",
+        "appleTrackId": "1684294655",
+        "releaseTitle": "Villain",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5f/99/ca/5f99cacb-c579-0970-0a1c-a9c19297da01/mzaf_13473447268260333003.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · Chic",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1684294654",
+        "appleArtistId": "1603943692",
+        "applePrimaryGenre": "Pop",
+        "metadataUrl": "https://music.apple.com/us/album/chic/1684294654",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Thee Emperor Smith"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:07.734Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5f/99/ca/5f99cacb-c579-0970-0a1c-a9c19297da01/mzaf_13473447268260333003.plus.aac.p.m4a",
+          "sha256": "b2fb9a0723f25c822d0a9dbbe2f0e7b983f63e6d7afa93ed40bbe470afa6912f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "69435df76c22a5b1e1c7a28ca2c24db4a71dacd5fb96842a21b6b2473a25474c",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1414802459998246,
+          "checkedAt": "2026-12-17T20:04:07.734Z",
+          "recordingId": "apple_music:1684294655",
+          "artist": "Thee Emperor Smith",
+          "song": "Chic",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5f/99/ca/5f99cacb-c579-0970-0a1c-a9c19297da01/mzaf_13473447268260333003.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "2dcdcc10b6be5216c640938d6232b838f22cbdc9f301a5cf49373477236f29f5"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Pennywild",
+        "song": "Footsteps",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/54/83/44/54834403-f3d6-2962-85b4-78adff0a1170/mzaf_11038427904562229977.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/65/db/32/65db321b-f797-51f9-c303-8f1f54f181c6/669158549979_cover.jpg/600x600bb.jpg",
+        "release_date": "2020-10-08",
+        "duration_sec": "211.2",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/footsteps/1689836099?i=1689836103&uo=4",
+        "recording_id": "apple_music:1689836103",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Pennywild",
+        "song": "Footsteps",
+        "recordingUrl": "https://music.apple.com/us/album/footsteps/1689836099?i=1689836103&uo=4",
+        "recordingId": "apple_music:1689836103",
+        "provider": "apple_music",
+        "appleTrackId": "1689836103",
+        "releaseTitle": "MIDI in Motion - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/54/83/44/54834403-f3d6-2962-85b4-78adff0a1170/mzaf_11038427904562229977.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · Footsteps",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1689836099",
+        "appleArtistId": "1172975257",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/footsteps/1689836099",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pennywild"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:07.523Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/54/83/44/54834403-f3d6-2962-85b4-78adff0a1170/mzaf_11038427904562229977.plus.aac.p.m4a",
+          "sha256": "5ed6a2125ed444f945257ce94ebefe07a763d1e81088a22d4aaf8271f2d4dfbf",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "68cca48568b70713804efe90c2e837cc5cd4e217a47f9512a75827054e6613a4",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1524587413330454,
+          "checkedAt": "2026-12-17T20:04:07.523Z",
+          "recordingId": "apple_music:1689836103",
+          "artist": "Pennywild",
+          "song": "Footsteps",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/54/83/44/54834403-f3d6-2962-85b4-78adff0a1170/mzaf_11038427904562229977.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5ca6ae7e612a935094faa65a39d6b9639fb79f0b0a6f5006f80302eb06bd92fc"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Kevin JZ Prodigy",
+        "song": "ACTIVATE LIKE MEEKA",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/17/65/551765b5-a929-3b21-f769-be61e3dce76e/mzaf_4489755439154913163.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/66/49/d66649d1-4770-fc59-bf57-4dd16e8d8b92/604027.jpg/600x600bb.jpg",
+        "release_date": "2023-01-29",
+        "duration_sec": "240.718",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/activate-like-meeka/1794694014?i=1794694015&uo=4",
+        "recording_id": "apple_music:1794694015",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Kevin JZ Prodigy",
+        "song": "ACTIVATE LIKE MEEKA",
+        "recordingUrl": "https://music.apple.com/us/album/activate-like-meeka/1794694014?i=1794694015&uo=4",
+        "recordingId": "apple_music:1794694015",
+        "provider": "apple_music",
+        "appleTrackId": "1794694015",
+        "releaseTitle": "ACTIVATE LIKE MEEKA - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/17/65/551765b5-a929-3b21-f769-be61e3dce76e/mzaf_4489755439154913163.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · ACTIVATE LIKE MEEKA",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1794694014",
+        "appleArtistId": "1582392619",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/activate-like-meeka/1794694014",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Kevin JZ Prodigy"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:07.805Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/17/65/551765b5-a929-3b21-f769-be61e3dce76e/mzaf_4489755439154913163.plus.aac.p.m4a",
+          "sha256": "a94a1da1f31198e55f910ca4f06ba1cc7f68dfe88225965a8e18a733bff50e97",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "072302f1d4338ec31fbdbb76ce911552f43751a8c1777f34fd9ddf4e5e09f513",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.131040584996549,
+          "checkedAt": "2026-12-17T20:04:07.805Z",
+          "recordingId": "apple_music:1794694015",
+          "artist": "Kevin JZ Prodigy",
+          "song": "ACTIVATE LIKE MEEKA",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/17/65/551765b5-a929-3b21-f769-be61e3dce76e/mzaf_4489755439154913163.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "aeebaba639203165f7954c0a4045eb61e36f45c36455eb22700cbc2fffb25b12"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Ynfynyt Scroll",
+        "song": "Butch Queen",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ce/52/16/ce52169b-d3e7-24d5-5c26-511c00604d0d/mzaf_8592402081878186374.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/89/20/f3/8920f3ec-f3cd-ed68-e835-f4408f3a34e5/887158391187_Cover.jpg/600x600bb.jpg",
+        "release_date": "2012-04-30",
+        "duration_sec": "274.5",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/butch-queen/627074921?i=627075295&uo=4",
+        "recording_id": "apple_music:627075295",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Ynfynyt Scroll",
+        "song": "Butch Queen",
+        "recordingUrl": "https://music.apple.com/us/album/butch-queen/627074921?i=627075295&uo=4",
+        "recordingId": "apple_music:627075295",
+        "provider": "apple_music",
+        "appleTrackId": "627075295",
+        "releaseTitle": "Let Me See It",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ce/52/16/ce52169b-d3e7-24d5-5c26-511c00604d0d/mzaf_8592402081878186374.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · Butch Queen",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "627074921",
+        "appleArtistId": "524396159",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/butch-queen/627074921",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ynfynyt Scroll"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:15.471Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ce/52/16/ce52169b-d3e7-24d5-5c26-511c00604d0d/mzaf_8592402081878186374.plus.aac.p.m4a",
+          "sha256": "bad1fb3d70fcb61584dd142c1b30f7773892a205004a272ba9906f4d74f055fe",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d95e9cc675198f176d3acb25b35b7356a57389ddf73475aa5a808b697ce04f13",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.137777674338488,
+          "checkedAt": "2026-12-17T20:04:15.471Z",
+          "recordingId": "apple_music:627075295",
+          "artist": "Ynfynyt Scroll",
+          "song": "Butch Queen",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ce/52/16/ce52169b-d3e7-24d5-5c26-511c00604d0d/mzaf_8592402081878186374.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "455213be3688d5c792b47a2ebc54166764d5856c1afa5e7befe88281d22a6e04"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Ellis D & Junior Vasquez",
+        "song": "Just Like a Queen (Vogue Like a Queen)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/52/81/33528184-ded6-7098-a877-2bef6904cea8/mzaf_1017162958940175887.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/06/eb/1206ebda-be41-ad06-10b0-f6e9f9029af2/921730430113.png/600x600bb.jpg",
+        "release_date": "1990-01-01",
+        "duration_sec": "444.994",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/just-like-a-queen-vogue-like-a-queen/6802373201?i=6802373202&uo=4",
+        "recording_id": "apple_music:6802373202",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Ellis D & Junior Vasquez",
+        "song": "Just Like a Queen (Vogue Like a Queen)",
+        "recordingUrl": "https://music.apple.com/us/album/just-like-a-queen-vogue-like-a-queen/6802373201?i=6802373202&uo=4",
+        "recordingId": "apple_music:6802373202",
+        "provider": "apple_music",
+        "appleTrackId": "6802373202",
+        "releaseTitle": "Just Like a Queen - EP",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/52/81/33528184-ded6-7098-a877-2bef6904cea8/mzaf_1017162958940175887.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · Just Like a Queen (Vogue Like a Queen)",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "6802373201",
+        "appleArtistId": "33948610",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/just-like-a-queen-vogue-like-a-queen/6802373201",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ellis D & Junior Vasquez"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:08.601Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/52/81/33528184-ded6-7098-a877-2bef6904cea8/mzaf_1017162958940175887.plus.aac.p.m4a",
+          "sha256": "14a4278d0fb862316b5588704b9bbcd2f2dde4091badd16f534bd36015b51f9f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.001633,
+            "pcmBytes": 5296384
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "d1cc49794852c211f38e7f27b9508b6d876ae54a836160985355ff70ef1737a9",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.145665570333739,
+          "checkedAt": "2026-12-17T20:04:08.601Z",
+          "recordingId": "apple_music:6802373202",
+          "artist": "Ellis D & Junior Vasquez",
+          "song": "Just Like a Queen (Vogue Like a Queen)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/52/81/33528184-ded6-7098-a877-2bef6904cea8/mzaf_1017162958940175887.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "6c073c1e4c1767855ac260c03c47507f9ce85a0332cd0f675bc5d5b840c48044"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Ts Madison & B. Ames",
+        "song": "Is It On?",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/d8/b8/7cd8b826-5954-86ac-25d9-916b44e1474b/mzaf_11741331570074390088.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/57/9a/70/579a70a5-c204-dd7d-1385-574f50c5f91b/888174624372.jpg/600x600bb.jpg",
+        "release_date": "2014-03-01",
+        "duration_sec": "297.52",
+        "artist_genre": "ballroom vogue beats",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "source_url": "https://music.apple.com/us/album/is-it-on/833671309?i=833671316&uo=4",
+        "recording_id": "apple_music:833671316",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "ballroom_vogue_beats",
+        "artist": "Ts Madison & B. Ames",
+        "song": "Is It On?",
+        "recordingUrl": "https://music.apple.com/us/album/is-it-on/833671309?i=833671316&uo=4",
+        "recordingId": "apple_music:833671316",
+        "provider": "apple_music",
+        "appleTrackId": "833671316",
+        "releaseTitle": "Is It On? - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/d8/b8/7cd8b826-5954-86ac-25d9-916b44e1474b/mzaf_11741331570074390088.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/playlist/the-ball/pl.22f5edf583554ce99c5b8a4fda8990ba",
+        "evidenceLabel": "The Ball · Apple Music · Is It On?",
+        "evidenceKind": "editorial_playlist_recording",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "833671309",
+        "appleArtistId": "833671311",
+        "applePrimaryGenre": "Electronic",
+        "metadataUrl": "https://music.apple.com/us/album/is-it-on/833671309",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Ts Madison & B. Ames"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:15.576Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/d8/b8/7cd8b826-5954-86ac-25d9-916b44e1474b/mzaf_11741331570074390088.plus.aac.p.m4a",
+          "sha256": "9114e39401d321802170e626390256087f7baa16353b7798d37e0213b82e8fce",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "da98604532abf137a692f9600e2a60ac8ac27377bb548a87857546cae6346265",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1482488946699085,
+          "checkedAt": "2026-12-17T20:04:15.576Z",
+          "recordingId": "apple_music:833671316",
+          "artist": "Ts Madison & B. Ames",
+          "song": "Is It On?",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/d8/b8/7cd8b826-5954-86ac-25d9-916b44e1474b/mzaf_11741331570074390088.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "1b602aefa5e019e98e528f401306ade286b048b75e08732d7a80369cad291509"
         }
       }
     }

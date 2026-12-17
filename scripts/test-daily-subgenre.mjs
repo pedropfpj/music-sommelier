@@ -1,3 +1,4 @@
+import { assertStyleCatalogContract } from './style-catalog-contract.mjs';
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import vm from "node:vm";
@@ -7,7 +8,7 @@ const runtime = {};
 vm.runInNewContext(await read("web-visual-refresh.js"), runtime);
 const { dailySubgenre } = runtime.SonicWebRefresh;
 const styles = Object.keys(JSON.parse(await read("data/runtime-catalog-v1/manifest.json")).styles);
-assert.ok(styles.length >= 204);
+assertStyleCatalogContract(styles);
 assert.equal(dailySubgenre([]), "");
 assert.equal(dailySubgenre(["", "house", "house"]), "house");
 for (const zone of ["America/Sao_Paulo", "America/New_York", "Europe/Lisbon", "Pacific/Auckland"]) {

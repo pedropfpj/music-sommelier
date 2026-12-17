@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "big_room_house",
-  "checkedAt": "2026-12-13T22:27:29.016Z",
+  "checkedAt": "2026-12-17T20:09:31.202Z",
   "records": [
     {
       "row": {
@@ -452,6 +452,94 @@
           "extraPlayCalls": 0,
           "receiptSha256": "76ee1794aba5caead1ba09d8693fa2c1615d669f33e3f132c78b261cff73449c",
           "approvedInputRecordSha256": "4808f121262e1d3dbc52b7bd7e3521df2ae8c1d05ca8df6afbea6aa2760bb44f"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "big_room_house",
+        "artist": "Benny Shane",
+        "song": "Ghetto House",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview117/v4/18/ac/1c/18ac1c39-cc38-cfa8-f7e9-41da9af5cf4d/mzaf_8990491693659826174.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/70/4a/e0/704ae01b-77b6-cf27-291c-efdda0bf4cf3/5057272047030_Cover.jpg/600x600bb.jpg",
+        "release_date": "2017-03-06",
+        "duration_sec": "281.905",
+        "artist_genre": "big room house",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/ghetto-house/1254306885",
+        "source_url": "https://music.apple.com/us/album/ghetto-house/1254306885?i=1254306888&uo=4",
+        "recording_id": "apple_music:1254306888",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "big_room_house",
+        "artist": "Benny Shane",
+        "song": "Ghetto House",
+        "recordingUrl": "https://music.apple.com/us/album/ghetto-house/1254306885?i=1254306888&uo=4",
+        "recordingId": "apple_music:1254306888",
+        "provider": "apple_music",
+        "appleTrackId": "1254306888",
+        "releaseTitle": "Big Room House",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview117/v4/18/ac/1c/18ac1c39-cc38-cfa8-f7e9-41da9af5cf4d/mzaf_8990491693659826174.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/ghetto-house/1254306885",
+        "evidenceLabel": "Apple Music · Big Room House",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1254306885",
+        "appleArtistId": "1112510443",
+        "applePrimaryGenre": "House",
+        "metadataUrl": "https://music.apple.com/us/album/ghetto-house/1254306885",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Benny Shane"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:31.202Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview117/v4/18/ac/1c/18ac1c39-cc38-cfa8-f7e9-41da9af5cf4d/mzaf_8990491693659826174.plus.aac.p.m4a",
+          "sha256": "78270572afb056d1a785cfd627a1be2490c9721aa8759f4955c09c4a31fdc57a",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "fa11cf43680a7078b3951c1ad9868fe1061766de0699701ee02615d3bb48ca91",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.128417095333103,
+          "checkedAt": "2026-12-17T20:09:31.202Z",
+          "recordingId": "apple_music:1254306888",
+          "artist": "Benny Shane",
+          "song": "Ghetto House",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview117/v4/18/ac/1c/18ac1c39-cc38-cfa8-f7e9-41da9af5cf4d/mzaf_8990491693659826174.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9ef1e18899c6ef64b83d7ef6e721eaa4415a83a1edb6dbde05a02a9af93d0415"
         }
       }
     }

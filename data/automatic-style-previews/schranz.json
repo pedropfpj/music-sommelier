@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "schranz",
-  "checkedAt": "2026-12-10T20:02:55.306Z",
+  "checkedAt": "2026-12-17T20:04:19.451Z",
   "records": [
     {
       "row": {
@@ -1793,6 +1793,94 @@
         "previewHTTPVerified": false,
         "BPMVerified": false,
         "newOwnAppleRecordingNotLegacyAlias": true
+      }
+    },
+    {
+      "row": {
+        "style": "schranz",
+        "artist": "DJ Rush",
+        "song": "Jackin 4 Old School",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/41/50/e0/4150e0a9-8033-5db8-7654-89cae57c76f2/mzaf_1227392413174410070.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/40/bd/0840bd42-bb35-37db-95dc-6af0bc2d519f/mzi.tvykoboa.jpg/600x600bb.jpg",
+        "release_date": "1997-01-01",
+        "duration_sec": "269.306",
+        "artist_genre": "schranz",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/jackin-4-old-school/213218253",
+        "source_url": "https://music.apple.com/us/album/jackin-4-old-school/213218253?i=213233106&uo=4",
+        "recording_id": "apple_music:213233106",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "schranz",
+        "artist": "DJ Rush",
+        "song": "Jackin 4 Old School",
+        "recordingUrl": "https://music.apple.com/us/album/jackin-4-old-school/213218253?i=213233106&uo=4",
+        "recordingId": "apple_music:213233106",
+        "provider": "apple_music",
+        "appleTrackId": "213233106",
+        "releaseTitle": "The History of Schranz",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/41/50/e0/4150e0a9-8033-5db8-7654-89cae57c76f2/mzaf_1227392413174410070.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/jackin-4-old-school/213218253",
+        "evidenceLabel": "Apple Music · The History of Schranz",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "213218253",
+        "appleArtistId": "48830404",
+        "applePrimaryGenre": "Dance",
+        "metadataUrl": "https://music.apple.com/us/album/jackin-4-old-school/213218253",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Rush"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:19.451Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/41/50/e0/4150e0a9-8033-5db8-7654-89cae57c76f2/mzaf_1227392413174410070.plus.aac.p.m4a",
+          "sha256": "c2aa12b2d55b2e13643aef72891b38caa00ec6e97feeaa3770e365e1a1b68cce",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "ae5b6faeee13ce23a1870063a8680581ec89b4e33b9c8b50925a80df759f0918",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1929943389987203,
+          "checkedAt": "2026-12-17T20:04:19.451Z",
+          "recordingId": "apple_music:213233106",
+          "artist": "DJ Rush",
+          "song": "Jackin 4 Old School",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/41/50/e0/4150e0a9-8033-5db8-7654-89cae57c76f2/mzaf_1227392413174410070.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "b4abcb9572286647d3521ad1b9072a6f21ef23793ed8c8221c61e2b4269711ce"
+        }
       }
     }
   ],

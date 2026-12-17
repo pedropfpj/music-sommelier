@@ -903,12 +903,540 @@
           "approvedInputRecordSha256": "72cbfb663f33ef956b591e3297bb0e72bfc5c082da0c5dfc58db28e20dd783d3"
         }
       }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Andrey Gaydukov",
+        "song": "Gentle Embraces",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/17/1b/1e/171b1e34-897b-4537-5b89-1cff90ddd730/mzaf_7445860547156478171.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/30/41/f4/3041f408-2649-ab54-e711-20b766e722fe/cover.jpg/600x600bb.jpg",
+        "release_date": "2017-11-20",
+        "duration_sec": "410.451",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/gentle-embraces/1358363709",
+        "source_url": "https://music.apple.com/us/album/gentle-embraces/1358363709?i=1358363710&uo=4",
+        "recording_id": "apple_music:1358363710",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Andrey Gaydukov",
+        "song": "Gentle Embraces",
+        "recordingUrl": "https://music.apple.com/us/album/gentle-embraces/1358363709?i=1358363710&uo=4",
+        "recordingId": "apple_music:1358363710",
+        "provider": "apple_music",
+        "appleTrackId": "1358363710",
+        "releaseTitle": "Dream Trance - Single",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/17/1b/1e/171b1e34-897b-4537-5b89-1cff90ddd730/mzaf_7445860547156478171.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/gentle-embraces/1358363709",
+        "evidenceLabel": "Apple Music · Dream Trance - Single",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1358363709",
+        "appleArtistId": "1299790752",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/gentle-embraces/1358363709",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Andrey Gaydukov"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:10:00.671Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/17/1b/1e/171b1e34-897b-4537-5b89-1cff90ddd730/mzaf_7445860547156478171.plus.aac.p.m4a",
+          "sha256": "93cd1fa60057f7d37382ede86063755016e0c003b1833bffbc4cad0dbfc82fac",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "abcdc1f05ab768de15eb1b4c56cd7cc240f6de3a56176fb4d8ac65426898162a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.262082171330752,
+          "checkedAt": "2026-12-17T20:10:00.671Z",
+          "recordingId": "apple_music:1358363710",
+          "artist": "Andrey Gaydukov",
+          "song": "Gentle Embraces",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/17/1b/1e/171b1e34-897b-4537-5b89-1cff90ddd730/mzaf_7445860547156478171.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "75914b459c77ce5625759347383813c5b2f6f87c259afb9f9dcacf2e62260930"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Allen Ma & Sky Flight",
+        "song": "In Search of Memory",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2d/ce/c6/2dcec673-3d49-d786-416a-290e0b25e2be/mzaf_6085617413784999447.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/16/8c/ba/168cba5d-a69a-b599-1a94-71421d15115b/4059473185253_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-04-15",
+        "duration_sec": "425.978",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/in-search-of-memory/1458083096",
+        "source_url": "https://music.apple.com/us/album/in-search-of-memory/1458083096?i=1458083123&uo=4",
+        "recording_id": "apple_music:1458083123",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Allen Ma & Sky Flight",
+        "song": "In Search of Memory",
+        "recordingUrl": "https://music.apple.com/us/album/in-search-of-memory/1458083096?i=1458083123&uo=4",
+        "recordingId": "apple_music:1458083123",
+        "provider": "apple_music",
+        "appleTrackId": "1458083123",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2d/ce/c6/2dcec673-3d49-d786-416a-290e0b25e2be/mzaf_6085617413784999447.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/in-search-of-memory/1458083096",
+        "evidenceLabel": "Apple Music · Dream Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1458083096",
+        "appleArtistId": "1455923786",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/in-search-of-memory/1458083096",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Allen Ma & Sky Flight"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:08.091Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2d/ce/c6/2dcec673-3d49-d786-416a-290e0b25e2be/mzaf_6085617413784999447.plus.aac.p.m4a",
+          "sha256": "b15dc1a632caf7ef568a1d8977f7e9cf757cdb2e219096b89fc564fd19f3640d",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b58c980c7f17d5da8690ba6b09c4d246386dbad091f2afcd74dd387b291773de",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1455405653325412,
+          "checkedAt": "2026-12-17T20:08:08.091Z",
+          "recordingId": "apple_music:1458083123",
+          "artist": "Allen Ma & Sky Flight",
+          "song": "In Search of Memory",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/2d/ce/c6/2dcec673-3d49-d786-416a-290e0b25e2be/mzaf_6085617413784999447.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "04c042b5830073f531ae36e1920909b2f5478f70176bde510cdd814d3a026181"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Demex",
+        "song": "I wanna GO 2 (Club Mix)",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/9b/f6/82/9bf682d4-1b4f-bda4-5496-0a513bb47c6b/mzaf_2842763923370667977.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/16/8c/ba/168cba5d-a69a-b599-1a94-71421d15115b/4059473185253_cover.jpg/600x600bb.jpg",
+        "release_date": "2013-05-13",
+        "duration_sec": "358.269",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/i-wanna-go-2-club-mix/1458083096",
+        "source_url": "https://music.apple.com/us/album/i-wanna-go-2-club-mix/1458083096?i=1458083408&uo=4",
+        "recording_id": "apple_music:1458083408",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Demex",
+        "song": "I wanna GO 2 (Club Mix)",
+        "recordingUrl": "https://music.apple.com/us/album/i-wanna-go-2-club-mix/1458083096?i=1458083408&uo=4",
+        "recordingId": "apple_music:1458083408",
+        "provider": "apple_music",
+        "appleTrackId": "1458083408",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/9b/f6/82/9bf682d4-1b4f-bda4-5496-0a513bb47c6b/mzaf_2842763923370667977.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/i-wanna-go-2-club-mix/1458083096",
+        "evidenceLabel": "Apple Music · Dream Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1458083096",
+        "appleArtistId": "594439122",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/i-wanna-go-2-club-mix/1458083096",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Demex"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:53.973Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/9b/f6/82/9bf682d4-1b4f-bda4-5496-0a513bb47c6b/mzaf_2842763923370667977.plus.aac.p.m4a",
+          "sha256": "2b5cab9d4a66614e28528579c1f6cd492e198060ef46641bd61681fdff6e8db2",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b58c980c7f17d5da8690ba6b09c4d246386dbad091f2afcd74dd387b291773de",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1782665009933866,
+          "checkedAt": "2026-12-17T20:04:53.973Z",
+          "recordingId": "apple_music:1458083408",
+          "artist": "Demex",
+          "song": "I wanna GO 2 (Club Mix)",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/9b/f6/82/9bf682d4-1b4f-bda4-5496-0a513bb47c6b/mzaf_2842763923370667977.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9e9e0be386be4ae5c3d0f27f5effdbce49db2c701f9f4cce804dc161795e4b1d"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Magdelayna, Lucas Moor",
+        "song": "Kingdom Come",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/4e/f1/f5/4ef1f541-24b5-1c66-e08f-c7d127572b86/mzaf_1592283436112534125.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/16/8c/ba/168cba5d-a69a-b599-1a94-71421d15115b/4059473185253_cover.jpg/600x600bb.jpg",
+        "release_date": "2012-11-26",
+        "duration_sec": "525.4",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/kingdom-come/1458083096",
+        "source_url": "https://music.apple.com/us/album/kingdom-come/1458083096?i=1458083552&uo=4",
+        "recording_id": "apple_music:1458083552",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Magdelayna, Lucas Moor",
+        "song": "Kingdom Come",
+        "recordingUrl": "https://music.apple.com/us/album/kingdom-come/1458083096?i=1458083552&uo=4",
+        "recordingId": "apple_music:1458083552",
+        "provider": "apple_music",
+        "appleTrackId": "1458083552",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/4e/f1/f5/4ef1f541-24b5-1c66-e08f-c7d127572b86/mzaf_1592283436112534125.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/kingdom-come/1458083096",
+        "evidenceLabel": "Apple Music · Dream Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1458083096",
+        "appleArtistId": "574865421",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/kingdom-come/1458083096",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Magdelayna, Lucas Moor"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:08:11.221Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/4e/f1/f5/4ef1f541-24b5-1c66-e08f-c7d127572b86/mzaf_1592283436112534125.plus.aac.p.m4a",
+          "sha256": "fdb09d3374a706085222585271299b61f3de6af4d4f6b6c93884c425babb3879",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 29.92907,
+            "pcmBytes": 5283584
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "b58c980c7f17d5da8690ba6b09c4d246386dbad091f2afcd74dd387b291773de",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.168188899667058,
+          "checkedAt": "2026-12-17T20:08:11.221Z",
+          "recordingId": "apple_music:1458083552",
+          "artist": "Magdelayna, Lucas Moor",
+          "song": "Kingdom Come",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/4e/f1/f5/4ef1f541-24b5-1c66-e08f-c7d127572b86/mzaf_1592283436112534125.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "5fd8ec158735c67affa443296ec18f4e0d88da2d005a7151e839acececbe470c"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "Chimera24",
+        "song": "Obsequious",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/32/b7/4532b7cf-f978-6dd0-e7cb-dd6bd6cee53f/mzaf_14187209191050510397.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/42/ba/2642bac6-434b-b0f6-4e23-26c2db6f0a05/artwork.jpg/600x600bb.jpg",
+        "release_date": "2025-08-26",
+        "duration_sec": "197.788",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/obsequious/1835902383",
+        "source_url": "https://music.apple.com/us/album/obsequious/1835902383?i=1835902399&uo=4",
+        "recording_id": "apple_music:1835902399",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "Chimera24",
+        "song": "Obsequious",
+        "recordingUrl": "https://music.apple.com/us/album/obsequious/1835902383?i=1835902399&uo=4",
+        "recordingId": "apple_music:1835902399",
+        "provider": "apple_music",
+        "appleTrackId": "1835902399",
+        "releaseTitle": "Dream Trance 8",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/32/b7/4532b7cf-f978-6dd0-e7cb-dd6bd6cee53f/mzaf_14187209191050510397.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/obsequious/1835902383",
+        "evidenceLabel": "Apple Music · Dream Trance 8",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1835902383",
+        "appleArtistId": "1813542463",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/obsequious/1835902383",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Chimera24"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:11.952Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/32/b7/4532b7cf-f978-6dd0-e7cb-dd6bd6cee53f/mzaf_14187209191050510397.plus.aac.p.m4a",
+          "sha256": "45f5f04535bf83d19ac12fed5aec9edbf5a1bbd8ba9f09c667aa434e7ef4da41",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "2fffde5f2bae2add7dbf043dc7e9234c3a472e73a12f2db2db2839ec29dd7daa",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1670298526671203,
+          "checkedAt": "2026-12-17T20:09:11.952Z",
+          "recordingId": "apple_music:1835902399",
+          "artist": "Chimera24",
+          "song": "Obsequious",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/32/b7/4532b7cf-f978-6dd0-e7cb-dd6bd6cee53f/mzaf_14187209191050510397.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "4ef2a0ca68cffb49642866d6835747623c63c6fa97d8f4b8ac90fd18df5d674e"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Luminary Drift",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/57/e9/5657e93f-3397-c46e-768d-a53b22a050d2/mzaf_12244265550465041764.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/b7/de/6bb7de82-c809-c9bf-bf27-d703a40f6de0/artwork.jpg/600x600bb.jpg",
+        "release_date": "2026-01-13",
+        "duration_sec": "311.2",
+        "artist_genre": "dream trance",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/luminary-drift/1868805955",
+        "source_url": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "recording_id": "apple_music:1868805960",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "dream_trance",
+        "artist": "DJ Xeltor",
+        "song": "Luminary Drift",
+        "recordingUrl": "https://music.apple.com/us/album/luminary-drift/1868805955?i=1868805960&uo=4",
+        "recordingId": "apple_music:1868805960",
+        "provider": "apple_music",
+        "appleTrackId": "1868805960",
+        "releaseTitle": "Dream Trance",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/57/e9/5657e93f-3397-c46e-768d-a53b22a050d2/mzaf_12244265550465041764.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/luminary-drift/1868805955",
+        "evidenceLabel": "Apple Music · Dream Trance",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1868805955",
+        "appleArtistId": "1824881705",
+        "applePrimaryGenre": "Trance",
+        "metadataUrl": "https://music.apple.com/us/album/luminary-drift/1868805955",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "DJ Xeltor"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:09:14.066Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/57/e9/5657e93f-3397-c46e-768d-a53b22a050d2/mzaf_12244265550465041764.plus.aac.p.m4a",
+          "sha256": "d26f2468ac597dfcde792ea987c42632916b2a618600e22f352b613ae9e26d0b",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "bed40c14ee2570934d684ba92538d2a3b189a467015723836246a82037cf2f22",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.210813360337317,
+          "checkedAt": "2026-12-17T20:09:14.066Z",
+          "recordingId": "apple_music:1868805960",
+          "artist": "DJ Xeltor",
+          "song": "Luminary Drift",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/57/e9/5657e93f-3397-c46e-768d-a53b22a050d2/mzaf_12244265550465041764.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "d712cd3de48f439469ad6c6246ff2d87ecf8493ce567a6d47a1af0b565fa88b7"
+        }
+      }
     }
   ],
   "identityAliases": [],
   "performerMemberships": [],
   "recordingParticipants": [],
-  "checkedAt": "2026-12-15T01:02:07.609Z",
+  "checkedAt": "2026-12-17T20:10:00.671Z",
   "varietyCheck": {
     "addedIds": [
       "apple_music:1458083099",

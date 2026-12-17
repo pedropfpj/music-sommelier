@@ -2,6 +2,7 @@
 // It exercises the normal filter, prepared deck, feedback handlers and history.
 // Playback is stubbed here. The release checks below verify the saved audio receipts.
 import assert from 'node:assert/strict';
+import { assertStyleCatalogContract } from './style-catalog-contract.mjs';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
@@ -14,7 +15,7 @@ const source = await readFile(new URL(process.env.SONIC_VARIETY_SOURCE || 'app.j
 const discovery = createRequire(import.meta.url)('../discovery-experience.js');
 const manifest = await read('data/runtime-catalog-v1/manifest.json');
 const styles = Object.keys(manifest.styles).sort();
-assert.equal(styles.length, 204);
+assertStyleCatalogContract(styles);
 
 function unique(seen, values, description) {
   assert.ok(values.length, 'Missing identity: ' + description);
@@ -29,8 +30,32 @@ async function verifyReceipts() {
   const ids = new Set(), urls = new Set(), audio = new Set();
   const packs = [...AUTOMATIC_REVIEWED_STYLE_SOURCES, ['data/batida-reviewed-recordings.json', 'batida']];
   let legacy = 0;
+  const added = new Set(), addedArtists = new Set(), addedStyles = new Set();
   for (const [file, style] of packs) {
     const pack = await read(file);
+    for (const {row, proof} of pack.records) {
+      if (!proof.requiredTags?.includes('automatic_variety_20261217')) continue;
+      assert.equal(row.style, style);
+      assert.ok(app.reviewedCatalogRowMatches(row, proof), row.recording_id);
+      assert.equal(new URL(proof.evidenceUrl).protocol, 'https:');
+      const { browserPlayback: playback, previewCheck: check, coverCheck: cover } = proof;
+      assert.ok(playback.sourceBound && playback.muted && playback.extraPlayCalls === 0);
+      assert.equal(playback.engine, 'WebKit');
+      assert.equal(playback.recordingId, row.recording_id);
+      assert.equal(playback.previewUrl, row.preview_url);
+      assert.ok(playback.minimumObservedSeconds >= 3);
+      assert.equal(check.httpStatus, 200);
+      assert.equal(check.finalUrl, row.preview_url);
+      assert.ok(check.decode.succeeded && check.decode.pcmBytes > 0);
+      assert.ok(cover.httpStatus === 200 && cover.width >= 300 && cover.height >= 300);
+      assert.match(cover.sha256, /^[a-f0-9]{64}$/);
+      assert.match(check.sha256, /^[a-f0-9]{64}$/);
+      unique(added, [row.recording_id], 'New recording');
+      unique(urls, [row.preview_url], 'New preview URL');
+      unique(audio, [check.sha256], 'New audio');
+      addedArtists.add(proof.appleArtistId);
+      addedStyles.add(style);
+    }
     if (!pack.varietyCheck) continue;
     const artists = new Set();
     for (const id of pack.varietyCheck.addedIds) {
@@ -68,6 +93,10 @@ async function verifyReceipts() {
   }
   assert.equal(legacy, 27);
   assert.equal(ids.size, 890);
+  assert.equal(added.size, 403);
+  assert.equal(addedArtists.size, 401);
+  assert.equal(addedStyles.size, 89);
+  for (const id of added) assert.ok(!ids.has(id), 'Reused recording ' + id);
   for (const [style, a, b] of [['shangaan_electro', 'Zinja Hlungwani', 'Nozinja'], ['freeform', 'AtWork', 'At Work']]) {
     const left = app.reviewedCatalogArtistKeys({ style, artist: a });
     const right = app.reviewedCatalogArtistKeys({ style, artist: b });

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "uk_hardcore",
-  "checkedAt": "2026-12-15T00:58:02.997Z",
+  "checkedAt": "2026-12-17T20:06:49.380Z",
   "records": [
     {
       "row": {
@@ -1071,6 +1071,622 @@
           "extraPlayCalls": 0,
           "receiptSha256": "bef4d9b31142b84093d2eebacd05662bc3c104676e0df2eac4480a805b23b206",
           "approvedInputRecordSha256": "e4ed986ba9b79086f6597d47cd3f8e9140d64e72cdbe8e7ed9ec66e7f9951c28"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "KEiG & iole",
+        "song": "Say Goodbye to Yesterday",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/6f/b3/2a6fb337-c510-d11f-582f-3d3966930fe4/mzaf_13245679454093949710.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/4c/07/014c07dd-b77a-a7f2-259e-d62ac7db4981/4550713076244_cover.png/600x600bb.jpg",
+        "release_date": "2025-04-27",
+        "duration_sec": "281.442",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/say-goodbye-to-yesterday/1844787403",
+        "source_url": "https://music.apple.com/us/album/say-goodbye-to-yesterday/1844787403?i=1844787565&uo=4",
+        "recording_id": "apple_music:1844787565",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "KEiG & iole",
+        "song": "Say Goodbye to Yesterday",
+        "recordingUrl": "https://music.apple.com/us/album/say-goodbye-to-yesterday/1844787403?i=1844787565&uo=4",
+        "recordingId": "apple_music:1844787565",
+        "provider": "apple_music",
+        "appleTrackId": "1844787565",
+        "releaseTitle": "Alternative Uk Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/6f/b3/2a6fb337-c510-d11f-582f-3d3966930fe4/mzaf_13245679454093949710.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/say-goodbye-to-yesterday/1844787403",
+        "evidenceLabel": "Apple Music · Alternative Uk Hardcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844787403",
+        "appleArtistId": "1580678524",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/say-goodbye-to-yesterday/1844787403",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "KEiG & iole"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:06:49.380Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/6f/b3/2a6fb337-c510-d11f-582f-3d3966930fe4/mzaf_13245679454093949710.plus.aac.p.m4a",
+          "sha256": "6ac08333c58c7ab2d774c77398cf0c63208635c08a9791f538b6c16acc674ccd",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dfac922697efef5fab8728d338c958cd4819a535c35193a2b72058567baba12a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1242601079962653,
+          "checkedAt": "2026-12-17T20:06:49.380Z",
+          "recordingId": "apple_music:1844787565",
+          "artist": "KEiG & iole",
+          "song": "Say Goodbye to Yesterday",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/6f/b3/2a6fb337-c510-d11f-582f-3d3966930fe4/mzaf_13245679454093949710.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "82358c85ac5ec37a7840d3ff5ef951621b50785d1baca3628780090b6e151fff"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "OVRSLPTR",
+        "song": "Celeste",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/16/c9/5116c9f8-3080-f872-9fae-8184b7b19a1f/mzaf_14922790603033971940.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/4c/07/014c07dd-b77a-a7f2-259e-d62ac7db4981/4550713076244_cover.png/600x600bb.jpg",
+        "release_date": "2025-04-27",
+        "duration_sec": "323.189",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/celeste/1844787403",
+        "source_url": "https://music.apple.com/us/album/celeste/1844787403?i=1844787567&uo=4",
+        "recording_id": "apple_music:1844787567",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "OVRSLPTR",
+        "song": "Celeste",
+        "recordingUrl": "https://music.apple.com/us/album/celeste/1844787403?i=1844787567&uo=4",
+        "recordingId": "apple_music:1844787567",
+        "provider": "apple_music",
+        "appleTrackId": "1844787567",
+        "releaseTitle": "Alternative Uk Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/16/c9/5116c9f8-3080-f872-9fae-8184b7b19a1f/mzaf_14922790603033971940.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/celeste/1844787403",
+        "evidenceLabel": "Apple Music · Alternative Uk Hardcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844787403",
+        "appleArtistId": "1773276445",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/celeste/1844787403",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "OVRSLPTR"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:52.251Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/16/c9/5116c9f8-3080-f872-9fae-8184b7b19a1f/mzaf_14922790603033971940.plus.aac.p.m4a",
+          "sha256": "167aeec09f34cd27cc18cc9a7e09011eee2fa716801f8865f568fdf83deeca01",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dfac922697efef5fab8728d338c958cd4819a535c35193a2b72058567baba12a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1708199473320353,
+          "checkedAt": "2026-12-17T20:05:52.251Z",
+          "recordingId": "apple_music:1844787567",
+          "artist": "OVRSLPTR",
+          "song": "Celeste",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/16/c9/5116c9f8-3080-f872-9fae-8184b7b19a1f/mzaf_14922790603033971940.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "7a19362d04998ad4056646ab5f4bbcdba6e5b19bf29a1703829fc2026792952b"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Pico",
+        "song": "Wanted to Love",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/3a/94/da3a94a2-224f-c983-e688-4d9febb26183/mzaf_4144614560533183633.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/4c/07/014c07dd-b77a-a7f2-259e-d62ac7db4981/4550713076244_cover.png/600x600bb.jpg",
+        "release_date": "2025-04-27",
+        "duration_sec": "292.0",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/wanted-to-love/1844787403",
+        "source_url": "https://music.apple.com/us/album/wanted-to-love/1844787403?i=1844787568&uo=4",
+        "recording_id": "apple_music:1844787568",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Pico",
+        "song": "Wanted to Love",
+        "recordingUrl": "https://music.apple.com/us/album/wanted-to-love/1844787403?i=1844787568&uo=4",
+        "recordingId": "apple_music:1844787568",
+        "provider": "apple_music",
+        "appleTrackId": "1844787568",
+        "releaseTitle": "Alternative Uk Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/3a/94/da3a94a2-224f-c983-e688-4d9febb26183/mzaf_4144614560533183633.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/wanted-to-love/1844787403",
+        "evidenceLabel": "Apple Music · Alternative Uk Hardcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844787403",
+        "appleArtistId": "1523263102",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/wanted-to-love/1844787403",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Pico"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:38.027Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/3a/94/da3a94a2-224f-c983-e688-4d9febb26183/mzaf_4144614560533183633.plus.aac.p.m4a",
+          "sha256": "a131760fbea3ac65b035f5412f869686402f42019a316ce1f15a3dfb5994fed3",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dfac922697efef5fab8728d338c958cd4819a535c35193a2b72058567baba12a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.2008157633367733,
+          "checkedAt": "2026-12-17T20:04:38.027Z",
+          "recordingId": "apple_music:1844787568",
+          "artist": "Pico",
+          "song": "Wanted to Love",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/3a/94/da3a94a2-224f-c983-e688-4d9febb26183/mzaf_4144614560533183633.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "bf2def9a460ff0fbfb5c6686139979d7535401fe93321b0cfbfd8b44c25c79c8"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "oksuu",
+        "song": "Need You Here",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/11/44/5f11444d-59bc-c220-af8d-aa3bd3672529/mzaf_3968161656760818318.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/4c/07/014c07dd-b77a-a7f2-259e-d62ac7db4981/4550713076244_cover.png/600x600bb.jpg",
+        "release_date": "2025-04-27",
+        "duration_sec": "258.5",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/need-you-here/1844787403",
+        "source_url": "https://music.apple.com/us/album/need-you-here/1844787403?i=1844787570&uo=4",
+        "recording_id": "apple_music:1844787570",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "oksuu",
+        "song": "Need You Here",
+        "recordingUrl": "https://music.apple.com/us/album/need-you-here/1844787403?i=1844787570&uo=4",
+        "recordingId": "apple_music:1844787570",
+        "provider": "apple_music",
+        "appleTrackId": "1844787570",
+        "releaseTitle": "Alternative Uk Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/11/44/5f11444d-59bc-c220-af8d-aa3bd3672529/mzaf_3968161656760818318.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/need-you-here/1844787403",
+        "evidenceLabel": "Apple Music · Alternative Uk Hardcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844787403",
+        "appleArtistId": "1670331337",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/need-you-here/1844787403",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "oksuu"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:52.467Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/11/44/5f11444d-59bc-c220-af8d-aa3bd3672529/mzaf_3968161656760818318.plus.aac.p.m4a",
+          "sha256": "24478bce08a1e44db87cc0ba882dd4635364480d5fd7101e50977a60376cb0fa",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dfac922697efef5fab8728d338c958cd4819a535c35193a2b72058567baba12a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153647895331539,
+          "checkedAt": "2026-12-17T20:04:52.467Z",
+          "recordingId": "apple_music:1844787570",
+          "artist": "oksuu",
+          "song": "Need You Here",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/11/44/5f11444d-59bc-c220-af8d-aa3bd3672529/mzaf_3968161656760818318.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "f2a888e509178adb39d3a37ad21ec29b340aeb029f02d327880ea32a2ed71bfa"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "rojico",
+        "song": "Goodbye",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/6c/7e/7d6c7e06-f852-9b5e-d983-d3291fc3e771/mzaf_3805145725172408595.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/4c/07/014c07dd-b77a-a7f2-259e-d62ac7db4981/4550713076244_cover.png/600x600bb.jpg",
+        "release_date": "2025-04-27",
+        "duration_sec": "263.25",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/goodbye/1844787403",
+        "source_url": "https://music.apple.com/us/album/goodbye/1844787403?i=1844787576&uo=4",
+        "recording_id": "apple_music:1844787576",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "rojico",
+        "song": "Goodbye",
+        "recordingUrl": "https://music.apple.com/us/album/goodbye/1844787403?i=1844787576&uo=4",
+        "recordingId": "apple_music:1844787576",
+        "provider": "apple_music",
+        "appleTrackId": "1844787576",
+        "releaseTitle": "Alternative Uk Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/6c/7e/7d6c7e06-f852-9b5e-d983-d3291fc3e771/mzaf_3805145725172408595.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/goodbye/1844787403",
+        "evidenceLabel": "Apple Music · Alternative Uk Hardcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844787403",
+        "appleArtistId": "1719734700",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/goodbye/1844787403",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "rojico"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:07.899Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/6c/7e/7d6c7e06-f852-9b5e-d983-d3291fc3e771/mzaf_3805145725172408595.plus.aac.p.m4a",
+          "sha256": "92335eb28bd38b16225b95dc8e6232d948fcac8b37370383b3bec91e4c71d889",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dfac922697efef5fab8728d338c958cd4819a535c35193a2b72058567baba12a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.1553184896611595,
+          "checkedAt": "2026-12-17T20:05:07.899Z",
+          "recordingId": "apple_music:1844787576",
+          "artist": "rojico",
+          "song": "Goodbye",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/6c/7e/7d6c7e06-f852-9b5e-d983-d3291fc3e771/mzaf_3805145725172408595.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "9d782c2d19d7de19877eaf26ff228392f3a8d19a895dc9602ea80c674b2f3d5a"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Hairo",
+        "song": "Beyond the Journey",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/0c/06/c40c06bd-d21d-981d-2496-d539baf1244f/mzaf_5661944017361878900.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/4c/07/014c07dd-b77a-a7f2-259e-d62ac7db4981/4550713076244_cover.png/600x600bb.jpg",
+        "release_date": "2025-04-27",
+        "duration_sec": "183.0",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/beyond-the-journey/1844787403",
+        "source_url": "https://music.apple.com/us/album/beyond-the-journey/1844787403?i=1844787579&uo=4",
+        "recording_id": "apple_music:1844787579",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Hairo",
+        "song": "Beyond the Journey",
+        "recordingUrl": "https://music.apple.com/us/album/beyond-the-journey/1844787403?i=1844787579&uo=4",
+        "recordingId": "apple_music:1844787579",
+        "provider": "apple_music",
+        "appleTrackId": "1844787579",
+        "releaseTitle": "Alternative Uk Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/0c/06/c40c06bd-d21d-981d-2496-d539baf1244f/mzaf_5661944017361878900.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/beyond-the-journey/1844787403",
+        "evidenceLabel": "Apple Music · Alternative Uk Hardcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844787403",
+        "appleArtistId": "277708873",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/beyond-the-journey/1844787403",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Hairo"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:04:52.936Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/0c/06/c40c06bd-d21d-981d-2496-d539baf1244f/mzaf_5661944017361878900.plus.aac.p.m4a",
+          "sha256": "671ed37cca572b407db141eed365c3a9ab9b43db0755ac73d3ef1fb347010544",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dfac922697efef5fab8728d338c958cd4819a535c35193a2b72058567baba12a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.153717125332037,
+          "checkedAt": "2026-12-17T20:04:52.936Z",
+          "recordingId": "apple_music:1844787579",
+          "artist": "Hairo",
+          "song": "Beyond the Journey",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/0c/06/c40c06bd-d21d-981d-2496-d539baf1244f/mzaf_5661944017361878900.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "38b85c812ab5538d0aca46a5d4c709fb1b0a391adac550edad400ab0e3b00457"
+        }
+      }
+    },
+    {
+      "row": {
+        "style": "uk_hardcore",
+        "artist": "Nachick",
+        "song": "Coastline",
+        "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/13/92/ca1392de-7bed-3570-912e-2743eb8e1137/mzaf_11973222471249164500.plus.aac.p.m4a",
+        "cover_art_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/4c/07/014c07dd-b77a-a7f2-259e-d62ac7db4981/4550713076244_cover.png/600x600bb.jpg",
+        "release_date": "2025-04-27",
+        "duration_sec": "271.75",
+        "artist_genre": "uk hardcore",
+        "confidence": "high",
+        "genre_evidence_url": "https://music.apple.com/us/album/coastline/1844787403",
+        "source_url": "https://music.apple.com/us/album/coastline/1844787403?i=1844787581&uo=4",
+        "recording_id": "apple_music:1844787581",
+        "source_tags": "style_depth_reviewed_20261210;recording_identity_verified;style_context_reviewed;independent_preview_edition;automatic_variety_20261217;bpm_unknown;vocals_unknown;provider_preview_verified;audio_browser_verified",
+        "source": "style_depth_reviewed_20261210"
+      },
+      "proof": {
+        "style": "uk_hardcore",
+        "artist": "Nachick",
+        "song": "Coastline",
+        "recordingUrl": "https://music.apple.com/us/album/coastline/1844787403?i=1844787581&uo=4",
+        "recordingId": "apple_music:1844787581",
+        "provider": "apple_music",
+        "appleTrackId": "1844787581",
+        "releaseTitle": "Alternative Uk Hardcore",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/13/92/ca1392de-7bed-3570-912e-2743eb8e1137/mzaf_11973222471249164500.plus.aac.p.m4a",
+        "evidenceUrl": "https://music.apple.com/us/album/coastline/1844787403",
+        "evidenceLabel": "Apple Music · Alternative Uk Hardcore",
+        "evidenceKind": "release_or_recording_style_context",
+        "requiredTags": [
+          "style_depth_reviewed_20261210",
+          "recording_identity_verified",
+          "style_context_reviewed",
+          "independent_preview_edition",
+          "automatic_variety_20261217",
+          "bpm_unknown",
+          "vocals_unknown",
+          "provider_preview_verified",
+          "audio_browser_verified"
+        ],
+        "appleCollectionId": "1844787403",
+        "appleArtistId": "1745068248",
+        "applePrimaryGenre": "Alternative",
+        "metadataUrl": "https://music.apple.com/us/album/coastline/1844787403",
+        "participantCreditSources": [
+          {
+            "field": "artistName",
+            "value": "Nachick"
+          }
+        ],
+        "checkedAt": "2026-12-17T20:05:31.273Z",
+        "previewCheck": {
+          "status": "available_http_decoded",
+          "httpStatus": 200,
+          "finalUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/13/92/ca1392de-7bed-3570-912e-2743eb8e1137/mzaf_11973222471249164500.plus.aac.p.m4a",
+          "sha256": "8eae1080c9d162d7a7649a9de2c10815a3c5a04c02b52a63daf8e3d78784e63f",
+          "decode": {
+            "succeeded": true,
+            "method": "afconvert",
+            "durationSec": 30.000454,
+            "pcmBytes": 5296176
+          },
+          "browserPlaybackVerified": true
+        },
+        "coverCheck": {
+          "sha256": "dfac922697efef5fab8728d338c958cd4819a535c35193a2b72058567baba12a",
+          "width": 600,
+          "height": 600,
+          "httpStatus": 200
+        },
+        "browserPlayback": {
+          "engine": "WebKit",
+          "device": "mobile emulation",
+          "scope": "Muted playback of fetched preview bytes. Not an integrated swipe.",
+          "minimumObservedSeconds": 3.130625931996118,
+          "checkedAt": "2026-12-17T20:05:31.273Z",
+          "recordingId": "apple_music:1844787581",
+          "artist": "Nachick",
+          "song": "Coastline",
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/13/92/ca1392de-7bed-3570-912e-2743eb8e1137/mzaf_11973222471249164500.plus.aac.p.m4a",
+          "sourceBound": true,
+          "muted": true,
+          "extraPlayCalls": 0,
+          "receiptSha256": "885659059d8b961acebf95ef65e1b6bb70bb1483ed3cc9088aa40c7f233a4eae"
         }
       }
     }
