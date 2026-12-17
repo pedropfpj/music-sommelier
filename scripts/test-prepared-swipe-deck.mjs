@@ -79,6 +79,46 @@ test("a large pool is processed in slices and release uses bounded work independ
   assert.ok(scores > 0 && scores <= 8 && visits <= 16);
 });
 
+test("a short rebuild slice keeps a complete selection window for a rapid second swipe", () => {
+  const { c, prepare, step, finish, pick } = fixture();
+  prepare();
+  const ready = Array.from(c.preparedSwipeTracks);
+  assert.ok(ready.length >= 8);
+  let now = 0;
+  c.performance = { now: () => now += 5 };
+  c.schedulePreparedSwipeDeck();
+  step();
+  assert.deepEqual(Array.from(c.preparedSwipeTracks), ready);
+  assert.ok(ready.includes(pick()));
+  finish();
+});
+
+test("artist identity parsing is reusable without sharing the mutable exclusions", () => {
+  const { c } = fixture();
+  const name = "Alicia & Team";
+  const a = c.artistMatchingKeys(name);
+  assert.ok(a.size);
+  a.add("different performer");
+  assert.ok(!c.artistMatchingKeys(name).has("different performer"));
+  c.artistMatchingKeys(name).clear();
+  assert.ok(c.artistMatchingKeys(name).size);
+});
+
+test("a buffered player waiting to start keeps priority until playback or the deadline", () => {
+  const { c } = fixture();
+  let now = 1;
+  c.performance = { now: () => now };
+  c.swipePreviewPriorityUntil = 300;
+  c.trackPreview = { readyState: 4, dataset: { previewTrackKey: "current" } };
+  c.activePlayback = { type: "preview", player: c.trackPreview, state: "loading" };
+  assert.ok(c.swipePreviewStarting());
+  c.activePlayback.state = "playing";
+  assert.ok(!c.swipePreviewStarting());
+  c.activePlayback.state = "loading";
+  now = 301;
+  assert.ok(!c.swipePreviewStarting());
+});
+
 test("first delivery can be prepared before lastPrefs, then resumed after a hidden tab", () => {
   const { c, prepare, pick, warmed } = fixture();
   c.lastPrefs = null;

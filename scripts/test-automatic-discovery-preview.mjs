@@ -186,6 +186,38 @@ await check('only the exact fresh player is removed from standby and promoted wi
  c.document.activeElement=c.trackPreview;
  assert.equal(c.takePreparedSwipePlayer(track,key,url),null);
 });
+await check('staged media has no active identity, never displaces a playing source and cannot outlive promotion',()=>{
+ const {c}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));
+ const old=c.trackPreview,warm=node(),key=c.recommendationTrackKey(track);
+ old.controls=true;old.id='trackPreview';old.isConnected=true;old.parentNode={};
+ old.after=audio=>{audio.parentNode=old.parentNode;audio.isConnected=true;};
+ old.remove=()=>{old.isConnected=false;old.parentNode=null;};
+ old.hasAttribute=()=>false;
+ warm.remove=()=>{warm.isConnected=false;warm.parentNode=null;};
+ warm.src=track.previewUrl;
+ c.prewarmedSwipeAudioByTrack.set(key,warm);
+ c.currentRecommendation=track;
+ c.activePlayback={type:'none',generation:7,state:'stopped'};
+ c.playbackGeneration=7;
+ c.recommendationPreviewRenderToken=9;
+ const batch=[{track,knownPreview:track.previewUrl}];
+ c.stageSwipePlayers(batch);
+ assert.ok(warm.inert && warm.isConnected && !warm.id && warm.paused);
+ assert.equal(c.trackPreview,old);
+ warm.remove();
+ assert.equal(c.takePreparedSwipePlayer(track,key,track.previewUrl),null);
+ c.stageSwipePlayers([]);
+ assert.ok(!warm.inert && !warm.isConnected && !c.stagedSwipePlayers.has(warm));
+ c.stageSwipePlayers(batch);
+ assert.ok(c.commitTrackPreviewSource(track,track.previewUrl,9,7,true));
+ assert.equal(c.trackPreview,warm);
+ assert.ok(!old.isConnected && warm.isConnected && !warm.inert && !warm.getAttribute('aria-hidden'));
+ assert.equal(warm.id,old.id);
+ assert.ok(!c.prewarmedSwipeAudioByTrack.has(key) && !c.stagedSwipePlayers.has(warm));
+ c.stageSwipePlayers([]);
+ assert.ok(warm.isConnected);
+});
+
 await check('a warm player starts once and a blocked promotion can retry only on its own unlocked predecessor',async()=>{
  for(const variant of ['play','blocked','both-blocked','later-vote','stale-session','hidden','other-owner','changed-source']){
   const {c,boundaries}=renderer([directRow]),track=c.catalog.find(t=>c.trackHasAutomaticDiscoveryPreview(t));

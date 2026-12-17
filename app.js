@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261217art1";
+const SONIC_APP_BUILD_ID = "20261217swipe35";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -10886,6 +10886,37 @@ let suggestionQueueArtistStyleMatches = null;
 let suggestionQueueContextKey = "";
 const prewarmedSwipeAudioByTrack = new Map();
 let reusePreparedSwipeAudio = true;
+const stagedSwipePlayers = new Set();
+
+function unstageSwipePlayer(audio) {
+  if (stagedSwipePlayers.delete(audio)) {
+    audio.remove();
+    audio.inert = false;
+    audio.removeAttribute("aria-hidden");
+    audio.className = "";
+  }
+}
+
+// Mount just the two most likely players while idle. WebKit builds its
+// media controls on insertion. Doing this on pointerup stalls the card.
+function stageSwipePlayers(batch) {
+  if (!reusePreparedSwipeAudio || !trackPreview?.isConnected || !trackPreview.controls ||
+      !trackPreview.after || swipeDragState || swipeFeedbackBusy || swipePreviewStarting()) return;
+  const priority = batch.slice(0, 2)
+    .filter(({ track, knownPreview }) => knownPreview && knownPreview === track.previewUrl && track.source !== AUTHORIZED_PREVIEW_SOURCE)
+    .map(({ track }) => prewarmedSwipeAudioByTrack.get(recommendationTrackKey(track)));
+  for (const player of stagedSwipePlayers) {
+    if (!priority.includes(player)) unstageSwipePlayer(player);
+  }
+  for (const player of priority) {
+    if (!player || stagedSwipePlayers.has(player) || player.parentNode || !player.paused || player.error || player.ended || player.srcObject) continue;
+    player.className = "swipe-standby";
+    player.inert = true;
+    player.setAttribute("aria-hidden", "true");
+    trackPreview.after(player);
+    stagedSwipePlayers.add(player);
+  }
+}
 const prewarmedSwipeCovers = new Map();
 const prewarmedSwipeTrackKeys = new Set();
 const FAST_PREWARM_AUDIO_CACHE_LIMIT = 8;
@@ -21108,11 +21139,23 @@ function resetTrackPreviewElement(audioEl, deferEmptyLoad = false) {
     if (deferEmptyLoad && typeof queueMicrotask === "function") {
       // The next preview can claim this player synchronously in the
       // same trusted gesture. Do not interrupt it with an empty reload.
-      queueMicrotask(() => {
+      const releaseEmptyPlayer = () => {
         try {
           if (!audioEl.hasAttribute("src") && !audioEl.srcObject && !audioEl.querySelector("source") &&
               !audioEl.dataset.previewTrackKey && audioEl.networkState !== 0) audioEl.load();
         } catch (_) {}
+      };
+      queueMicrotask(() => {
+        // pause(), owner invalidation and source removal are synchronous. A
+        // promoted player has already started. Defer only the discarded
+        // decoder's empty load until after the two sleeves have settled.
+        if (audioEl !== trackPreview && !audioEl.isConnected) {
+          window.setTimeout(() => {
+            if (audioEl !== trackPreview && !audioEl.isConnected) releaseEmptyPlayer();
+          }, 240);
+        } else {
+          releaseEmptyPlayer();
+        }
       });
     } else {
       audioEl.load();
@@ -21142,7 +21185,10 @@ function takePreparedSwipePlayer(track, key, url) {
   if (!reusePreparedSwipeAudio || track.source === AUTHORIZED_PREVIEW_SOURCE || url !== track.previewUrl ||
       !trackPreview.isConnected || document.activeElement === trackPreview) return null;
   const audio = prewarmedSwipeAudioByTrack.get(key);
-  if (!audio || audio.isConnected || audio.parentNode || !audio.paused || audio.ended || audio.error ||
+  const staged = stagedSwipePlayers.has(audio);
+  if (staged && (!audio.isConnected || !audio.inert || audio.parentNode !== trackPreview.parentNode ||
+      audio.className !== "swipe-standby")) return null;
+  if (!audio || (!staged && (audio.isConnected || audio.parentNode)) || !audio.paused || audio.ended || audio.error ||
       audio.seeking || audio.currentTime !== 0 || audio.srcObject || audio.querySelector?.("source") ||
       !(audio.readyState >= 3) || normalizePreviewUrl(audio.currentSrc) !== url ||
       normalizePreviewUrl(declaredMediaElementSource(audio)) !== url) return null;
@@ -21150,9 +21196,15 @@ function takePreparedSwipePlayer(track, key, url) {
   // Cache eviction must never reset the active player.
   prewarmedSwipeAudioByTrack.delete(key);
   prewarmedSwipeTrackKeys.delete(key);
-  audio.id = trackPreview.id;
+  if (staged) {
+    stagedSwipePlayers.delete(audio);
+    audio.inert = false;
+    audio.removeAttribute("aria-hidden");
+  } else {
+    audio.id = trackPreview.id;
+  }
   audio.className = trackPreview.className;
-  audio.controls = trackPreview.controls;
+  if (audio.controls !== trackPreview.controls) audio.controls = trackPreview.controls;
   audio.setAttribute("aria-label", trackPreview.getAttribute("aria-label") || "");
   bindDirectPreviewPlayer(audio);
   return audio;
@@ -21183,7 +21235,12 @@ function commitTrackPreviewSource(track, previewUrl = "", renderToken = 0, stopp
   if (alreadyReset && startOnSwipe) {
     const prepared = takePreparedSwipePlayer(track, trackKey, previewUrl);
     if (prepared) {
-      trackPreview.replaceWith(prepared);
+      if (prepared.isConnected) {
+        trackPreview.remove();
+        prepared.id = trackPreview.id;
+      } else {
+        trackPreview.replaceWith(prepared);
+      }
       trackPreview = prepared;
       trackPreview.dataset.previewTrackKey = trackKey;
       trackPreview.dataset.previewRenderToken = String(renderToken);
@@ -21946,6 +22003,12 @@ function artistCreditComponents(nameLike = "") {
 }
 
 function artistMatchingKeys(nameLike = "") {
+  // Only parsing is stable. Every vote must consult the live artist blocklist
+  // and callers that add collaborators must get their own mutable Set.
+  const cache = artistMatchingKeys.cache ??= new Map();
+  const raw = String(nameLike || "");
+  const cached = cache.get(raw);
+  if (cached) return new Set(cached);
   const keys = new Set();
   const normalized = normalize(nameLike || "").replace(/\s+/g, " ").trim();
   const canonical = canonicalArtistIdentity(nameLike || "");
@@ -21961,6 +22024,8 @@ function artistMatchingKeys(nameLike = "") {
   artistCreditComponents(nameLike).forEach((component) => {
     if (component) keys.add(component);
   });
+  if (cache.size >= 2048) cache.delete(cache.keys().next().value);
+  cache.set(raw, [...keys]);
   return keys;
 }
 
@@ -43080,6 +43145,7 @@ async function attemptRenderedPreviewAutoplay(track, {
       const url = automaticDiscoveryPlaybackSource(track);
       if (!url || url !== track.previewUrl || normalizePreviewUrl(ownedTrackPreviewSource(track, player)) !== url) return false;
       reusePreparedSwipeAudio = false;
+      for (const pending of stagedSwipePlayers) unstageSwipePlayer(pending);
       player.replaceWith(fallbackPlayer);
       trackPreview = fallbackPlayer;
       resetTrackPreviewElement(player);
@@ -58011,7 +58077,7 @@ function prewarmSuggestionQueue(anchorTrack = currentRecommendation) {
   prewarmPlaybackCandidates(candidates);
 }
 
-function prewarmPlaybackCandidates(candidates = []) {
+function prewarmPlaybackCandidates(candidates = [], { stageControls = false } = {}) {
   const uniqueCandidates = Array.from(new Map(
     (Array.isArray(candidates) ? candidates : [])
       .filter(Boolean)
@@ -58060,17 +58126,22 @@ function prewarmPlaybackCandidates(candidates = []) {
       const previous = prewarmedSwipeAudioByTrack.get(trackKey);
       if (previous && !previous.error && normalizePreviewUrl(previous.currentSrc || previous.src || "") === previewUrl) return;
       if (previous) {
+        unstageSwipePlayer(previous);
         resetTrackPreviewElement(previous);
         prewarmedSwipeAudioByTrack.delete(trackKey);
         prewarmedSwipeTrackKeys.delete(trackKey);
       }
       const audio = new Audio();
       audio.preload = "auto";
+      if (web && reusePreparedSwipeAudio && trackPreview?.controls && track.source !== AUTHORIZED_PREVIEW_SOURCE) {
+        audio.controls = true;
+      }
       const markReady = () => {
         if (prewarmedSwipeAudioByTrack.get(trackKey) === audio) prewarmedSwipeTrackKeys.add(trackKey);
       };
       const release = () => {
         if (prewarmedSwipeAudioByTrack.get(trackKey) === audio) {
+          unstageSwipePlayer(audio);
           prewarmedSwipeAudioByTrack.delete(trackKey);
           prewarmedSwipeTrackKeys.delete(trackKey);
         }
@@ -58085,6 +58156,7 @@ function prewarmPlaybackCandidates(candidates = []) {
         const oldestKey = prewarmedSwipeAudioByTrack.keys().next().value;
         const oldestAudio = prewarmedSwipeAudioByTrack.get(oldestKey);
         try {
+          unstageSwipePlayer(oldestAudio);
           oldestAudio?.removeAttribute("src");
           oldestAudio?.load();
         } catch (_err) {}
@@ -58104,6 +58176,7 @@ function prewarmPlaybackCandidates(candidates = []) {
       .then(() => warmResolvedPreview())
       .catch(() => {});
   });
+  if (web && stageControls) stageSwipePlayers(batch);
 }
 
 async function prewarmFriendlyOpeningTrack() {
@@ -58213,6 +58286,9 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
   preparedSwipeJob = job;
   preparedSwipeContext = context;
   preparedSwipeTracks = retained.filter(track => track !== source);
+  // Rebuild in slices without exposing a half-empty ranking window to a
+  // quick follow-up gesture. Both old and new candidates are checked at release.
+  const nextDeck = [];
   const styles = new Map(), families = new Map(), warmRanks = [];
   let warmed = false;
   const explore = !prefs.style && crossFamilyExplorationDue();
@@ -58229,7 +58305,7 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
     styles.set(style, (styles.get(style) || 0) + 1);
     const family = familyOf(style);
     families.set(family, (families.get(family) || 0) + 1);
-    preparedSwipeTracks.push(track);
+    nextDeck.push(track);
     // Predict only within the selector's eight-track window, under the same
     // time budget as deck preparation. Release still rechecks every signal.
     if (warmRanks.length < 8 && (!explore || family !== familyOf(source.style))) {
@@ -58255,15 +58331,15 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
       start = Math.floor(Math.random() * pool.length);
       // Visit all rows once, interleaving style clusters without shuffling the catalog.
       stride = pool.length % 31 === 0 ? 1 : 31;
-      preparedSwipeTracks = [];
     }
     const limit = retained.length + pool.length;
-    for (let n = 0; n < 40 && cursor < limit && preparedSwipeTracks.length < 16; n++) {
+    for (let n = 0; n < 40 && cursor < limit && nextDeck.length < 16; n++) {
       const i = cursor++ - retained.length;
       add(i < 0 ? retained[i + retained.length] : pool[(start + i * stride) % pool.length]);
       if (performance.now() - started >= 4) break;
     }
-    const complete = cursor >= limit || preparedSwipeTracks.length >= 16;
+    const complete = cursor >= limit || nextDeck.length >= 16;
+    if (complete || nextDeck.length >= Math.min(8, preparedSwipeTracks.length)) preparedSwipeTracks = nextDeck;
     // Rank as soon as the selector window is full. Keep building the reserve
     // during playback startup, but don't compete for audio until canplay.
     if (!warmed && (warmRanks.length === 8 || complete) && !swipePreviewStarting()) {
@@ -58273,7 +58349,9 @@ function schedulePreparedSwipeDeck({ allowRefill = true } = {}) {
       const ranked = warmRanks.sort((a, b) => b.score - a.score).map(row => row.track);
       const alternate = ranked.find(track => (track.style === source.style) !== (ranked[0].style === source.style));
       const priority = alternate ? [ranked[0], alternate, ...ranked] : ranked;
-      prewarmPlaybackCandidates([...new Set([...priority, ...preparedSwipeTracks])].slice(0, 4));
+      // Only the vote-aware queue owns the two control slots. Background
+      // warming of the suggestion list must not keep remounting players.
+      prewarmPlaybackCandidates([...new Set([...priority, ...preparedSwipeTracks])].slice(0, 4), { stageControls: true });
     }
     if (!complete || !warmed) {
       window.setTimeout(run, complete ? 60 : 12);
@@ -60051,7 +60129,9 @@ function pickInstantSwipeTrack({ sourceTrack = null, positive = true, avoidArtis
 
 function swipePreviewStarting() {
   return swipePreviewPriorityUntil > performance.now() && trackPreview?.dataset?.previewTrackKey &&
-    trackPreview.readyState < 3 && !trackPreview.error && !trackPreview.ended;
+    (trackPreview.readyState < 3 || (typeof activePlayback !== "undefined" &&
+      activePlayback?.player === trackPreview && activePlayback.state === "loading")) &&
+    !trackPreview.error && !trackPreview.ended;
 }
 
 function scheduleSwipeUiUpdate(callback) {
@@ -67629,16 +67709,21 @@ function renderSocialDiscussionEntry(track = currentRecommendation) {
   }
   const available = hasTarget && !shouldDisableSocialCommentsForAppStore();
   if (entry) {
-    entry.hidden = !available;
+    if (entry.hidden !== !available) entry.hidden = !available;
     entry.classList.toggle("hidden", !available);
   }
   const context = document.getElementById("trackDiscussionContext");
-  if (context) context.textContent = available ? sonicTinyCopy(
+  const discussionText = available ? sonicTinyCopy(
     `Conversa sobre ${track.song} • ${track.artist}`,
     `Discussion of ${track.song} • ${track.artist}`,
     `Conversación sobre ${track.song} • ${track.artist}`
   ) : "";
-  entry?.querySelector("[data-open-discussion]")?.replaceChildren(document.createTextNode(socialDiscussionCopy("track")));
+  if (context && context.textContent !== discussionText) context.textContent = discussionText;
+  const button = entry?.querySelector("[data-open-discussion]");
+  if (button) {
+    const label = socialDiscussionCopy("track");
+    if (button.textContent !== label) button.textContent = label;
+  }
 }
 
 function readSocialDiscussionReturn() {

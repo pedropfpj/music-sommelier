@@ -5,6 +5,12 @@
 @property --swipe-rotate { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
 @property --swipe-scale { syntax: "<number>"; inherits: false; initial-value: 1; }
 
+@property --swipe-progress { syntax: "<number>"; inherits: false; initial-value: 0; }
+@property --swipe-glide-duration { syntax: "<time>"; inherits: false; initial-value: 126ms; }
+@property --swipe-exit-x { syntax: "<length-percentage>"; inherits: false; initial-value: 120%; }
+@property --swipe-exit-y { syntax: "<length>"; inherits: false; initial-value: -14px; }
+@property --swipe-exit-rotate { syntax: "<angle>"; inherits: false; initial-value: 16deg; }
+
 /* Real card gestures. Decorative exits never own audio or feedback state. */
 html.sonic-web-refresh #appContent #topSwipeCard.swipe-hero-card {
   /* The sleeve owns one-finger discovery gestures. The surrounding page
@@ -295,4 +301,13 @@ html.sonic-web-refresh #appContent .web-swipe-exit-ghost.swipe-hero-card::after 
   }
   .web-swipe-exit-ghost, .web-swipe-reaction { display: none !important; }
   html.sonic-web-refresh #appContent #topSwipeCard .swipe-hero-art > .swipe-stamp { transform: none; transition: none; }
+}
+
+/* Paused controls have no footprint, focus or hit area until promoted. */
+#previewPanel > audio.swipe-standby {
+  position: absolute;
+  visibility: hidden;
+  pointer-events: none;
+  width: min(300px, 100%);
+  height: 32px;
 }
