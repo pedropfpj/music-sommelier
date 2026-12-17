@@ -84,6 +84,19 @@ html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost):not(
     repeating-radial-gradient(circle, #13252d 0 5px, #28434b 6px, #13252d 7px);
   clip-path: circle(49%); text-shadow: none;
 }
+html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost):not(.has-swipe-image) .swipe-hero-fallback:not(.hidden):has(> .sonic-style-photo:not([hidden])) {
+  clip-path: none; background: transparent;
+}
+html.sonic-web-refresh #appContent .swipe-hero-fallback > .sonic-style-photo {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
+  pointer-events: none; user-select: none; -webkit-user-drag: none;
+}
+html.sonic-web-refresh #appContent .swipe-hero-fallback:has(> .sonic-style-photo:not([hidden]))::after {
+  content: "Arte do estilo"; position: absolute; bottom: 8px; left: 8px;
+  color: #fff; background: #07141bd9; border-radius: 5px; font: 500 11px/1.4 "Public Sans",sans-serif; padding: 3px 7px;
+}
+html.sonic-web-refresh:lang(en) #appContent .swipe-hero-fallback:has(> .sonic-style-photo:not([hidden]))::after { content: "Genre art"; }
+html.sonic-web-refresh:lang(es) #appContent .swipe-hero-fallback:has(> .sonic-style-photo:not([hidden]))::after { content: "Arte del estilo"; }
 html.sonic-web-refresh #appContent :is(#topSwipeCard,.web-swipe-exit-ghost):not(.is-empty) .swipe-hero-copy {
   display: flex; flex-direction: column; align-self: center; justify-content: center;
   min-height: 0; gap: 0; padding: 0; background: transparent;

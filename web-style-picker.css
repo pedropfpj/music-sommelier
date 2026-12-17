@@ -36,37 +36,67 @@ html[data-web-audience="true"] #appContent #webStylePicker #discoverGenreStatus 
 html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__selected { margin: 5px 0 0; color: var(--picker-accent); font-size: 11px; line-height: 1.5; overflow-wrap: anywhere; }
 html[data-web-audience="true"] #appContent #webStylePicker #discoverStyleShortcuts { display: block; margin: 0; padding: 0; border: 0; background: none; }
 html[data-web-audience="true"] #appContent #webStylePicker #discoverStyleBrowse { display: block; margin: 0; padding: 0; border: 0; background: none; }
-html[data-web-audience="true"] #appContent #webStylePicker .discover-style-groups { display: grid; grid-template-columns: minmax(0, 1fr); gap: 19px; margin: 0; }
-html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group { display: block; grid-column: 1 / -1; margin: 0; padding: 16px 0 0; border: 0; border-top: 1px solid var(--picker-line); border-radius: 0; background: none; box-shadow: none; }
-html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group > summary { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 32px; margin: 0 0 9px; padding: 0; color: var(--picker-muted); font: 600 11px/1.5 "Public Sans", sans-serif; letter-spacing: .025em; list-style: none; cursor: pointer; }
+html[data-web-audience="true"] #appContent #webStylePicker .discover-style-groups { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin: 0; }
+html[data-web-audience="true"] #appContent #webStylePicker details.web-style-picker__group {
+  display: block; grid-column: 1 / -1; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+html[data-web-audience="true"] #appContent #webStylePicker details.web-style-picker__group > summary {
+  display: flex; align-items: center; justify-content: flex-start; gap: 12px; width: 100%; min-height: 56px;
+  margin: 0; padding: 0 8px 0 0; color: var(--picker-text); overflow-wrap: anywhere;
+  font: 500 15px/1.35 "Sora", sans-serif; letter-spacing: -.025em; list-style: none; cursor: pointer;
+}
 html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group > summary::-webkit-details-marker { display: none; }
-html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group > summary::before { content: "+"; width: 10px; flex: none; color: var(--picker-muted); font-size: 13px; }
-html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group[open] > summary::before { content: "−"; }
-html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group > summary::after { content: attr(data-picker-count); flex: 0 0 auto; height: auto; margin: 0 0 0 auto; padding: 1px 6px; color: var(--picker-muted); font-size: 10px; font-variant-numeric: tabular-nums; border: 1px solid var(--picker-line); border-radius: 4px; background: none; transform: none; }
-html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group > summary:hover { background: transparent; color: var(--picker-text); }
-html[data-web-audience="true"] #appContent #webStylePicker .discover-style-group-options, html[data-web-audience="true"] #appContent #webStylePicker #discoverGenreResults { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 7px; max-block-size: none; overflow: visible; margin: 0; padding: 0; }
+html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group > summary::before {
+  content: ""; order: 1; flex: none; width: 8px; height: 8px; margin: 0 2px 3px 0;
+  border: solid var(--picker-muted); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+}
+html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group[open] > summary::before {
+  margin-block: 3px 0; transform: rotate(225deg); border-color: var(--picker-accent);
+}
+html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group > summary::after {
+  content: attr(data-picker-count); flex: none; height: auto; margin: 0 0 0 auto; border: 0; transform: none;
+  color: var(--picker-muted); font: 500 12px/1 "Public Sans", sans-serif; font-variant-numeric: tabular-nums;
+}
+html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group > summary:hover { background: transparent; color: var(--picker-accent); }
+
+/* Reserve space before lazy photos arrive. The label remains readable on its own. */
+html[data-web-audience="true"] #appContent #webStylePicker :is(summary,button[data-style],button[data-discover-style]) > img.sonic-style-photo:not([hidden]) {
+  display: block; flex: none; width: 44px; height: 44px; border-radius: 8px; object-fit: cover;
+  background-color: var(--picker-paper); pointer-events: none; user-select: none;
+}
+html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group > summary > img.sonic-style-photo {
+  width: 66px; height: 56px; border-radius: 11px;
+}
+html[data-web-audience="true"] #appContent #webStylePicker .discover-style-group-options,
+html[data-web-audience="true"] #appContent #webStylePicker #discoverGenreResults {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 194px), 1fr)); align-items: stretch;
+  gap: 8px; max-block-size: none; overflow: visible; margin: 12px 0 8px; padding: 0;
+}
 html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__group:not([open]) > .discover-style-group-options { display: none; }
 html[data-web-audience="true"] #appContent #webStylePicker #discoverGenreResults { margin-top: 17px; }
-html[data-web-audience="true"] #appContent #webStylePicker button[data-style], html[data-web-audience="true"] #appContent #webStylePicker button[data-discover-style] {
-  display: flex; align-items: center; justify-content: flex-start; position: relative; min-width: 0; min-height: 44px;
-  margin: 0; padding: 9px 28px 9px 11px; color: var(--picker-text); font: 400 12px/1.4 "Public Sans", sans-serif;
-  text-align: left; letter-spacing: 0; white-space: normal; overflow-wrap: anywhere;
-  border: 1px solid var(--picker-line); border-radius: 6px; background: transparent; box-shadow: none;
+html[data-web-audience="true"] #appContent #webStylePicker .discover-style-group-options button[data-style],
+html[data-web-audience="true"] #appContent #webStylePicker #discoverGenreResults button[data-discover-style] {
+  display: flex; align-items: center; justify-content: flex-start; gap: 11px; position: relative; min-width: 0; min-height: 58px;
+  margin: 0; padding: 6px 28px 6px 6px; color: var(--picker-text); font: 500 13px/1.35 "Public Sans", sans-serif;
+  text-align: left; letter-spacing: -.01em; white-space: normal; overflow-wrap: anywhere;
+  border: 1px solid transparent; border-radius: 12px; background: #17262e; box-shadow: none;
   transition: border-color 120ms ease, background-color 120ms ease;
 }
-html[data-web-audience="true"] #appContent #webStylePicker button[data-style]:hover, html[data-web-audience="true"] #appContent #webStylePicker button[data-discover-style]:hover { border-color: #6f969f; background: #1b2c33; }
-html[data-web-audience="true"] #appContent #webStylePicker button[aria-pressed="true"] { color: #c2fff8; border-color: var(--picker-accent); background: #173936; }
+html[data-web-audience="true"] #appContent #webStylePicker .discover-style-group-options button[data-style]:hover,
+html[data-web-audience="true"] #appContent #webStylePicker #discoverGenreResults button[data-discover-style]:hover { border-color: #6f969f; background: #1b2c33; }
+html[data-web-audience="true"] #appContent #webStylePicker .discover-style-group-options button[data-style][aria-pressed="true"],
+html[data-web-audience="true"] #appContent #webStylePicker #discoverGenreResults button[data-discover-style][aria-pressed="true"] {
+  color: #c2fff8; border-color: var(--picker-accent); background: #173936;
+}
 html[data-web-audience="true"] #appContent #webStylePicker button[aria-pressed="true"]::after { content: "✓"; position: absolute; right: 9px; top: 50%; transform: translateY(-50%); color: var(--picker-accent); font-size: 13px; }
 html[data-web-audience="true"] #appContent #webStylePicker button[aria-disabled="true"] { cursor: wait; opacity: .58; }
 html[data-web-audience="true"] #appContent #webStylePicker :is(button,input,select,summary):focus-visible { outline: 2px solid var(--picker-accent); outline-offset: 3px; }
 html[data-web-audience="true"] #appContent #webStylePicker .discover-genre-field:focus-within { border-color: var(--picker-accent); }
-@media (min-width: 1600px) { html[data-web-audience="true"] #appContent #webStylePicker .discover-style-group-options, html[data-web-audience="true"] #appContent #webStylePicker #discoverGenreResults { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 600px) {
   html[data-web-audience="true"] #appContent #webStylePicker { padding: 16px; border-radius: 11px; }
   html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__toolbar { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   html[data-web-audience="true"] #appContent #webStylePicker #discoverGenreSearch, html[data-web-audience="true"] #appContent #webStylePicker #webStyleCategory { font-size: 16px; min-height: 46px; }
   html[data-web-audience="true"] #appContent #webStylePicker #webStyleCategory { height: 46px; }
-  html[data-web-audience="true"] #appContent #webStylePicker button[data-style], html[data-web-audience="true"] #appContent #webStylePicker button[data-discover-style] { min-height: 46px; font-size: 12px; }
   html[data-web-audience="true"] #appContent #webStylePicker .web-style-picker__head { margin-bottom: 18px; }
 }
 @media (prefers-reduced-motion: reduce) { html[data-web-audience="true"] #appContent #webStylePicker button { transition: none; } }

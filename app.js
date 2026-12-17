@@ -5105,7 +5105,7 @@ const SURPRISE_FAST_TRACKS_PER_STYLE = 12;
 const SURPRISE_FAST_POOL_LIMIT = 96;
 const SURPRISE_SEARCH_BUDGET_MS = 8000;
 const SURPRISE_PREVIEW_LOOKUP_MS = 1200;
-const SONIC_APP_BUILD_ID = "20261216swipe34";
+const SONIC_APP_BUILD_ID = "20261217art1";
 
 if (typeof window !== "undefined") {
   window.__sonicAppBuild = SONIC_APP_BUILD_ID;
@@ -59380,6 +59380,10 @@ function loadNextTopSwipeArtwork(request) {
     request.status = "unavailable";
     request.failedAt = Date.now();
     showTopSwipeArtworkFallback();
+    // Only fall back to the style after every cover and artist photo has failed.
+    if (topSwipeFallback && isWebVisualRefreshEnabled()) {
+      window.SonicStyleArt?.attach(topSwipeFallback, request.track.style);
+    }
     return;
   }
   const commit = () => {
@@ -59413,7 +59417,6 @@ function renderTopSwipeArtwork(track) {
   if (!topSwipeCard) return;
   if (track && track !== currentRecommendation) return;
   const artist = String(track?.artist || "").trim();
-  if (topSwipeFallback) topSwipeFallback.textContent = artist ? artistInitials(artist) : "SS";
   const artistImage = shouldSuppressUnverifiedArtistImage(track, track?.artistImageSource || "")
     ? "" : String(track?.artistImageUrl || "").trim();
   const covers = [track?.coverArtUrl, track?.coverUrl, track?.imageUrl, track?.artworkUrl].map(value => String(value || "").trim()).filter(Boolean);
@@ -59436,6 +59439,7 @@ function renderTopSwipeArtwork(track) {
     }
     return;
   }
+  if (topSwipeFallback) topSwipeFallback.textContent = artist ? artistInitials(artist) : "SS";
   if (topSwipeArtworkRequest?.image) {
     topSwipeArtworkRequest.image.onload = topSwipeArtworkRequest.image.onerror = null;
     topSwipeArtworkRequest.image.removeAttribute?.("src");

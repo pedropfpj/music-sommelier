@@ -1,9 +1,9 @@
 (function (root) {
   "use strict";
   const copy = {
-    pt: { title: "Estilos e subgêneros", hint: "Escolha uma direção para a próxima faixa.", search: "Buscar estilo ou subgênero", placeholder: "Ex.: Hip-Hop, Reggae, House", category: "Gênero", all: "Todos os gêneros", empty: "Nenhum estilo encontrado. Tente outra busca ou gênero.", clear: "Limpar", failed: "Não foi possível buscar a próxima faixa. Tente novamente.", count: (n, total) => `${n} de ${total} estilos`, selected: name => `Selecionado: ${name}` },
-    en: { title: "Styles and subgenres", hint: "Choose a direction for your next track.", search: "Search styles and subgenres", placeholder: "E.g. Hip-Hop, Reggae, House", category: "Genre", all: "All genres", empty: "No styles found. Try another search or genre.", clear: "Clear", failed: "Could not find the next track. Please try again.", count: (n, total) => `${n} of ${total} styles`, selected: name => `Selected: ${name}` },
-    es: { title: "Estilos y subgéneros", hint: "Elige una dirección para la próxima pista.", search: "Buscar estilo o subgénero", placeholder: "Ej.: Hip-Hop, Reggae, House", category: "Género", all: "Todos los géneros", empty: "No se encontraron estilos. Prueba otra búsqueda o género.", clear: "Borrar", failed: "No se pudo buscar la próxima pista. Inténtalo de nuevo.", count: (n, total) => `${n} de ${total} estilos`, selected: name => `Seleccionado: ${name}` }
+    pt: { title: "Estilos e subgêneros", hint: "Escolha uma direção para a próxima faixa.", search: "Buscar estilo ou subgênero", placeholder: "Ex.: Tech House", category: "Gênero", all: "Todos", empty: "Nenhum estilo encontrado. Tente outra busca ou gênero.", clear: "Limpar", failed: "Não foi possível buscar a próxima faixa. Tente novamente.", count: (n, total) => `${n} de ${total} estilos`, selected: name => `Selecionado: ${name}` },
+    en: { title: "Styles and subgenres", hint: "Choose a direction for your next track.", search: "Search styles and subgenres", placeholder: "E.g. Tech House", category: "Genre", all: "All", empty: "No styles found. Try another search or genre.", clear: "Clear", failed: "Could not find the next track. Please try again.", count: (n, total) => `${n} of ${total} styles`, selected: name => `Selected: ${name}` },
+    es: { title: "Estilos y subgéneros", hint: "Elige una dirección para la próxima pista.", search: "Buscar estilo o subgénero", placeholder: "Ej.: Tech House", category: "Género", all: "Todos", empty: "No se encontraron estilos. Prueba otra búsqueda o género.", clear: "Borrar", failed: "No se pudo buscar la próxima pista. Inténtalo de nuevo.", count: (n, total) => `${n} de ${total} estilos`, selected: name => `Seleccionado: ${name}` }
   };
   function webEnabled(doc = root.document) {
     const html = doc?.documentElement;
@@ -136,6 +136,7 @@
         group.details.hidden = Boolean(query) || !inCategory;
         if (!query && inCategory) count += group.options.length;
         if (group.summary.textContent !== group.element.label) group.summary.textContent = group.element.label;
+        if (!group.summary.firstElementChild) root.SonicStyleArt?.attach?.(group.summary, group.id, true);
       }
       if (query) {
         for (const button of results.querySelectorAll("button[data-discover-style]")) {
@@ -153,7 +154,11 @@
       selected.textContent = selectedOption ? text.selected(selectedOption.textContent.trim()) : "";
       const busy = pending || Boolean(adapter.busy?.());
       for (const button of [...originalButtons.values(), ...results.querySelectorAll("button[data-discover-style]")]) {
-        attribute(button, "aria-pressed", (button.dataset.style || button.dataset.discoverStyle) === select.value);
+        // Localization replaces shortcut text and search creates new buttons.
+        // Only decorate text-only nodes, leaving loaded and failed photos alone.
+        const style = button.dataset.style || button.dataset.discoverStyle;
+        if (!button.firstElementChild) root.SonicStyleArt?.attach?.(button, style);
+        attribute(button, "aria-pressed", style === select.value);
         attribute(button, "aria-disabled", busy);
       }
       attribute(picker, "aria-busy", busy);

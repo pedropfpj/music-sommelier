@@ -35,6 +35,7 @@ for (const file of files('data', 'lib', 'api', 'assets/apple-pki')) {
   if (file.startsWith('data/') && !file.endsWith('.json')) continue;
   requireFile(file, 'Catalog or API');
 }
+for (const file of files('web-style-art')) requireFile(file, 'Style art');
 for (const file of deployed) {
   assert.doesNotMatch(file, /^(?:reports\/|data\/(?:codex_dataset_pack_v14\/|[^/]+\.(?:csv|jsonl)$)|assets\/marketing\/(?:app-store|source)\/)/);
   if (!/\.(?:html|css)$/.test(file)) continue;

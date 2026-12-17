@@ -1,0 +1,76 @@
+// The two editions are independent local files. Only known catalog IDs form URLs.
+(function (root) {
+  "use strict";
+  const groups = Object.freeze({
+    rock_wave: Object.freeze("rock alternative_rock indie_rock classic_rock hard_rock psychedelic_rock grunge shoegaze punk post_punk new_wave darkwave".split(" ")),
+    psytrance: Object.freeze("psytrance forest_psy dark_psy twilight_psy dark_experimental psycore psybreaks psybient freeform full_on full_on_night full_on_morning psy_comercial progressive_psy slambient hi_tech dark_progressive goa_trance trance_uplifting tech_trance hard_trance progressive_trance acid_trance balearic_trance dream_trance vocal_trance".split(" ")),
+    techno: Object.freeze("techno acid_techno hard_techno dub_techno hypnotic_techno raw_techno detroit_techno deep_techno ambient_techno bleep_techno tribal_techno hardgroove_techno broken_techno schranz ebm minimal_techno melodic_techno industrial_techno peak_time_techno gabber".split(" ")),
+    edm: Object.freeze("edm progressive_edm big_room_house future_house slap_house tropical_house complextro electronic_dance_pop eurodance edm_trap melodic_dubstep brostep big_room_techno mainstage_techno".split(" ")),
+    house: Object.freeze("house deep_house tech_house progressive_house afro_house organic_house bass_house electro_house minimal_deep_tech jackin_house soulful_house disco_house garage_house chicago_house french_house funky_house tribal_house latin_house piano_house melodic_house microhouse ghetto_house".split(" ")),
+    drum_and_bass: Object.freeze("drum_and_bass liquid_dnb neurofunk jump_up jungle darkstep techstep hardstep atmospheric_jungle ragga_jungle sambass drumfunk big_beat breakbeat brazilian_funk uk_garage future_garage dubstep chillstep post_dubstep drumstep halftime_bass footwork_juke trap future_bass riddim experimental_bass wave hardwave breakcore nu_skool_breaks florida_breaks bassline uk_bass wonky glitch_hop neurohop jersey_club baltimore_club ballroom_vogue_beats kuduro_eletronico batida singeli shangaan_electro ghettotech".split(" ")),
+    hardstyle: Object.freeze("hardstyle hardcore frenchcore speedcore rawstyle crossbreed euphoric_hardstyle reverse_bass hard_dance uk_hardcore terrorcore extratone makina".split(" ")),
+    downtempo: Object.freeze("downtempo ambient chillout trip_hop coldwave synthwave witch_house idm electro dark_ambient space_ambient ambient_house ambient_dub lowercase microsound electroacoustic musique_concrete berlin_school kosmische_musik italo_disco hi_nrg retrowave outrun darksynth minimal_wave futurepop industrial_dance deconstructed_club".split(" ")),
+    hip_hop_rap: Object.freeze("hip_hop rap_brasileiro".split(" ")),
+    reggae_dub: Object.freeze("reggae roots_reggae dub dancehall".split(" ")),
+    pop_soul: Object.freeze("pop rnb soul funk_soul".split(" ")),
+    jazz_blues: Object.freeze("jazz blues".split(" ")),
+    brazilian: Object.freeze("mpb samba bossa_nova forro sertanejo".split(" ")),
+    latin_caribbean: Object.freeze("reggaeton salsa".split(" ")),
+    folk_country_traditional: Object.freeze("folk country".split(" ")),
+    african_global: Object.freeze("afrobeats".split(" ")),
+    metal: Object.freeze("metal".split(" ")),
+    classical: Object.freeze("classical".split(" "))
+  });
+  const known = new Set(Object.values(groups).flat());
+  const imageURL = (edition, id) => "web-style-art/v1/" + edition + "/" + id + ".webp";
+
+  // Change the scene on each family's cover daily without changing the filter.
+  function featured(id, today) {
+    const styles = Object.prototype.hasOwnProperty.call(groups, id) && groups[id];
+    if (!styles) return "";
+    const day = Math.floor(Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()) / 86400000);
+    return styles[day % styles.length];
+  }
+
+  function attach(host, id, isGroup = false) {
+    if (!host) return;
+    const today = isGroup || host.id === "dailySubgenre" ? new Date() : null;
+    const style = isGroup ? featured(id, today) : id;
+    const previous = host.firstElementChild;
+    const current = previous?.classList.contains("sonic-style-photo") ? previous : null;
+    if (!known.has(style)) {
+      current?.remove();
+      return;
+    }
+
+    // Illustrated sleeves in the style list. Photography in the search results
+    // and on featured tiles. Keep the day's pick distinct from the adjacent tiles.
+    const illustrated = host.id === "topSwipeFallback" || !!host.dataset.style ||
+      (host.id === "dailySubgenre" && Object.keys(groups).some(key => featured(key, today) === style));
+    const src = imageURL(illustrated ? "ink" : "photo", style);
+    if (current?.dataset.art === src) return current;
+    const img = host.ownerDocument.createElement("img");
+    img.className = "sonic-style-photo";
+    img.dataset.art = src;
+    img.alt = "";
+    img.draggable = false;
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.fetchPriority = "low";
+    img.addEventListener("error", () => {
+      // Do not replace an official cover or re-insert a detached image.
+      if (!img.parentNode) return;
+      if (img.getAttribute("src") === src) {
+        img.src = imageURL(illustrated ? "photo" : "ink", style);
+      } else {
+        img.hidden = true;
+      }
+    });
+    current?.remove();
+    host.prepend(img);
+    img.src = src;
+    return img;
+  }
+
+  root.SonicStyleArt = Object.freeze({ groups, attach });
+})(window);

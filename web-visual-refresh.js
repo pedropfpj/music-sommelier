@@ -104,6 +104,7 @@
       if (label && option) label.textContent = option.textContent;
       if (detail && summary) detail.textContent = c.subgenres(summary.dataset.pickerCount);
       button.setAttribute("aria-pressed", String(category?.value === button.dataset.quickGenre));
+      root.SonicStyleArt?.attach?.(button, button.dataset.quickGenre, true);
     });
   }
   // Use the local calendar date, including days with clock changes. The
@@ -126,7 +127,7 @@
     button.id = "dailySubgenre";
     button.type = "button";
     button.setAttribute("aria-controls", "topSwipeCard");
-    button.innerHTML = '<span class="daily-grooves" aria-hidden="true"></span><span class="daily-copy"><small></small><strong></strong></span><span class="daily-listen"></span>';
+    button.innerHTML = '<span class="discover-photo-caption"><span class="daily-copy"><small></small><strong></strong></span><span class="daily-listen"></span></span>';
     const label = button.querySelector("small");
     const title = button.querySelector("strong");
     const listen = button.querySelector(".daily-listen");
@@ -136,8 +137,17 @@
       es: ["Sugerencia del día", "Escuchar"]
     };
     let timer;
+    let coverDay;
     function update() {
       const now = new Date();
+      const day = now.toDateString();
+      if (coverDay && coverDay !== day) {
+        refreshHome();
+        for (const summary of doc.querySelectorAll("#webStylePicker details[data-style-group] > summary")) {
+          root.SonicStyleArt?.attach?.(summary, summary.parentElement.dataset.styleGroup, true);
+        }
+      }
+      coverDay = day;
       const options = Array.from(select.options).filter(o => o.value && !o.disabled && !o.parentElement?.disabled);
       const id = dailySubgenre(options.map(o => o.value), now);
       const option = options.find(o => o.value === id);
@@ -148,6 +158,7 @@
         label.textContent = name;
         title.textContent = option.textContent.trim();
         listen.textContent = action;
+        root.SonicStyleArt?.attach?.(button, id);
       }
       root.clearTimeout(timer);
       const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
@@ -200,15 +211,14 @@
     title.id = "discoverQuickGenresTitle";
     const choices = doc.createElement("div");
     choices.className = "discover-genre-tiles";
-    for (const [index, id] of ["psytrance", "techno", "house", "hip_hop_rap", "reggae_dub", "rock_wave"].entries()) {
+    for (const id of ["psytrance", "techno", "house", "hip_hop_rap", "reggae_dub", "rock_wave"]) {
       if (!Array.from(category.options).some(option => option.value === id)) continue;
       const button = doc.createElement("button");
       button.type = "button";
       button.className = "discover-genre-tile";
       button.dataset.quickGenre = id;
-      button.style.setProperty("--tile-index", index);
       button.setAttribute("aria-controls", "discoverStyleBrowse");
-      button.innerHTML = '<span class="discover-genre-tile__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="discover-genre-tile__name"></span><span class="discover-genre-tile__count"></span><span class="discover-genre-tile__arrow" aria-hidden="true"></span>';
+      button.innerHTML = '<span class="discover-photo-caption"><span class="discover-genre-tile__name"></span><span class="discover-genre-tile__count"></span><span class="discover-genre-tile__arrow" aria-hidden="true"></span></span>';
       button.querySelector(".discover-genre-tile__arrow").append(navIcon("arrow"));
       button.addEventListener("click", () => {
         const search = doc.getElementById("discoverGenreSearch");

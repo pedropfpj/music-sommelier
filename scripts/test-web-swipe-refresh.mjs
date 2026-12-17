@@ -231,6 +231,23 @@ try {
   await page.waitForFunction(() => topSwipeArtworkRequest.status === "unavailable");
   assert.equal(await page.locator("#topSwipeFallback").isVisible(), true);
   assert.equal(await page.locator("#topSwipeImage").isVisible(), false);
+  const artState = await page.evaluate(async () => {
+    const image = topSwipeFallback.querySelector("img.sonic-style-photo");
+    if (!image) throw new Error("Missing style artwork");
+    await image.decode();
+    renderTopSwipeArtwork(currentRecommendation);
+    return {
+      matches: image.src.endsWith("/ink/" + currentRecommendation.style + ".webp"),
+      stable: image === topSwipeFallback.querySelector("img.sonic-style-photo"),
+      clip: getComputedStyle(topSwipeFallback).clipPath
+    };
+  });
+  assert.deepEqual(artState, { matches: true, stable: true, clip: "none" });
+  await present(4, preview.baseUrl + "/__swipe_cover/next.svg");
+  await page.waitForFunction(() => topSwipeArtworkRequest.status === "loaded");
+  assert.equal(await page.locator("#topSwipeFallback img").count(), 0);
+  assert.equal(await page.locator("#topSwipeImage").isVisible(), true);
+  report.checks.push("style fallback stays with its recording and clears for the next real cover");
   report.checks.push("late cover failure cannot replace current cover; Apple size fallback preserves identity; missing cover is truthful");
 
   // Exercise the shared gesture functions under the actual native runtime guard.
