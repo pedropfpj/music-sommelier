@@ -1,121 +1,10 @@
 const { envFlag, envText, requireMusicApi, sendJson } = require("../lib/api/_music-apis");
-
-function requestOrigin(req) {
-  const host = String(req.headers?.host || "").trim();
-  if (!host) return "https://sonicsearch.app";
-  const forwardedProto = String(req.headers?.["x-forwarded-proto"] || "").split(",")[0].trim();
-  const localHost = host.startsWith("localhost") || host.startsWith("127.0.0.1");
-  const protocol = forwardedProto || (localHost ? "http" : "https");
-  return `${protocol}://${host}`;
-}
+const { cleanBaseUrl, cleanSupabaseAuthUrl, safeRedirectTo, providerRedirect } = require("../lib/api/_social-oauth");
 
 function queryValue(req, key) {
   const value = req.query?.[key];
   if (Array.isArray(value)) return String(value[0] || "").trim();
   return String(value || "").trim();
-}
-
-function cleanBaseUrl(value = "", fallback = "") {
-  const raw = String(value || fallback || "").trim().replace(/\/+$/, "");
-  if (!raw) return "";
-  try {
-    const url = new URL(raw);
-    if (!["http:", "https:"].includes(url.protocol)) return "";
-    return url.origin;
-  } catch (_err) {
-    return "";
-  }
-}
-
-function cleanSupabaseAuthUrl(value = "", fallback = "") {
-  const authUrl = cleanBaseUrl(value, fallback);
-  if (!authUrl) return "";
-  try {
-    const url = new URL(authUrl);
-    if (url.hostname === "auth.sonicsearch.app") return cleanBaseUrl(fallback);
-    return authUrl;
-  } catch (_err) {
-    return cleanBaseUrl(fallback);
-  }
-}
-
-function configuredNativeRedirects() {
-  return new Set(
-    [
-      "sonicsearch://auth/callback",
-      ...envText("SONIC_SOCIAL_ALLOWED_REDIRECTS")
-        .split(",")
-        .map((entry) => entry.trim())
-        .filter(Boolean)
-    ].map((entry) => entry.replace(/\/+$/, ""))
-  );
-}
-
-function safeRedirectTo(req) {
-  const fallback = requestOrigin(req);
-  const requested = queryValue(req, "redirect_to") || fallback;
-  const normalizedRequested = requested.replace(/\/+$/, "");
-  if (configuredNativeRedirects().has(normalizedRequested)) {
-    return normalizedRequested;
-  }
-  try {
-    const url = new URL(requested);
-    const requestHost = String(req.headers?.host || "").trim();
-    const allowedHosts = new Set([
-      requestHost,
-      "sonicsearch.app",
-      "www.sonicsearch.app",
-      "localhost",
-      "127.0.0.1"
-    ].filter(Boolean));
-    if (!["http:", "https:"].includes(url.protocol)) return fallback;
-    if (!allowedHosts.has(url.host) && !allowedHosts.has(url.hostname)) return fallback;
-    return url.toString();
-  } catch (_err) {
-    return fallback;
-  }
-}
-
-function decodeHtmlUrl(value = "") {
-  return String(value || "")
-    .replace(/&amp;/g, "&")
-    .replace(/&#x2F;/g, "/")
-    .replace(/&quot;/g, "\"");
-}
-
-function parseOAuthUrlFromBody(body = "") {
-  const match = String(body || "").match(/href=["']([^"']+)["']/i);
-  return match ? decodeHtmlUrl(match[1]) : "";
-}
-
-function parseOAuthErrorFromBody(body = "") {
-  try {
-    const payload = JSON.parse(String(body || ""));
-    return payload?.msg || payload?.message || payload?.error_description || payload?.error || "";
-  } catch (_err) {
-    return "";
-  }
-}
-
-function isExpectedProviderOAuthUrl(value = "", provider = "google") {
-  try {
-    const url = new URL(value);
-    if (url.protocol !== "https:") return false;
-    if (provider === "apple") return url.hostname === "appleid.apple.com";
-    return url.hostname === "accounts.google.com";
-  } catch (_err) {
-    return false;
-  }
-}
-
-function safePkceChallenge(value = "") {
-  const clean = String(value || "").trim();
-  return /^[A-Za-z0-9._~-]{43,128}$/.test(clean) ? clean : "";
-}
-
-function safePkceMethod(value = "") {
-  const clean = String(value || "").trim().toUpperCase();
-  return clean === "PLAIN" ? "plain" : clean === "S256" ? "S256" : "";
 }
 
 function safeOauthState(value = "") {
@@ -124,6 +13,8 @@ function safeOauthState(value = "") {
 }
 
 module.exports = async function handler(req, res) {
+  res.setHeader("Cache-Control", "private, no-store");
+  res.setHeader("Referrer-Policy", "no-referrer");
   const methods = ["GET", "OPTIONS"];
   if (!requireMusicApi(req, res, {
     methods: ["GET"],
@@ -150,37 +41,27 @@ module.exports = async function handler(req, res) {
 
   const params = new URLSearchParams({
     provider,
-    redirect_to: safeRedirectTo(req)
+    redirect_to: safeRedirectTo(req, queryValue(req, "redirect_to"))
   });
-  const codeChallenge = safePkceChallenge(queryValue(req, "code_challenge"));
-  const codeChallengeMethod = safePkceMethod(queryValue(req, "code_challenge_method"));
-  const state = safeOauthState(queryValue(req, "state"));
-  if (codeChallenge) params.set("code_challenge", codeChallenge);
-  if (codeChallenge && codeChallengeMethod) params.set("code_challenge_method", codeChallengeMethod);
+  const challenge = queryValue(req, "code_challenge");
+  const method = queryValue(req, "code_challenge_method").toUpperCase();
+  const state = queryValue(req, "state");
+  const hasPkce = Object.hasOwn(req.query || {}, "code_challenge") || Object.hasOwn(req.query || {}, "code_challenge_method");
+  if ((hasPkce && (method !== "S256" || !/^[A-Za-z0-9_-]{43}$/.test(challenge))) || (state && !safeOauthState(state))) {
+    sendJson(req, res, 400, { ok: false, error: "invalid_oauth_parameters" }, methods);
+    return;
+  }
+  if (hasPkce) {
+    params.set("code_challenge", challenge);
+    params.set("code_challenge_method", method);
+  }
   if (state) params.set("state", state);
-  const authorizeUrl = `${supabaseAuthUrl}/auth/v1/authorize?${params.toString()}`;
-
   try {
-    const response = await fetch(authorizeUrl, {
-      method: "GET",
-      redirect: "manual",
-      headers: {
-        Accept: "text/plain, text/html;q=0.9, */*;q=0.8"
-      }
-    });
-    const body = await response.text().catch(() => "");
-    const location = response.headers.get("location") || parseOAuthUrlFromBody(body);
-    if (!isExpectedProviderOAuthUrl(location, provider)) {
-      const message = parseOAuthErrorFromBody(body);
-      sendJson(req, res, 502, {
-        ok: false,
-        error: `missing_${provider}_redirect`,
-        status: response.status,
-        message
-      }, methods);
+    const location = await providerRedirect(supabaseAuthUrl, params);
+    if (!location) {
+      sendJson(req, res, 502, { ok: false, error: "missing_" + provider + "_redirect" }, methods);
       return;
     }
-    res.setHeader("Cache-Control", "no-store");
     if (queryValue(req, "redirect") === "1" || queryValue(req, "mode") === "redirect") {
       res.statusCode = 302;
       res.setHeader("Location", location);
@@ -188,11 +69,7 @@ module.exports = async function handler(req, res) {
       return;
     }
     sendJson(req, res, 200, { ok: true, provider, url: location }, methods);
-  } catch (error) {
-    sendJson(req, res, 502, {
-      ok: false,
-      error: "oauth_url_failed",
-      message: error?.message || `Could not create ${provider} OAuth URL`
-    }, methods);
+  } catch {
+    sendJson(req, res, 502, { ok: false, error: "oauth_url_failed" }, methods);
   }
 };

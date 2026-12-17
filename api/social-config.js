@@ -1,28 +1,5 @@
 const { envFlag, envText, requireMusicApi, sendJson } = require("../lib/api/_music-apis");
-
-function cleanBaseUrl(value = "", fallback = "") {
-  const raw = String(value || fallback || "").trim().replace(/\/+$/, "");
-  if (!raw) return "";
-  try {
-    const url = new URL(raw);
-    if (!["http:", "https:"].includes(url.protocol)) return "";
-    return url.origin;
-  } catch (_err) {
-    return "";
-  }
-}
-
-function cleanSupabaseAuthUrl(value = "", fallback = "") {
-  const authUrl = cleanBaseUrl(value, fallback);
-  if (!authUrl) return "";
-  try {
-    const url = new URL(authUrl);
-    if (url.hostname === "auth.sonicsearch.app") return cleanBaseUrl(fallback);
-    return authUrl;
-  } catch (_err) {
-    return cleanBaseUrl(fallback);
-  }
-}
+const { cleanBaseUrl, cleanSupabaseAuthUrl, requestOrigin, providerRedirect } = require("../lib/api/_social-oauth");
 
 function configuredSocialProviders() {
   const raw = envText("SONIC_SOCIAL_PROVIDERS") || "google,apple";
@@ -33,61 +10,16 @@ function configuredSocialProviders() {
   return Array.from(new Set(providers.length ? providers : ["google", "apple"]));
 }
 
-function requestOrigin(req) {
-  const host = String(req.headers?.host || "").trim();
-  if (!host) return "https://sonicsearch.app";
-  const forwardedProto = String(req.headers?.["x-forwarded-proto"] || "").split(",")[0].trim();
-  const localHost = host.startsWith("localhost") || host.startsWith("127.0.0.1");
-  const protocol = forwardedProto || (localHost ? "http" : "https");
-  return `${protocol}://${host}`;
-}
-
-function decodeHtmlUrl(value = "") {
-  return String(value || "")
-    .replace(/&amp;/g, "&")
-    .replace(/&#x2F;/g, "/")
-    .replace(/&quot;/g, "\"");
-}
-
-function parseOAuthUrlFromBody(body = "") {
-  const match = String(body || "").match(/href=["']([^"']+)["']/i);
-  return match ? decodeHtmlUrl(match[1]) : "";
-}
-
-function isExpectedProviderOAuthUrl(value = "", provider = "google") {
-  try {
-    const url = new URL(value);
-    if (url.protocol !== "https:") return false;
-    if (provider === "apple") return url.hostname === "appleid.apple.com";
-    return url.hostname === "accounts.google.com";
-  } catch (_err) {
-    return false;
-  }
-}
-
 async function providerAvailable({ provider, supabaseAuthUrl, redirectTo }) {
   const params = new URLSearchParams({
     provider,
     redirect_to: redirectTo
   });
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 3500);
   try {
-    const response = await fetch(`${supabaseAuthUrl}/auth/v1/authorize?${params.toString()}`, {
-      method: "GET",
-      redirect: "manual",
-      signal: controller.signal,
-      headers: {
-        Accept: "text/plain, text/html;q=0.9, */*;q=0.8"
-      }
-    });
-    const body = await response.text().catch(() => "");
-    const location = response.headers.get("location") || parseOAuthUrlFromBody(body);
-    return isExpectedProviderOAuthUrl(location, provider);
-  } catch (_err) {
+    return Boolean(await providerRedirect(supabaseAuthUrl, params, 3500));
+  } catch {
+    // A temporary outage should not hide the sign-in button.
     return true;
-  } finally {
-    clearTimeout(timeout);
   }
 }
 
@@ -105,6 +37,8 @@ async function availableSocialProviders({ providers, supabaseAuthUrl, redirectTo
 }
 
 module.exports = async function handler(req, res) {
+  res.setHeader("Cache-Control", "private, no-store");
+  res.setHeader("Referrer-Policy", "no-referrer");
   const methods = ["GET", "OPTIONS"];
   if (!requireMusicApi(req, res, {
     methods: ["GET"],

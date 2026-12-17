@@ -2,11 +2,12 @@ const { resolveAccessContext } = require("../lib/api/_access-control");
 const {
   createCheckout,
   createPortal,
+  publicBillingError,
   publicPlans,
   verifyAppleTransactionForAccess
 } = require("../lib/api/_billing-store");
-const { parseBody, sendJson } = require("../lib/api/_music-apis");
-const { allowedOrigin, requestBodyTooLarge } = require("../lib/api/_request-security");
+const { sendJson } = require("../lib/api/_music-apis");
+const { allowedOrigin, requestBodyTooLarge, setCorsHeaders } = require("../lib/api/_request-security");
 
 const METHODS = ["GET", "POST", "OPTIONS"];
 
@@ -21,9 +22,25 @@ function requestOrigin(req) {
   return String(req?.headers?.origin || req?.headers?.referer || "").trim();
 }
 
+function billingBody(raw) {
+  // The authenticated portal request has no body.
+  if (raw == null || raw === "" || (Buffer.isBuffer(raw) && !raw.length)) return {};
+  try {
+    const body = typeof raw === "string" || Buffer.isBuffer(raw) ? JSON.parse(raw) : raw;
+    return body && typeof body === "object" && !Array.isArray(body) ? body : null;
+  } catch (_) { return null; }
+}
+
 module.exports = async function handler(req, res) {
+  res.setHeader("Cache-Control", "private, no-store");
   if (req.method === "OPTIONS") {
-    sendJson(req, res, 204, {}, METHODS);
+    setCorsHeaders(req, res, {
+      originEnvNames: ["SONIC_MUSIC_ALLOWED_ORIGINS"],
+      methods: METHODS,
+      allowedHeaders: "Content-Type, Authorization, X-Sonic-Auth-Token"
+    });
+    res.statusCode = 204;
+    res.end();
     return;
   }
   if (!METHODS.includes(req.method)) {
@@ -39,24 +56,28 @@ module.exports = async function handler(req, res) {
     return;
   }
 
-  const action = route(req);
-  if (req.method === "GET" && action === "plans") {
-    sendJson(req, res, 200, await publicPlans(), METHODS);
-    return;
-  }
-  if (req.method !== "POST") {
-    sendJson(req, res, 405, { ok: false, error: "method_not_allowed" }, METHODS);
-    return;
-  }
-
-  const body = parseBody(req);
-  const access = await resolveAccessContext(req, body, { includeMembership: true });
-  if (!access.authenticated || !access.userId) {
-    sendJson(req, res, 401, { ok: false, error: "login_required" }, METHODS);
-    return;
-  }
-
   try {
+    const action = route(req);
+    if (req.method === "GET" && action === "plans") {
+      sendJson(req, res, 200, await publicPlans(), METHODS);
+      return;
+    }
+    if (req.method !== "POST") {
+      sendJson(req, res, 405, { ok: false, error: "method_not_allowed" }, METHODS);
+      return;
+    }
+
+    const body = billingBody(req.body);
+    if (!body || (action === "checkout" && body.cadence !== undefined && !["monthly", "yearly"].includes(body.cadence))) {
+      sendJson(req, res, 400, { ok: false, error: "invalid_body" }, METHODS);
+      return;
+    }
+    const access = await resolveAccessContext(req, body, { includeMembership: true });
+    if (!access.authenticated || !access.userId) {
+      sendJson(req, res, 401, { ok: false, error: "login_required" }, METHODS);
+      return;
+    }
+
     if (action === "checkout") {
       const cadence = body.cadence === "yearly" ? "yearly" : "monthly";
       sendJson(req, res, 200, { ok: true, ...(await createCheckout(access, cadence, requestOrigin(req))) }, METHODS);
@@ -73,8 +94,7 @@ module.exports = async function handler(req, res) {
     }
     sendJson(req, res, 404, { ok: false, error: "billing_route_not_found" }, METHODS);
   } catch (error) {
-    const code = String(error?.message || "billing_failed");
-    const status = /not_configured|disabled/.test(code) ? 503 : /mismatch|invalid|not_allowed|missing/.test(code) ? 400 : 502;
+    const { code, status } = publicBillingError(error);
     sendJson(req, res, status, { ok: false, error: code }, METHODS);
   }
 };
