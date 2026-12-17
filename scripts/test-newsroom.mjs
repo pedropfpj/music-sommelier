@@ -11,6 +11,11 @@ process.env.SONIC_OWNER_EMAILS = "owner@sonicsearch.test";
 process.env.NODE_ENV = "test";
 
 const originalFetch = globalThis.fetch;
+const confirmedOwner = {
+  id: "22222222-2222-4222-8222-222222222222",
+  email: "owner@sonicsearch.test",
+  email_confirmed_at: "2026-05-02T14:00:00.000Z"
+};
 
 function response(status, payload) {
   return new Response(payload === null ? "" : JSON.stringify(payload), {
@@ -138,13 +143,41 @@ async function testPublicPagination() {
   });
 }
 
+async function testPrivateActionsRequireConfirmedAdmin() {
+  let privateRequests = 0;
+  globalThis.fetch = async (url, options) => {
+    if (String(url).endsWith("/auth/v1/user")) {
+      return response(200, options.headers.Authorization === "Bearer admin-token"
+        ? confirmedOwner
+        : { ...confirmedOwner, email_confirmed_at: null, user_metadata: { email_verified: true } });
+    }
+    privateRequests++;
+    return response(200, []);
+  };
+  for (const action of [
+    { query: { scope: "admin" } },
+    { method: "POST" },
+    { method: "PATCH" },
+    { method: "POST", body: { action: "upload-cover" } }
+  ]) {
+    const res = mockResponse();
+    await handler(mockRequest({ ...action, token: "pending-token" }), res);
+    assert.equal(res.statusCode, 403);
+    assert.match(res.headers.get("cache-control"), /no-store/);
+  }
+  const bodyOnly = mockResponse();
+  await handler(mockRequest({ method: "POST", body: { authAccessToken: "admin-token" } }), bodyOnly);
+  assert.equal(bodyOnly.statusCode, 401);
+  assert.equal(privateRequests, 0);
+}
+
 async function testAdminCreate() {
   let inserted = null;
   globalThis.fetch = async (url, options = {}) => {
     const target = String(url);
     if (target.endsWith("/auth/v1/user")) {
       assert.equal(options.headers.Authorization, "Bearer admin-token");
-      return response(200, { id: "22222222-2222-4222-8222-222222222222", email: "owner@sonicsearch.test" });
+      return response(200, confirmedOwner);
     }
     if (target.includes("/rest/v1/news_articles")) {
       inserted = JSON.parse(options.body);
@@ -240,7 +273,7 @@ async function testAdminUpload() {
   globalThis.fetch = async (url, options = {}) => {
     const target = String(url);
     if (target.endsWith("/auth/v1/user")) {
-      return response(200, { id: "22222222-2222-4222-8222-222222222222", email: "owner@sonicsearch.test" });
+      return response(200, confirmedOwner);
     }
     if (target.includes("/storage/v1/object/news-media/")) {
       uploaded = Buffer.isBuffer(options.body) && options.body.length > 0;
@@ -269,7 +302,7 @@ async function testAdminServiceUpdatePreservesTranslations() {
   globalThis.fetch = async (url, options = {}) => {
     const target = String(url);
     if (target.endsWith("/auth/v1/user")) {
-      return response(200, { id: "22222222-2222-4222-8222-222222222222", email: "owner@sonicsearch.test" });
+      return response(200, confirmedOwner);
     }
     if (target.includes("/rest/v1/news_articles") && options.method === "GET") {
       return response(200, [{ service_info: row.service_info }]);
@@ -302,6 +335,7 @@ async function testAdminServiceUpdatePreservesTranslations() {
 try {
   await testPublicList();
   await testPublicPagination();
+  await testPrivateActionsRequireConfirmedAdmin();
   await testAdminCreate();
   await testAdminServiceUpdatePreservesTranslations();
   await testAdminUpload();

@@ -472,8 +472,7 @@ module.exports = async function handler(req, res) {
     }, ["GET", "POST", "OPTIONS"]);
   } catch (error) {
     sendJson(req, res, error.statusCode || 500, {
-      error: error.message || "ticketmaster_events_failed",
-      detail: error.detail || ""
+      error: "ticketmaster_events_failed"
     }, ["GET", "POST", "OPTIONS"]);
   }
 };

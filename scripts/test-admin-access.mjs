@@ -67,15 +67,33 @@ async function main() {
     free: "free@example.com",
     paid: "paid@example.com"
   };
+  const id = "11111111-1111-4111-8111-111111111111";
+  const confirmed = "2026-05-02T14:00:00.000Z";
+  const identities = new Map([
+    ["metadata", { id, user_metadata: { email: emails.owner, email_verified: true, admin: true } }],
+    ["rawmetadata", { id, raw_user_meta_data: { email: emails.admin }, email_confirmed_at: confirmed }],
+    ["phone", { id, email: emails.owner, confirmed_at: confirmed, phone_confirmed_at: confirmed }],
+    ["pending", { id, email: emails.admin, email_confirmed_at: null }],
+    ["badtime", { id, email: emails.moderator, email_confirmed_at: "not-a-date" }],
+    ["pendingpaid", { id, email: emails.paid }],
+    ["missingid", { email: emails.owner, email_confirmed_at: confirmed }],
+    ["badid", { id: "not-a-user", email: emails.admin, email_confirmed_at: confirmed }],
+    ["guest", { id, is_anonymous: true, email: emails.admin, email_confirmed_at: confirmed }]
+  ]);
+  let analyticsReads = 0;
+  let analyticsFailure = false;
   global.fetch = async (url, options = {}) => {
     if (String(url).includes("/auth/v1/user")) {
       const token = String(options.headers?.Authorization || "").replace(/^Bearer\s+/i, "");
+      if (identities.has(token)) return { ok: true, json: async () => identities.get(token) };
       const email = emails[token];
       return email
-        ? { ok: true, json: async () => ({ id: `${token}-id`, email }) }
+        ? { ok: true, json: async () => ({ id, email, email_confirmed_at: confirmed }) }
         : { ok: false, json: async () => ({ message: "invalid" }) };
     }
     if (String(url).includes("/rest/v1/beta_events")) {
+      analyticsReads++;
+      if (analyticsFailure) return { ok: false, json: async () => ({ message: "internal database details" }) };
       return { ok: true, statusText: "OK", json: async () => [] };
     }
     if (String(url).includes("/rest/v1/sonic_memberships")) {
@@ -108,6 +126,25 @@ async function main() {
   assert.equal(paid.premium, true);
   assert.equal(paid.membership.provider, "manual");
 
+  for (const [name, identity] of identities) {
+    const validSession = identity.id === id && !identity.is_anonymous;
+    const context = await resolveAccessContext(request(name), {}, { includeMembership: true });
+    assert.equal(context.authenticated, validSession, name);
+    assert.equal(context.role, validSession ? "free" : "anonymous", name);
+    assert.equal(context.email, "", name);
+    assert.equal(context.canAccessAdmin || context.canModerate || context.owner || context.premium, false, name);
+    const denied = responseHarness();
+    await analyticsHandler(request(name), denied);
+    assert.equal(denied.statusCode, validSession ? 403 : 401, name);
+  }
+  assert.equal(analyticsReads, 0, "Unauthorized requests never query private events");
+  const dualHeaders = request("admin");
+  dualHeaders.headers["x-sonic-auth-token"] = "admin";
+  assert.equal((await resolveAccessContext(dualHeaders)).canAccessAdmin, true);
+  dualHeaders.headers["x-sonic-auth-token"] = "free";
+  assert.equal((await resolveAccessContext(dualHeaders)).authenticated, false);
+  assert.equal((await resolveAccessContext(request(), { authAccessToken: ["admin"] })).authenticated, false);
+
   const accessResponse = responseHarness();
   await accessHandler(request("admin"), accessResponse);
   assert.equal(accessResponse.statusCode, 200);
@@ -128,6 +165,12 @@ async function main() {
   await analyticsHandler(request("admin"), analyticsResponse);
   assert.equal(analyticsResponse.statusCode, 200);
   assert.equal(analyticsResponse.body.ok, true);
+  assert.match(analyticsResponse.headers["Cache-Control"], /no-store/);
+  analyticsFailure = true;
+  const failure = responseHarness();
+  await analyticsHandler(request("owner"), failure);
+  assert.equal(failure.statusCode, 502);
+  assert.deepEqual(failure.body, { ok: false, error: "analytics_query_failed" });
 
   const now = Date.parse("2026-07-21T12:00:00.000Z");
   const sessionRows = [

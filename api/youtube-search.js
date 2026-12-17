@@ -256,8 +256,7 @@ module.exports = async function handler(req, res) {
     }, ["GET", "POST", "OPTIONS"]);
   } catch (error) {
     sendJson(req, res, error.statusCode || 500, {
-      error: error.message || "youtube_search_failed",
-      detail: error.detail || ""
+      error: ["missing_youtube_api_key"].includes(error.message) ? error.message : "youtube_search_failed"
     }, ["GET", "POST", "OPTIONS"]);
   }
 };

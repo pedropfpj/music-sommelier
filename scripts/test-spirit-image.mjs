@@ -5,7 +5,7 @@ import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
 const originalFetch = globalThis.fetch;
-const environmentPattern = /^(SONIC_|OPENAI_|SUPABASE_|NEXT_PUBLIC_SUPABASE_|KV_|UPSTASH_)|^(NODE_ENV|VERCEL_ENV)$/;
+const environmentPattern = /^(SONIC_|OPENAI_|SUPABASE_|NEXT_PUBLIC_SUPABASE_|KV_|UPSTASH_)|^(NODE_ENV|VERCEL|VERCEL_ENV)$/;
 const originalEnvironment = Object.fromEntries(Object.entries(process.env).filter(([key]) => environmentPattern.test(key)));
 const calls = [];
 const imageBase64 = "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAusB9Wl2nLkAAAAASUVORK5CYII=";
@@ -107,9 +107,10 @@ try {
   assert.equal(result.payload.error, "missing_openai_api_key");
   assert.equal(calls.length, beforeMissingKey);
 
-  async function invoke(body, { headers = {}, method = "POST" } = {}) {
+  async function invoke(body, { headers = {}, method = "POST", remoteAddress = "192.0.2.1" } = {}) {
     const req = {
       method,
+      socket: { remoteAddress },
       headers: { origin: "http://localhost:4173", "user-agent": "spirit-image-regression", ...headers },
       body
     };
@@ -205,14 +206,14 @@ try {
 
   respond = imageResponse;
   setEnvironment({ SONIC_AI_IMAGE_DAILY_LIMIT: "1" });
-  const budgetOptions = { headers: { "user-agent": "spirit-image-budget-regression" } };
+  const budgetOptions = { remoteAddress: "192.0.2.2" };
   response = await invoke(profile("budget-cached"), budgetOptions);
   assert.equal(response.status, 200);
   const beforeCachedBudget = calls.length;
   response = await invoke(profile("budget-cached"), budgetOptions);
   assert.equal(response.status, 200, "Cached images must remain available after the daily budget is spent");
-  response = await invoke(profile("budget-blocked"), budgetOptions);
-  assert.equal(response.status, 429);
+  response = await invoke(profile("budget-blocked"), { ...budgetOptions, headers: { "user-agent": "changed" } });
+  assert.equal(response.status, 429, "Changing the browser must not grant the same client another budget");
   assert.equal(calls.length, beforeCachedBudget);
   process.env.SONIC_AI_IMAGE_DAILY_LIMIT = "25";
   response = await invoke(profile("budget-blocked"), budgetOptions);

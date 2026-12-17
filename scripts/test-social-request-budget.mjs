@@ -26,8 +26,9 @@ global.fetch=async(url,options)=>{
   if(url.endsWith('/rest/v1/rpc/sonic_consume_social_request_budget')){budgetCalls++;assert.equal(JSON.parse(options.body).p_user_id,a);return new Response(JSON.stringify(mode==='denied'?{allowed:false,remaining:0}:mode==='broken'?{allowed:true,remaining:-1}:{message:'missing function'}),{status:mode==='missing'?404:200});}
   throw Error('Unexpected request '+new URL(url).pathname);
 };
-const call=async(token=true)=>{const req={method:'POST',headers:{host:'localhost',...(token?{authorization:'Bearer valid'}:{})},body:{userId:b}};const res={setHeader(){},end(s){this.body=JSON.parse(s);}};await handler(req,res);return res;};
+const call=async(token=true,browser=true)=>{const req={method:'POST',headers:{host:'localhost',...(browser?{origin:'https://localhost'}:{}),...(token?{authorization:'Bearer valid'}:{})},body:{userId:b}};const res={setHeader(){},end(s){this.body=JSON.parse(s);}};await handler(req,res);return res;};
 try{
+  assert.equal((await call(true,false)).statusCode,403);assert.equal(budgetCalls,0);
   assert.equal((await call(false)).statusCode,401);assert.equal(budgetCalls,0);
   assert.equal((await call()).statusCode,429);
   process.env.SONIC_REQUIRE_DURABLE_RATE_LIMITS='false';

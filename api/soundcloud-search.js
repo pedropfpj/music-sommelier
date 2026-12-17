@@ -1,5 +1,7 @@
 const { enforceDurableMusicDailyLimit, envInt, envText, parseBody, requireMusicApi, sendJson, trimText } = require("../lib/api/_music-apis");
 
+const { readProviderJson } = require("../lib/api/_provider-json");
+
 const TOKEN_URL = "https://secure.soundcloud.com/oauth/token";
 const TRACKS_URL = "https://api.soundcloud.com/tracks";
 const SOUNDCLOUD_SOURCE_DETAIL = {
@@ -35,9 +37,25 @@ function cleanTitle(value = "") {
     .trim();
 }
 
+// Only the API hosts may receive OAuth. A signed media URL is for the
+// browser, never an authenticated server fetch. Keep its query intact.
+const API_HOSTS = new Set(["api.soundcloud.com", "api-v2.soundcloud.com"]);
+function soundCloudUrl(value, kind) {
+  if (typeof value !== "string" || value.length > 8192) return "";
+  try {
+    const url = new URL(value);
+    if (url.protocol !== "https:" || url.username || url.password || url.port) return "";
+    if (kind === "api") return API_HOSTS.has(url.hostname) ? url.href : "";
+    const belongsTo = domain => url.hostname === domain || url.hostname.endsWith("." + domain);
+    return belongsTo("soundcloud.com") || (kind === "media" && belongsTo("sndcdn.com")) ? url.href : "";
+  } catch {
+    return "";
+  }
+}
+
 function selectPlayableTranscoding(row) {
   const transcodings = Array.isArray(row?.media?.transcodings) ? row.media.transcodings : [];
-  const playable = transcodings.filter((item) => item?.url);
+  const playable = transcodings.filter((item) => soundCloudUrl(item?.url, "api"));
   if (!playable.length) return null;
 
   const progressiveMp3 = playable.find((item) => {
@@ -60,28 +78,28 @@ function selectPlayableTranscoding(row) {
   ) || null;
 }
 
-async function resolvePreviewUrl(row, token) {
+async function resolvePreviewUrl(row, token, signal) {
   if (row?.streamable === false) return "";
   const transcoding = selectPlayableTranscoding(row);
-  const endpoint = String(transcoding?.url || "").trim();
+  const endpoint = soundCloudUrl(transcoding?.url, "api");
   if (!endpoint) return "";
 
   try {
     const response = await fetch(endpoint, {
+      redirect: "error", signal,
       headers: {
         Authorization: `OAuth ${token}`,
         Accept: "application/json"
       }
     });
-    const payload = await response.json().catch(() => ({}));
-    if (!response.ok || !payload?.url) return "";
-    return trimText(payload.url, 1800);
+    const payload = await readProviderJson(response, 64 * 1024);
+    return soundCloudUrl(payload?.url, "media");
   } catch (_err) {
     return "";
   }
 }
 
-async function normalizeTrack(row, style, token, { resolvePreview = false } = {}) {
+async function normalizeTrack(row, style, token, { resolvePreview = false, signal } = {}) {
   const user = row?.user || {};
   const publisherArtist = trimText(row?.publisher_metadata?.artist || "", 90);
   const userName = trimText(user.username || "", 90);
@@ -89,7 +107,8 @@ async function normalizeTrack(row, style, token, { resolvePreview = false } = {}
   const tags = trimText(row?.tag_list || "", 220);
   const title = cleanTitle(row?.title || "");
   const artist = publisherArtist || userName;
-  if (!title || !artist || !row?.permalink_url) return null;
+  const permalink = soundCloudUrl(row?.permalink_url, "link");
+  if (!title || !artist || !permalink) return null;
 
   const publisherLabel = row?.publisher_metadata?.p_line || row?.publisher_metadata?.label_name || "";
   const label = trimText(row?.label_name || publisherLabel || user.username || "SoundCloud", 90);
@@ -97,10 +116,10 @@ async function normalizeTrack(row, style, token, { resolvePreview = false } = {}
   const durationMs = Number(row?.duration) || 0;
   const createdAt = String(row?.created_at || "").slice(0, 10);
   const releaseDate = String(row?.release_date || row?.display_date || createdAt || "").slice(0, 10);
-  const previewUrl = resolvePreview ? await resolvePreviewUrl(row, token) : "";
+  const previewUrl = resolvePreview ? await resolvePreviewUrl(row, token, signal) : "";
 
   return {
-    id: String(row.id || row.permalink_url),
+    id: String(row.id || permalink),
     title,
     song: title,
     artist,
@@ -119,22 +138,22 @@ async function normalizeTrack(row, style, token, { resolvePreview = false } = {}
     previewSource: previewUrl ? "soundcloud_transcoding" : "",
     previewResolved: Boolean(previewUrl),
     streamable: row?.streamable !== false,
-    soundcloudTrackUrl: row.permalink_url,
-    artworkUrl: row.artwork_url || user.avatar_url || "",
+    soundcloudTrackUrl: permalink,
+    artworkUrl: soundCloudUrl(row.artwork_url, "media") || soundCloudUrl(user.avatar_url, "media"),
     description: trimText(row.description || "", 700),
     playbackCount: Number(row.playback_count) || 0,
     likesCount: Number(row.likes_count) || 0,
     source: "soundcloud_api",
     sourceDetails: [{
       ...SOUNDCLOUD_SOURCE_DETAIL,
-      url: row.permalink_url
+      url: permalink
     }],
     attribution: {
       providers: ["SoundCloud"],
       line: "Track data: SoundCloud.",
       details: [{
         ...SOUNDCLOUD_SOURCE_DETAIL,
-        url: row.permalink_url
+        url: permalink
       }]
     },
     soundcloudVerified: true,
@@ -157,7 +176,7 @@ function soundCloudAttribution(tracks = []) {
   };
 }
 
-async function getSoundCloudToken() {
+async function getSoundCloudToken(signal) {
   const now = Date.now();
   if (cachedToken?.value && cachedToken.expiresAt > now + 30000) return cachedToken.value;
 
@@ -171,6 +190,7 @@ async function getSoundCloudToken() {
 
   const credentials = Buffer.from(`${clientId}:${clientSecret}`).toString("base64");
   const response = await fetch(TOKEN_URL, {
+    redirect: "error", signal,
     method: "POST",
     headers: {
       Authorization: `Basic ${credentials}`,
@@ -180,11 +200,10 @@ async function getSoundCloudToken() {
     body: new URLSearchParams({ grant_type: "client_credentials" }).toString()
   });
 
-  const payload = await response.json().catch(() => ({}));
-  if (!response.ok || !payload?.access_token) {
+  const payload = await readProviderJson(response, 64 * 1024);
+  if (typeof payload?.access_token !== "string" || !payload.access_token) {
     const error = new Error("soundcloud_auth_failed");
-    error.statusCode = response.status || 502;
-    error.detail = payload?.error_description || payload?.error || response.statusText;
+    error.statusCode = response.status >= 400 && response.status <= 599 ? response.status : 502;
     throw error;
   }
 
@@ -197,7 +216,8 @@ async function getSoundCloudToken() {
 }
 
 async function fetchSoundCloudTracks({ query, style, limit, previewResolveLimit: requestedPreviewResolveLimit = null }) {
-  const token = await getSoundCloudToken();
+  const signal = AbortSignal.timeout(8000);
+  const token = await getSoundCloudToken(signal);
   const requestedLimit = Number.parseInt(String(requestedPreviewResolveLimit ?? ""), 10);
   const previewResolveLimit = envInt(
     "SONIC_SOUNDCLOUD_PREVIEW_RESOLVE_LIMIT",
@@ -214,24 +234,24 @@ async function fetchSoundCloudTracks({ query, style, limit, previewResolveLimit:
   });
 
   const response = await fetch(`${TRACKS_URL}?${params.toString()}`, {
+    redirect: "error", signal,
     headers: {
       Authorization: `OAuth ${token}`,
       Accept: "application/json"
     }
   });
 
-  const payload = await response.json().catch(() => ({}));
-  if (!response.ok) {
+  const payload = await readProviderJson(response, 2 * 1024 * 1024);
+  if (!payload) {
     const error = new Error("soundcloud_search_failed");
-    error.statusCode = response.status || 502;
-    error.detail = payload?.errors?.[0]?.error_message || payload?.error_description || payload?.error || response.statusText;
+    error.statusCode = response.status >= 400 && response.status <= 599 ? response.status : 502;
     throw error;
   }
 
   const rawRows = Array.isArray(payload) ? payload : Array.isArray(payload.collection) ? payload.collection : [];
   const tracks = (await Promise.all(
-    rawRows.map((row, index) => normalizeTrack(row, style, token, {
-      resolvePreview: index < previewResolveLimit
+    rawRows.slice(0, limit).map((row, index) => normalizeTrack(row, style, token, {
+      signal, resolvePreview: index < previewResolveLimit
     }))
   )).filter(Boolean);
 
@@ -280,9 +300,10 @@ module.exports = async function handler(req, res) {
       tracks
     });
   } catch (error) {
-    sendJson(req, res, error.statusCode || 500, {
-      error: error.message || "soundcloud_search_failed",
-      detail: error.detail || ""
+    // Never relay raw transport or provider messages to the browser.
+    const known = ["missing_soundcloud_credentials", "soundcloud_auth_failed", "soundcloud_search_failed"].includes(error?.message);
+    sendJson(req, res, known ? error.statusCode : 502, {
+      error: known ? error.message : "soundcloud_search_failed"
     });
   }
 };

@@ -1,6 +1,7 @@
 // Run before pushing. Evaluate Vercel's ignore rules against tracked files,
 // independent of the local .gitignore, build caches and untracked audit files.
 import assert from 'node:assert/strict';
+import { scriptHashes } from './web-csp.mjs';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, statSync } from 'node:fs';
 import { posix } from 'node:path';
@@ -53,5 +54,25 @@ for (const file of deployed) {
 for (const raw of ['app.js', 'catalog-runtime.js', 'styles.css']) {
   assert.ok(ignored.has(raw), 'Ship only the minified version of ' + raw);
 }
+const csp = JSON.parse(read('vercel.json')).headers.find(group => group.source === '/(.*)')
+  .headers.find(header => header.key === 'Content-Security-Policy').value;
+const directives = new Map(csp.split(';').map(d => {
+  const [name, ...values] = d.trim().split(/\s+/);
+  return [name, values];
+}));
+const sources = directives.get('script-src');
+assert.ok(sources.includes("'self'") && sources.every(s => s === "'self'" || /^'sha256-[a-zA-Z0-9+/=]+'$/.test(s) ||
+  /^https:\/\/[a-zA-Z0-9.-]+(?:\/[a-zA-Z0-9./_-]*)?$/.test(s)), 'Unexpected executable source');
+for (const name of ['script-src-attr', 'object-src', 'frame-ancestors']) assert.deepEqual(directives.get(name), ["'none'"]);
+const hashes = new Set();
+for (const file of deployed) {
+  assert.doesNotMatch(file, /^(?:\.env|\.github\/|README\.md|SONIC_SEARCH_AUDIT\.md|capacitor\.config\.json|supabase\/|scripts\/|docs\/)/);
+  if (!file.endsWith('.html')) continue;
+  const html = read(file);
+  assert.doesNotMatch(html, /<[^>]*\s(?:on[a-z]+\s*=|(?:href|src)\s*=\s*["']?\s*javascript:)/i, file);
+  for (const hash of scriptHashes(html)) hashes.add(hash);
+}
+assert.deepEqual(new Set(sources.filter(s => s.startsWith("'sha256-"))), hashes, 'Review inline code and run node scripts/web-csp.mjs --write');
+
 const bytes = [...deployed].reduce((sum, file) => sum + statSync(root + file).size, 0);
 console.log('Vercel package checks passed', { trackedFilesAfterFiltering: deployed.size, bytes, styles: manifest.catalogSummary.styleCount });

@@ -1,4 +1,5 @@
 const { sendJson } = require("../lib/api/_music-apis");
+const { rateLimitClientKey } = require("../lib/api/_request-security");
 
 const handlers = {
   "access-context": require("../lib/api/_access-context"),
@@ -33,26 +34,64 @@ const handlers = {
   waitlist: require("../lib/api/_waitlist")
 };
 
-function routeFromRequest(req) {
-  const queryRoute = Array.isArray(req?.query?.route) ? req.query.route[0] : req?.query?.route;
-  if (queryRoute) return String(queryRoute).trim();
-  try {
-    const url = new URL(req?.url || "", `https://${req?.headers?.host || "sonicsearch.app"}`);
-    return String(url.searchParams.get("route") || "").trim();
-  } catch (_error) {
-    return "";
+// Keep short bursts isolated per instance and route, alongside the durable
+// feature quotas. Discovery, playback, public feeds and preflight stay out.
+const burstRules = new Map([
+  ["admin-analytics", { methods: ["GET"], limit: 12 }],
+  ["news-editor", { methods: ["POST", "PATCH"], limit: 12 }],
+  ["beta-access", { methods: ["POST"], limit: 6 }],
+  ["privacy-requests", { methods: ["POST"], limit: 4 }],
+  ["waitlist", { methods: ["POST"], limit: 4 }]
+]);
+const burstWindows = new Map();
+const WINDOW_MS = 15000;
+const MAX_WINDOWS = 2048;
+
+function retryAfterSeconds(req, route) {
+  const rule = burstRules.get(route);
+  if (!rule?.methods.includes(req.method)) return 0;
+  const clientKey = rateLimitClientKey(req);
+  if (!clientKey) return 0; // Never merge clients with unknown addresses.
+  const key = `${route}:${clientKey}`;
+  const now = Date.now();
+  const current = burstWindows.get(key);
+  if (!current || current.until <= now) {
+    // Insertion order is expiration order. Bound memory without scanning.
+    burstWindows.delete(key);
+    if (burstWindows.size >= MAX_WINDOWS) burstWindows.delete(burstWindows.keys().next().value);
+    burstWindows.set(key, { until: now + WINDOW_MS, count: 1 });
+    return 0;
   }
+  if (current.count >= rule.limit) return Math.ceil((current.until - now) / 1000);
+  current.count++;
+  return 0;
+}
+
+function routeFromRequest(req) {
+  // Vercel rewrites may set query.route without changing the original URL.
+  // Both representations must agree when present.
+  const query = req?.query;
+  const route = query && Object.hasOwn(query, "route") ? query.route : undefined;
+  if (route !== undefined && typeof route !== "string") return "";
+  const url = req?.url;
+  if (typeof url === "string" && url.includes("?")) {
+    const values = new URLSearchParams(url.slice(url.indexOf("?") + 1)).getAll("route");
+    if (values.length > 1) return "";
+    if (values.length === 1) return route === undefined || route === values[0] ? values[0] : "";
+  }
+  return route || "";
 }
 
 module.exports = async function handler(req, res) {
   const route = routeFromRequest(req);
-  const routeHandler = handlers[route];
-  if (!routeHandler) {
-    return sendJson(req, res, 404, {
-      error: "music_route_not_found",
-      route,
-      availableRoutes: Object.keys(handlers)
-    });
+  if (!Object.hasOwn(handlers, route) || typeof handlers[route] !== "function") {
+    return sendJson(req, res, 404, { error: "music_route_not_found" });
   }
-  return routeHandler(req, res);
+  const retryAfter = retryAfterSeconds(req, route);
+  if (retryAfter) {
+    res.setHeader("Retry-After", String(retryAfter));
+    res.setHeader("Cache-Control", "private, no-store");
+    return sendJson(req, res, 429, { ok: false, error: "too_many_attempts" }, [req.method, "OPTIONS"]);
+  }
+  return handlers[route](req, res);
 };

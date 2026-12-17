@@ -549,3 +549,56 @@ html.sonic-web-refresh #appContent #discoverExplore .web-style-picker__group > s
   html.sonic-web-refresh #appContent > .app-tab-panel,
   html.sonic-web-refresh #appContent #topSwipeCard { scroll-margin-top: 85px; }
 }
+
+/* Web credits share the app's gutters and the safe area above the phone tabs. */
+.sonic-credit { display: none; }
+html.sonic-web-refresh .sonic-credits {
+  width: 100%;
+  margin: 30px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line, #304650);
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 16px;
+  flex-wrap: wrap;
+}
+html.sonic-web-refresh .sonic-credits a {
+  display: inline-flex;
+  align-items: center;
+  width: auto;
+  min-height: 44px;
+  padding: 4px 0;
+  color: #adc6d0;
+  text-decoration: none;
+  font: 400 13px/1.5 "Public Sans", sans-serif;
+  gap: 8px;
+}
+.sonic-credit-wave { width: 26px; height: 24px; margin-right: 4px; color: #46dcd2; }
+.sonic-credit-copy > span { display: none; }
+html:lang(pt) .sonic-credit-copy [lang="pt"],
+html:lang(es) .sonic-credit-copy [lang="es"],
+html:not(:lang(pt)):not(:lang(es)) .sonic-credit-copy [lang="en"] { display: inline; }
+.sonic-credit strong {
+  color: #effafb;
+  font: 750 16px/1.2 "Manrope", "Public Sans", sans-serif;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+}
+.sonic-credit-arrow { width: 14px; height: 14px; margin-left: -4px; color: #46dcd2; }
+html.sonic-web-refresh .sonic-credits a:focus-visible {
+  outline: 2px solid #46dcd2;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+html.sonic-web-refresh .sonic-credits a:is(:hover,:focus-visible),
+.sonic-credit:is(:hover,:focus-visible) strong { color: #79eee4; }
+@media (prefers-reduced-motion: no-preference) {
+  .sonic-credit-arrow { transition: transform 160ms ease-out; }
+  .sonic-credit:is(:hover,:focus-visible) .sonic-credit-arrow { transform: translate(2px,-2px); }
+}
+@media (max-width: 520px) {
+  html.sonic-web-refresh .sonic-credits { margin-top: 22px; padding-top: 10px; column-gap: 4px; }
+  html.sonic-web-refresh .sonic-credits .instagram-footer-link { width: 44px; }
+  .sonic-credits .instagram-footer-link span { display: none; }
+  .sonic-credits .instagram-footer-link svg { width: 20px; height: 20px; }
+}
