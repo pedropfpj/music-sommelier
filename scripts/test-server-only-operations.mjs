@@ -7,7 +7,7 @@ const db = new PGlite();
 const tables = ['beta_events', 'waitlist_signups', 'sonic_opening_rotation'];
 const clients = ['anon', 'authenticated'];
 const migration = name => readFile(new URL('../supabase/migrations/' + name, import.meta.url), 'utf8');
-const sql = await migration('20261217000100_server_only_operations.sql');
+const sql = await migration('20261217200718_server_only_operations.sql');
 
 async function asRole(role, statement) {
   assert.ok([...clients, 'service_role'].includes(role));
@@ -50,8 +50,11 @@ try {
     `);
   }
   const before = await snapshot();
+  const applyOnce = () => db.transaction(tx => tx.exec(sql));
   for (let pass = 1; pass <= 2; pass++) {
-    await db.exec(sql);
+    // An accidental replay must abort instead of replacing an existing policy.
+    if (pass === 1) await applyOnce();
+    else await assert.rejects(applyOnce(), {code: '42710'});
     assert.deepEqual(await snapshot(), before, 'Rows must be unchanged');
     for (const role of clients) {
       assert.deepEqual(await asRole(role, 'select id from public.unrelated_fixture'), [{id: 1}]);
@@ -75,7 +78,9 @@ try {
       await assert.rejects(asRole(role, 'insert into public.' + table + ' default values'), {code: '42501'});
     }
   }
-  await db.exec(sql);
+  for (const table of tables) {
+    await db.exec('revoke select, insert on public.' + table + ' from anon, authenticated');
+  }
   assert.deepEqual(await snapshot(), before);
 
   const backend = statement => asRole('service_role', statement);
@@ -92,7 +97,7 @@ try {
   assert.equal((await backend('select status from public.waitlist_signups'))[0].status, 'approved');
   assert.equal((await backend('select public.next_sonic_opening_slot()::int as slot'))[0].slot, 7);
   assert.equal((await backend('select counter::int from public.sonic_opening_rotation'))[0].counter, 8);
-  console.log('PASS server-only operations: repeatable, rows preserved, ACLs, restrictive RLS, service access, scope');
+  console.log('PASS server-only operations: replay protection, rows preserved, ACLs, restrictive RLS, service access, scope');
 } finally {
   await db.close();
 }
